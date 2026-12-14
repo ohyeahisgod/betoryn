@@ -45,7 +45,7 @@ window.LEGAL_DATA = {
           },
           {
             h: "4. Your Privacy Rights & Consent Control",
-            p: "Depending on your region (including GDPR in the EEA/UK and CCPA in California), you may opt out of non-essential cookies at any time using the Cookie Settings link in the site footer, or request deletion of any newsletter email by contacting privacy@betoryn.com."
+            p: "Depending on your region (including GDPR in the EEA/UK and CCPA in California), you may opt out of non-essential cookies at any time using the Cookie Settings link in the site footer, or request deletion of any newsletter email by contacting hello@betoryn.blog."
           }
         ],
         "zh-TW": [
@@ -63,7 +63,7 @@ window.LEGAL_DATA = {
           },
           {
             h: "4. 您的隱私權益與偏好管理",
-            p: "您隨時可點擊頁尾的「Cookie 設定」撤回或更改非必要 Cookie 同意狀態；若欲查詢或刪除電子報訂閱資料，請來信 privacy@betoryn.com。"
+            p: "您隨時可點擊頁尾的「Cookie 設定」撤回或更改非必要 Cookie 同意狀態；若欲查詢或刪除電子報訂閱資料，請來信 hello@betoryn.blog。"
           }
         ],
         "zh-CN": [
@@ -81,7 +81,7 @@ window.LEGAL_DATA = {
           },
           {
             h: "4. 您的隐私权益与偏好管理",
-            p: "您随时可点击页尾的“Cookie 设置”撤回或更改非必要 Cookie 同意状态；如需查询或删除电子报订阅数据，请致信 privacy@betoryn.com。"
+            p: "您随时可点击页尾的“Cookie 设置”撤回或更改非必要 Cookie 同意状态；如需查询或删除电子报订阅数据，请致信 hello@betoryn.blog。"
           }
         ]
       }
