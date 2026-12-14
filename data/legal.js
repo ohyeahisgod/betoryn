@@ -11,9 +11,9 @@ window.LEGAL_DATA = {
       "zh-CN": "Cookie 与广告偏好设置"
     },
     text: {
-      en: "We use essential cookies to keep BETORYN fast, plus analytics and third-party ad cookies (ExoClick, Adsterra) to keep our news free.",
-      "zh-TW": "本網站使用必要 Cookie 維持正常運作，並搭配數據分析與第三方廣告 Cookie（ExoClick、Adsterra）支持免費新聞內容。",
-      "zh-CN": "本网站使用必要 Cookie 维持正常运行，并搭配数据分析与第三方广告 Cookie（ExoClick、Adsterra）支持免费新闻内容。"
+      en: "We use essential cookies to keep BETORYN fast, plus analytics and third-party ad cookies (Adsterra) to keep our news free.",
+      "zh-TW": "本網站使用必要 Cookie 維持正常運作，並搭配數據分析與第三方廣告 Cookie（Adsterra）支持免費新聞內容。",
+      "zh-CN": "本网站使用必要 Cookie 维持正常运行，并搭配数据分析与第三方广告 Cookie（Adsterra）支持免费新闻内容。"
     },
     acceptAll: { en: "Accept All", "zh-TW": "全部接受", "zh-CN": "全部接受" },
     essentialOnly: { en: "Essential Only", "zh-TW": "僅必要 Cookie", "zh-CN": "仅必要 Cookie" },
@@ -36,8 +36,8 @@ window.LEGAL_DATA = {
             p: "BETORYN is an independent B2C news and review publisher. We do not require account registration to read articles. When you subscribe to our newsletter or contact us, we collect only the email address you voluntarily provide."
           },
           {
-            h: "2. Cookies, ExoClick & Adsterra Advertising",
-            p: "To keep our editorial coverage free, BETORYN partners with third-party advertising networks including ExoClick and Adsterra. These partners may use cookies, local storage, or anonymized device identifiers to serve relevant ads, cap frequency, and prevent click fraud."
+            h: "2. Cookies & Adsterra Advertising",
+            p: "To keep our editorial coverage free, BETORYN partners with third-party advertising networks including Adsterra. These partners may use cookies, local storage, or anonymized device identifiers to serve relevant ads, cap frequency, and prevent click fraud."
           },
           {
             h: "3. Affiliate Tracking Links (/go/)",
@@ -54,8 +54,8 @@ window.LEGAL_DATA = {
             p: "BETORYN 為獨立運作的 B2C 新聞與評測媒體，瀏覽站內文章不需要註冊帳號。僅當您主動訂閱電子報或透過聯絡管道與我們聯繫時，我們才會蒐集您自願提供的電子信箱。"
           },
           {
-            h: "2. Cookie 與第三方廣告聯播網（ExoClick、Adsterra）",
-            p: "為維持全站新聞免費閱讀，BETORYN 與 ExoClick、Adsterra 等第三方廣告聯播網合作。合作夥伴可能透過 Cookie 或匿名裝置識別碼控制廣告曝光頻率、防範無效點擊並提供關聯廣告。"
+            h: "2. Cookie 與第三方廣告聯播網（Adsterra）",
+            p: "為維持全站新聞免費閱讀，BETORYN 與 Adsterra 等第三方廣告聯播網合作。合作夥伴可能透過 Cookie 或匿名裝置識別碼控制廣告曝光頻率、防範無效點擊並提供關聯廣告。"
           },
           {
             h: "3. 聯盟導流轉址（/go/）說明",
@@ -72,8 +72,8 @@ window.LEGAL_DATA = {
             p: "BETORYN 为独立运营的 B2C 新闻与评测媒体，浏览站内文章无需注册账号。仅当您主动订阅电子报或联系我们时，我们才会收集您自愿提供的电子邮箱。"
           },
           {
-            h: "2. Cookie 与第三方广告联盟（ExoClick、Adsterra）",
-            p: "为维持全站新闻免费阅读，BETORYN 与 ExoClick、Adsterra 等第三方广告联盟合作。合作伙伴可能通过 Cookie 或匿名设备标识符控制广告展示频次、防范无效点击并提供相关广告。"
+            h: "2. Cookie 与第三方广告联盟（Adsterra）",
+            p: "为维持全站新闻免费阅读，BETORYN 与 Adsterra 等第三方广告联盟合作。合作伙伴可能通过 Cookie 或匿名设备标识符控制广告展示频次、防范无效点击并提供相关广告。"
           },
           {
             h: "3. 联盟导流跳转（/go/）说明",
@@ -163,7 +163,7 @@ window.LEGAL_DATA = {
         en: [
           {
             h: "1. How BETORYN Generates Revenue",
-            p: "BETORYN is funded through two transparent channels: (1) display and native advertising slots powered by ExoClick and Adsterra, clearly labeled as Advertisement or Recommended by Partners; and (2) affiliate commissions when readers click /go/ partner links and register on licensed third-party platforms."
+            p: "BETORYN is funded through two transparent channels: (1) display and native advertising slots powered by Adsterra, clearly labeled as Advertisement or Recommended by Partners; and (2) affiliate commissions when readers click /go/ partner links and register on licensed third-party platforms."
           },
           {
             h: "2. Editorial Independence",
@@ -173,7 +173,7 @@ window.LEGAL_DATA = {
         "zh-TW": [
           {
             h: "1. BETORYN 的營收來源說明",
-            p: "BETORYN 透過兩項透明管道維持運作：（1）與 ExoClick、Adsterra 合作的展示型與原生推薦廣告，全站皆清楚標示「廣告贊助」或「合作夥伴推薦」；（2）讀者透過 /go/ 合作連結前往外部平台註冊時，本網站可能獲得聯盟推廣分潤。"
+            p: "BETORYN 透過兩項透明管道維持運作：（1）與 Adsterra 合作的展示型與原生推薦廣告，全站皆清楚標示「廣告贊助」或「合作夥伴推薦」；（2）讀者透過 /go/ 合作連結前往外部平台註冊時，本網站可能獲得聯盟推廣分潤。"
           },
           {
             h: "2. 編輯評測獨立性",
@@ -183,7 +183,7 @@ window.LEGAL_DATA = {
         "zh-CN": [
           {
             h: "1. BETORYN 的营收来源说明",
-            p: "BETORYN 通过两项透明渠道维持运营：（1）与 ExoClick、Adsterra 合作的展示型与原生推荐广告，全站均清晰标注“广告赞助”或“合作伙伴推荐”；（2）读者通过 /go/ 合作链接前往外部平台注册时，本网站可能获得联盟推广分润。"
+            p: "BETORYN 通过两项透明渠道维持运营：（1）与 Adsterra 合作的展示型与原生推荐广告，全站均清晰标注“广告赞助”或“合作伙伴推荐”；（2）读者通过 /go/ 合作链接前往外部平台注册时，本网站可能获得联盟推广分润。"
           },
           {
             h: "2. 编辑评测独立性",

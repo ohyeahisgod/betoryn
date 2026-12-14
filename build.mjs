@@ -396,7 +396,7 @@ ${mainHtml}
 
       <div class="footer-bottom">
         <span>© 2026 ${esc(CONFIG.brandName)} Media. All rights reserved.</span>
-        <span>SEO SSG Edition · ExoClick &amp; Adsterra Ready</span>
+        <span>SEO SSG Edition · Adsterra Ready</span>
       </div>
     </div>
   </footer>
@@ -872,7 +872,7 @@ function buildAdvertise(lang) {
       <div class="container">
         <span class="kicker">MONETIZATION</span>
         <h1>${esc(title)}</h1>
-        <p style="margin:0;color:var(--muted);">ExoClick + Adsterra + Affiliate CTA — Current Mode: <strong>${esc(ADS_CONFIG.mode.toUpperCase())}</strong></p>
+        <p style="margin:0;color:var(--muted);">Adsterra + Affiliate CTA — Current Mode: <strong>${esc(ADS_CONFIG.mode.toUpperCase())}</strong></p>
       </div>
     </div>
     <div class="container" style="padding:28px 24px 56px;">
