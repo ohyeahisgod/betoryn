@@ -1,0 +1,144 @@
+/* ==========================================================================
+   BETORYN Monetization & Ad Network Configuration (ExoClick + Adsterra)
+   --------------------------------------------------------------------------
+   使用方式：
+   1. 預設 mode: "preview" 會在畫面上顯示漂亮的廣告版位預覽框（方便排版檢查）。
+   2. 當你在 ExoClick / Adsterra 後台建立好 Zone 後，把對應的 zoneId / key
+      填入下方設定，並將 mode 改成 "live" 即可正式開始投放賺取收益！
+   ========================================================================== */
+
+window.ADS_CONFIG = {
+  // 'preview' = 顯示版位預覽框（開發/展示用）
+  // 'live'    = 正式載入 ExoClick / Adsterra 官方腳本投放真實廣告
+  mode: "preview",
+
+  // 全域開關
+  enabled: true,
+  lazyLoadOffsetPx: 200, // 距離視窗 200px 時才載入下方廣告，提升 SEO 與速度
+
+  // 各廣告聯播網共用設定
+  networks: {
+    exoclick: {
+      providerScript: "https://a.magsrv.com/ad-provider.js",
+      className: "eas6a97888e" // ExoClick Async Tag 標準 class 前綴
+    },
+    adsterra: {
+      // Adsterra Social Bar 腳本（全站只需載入一次，填入後台提供的 script src）
+      socialBarEnabled: false,
+      socialBarScript: "https://pl00000000.effectivegatecpm.com/xx/xx/xx/replace-with-your-social-bar.js"
+    }
+  },
+
+  // 站內各變現版位對應表
+  slots: {
+    // 1. 頁首頂部橫幅（桌機 728x90 / 手機 320x50）
+    header_leaderboard: {
+      enabled: true,
+      network: "exoclick", // 可切換 'exoclick' 或 'adsterra'
+      format: "leaderboard",
+      desktopSize: "728x90",
+      mobileSize: "320x50",
+      exoclick: {
+        zoneId: "5000001", // ← 替換成你的 ExoClick Banner Zone ID
+        className: "eas6a97888e2"
+      },
+      adsterra: {
+        key: "YOUR_ADSTERRA_728X90_KEY",
+        invokeUrl: "https://www.highperformanceformat.com/YOUR_ADSTERRA_728X90_KEY/invoke.js",
+        width: 728,
+        height: 90
+      }
+    },
+
+    // 2. 右側欄矩形廣告（300x250 — 首頁與文章頁側欄高轉換版位）
+    sidebar_rect_top: {
+      enabled: true,
+      network: "adsterra",
+      format: "rectangle",
+      desktopSize: "300x250",
+      mobileSize: "300x250",
+      exoclick: {
+        zoneId: "5000002",
+        className: "eas6a97888e10"
+      },
+      adsterra: {
+        key: "YOUR_ADSTERRA_300X250_KEY", // ← 替換成你的 Adsterra 300x250 Key
+        invokeUrl: "https://www.highperformanceformat.com/YOUR_ADSTERRA_300X250_KEY/invoke.js",
+        width: 300,
+        height: 250
+      }
+    },
+
+    // 3. 首頁原生推薦廣告（Native Widget — 與新聞卡片融合，點擊率高）
+    home_native_feed: {
+      enabled: true,
+      network: "exoclick",
+      format: "native",
+      desktopSize: "Native 4-Column",
+      mobileSize: "Native 2-Column",
+      exoclick: {
+        zoneId: "5000003", // ← 替換成你的 ExoClick Native Recommendation Zone ID
+        className: "eas6a97888e20"
+      },
+      adsterra: {
+        containerId: "container-YOUR_ADSTERRA_NATIVE_ID",
+        scriptUrl: "https://pl00000000.effectivegatecpm.com/YOUR_ADSTERRA_NATIVE_ID/invoke.js"
+      }
+    },
+
+    // 4. 文章內文中段橫幅（讀者閱讀至 40% 處曝光，RPM 最高）
+    article_mid_banner: {
+      enabled: true,
+      network: "exoclick",
+      format: "leaderboard",
+      desktopSize: "728x90",
+      mobileSize: "300x250",
+      exoclick: {
+        zoneId: "5000004",
+        className: "eas6a97888e2"
+      },
+      adsterra: {
+        key: "YOUR_ADSTERRA_IN_ARTICLE_KEY",
+        invokeUrl: "https://www.highperformanceformat.com/YOUR_ADSTERRA_IN_ARTICLE_KEY/invoke.js",
+        width: 728,
+        height: 90
+      }
+    },
+
+    // 5. 文章結尾原生推薦（Adsterra Native Banner）
+    article_bottom_native: {
+      enabled: true,
+      network: "adsterra",
+      format: "native",
+      desktopSize: "Native 4-Column",
+      mobileSize: "Native 2-Column",
+      exoclick: {
+        zoneId: "5000005",
+        className: "eas6a97888e20"
+      },
+      adsterra: {
+        containerId: "container-YOUR_ADSTERRA_ARTICLE_NATIVE_ID",
+        scriptUrl: "https://pl00000000.effectivegatecpm.com/YOUR_ADSTERRA_ARTICLE_NATIVE_ID/invoke.js"
+      }
+    },
+
+    // 6. 底部固定置頂條（Sticky Banner / 可關閉）
+    sticky_footer_bar: {
+      enabled: true,
+      network: "exoclick",
+      format: "sticky",
+      desktopSize: "728x90 Sticky",
+      mobileSize: "320x50 Sticky",
+      exoclick: {
+        zoneId: "5000006",
+        className: "eas6a97888e17"
+      },
+      adsterra: {
+        key: "YOUR_ADSTERRA_STICKY_KEY",
+        invokeUrl: "https://www.highperformanceformat.com/YOUR_ADSTERRA_STICKY_KEY/invoke.js",
+        width: 728,
+        height: 90
+      }
+    }
+  }
+};
