@@ -1122,12 +1122,12 @@ function main() {
   pageCount += 2;
 
   // 3b. Redirect pages for renamed article slugs (old URLs keep working)
-  for (const lang of LANGS) {
+  for (const lang of CONFIG.languages) {
     for (const art of ARTICLES) {
       if (!art.redirectFrom || art.redirectFrom === art.slug) continue;
-      const target = `/${lang.url}/articles/${art.slug}/`;
+      const target = `/${lang.slug}/articles/${art.slug}/`;
       const html = `<!DOCTYPE html><html lang="${lang.code}"><head><meta charset="utf-8"><title>${esc(art.title[lang.code])} | ${esc(CONFIG.brandName)}</title><link rel="canonical" href="${SITE_URL}${target}"><meta http-equiv="refresh" content="0; url=${target}"></head><body><a href="${target}">${esc(art.title[lang.code])}</a></body></html>`;
-      writePage(`${lang.url}/articles/${art.redirectFrom}`, html);
+      writeOut(`${lang.slug}/articles/${art.redirectFrom}/index.html`, html);
     }
   }
 
