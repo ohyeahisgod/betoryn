@@ -79,6 +79,54 @@ function getCategory(slug) {
   return CONFIG.categories.find((c) => c.slug === slug) || CONFIG.categories[0];
 }
 
+function authorName(art, langCode) {
+  const author = String((art && art.author) || "");
+  if (author.startsWith("BETORYN")) {
+    return langCode === "en" ? "BETORYN Editors" : langCode === "zh-CN" ? "BETORYN 编辑部" : "BETORYN 編輯部";
+  }
+  return author;
+}
+
+const TAG_LABELS = {
+  "Bankroll": { "zh-TW": "資金控管", "zh-CN": "资金控管" },
+  "Beginners": { "zh-TW": "新手入門", "zh-CN": "新手入门" },
+  "Bet Builder": { "zh-TW": "同場串關", "zh-CN": "同场串关" },
+  "Bonus Buy": { "zh-TW": "購買彩金", "zh-CN": "购买彩金" },
+  "Bonuses": { "zh-TW": "彩金優惠", "zh-CN": "彩金优惠" },
+  "Cashback": { "zh-TW": "返水", "zh-CN": "返水" },
+  "Crypto": { "zh-TW": "加密貨幣", "zh-CN": "加密货币" },
+  "Esports": { "zh-TW": "電競", "zh-CN": "电竞" },
+  "Esports Betting": { "zh-TW": "電競投注", "zh-CN": "电竞投注" },
+  "Football": { "zh-TW": "足球", "zh-CN": "足球" },
+  "Game Shows": { "zh-TW": "遊戲秀", "zh-CN": "游戏秀" },
+  "Licensing": { "zh-TW": "牌照查核", "zh-CN": "牌照查核" },
+  "Live Casino": { "zh-TW": "真人荷官", "zh-CN": "真人荷官" },
+  "Live Odds": { "zh-TW": "即時賠率", "zh-CN": "即时赔率" },
+  "Map Veto": { "zh-TW": "地圖 BP", "zh-CN": "地图 BP" },
+  "Multipliers": { "zh-TW": "倍數遊戲", "zh-CN": "倍数游戏" },
+  "New Releases": { "zh-TW": "新遊戲", "zh-CN": "新游戏" },
+  "Odds": { "zh-TW": "賠率", "zh-CN": "赔率" },
+  "Online Casino": { "zh-TW": "線上娛樂城", "zh-CN": "线上娱乐城" },
+  "Player Tips": { "zh-TW": "玩家提示", "zh-CN": "玩家提示" },
+  "Prediction Markets": { "zh-TW": "預測市場", "zh-CN": "预测市场" },
+  "Responsible Play": { "zh-TW": "理性博弈", "zh-CN": "理性博彩" },
+  "Roulette": { "zh-TW": "輪盤", "zh-CN": "轮盘" },
+  "Safety": { "zh-TW": "玩家安全", "zh-CN": "玩家安全" },
+  "Slots": { "zh-TW": "老虎機", "zh-CN": "老虎机" },
+  "Sports Betting": { "zh-TW": "運彩投注", "zh-CN": "体彩投注" },
+  "Strategy": { "zh-TW": "策略", "zh-CN": "策略" },
+  "Trading": { "zh-TW": "交易", "zh-CN": "交易" },
+  "Wagering": { "zh-TW": "流水條款", "zh-CN": "流水条款" },
+  "Withdrawals": { "zh-TW": "出金", "zh-CN": "出金" }
+};
+
+function tagLabel(tag, langCode) {
+  const cat = CONFIG.categories.find((c) => c.slug === tag);
+  if (cat) return t(cat.name, langCode);
+  const label = TAG_LABELS[tag];
+  return label ? label[langCode] || tag : tag;
+}
+
 function formatDate(dateStr, langCode) {
   const d = new Date(dateStr + "T00:00:00Z");
   const locale = langCode === "en" ? "en-US" : langCode;
@@ -146,7 +194,7 @@ function renderArticleCard(art, lang) {
         </a>
         <p class="card-excerpt">${esc(t(art.excerpt, lang.code))}</p>
         <div class="meta-row">
-          <span>${esc(art.author)}</span>
+          <span>${esc(authorName(art, lang.code))}</span>
           <span class="meta-sep">·</span>
           <time datetime="${esc(art.date)}">${esc(formatDate(art.date, lang.code))}</time>
           <span class="meta-sep">·</span>
@@ -258,7 +306,6 @@ function renderLayout({
 
   const newsletterBand = CONFIG.showNewsletter
     ? `
-  <!-- Newsletter Band -->
   <section class="newsletter-band">
     <div class="container newsletter-inner">
       <div>
@@ -304,7 +351,7 @@ ${jsonLdScripts}
 <body data-lang="${esc(lang.code)}" data-lang-slug="${esc(lang.slug)}">
   <div class="reading-progress" id="reading-progress"></div>
 
-  <!-- Breaking News Ticker & Language Switcher -->
+  <!-- Top Bar -->
   <div class="top-bar">
     <div class="container top-bar-inner">
       <div class="ticker-wrap">
@@ -325,7 +372,7 @@ ${jsonLdScripts}
     </div>
   </div>
 
-  <!-- Editorial Masthead Header -->
+  <!-- Header -->
   <header class="site-header">
     <div class="container header-main">
       <a href="${base}/" class="brand">
@@ -377,7 +424,7 @@ ${mainHtml}
 
   ${newsletterBand}
 
-  <!-- Editorial Footer with 18+ Responsible Play Notice -->
+  <!-- Footer -->
   <footer class="site-footer">
     <div class="container">
       <div class="rg-notice">
@@ -415,19 +462,17 @@ ${mainHtml}
             <li><a href="${base}/terms/">${esc(t(LEGAL.pages.terms.title, lang.code))}</a></li>
             <li><a href="${base}/affiliate-disclosure/">${esc(t(LEGAL.pages["affiliate-disclosure"].title, lang.code))}</a></li>
             <li><button type="button" class="footer-cookie-btn" id="open-cookie-prefs">${esc(t(LEGAL.cookieBanner.managePrefs, lang.code))}</button></li>
-            <li><a href="/rss.xml">${lang.code === "en" ? "Subscribe" : lang.code === "zh-TW" ? "訂閱更新" : "订阅更新"}</a></li>
           </ul>
         </div>
       </div>
 
       <div class="footer-bottom">
         <span>© 2026 ${esc(CONFIG.brandName)} Media. All rights reserved.</span>
-        <span>SEO SSG Edition · Adsterra Ready</span>
       </div>
     </div>
   </footer>
 
-  <!-- GDPR / ePrivacy Cookie Consent Banner -->
+  <!-- Cookie Consent Banner -->
   <aside class="cookie-banner" id="cookie-banner" role="dialog" aria-label="${esc(t(LEGAL.cookieBanner.title, lang.code))}">
     <h3 class="cookie-banner-title">${esc(t(LEGAL.cookieBanner.title, lang.code))}</h3>
     <p class="cookie-banner-text">${esc(t(LEGAL.cookieBanner.text, lang.code))}</p>
@@ -438,7 +483,7 @@ ${mainHtml}
     </div>
   </aside>
 
-  <!-- Sticky Footer Monetization Bar -->
+  <!-- Sticky Ad Bar -->
   <div class="sticky-ad-bar" id="sticky-ad-bar" data-ad-slot="sticky_footer_bar">
     <div class="sticky-ad-inner ad-slot-box" style="background:transparent;border:none;"></div>
     <button class="sticky-ad-close" id="sticky-ad-close" aria-label="Close ad">×</button>
@@ -447,7 +492,7 @@ ${mainHtml}
   <script>window.__BETORYN_TICKER__ = ${JSON.stringify(tickerItems)};</script>
   <script src="/js/ads-config.js?v=20261214-adsterra-only"></script>
   <script src="/js/ads-manager.js?v=20261214-adsterra-only"></script>
-  <script src="/js/client.js?v=20261214-ads-live" defer></script>
+  <script src="/js/client.js?v=20261215-cleanup" defer></script>
 </body>
 </html>`;
 }
@@ -477,7 +522,7 @@ function buildHome(lang) {
               <h1 class="hero-lead-title">${esc(t(lead.title, lang.code))}</h1>
               <p class="hero-lead-excerpt">${esc(t(lead.excerpt, lang.code))}</p>
               <div class="meta-row">
-                <strong>${esc(lead.author)}</strong>
+                <strong>${esc(authorName(lead, lang.code))}</strong>
                 <span class="meta-sep">·</span>
                 <time datetime="${esc(lead.date)}">${esc(formatDate(lead.date, lang.code))}</time>
                 <span class="meta-sep">·</span>
@@ -515,7 +560,6 @@ function buildHome(lang) {
             <div class="wire-box">
               <h2 class="wire-box-title">
                 <span>${esc(t(CONFIG.ui.trendingWire, lang.code))}</span>
-                <span style="color:var(--accent);">LIVE</span>
               </h2>
               <ol class="wire-list">
                 ${trending
@@ -624,7 +668,7 @@ function buildCategory(lang, catSlug) {
           <span>/</span>
           <span>${esc(title)}</span>
         </div>
-        <span class="kicker">${isLatest ? "NEWSROOM" : "TOPIC"}</span>
+        <span class="kicker">${esc(isLatest ? t(CONFIG.ui.navLatest, lang.code) : t(CONFIG.ui.footerSections.topics, lang.code))}</span>
         <h1>${esc(title)}</h1>
         <p style="margin:0;color:var(--muted);max-width:680px;">${esc(desc)}</p>
       </div>
@@ -691,7 +735,7 @@ function buildArticle(lang, art) {
             <p class="article-dek">${esc(artExcerpt)}</p>
             <div class="meta-row" style="justify-content:space-between;">
               <div class="meta-row">
-                <strong>${esc(art.author)}</strong>
+                <strong>${esc(authorName(art, lang.code))}</strong>
                 <span class="meta-sep">·</span>
                 <time datetime="${esc(art.date)}">${esc(formatDate(art.date, lang.code))}</time>
                 <span class="meta-sep">·</span>
@@ -710,7 +754,7 @@ function buildArticle(lang, art) {
           </div>
 
           <div class="article-tags">
-            ${art.tags.map((tag) => `<a href="${base}/search/?q=${encodeURIComponent(tag)}" class="tag-chip">#${esc(tag)}</a>`).join("")}
+            ${art.tags.map((tag) => `<a href="${base}/search/?q=${encodeURIComponent(tag)}" class="tag-chip">#${esc(tagLabel(tag, lang.code))}</a>`).join("")}
           </div>
 
           <div style="margin-top:28px;">
@@ -750,7 +794,7 @@ function buildArticle(lang, art) {
     datePublished: `${art.date}T08:00:00Z`,
     dateModified: `${art.date}T08:00:00Z`,
     inLanguage: lang.htmlLang,
-    author: { "@type": "Person", name: art.author },
+    author: { "@type": String(art.author || "").startsWith("BETORYN") ? "Organization" : "Person", name: authorName(art, lang.code) },
     publisher: {
       "@type": "Organization",
       name: CONFIG.brandName,
@@ -794,7 +838,7 @@ function buildBonuses(lang) {
   const mainHtml = `
     <div class="page-header-band">
       <div class="container">
-        <span class="kicker">B2C PLAYER HUB</span>
+        <span class="kicker">${esc(t(CONFIG.ui.navBonuses, lang.code))}</span>
         <h1>${esc(title)}</h1>
         <p style="margin:0;color:var(--muted);max-width:680px;">${esc(sub)}</p>
       </div>
@@ -824,7 +868,7 @@ function buildVideos(lang) {
   const mainHtml = `
     <div class="page-header-band">
       <div class="container">
-        <span class="kicker">VIDEO DESK</span>
+        <span class="kicker">${esc(t(CONFIG.ui.navVideos, lang.code))}</span>
         <h1>${esc(title)}</h1>
       </div>
     </div>
@@ -873,60 +917,33 @@ function buildSearch(lang) {
 
 function buildAdvertise(lang) {
   const title = t(CONFIG.ui.adSlotsConfig, lang.code);
-  const rows = Object.entries(ADS_CONFIG.slots)
-    .map(([key, s]) => {
-      const idInfo =
-        s.network === "exoclick"
-          ? `Zone ID: <code>${esc(s.exoclick.zoneId)}</code>`
-          : s.adsterra.key
-            ? `Key: <code>${esc(s.adsterra.key)}</code>`
-            : `Container: <code>${esc(s.adsterra.containerId)}</code>`;
-      return `
-        <tr style="border-bottom:1px solid var(--border);">
-          <td style="padding:12px;"><code>${esc(key)}</code></td>
-          <td style="padding:12px;text-transform:uppercase;font-weight:700;">${esc(s.network)}</td>
-          <td style="padding:12px;">${esc(s.desktopSize)} / ${esc(s.mobileSize)}</td>
-          <td style="padding:12px;">${idInfo}</td>
-          <td style="padding:12px;">${s.enabled ? "ON" : "OFF"}</td>
-        </tr>
-      `;
-    })
-    .join("");
-
+  const page = CONFIG.infoPages && CONFIG.infoPages.advertise;
+  const sections = page ? page.sections[lang.code] || page.sections.en : [];
+  const bodyHtml = sections
+    .map((sec) => `<h2>${esc(sec.h)}</h2><p>${esc(sec.p)}</p>`)
+    .join("\n");
   const mainHtml = `
     <div class="page-header-band">
       <div class="container">
-        <span class="kicker">MONETIZATION</span>
+        <span class="kicker">${esc(CONFIG.brandName)}</span>
         <h1>${esc(title)}</h1>
-        <p style="margin:0;color:var(--muted);">Adsterra + Affiliate CTA — Current Mode: <strong>${esc(ADS_CONFIG.mode.toUpperCase())}</strong></p>
+        <p style="margin:0;color:var(--muted);max-width:680px;">${esc(sections.length ? sections[0].p : t(CONFIG.tagline, lang.code))}</p>
       </div>
     </div>
-    <div class="container" style="padding:28px 24px 56px;">
-      <div style="background:var(--surface);border:1px solid var(--border);border-radius:6px;overflow-x:auto;">
-        <table style="width:100%;border-collapse:collapse;font-size:14px;text-align:left;">
-          <thead style="background:var(--surface-alt);font-family:var(--font-ui);font-size:12px;text-transform:uppercase;">
-            <tr>
-              <th style="padding:12px;">Slot Key</th>
-              <th style="padding:12px;">Network</th>
-              <th style="padding:12px;">Sizes</th>
-              <th style="padding:12px;">Zone / Key</th>
-              <th style="padding:12px;">Status</th>
-            </tr>
-          </thead>
-          <tbody>${rows}</tbody>
-        </table>
+    <div class="container" style="padding:28px 24px 56px;max-width:820px;">
+      <div class="article-prose">
+        ${bodyHtml}
       </div>
-      <div class="article-callout" style="margin-top:24px;">
-        <strong>How to go live / 如何上線正式賺錢：</strong><br />
-        Edit <code>js/ads-config.js</code>, replace the placeholder ExoClick <code>zoneId</code> and Adsterra <code>key</code> / <code>scriptUrl</code>, switch <code>mode: "live"</code>, add your publisher lines to <code>ads.txt</code>, and run <code>npm run build</code>.
-      </div>
+      <p style="margin-top:28px;">
+        <a href="mailto:hello@betoryn.blog" class="btn-primary btn-accent" style="display:inline-block;">${esc(t(CONFIG.ui.advertiseContact, lang.code))}</a>
+      </p>
     </div>
   `;
   return renderLayout({
     lang,
     routeSuffix: "advertise/",
     title: `${title} — ${CONFIG.brandName}`,
-    description: title,
+    description: sections.length ? sections[0].p : title,
     mainHtml
   });
 }
@@ -972,9 +989,9 @@ function buildLegalPage(lang, pageKey) {
           <span>/</span>
           <span>${esc(title)}</span>
         </div>
-        <span class="kicker">LEGAL &amp; COMPLIANCE</span>
+        <span class="kicker">${esc(lang.code === "en" ? "Policies & Disclosures" : lang.code === "zh-TW" ? "政策與聲明" : "政策与声明")}</span>
         <h1>${esc(title)}</h1>
-        <p style="margin:0;font-size:13.5px;color:var(--subtle);">Last updated: ${esc(page.updated)}</p>
+        <p style="margin:0;font-size:13.5px;color:var(--subtle);">${esc(lang.code === "en" ? "Last updated" : lang.code === "zh-TW" ? "最後更新" : "最后更新")}: ${esc(page.updated)}</p>
       </div>
     </div>
     <div class="container" style="padding:32px 24px 60px;max-width:820px;">
@@ -1015,9 +1032,9 @@ function buildAffiliateRedirect(aff) {
 <body>
   <div class="box">
     <div class="brand">${esc(CONFIG.brandName)} → ${esc(aff.brand)}</div>
-    <p>Redirecting you to our verified partner offer…<br />正在為您前往合作夥伴優惠頁面…</p>
+    <p>Redirecting you to our partner offer…<br />正在為您前往合作夥伴優惠頁面…</p>
     <a class="btn" id="manual-go" href="${esc(targetUrl)}" rel="sponsored nofollow noopener noreferrer">Continue to ${esc(aff.brand)} →</a>
-    <div class="tc">18+ Only · Play Responsibly · Affiliate Disclosure applies</div>
+    <div class="tc">18+ Only · Play Responsibly</div>
   </div>
   <script>
     (function () {

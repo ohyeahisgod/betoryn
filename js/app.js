@@ -21,6 +21,19 @@
     return obj[currentLang] || obj.en || Object.values(obj)[0] || "";
   }
 
+  function authorName(article) {
+    const author = String((article && article.author) || "");
+    if (author.startsWith("BETORYN")) {
+      return currentLang === "en" ? "BETORYN Editors" : currentLang === "zh-CN" ? "BETORYN 编辑部" : "BETORYN 編輯部";
+    }
+    return author;
+  }
+
+  function tagLabel(tag) {
+    const cat = CONFIG.categories.find((c) => c.slug === tag);
+    return cat ? t(cat.name) : tag;
+  }
+
   function getCategory(slug) {
     return CONFIG.categories.find((c) => c.slug === slug) || CONFIG.categories[0];
   }
@@ -161,7 +174,7 @@
           </a>
           <p class="card-excerpt">${t(article.excerpt)}</p>
           <div class="meta-row">
-            <span>${article.author}</span>
+            <span>${authorName(article)}</span>
             <span class="meta-sep">·</span>
             <span>${formatDate(article.date)}</span>
             <span class="meta-sep">·</span>
@@ -243,7 +256,7 @@
               <h1 class="hero-lead-title">${t(lead.title)}</h1>
               <p class="hero-lead-excerpt">${t(lead.excerpt)}</p>
               <div class="meta-row">
-                <strong>${lead.author}</strong>
+                <strong>${authorName(lead)}</strong>
                 <span class="meta-sep">·</span>
                 <span>${formatDate(lead.date)}</span>
                 <span class="meta-sep">·</span>
@@ -282,7 +295,6 @@
               <div class="wire-box">
                 <h2 class="wire-box-title">
                   <span>${t(CONFIG.ui.trendingWire)}</span>
-                  <span style="color:var(--accent);">LIVE</span>
                 </h2>
                 <ol class="wire-list">
                   ${trending
@@ -376,7 +388,7 @@
             <span>/</span>
             <span>${title}</span>
           </div>
-          <span class="kicker">${isLatest ? "NEWSROOM" : "TOPIC"}</span>
+          <span class="kicker">${isLatest ? t(CONFIG.ui.navLatest) : t(CONFIG.ui.footerSections.topics)}</span>
           <h1>${title}</h1>
           <p style="margin:0;color:var(--muted);max-width:680px;">${desc}</p>
         </div>
@@ -432,7 +444,7 @@
               <p class="article-dek">${t(art.excerpt)}</p>
               <div class="meta-row" style="justify-content:space-between;">
                 <div class="meta-row">
-                  <strong>${art.author}</strong>
+                  <strong>${authorName(art)}</strong>
                   <span class="meta-sep">·</span>
                   <span>${formatDate(art.date)}</span>
                   <span class="meta-sep">·</span>
@@ -451,7 +463,7 @@
             </div>
 
             <div class="article-tags">
-              ${art.tags.map((tag) => `<a href="#/search?q=${encodeURIComponent(tag)}" class="tag-chip">#${tag}</a>`).join("")}
+              ${art.tags.map((tag) => `<a href="#/search?q=${encodeURIComponent(tag)}" class="tag-chip">#${tagLabel(tag)}</a>`).join("")}
             </div>
 
             <div style="margin-top:28px;">
@@ -488,7 +500,7 @@
     return `
       <div class="page-header-band">
         <div class="container">
-          <span class="kicker">B2C PLAYER HUB</span>
+          <span class="kicker">${t(CONFIG.ui.navBonuses)}</span>
           <h1>${t(CONFIG.ui.topOffersTitle)}</h1>
           <p style="margin:0;color:var(--muted);max-width:680px;">${t(CONFIG.ui.topOffersSub)}</p>
         </div>
@@ -510,7 +522,7 @@
     return `
       <div class="page-header-band">
         <div class="container">
-          <span class="kicker">VIDEO DESK</span>
+          <span class="kicker">${t(CONFIG.ui.navVideos)}</span>
           <h1>${t(CONFIG.ui.videosTitle)}</h1>
         </div>
       </div>
@@ -563,55 +575,24 @@
   }
 
   function renderAdvertiseSetup() {
-    const cfg = window.ADS_CONFIG;
     document.title = `${t(CONFIG.ui.adSlotsConfig)} — ${CONFIG.brandName}`;
-    const rows = Object.entries(cfg.slots)
-      .map(([key, s]) => {
-        const idInfo =
-          s.network === "exoclick"
-            ? `Zone ID: <code>${s.exoclick.zoneId}</code>`
-            : s.adsterra.key
-              ? `Key: <code>${s.adsterra.key}</code>`
-              : `Container: <code>${s.adsterra.containerId}</code>`;
-        return `
-          <tr style="border-bottom:1px solid var(--border);">
-            <td style="padding:12px;"><code>${key}</code></td>
-            <td style="padding:12px;text-transform:uppercase;font-weight:700;">${s.network}</td>
-            <td style="padding:12px;">${s.desktopSize} / ${s.mobileSize}</td>
-            <td style="padding:12px;">${idInfo}</td>
-            <td style="padding:12px;">${s.enabled ? "ON" : "OFF"}</td>
-          </tr>
-        `;
-      })
-      .join("");
-
+    const page = CONFIG.infoPages && CONFIG.infoPages.advertise;
+    const sections = page ? page.sections[currentLang] || page.sections.en : [];
     return `
       <div class="page-header-band">
         <div class="container">
-          <span class="kicker">MONETIZATION</span>
+          <span class="kicker">${CONFIG.brandName}</span>
           <h1>${t(CONFIG.ui.adSlotsConfig)}</h1>
-          <p style="margin:0;color:var(--muted);">ExoClick + Adsterra + Affiliate CTA — Current Mode: <strong>${cfg.mode.toUpperCase()}</strong></p>
+          <p style="margin:0;color:var(--muted);max-width:680px;">${sections.length ? sections[0].p : t(CONFIG.tagline)}</p>
         </div>
       </div>
-      <div class="container" style="padding:28px 24px 56px;">
-        <div style="background:var(--surface);border:1px solid var(--border);border-radius:6px;overflow-x:auto;">
-          <table style="width:100%;border-collapse:collapse;font-size:14px;text-align:left;">
-            <thead style="background:var(--surface-alt);font-family:var(--font-ui);font-size:12px;text-transform:uppercase;">
-              <tr>
-                <th style="padding:12px;">Slot Key</th>
-                <th style="padding:12px;">Network</th>
-                <th style="padding:12px;">Sizes</th>
-                <th style="padding:12px;">Zone / Key</th>
-                <th style="padding:12px;">Status</th>
-              </tr>
-            </thead>
-            <tbody>${rows}</tbody>
-          </table>
+      <div class="container" style="padding:28px 24px 56px;max-width:820px;">
+        <div class="article-prose">
+          ${sections.map((sec) => `<h2>${sec.h}</h2><p>${sec.p}</p>`).join("")}
         </div>
-        <div class="article-callout" style="margin-top:24px;">
-          <strong>How to go live / 如何上線正式賺錢：</strong><br />
-          Open <code>js/ads-config.js</code>, replace the placeholder ExoClick <code>zoneId</code> and Adsterra <code>key</code> / <code>scriptUrl</code> values with your real publisher IDs, and set <code>mode: "live"</code>. All 6 slots across desktop &amp; mobile will automatically switch to live ad serving.
-        </div>
+        <p style="margin-top:28px;">
+          <a href="mailto:hello@betoryn.blog" class="btn-primary btn-accent" style="display:inline-block;">${t(CONFIG.ui.advertiseContact)}</a>
+        </p>
       </div>
     `;
   }

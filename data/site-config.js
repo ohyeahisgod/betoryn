@@ -111,18 +111,19 @@ window.SITE_CONFIG = {
     newsletterBtn: { en: "Subscribe Free", "zh-TW": "免費訂閱", "zh-CN": "免费订阅" },
     newsletterSuccess: { en: "Subscribed! Welcome to BETORYN.", "zh-TW": "訂閱成功！歡迎加入 BETORYN。", "zh-CN": "订阅成功！欢迎加入 BETORYN。" },
     rgNotice: {
-      en: "18+ Only. Play responsibly. BETORYN is an independent B2C news & review publisher and does not operate any gambling services. Affiliate links and ad placements may generate commissions at no extra cost to you.",
-      "zh-TW": "未滿 18 歲請勿參與任何博弈活動，請理性娛樂、量力而為。BETORYN 為獨立 B2C 資訊與評測媒體，不經營任何博弈平台。站內廣告版位與合作連結可能產生聯盟分潤，不影響您的任何權益。",
-      "zh-CN": "未满 18 岁请勿参与任何博彩活动，请理性娱乐、量力而行。BETORYN 为独立 B2C 资讯与评测媒体，不经营任何博彩平台。站内广告版位与合作链接可能产生联盟分润，不影响您的任何权益。"
+      en: "18+ Only. Play responsibly. BETORYN is an independent news and review site and does not operate any gambling services. Ads and partner links on this site may earn us a commission at no extra cost to you.",
+      "zh-TW": "未滿 18 歲請勿參與任何博弈活動，請理性娛樂、量力而為。BETORYN 為獨立資訊與評測媒體，不經營任何博弈平台。站內廣告與合作連結可能為我們帶來佣金，不會增加您的任何成本。",
+      "zh-CN": "未满 18 岁请勿参与任何博彩活动，请理性娱乐、量力而行。BETORYN 为独立资讯与评测媒体，不经营任何博彩平台。站内广告与合作链接可能为我们带来佣金，不会增加您的任何成本。"
     },
     footerSections: {
       topics: { en: "Sections", "zh-TW": "新聞分類", "zh-CN": "新闻分类" },
       playerHub: { en: "Player Hub", "zh-TW": "玩家專區", "zh-CN": "玩家专区" },
-      company: { en: "Editorial & Ads", "zh-TW": "關於與商務", "zh-CN": "关于与商务" }
+      company: { en: "About BETORYN", "zh-TW": "關於 BETORYN", "zh-CN": "关于 BETORYN" }
     },
     about: { en: "About Us", "zh-TW": "關於我們", "zh-CN": "关于我们" },
     responsibleGaming: { en: "Responsible Play", "zh-TW": "理性博弈", "zh-CN": "理性博彩" },
-    adSlotsConfig: { en: "Ad Monetization Setup", "zh-TW": "廣告位與變現設定", "zh-CN": "广告位与变现设置" },
+    adSlotsConfig: { en: "Advertise With Us", "zh-TW": "廣告合作", "zh-CN": "广告合作" },
+    advertiseContact: { en: "Email us: hello@betoryn.blog", "zh-TW": "來信洽談：hello@betoryn.blog", "zh-CN": "来信洽谈：hello@betoryn.blog" },
     noResults: {
       en: "No matching stories found. Try another keyword.",
       "zh-TW": "找不到符合條件的文章，請嘗試其他關鍵字。",
@@ -135,23 +136,45 @@ window.SITE_CONFIG = {
         en: [
           { h: "What BETORYN is", p: "BETORYN is an independent, player-first media site covering online casino, sports betting, slots, esports and prediction markets in English, Traditional Chinese and Simplified Chinese. We publish two kinds of content: original guides that explain how odds, RTP, wagering requirements, payouts and bankroll management actually work, and daily news coverage in which our editors track industry and sports developments, add context on why they matter to players, and cite reference sources at the end of each story." },
           { h: "How we work", p: "Our guides are educational. They explain the maths and the terms behind an offer so you can judge it yourself; they never promise winnings, because no strategy removes the house edge. News briefs are summaries, not copies: we rewrite the key points, add context on why a story matters, and link to the full original report for the details. If we get something wrong, we correct it — write to hello@betoryn.blog and tell us which article and what needs fixing." },
-          { h: "How we make money", p: "BETORYN does not operate any gambling service and never takes bets or deposits. The site is funded by advertising and by affiliate links to licensed operators. When you sign up through one of those links we may earn a commission at no extra cost to you. Commercial relationships do not change the maths in our guides: a bonus with harsh wagering terms gets called out whoever offers it. See our Affiliate Disclosure page for the full picture." },
+          { h: "How we make money", p: "BETORYN does not operate any gambling service and never takes bets or deposits. The site is funded by advertising and by partner links to licensed operators. When you sign up through one of those links we may earn a commission at no extra cost to you. Commercial relationships do not change the maths in our guides: a bonus with harsh wagering terms gets called out whoever offers it. See our Advertising & Partner Disclosure page for the full picture." },
           { h: "Who this site is for", p: "Everything here is for adults aged 18 and over, in places where online gambling is legal. Rules differ a lot by country and region, and it is your responsibility to check your local laws before playing anywhere. If gambling stops being entertainment, please read our Responsible Play page — and if you need a person rather than a page, organisations such as Gambling Therapy offer free, confidential support in several languages." },
           { h: "Contact", p: "Editorial corrections, partnership questions and advertising enquiries: hello@betoryn.blog. We read everything, and corrections to published articles are made as quickly as we can verify them." }
         ],
         "zh-TW": [
           { h: "BETORYN 是什麼", p: "BETORYN 是一個獨立、以玩家為先的資訊媒體，以英文、繁體中文與簡體中文報導線上娛樂城、運彩、老虎機、電競與預測市場。站上內容分兩類：一類是原創攻略，拆解賠率、RTP 回報率、彩金流水、出金流程與資金控管背後的真實運作；另一類是每日新聞，由編輯部追蹤產業與體育賽事動態、補上對玩家的影響分析，並在文末附上參考資料。" },
           { h: "我們的編輯方式", p: "攻略的定位是教育。我們把優惠背後的數學與條款講清楚，讓你自己判斷值不值得；我們永遠不承諾贏錢，因為任何策略都消不掉莊家優勢。快訊則是摘要而非複製：我們用自己的話重寫重點、補上「為什麼重要」的背景，並連結到原文看完整報導。如果內容有誤，我們會更正——寫信到 hello@betoryn.blog，告訴我們是哪一篇、哪裡需要修正即可。" },
-          { h: "我們如何營運", p: "BETORYN 不經營任何博弈平台，不接受投注或入金。網站收入來自廣告版位，以及連往持牌營運商的聯盟連結；你透過這些連結註冊時，我們可能獲得分潤，不會增加你的任何成本。商業合作不影響攻略裡的計算：流水條款再苛刻的彩金，不管是誰推出的，我們都會直接點出來。完整說明請見「聯盟揭露」頁面。" },
+          { h: "我們如何營運", p: "BETORYN 不經營任何博弈平台，不接受投注或入金。網站收入來自廣告，以及連往持牌營運商的合作連結；你透過這些連結註冊時，我們可能獲得佣金，不會增加你的任何成本。商業合作不影響攻略裡的計算：流水條款再苛刻的彩金，不管是誰推出的，我們都會直接點出來。完整說明請見「廣告與合作聲明」頁面。" },
           { h: "本站適合誰", p: "本站所有內容僅供年滿 18 歲、且所在地允許線上博弈的成年讀者。各國與各地區法規差異很大，參與任何平台前，請先自行確認當地法律。如果博弈不再是娛樂，請先看我們的「理性博弈」頁面；若你需要的不是文章而是真人協助，Gambling Therapy 等組織提供多語言的免費保密支援。" },
           { h: "聯絡我們", p: "內容更正、合作洽談與廣告詢問：hello@betoryn.blog。每一封信我們都會看，已發布文章的更正會在查證後盡快處理。" }
         ],
         "zh-CN": [
           { h: "BETORYN 是什么", p: "BETORYN 是一个独立、以玩家为先的资讯媒体，以英文、繁体中文与简体中文报道线上娱乐城、体彩、老虎机、电竞与预测市场。站上内容分两类：一类是原创攻略，拆解赔率、RTP 回报率、彩金流水、出金流程与资金控管背后的真实运作；另一类是每日新闻，由编辑部追踪产业与体育赛事动态、补上对玩家的影响分析，并在文末附上参考资料。" },
           { h: "我们的编辑方式", p: "攻略的定位是教育。我们把优惠背后的数学与条款讲清楚，让你自己判断值不值得；我们永远不承诺赢钱，因为任何策略都消不掉庄家优势。快讯则是摘要而非复制：我们用自己的话重写重点、补上“为什么重要”的背景，并链接到原文看完整报道。如果内容有误，我们会更正——写信到 hello@betoryn.blog，告诉我们是哪一篇、哪里需要修正即可。" },
-          { h: "我们如何营运", p: "BETORYN 不经营任何博彩平台，不接受投注或入金。网站收入来自广告版位，以及连往持牌运营商的联盟链接；你通过这些链接注册时，我们可能获得分润，不会增加你的任何成本。商业合作不影响攻略里的计算：流水条款再苛刻的彩金，不管是谁推出的，我们都会直接点出来。完整说明请见“联盟披露”页面。" },
+          { h: "我们如何营运", p: "BETORYN 不经营任何博彩平台，不接受投注或入金。网站收入来自广告，以及连往持牌运营商的合作链接；你通过这些链接注册时，我们可能获得佣金，不会增加你的任何成本。商业合作不影响攻略里的计算：流水条款再苛刻的彩金，不管是谁推出的，我们都会直接点出来。完整说明请见“广告与合作声明”页面。" },
           { h: "本站适合谁", p: "本站所有内容仅供年满 18 岁、且所在地允许线上博彩的成年读者。各国与各地区法规差异很大，参与任何平台前，请先自行确认当地法律。如果博彩不再是娱乐，请先看我们的“理性博彩”页面；若你需要的不是文章而是真人协助，Gambling Therapy 等组织提供多语言的免费保密支援。" },
           { h: "联系我们", p: "内容更正、合作洽谈与广告询问：hello@betoryn.blog。每一封信我们都会看，已发布文章的更正会在查证后尽快处理。" }
+        ]
+      }
+    },
+    advertise: {
+      sections: {
+        en: [
+          { h: "Reach players, not just traffic", p: "BETORYN is an independent media site covering online casino, sports betting, slots, esports and prediction markets in English, Traditional Chinese and Simplified Chinese. Readers come to us for news, plain-language guides and offer comparisons, and everything we publish is for adults aged 18 and over." },
+          { h: "Ways to work with us", p: "We offer display advertising, clearly labeled sponsored content, and partner placements alongside our editorial coverage. Tell us what you want to promote, which markets and languages you are targeting, and your timing, and we will reply with the options that fit." },
+          { h: "Our standards", p: "Advertising is always labeled, and commercial partnerships do not change our editorial content or conclusions. We do not operate gambling services, and we only work with partners who are licensed in the markets they target and who promote responsible play." },
+          { h: "Contact", p: "Email hello@betoryn.blog with your company, target markets and campaign timing. We read every enquiry and reply to the ones that fit our audience and standards." }
+        ],
+        "zh-TW": [
+          { h: "接觸的是玩家，不只是流量", p: "BETORYN 是獨立資訊媒體，以英文、繁體中文與簡體中文報導線上娛樂城、運彩、老虎機、電競與預測市場。讀者來這裡看新聞、讀攻略、比較優惠；站上所有內容僅供年滿 18 歲的成年讀者。" },
+          { h: "合作方式", p: "我們提供展示廣告、清楚標示的贊助內容，以及與編輯內容並列的合作版位。告訴我們你想推廣什麼、目標市場與語言、預計時程，我們會回覆適合的方案。" },
+          { h: "我們的原則", p: "廣告一律清楚標示，商業合作不影響編輯內容與結論。我們不經營博弈平台，只與在目標市場合法持牌、並重視理性博弈的夥伴合作。" },
+          { h: "聯絡我們", p: "請來信 hello@betoryn.blog，附上公司名稱、目標市場與活動時程。每一封洽詢我們都會看，適合本站讀者與原則的合作會盡快回覆。" }
+        ],
+        "zh-CN": [
+          { h: "接触的是玩家，不只是流量", p: "BETORYN 是独立资讯媒体，以英文、繁体中文与简体中文报道线上娱乐城、体彩、老虎机、电竞与预测市场。读者来这里看新闻、读攻略、比较优惠；站上所有内容仅供年满 18 岁的成年读者。" },
+          { h: "合作方式", p: "我们提供展示广告、清楚标注的赞助内容，以及与编辑内容并列的合作版位。告诉我们你想推广什么、目标市场与语言、预计时程，我们会回复适合的方案。" },
+          { h: "我们的原则", p: "广告一律清楚标注，商业合作不影响编辑内容与结论。我们不经营博彩平台，只与在目标市场合法持牌、并重视理性博彩的伙伴合作。" },
+          { h: "联系我们", p: "请来信 hello@betoryn.blog，附上公司名称、目标市场与活动时程。每一封洽询我们都会看，适合本站读者与原则的合作会尽快回复。" }
         ]
       }
     },

@@ -791,7 +791,7 @@ window.ARTICLES_DATA = [
     "author": "BETORYN 編輯部",
     "image": "https://images.pexels.com/photos/3657154/pexels-photo-3657154.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
-    "sourceUrl": "https://www.bbc.co.uk/sport/cricket/articles/cr62p1g19n0jo?at_medium=RSS&at_campaign=rss",
+    "sourceUrl": "https://www.bbc.co.uk/sport/cricket/articles/cr62p1g19n0jo",
     "sourceName": "BBC Sport",
     "tags": [
       "sports-betting"
@@ -802,7 +802,7 @@ window.ARTICLES_DATA = [
       "zh-CN": "英格兰想在南非赢下测试赛系列，必须先攻克的几场关键对决"
     },
     "kicker": {
-      "en": "NEWS WIRE",
+      "en": "LATEST",
       "zh-TW": "即時快訊",
       "zh-CN": "即时快讯"
     },
@@ -818,7 +818,7 @@ window.ARTICLES_DATA = [
         "Test series on tour are rarely decided by one moment; they tend to turn on repeated small contests — sessions, partnerships and head-to-head match-ups — that gradually tilt momentum one way or the other. That is why identifying the decisive battles in advance matters for readers following the series: it offers a checklist for judging whether England are actually gaining ground or merely hanging on. It also underlines the scale of the task, since the report's premise is that England start with little margin for error in South African conditions.",
         "## What to watch next",
         "The first thing to watch is whether those flagged battles break England's way early, because a touring side that falls behind in the key match-ups usually finds the pressure compounding as a series goes on. Equally, if England can neutralise the areas where South Africa are expected to be strongest, the series could become far more open than the pre-series assessment suggests. Either way, the opening exchanges should tell us quickly whether this is a genuine contest or a long tour for the visitors.",
-        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/cricket/articles/cr62p1g19n0jo?at_medium=RSS&at_campaign=rss\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/cricket/articles/cr62p1g19n0jo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
         "英格蘭這次要在南非再贏下一個板球測試賽系列，被形容為一項艱難的任務。分析指出，他們的機會取決於系列賽中的幾場關鍵對決：與其把整個系列看成一場勢均力敵的較量，不如拆解成一個個英格蘭必須攻克的小戰場，客場作戰的他們才有機會保持競爭力。",
@@ -826,7 +826,7 @@ window.ARTICLES_DATA = [
         "客場測試賽系列很少由單一瞬間決定勝負，更多時候是靠一節節比賽時段、一次次搭檔配合與一對一對位等小 contest 累積出來的氣勢轉向。因此，賽前先點名這些決定性對決，對追蹤系列賽的讀者很有幫助：它提供了一份檢查清單，讓人判斷英格蘭究竟是真的逐步取得優勢，還是只是在苦苦支撐。這也凸顯了任務的難度——報導的前提是，英格蘭在南非的條件下幾乎沒有犯錯的空間。",
         "## 接下來看什麼",
         "首先要看的是，這些被點名的關鍵對決在系列賽初期倒向哪一邊，因為客隊一旦在核心對位上落後，壓力往往會隨著系列賽推進而不斷累積。反過來說，如果英格蘭能化解南非預期最強勢的環節，系列賽的開放程度可能遠高於賽前評估。無論如何，開局階段的交鋒很快就會告訴我們：這會是一場真正的較量，還是客隊漫長而艱苦的一趟巡迴。",
-        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/cr62p1g19n0jo?at_medium=RSS&at_campaign=rss\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/cr62p1g19n0jo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
         "英格兰这次要在南非再赢下一个板球测试赛系列，被形容为一项艰难的任务。分析指出，他们的机会取决于系列赛中的几场关键对决：与其把整个系列看成一场势均力敌的较量，不如拆解成一个个英格兰必须攻克的小战场，客场作战的他们才有机会保持竞争力。",
@@ -834,7 +834,7 @@ window.ARTICLES_DATA = [
         "客场测试赛系列很少由单一瞬间决定胜负，更多时候是靠一节节比赛时段、一次次搭档配合与一对一对位等小 contest 累积出来的气势转向。因此，赛前先点名这些决定性对决，对追踪系列赛的读者很有帮助：它提供了一份检查清单，让人判断英格兰究竟是真的逐步取得优势，还是只是在苦苦支撑。这也凸显了任务的难度——报道的前提是，英格兰在南非的条件下几乎没有犯错的空间。",
         "## 接下来看什么",
         "首先要看的是，这些被点名的关键对决在系列赛初期倒向哪一边，因为客队一旦在核心对位上落后，压力往往会随着系列赛推进而不断累积。反过来说，如果英格兰能化解南非预期最强势的环节，系列赛的开放程度可能远高于赛前评估。无论如何，开局阶段的交锋很快就会告诉我们：这会是一场真正的较量，还是客队漫长而艰苦的一趟巡回。",
-        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/cr62p1g19n0jo?at_medium=RSS&at_campaign=rss\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/cr62p1g19n0jo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
     },
     "imageCredit": "https://www.sportco.io/article/4-tips-for-organizing-a-successful-cricket-tournament-937152",
@@ -850,7 +850,7 @@ window.ARTICLES_DATA = [
     "author": "BETORYN 編輯部",
     "image": "https://images.pexels.com/photos/3645005/pexels-photo-3645005.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
-    "sourceUrl": "https://www.bbc.co.uk/sport/rugby-union/articles/c9n70dez2v31o?at_medium=RSS&at_campaign=rss",
+    "sourceUrl": "https://www.bbc.co.uk/sport/rugby-union/articles/c9n70dez2v31o",
     "sourceName": "BBC Sport",
     "tags": [
       "sports-betting"
@@ -861,7 +861,7 @@ window.ARTICLES_DATA = [
       "zh-CN": "新西兰巨星 Barrett 将加盟 Bristol，征战英格兰 Prem Rugby"
     },
     "kicker": {
-      "en": "NEWS WIRE",
+      "en": "LATEST",
       "zh-TW": "即時快訊",
       "zh-CN": "即时快讯"
     },
@@ -877,7 +877,7 @@ window.ARTICLES_DATA = [
         "Signings of this profile matter on several levels. On the field, a player of Barrett's standing immediately raises expectations about what Bristol can achieve and how opponents will have to plan for them. Off it, bringing a New Zealand superstar to the English club game is the kind of move that lifts a club's visibility and, by extension, the league's. For supporters, it is also a statement of ambition: clubs do not pursue names like this unless they intend to compete at the top end of the competition. The summary does not include contract details, so the full scale of the commitment is not yet clear from this report alone.",
         "## What to watch next",
         "Attention will now turn to the details that the announcement has yet to spell out in this summary, including the length of the deal and how Bristol intend to build around their new signing next season. Just as important will be how quickly Barrett settles into a new league and a new environment, since even star players need time to adapt to different team-mates, systems and conditions. If the transition goes smoothly, this could be one of the defining stories of next season's Prem Rugby.",
-        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/rugby-union/articles/c9n70dez2v31o?at_medium=RSS&at_campaign=rss\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/rugby-union/articles/c9n70dez2v31o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
         "Bristol Bears 宣布已達成協議，將簽下紐西蘭球星 Beauden Barrett，這筆轉會將在下個賽季把橄欖球界最具知名度的名字之一帶到英格蘭 Prem Rugby。據報導，這被視為 Bristol 的一筆重磅簽約，而非一般的陣容補強。",
@@ -885,7 +885,7 @@ window.ARTICLES_DATA = [
         "這種級別的簽約在多個層面都有意義。場上方面，Barrett 這樣的球員立刻拉高了外界對 Bristol 成績的期待，也迫使對手重新思考如何應對他們。場外方面，把一位紐西蘭巨星帶進英格蘭俱樂部賽事，能提升俱樂部的能見度，連帶也提升聯賽的關注度。對球迷而言，這更是一種野心的宣示：俱樂部不會無緣無故追逐這種等級的名字，除非他們打算在聯賽頂端競爭。不過摘要並未提到合約細節，因此這筆投入的完整規模，單從這篇報導還看不出來。",
         "## 接下來看什麼",
         "接下來外界會關注公告摘要中尚未說明的細節，包括合約長度，以及 Bristol 下個賽季打算如何圍繞這位新援建隊。同樣重要的是 Barrett 能多快適應新聯賽與新環境，畢竟即使是巨星，也需要時間熟悉不同的隊友、戰術體系與比賽條件。如果過渡順利，這很可能成為下個賽季 Prem Rugby 最具代表性的故事之一。",
-        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/rugby-union/articles/c9n70dez2v31o?at_medium=RSS&at_campaign=rss\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/rugby-union/articles/c9n70dez2v31o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
         "Bristol Bears 宣布已达成协议，将签下新西兰球星 Beauden Barrett，这笔转会将在下个赛季把橄榄球界最具知名度的名字之一带到英格兰 Prem Rugby。据报道，这被视为 Bristol 的一笔重磅签约，而非一般的阵容补强。",
@@ -893,7 +893,7 @@ window.ARTICLES_DATA = [
         "这种级别的签约在多个层面都有意义。场上方面，Barrett 这样的球员立刻拉高了外界对 Bristol 成绩的期待，也迫使对手重新思考如何应对他们。场外方面，把一位新西兰巨星带进英格兰俱乐部赛事，能提升俱乐部的能见度，连带也提升联赛的关注度。对球迷而言，这更是一种野心的宣示：俱乐部不会无缘无故追逐这种等级的名字，除非他们打算在联赛顶端竞争。不过摘要并未提到合同细节，因此这笔投入的完整规模，单从这篇报道还看不出来。",
         "## 接下来看什么",
         "接下来外界会关注公告摘要中尚未说明的细节，包括合同长度，以及 Bristol 下个赛季打算如何围绕这位新援建队。同样重要的是 Barrett 能多快适应新联赛与新环境，毕竟即使是巨星，也需要时间熟悉不同的队友、战术体系与比赛条件。如果过渡顺利，这很可能成为下个赛季 Prem Rugby 最具代表性的故事之一。",
-        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/rugby-union/articles/c9n70dez2v31o?at_medium=RSS&at_campaign=rss\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/rugby-union/articles/c9n70dez2v31o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
     },
     "imageCredit": "https://www.pexels.com/vi-vn/tim-kiem/rugby%20irb%20rankings/",
@@ -909,7 +909,7 @@ window.ARTICLES_DATA = [
     "author": "BETORYN 編輯部",
     "image": "https://images.pexels.com/photos/6507967/pexels-photo-6507967.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
-    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo?at_medium=RSS&at_campaign=rss",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo",
     "sourceName": "BBC Sport",
     "tags": [
       "sports-betting"
@@ -920,7 +920,7 @@ window.ARTICLES_DATA = [
       "zh-CN": "防守一团乱、机会又浪费——曼联的保级前景亮起红灯"
     },
     "kicker": {
-      "en": "NEWS WIRE",
+      "en": "LATEST",
       "zh-TW": "即時快訊",
       "zh-CN": "即时快讯"
     },
@@ -936,7 +936,7 @@ window.ARTICLES_DATA = [
         "Being bottom at Christmas carries a symbolic weight in English football, but the deeper concern here is the pattern behind it. A team that cannot defend reliably and cannot convert its chances has no obvious route to points: even good performances can slip away, and poor ones become defeats. That combination is what turns a bad run of form into a genuine relegation fight, and it explains why the language around United has shifted from disappointment to survival. For a club of United's stature, that shift alone is a measure of how far standards have fallen.",
         "## What to watch next",
         "The immediate question is whether United can stabilise before Christmas Day arrives, starting with tightening up defensively and taking the chances they create. Results in the run-up to the festive period will determine whether the bottom-of-the-table scenario becomes reality or is narrowly avoided. Beyond the table itself, watch whether performances show any sign of a repeatable plan, because survival battles are usually won by teams that become hard to beat first and entertaining second.",
-        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo?at_medium=RSS&at_campaign=rss\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
         "曼聯正面對一個過去難以想像的局面：聖誕節當天真有可能排在英超積分榜最後一名。分析指出，問題出在球場兩端——後防一團亂，前場又不斷浪費機會——並認為這家俱樂部的保級前景如今已蒙上嚴重陰影。",
@@ -944,7 +944,7 @@ window.ARTICLES_DATA = [
         "在英格蘭足球裡，聖誕節時墊底本身就帶有象徵意義，但更令人擔憂的是背後的模式。一支既守不住、又把握不住機會的球隊，幾乎找不到拿分的途徑：踢得好也可能把分數送掉，踢得差就直接輸球。正是這種組合，把一段低潮變成真正的保級戰，也解釋了為什麼圍繞曼聯的討論，已經從「令人失望」轉向「能否生存」。對曼聯這種規模的俱樂部來說，光是這種語氣的轉變，就足以衡量標準滑落了多少。這也是為什麼這篇分析的重點不在單場比賽，而是整體走勢是否正在失控。",
         "## 接下來看什麼",
         "眼前的問題是，曼聯能否在聖誕節到來之前穩住陣腳，首先是把防守收緊，並把握住自己創造的機會。節慶賽程之前的比賽結果，將決定墊底的局面會成真，還是能驚險避開。除了積分榜本身，也要留意他們的表現是否出現可重複的比賽計畫，因為保級戰通常是由先變得難被擊敗、其次才談觀賞性的球隊贏下來的。在這種局面下，每一場比賽都會放大或緩解壓力，沒有太多喘息空間。",
-        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo?at_medium=RSS&at_campaign=rss\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
         "曼联正面对一个过去难以想象的局面：圣诞节当天真有可能排在英超积分榜最后一名。分析指出，问题出在球场两端——后防一团乱，前场又不断浪费机会——并认为这家俱乐部的保级前景如今已蒙上严重阴影。",
@@ -952,7 +952,7 @@ window.ARTICLES_DATA = [
         "在英格兰足球里，圣诞节时垫底本身就带有象征意义，但更令人担忧的是背后的模式。一支既守不住、又把握不住机会的球队，几乎找不到拿分的途径：踢得好也可能把分数送掉，踢得差就直接输球。正是这种组合，把一段低潮变成真正的保级战，也解释了为什么围绕曼联的讨论，已经从「令人失望」转向「能否生存」。对曼联这种规模的俱乐部来说，光是这种语气的转变，就足以衡量标准滑落了多少。这也是为什么这篇分析的重点不在单场比赛，而是整体走势是否正在失控。",
         "## 接下来看什么",
         "眼前的问题是，曼联能否在圣诞节到来之前稳住阵脚，首先是把防守收紧，并把握住自己创造的机会。节庆赛程之前的比赛结果，将决定垫底的局面会成真，还是能惊险避开。除了积分榜本身，也要留意他们的表现是否出现可重复的比赛计划，因为保级战通常是由先变得难被击败、其次才谈观赏性的球队赢下来的。在这种局面下，每一场比赛都会放大或缓解压力，没有太多喘息空间。",
-        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo?at_medium=RSS&at_campaign=rss\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
     },
     "imageCredit": "https://www.pexels.com/de-de/suche/netz/",
@@ -979,7 +979,7 @@ window.ARTICLES_DATA = [
       "zh-CN": "Flutter 把 Paddy Power 与 Sky Bingo 从 Playtech 迁移到自家 tombola 平台"
     },
     "kicker": {
-      "en": "NEWS WIRE",
+      "en": "LATEST",
       "zh-TW": "即時快訊",
       "zh-CN": "即时快讯"
     },
@@ -1038,7 +1038,7 @@ window.ARTICLES_DATA = [
       "zh-CN": "阿塞拜疆拟收紧线上赌场禁令，并订定新税制"
     },
     "kicker": {
-      "en": "NEWS WIRE",
+      "en": "LATEST",
       "zh-TW": "即時快訊",
       "zh-CN": "即时快讯"
     },
@@ -1097,7 +1097,7 @@ window.ARTICLES_DATA = [
       "zh-CN": "FDJ United 退出荷兰市场，ZEbet 与 ZEturf 将关闭，仅留 Unibet"
     },
     "kicker": {
-      "en": "NEWS WIRE",
+      "en": "LATEST",
       "zh-TW": "即時快訊",
       "zh-CN": "即时快讯"
     },
@@ -1156,7 +1156,7 @@ window.ARTICLES_DATA = [
       "zh-CN": "BetBlocker 研究：无牌博彩网站的查核存在重大缺口"
     },
     "kicker": {
-      "en": "NEWS WIRE",
+      "en": "LATEST",
       "zh-TW": "即時快訊",
       "zh-CN": "即时快讯"
     },
@@ -1215,7 +1215,7 @@ window.ARTICLES_DATA = [
       "zh-CN": "Povaamo 申请预测市场牌照，测试芬兰博彩法规边界"
     },
     "kicker": {
-      "en": "NEWS WIRE",
+      "en": "LATEST",
       "zh-TW": "即時快訊",
       "zh-CN": "即时快讯"
     },
@@ -1274,7 +1274,7 @@ window.ARTICLES_DATA = [
       "zh-CN": "庄家视角：Luke Littler 夺 2027 年世界冠军赔率引来大量关注"
     },
     "kicker": {
-      "en": "NEWS WIRE",
+      "en": "LATEST",
       "zh-TW": "即時快訊",
       "zh-CN": "即时快讯"
     },
@@ -1333,7 +1333,7 @@ window.ARTICLES_DATA = [
       "zh-CN": "Wall Street Football：当足球数据不一致，谁决定注单输赢？"
     },
     "kicker": {
-      "en": "NEWS WIRE",
+      "en": "LATEST",
       "zh-TW": "即時快訊",
       "zh-CN": "即时快讯"
     },
@@ -1392,7 +1392,7 @@ window.ARTICLES_DATA = [
       "zh-CN": "越南目标 2027 年推出五年期博彩试点"
     },
     "kicker": {
-      "en": "NEWS WIRE",
+      "en": "LATEST",
       "zh-TW": "即時快訊",
       "zh-CN": "即时快讯"
     },
@@ -1451,7 +1451,7 @@ window.ARTICLES_DATA = [
       "zh-CN": "葡萄牙 PSD 改变承诺，否决全部六项线上博彩改革法案"
     },
     "kicker": {
-      "en": "NEWS WIRE",
+      "en": "LATEST",
       "zh-TW": "即時快訊",
       "zh-CN": "即时快讯"
     },
@@ -1510,7 +1510,7 @@ window.ARTICLES_DATA = [
       "zh-CN": "大西洋城 PILOT 延期法案推进，年底到期压力迫近"
     },
     "kicker": {
-      "en": "NEWS WIRE",
+      "en": "LATEST",
       "zh-TW": "即時快訊",
       "zh-CN": "即时快讯"
     },
@@ -1569,7 +1569,7 @@ window.ARTICLES_DATA = [
       "zh-CN": "前 NBA 前锋 Ed Davis 涉协助 Beasley 特殊投注计划，面临最高 41 个月刑期"
     },
     "kicker": {
-      "en": "NEWS WIRE",
+      "en": "LATEST",
       "zh-TW": "即時快訊",
       "zh-CN": "即时快讯"
     },
@@ -1628,7 +1628,7 @@ window.ARTICLES_DATA = [
       "zh-CN": "Luckia 体育赞助组合加入 EuroLeague 与 EuroCup，合作至 2028 年"
     },
     "kicker": {
-      "en": "NEWS WIRE",
+      "en": "LATEST",
       "zh-TW": "即時快訊",
       "zh-CN": "即时快讯"
     },

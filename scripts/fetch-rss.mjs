@@ -174,7 +174,7 @@ function buildArticleFromRss(item, source, usedCounts) {
   const fullSummary = item.desc || item.title;
   const bodySummary = truncateAtWord(fullSummary, 600);
   const rawSummary = truncateAtWord(fullSummary, 260);
-  const safeLink = item.link.replace(/"/g, "");
+  const safeLink = item.link.replace(/"/g, "").replace(/[?&]at_(medium|campaign)=[^&]*/gi, "").replace(/\?$/, "");
   const context = CATEGORY_CONTEXT[source.category] || CATEGORY_CONTEXT["online-casino"];
   const enWords = (bodySummary + " " + context.en + " " + WATCH_NEXT.en).split(/\s+/).filter(Boolean).length;
   const readTime = Math.max(1, Math.round(enWords / 200));
@@ -198,7 +198,7 @@ function buildArticleFromRss(item, source, usedCounts) {
       "zh-CN": item.title
     },
     kicker: {
-      en: "NEWS WIRE",
+      en: "LATEST",
       "zh-TW": "即時快訊",
       "zh-CN": "即时快讯"
     },

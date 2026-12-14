@@ -182,7 +182,7 @@
                     <a href="/${langSlug}/articles/${a.slug}/"><h3 class="card-title">${title}</h3></a>
                     <p class="card-excerpt">${excerpt}</p>
                     <div class="meta-row">
-                      <span>${a.author}</span><span class="meta-sep">·</span>
+                      <span>${String(a.author || "").startsWith("BETORYN") ? (lang === "en" ? "BETORYN Editors" : lang === "zh-CN" ? "BETORYN 编辑部" : "BETORYN 編輯部") : a.author}</span><span class="meta-sep">·</span>
                       <span>${a.date}</span><span class="meta-sep">·</span>
                       <span>${a.readTime} ${minRead}</span>
                     </div>
