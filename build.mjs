@@ -41,7 +41,19 @@ function loadBrowserData() {
 }
 
 const { CONFIG, AFFILIATES, ARTICLES, LEGAL, ADS_CONFIG } = loadBrowserData();
-const SITE_URL = (CONFIG.siteUrl || "https://betoryn.com").replace(/\/+$/, "");
+const SITE_URL = (CONFIG.siteUrl || "https://betoryn.blog").replace(/\/+$/, "");
+
+// Reading time is derived from the actual body length, never hand-set:
+// ~400 CJK chars/min or ~200 English words/min, whichever language is longer.
+for (const art of ARTICLES) {
+  const strip = (blocks) =>
+    (Array.isArray(blocks) ? blocks.join(" ") : String(blocks || ""))
+      .replace(/<[^>]+>/g, " ")
+      .replace(/^##\s*/gm, " ");
+  const zhChars = strip(art.body && (art.body["zh-TW"] || art.body.en)).replace(/\s/g, "").length;
+  const enWords = strip(art.body && art.body.en).split(/\s+/).filter(Boolean).length;
+  art.readTime = Math.max(1, Math.round(Math.max(zhChars / 400, enWords / 200)));
+}
 
 function esc(str) {
   return String(str ?? "")
@@ -915,6 +927,11 @@ function buildAdvertise(lang) {
 
 function buildInfo(lang, slug, titleObj) {
   const title = t(titleObj, lang.code);
+  const page = CONFIG.infoPages && CONFIG.infoPages[slug];
+  const sections = page ? page.sections[lang.code] || page.sections.en : null;
+  const bodyHtml = sections
+    ? sections.map((s) => `<h2>${esc(s.h)}</h2><p>${esc(s.p)}</p>`).join("\n")
+    : `<p>${esc(t(CONFIG.ui.rgNotice, lang.code))}</p><p>${esc(t(CONFIG.tagline, lang.code))}</p>`;
   const mainHtml = `
     <div class="page-header-band">
       <div class="container">
@@ -924,8 +941,7 @@ function buildInfo(lang, slug, titleObj) {
     </div>
     <div class="container" style="padding:28px 24px 56px;max-width:820px;">
       <div class="article-prose">
-        <p>${esc(t(CONFIG.ui.rgNotice, lang.code))}</p>
-        <p>${esc(t(CONFIG.tagline, lang.code))}</p>
+        ${bodyHtml}
       </div>
     </div>
   `;
@@ -933,7 +949,7 @@ function buildInfo(lang, slug, titleObj) {
     lang,
     routeSuffix: `${slug}/`,
     title: `${title} — ${CONFIG.brandName}`,
-    description: t(CONFIG.ui.rgNotice, lang.code),
+    description: sections && sections[0] ? sections[0].p : t(CONFIG.ui.rgNotice, lang.code),
     mainHtml
   });
 }

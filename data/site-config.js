@@ -128,5 +128,57 @@ window.SITE_CONFIG = {
       "zh-TW": "找不到符合條件的文章，請嘗試其他關鍵字。",
       "zh-CN": "找不到符合条件的文章，请尝试其他关键字。"
     }
+  },
+  infoPages: {
+    about: {
+      sections: {
+        en: [
+          { h: "What BETORYN is", p: "BETORYN is an independent, player-first media site covering online casino, sports betting, slots, esports and prediction markets in English, Traditional Chinese and Simplified Chinese. We publish two kinds of content: original guides that explain how odds, RTP, wagering requirements, payouts and bankroll management actually work, and short news briefs aggregated from established industry and sports outlets, always with the original source named and linked." },
+          { h: "How we work", p: "Our guides are educational. They explain the maths and the terms behind an offer so you can judge it yourself; they never promise winnings, because no strategy removes the house edge. News briefs are summaries, not copies: we rewrite the key points, add context on why a story matters, and link to the full original report for the details. If we get something wrong, we correct it — write to hello@betoryn.blog and tell us which article and what needs fixing." },
+          { h: "How we make money", p: "BETORYN does not operate any gambling service and never takes bets or deposits. The site is funded by advertising and by affiliate links to licensed operators. When you sign up through one of those links we may earn a commission at no extra cost to you. Commercial relationships do not change the maths in our guides: a bonus with harsh wagering terms gets called out whoever offers it. See our Affiliate Disclosure page for the full picture." },
+          { h: "Who this site is for", p: "Everything here is for adults aged 18 and over, in places where online gambling is legal. Rules differ a lot by country and region, and it is your responsibility to check your local laws before playing anywhere. If gambling stops being entertainment, please read our Responsible Play page — and if you need a person rather than a page, organisations such as Gambling Therapy offer free, confidential support in several languages." },
+          { h: "Contact", p: "Editorial corrections, partnership questions and advertising enquiries: hello@betoryn.blog. We read everything, and corrections to published articles are made as quickly as we can verify them." }
+        ],
+        "zh-TW": [
+          { h: "BETORYN 是什麼", p: "BETORYN 是一個獨立、以玩家為先的資訊媒體，以英文、繁體中文與簡體中文報導線上娛樂城、運彩、老虎機、電競與預測市場。站上內容分兩類：一類是原創攻略，拆解賠率、RTP 回報率、彩金流水、出金流程與資金控管背後的真實運作；另一類是彙整自知名產業與體育媒體的即時快訊，每篇都標明出處並附上原文連結。" },
+          { h: "我們的編輯方式", p: "攻略的定位是教育。我們把優惠背後的數學與條款講清楚，讓你自己判斷值不值得；我們永遠不承諾贏錢，因為任何策略都消不掉莊家優勢。快訊則是摘要而非複製：我們用自己的話重寫重點、補上「為什麼重要」的背景，並連結到原文看完整報導。如果內容有誤，我們會更正——寫信到 hello@betoryn.blog，告訴我們是哪一篇、哪裡需要修正即可。" },
+          { h: "我們如何營運", p: "BETORYN 不經營任何博弈平台，不接受投注或入金。網站收入來自廣告版位，以及連往持牌營運商的聯盟連結；你透過這些連結註冊時，我們可能獲得分潤，不會增加你的任何成本。商業合作不影響攻略裡的計算：流水條款再苛刻的彩金，不管是誰推出的，我們都會直接點出來。完整說明請見「聯盟揭露」頁面。" },
+          { h: "本站適合誰", p: "本站所有內容僅供年滿 18 歲、且所在地允許線上博弈的成年讀者。各國與各地區法規差異很大，參與任何平台前，請先自行確認當地法律。如果博弈不再是娛樂，請先看我們的「理性博弈」頁面；若你需要的不是文章而是真人協助，Gambling Therapy 等組織提供多語言的免費保密支援。" },
+          { h: "聯絡我們", p: "內容更正、合作洽談與廣告詢問：hello@betoryn.blog。每一封信我們都會看，已發布文章的更正會在查證後盡快處理。" }
+        ],
+        "zh-CN": [
+          { h: "BETORYN 是什么", p: "BETORYN 是一个独立、以玩家为先的资讯媒体，以英文、繁体中文与简体中文报道线上娱乐城、体彩、老虎机、电竞与预测市场。站上内容分两类：一类是原创攻略，拆解赔率、RTP 回报率、彩金流水、出金流程与资金控管背后的真实运作；另一类是汇总自知名产业与体育媒体的即时快讯，每篇都标明出处并附上原文链接。" },
+          { h: "我们的编辑方式", p: "攻略的定位是教育。我们把优惠背后的数学与条款讲清楚，让你自己判断值不值得；我们永远不承诺赢钱，因为任何策略都消不掉庄家优势。快讯则是摘要而非复制：我们用自己的话重写重点、补上“为什么重要”的背景，并链接到原文看完整报道。如果内容有误，我们会更正——写信到 hello@betoryn.blog，告诉我们是哪一篇、哪里需要修正即可。" },
+          { h: "我们如何营运", p: "BETORYN 不经营任何博彩平台，不接受投注或入金。网站收入来自广告版位，以及连往持牌运营商的联盟链接；你通过这些链接注册时，我们可能获得分润，不会增加你的任何成本。商业合作不影响攻略里的计算：流水条款再苛刻的彩金，不管是谁推出的，我们都会直接点出来。完整说明请见“联盟披露”页面。" },
+          { h: "本站适合谁", p: "本站所有内容仅供年满 18 岁、且所在地允许线上博彩的成年读者。各国与各地区法规差异很大，参与任何平台前，请先自行确认当地法律。如果博彩不再是娱乐，请先看我们的“理性博彩”页面；若你需要的不是文章而是真人协助，Gambling Therapy 等组织提供多语言的免费保密支援。" },
+          { h: "联系我们", p: "内容更正、合作洽谈与广告询问：hello@betoryn.blog。每一封信我们都会看，已发布文章的更正会在查证后尽快处理。" }
+        ]
+      }
+    },
+    "responsible-gaming": {
+      sections: {
+        en: [
+          { h: "Gambling is entertainment with a price", p: "Every casino game and every bookmaker's market is built with a house edge. That means the expected outcome over time is a loss, and the money you stake is best thought of as the price of the entertainment — like a concert ticket — not as an investment or a way to fix a budget. If losing the full amount would hurt, the stake is too big." },
+          { h: "Set limits before you start", p: "Decide a budget and a time limit before you log in, not after a bad run. A common rule of thumb is to risk no more than 1–2% of your entertainment budget on any single bet, and to treat the session budget as spent the moment you deposit it. Most licensed operators offer deposit limits, loss limits, session reminders and cooling-off periods in the account settings — turn them on while you are calm, because they are much harder to set mid-session." },
+          { h: "Warning signs", p: "Chasing losses, betting more to feel the same excitement, hiding play from family, borrowing to gamble, or feeling restless and irritable when you try to cut down are all signs that gambling is taking more than it gives. One sign does not make a diagnosis, but it is a good reason to take a break and talk to someone." },
+          { h: "Taking a break or stopping", p: "Licensed operators must offer self-exclusion, which blocks your account for a period you choose, and many jurisdictions run national self-exclusion registers that cover all licensed sites at once. Blocking software can also stop gambling sites and apps from loading on your devices. If you want support from a person, Gambling Therapy and Gamblers Anonymous offer free, confidential help, and your local health service can point you to services in your language." },
+          { h: "Our part", p: "BETORYN is an information site for adults only. We explain odds, RTP and bonus terms so the costs are visible before you play, we never describe any bet as a sure thing, and we do not operate gambling services. If you are under 18, or gambling is illegal where you live, please do not use the operators mentioned on this site." }
+        ],
+        "zh-TW": [
+          { h: "博弈是有代價的娛樂", p: "每一款娛樂城遊戲、每一個莊家盤口都內建了莊家優勢，代表長期期望結果是輸錢。你投入的金額最好當成娛樂的票價——像買一張演唱會門票——而不是投資，更不是解決財務問題的方法。如果輸掉全額會讓你難受，代表注碼已經太大了。" },
+          { h: "開始前先設好上限", p: "預算和時間上限要在登入前決定，不要等連輸之後才想。常見的經驗法則是：單注不超過娛樂預算的 1–2%，並把這次的預算在入金當下就當作已經花掉。持牌平台的帳戶設定裡通常有存款上限、虧損上限、遊玩時間提醒與冷靜期——趁冷靜時先打開，因為玩到一半時很難下得了手。" },
+          { h: "警訊", p: "追輸、需要下更大注才有感覺、對家人隱瞞遊玩、借錢來賭、想減少卻感到焦躁易怒——這些都是博弈開始反客為主的訊號。單一訊號不代表診斷結果，但絕對是先休息、找人聊聊的好理由。" },
+          { h: "休息或停止", p: "持牌營運商必須提供自我排除（self-exclusion）功能，可依你選擇的期間封鎖帳戶；許多司法管轄區也有全國性的自我排除登記，一次涵蓋所有持牌網站。封鎖軟體也能讓裝置直接打不開博弈網站與 App。若想找真人協助，Gambling Therapy 與 Gamblers Anonymous 提供免費保密的支援，你所在地的醫療或社福單位也能幫你找到母語服務。" },
+          { h: "我們的責任", p: "BETORYN 是僅供成年人的資訊網站。我們拆解賠率、RTP 與彩金條款，讓成本在你開始前就看得見；我們永遠不把任何投注說成穩贏，也不經營博弈服務。如果你未滿 18 歲，或所在地禁止博弈，請勿使用本站提及的任何平台。" }
+        ],
+        "zh-CN": [
+          { h: "博彩是有代价的娱乐", p: "每一款娱乐城游戏、每一个庄家盘口都内建了庄家优势，代表长期期望结果是输钱。你投入的金额最好当成娱乐的票价——像买一张演唱会门票——而不是投资，更不是解决财务问题的方法。如果输掉全额会让你难受，代表注码已经太大了。" },
+          { h: "开始前先设好上限", p: "预算和时间上限要在登录前决定，不要等连输之后才想。常见的经验法则是：单注不超过娱乐预算的 1–2%，并把这次的预算在入金当下就当作已经花掉。持牌平台的账户设置里通常有存款上限、亏损上限、游玩时间提醒与冷静期——趁冷静时先打开，因为玩到一半时很难下得了手。" },
+          { h: "警讯", p: "追输、需要下更大注才有感觉、对家人隐瞒游玩、借钱来赌、想减少却感到焦躁易怒——这些都是博彩开始反客为主的讯号。单一讯号不代表诊断结果，但绝对是先休息、找人聊聊的好理由。" },
+          { h: "休息或停止", p: "持牌运营商必须提供自我排除（self-exclusion）功能，可依你选择的期间封锁账户；许多司法管辖区也有全国性的自我排除登记，一次涵盖所有持牌网站。封锁软件也能让设备直接打不开博彩网站与 App。若想找真人协助，Gambling Therapy 与 Gamblers Anonymous 提供免费保密的支援，你所在地的医疗或社福单位也能帮你找到母语服务。" },
+          { h: "我们的责任", p: "BETORYN 是仅供成年人的资讯网站。我们拆解赔率、RTP 与彩金条款，让成本在你开始前就看得见；我们永远不把任何投注说成稳赢，也不经营博彩服务。如果你未满 18 岁，或所在地禁止博彩，请勿使用本站提及的任何平台。" }
+        ]
+      }
+    }
   }
 };
