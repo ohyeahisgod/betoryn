@@ -62,8 +62,8 @@ window.ADS_CONFIG = {
         className: "eas6a97888e10"
       },
       adsterra: {
-        key: "YOUR_ADSTERRA_300X250_KEY", // ← 替換成你的 Adsterra 300x250 Key
-        invokeUrl: "https://www.highperformanceformat.com/YOUR_ADSTERRA_300X250_KEY/invoke.js",
+        key: "815ed9b6580f8a8a5f86c2217593744c", // Adsterra betoryn_sidebar_300x250
+        invokeUrl: "https://bauval.org/22/815ed9b6580f8a8a5f86c2217593744c",
         width: 300,
         height: 250
       }
@@ -117,8 +117,8 @@ window.ADS_CONFIG = {
         className: "eas6a97888e20"
       },
       adsterra: {
-        containerId: "container-YOUR_ADSTERRA_ARTICLE_NATIVE_ID",
-        scriptUrl: "https://pl00000000.effectivegatecpm.com/YOUR_ADSTERRA_ARTICLE_NATIVE_ID/invoke.js"
+        containerId: "container-0d9e84c52bf8f0c799002dddcf404e78", // Adsterra betoryn_article_bottom_native
+        scriptUrl: "https://bauval.org/21/0d9e84c52bf8f0c799002dddcf404e78"
       }
     },
 
