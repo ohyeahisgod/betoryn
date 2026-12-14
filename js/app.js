@@ -92,11 +92,15 @@
     document.getElementById("search-input").placeholder = t(CONFIG.ui.searchPlaceholder);
     document.getElementById("search-submit-btn").textContent = t(CONFIG.ui.searchBtn);
 
-    // Newsletter Band
-    document.getElementById("nl-kicker").textContent = t(CONFIG.ui.newsletterKicker);
-    document.getElementById("nl-title").textContent = t(CONFIG.ui.newsletterTitle);
-    document.getElementById("nl-input").placeholder = t(CONFIG.ui.newsletterPlaceholder);
-    document.getElementById("nl-btn").textContent = t(CONFIG.ui.newsletterBtn);
+    // Newsletter Band (hidden until CONFIG.showNewsletter is enabled)
+    const nlBand = document.getElementById("newsletter-band");
+    if (nlBand && CONFIG.showNewsletter) {
+      nlBand.style.display = "";
+      document.getElementById("nl-kicker").textContent = t(CONFIG.ui.newsletterKicker);
+      document.getElementById("nl-title").textContent = t(CONFIG.ui.newsletterTitle);
+      document.getElementById("nl-input").placeholder = t(CONFIG.ui.newsletterPlaceholder);
+      document.getElementById("nl-btn").textContent = t(CONFIG.ui.newsletterBtn);
+    }
 
     // Footer
     document.getElementById("rg-notice-text").textContent = t(CONFIG.ui.rgNotice);
@@ -740,7 +744,8 @@
     });
 
     // Newsletter submit
-    document.getElementById("newsletter-form").addEventListener("submit", (e) => {
+    const nlForm = document.getElementById("newsletter-form");
+    if (nlForm && CONFIG.showNewsletter) nlForm.addEventListener("submit", (e) => {
       e.preventDefault();
       const btn = document.getElementById("nl-btn");
       btn.textContent = t(CONFIG.ui.newsletterSuccess);

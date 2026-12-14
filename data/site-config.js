@@ -7,6 +7,7 @@ window.SITE_CONFIG = {
   brandName: "BETORYN",
   siteUrl: "https://betoryn.blog", // 正式網域
   defaultLang: "zh-TW", // 'en' | 'zh-TW' | 'zh-CN'
+  showNewsletter: false, // 電子報尚未接真實服務，先隱藏；接好後改 true 即可恢復
   languages: [
     { code: "en", slug: "en", label: "EN", htmlLang: "en", hreflang: "en", ogLocale: "en_US" },
     { code: "zh-TW", slug: "zh-tw", label: "繁中", htmlLang: "zh-Hant", hreflang: "zh-Hant", ogLocale: "zh_TW" },

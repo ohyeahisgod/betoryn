@@ -236,6 +236,24 @@ function renderLayout({
       ? `  <script type="application/ld+json">${JSON.stringify(jsonLd)}</script>`
       : "";
 
+  const newsletterBand = CONFIG.showNewsletter
+    ? `
+  <!-- Newsletter Band -->
+  <section class="newsletter-band">
+    <div class="container newsletter-inner">
+      <div>
+        <span class="kicker" style="color:#ff7b72;">${esc(t(CONFIG.ui.newsletterKicker, lang.code))}</span>
+        <h2 class="newsletter-title">${esc(t(CONFIG.ui.newsletterTitle, lang.code))}</h2>
+      </div>
+      <form class="newsletter-form" id="newsletter-form" data-success="${esc(t(CONFIG.ui.newsletterSuccess, lang.code))}">
+        <input type="email" class="newsletter-input" placeholder="${esc(t(CONFIG.ui.newsletterPlaceholder, lang.code))}" required />
+        <button type="submit" class="btn-primary btn-accent">${esc(t(CONFIG.ui.newsletterBtn, lang.code))}</button>
+      </form>
+    </div>
+  </section>
+`
+    : "";
+
   return `<!DOCTYPE html>
 <html lang="${esc(lang.htmlLang)}">
 <head>
@@ -337,19 +355,7 @@ ${jsonLdScripts}
 ${mainHtml}
   </main>
 
-  <!-- Newsletter Band -->
-  <section class="newsletter-band">
-    <div class="container newsletter-inner">
-      <div>
-        <span class="kicker" style="color:#ff7b72;">${esc(t(CONFIG.ui.newsletterKicker, lang.code))}</span>
-        <h2 class="newsletter-title">${esc(t(CONFIG.ui.newsletterTitle, lang.code))}</h2>
-      </div>
-      <form class="newsletter-form" id="newsletter-form" data-success="${esc(t(CONFIG.ui.newsletterSuccess, lang.code))}">
-        <input type="email" class="newsletter-input" placeholder="${esc(t(CONFIG.ui.newsletterPlaceholder, lang.code))}" required />
-        <button type="submit" class="btn-primary btn-accent">${esc(t(CONFIG.ui.newsletterBtn, lang.code))}</button>
-      </form>
-    </div>
-  </section>
+  ${newsletterBand}
 
   <!-- Editorial Footer with 18+ Responsible Play Notice -->
   <footer class="site-footer">
