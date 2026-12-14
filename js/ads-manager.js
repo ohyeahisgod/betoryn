@@ -159,7 +159,7 @@
       iframe.scrolling = "no";
       iframe.style.border = "none";
       iframe.style.overflow = "hidden";
-      iframe.title = `Adsterra ${slotKey}`;
+      iframe.title = "Advertisement";
       iframe.srcdoc = `<!DOCTYPE html><html><body style="margin:0;padding:0;overflow:hidden;display:flex;justify-content:center;">
         <script type="text/javascript">
           atOptions = {
