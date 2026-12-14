@@ -176,7 +176,9 @@
     return `
       <div class="aff-card">
         <div class="aff-card-top">
-          <span class="aff-brand-badge">${aff.brand}</span>
+          ${aff.logo
+            ? `<img class="aff-brand-logo" src="${aff.logo}" alt="${aff.brand}" loading="lazy" />`
+            : `<span class="aff-brand-badge">${aff.brand}</span>`}
           <span class="aff-rating">★ ${aff.rating}</span>
         </div>
         <span class="kicker">${t(aff.badge)}</span>

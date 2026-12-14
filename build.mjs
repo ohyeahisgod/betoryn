@@ -144,7 +144,9 @@ function renderAffiliateCard(aff, lang) {
   return `
     <div class="aff-card">
       <div class="aff-card-top">
-        <span class="aff-brand-badge">${esc(aff.brand)}</span>
+        ${aff.logo
+          ? `<img class="aff-brand-logo" src="/${esc(aff.logo)}" alt="${esc(aff.brand)}" loading="lazy" />`
+          : `<span class="aff-brand-badge">${esc(aff.brand)}</span>`}
         <span class="aff-rating">★ ${esc(aff.rating)}</span>
       </div>
       <span class="kicker">${esc(t(aff.badge, lang.code))}</span>

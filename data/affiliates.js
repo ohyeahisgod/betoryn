@@ -7,6 +7,7 @@ window.AFFILIATES_DATA = [
   {
     id: "bet365",
     brand: "bet365",
+    logo: "assets/images/brands/bet365.svg",
     rating: "4.9 / 5",
     badge: { en: "Global Sportsbook", "zh-TW": "全球運彩首選", "zh-CN": "全球体育博彩首选" },
     category: "sports-betting",
@@ -42,6 +43,7 @@ window.AFFILIATES_DATA = [
   {
     id: "888casino",
     brand: "888casino",
+    logo: "assets/images/brands/888casino.svg",
     rating: "4.8 / 5",
     badge: { en: "Licensed Casino & Slots", "zh-TW": "持牌老虎機首選", "zh-CN": "持牌老虎机首选" },
     category: "slots-games",
@@ -77,6 +79,7 @@ window.AFFILIATES_DATA = [
   {
     id: "cloudbet",
     brand: "Cloudbet",
+    logo: "assets/images/brands/cloudbet.svg",
     rating: "4.7 / 5",
     badge: { en: "Esports & Crypto", "zh-TW": "電競與加密首選", "zh-CN": "电竞与加密首选" },
     category: "esports-prediction",

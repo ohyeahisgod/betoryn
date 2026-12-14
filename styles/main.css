@@ -854,6 +854,14 @@ button, input, select {
   color: var(--ink);
 }
 
+.aff-brand-logo {
+  height: 32px;
+  width: auto;
+  max-width: 150px;
+  display: block;
+  border-radius: 6px;
+}
+
 .aff-rating {
   font-family: var(--font-ui);
   font-size: 12px;
