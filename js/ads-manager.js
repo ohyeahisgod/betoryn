@@ -83,8 +83,9 @@
             ${demoItems
               .map((item) => {
                 const copy = item[lang] || item.en;
+                const slug = lang === "en" ? "en" : lang === "zh-CN" ? "zh-cn" : "zh-tw";
                 return `
-                  <a href="#/bonuses" class="ad-native-demo-item">
+                  <a href="/${slug}/bonuses/" class="ad-native-demo-item">
                     <span class="native-sponsor">${copy.tag}</span>
                     <span class="native-title">${copy.title}</span>
                   </a>

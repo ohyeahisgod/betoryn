@@ -1,0 +1,1065 @@
+#!/usr/bin/env node
+/**
+ * BETORYN Zero-Dependency Static Site Generator (SSG)
+ * --------------------------------------------------------------------------
+ * Reads data/site-config.js, data/articles.js, data/affiliates.js, and
+ * js/ads-config.js, and compiles clean, SEO-crawlable trilingual HTML pages
+ * (/en/, /zh-tw/, /zh-cn/), NewsArticle JSON-LD, hreflang, sitemap.xml,
+ * robots.txt, rss.xml, ads.txt, and search-index.json into ./dist
+ *
+ * Run: node build.mjs (or npm run build)
+ */
+
+import fs from "node:fs";
+import path from "node:path";
+import vm from "node:vm";
+import { fileURLToPath } from "node:url";
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const DIST = path.join(__dirname, "dist");
+
+function loadBrowserData() {
+  const sandbox = { window: {} };
+  const files = [
+    "data/site-config.js",
+    "data/affiliates.js",
+    "data/articles.js",
+    "js/ads-config.js"
+  ];
+  for (const rel of files) {
+    const code = fs.readFileSync(path.join(__dirname, rel), "utf8");
+    vm.runInNewContext(code, sandbox, { filename: rel });
+  }
+  return {
+    CONFIG: sandbox.window.SITE_CONFIG,
+    AFFILIATES: sandbox.window.AFFILIATES_DATA,
+    ARTICLES: sandbox.window.ARTICLES_DATA,
+    ADS_CONFIG: sandbox.window.ADS_CONFIG
+  };
+}
+
+const { CONFIG, AFFILIATES, ARTICLES, ADS_CONFIG } = loadBrowserData();
+const SITE_URL = (CONFIG.siteUrl || "https://betoryn.com").replace(/\/+$/, "");
+
+function esc(str) {
+  return String(str ?? "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+function t(obj, langCode) {
+  if (!obj) return "";
+  if (typeof obj === "string") return obj;
+  return obj[langCode] || obj.en || Object.values(obj)[0] || "";
+}
+
+function getCategory(slug) {
+  return CONFIG.categories.find((c) => c.slug === slug) || CONFIG.categories[0];
+}
+
+function formatDate(dateStr, langCode) {
+  const d = new Date(dateStr + "T00:00:00Z");
+  const locale = langCode === "en" ? "en-US" : langCode;
+  try {
+    return d.toLocaleDateString(locale, {
+      year: "numeric",
+      month: "short",
+      day: "numeric",
+      timeZone: "UTC"
+    });
+  } catch {
+    return dateStr;
+  }
+}
+
+function ensureDir(dir) {
+  fs.mkdirSync(dir, { recursive: true });
+}
+
+function writeOut(relPath, content) {
+  const full = path.join(DIST, relPath);
+  ensureDir(path.dirname(full));
+  fs.writeFileSync(full, content, "utf8");
+}
+
+function copyDir(src, dest) {
+  ensureDir(dest);
+  for (const entry of fs.readdirSync(src, { withFileTypes: true })) {
+    const s = path.join(src, entry.name);
+    const d = path.join(dest, entry.name);
+    if (entry.isDirectory()) copyDir(s, d);
+    else fs.copyFileSync(s, d);
+  }
+}
+
+function renderAdSlot(slotKey, disclosureLabel) {
+  const slot = ADS_CONFIG.slots && ADS_CONFIG.slots[slotKey];
+  if (!ADS_CONFIG.enabled || !slot || !slot.enabled) return "";
+  const formatClass =
+    slot.format === "leaderboard"
+      ? "ad-slot-leaderboard"
+      : slot.format === "rectangle"
+        ? "ad-slot-rectangle"
+        : "ad-slot-native";
+  return `
+    <aside class="ad-slot-wrapper" data-ad-slot="${esc(slotKey)}" aria-label="${esc(disclosureLabel)}">
+      <span class="ad-slot-label">${esc(disclosureLabel)}</span>
+      <div class="ad-slot-box ${formatClass}"></div>
+    </aside>
+  `;
+}
+
+function renderArticleCard(art, lang) {
+  const cat = getCategory(art.category);
+  const base = `/${lang.slug}`;
+  return `
+    <article class="article-card" data-category="${esc(art.category)}">
+      <a href="${base}/articles/${esc(art.slug)}/" class="card-img-wrap">
+        <img src="/${esc(art.image)}" alt="${esc(t(art.title, lang.code))}" loading="lazy" />
+      </a>
+      <div class="card-body">
+        <a href="${base}/topics/${esc(cat.slug)}/" class="kicker">${esc(t(cat.name, lang.code))}</a>
+        <a href="${base}/articles/${esc(art.slug)}/">
+          <h3 class="card-title">${esc(t(art.title, lang.code))}</h3>
+        </a>
+        <p class="card-excerpt">${esc(t(art.excerpt, lang.code))}</p>
+        <div class="meta-row">
+          <span>${esc(art.author)}</span>
+          <span class="meta-sep">·</span>
+          <time datetime="${esc(art.date)}">${esc(formatDate(art.date, lang.code))}</time>
+          <span class="meta-sep">·</span>
+          <span>${art.readTime} ${esc(t(CONFIG.ui.minRead, lang.code))}</span>
+        </div>
+      </div>
+    </article>
+  `;
+}
+
+function renderAffiliateCard(aff, lang) {
+  const pros = aff.pros[lang.code] || aff.pros.en;
+  return `
+    <div class="aff-card">
+      <div class="aff-card-top">
+        <span class="aff-brand-badge">${esc(aff.brand)}</span>
+        <span class="aff-rating">★ ${esc(aff.rating)}</span>
+      </div>
+      <span class="kicker">${esc(t(aff.badge, lang.code))}</span>
+      <div class="aff-offer">${esc(t(aff.offer, lang.code))}</div>
+      <ul class="aff-pros">
+        ${pros.map((p) => `<li>${esc(p)}</li>`).join("")}
+      </ul>
+      <div class="aff-footer">
+        <a href="${esc(aff.ctaUrl)}" target="_blank" rel="sponsored noopener noreferrer" class="btn-primary btn-accent aff-cta">
+          ${esc(t(CONFIG.ui.claimBonus, lang.code))}
+        </a>
+        <span class="aff-tc">${esc(t(aff.tc, lang.code))}</span>
+      </div>
+    </div>
+  `;
+}
+
+function renderVideoCard(v, lang) {
+  const cat = getCategory(v.category);
+  return `
+    <div class="video-card" data-yt-id="${esc(v.youtubeId)}">
+      <div class="video-thumb-wrap" style="cursor:pointer;">
+        <img src="/${esc(v.thumb)}" alt="${esc(t(v.title, lang.code))}" loading="lazy" />
+        <div class="video-play-badge">▶</div>
+        <span class="video-duration">${esc(v.duration)}</span>
+      </div>
+      <div class="video-body">
+        <span class="kicker" style="color:#ff7b72;">${esc(t(cat.name, lang.code))}</span>
+        <h3 class="video-title">${esc(t(v.title, lang.code))}</h3>
+      </div>
+    </div>
+  `;
+}
+
+/**
+ * Wraps page body with full SEO <head>, hreflang, Open Graph, JSON-LD,
+ * trilingual masthead, footer, and sticky ad slot.
+ */
+function renderLayout({
+  lang,
+  routeSuffix, // e.g. "" for home, "latest/", "articles/slug/"
+  title,
+  description,
+  ogType = "website",
+  ogImage = "assets/images/RiUzXlxRoEcQtD7ggZncorb6c.jpg",
+  jsonLd = null,
+  activeNav = "",
+  mainHtml = ""
+}) {
+  const base = `/${lang.slug}`;
+  const canonicalPath = `${base}/${routeSuffix}`;
+  const canonicalUrl = `${SITE_URL}${canonicalPath}`;
+  const fullOgImage = ogImage.startsWith("http") ? ogImage : `${SITE_URL}/${ogImage.replace(/^\/+/, "")}`;
+
+  // hreflang links for all 3 languages + x-default (en)
+  const hreflangLinks = CONFIG.languages
+    .map(
+      (l) =>
+        `  <link rel="alternate" hreflang="${esc(l.hreflang)}" href="${SITE_URL}/${l.slug}/${routeSuffix}" />`
+    )
+    .concat([
+      `  <link rel="alternate" hreflang="x-default" href="${SITE_URL}/en/${routeSuffix}" />`
+    ])
+    .join("\n");
+
+  const breakingList = ARTICLES.filter((a) => a.breaking);
+  const tickerItems = (breakingList.length ? breakingList : ARTICLES.slice(0, 3)).map((a) => ({
+    href: `${base}/articles/${a.slug}/`,
+    title: t(a.title, lang.code)
+  }));
+
+  const navItems = [
+    { href: `${base}/latest/`, label: t(CONFIG.ui.navLatest, lang.code), key: "latest" },
+    ...CONFIG.categories.slice(0, 5).map((c) => ({
+      href: `${base}/topics/${c.slug}/`,
+      label: t(c.name, lang.code),
+      key: `topic:${c.slug}`
+    })),
+    { href: `${base}/bonuses/`, label: t(CONFIG.ui.navBonuses, lang.code), key: "bonuses" },
+    { href: `${base}/videos/`, label: t(CONFIG.ui.navVideos, lang.code), key: "videos" }
+  ];
+
+  const jsonLdScripts = Array.isArray(jsonLd)
+    ? jsonLd
+        .filter(Boolean)
+        .map((obj) => `  <script type="application/ld+json">${JSON.stringify(obj)}</script>`)
+        .join("\n")
+    : jsonLd
+      ? `  <script type="application/ld+json">${JSON.stringify(jsonLd)}</script>`
+      : "";
+
+  return `<!DOCTYPE html>
+<html lang="${esc(lang.htmlLang)}">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>${esc(title)}</title>
+  <meta name="description" content="${esc(description)}" />
+  <link rel="canonical" href="${esc(canonicalUrl)}" />
+${hreflangLinks}
+  <meta property="og:site_name" content="${esc(CONFIG.brandName)}" />
+  <meta property="og:type" content="${esc(ogType)}" />
+  <meta property="og:locale" content="${esc(lang.ogLocale)}" />
+  <meta property="og:title" content="${esc(title)}" />
+  <meta property="og:description" content="${esc(description)}" />
+  <meta property="og:url" content="${esc(canonicalUrl)}" />
+  <meta property="og:image" content="${esc(fullOgImage)}" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="${esc(title)}" />
+  <meta name="twitter:description" content="${esc(description)}" />
+  <meta name="twitter:image" content="${esc(fullOgImage)}" />
+  <link rel="alternate" type="application/rss+xml" title="${esc(CONFIG.brandName)} RSS" href="/rss.xml" />
+  <link rel="icon" href="/assets/images/Szrap7FOVoeIylFdkgVFHrzULg.png" />
+  <link rel="stylesheet" href="/styles/fonts.css" />
+  <link rel="stylesheet" href="/styles/main.css" />
+${jsonLdScripts}
+</head>
+<body data-lang="${esc(lang.code)}" data-lang-slug="${esc(lang.slug)}">
+  <div class="reading-progress" id="reading-progress"></div>
+
+  <!-- Breaking News Ticker & Language Switcher -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="ticker-wrap">
+        <span class="ticker-label">${esc(t(CONFIG.ui.breaking, lang.code))}</span>
+        <a href="${esc(tickerItems[0].href)}" class="ticker-link" id="ticker-link">${esc(tickerItems[0].title)}</a>
+      </div>
+      <div class="top-controls">
+        <span class="age-pill">18+</span>
+        <nav class="lang-switcher" aria-label="Language switcher">
+          ${CONFIG.languages
+            .map(
+              (l) =>
+                `<a href="/${l.slug}/${routeSuffix}" class="lang-btn ${l.code === lang.code ? "active" : ""}" data-set-lang="${esc(l.code)}" hreflang="${esc(l.hreflang)}">${esc(l.label)}</a>`
+            )
+            .join("")}
+        </nav>
+      </div>
+    </div>
+  </div>
+
+  <!-- Editorial Masthead Header -->
+  <header class="site-header">
+    <div class="container header-main">
+      <a href="${base}/" class="brand">
+        <span class="brand-wordmark">${esc(CONFIG.brandName)}<span class="brand-dot"></span></span>
+        <span class="brand-tagline">${esc(t(CONFIG.tagline, lang.code))}</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        ${navItems
+          .map(
+            (item) =>
+              `<a href="${esc(item.href)}" class="nav-link ${activeNav === item.key ? "active" : ""}">${esc(item.label)}</a>`
+          )
+          .join("")}
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="search-toggle-btn" aria-label="${esc(t(CONFIG.ui.searchBtn, lang.code))}">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </button>
+        <a href="${base}/bonuses/" class="btn-primary">${esc(t(CONFIG.ui.navBonuses, lang.code))}</a>
+        <button class="icon-btn mobile-menu-btn" id="mobile-menu-btn" aria-label="Menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Expandable Search Bar -->
+    <div class="search-bar-panel" id="search-panel">
+      <div class="container">
+        <form class="search-form" action="${base}/search/" method="get">
+          <input type="search" name="q" class="search-input" id="search-input" placeholder="${esc(t(CONFIG.ui.searchPlaceholder, lang.code))}" />
+          <button type="submit" class="btn-primary">${esc(t(CONFIG.ui.searchBtn, lang.code))}</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav" id="mobile-nav">
+      <div class="mobile-nav-list">
+        ${navItems.map((item) => `<a href="${esc(item.href)}">${esc(item.label)}</a>`).join("")}
+      </div>
+    </div>
+  </header>
+
+  <main id="app-main">
+${mainHtml}
+  </main>
+
+  <!-- Newsletter Band -->
+  <section class="newsletter-band">
+    <div class="container newsletter-inner">
+      <div>
+        <span class="kicker" style="color:#ff7b72;">${esc(t(CONFIG.ui.newsletterKicker, lang.code))}</span>
+        <h2 class="newsletter-title">${esc(t(CONFIG.ui.newsletterTitle, lang.code))}</h2>
+      </div>
+      <form class="newsletter-form" id="newsletter-form" data-success="${esc(t(CONFIG.ui.newsletterSuccess, lang.code))}">
+        <input type="email" class="newsletter-input" placeholder="${esc(t(CONFIG.ui.newsletterPlaceholder, lang.code))}" required />
+        <button type="submit" class="btn-primary btn-accent">${esc(t(CONFIG.ui.newsletterBtn, lang.code))}</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Editorial Footer with 18+ Responsible Play Notice -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="rg-notice">
+        <span class="rg-badge">18+</span>
+        <span>${esc(t(CONFIG.ui.rgNotice, lang.code))}</span>
+      </div>
+
+      <div class="footer-grid">
+        <div>
+          <a href="${base}/" class="brand-wordmark" style="margin-bottom:10px;">${esc(CONFIG.brandName)}<span class="brand-dot"></span></a>
+          <p style="margin:8px 0 0;max-width:300px;">${esc(t(CONFIG.tagline, lang.code))}</p>
+        </div>
+        <div>
+          <h3 class="footer-heading">${esc(t(CONFIG.ui.footerSections.topics, lang.code))}</h3>
+          <ul class="footer-links">
+            ${CONFIG.categories.map((c) => `<li><a href="${base}/topics/${esc(c.slug)}/">${esc(t(c.name, lang.code))}</a></li>`).join("")}
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">${esc(t(CONFIG.ui.footerSections.playerHub, lang.code))}</h3>
+          <ul class="footer-links">
+            <li><a href="${base}/latest/">${esc(t(CONFIG.ui.navLatest, lang.code))}</a></li>
+            <li><a href="${base}/bonuses/">${esc(t(CONFIG.ui.navBonuses, lang.code))}</a></li>
+            <li><a href="${base}/videos/">${esc(t(CONFIG.ui.navVideos, lang.code))}</a></li>
+            <li><a href="${base}/search/">${esc(t(CONFIG.ui.searchBtn, lang.code))}</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">${esc(t(CONFIG.ui.footerSections.company, lang.code))}</h3>
+          <ul class="footer-links">
+            <li><a href="${base}/advertise/">${esc(t(CONFIG.ui.adSlotsConfig, lang.code))}</a></li>
+            <li><a href="${base}/about/">${esc(t(CONFIG.ui.about, lang.code))}</a></li>
+            <li><a href="${base}/responsible-gaming/">${esc(t(CONFIG.ui.responsibleGaming, lang.code))}</a></li>
+            <li><a href="/rss.xml">RSS Feed</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 ${esc(CONFIG.brandName)} Media. All rights reserved.</span>
+        <span>SEO SSG Edition · ExoClick &amp; Adsterra Ready</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky Footer Monetization Bar -->
+  <div class="sticky-ad-bar" id="sticky-ad-bar" data-ad-slot="sticky_footer_bar">
+    <div class="sticky-ad-inner ad-slot-box" style="background:transparent;border:none;"></div>
+    <button class="sticky-ad-close" id="sticky-ad-close" aria-label="Close ad">×</button>
+  </div>
+
+  <script>window.__BETORYN_TICKER__ = ${JSON.stringify(tickerItems)};</script>
+  <script src="/js/ads-config.js"></script>
+  <script src="/js/ads-manager.js"></script>
+  <script src="/js/client.js" defer></script>
+</body>
+</html>`;
+}
+
+/* ---------- Page Builders ---------- */
+function buildHome(lang) {
+  const base = `/${lang.slug}`;
+  const lead = ARTICLES[0];
+  const leadCat = getCategory(lead.category);
+  const stack = ARTICLES.slice(1, 5);
+  const trending = ARTICLES.slice(0, 5);
+
+  const mainHtml = `
+    <div class="container">
+      ${renderAdSlot("header_leaderboard", t(CONFIG.ui.adDisclosure, lang.code))}
+    </div>
+
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-grid">
+          <article class="hero-lead">
+            <a href="${base}/articles/${esc(lead.slug)}/">
+              <div class="hero-lead-img-wrap">
+                <img src="/${esc(lead.image)}" alt="${esc(t(lead.title, lang.code))}" />
+              </div>
+              <span class="kicker">${esc(t(leadCat.name, lang.code))} · ${esc(t(lead.kicker, lang.code))}</span>
+              <h1 class="hero-lead-title">${esc(t(lead.title, lang.code))}</h1>
+              <p class="hero-lead-excerpt">${esc(t(lead.excerpt, lang.code))}</p>
+              <div class="meta-row">
+                <strong>${esc(lead.author)}</strong>
+                <span class="meta-sep">·</span>
+                <time datetime="${esc(lead.date)}">${esc(formatDate(lead.date, lang.code))}</time>
+                <span class="meta-sep">·</span>
+                <span>${lead.readTime} ${esc(t(CONFIG.ui.minRead, lang.code))}</span>
+              </div>
+            </a>
+          </article>
+
+          <div class="hero-stack">
+            ${stack
+              .map((art) => {
+                const c = getCategory(art.category);
+                return `
+                  <a href="${base}/articles/${esc(art.slug)}/" class="stack-card">
+                    <div class="stack-thumb">
+                      <img src="/${esc(art.image)}" alt="${esc(t(art.title, lang.code))}" loading="lazy" />
+                    </div>
+                    <div>
+                      <span class="kicker">${esc(t(c.name, lang.code))}</span>
+                      <h2 class="stack-title">${esc(t(art.title, lang.code))}</h2>
+                      <div class="meta-row">
+                        <time datetime="${esc(art.date)}">${esc(formatDate(art.date, lang.code))}</time>
+                        <span class="meta-sep">·</span>
+                        <span>${art.readTime} ${esc(t(CONFIG.ui.minRead, lang.code))}</span>
+                      </div>
+                    </div>
+                  </a>
+                `;
+              })
+              .join("")}
+          </div>
+
+          <aside class="sidebar-rail">
+            ${renderAdSlot("sidebar_rect_top", t(CONFIG.ui.adDisclosure, lang.code))}
+            <div class="wire-box">
+              <h2 class="wire-box-title">
+                <span>${esc(t(CONFIG.ui.trendingWire, lang.code))}</span>
+                <span style="color:var(--accent);">LIVE</span>
+              </h2>
+              <ol class="wire-list">
+                ${trending
+                  .map(
+                    (art, idx) => `
+                      <li class="wire-item">
+                        <span class="wire-num">0${idx + 1}</span>
+                        <a href="${base}/articles/${esc(art.slug)}/" class="wire-link">${esc(t(art.title, lang.code))}</a>
+                      </li>
+                    `
+                  )
+                  .join("")}
+              </ol>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">${esc(t(CONFIG.ui.latestDispatches, lang.code))}</h2>
+          <a href="${base}/latest/" class="section-more">${esc(t(CONFIG.ui.viewAll, lang.code))}</a>
+        </div>
+        <div class="filter-tabs" id="home-filter-tabs">
+          <button class="filter-tab active" data-cat="all">${esc(t(CONFIG.ui.allTopics, lang.code))}</button>
+          ${CONFIG.categories
+            .map((c) => `<button class="filter-tab" data-cat="${esc(c.slug)}">${esc(t(c.name, lang.code))}</button>`)
+            .join("")}
+        </div>
+        <div class="cards-grid-3" id="home-articles-grid">
+          ${ARTICLES.map((a) => renderArticleCard(a, lang)).join("")}
+        </div>
+        <div style="margin-top:28px;">
+          ${renderAdSlot("home_native_feed", t(CONFIG.ui.sponsoredContent, lang.code))}
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" style="background:var(--surface);">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">${esc(t(CONFIG.ui.topOffersTitle, lang.code))}</h2>
+            <p style="margin:6px 0 0;font-size:14px;color:var(--muted);">${esc(t(CONFIG.ui.topOffersSub, lang.code))}</p>
+          </div>
+          <a href="${base}/bonuses/" class="section-more">${esc(t(CONFIG.ui.viewAll, lang.code))}</a>
+        </div>
+        <div class="affiliate-grid">
+          ${AFFILIATES.map((a) => renderAffiliateCard(a, lang)).join("")}
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">${esc(t(CONFIG.ui.videosTitle, lang.code))}</h2>
+          <a href="${base}/videos/" class="section-more">${esc(t(CONFIG.ui.viewAll, lang.code))}</a>
+        </div>
+        <div class="video-grid">
+          ${VIDEOS_DATA.map((v) => renderVideoCard(v, lang)).join("")}
+        </div>
+      </div>
+    </section>
+  `;
+
+  const websiteSchema = {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: CONFIG.brandName,
+    url: `${SITE_URL}/${lang.slug}/`,
+    inLanguage: lang.htmlLang,
+    potentialAction: {
+      "@type": "SearchAction",
+      target: `${SITE_URL}/${lang.slug}/search/?q={search_term_string}`,
+      "query-input": "required name=search_term_string"
+    }
+  };
+
+  return renderLayout({
+    lang,
+    routeSuffix: "",
+    title: `${CONFIG.brandName} — ${t(CONFIG.tagline, lang.code)}`,
+    description: t(CONFIG.tagline, lang.code),
+    jsonLd: websiteSchema,
+    mainHtml
+  });
+}
+
+function buildCategory(lang, catSlug) {
+  const base = `/${lang.slug}`;
+  const isLatest = catSlug === "latest";
+  const cat = isLatest ? null : getCategory(catSlug);
+  const title = isLatest ? t(CONFIG.ui.navLatest, lang.code) : t(cat.name, lang.code);
+  const desc = isLatest ? t(CONFIG.tagline, lang.code) : t(cat.desc, lang.code);
+  const items = isLatest ? ARTICLES : ARTICLES.filter((a) => a.category === catSlug);
+  const routeSuffix = isLatest ? "latest/" : `topics/${catSlug}/`;
+
+  const mainHtml = `
+    <div class="page-header-band">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="${base}/">${esc(CONFIG.brandName)}</a>
+          <span>/</span>
+          <span>${esc(title)}</span>
+        </div>
+        <span class="kicker">${isLatest ? "NEWSROOM" : "TOPIC"}</span>
+        <h1>${esc(title)}</h1>
+        <p style="margin:0;color:var(--muted);max-width:680px;">${esc(desc)}</p>
+      </div>
+    </div>
+    <div class="container" style="padding-top:16px;padding-bottom:48px;">
+      ${renderAdSlot("header_leaderboard", t(CONFIG.ui.adDisclosure, lang.code))}
+      <div class="cards-grid-3" style="margin-top:22px;">
+        ${items.map((a) => renderArticleCard(a, lang)).join("")}
+      </div>
+      <div style="margin-top:32px;">
+        ${renderAdSlot("home_native_feed", t(CONFIG.ui.sponsoredContent, lang.code))}
+      </div>
+    </div>
+  `;
+
+  return renderLayout({
+    lang,
+    routeSuffix,
+    title: `${title} — ${CONFIG.brandName}`,
+    description: desc,
+    activeNav: isLatest ? "latest" : `topic:${catSlug}`,
+    mainHtml
+  });
+}
+
+function buildArticle(lang, art) {
+  const base = `/${lang.slug}`;
+  const cat = getCategory(art.category);
+  const aff = AFFILIATES.find((x) => x.id === art.affiliateId) || AFFILIATES[0];
+  const related = ARTICLES.filter((a) => a.slug !== art.slug).slice(0, 3);
+  const artTitle = t(art.title, lang.code);
+  const artExcerpt = t(art.excerpt, lang.code);
+  const routeSuffix = `articles/${art.slug}/`;
+
+  const blocks = art.body[lang.code] || art.body.en;
+  const midIdx = Math.max(1, Math.floor(blocks.length / 2));
+  const renderedBody = blocks
+    .map((block, idx) => {
+      const htmlBlock = block.startsWith("## ")
+        ? `<h2>${esc(block.slice(3))}</h2>`
+        : block.startsWith("<")
+          ? block
+          : `<p>${esc(block)}</p>`;
+      if (idx === midIdx - 1) {
+        return htmlBlock + renderAdSlot("article_mid_banner", t(CONFIG.ui.adDisclosure, lang.code));
+      }
+      return htmlBlock;
+    })
+    .join("");
+
+  const mainHtml = `
+    <div class="container">
+      ${renderAdSlot("header_leaderboard", t(CONFIG.ui.adDisclosure, lang.code))}
+      <div class="article-layout">
+        <article>
+          <div class="breadcrumb">
+            <a href="${base}/">${esc(CONFIG.brandName)}</a>
+            <span>/</span>
+            <a href="${base}/topics/${esc(cat.slug)}/">${esc(t(cat.name, lang.code))}</a>
+          </div>
+          <header class="article-header">
+            <span class="kicker">${esc(t(cat.name, lang.code))} · ${esc(t(art.kicker, lang.code))}</span>
+            <h1 class="article-title">${esc(artTitle)}</h1>
+            <p class="article-dek">${esc(artExcerpt)}</p>
+            <div class="meta-row" style="justify-content:space-between;">
+              <div class="meta-row">
+                <strong>${esc(art.author)}</strong>
+                <span class="meta-sep">·</span>
+                <time datetime="${esc(art.date)}">${esc(formatDate(art.date, lang.code))}</time>
+                <span class="meta-sep">·</span>
+                <span>${art.readTime} ${esc(t(CONFIG.ui.minRead, lang.code))}</span>
+              </div>
+              <button class="btn-outline" id="copy-link-btn" data-copied="${esc(t(CONFIG.ui.linkCopied, lang.code))}" data-label="${esc(t(CONFIG.ui.shareLink, lang.code))}" style="padding:5px 10px;font-size:12px;">
+                ${esc(t(CONFIG.ui.shareLink, lang.code))}
+              </button>
+            </div>
+          </header>
+
+          <img src="/${esc(art.image)}" alt="${esc(artTitle)}" class="article-hero-img" />
+
+          <div class="article-prose">
+            ${renderedBody}
+          </div>
+
+          <div class="article-tags">
+            ${art.tags.map((tag) => `<a href="${base}/search/?q=${encodeURIComponent(tag)}" class="tag-chip">#${esc(tag)}</a>`).join("")}
+          </div>
+
+          <div style="margin-top:28px;">
+            ${renderAdSlot("article_bottom_native", t(CONFIG.ui.sponsoredContent, lang.code))}
+          </div>
+        </article>
+
+        <aside class="sidebar-rail">
+          ${renderAdSlot("sidebar_rect_top", t(CONFIG.ui.adDisclosure, lang.code))}
+          ${renderAffiliateCard(aff, lang)}
+          <div class="wire-box">
+            <h2 class="wire-box-title">${esc(t(CONFIG.ui.relatedStories, lang.code))}</h2>
+            <ol class="wire-list">
+              ${related
+                .map(
+                  (r, i) => `
+                    <li class="wire-item">
+                      <span class="wire-num">0${i + 1}</span>
+                      <a href="${base}/articles/${esc(r.slug)}/" class="wire-link">${esc(t(r.title, lang.code))}</a>
+                    </li>
+                  `
+                )
+                .join("")}
+            </ol>
+          </div>
+        </aside>
+      </div>
+    </div>
+  `;
+
+  const newsArticleSchema = {
+    "@context": "https://schema.org",
+    "@type": "NewsArticle",
+    headline: artTitle,
+    description: artExcerpt,
+    image: [`${SITE_URL}/${art.image}`],
+    datePublished: `${art.date}T08:00:00Z`,
+    dateModified: `${art.date}T08:00:00Z`,
+    inLanguage: lang.htmlLang,
+    author: { "@type": "Person", name: art.author },
+    publisher: {
+      "@type": "Organization",
+      name: CONFIG.brandName,
+      logo: {
+        "@type": "ImageObject",
+        url: `${SITE_URL}/assets/images/Szrap7FOVoeIylFdkgVFHrzULg.png`
+      }
+    },
+    mainEntityOfPage: {
+      "@type": "WebPage",
+      "@id": `${SITE_URL}/${lang.slug}/${routeSuffix}`
+    }
+  };
+
+  const breadcrumbSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: CONFIG.brandName, item: `${SITE_URL}/${lang.slug}/` },
+      { "@type": "ListItem", position: 2, name: t(cat.name, lang.code), item: `${SITE_URL}/${lang.slug}/topics/${cat.slug}/` },
+      { "@type": "ListItem", position: 3, name: artTitle, item: `${SITE_URL}/${lang.slug}/${routeSuffix}` }
+    ]
+  };
+
+  return renderLayout({
+    lang,
+    routeSuffix,
+    title: `${artTitle} — ${CONFIG.brandName}`,
+    description: artExcerpt,
+    ogType: "article",
+    ogImage: art.image,
+    jsonLd: [newsArticleSchema, breadcrumbSchema],
+    activeNav: `topic:${cat.slug}`,
+    mainHtml
+  });
+}
+
+function buildBonuses(lang) {
+  const title = t(CONFIG.ui.topOffersTitle, lang.code);
+  const sub = t(CONFIG.ui.topOffersSub, lang.code);
+  const mainHtml = `
+    <div class="page-header-band">
+      <div class="container">
+        <span class="kicker">B2C PLAYER HUB</span>
+        <h1>${esc(title)}</h1>
+        <p style="margin:0;color:var(--muted);max-width:680px;">${esc(sub)}</p>
+      </div>
+    </div>
+    <div class="container" style="padding:24px 24px 56px;">
+      ${renderAdSlot("header_leaderboard", t(CONFIG.ui.adDisclosure, lang.code))}
+      <div class="affiliate-grid" style="margin-top:24px;">
+        ${AFFILIATES.map((a) => renderAffiliateCard(a, lang)).join("")}
+      </div>
+      <div style="margin-top:32px;">
+        ${renderAdSlot("home_native_feed", t(CONFIG.ui.sponsoredContent, lang.code))}
+      </div>
+    </div>
+  `;
+  return renderLayout({
+    lang,
+    routeSuffix: "bonuses/",
+    title: `${title} — ${CONFIG.brandName}`,
+    description: sub,
+    activeNav: "bonuses",
+    mainHtml
+  });
+}
+
+function buildVideos(lang) {
+  const title = t(CONFIG.ui.videosTitle, lang.code);
+  const mainHtml = `
+    <div class="page-header-band">
+      <div class="container">
+        <span class="kicker">VIDEO DESK</span>
+        <h1>${esc(title)}</h1>
+      </div>
+    </div>
+    <div class="container" style="padding:24px 24px 56px;">
+      ${renderAdSlot("header_leaderboard", t(CONFIG.ui.adDisclosure, lang.code))}
+      <div class="video-grid" style="margin-top:24px;">
+        ${VIDEOS_DATA.map((v) => renderVideoCard(v, lang)).join("")}
+      </div>
+    </div>
+  `;
+  return renderLayout({
+    lang,
+    routeSuffix: "videos/",
+    title: `${title} — ${CONFIG.brandName}`,
+    description: title,
+    activeNav: "videos",
+    mainHtml
+  });
+}
+
+function buildSearch(lang) {
+  const title = t(CONFIG.ui.searchBtn, lang.code);
+  const mainHtml = `
+    <div class="page-header-band">
+      <div class="container">
+        <span class="kicker">${esc(title)}</span>
+        <h1 id="search-page-heading">${esc(t(CONFIG.ui.searchPlaceholder, lang.code))}</h1>
+        <form class="search-form" action="/${lang.slug}/search/" method="get" style="margin:16px 0 0;max-width:560px;">
+          <input type="search" name="q" id="search-page-input" class="search-input" placeholder="${esc(t(CONFIG.ui.searchPlaceholder, lang.code))}" />
+          <button type="submit" class="btn-primary">${esc(title)}</button>
+        </form>
+      </div>
+    </div>
+    <div class="container" style="padding:24px 24px 56px;">
+      <div class="cards-grid-3" id="search-results-grid" data-empty="${esc(t(CONFIG.ui.noResults, lang.code))}" data-min-read="${esc(t(CONFIG.ui.minRead, lang.code))}"></div>
+    </div>
+  `;
+  return renderLayout({
+    lang,
+    routeSuffix: "search/",
+    title: `${title} — ${CONFIG.brandName}`,
+    description: t(CONFIG.ui.searchPlaceholder, lang.code),
+    mainHtml
+  });
+}
+
+function buildAdvertise(lang) {
+  const title = t(CONFIG.ui.adSlotsConfig, lang.code);
+  const rows = Object.entries(ADS_CONFIG.slots)
+    .map(([key, s]) => {
+      const idInfo =
+        s.network === "exoclick"
+          ? `Zone ID: <code>${esc(s.exoclick.zoneId)}</code>`
+          : s.adsterra.key
+            ? `Key: <code>${esc(s.adsterra.key)}</code>`
+            : `Container: <code>${esc(s.adsterra.containerId)}</code>`;
+      return `
+        <tr style="border-bottom:1px solid var(--border);">
+          <td style="padding:12px;"><code>${esc(key)}</code></td>
+          <td style="padding:12px;text-transform:uppercase;font-weight:700;">${esc(s.network)}</td>
+          <td style="padding:12px;">${esc(s.desktopSize)} / ${esc(s.mobileSize)}</td>
+          <td style="padding:12px;">${idInfo}</td>
+          <td style="padding:12px;">${s.enabled ? "ON" : "OFF"}</td>
+        </tr>
+      `;
+    })
+    .join("");
+
+  const mainHtml = `
+    <div class="page-header-band">
+      <div class="container">
+        <span class="kicker">MONETIZATION</span>
+        <h1>${esc(title)}</h1>
+        <p style="margin:0;color:var(--muted);">ExoClick + Adsterra + Affiliate CTA — Current Mode: <strong>${esc(ADS_CONFIG.mode.toUpperCase())}</strong></p>
+      </div>
+    </div>
+    <div class="container" style="padding:28px 24px 56px;">
+      <div style="background:var(--surface);border:1px solid var(--border);border-radius:6px;overflow-x:auto;">
+        <table style="width:100%;border-collapse:collapse;font-size:14px;text-align:left;">
+          <thead style="background:var(--surface-alt);font-family:var(--font-ui);font-size:12px;text-transform:uppercase;">
+            <tr>
+              <th style="padding:12px;">Slot Key</th>
+              <th style="padding:12px;">Network</th>
+              <th style="padding:12px;">Sizes</th>
+              <th style="padding:12px;">Zone / Key</th>
+              <th style="padding:12px;">Status</th>
+            </tr>
+          </thead>
+          <tbody>${rows}</tbody>
+        </table>
+      </div>
+      <div class="article-callout" style="margin-top:24px;">
+        <strong>How to go live / 如何上線正式賺錢：</strong><br />
+        Edit <code>js/ads-config.js</code>, replace the placeholder ExoClick <code>zoneId</code> and Adsterra <code>key</code> / <code>scriptUrl</code>, switch <code>mode: "live"</code>, add your publisher lines to <code>ads.txt</code>, and run <code>npm run build</code>.
+      </div>
+    </div>
+  `;
+  return renderLayout({
+    lang,
+    routeSuffix: "advertise/",
+    title: `${title} — ${CONFIG.brandName}`,
+    description: title,
+    mainHtml
+  });
+}
+
+function buildInfo(lang, slug, titleObj) {
+  const title = t(titleObj, lang.code);
+  const mainHtml = `
+    <div class="page-header-band">
+      <div class="container">
+        <span class="kicker">${esc(CONFIG.brandName)}</span>
+        <h1>${esc(title)}</h1>
+      </div>
+    </div>
+    <div class="container" style="padding:28px 24px 56px;max-width:820px;">
+      <div class="article-prose">
+        <p>${esc(t(CONFIG.ui.rgNotice, lang.code))}</p>
+        <p>${esc(t(CONFIG.tagline, lang.code))}</p>
+      </div>
+    </div>
+  `;
+  return renderLayout({
+    lang,
+    routeSuffix: `${slug}/`,
+    title: `${title} — ${CONFIG.brandName}`,
+    description: t(CONFIG.ui.rgNotice, lang.code),
+    mainHtml
+  });
+}
+
+/* ---------- Load VIDEOS_DATA from sandbox ---------- */
+const sandbox2 = { window: {} };
+vm.runInNewContext(fs.readFileSync(path.join(__dirname, "data/affiliates.js"), "utf8"), sandbox2);
+const VIDEOS_DATA = sandbox2.window.VIDEOS_DATA || [];
+
+/* ---------- Build Execution ---------- */
+function main() {
+  if (fs.existsSync(DIST)) fs.rmSync(DIST, { recursive: true, force: true });
+  ensureDir(DIST);
+
+  // 1. Copy static assets
+  copyDir(path.join(__dirname, "assets"), path.join(DIST, "assets"));
+  copyDir(path.join(__dirname, "styles"), path.join(DIST, "styles"));
+  ensureDir(path.join(DIST, "js"));
+  for (const jsFile of ["ads-config.js", "ads-manager.js", "client.js"]) {
+    const src = path.join(__dirname, "js", jsFile);
+    if (fs.existsSync(src)) fs.copyFileSync(src, path.join(DIST, "js", jsFile));
+  }
+  if (fs.existsSync(path.join(__dirname, "ads.txt"))) {
+    fs.copyFileSync(path.join(__dirname, "ads.txt"), path.join(DIST, "ads.txt"));
+  }
+
+  // 2. Collect route suffixes for sitemap.xml
+  const routeSuffixes = [
+    "",
+    "latest/",
+    ...CONFIG.categories.map((c) => `topics/${c.slug}/`),
+    ...ARTICLES.map((a) => `articles/${a.slug}/`),
+    "bonuses/",
+    "videos/",
+    "about/",
+    "responsible-gaming/",
+    "advertise/"
+  ];
+
+  // 3. Render all pages across all 3 languages
+  let pageCount = 0;
+  for (const lang of CONFIG.languages) {
+    const p = lang.slug;
+    writeOut(`${p}/index.html`, buildHome(lang));
+    writeOut(`${p}/latest/index.html`, buildCategory(lang, "latest"));
+    pageCount += 2;
+
+    for (const c of CONFIG.categories) {
+      writeOut(`${p}/topics/${c.slug}/index.html`, buildCategory(lang, c.slug));
+      pageCount += 1;
+    }
+    for (const art of ARTICLES) {
+      writeOut(`${p}/articles/${art.slug}/index.html`, buildArticle(lang, art));
+      pageCount += 1;
+    }
+
+    writeOut(`${p}/bonuses/index.html`, buildBonuses(lang));
+    writeOut(`${p}/videos/index.html`, buildVideos(lang));
+    writeOut(`${p}/search/index.html`, buildSearch(lang));
+    writeOut(`${p}/advertise/index.html`, buildAdvertise(lang));
+    writeOut(`${p}/about/index.html`, buildInfo(lang, "about", CONFIG.ui.about));
+    writeOut(`${p}/responsible-gaming/index.html`, buildInfo(lang, "responsible-gaming", CONFIG.ui.responsibleGaming));
+    pageCount += 6;
+  }
+
+  // Root /index.html serves default language homepage directly (zero redirect flicker, canonical -> /zh-tw/)
+  const defaultLang = CONFIG.languages.find((l) => l.code === CONFIG.defaultLang) || CONFIG.languages[0];
+  writeOut("index.html", buildHome(defaultLang));
+  writeOut("404.html", buildInfo(defaultLang, "", { en: "404 — Page Not Found", "zh-TW": "404 — 找不到頁面", "zh-CN": "404 — 找不到页面" }));
+  pageCount += 2;
+
+  // 4. Generate sitemap.xml with xhtml:link hreflang alternates
+  const today = new Date().toISOString().slice(0, 10);
+  const urlEntries = [];
+  for (const suffix of routeSuffixes) {
+    const altLinks = CONFIG.languages
+      .map(
+        (l) =>
+          `    <xhtml:link rel="alternate" hreflang="${l.hreflang}" href="${SITE_URL}/${l.slug}/${suffix}" />`
+      )
+      .concat([
+        `    <xhtml:link rel="alternate" hreflang="x-default" href="${SITE_URL}/en/${suffix}" />`
+      ])
+      .join("\n");
+
+    const priority = suffix === "" ? "1.0" : suffix.startsWith("articles/") ? "0.9" : "0.7";
+    for (const lang of CONFIG.languages) {
+      urlEntries.push(`  <url>
+    <loc>${SITE_URL}/${lang.slug}/${suffix}</loc>
+    <lastmod>${today}</lastmod>
+    <priority>${priority}</priority>
+${altLinks}
+  </url>`);
+    }
+  }
+
+  const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+${urlEntries.join("\n")}
+</urlset>
+`;
+  writeOut("sitemap.xml", sitemapXml);
+
+  // 5. Generate robots.txt
+  const robotsTxt = `User-agent: *
+Allow: /
+
+Sitemap: ${SITE_URL}/sitemap.xml
+`;
+  writeOut("robots.txt", robotsTxt);
+
+  // 6. Generate RSS 2.0 feed (/rss.xml)
+  const rssItems = ARTICLES.map(
+    (a) => `    <item>
+      <title><![CDATA[${t(a.title, defaultLang.code)}]]></title>
+      <link>${SITE_URL}/${defaultLang.slug}/articles/${a.slug}/</link>
+      <guid>${SITE_URL}/${defaultLang.slug}/articles/${a.slug}/</guid>
+      <pubDate>${new Date(a.date + "T08:00:00Z").toUTCString()}</pubDate>
+      <description><![CDATA[${t(a.excerpt, defaultLang.code)}]]></description>
+    </item>`
+  ).join("\n");
+
+  const rssXml = `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>${esc(CONFIG.brandName)}</title>
+    <link>${SITE_URL}/</link>
+    <description>${esc(t(CONFIG.tagline, defaultLang.code))}</description>
+    <language>${esc(defaultLang.htmlLang)}</language>
+${rssItems}
+  </channel>
+</rss>
+`;
+  writeOut("rss.xml", rssXml);
+
+  // 7. Generate search-index.json for instant trilingual search
+  const searchIndex = ARTICLES.map((a) => ({
+    slug: a.slug,
+    category: a.category,
+    categoryName: getCategory(a.category).name,
+    date: a.date,
+    readTime: a.readTime,
+    author: a.author,
+    image: a.image,
+    tags: a.tags,
+    title: a.title,
+    excerpt: a.excerpt
+  }));
+  writeOut("search-index.json", JSON.stringify(searchIndex));
+
+  console.log(`Built ${pageCount} static SEO HTML pages + sitemap.xml (${urlEntries.length} URLs) + robots.txt + rss.xml + ads.txt + search-index.json into dist/`);
+}
+
+main();

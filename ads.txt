@@ -1,0 +1,12 @@
+# ==========================================================================
+# BETORYN ads.txt — Authorized Digital Sellers
+# --------------------------------------------------------------------------
+# 在 ExoClick 與 Adsterra 後台取得你的 Publisher Account ID 後，
+# 取消下方對應行的註解並替換成你的 ID，再重新執行 `npm run build` 即可。
+# ==========================================================================
+
+# ExoClick (向 ExoClick 後台複製官方 ads.txt 行)
+# exoclick.com, YOUR_EXOCLICK_PUBLISHER_ID, DIRECT
+
+# Adsterra (向 Adsterra 後台複製官方 ads.txt 行)
+# adsterra.com, YOUR_ADSTERRA_PUBLISHER_ID, DIRECT

@@ -5,11 +5,12 @@
 
 window.SITE_CONFIG = {
   brandName: "BETORYN",
+  siteUrl: "https://betoryn.com", // 綁定正式網域後可在此修改
   defaultLang: "zh-TW", // 'en' | 'zh-TW' | 'zh-CN'
   languages: [
-    { code: "en", label: "EN", htmlLang: "en" },
-    { code: "zh-TW", label: "繁中", htmlLang: "zh-Hant" },
-    { code: "zh-CN", label: "简中", htmlLang: "zh-Hans" }
+    { code: "en", slug: "en", label: "EN", htmlLang: "en", hreflang: "en", ogLocale: "en_US" },
+    { code: "zh-TW", slug: "zh-tw", label: "繁中", htmlLang: "zh-Hant", hreflang: "zh-Hant", ogLocale: "zh_TW" },
+    { code: "zh-CN", slug: "zh-cn", label: "简中", htmlLang: "zh-Hans", hreflang: "zh-Hans", ogLocale: "zh_CN" }
   ],
   tagline: {
     en: "Player-First iGaming, Sports Betting & Casino News",

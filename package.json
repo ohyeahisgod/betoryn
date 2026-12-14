@@ -1,0 +1,10 @@
+{
+  "name": "betoryn",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BETORYN — B2C trilingual (EN / zh-TW / zh-CN) iGaming, sports betting & casino news portal with SSG SEO and ExoClick / Adsterra monetization.",
+  "scripts": {
+    "build": "node build.mjs",
+    "preview": "node build.mjs && python3 -m http.server 8090 --directory dist"
+  }
+}
