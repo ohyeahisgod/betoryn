@@ -2,6 +2,8 @@
    BETORYN — Trilingual B2C News & Guides Dataset (EN / zh-TW / zh-CN)
    - Manual curated stories are preserved automatically.
    - Fresh RSS wire items are synced automatically via `npm run fetch:news`.
+   - Article images are Pexels CDN photos (free commercial licence);
+     imageCredit keeps the source page found at selection time.
    ========================================================================== */
 
 window.ARTICLES_DATA = [
@@ -13,7 +15,7 @@ window.ARTICLES_DATA = [
     "date": "2026-12-14",
     "readTime": 4,
     "author": "Marcus Lin",
-    "image": "assets/images/RiUzXlxRoEcQtD7ggZncorb6c.jpg",
+    "image": "https://images.pexels.com/photos/31160152/pexels-photo-31160152/free-photo-of-vibrant-football-match-at-night-stadium.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "tags": [
       "Sports Betting",
@@ -91,7 +93,8 @@ window.ARTICLES_DATA = [
         "## 总结",
         "把滚球同场串关当成有价格标签的娱乐：关数越多，你为大额派彩付出的抽水就越多。保持注单精简、围绕一个连贯的比赛判读组单、检查组合价格，只下注输得起的金额。任何组合都消除不了庄家优势，先设好预算与时间上限，把回收当成惊喜而非预期收入。"
       ]
-    }
+    },
+    "imageCredit": "http://pexels.com/search/alah/"
   },
   {
     "slug": "december-2026-high-rtp-slot-releases-tested",
@@ -101,7 +104,7 @@ window.ARTICLES_DATA = [
     "date": "2026-12-13",
     "readTime": 4,
     "author": "Elena Vance",
-    "image": "assets/images/23SLJSHLP8fghm0ZemFwbvJAxkQ.jpg",
+    "image": "https://images.pexels.com/photos/24643920/pexels-photo-24643920.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "tags": [
       "Slots",
@@ -179,7 +182,8 @@ window.ARTICLES_DATA = [
         "## 总结",
         "挑老虎机要三个数字一起看：实际版本的 RTP、决定过程颠簸程度的波动度，以及买功能的真实成本。选择节奏符合预算与时间的游戏，并记得即使 RTP 再高，庄家优势依然存在。把游玩当成娱乐，事先设好存款与亏损上限，时间到了就停。"
       ]
-    }
+    },
+    "imageCredit": "https://palawan.tesdamimaropa.com/author/modpalawan/page/100/"
   },
   {
     "slug": "instant-usdt-crypto-casino-payout-benchmark-2026",
@@ -189,7 +193,7 @@ window.ARTICLES_DATA = [
     "date": "2026-12-12",
     "readTime": 4,
     "author": "Daniel Wu",
-    "image": "assets/images/l2ytpi6kgJqvVIDlnLPpCNJdM.jpg",
+    "image": "https://images.pexels.com/photos/24709179/pexels-photo-24709179.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "tags": [
       "Online Casino",
@@ -264,7 +268,8 @@ window.ARTICLES_DATA = [
         "## 总结",
         "USDT 提现通常较快，是因为最后一段走在永不打烊的网络上，而信用卡与银行提现要排在银行营业时间之后。但通道只是最后一步：验证、彩金条件与审核决定计时从何时开始。提早验证、存款提现方式一致、细节确认两次，并以条款是否清楚来挑平台。游玩前先决定预算。"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/ko-kr/photo/7567441/"
   },
   {
     "slug": "prediction-markets-vs-sportsbooks-player-guide",
@@ -274,7 +279,7 @@ window.ARTICLES_DATA = [
     "date": "2026-12-11",
     "readTime": 4,
     "author": "Sophie Chen",
-    "image": "assets/images/yRnwDFGJUBGZZDCzwNxv3C8pX3s.jpg",
+    "image": "https://images.pexels.com/photos/5833747/pexels-photo-5833747.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "cloudbet",
     "tags": [
       "Prediction Markets",
@@ -346,7 +351,8 @@ window.ARTICLES_DATA = [
         "常见错误包括：只因为合约不到 1 美元就觉得便宜、忽略冷门市场的点差、以及以为能提前离场就没有风险。事实上提前离场只是把仓位的当前价值变现，而这个价值完全可能跌到零。两种格式都没有保证哪边永远比较划算，正确做法是逐场比较可成交价格，并确认最后真正适用的结算规则。",
         "把两种玩法都当成付费娱乐，投入的金额可能全部损失；先设定可负担的预算，输了不要追单想扳回来。"
       ]
-    }
+    },
+    "imageCredit": "https://www.exgenex.com/article/concept-drift-vs-data-drift"
   },
   {
     "slug": "wagering-requirements-decoded-welcome-bonuses",
@@ -356,7 +362,7 @@ window.ARTICLES_DATA = [
     "date": "2026-12-10",
     "readTime": 4,
     "author": "Marcus Lin",
-    "image": "assets/images/UswQG1PoFUAGMzStSAQ2fcteHo.jpg",
+    "image": "https://images.pexels.com/photos/7594190/pexels-photo-7594190.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "tags": [
       "Bonuses",
@@ -425,7 +431,8 @@ window.ARTICLES_DATA = [
         "百分比大不代表一定差，百分比小也不代表一定好；小额回赠加低倍数、且只算彩金，往往比巨额回赠加本金绑定容易完成得多，而打不完的优惠，标题再大价值也是零。如果算完觉得不合理，拒绝彩金、直接用现金游玩，让资金依一般规则提现，完全是合理的选择。",
         "彩金是营销手法，不是收入。只存入你输得起的金额，也不要为了赶流水期限而加大注码。"
       ]
-    }
+    },
+    "imageCredit": "http://www.clinicasantotomas.co/"
   },
   {
     "slug": "cs2-valorant-esports-live-betting-edges",
@@ -435,7 +442,7 @@ window.ARTICLES_DATA = [
     "date": "2026-12-09",
     "readTime": 4,
     "author": "Sophie Chen",
-    "image": "assets/images/xjxvPXAdq901BsY3EzIHo3dmcQ.jpg",
+    "image": "https://images.pexels.com/photos/9072321/pexels-photo-9072321.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "cloudbet",
     "tags": [
       "CS2",
@@ -501,7 +508,8 @@ window.ARTICLES_DATA = [
         "常见错误包括：习惯性地每张图都下注、看到手枪局或开局领先就过度反应而忽略攻守边与经济、以及用战队名气代替近期状态。滚球还有直播延迟与价格快速变动的问题，你看到的价格不一定是你成交的价格。这些分析无法消除庄家抽水，也不保证任何优势；它最多帮你看懂价格到底在宣称什么，并在自己没有真正判断时选择跳过。",
         "先享受比赛，再谈下注：设定固定的娱乐预算，接受任何一张图都可能翻盘，不要跨图追单想把输的赢回来。"
       ]
-    }
+    },
+    "imageCredit": "https://recifes.net/noticias/som-imersivo-na-ponta-dos-ouvidos-selecionamos-headsets-gamer-em-promoc"
   },
   {
     "slug": "how-to-verify-online-casino-license-and-rng",
@@ -511,7 +519,7 @@ window.ARTICLES_DATA = [
     "date": "2026-12-08",
     "readTime": 4,
     "author": "Daniel Wu",
-    "image": "assets/images/daMWmyqV6wDe7vV9N5C20XG8mA.jpg",
+    "image": "https://images.pexels.com/photos/7821937/pexels-photo-7821937.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "tags": [
       "Safety",
@@ -592,7 +600,8 @@ window.ARTICLES_DATA = [
         "有执照就保证一定拿得到钱吗？不保证。它代表运营商受监督、须符合一定标准，你也能向握有实质处分权的机构申诉，这比完全求助无门好得多。某个监管机构一定比另一个好吗？不同司法管辖区的要求、执法与玩家保障各有差异，所以知道网站的牌照来自哪里有其价值；但一张有效、可查证、且确实涵盖你所用域名的执照，比页尾复制来的响亮名号重要得多。",
         "查证只要几分钟，也不花钱。把这一步当成娱乐预算的一部分：只在执照查得实的地方玩，设定自己负担得起损失的入金上限；任何无法在官方名册秀出记录的网站，直接离开就好。"
       ]
-    }
+    },
+    "imageCredit": "https://libertyinsurance.com/commercial-general-insurance/"
   },
   {
     "slug": "live-dealer-game-shows-multipliers-2026",
@@ -602,7 +611,7 @@ window.ARTICLES_DATA = [
     "date": "2026-12-07",
     "readTime": 4,
     "author": "Elena Vance",
-    "image": "assets/images/LwLuE51Qsjk41uNrFHhKczNjzA.jpg",
+    "image": "https://images.pexels.com/photos/7594177/pexels-photo-7594177.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "tags": [
       "Live Casino",
@@ -680,7 +689,8 @@ window.ARTICLES_DATA = [
         "游戏秀的 RTP 可能比 21 点好吗？个别游戏各有不同，打得差或规则差的 21 点确实可能比某款游戏秀更差，所以你眼前那款游戏的公布 RTP 与规则，比类别标签重要。倍数越高代表游戏越差吗？不必然；它代表回报更集中在罕见结果上，所以要预期更长的连败期，并为此做预算。",
         "两种玩法都不是赚钱的方法，都是内建庄家优势的付费娱乐。选择你喜欢的节奏，坐下前先确认规则与 RTP，用能让游戏时长符合计划的注码，并在事先订好的预算用完时停下来。"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/uk-ua/photo/7594177/"
   },
   {
     "slug": "bankroll-management-unit-system-for-beginners",
@@ -690,7 +700,7 @@ window.ARTICLES_DATA = [
     "date": "2026-12-06",
     "readTime": 4,
     "author": "Marcus Lin",
-    "image": "assets/images/cADFdmW8lVdJIIGro3UZmtx1Zlw.jpg",
+    "image": "https://images.pexels.com/photos/5900186/pexels-photo-5900186.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "tags": [
       "Bankroll",
@@ -768,7 +778,8 @@ window.ARTICLES_DATA = [
         "1% 会不会太保守？取决于你想从这项活动得到什么。较小的单位换来更多注数、更长的游戏时间与更小的情绪波动；较大的单位换来刺激，代价是真的可能提早出局。两者都不改变每单位投注的期望成本。这套系统能提高我整体获胜的机会吗？任何注码计划都无法把负期望值的投注变成正的。它改善的是存活率与决策品质：你能在场上待得够久去学习，也没有任何一个夜晚能造成不成比例的伤害。",
         "把预算当成娱乐的票价，像一张你已经决定要买的票。订好单位，守住止损；如果你发现自己想打破冷静时订下的规则，那就是最明确的信号——登出，休息一下。"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/person-using-a-blue-calculator-5900186/"
   },
   {
     "slug": "bbc-sport-battles-england-must-win-to-have-any-chance-of-beating-sa",
@@ -778,7 +789,7 @@ window.ARTICLES_DATA = [
     "date": "2026-12-14",
     "readTime": 1,
     "author": "BBC Sport Wire",
-    "image": "assets/images/UswQG1PoFUAGMzStSAQ2fcteHo.jpg",
+    "image": "https://images.pexels.com/photos/3657154/pexels-photo-3657154.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/cricket/articles/cr62p1g19n0jo?at_medium=RSS&at_campaign=rss",
     "sourceName": "BBC Sport",
@@ -827,7 +838,8 @@ window.ARTICLES_DATA = [
         "首先要看的是，这些被点名的关键对决在系列赛初期倒向哪一边，因为客队一旦在核心对位上落后，压力往往会随着系列赛推进而不断累积。反过来说，如果英格兰能化解南非预期最强势的环节，系列赛的开放程度可能远高于赛前评估。无论如何，开局阶段的交锋很快就会告诉我们：这会是一场真正的较量，还是客队漫长而艰苦的一趟巡回。",
         "<div class=\"article-callout\"><strong>原文出处：</strong>本篇快讯通过公开 RSS 自动汇总自 <strong>BBC Sport</strong>。<a href=\"https://www.bbc.co.uk/sport/cricket/articles/cr62p1g19n0jo?at_medium=RSS&at_campaign=rss\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">前往阅读完整原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.sportco.io/article/4-tips-for-organizing-a-successful-cricket-tournament-937152"
   },
   {
     "slug": "bbc-sport-new-zealand-superstar-barrett-to-join-bristol",
@@ -837,7 +849,7 @@ window.ARTICLES_DATA = [
     "date": "2026-12-14",
     "readTime": 1,
     "author": "BBC Sport Wire",
-    "image": "assets/images/1i88oZRtN2aenLyo1oMNEveiyvc.jpg",
+    "image": "https://images.pexels.com/photos/3645005/pexels-photo-3645005.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/rugby-union/articles/c9n70dez2v31o?at_medium=RSS&at_campaign=rss",
     "sourceName": "BBC Sport",
@@ -886,7 +898,8 @@ window.ARTICLES_DATA = [
         "接下来外界会关注公告摘要中尚未说明的细节，包括合同长度，以及 Bristol 下个赛季打算如何围绕这位新援建队。同样重要的是 Barrett 能多快适应新联赛与新环境，毕竟即使是巨星，也需要时间熟悉不同的队友、战术体系与比赛条件。如果过渡顺利，这很可能成为下个赛季 Prem Rugby 最具代表性的故事之一。",
         "<div class=\"article-callout\"><strong>原文出处：</strong>本篇快讯通过公开 RSS 自动汇总自 <strong>BBC Sport</strong>。<a href=\"https://www.bbc.co.uk/sport/rugby-union/articles/c9n70dez2v31o?at_medium=RSS&at_campaign=rss\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">前往阅读完整原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/vi-vn/tim-kiem/rugby%20irb%20rankings/"
   },
   {
     "slug": "bbc-sport-defensive-shambles-and-missed-chances-man-utd-survival-in-serious-do",
@@ -896,7 +909,7 @@ window.ARTICLES_DATA = [
     "date": "2026-12-13",
     "readTime": 1,
     "author": "BBC Sport Wire",
-    "image": "assets/images/yRnwDFGJUBGZZDCzwNxv3C8pX3s.jpg",
+    "image": "https://images.pexels.com/photos/6507967/pexels-photo-6507967.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo?at_medium=RSS&at_campaign=rss",
     "sourceName": "BBC Sport",
@@ -945,7 +958,8 @@ window.ARTICLES_DATA = [
         "眼前的问题是，曼联能否在圣诞节到来之前稳住阵脚，首先是把防守收紧，并把握住自己创造的机会。节庆赛程之前的比赛结果，将决定垫底的局面会成真，还是能惊险避开。除了积分榜本身，也要留意他们的表现是否出现可重复的比赛计划，因为保级战通常是由先变得难被击败、其次才谈观赏性的球队赢下来的。在这种局面下，每一场比赛都会放大或缓解压力，没有太多喘息空间。",
         "<div class=\"article-callout\"><strong>原文出处：</strong>本篇快讯通过公开 RSS 自动汇总自 <strong>BBC Sport</strong>。<a href=\"https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo?at_medium=RSS&at_campaign=rss\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">前往阅读完整原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/de-de/suche/netz/"
   },
   {
     "slug": "casinobeats-flutter-moves-paddy-power-and-sky-bingo-off-playtech-onto-in-house-t",
@@ -955,7 +969,7 @@ window.ARTICLES_DATA = [
     "date": "2026-12-13",
     "readTime": 2,
     "author": "CasinoBeats Wire",
-    "image": "assets/images/yRnwDFGJUBGZZDCzwNxv3C8pX3s.jpg",
+    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://casinobeats.com/2026/12/13/flutter-moves-paddy-power-and-sky-bingo-off-playtech-onto-in-house-tombola-network/",
     "sourceName": "CasinoBeats",
@@ -1004,7 +1018,8 @@ window.ARTICLES_DATA = [
         "接下来的关键问题包括：玩家迁移是否顺利、汇聚流动性的模式是否明显改善游戏体验，以及报道中提到的马耳他牌照步骤究竟涉及什么。也值得留意 Flutter 其他品牌或产品是否跟进走自有平台路线，以及这次变化如何影响 Playtech 作为集团供应商的角色。对玩家来说，实际的检验很简单：迁移之后的宾果体验，是变好、变差，还是只是变得不一样。",
         "<div class=\"article-callout\"><strong>原文出处：</strong>本篇快讯通过公开 RSS 自动汇总自 <strong>CasinoBeats</strong>。<a href=\"https://casinobeats.com/2026/12/13/flutter-moves-paddy-power-and-sky-bingo-off-playtech-onto-in-house-tombola-network/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">前往阅读完整原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.teamstats.net/blog/the-emergence-of-football-bingo-a-unique-blend"
   },
   {
     "slug": "focusgn-azerbaijan-moves-to-tighten-online-casino-ban-and-set-new-taxes",
@@ -1014,7 +1029,7 @@ window.ARTICLES_DATA = [
     "date": "2026-12-13",
     "readTime": 1,
     "author": "Focus Gaming News Wire",
-    "image": "assets/images/9DELZ9KqtDxGUunTANoMCrxlufE.jpg",
+    "image": "https://images.pexels.com/photos/8412720/pexels-photo-8412720.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://focusgn.com/azerbaijan-online-casino-restrictions",
     "sourceName": "Focus Gaming News",
@@ -1063,7 +1078,8 @@ window.ARTICLES_DATA = [
         "由于这些仍是修法提案而非定案，接下来的步骤在立法程序：方案是否推进、以什么形式通过。值得关注的细节包括电信业者究竟要承担哪些义务、年龄限制如何运作，以及修订后的赌场税制实际课征多少。实施时间表同样重要，因为它决定新限制多快生效。在具体条文公布之前，最稳妥的解读是：阿塞拜疆有意收紧管制，但实际影响取决于最终文本。",
         "<div class=\"article-callout\"><strong>原文出处：</strong>本篇快讯通过公开 RSS 自动汇总自 <strong>Focus Gaming News</strong>。<a href=\"https://focusgn.com/azerbaijan-online-casino-restrictions\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">前往阅读完整原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.tourperia.com/azerbaycan-turlari"
   },
   {
     "slug": "casinobeats-fdj-united-quits-dutch-market-with-zebet-and-zeturf-leaving-unibet-a",
@@ -1073,7 +1089,7 @@ window.ARTICLES_DATA = [
     "date": "2026-12-12",
     "readTime": 1,
     "author": "CasinoBeats Wire",
-    "image": "assets/images/9DELZ9KqtDxGUunTANoMCrxlufE.jpg",
+    "image": "https://images.pexels.com/photos/12705128/pexels-photo-12705128.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://casinobeats.com/2026/12/12/fdj-united-quits-dutch-market-with-zebet-and-zeturf-leaving-unibet-as-its-only-brand/",
     "sourceName": "CasinoBeats",
@@ -1122,7 +1138,8 @@ window.ARTICLES_DATA = [
         "后续应留意牌照到期的确切时间表、ZEbet 与 ZEturf 现有客户将如何处理，以及赛马彩池专营权之后的安排。同时亦可观察其他营运商会否以相同税务压力为由调整荷兰策略，以及 FDJ United 在退出完成后，如何以 Unibet 作为唯一品牌维持当地布局。",
         "<div class=\"article-callout\"><strong>原文出处：</strong>本篇快讯通过公开 RSS 自动汇总自 <strong>CasinoBeats</strong>。<a href=\"https://casinobeats.com/2026/12/12/fdj-united-quits-dutch-market-with-zebet-and-zeturf-leaving-unibet-as-its-only-brand/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">前往阅读完整原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.routaya.com/blog/city-trip-amsterdam-3-jours"
   },
   {
     "slug": "focusgn-betblocker-study-finds-major-gaps-in-checks-on-unlicensed-gambling-s",
@@ -1132,7 +1149,7 @@ window.ARTICLES_DATA = [
     "date": "2026-12-12",
     "readTime": 1,
     "author": "Focus Gaming News Wire",
-    "image": "assets/images/yRnwDFGJUBGZZDCzwNxv3C8pX3s.jpg",
+    "image": "https://images.pexels.com/photos/7821761/pexels-photo-7821761.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://focusgn.com/betblocker-unlicensed-gambling-survey",
     "sourceName": "Focus Gaming News",
@@ -1181,7 +1198,8 @@ window.ARTICLES_DATA = [
         "后续应留意完整研究结果，包括各种行为的普遍程度，以及哪些群体最受影响。同时亦要观察监管机构、支付服务商与持牌营运商会否作出回应，例如更清楚展示牌照、提供更易用的查核工具，或加强对境外网站的警告。对玩家而言，实际启示已经相当明确：开户前先查牌照，若牌照缺失或无法核实，应视为警号。",
         "<div class=\"article-callout\"><strong>原文出处：</strong>本篇快讯通过公开 RSS 自动汇总自 <strong>Focus Gaming News</strong>。<a href=\"https://focusgn.com/betblocker-unlicensed-gambling-survey\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">前往阅读完整原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/search/alert/"
   },
   {
     "slug": "focusgn-povaamo-tests-finland-s-gambling-laws-with-prediction-market-licence",
@@ -1191,7 +1209,7 @@ window.ARTICLES_DATA = [
     "date": "2026-12-12",
     "readTime": 1,
     "author": "Focus Gaming News Wire",
-    "image": "assets/images/l2ytpi6kgJqvVIDlnLPpCNJdM.jpg",
+    "image": "https://images.pexels.com/photos/17408748/pexels-photo-17408748.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://focusgn.com/povaamo-finland-prediction-market-licence",
     "sourceName": "Focus Gaming News",
@@ -1240,7 +1258,8 @@ window.ARTICLES_DATA = [
         "后续重点包括牌照会否获批、附带什么条件，以及哪些事件类型会被容许。芬兰线上市场整体开放的时间表同样重要，监管机构会否就预测市场发出进一步指引亦值得留意。若申请在清晰限制下获批，个案可能成为后来申请者的参考范本；若被拒绝或延迟，则显示当局对新产品类别采取较审慎态度。",
         "<div class=\"article-callout\"><strong>原文出处：</strong>本篇快讯通过公开 RSS 自动汇总自 <strong>Focus Gaming News</strong>。<a href=\"https://focusgn.com/povaamo-finland-prediction-market-licence\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">前往阅读完整原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/helsinki-cathedral-in-helsinki-finland-17408748/"
   },
   {
     "slug": "sbcnews-bookies-corner-a-lot-of-interest-in-luke-littler-s-price-to-win-2027",
@@ -1250,7 +1269,7 @@ window.ARTICLES_DATA = [
     "date": "2026-12-11",
     "readTime": 1,
     "author": "SBC News Wire",
-    "image": "assets/images/wuaXDen3jcQqaMsea6RzCARj7UI.jpg",
+    "image": "https://images.pexels.com/photos/13179775/pexels-photo-13179775.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://sbcnews.co.uk/features/2026/12/11/littler-world-champion-odds/",
     "sourceName": "SBC News",
@@ -1299,7 +1318,8 @@ window.ARTICLES_DATA = [
         "后续可留意随着锦标赛临近与进行，Littler 的赔率如何变化，据报的关注度能否持续，以及其他主要竞争者的赔率相对如何。Great Hall 的迁移同样值得观察，特别是主厅环境如何影响赛事呈现与现场气氛。当然，冠军赔率的早期热度只反映注意力，并不保证最终结果。",
         "<div class=\"article-callout\"><strong>原文出处：</strong>本篇快讯通过公开 RSS 自动汇总自 <strong>SBC News</strong>。<a href=\"https://sbcnews.co.uk/features/2026/12/11/littler-world-champion-odds/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">前往阅读完整原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/a-dart-hitting-the-board-s-bullseye-13179775/"
   },
   {
     "slug": "sbcnews-wall-street-football-when-football-data-disagrees-who-decides-the-wi",
@@ -1309,7 +1329,7 @@ window.ARTICLES_DATA = [
     "date": "2026-12-11",
     "readTime": 1,
     "author": "SBC News Wire",
-    "image": "assets/images/l2ytpi6kgJqvVIDlnLPpCNJdM.jpg",
+    "image": "https://images.pexels.com/photos/6248959/pexels-photo-6248959.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://sbcnews.co.uk/features/2026/12/11/wall-street-football-prop/",
     "sourceName": "SBC News",
@@ -1358,7 +1378,8 @@ window.ARTICLES_DATA = [
         "后续值得留意业界的整体回应：运彩商会否订立更清晰的结算规则、公开数据更正的处理方式，并为球员道具盘背后的数据订立更高标准。同时亦可观察评估准则会否在实务上改变，让可靠性与透明度在价格以外占有更重要位置。对玩家而言，实际做法是在投注边际细微的道具盘之前，先查清营运商以哪个数据来源作结算依据。",
         "<div class=\"article-callout\"><strong>原文出处：</strong>本篇快讯通过公开 RSS 自动汇总自 <strong>SBC News</strong>。<a href=\"https://sbcnews.co.uk/features/2026/12/11/wall-street-football-prop/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">前往阅读完整原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://longviewdesk.com/"
   },
   {
     "slug": "sbcnews-vietnam-targets-2027-to-launch-five-year-betting-pilot",
@@ -1368,7 +1389,7 @@ window.ARTICLES_DATA = [
     "date": "2026-12-11",
     "readTime": 2,
     "author": "SBC News Wire",
-    "image": "assets/images/wuaXDen3jcQqaMsea6RzCARj7UI.jpg",
+    "image": "https://images.pexels.com/photos/11742808/pexels-photo-11742808.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://sbcnews.co.uk/asia/2026/12/11/vietnam-online-betting/",
     "sourceName": "SBC News",
@@ -1417,7 +1438,8 @@ window.ARTICLES_DATA = [
         "下一步要留意的是草案最终文本、2027 年的批准时间表，以及试点的涵盖范围：包括哪些赛事与产品、谁可以申请牌照、需要遵守哪些消费者保护与申报责任。五年试行期结束时如何评估成效也值得关注，因为那将影响试点是延长、修订还是结束。在细节公布之前，读者应把这项计划视为已报道的提案，而不是博彩将在某个确定日期推出的保证。",
         "<div class=\"article-callout\"><strong>原文出处：</strong>本篇快讯通过公开 RSS 自动汇总自 <strong>SBC News</strong>。<a href=\"https://sbcnews.co.uk/asia/2026/12/11/vietnam-online-betting/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">前往阅读完整原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.teyreifeu.cloudns.biz/photo/sai-gon-25424421/"
   },
   {
     "slug": "casinobeats-portugal-s-psd-reverses-promise-and-votes-down-all-six-online-gambli",
@@ -1427,7 +1449,7 @@ window.ARTICLES_DATA = [
     "date": "2026-12-11",
     "readTime": 2,
     "author": "CasinoBeats Wire",
-    "image": "assets/images/UswQG1PoFUAGMzStSAQ2fcteHo.jpg",
+    "image": "https://images.pexels.com/photos/23391604/pexels-photo-23391604.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://casinobeats.com/2026/12/11/portugals-psd-reverses-promise-and-votes-down-all-six-online-gambling-reform-bills/",
     "sourceName": "CasinoBeats",
@@ -1476,7 +1498,8 @@ window.ARTICLES_DATA = [
         "接下来要留意政府会否提出自己的改革方案、被否决的构想会否以修订形式重返议程，以及存款上限、奖金与广告限制会否分开讨论而非捆绑处理。未来委员会讨论的取向同样重要，因为据报道曾承诺容许审议，本身就是这次事件的一部分。在新提案提出之前，读者不应假设被否决的措施即将生效；同样地，一次表决也不代表葡萄牙的整体改革辩论已经结束。",
         "<div class=\"article-callout\"><strong>原文出处：</strong>本篇快讯通过公开 RSS 自动汇总自 <strong>CasinoBeats</strong>。<a href=\"https://casinobeats.com/2026/12/11/portugals-psd-reverses-promise-and-votes-down-all-six-online-gambling-reform-bills/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">前往阅读完整原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/zh-cn/photo/23391604/"
   },
   {
     "slug": "igamingbusiness-atlantic-city-pilot-extension-bill-advances-as-end-of-year-expiratio",
@@ -1486,7 +1509,7 @@ window.ARTICLES_DATA = [
     "date": "2026-12-11",
     "readTime": 1,
     "author": "iGaming Business Wire",
-    "image": "assets/images/LwLuE51Qsjk41uNrFHhKczNjzA.jpg",
+    "image": "https://images.pexels.com/photos/10543158/pexels-photo-10543158.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://igamingbusiness.com/finance/ac-pilot-extension/",
     "sourceName": "iGaming Business",
@@ -1535,7 +1558,8 @@ window.ARTICLES_DATA = [
         "接下来要留意法案能否在期限前完成立法程序、延期会维持多久，以及会否附加新条件。最终安排如何向公众解释同样重要，因为 PILOT 一类计划对非专业读者而言并不容易理解。在程序完成之前，读者应分清“法案正在推进”与“计划已经延期”是两回事；据报道的年底到期日，正是令这个分别变得重要的原因。",
         "<div class=\"article-callout\"><strong>原文出处：</strong>本篇快讯通过公开 RSS 自动汇总自 <strong>iGaming Business</strong>。<a href=\"https://igamingbusiness.com/finance/ac-pilot-extension/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">前往阅读完整原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/nb-no/sok/broadwalk/"
   },
   {
     "slug": "igamingbusiness-ex-nba-forward-ed-davis-facing-up-to-41-months-for-assisting-beasley",
@@ -1545,7 +1569,7 @@ window.ARTICLES_DATA = [
     "date": "2026-12-11",
     "readTime": 2,
     "author": "iGaming Business Wire",
-    "image": "assets/images/wuaXDen3jcQqaMsea6RzCARj7UI.jpg",
+    "image": "https://images.pexels.com/photos/36663499/pexels-photo-36663499.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1400&h=800",
     "affiliateId": "888casino",
     "sourceUrl": "https://igamingbusiness.com/sports-betting/ex-nba-f-ed-davis-facing-up-to-41-months/",
     "sourceName": "iGaming Business",
@@ -1594,7 +1618,8 @@ window.ARTICLES_DATA = [
         "最即时的观察点是判刑结果，包括最终刑期是否接近报道所指的最高 41 个月。除此之外，也要留意篮球或博彩业界会否就诚信监察与球员教育作出回应，以及会否出现更多相关案件。读者同时应分清已报道的事实——认罪与可能刑期——与摘要未有描述的计划细节。在作出更广泛结论之前，需要等待进一步的法庭报道。",
         "<div class=\"article-callout\"><strong>原文出处：</strong>本篇快讯通过公开 RSS 自动汇总自 <strong>iGaming Business</strong>。<a href=\"https://igamingbusiness.com/sports-betting/ex-nba-f-ed-davis-facing-up-to-41-months/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">前往阅读完整原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://cyclingtips.help/tag/outdoor-fitness/page/16/"
   },
   {
     "slug": "igamingbusiness-luckia-adds-euroleague-and-eurocup-to-sports-sponsorship-portfolio-t",
@@ -1604,7 +1629,7 @@ window.ARTICLES_DATA = [
     "date": "2026-12-11",
     "readTime": 1,
     "author": "iGaming Business Wire",
-    "image": "assets/images/23SLJSHLP8fghm0ZemFwbvJAxkQ.jpg",
+    "image": "https://images.pexels.com/photos/14317218/pexels-photo-14317218.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://igamingbusiness.com/marketing-affiliates/luckia-euroleague-eurocup-sports-sponsorship-portfolio-through-2028/",
     "sourceName": "iGaming Business",
@@ -1653,6 +1678,7 @@ window.ARTICLES_DATA = [
         "接下来可留意协议涵盖的赛季期间，合作如何实际呈现，包括 Luckia 品牌出现在哪些位置，以及有什么面向球迷的活动。负责任博彩讯息会否融入这些活动，同样值得观察；随着 2027–28 赛季结束临近，协议会否续约或扩大也是后续焦点。在更多细节公布之前，读者应把这项公布视为合作地位与年期的确认，而不是赞助权益的完整说明。",
         "<div class=\"article-callout\"><strong>原文出处：</strong>本篇快讯通过公开 RSS 自动汇总自 <strong>iGaming Business</strong>。<a href=\"https://igamingbusiness.com/marketing-affiliates/luckia-euroleague-eurocup-sports-sponsorship-portfolio-through-2028/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">前往阅读完整原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/photo-of-a-basketball-player-jumping-to-a-backboard-14317218/"
   }
 ];

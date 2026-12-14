@@ -69,6 +69,12 @@ function t(obj, langCode) {
   return obj[langCode] || obj.en || Object.values(obj)[0] || "";
 }
 
+
+function imgSrc(image) {
+  const src = String(image || "");
+  return /^https?:\/\//.test(src) ? src : `/${src.replace(/^\/+/, "")}`;
+}
+
 function getCategory(slug) {
   return CONFIG.categories.find((c) => c.slug === slug) || CONFIG.categories[0];
 }
@@ -131,7 +137,7 @@ function renderArticleCard(art, lang) {
   return `
     <article class="article-card" data-category="${esc(art.category)}">
       <a href="${base}/articles/${esc(art.slug)}/" class="card-img-wrap">
-        <img src="/${esc(art.image)}" alt="${esc(t(art.title, lang.code))}" loading="lazy" />
+        <img src="${esc(imgSrc(art.image))}" alt="${esc(t(art.title, lang.code))}" loading="lazy" />
       </a>
       <div class="card-body">
         <a href="${base}/topics/${esc(cat.slug)}/" class="kicker">${esc(t(cat.name, lang.code))}</a>
@@ -181,7 +187,7 @@ function renderVideoCard(v, lang) {
   return `
     <div class="video-card" data-yt-id="${esc(v.youtubeId)}">
       <div class="video-thumb-wrap" style="cursor:pointer;">
-        <img src="/${esc(v.thumb)}" alt="${esc(t(v.title, lang.code))}" loading="lazy" />
+        <img src="${esc(imgSrc(v.thumb))}" alt="${esc(t(v.title, lang.code))}" loading="lazy" />
         <div class="video-play-badge">▶</div>
         <span class="video-duration">${esc(v.duration)}</span>
       </div>
@@ -465,7 +471,7 @@ function buildHome(lang) {
           <article class="hero-lead">
             <a href="${base}/articles/${esc(lead.slug)}/">
               <div class="hero-lead-img-wrap">
-                <img src="/${esc(lead.image)}" alt="${esc(t(lead.title, lang.code))}" />
+                <img src="${esc(imgSrc(lead.image))}" alt="${esc(t(lead.title, lang.code))}" />
               </div>
               <span class="kicker">${esc(t(leadCat.name, lang.code))} · ${esc(t(lead.kicker, lang.code))}</span>
               <h1 class="hero-lead-title">${esc(t(lead.title, lang.code))}</h1>
@@ -487,7 +493,7 @@ function buildHome(lang) {
                 return `
                   <a href="${base}/articles/${esc(art.slug)}/" class="stack-card">
                     <div class="stack-thumb">
-                      <img src="/${esc(art.image)}" alt="${esc(t(art.title, lang.code))}" loading="lazy" />
+                      <img src="${esc(imgSrc(art.image))}" alt="${esc(t(art.title, lang.code))}" loading="lazy" />
                     </div>
                     <div>
                       <span class="kicker">${esc(t(c.name, lang.code))}</span>
@@ -697,7 +703,7 @@ function buildArticle(lang, art) {
             </div>
           </header>
 
-          <img src="/${esc(art.image)}" alt="${esc(artTitle)}" class="article-hero-img" />
+          <img src="${esc(imgSrc(art.image))}" alt="${esc(artTitle)}" class="article-hero-img" />
 
           <div class="article-prose">
             ${renderedBody}
@@ -740,7 +746,7 @@ function buildArticle(lang, art) {
     "@type": "NewsArticle",
     headline: artTitle,
     description: artExcerpt,
-    image: [`${SITE_URL}/${art.image}`],
+    image: [imgSrc(art.image).startsWith("http") ? imgSrc(art.image) : `${SITE_URL}${imgSrc(art.image)}`],
     datePublished: `${art.date}T08:00:00Z`,
     dateModified: `${art.date}T08:00:00Z`,
     inLanguage: lang.htmlLang,

@@ -19,20 +19,34 @@ const ROOT = path.resolve(__dirname, "..");
 const ARTICLES_PATH = path.join(ROOT, "data/articles.js");
 const SOURCES_PATH = path.join(ROOT, "data/rss-sources.json");
 
-// Curated local editorial images (fast, zero hotlink/403 risk)
+// Pexels CDN photos (free commercial licence), one per current article.
+// New wire items take the least-used image in the pool so the homepage
+// does not repeat the same picture across neighbouring cards.
 const FALLBACK_IMAGES = [
-  "assets/images/RiUzXlxRoEcQtD7ggZncorb6c.jpg",
-  "assets/images/23SLJSHLP8fghm0ZemFwbvJAxkQ.jpg",
-  "assets/images/l2ytpi6kgJqvVIDlnLPpCNJdM.jpg",
-  "assets/images/yRnwDFGJUBGZZDCzwNxv3C8pX3s.jpg",
-  "assets/images/UswQG1PoFUAGMzStSAQ2fcteHo.jpg",
-  "assets/images/xjxvPXAdq901BsY3EzIHo3dmcQ.jpg",
-  "assets/images/daMWmyqV6wDe7vV9N5C20XG8mA.jpg",
-  "assets/images/LwLuE51Qsjk41uNrFHhKczNjzA.jpg",
-  "assets/images/cADFdmW8lVdJIIGro3UZmtx1Zlw.jpg",
-  "assets/images/wuaXDen3jcQqaMsea6RzCARj7UI.jpg",
-  "assets/images/9DELZ9KqtDxGUunTANoMCrxlufE.jpg",
-  "assets/images/1i88oZRtN2aenLyo1oMNEveiyvc.jpg"
+  "https://images.pexels.com/photos/31160152/pexels-photo-31160152/free-photo-of-vibrant-football-match-at-night-stadium.jpeg?auto=compress&cs=tinysrgb&w=1400",
+  "https://images.pexels.com/photos/24643920/pexels-photo-24643920.jpeg?auto=compress&cs=tinysrgb&w=1400",
+  "https://images.pexels.com/photos/24709179/pexels-photo-24709179.jpeg?auto=compress&cs=tinysrgb&w=1400",
+  "https://images.pexels.com/photos/5833747/pexels-photo-5833747.jpeg?auto=compress&cs=tinysrgb&w=1400",
+  "https://images.pexels.com/photos/7594190/pexels-photo-7594190.jpeg?auto=compress&cs=tinysrgb&w=1400",
+  "https://images.pexels.com/photos/9072321/pexels-photo-9072321.jpeg?auto=compress&cs=tinysrgb&w=1400",
+  "https://images.pexels.com/photos/7821937/pexels-photo-7821937.jpeg?auto=compress&cs=tinysrgb&w=1400",
+  "https://images.pexels.com/photos/7594177/pexels-photo-7594177.jpeg?auto=compress&cs=tinysrgb&w=1400",
+  "https://images.pexels.com/photos/5900186/pexels-photo-5900186.jpeg?auto=compress&cs=tinysrgb&w=1400",
+  "https://images.pexels.com/photos/3657154/pexels-photo-3657154.jpeg?auto=compress&cs=tinysrgb&w=1400",
+  "https://images.pexels.com/photos/3645005/pexels-photo-3645005.jpeg?auto=compress&cs=tinysrgb&w=1400",
+  "https://images.pexels.com/photos/6507967/pexels-photo-6507967.jpeg?auto=compress&cs=tinysrgb&w=1400",
+  "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+  "https://images.pexels.com/photos/8412720/pexels-photo-8412720.jpeg?auto=compress&cs=tinysrgb&w=1400",
+  "https://images.pexels.com/photos/12705128/pexels-photo-12705128.jpeg?auto=compress&cs=tinysrgb&w=1400",
+  "https://images.pexels.com/photos/7821761/pexels-photo-7821761.jpeg?auto=compress&cs=tinysrgb&w=1400",
+  "https://images.pexels.com/photos/17408748/pexels-photo-17408748.jpeg?auto=compress&cs=tinysrgb&w=1400",
+  "https://images.pexels.com/photos/13179775/pexels-photo-13179775.jpeg?auto=compress&cs=tinysrgb&w=1400",
+  "https://images.pexels.com/photos/6248959/pexels-photo-6248959.jpeg?auto=compress&cs=tinysrgb&w=1400",
+  "https://images.pexels.com/photos/11742808/pexels-photo-11742808.jpeg?auto=compress&cs=tinysrgb&w=1400",
+  "https://images.pexels.com/photos/23391604/pexels-photo-23391604.jpeg?auto=compress&cs=tinysrgb&w=1400",
+  "https://images.pexels.com/photos/10543158/pexels-photo-10543158.jpeg?auto=compress&cs=tinysrgb&w=1400",
+  "https://images.pexels.com/photos/36663499/pexels-photo-36663499.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1400&h=800",
+  "https://images.pexels.com/photos/14317218/pexels-photo-14317218.jpeg?auto=compress&cs=tinysrgb&w=1400"
 ];
 
 function loadExistingArticles() {
@@ -96,10 +110,12 @@ function toIsoDate(pubDateStr) {
   return d.toISOString().slice(0, 10);
 }
 
-function pickImage(seedStr) {
+function pickImage(seedStr, usedCounts = new Map()) {
   let hash = 0;
   for (let i = 0; i < seedStr.length; i++) hash = (hash * 31 + seedStr.charCodeAt(i)) >>> 0;
-  return FALLBACK_IMAGES[hash % FALLBACK_IMAGES.length];
+  const minUse = Math.min(...FALLBACK_IMAGES.map((img) => usedCounts.get(img) || 0));
+  const leastUsed = FALLBACK_IMAGES.filter((img) => (usedCounts.get(img) || 0) === minUse);
+  return leastUsed[hash % leastUsed.length];
 }
 
 // Editorial context added to every wire brief so a card never lands as a
@@ -152,7 +168,7 @@ function truncateAtWord(text, max) {
   return (lastSpace > max * 0.6 ? cut.slice(0, lastSpace) : cut).trim() + "...";
 }
 
-function buildArticleFromRss(item, source) {
+function buildArticleFromRss(item, source, usedCounts) {
   const date = toIsoDate(item.pubDate);
   const slug = `${source.id}-${slugify(item.title)}`;
   const fullSummary = item.desc || item.title;
@@ -171,7 +187,7 @@ function buildArticleFromRss(item, source) {
     date,
     readTime,
     author: `${source.name} Wire`,
-    image: pickImage(slug),
+    image: pickImage(slug, usedCounts),
     affiliateId: source.affiliateId || "bet365",
     sourceUrl: safeLink,
     sourceName: source.name,
@@ -220,7 +236,7 @@ function buildArticleFromRss(item, source) {
   };
 }
 
-async function fetchFeed(source, limit) {
+async function fetchFeed(source, limit, usedCounts) {
   const ctrl = new AbortController();
   const timer = setTimeout(() => ctrl.abort(), 12000);
   try {
@@ -231,7 +247,11 @@ async function fetchFeed(source, limit) {
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const xml = await res.text();
     const parsed = parseRssItems(xml).slice(0, limit);
-    return parsed.map((item) => buildArticleFromRss(item, source));
+    return parsed.map((item) => {
+      const art = buildArticleFromRss(item, source, usedCounts);
+      usedCounts.set(art.image, (usedCounts.get(art.image) || 0) + 1);
+      return art;
+    });
   } catch (err) {
     console.warn(`  [WARN] ${source.name} (${source.url}): ${err.message}`);
     return [];
@@ -251,7 +271,9 @@ async function main() {
   const limit = cfg.maxItemsPerFeed || 3;
   console.log(`Fetching ${enabledSources.length} RSS feeds (max ${limit}/feed)...`);
 
-  const results = await Promise.all(enabledSources.map((s) => fetchFeed(s, limit)));
+  const usedCounts = new Map();
+  for (const a of existing) if (a.image) usedCounts.set(a.image, (usedCounts.get(a.image) || 0) + 1);
+  const results = await Promise.all(enabledSources.map((s) => fetchFeed(s, limit, usedCounts)));
   const incoming = [];
   for (const batch of results) {
     for (const art of batch) {

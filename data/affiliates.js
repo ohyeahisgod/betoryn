@@ -118,7 +118,7 @@ window.VIDEOS_DATA = [
   {
     id: "v-betting-odds-explained",
     duration: "08:59",
-    thumb: "assets/images/wuaXDen3jcQqaMsea6RzCARj7UI.jpg",
+    thumb: "https://i.ytimg.com/vi/nSY2Hdpccm0/hqdefault.jpg",
     category: "sports-betting",
     youtubeId: "nSY2Hdpccm0",
     title: {
@@ -130,7 +130,7 @@ window.VIDEOS_DATA = [
   {
     id: "v-how-slots-work",
     duration: "11:55",
-    thumb: "assets/images/9DELZ9KqtDxGUunTANoMCrxlufE.jpg",
+    thumb: "https://i.ytimg.com/vi/tcuk_R_ZbaE/hqdefault.jpg",
     category: "slots-games",
     youtubeId: "tcuk_R_ZbaE",
     title: {
@@ -142,7 +142,7 @@ window.VIDEOS_DATA = [
   {
     id: "v-casino-maths-rtp",
     duration: "11:37",
-    thumb: "assets/images/1i88oZRtN2aenLyo1oMNEveiyvc.jpg",
+    thumb: "https://i.ytimg.com/vi/s9fzMDzadtA/hqdefault.jpg",
     category: "online-casino",
     youtubeId: "s9fzMDzadtA",
     title: {

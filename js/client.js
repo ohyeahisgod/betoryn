@@ -175,7 +175,7 @@
               return `
                 <article class="article-card">
                   <a href="/${langSlug}/articles/${a.slug}/" class="card-img-wrap">
-                    <img src="/${a.image}" alt="${title}" loading="lazy" />
+                    <img src="${/^https?:\/\//.test(a.image) ? a.image : "/" + a.image}" alt="${title}" loading="lazy" />
                   </a>
                   <div class="card-body">
                     <a href="/${langSlug}/topics/${a.category}/" class="kicker">${catName}</a>
