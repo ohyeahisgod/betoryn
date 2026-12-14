@@ -186,21 +186,21 @@ function buildArticleFromRss(item, source, usedCounts) {
     breaking: false,
     date,
     readTime,
-    author: `${source.name} Wire`,
+    author: "BETORYN 編輯部",
     image: pickImage(slug, usedCounts),
     affiliateId: source.affiliateId || "bet365",
     sourceUrl: safeLink,
     sourceName: source.name,
-    tags: [source.name, source.category, "News Wire"],
+    tags: [source.category, "News Wire"],
     title: {
       en: item.title,
-      "zh-TW": `[${source.name}] ${item.title}`,
-      "zh-CN": `[${source.name}] ${item.title}`
+      "zh-TW": item.title,
+      "zh-CN": item.title
     },
     kicker: {
-      en: `${source.name.toUpperCase()} WIRE`,
-      "zh-TW": `${source.name} 即時快訊`,
-      "zh-CN": `${source.name} 即时快讯`
+      en: "NEWS WIRE",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
     },
     excerpt: {
       en: rawSummary,

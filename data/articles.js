@@ -788,25 +788,24 @@ window.ARTICLES_DATA = [
     "breaking": false,
     "date": "2026-12-14",
     "readTime": 1,
-    "author": "BBC Sport Wire",
+    "author": "BETORYN 編輯部",
     "image": "https://images.pexels.com/photos/3657154/pexels-photo-3657154.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/cricket/articles/cr62p1g19n0jo?at_medium=RSS&at_campaign=rss",
     "sourceName": "BBC Sport",
     "tags": [
-      "BBC Sport",
       "sports-betting",
       "News Wire"
     ],
     "title": {
       "en": "Battles England must win to have any chance of beating SA",
-      "zh-TW": "[BBC Sport] 英格蘭想在南非贏下測試賽系列，必須先攻克的幾場關鍵對決",
-      "zh-CN": "[BBC Sport] 英格兰想在南非赢下测试赛系列，必须先攻克的几场关键对决"
+      "zh-TW": "英格蘭想在南非贏下測試賽系列，必須先攻克的幾場關鍵對決",
+      "zh-CN": "英格兰想在南非赢下测试赛系列，必须先攻克的几场关键对决"
     },
     "kicker": {
-      "en": "BBC SPORT WIRE",
-      "zh-TW": "BBC Sport 即時快訊",
-      "zh-CN": "BBC Sport 即时快讯"
+      "en": "NEWS WIRE",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
     },
     "excerpt": {
       "en": "England face a difficult task if they are to win another Test series in South Africa, and BBC Sport identifies the key battles they must come through to have any realistic chance.",
@@ -848,25 +847,24 @@ window.ARTICLES_DATA = [
     "breaking": false,
     "date": "2026-12-14",
     "readTime": 1,
-    "author": "BBC Sport Wire",
+    "author": "BETORYN 編輯部",
     "image": "https://images.pexels.com/photos/3645005/pexels-photo-3645005.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/rugby-union/articles/c9n70dez2v31o?at_medium=RSS&at_campaign=rss",
     "sourceName": "BBC Sport",
     "tags": [
-      "BBC Sport",
       "sports-betting",
       "News Wire"
     ],
     "title": {
       "en": "New Zealand superstar Barrett to join Bristol",
-      "zh-TW": "[BBC Sport] 紐西蘭巨星 Barrett 將加盟 Bristol，征戰英格蘭 Prem Rugby",
-      "zh-CN": "[BBC Sport] 新西兰巨星 Barrett 将加盟 Bristol，征战英格兰 Prem Rugby"
+      "zh-TW": "紐西蘭巨星 Barrett 將加盟 Bristol，征戰英格蘭 Prem Rugby",
+      "zh-CN": "新西兰巨星 Barrett 将加盟 Bristol，征战英格兰 Prem Rugby"
     },
     "kicker": {
-      "en": "BBC SPORT WIRE",
-      "zh-TW": "BBC Sport 即時快訊",
-      "zh-CN": "BBC Sport 即时快讯"
+      "en": "NEWS WIRE",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
     },
     "excerpt": {
       "en": "Bristol Bears have announced a deal to bring New Zealand star Beauden Barrett to English Prem Rugby next season.",
@@ -908,25 +906,24 @@ window.ARTICLES_DATA = [
     "breaking": false,
     "date": "2026-12-13",
     "readTime": 1,
-    "author": "BBC Sport Wire",
+    "author": "BETORYN 編輯部",
     "image": "https://images.pexels.com/photos/6507967/pexels-photo-6507967.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo?at_medium=RSS&at_campaign=rss",
     "sourceName": "BBC Sport",
     "tags": [
-      "BBC Sport",
       "sports-betting",
       "News Wire"
     ],
     "title": {
       "en": "Defensive shambles and missed chances - Man Utd survival in serious doubt",
-      "zh-TW": "[BBC Sport] 防守一團亂、機會又浪費——曼聯的保級前景亮起紅燈",
-      "zh-CN": "[BBC Sport] 防守一团乱、机会又浪费——曼联的保级前景亮起红灯"
+      "zh-TW": "防守一團亂、機會又浪費——曼聯的保級前景亮起紅燈",
+      "zh-CN": "防守一团乱、机会又浪费——曼联的保级前景亮起红灯"
     },
     "kicker": {
-      "en": "BBC SPORT WIRE",
-      "zh-TW": "BBC Sport 即時快訊",
-      "zh-CN": "BBC Sport 即时快讯"
+      "en": "NEWS WIRE",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
     },
     "excerpt": {
       "en": "Manchester United are facing the real prospect of being bottom of the Premier League on Christmas Day, with defensive problems and missed chances leaving their survival in serious doubt.",
@@ -968,25 +965,24 @@ window.ARTICLES_DATA = [
     "breaking": false,
     "date": "2026-12-13",
     "readTime": 2,
-    "author": "CasinoBeats Wire",
+    "author": "BETORYN 編輯部",
     "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://casinobeats.com/2026/12/13/flutter-moves-paddy-power-and-sky-bingo-off-playtech-onto-in-house-tombola-network/",
     "sourceName": "CasinoBeats",
     "tags": [
-      "CasinoBeats",
       "slots-games",
       "News Wire"
     ],
     "title": {
       "en": "Flutter moves Paddy Power and Sky Bingo off Playtech onto in-house tombola network",
-      "zh-TW": "[CasinoBeats] Flutter 把 Paddy Power 與 Sky Bingo 從 Playtech 遷移到自家 tombola 平台",
-      "zh-CN": "[CasinoBeats] Flutter 把 Paddy Power 与 Sky Bingo 从 Playtech 迁移到自家 tombola 平台"
+      "zh-TW": "Flutter 把 Paddy Power 與 Sky Bingo 從 Playtech 遷移到自家 tombola 平台",
+      "zh-CN": "Flutter 把 Paddy Power 与 Sky Bingo 从 Playtech 迁移到自家 tombola 平台"
     },
     "kicker": {
-      "en": "CASINOBEATS WIRE",
-      "zh-TW": "CasinoBeats 即時快訊",
-      "zh-CN": "CasinoBeats 即时快讯"
+      "en": "NEWS WIRE",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
     },
     "excerpt": {
       "en": "Flutter has moved Paddy Power Bingo and Sky Bingo off Playtech technology and onto its own tombola platform, weeks after quietly closing Betfair Bingo, pooling bingo players across its brands on technology it owns.",
@@ -1028,25 +1024,24 @@ window.ARTICLES_DATA = [
     "breaking": false,
     "date": "2026-12-13",
     "readTime": 1,
-    "author": "Focus Gaming News Wire",
+    "author": "BETORYN 編輯部",
     "image": "https://images.pexels.com/photos/8412720/pexels-photo-8412720.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://focusgn.com/azerbaijan-online-casino-restrictions",
     "sourceName": "Focus Gaming News",
     "tags": [
-      "Focus Gaming News",
       "online-casino",
       "News Wire"
     ],
     "title": {
       "en": "Azerbaijan moves to tighten online casino ban and set new taxes",
-      "zh-TW": "[Focus Gaming News] 亞塞拜然擬收緊線上賭場禁令，並訂定新稅制",
-      "zh-CN": "[Focus Gaming News] 阿塞拜疆拟收紧线上赌场禁令，并订定新税制"
+      "zh-TW": "亞塞拜然擬收緊線上賭場禁令，並訂定新稅制",
+      "zh-CN": "阿塞拜疆拟收紧线上赌场禁令，并订定新税制"
     },
     "kicker": {
-      "en": "FOCUS GAMING NEWS WIRE",
-      "zh-TW": "Focus Gaming News 即時快訊",
-      "zh-CN": "Focus Gaming News 即时快讯"
+      "en": "NEWS WIRE",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
     },
     "excerpt": {
       "en": "Azerbaijan is considering legislative amendments to strengthen restrictions on online gambling, with proposed reforms introducing new obligations for telecommunications providers, age restrictions and a revised casino tax regime.",
@@ -1088,25 +1083,24 @@ window.ARTICLES_DATA = [
     "breaking": false,
     "date": "2026-12-12",
     "readTime": 1,
-    "author": "CasinoBeats Wire",
+    "author": "BETORYN 編輯部",
     "image": "https://images.pexels.com/photos/12705128/pexels-photo-12705128.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://casinobeats.com/2026/12/12/fdj-united-quits-dutch-market-with-zebet-and-zeturf-leaving-unibet-as-its-only-brand/",
     "sourceName": "CasinoBeats",
     "tags": [
-      "CasinoBeats",
       "slots-games",
       "News Wire"
     ],
     "title": {
       "en": "FDJ United quits Dutch market with ZEbet and ZEturf, leaving Unibet as its only brand",
-      "zh-TW": "[CasinoBeats] FDJ United 退出荷蘭市場，ZEbet 與 ZEturf 將關閉，僅留 Unibet",
-      "zh-CN": "[CasinoBeats] FDJ United 退出荷兰市场，ZEbet 与 ZEturf 将关闭，仅留 Unibet"
+      "zh-TW": "FDJ United 退出荷蘭市場，ZEbet 與 ZEturf 將關閉，僅留 Unibet",
+      "zh-CN": "FDJ United 退出荷兰市场，ZEbet 与 ZEturf 将关闭，仅留 Unibet"
     },
     "kicker": {
-      "en": "CASINOBEATS WIRE",
-      "zh-TW": "CasinoBeats 即時快訊",
-      "zh-CN": "CasinoBeats 即时快讯"
+      "en": "NEWS WIRE",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
     },
     "excerpt": {
       "en": "FDJ United reportedly plans to let its Dutch licences lapse and close ZEbet and ZEturf online after steep tax rises and a sharp fall in Dutch revenue, leaving Unibet as its only brand in the market.",
@@ -1148,25 +1142,24 @@ window.ARTICLES_DATA = [
     "breaking": false,
     "date": "2026-12-12",
     "readTime": 1,
-    "author": "Focus Gaming News Wire",
+    "author": "BETORYN 編輯部",
     "image": "https://images.pexels.com/photos/7821761/pexels-photo-7821761.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://focusgn.com/betblocker-unlicensed-gambling-survey",
     "sourceName": "Focus Gaming News",
     "tags": [
-      "Focus Gaming News",
       "online-casino",
       "News Wire"
     ],
     "title": {
       "en": "BetBlocker study finds major gaps in checks on unlicensed gambling sites",
-      "zh-TW": "[Focus Gaming News] BetBlocker 研究：無牌博彩網站的查核存在重大缺口",
-      "zh-CN": "[Focus Gaming News] BetBlocker 研究：无牌博彩网站的查核存在重大缺口"
+      "zh-TW": "BetBlocker 研究：無牌博彩網站的查核存在重大缺口",
+      "zh-CN": "BetBlocker 研究：无牌博彩网站的查核存在重大缺口"
     },
     "kicker": {
-      "en": "FOCUS GAMING NEWS WIRE",
-      "zh-TW": "Focus Gaming News 即時快訊",
-      "zh-CN": "Focus Gaming News 即时快讯"
+      "en": "NEWS WIRE",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
     },
     "excerpt": {
       "en": "A survey of BetBlocker users in Great Britain reportedly found significant gaps in awareness of gambling licensing, with many offshore-site users either not checking an operator's status or not knowing how to do so.",
@@ -1208,25 +1201,24 @@ window.ARTICLES_DATA = [
     "breaking": false,
     "date": "2026-12-12",
     "readTime": 1,
-    "author": "Focus Gaming News Wire",
+    "author": "BETORYN 編輯部",
     "image": "https://images.pexels.com/photos/17408748/pexels-photo-17408748.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://focusgn.com/povaamo-finland-prediction-market-licence",
     "sourceName": "Focus Gaming News",
     "tags": [
-      "Focus Gaming News",
       "online-casino",
       "News Wire"
     ],
     "title": {
       "en": "Povaamo tests Finland’s gambling laws with prediction market licence bid",
-      "zh-TW": "[Focus Gaming News] Povaamo 申請預測市場牌照，測試芬蘭博彩法規邊界",
-      "zh-CN": "[Focus Gaming News] Povaamo 申请预测市场牌照，测试芬兰博彩法规边界"
+      "zh-TW": "Povaamo 申請預測市場牌照，測試芬蘭博彩法規邊界",
+      "zh-CN": "Povaamo 申请预测市场牌照，测试芬兰博彩法规边界"
     },
     "kicker": {
-      "en": "FOCUS GAMING NEWS WIRE",
-      "zh-TW": "Focus Gaming News 即時快訊",
-      "zh-CN": "Focus Gaming News 即时快讯"
+      "en": "NEWS WIRE",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
     },
     "excerpt": {
       "en": "Finnish startup Povaamo has reportedly applied for a gambling licence to offer real-money event contracts, as Finland prepares to open its online gambling market.",
@@ -1268,25 +1260,24 @@ window.ARTICLES_DATA = [
     "breaking": false,
     "date": "2026-12-11",
     "readTime": 1,
-    "author": "SBC News Wire",
+    "author": "BETORYN 編輯部",
     "image": "https://images.pexels.com/photos/13179775/pexels-photo-13179775.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://sbcnews.co.uk/features/2026/12/11/littler-world-champion-odds/",
     "sourceName": "SBC News",
     "tags": [
-      "SBC News",
       "sports-betting",
       "News Wire"
     ],
     "title": {
       "en": "Bookies Corner: “A lot of interest” in Luke Littler’s price to win 2027 World Championship",
-      "zh-TW": "[SBC News] 莊家視角：Luke Littler 奪 2027 年世界冠軍賠率引來大量關注",
-      "zh-CN": "[SBC News] 庄家视角：Luke Littler 夺 2027 年世界冠军赔率引来大量关注"
+      "zh-TW": "莊家視角：Luke Littler 奪 2027 年世界冠軍賠率引來大量關注",
+      "zh-CN": "庄家视角：Luke Littler 夺 2027 年世界冠军赔率引来大量关注"
     },
     "kicker": {
-      "en": "SBC NEWS WIRE",
-      "zh-TW": "SBC News 即時快訊",
-      "zh-CN": "SBC News 即时快讯"
+      "en": "NEWS WIRE",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
     },
     "excerpt": {
       "en": "Bookmakers reportedly see strong interest in Luke Littler's price to win the 2027 PDC World Championship, a flagship darts event expected to be bigger than ever after moving within Alexandra Palace to the Great Hall.",
@@ -1328,25 +1319,24 @@ window.ARTICLES_DATA = [
     "breaking": false,
     "date": "2026-12-11",
     "readTime": 1,
-    "author": "SBC News Wire",
+    "author": "BETORYN 編輯部",
     "image": "https://images.pexels.com/photos/6248959/pexels-photo-6248959.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://sbcnews.co.uk/features/2026/12/11/wall-street-football-prop/",
     "sourceName": "SBC News",
     "tags": [
-      "SBC News",
       "sports-betting",
       "News Wire"
     ],
     "title": {
       "en": "Wall Street Football: When football data disagrees, who decides the winning bet?",
-      "zh-TW": "[SBC News] Wall Street Football：當足球數據不一致，誰決定注單輸贏？",
-      "zh-CN": "[SBC News] Wall Street Football：当足球数据不一致，谁决定注单输赢？"
+      "zh-TW": "Wall Street Football：當足球數據不一致，誰決定注單輸贏？",
+      "zh-CN": "Wall Street Football：当足球数据不一致，谁决定注单输赢？"
     },
     "kicker": {
-      "en": "SBC NEWS WIRE",
-      "zh-TW": "SBC News 即時快訊",
-      "zh-CN": "SBC News 即时快讯"
+      "en": "NEWS WIRE",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
     },
     "excerpt": {
       "en": "Wall Street Football product owner Filippo Celleno examines why football player prop settlement is complex, how statistical discrepancies challenge sportsbooks, and why operators should look beyond pricing.",
@@ -1388,25 +1378,24 @@ window.ARTICLES_DATA = [
     "breaking": false,
     "date": "2026-12-11",
     "readTime": 2,
-    "author": "SBC News Wire",
+    "author": "BETORYN 編輯部",
     "image": "https://images.pexels.com/photos/11742808/pexels-photo-11742808.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://sbcnews.co.uk/asia/2026/12/11/vietnam-online-betting/",
     "sourceName": "SBC News",
     "tags": [
-      "SBC News",
       "sports-betting",
       "News Wire"
     ],
     "title": {
       "en": "Vietnam targets 2027 to launch five-year betting pilot",
-      "zh-TW": "[SBC News] 越南目標 2027 年推出五年期博彩試點",
-      "zh-CN": "[SBC News] 越南目标 2027 年推出五年期博彩试点"
+      "zh-TW": "越南目標 2027 年推出五年期博彩試點",
+      "zh-CN": "越南目标 2027 年推出五年期博彩试点"
     },
     "kicker": {
-      "en": "SBC NEWS WIRE",
-      "zh-TW": "SBC News 即時快訊",
-      "zh-CN": "SBC News 即时快讯"
+      "en": "NEWS WIRE",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
     },
     "excerpt": {
       "en": "Vietnam could open a licensed pilot for international football betting, with a finance-ministry draft expected to be finalised and approved in 2027 for a five-year trial.",
@@ -1448,25 +1437,24 @@ window.ARTICLES_DATA = [
     "breaking": false,
     "date": "2026-12-11",
     "readTime": 2,
-    "author": "CasinoBeats Wire",
+    "author": "BETORYN 編輯部",
     "image": "https://images.pexels.com/photos/23391604/pexels-photo-23391604.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://casinobeats.com/2026/12/11/portugals-psd-reverses-promise-and-votes-down-all-six-online-gambling-reform-bills/",
     "sourceName": "CasinoBeats",
     "tags": [
-      "CasinoBeats",
       "slots-games",
       "News Wire"
     ],
     "title": {
       "en": "Portugal’s PSD reverses promise and votes down all six online gambling reform bills",
-      "zh-TW": "[CasinoBeats] 葡萄牙 PSD 改變承諾，否決全部六項線上博彩改革法案",
-      "zh-CN": "[CasinoBeats] 葡萄牙 PSD 改变承诺，否决全部六项线上博彩改革法案"
+      "zh-TW": "葡萄牙 PSD 改變承諾，否決全部六項線上博彩改革法案",
+      "zh-CN": "葡萄牙 PSD 改变承诺，否决全部六项线上博彩改革法案"
     },
     "kicker": {
-      "en": "CASINOBEATS WIRE",
-      "zh-TW": "CasinoBeats 即時快訊",
-      "zh-CN": "CasinoBeats 即时快讯"
+      "en": "NEWS WIRE",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
     },
     "excerpt": {
       "en": "Portugal's ruling PSD and CDS-PP rejected all six opposition bills to reform the 2015 online gambling law, a day after the PSD said they could go to committee.",
@@ -1508,25 +1496,24 @@ window.ARTICLES_DATA = [
     "breaking": false,
     "date": "2026-12-11",
     "readTime": 1,
-    "author": "iGaming Business Wire",
+    "author": "BETORYN 編輯部",
     "image": "https://images.pexels.com/photos/10543158/pexels-photo-10543158.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://igamingbusiness.com/finance/ac-pilot-extension/",
     "sourceName": "iGaming Business",
     "tags": [
-      "iGaming Business",
       "online-casino",
       "News Wire"
     ],
     "title": {
       "en": "Atlantic City PILOT extension bill advances as end-of-year expiration looms",
-      "zh-TW": "[iGaming Business] 大西洋城 PILOT 延期法案推進，年底到期壓力迫近",
-      "zh-CN": "[iGaming Business] 大西洋城 PILOT 延期法案推进，年底到期压力迫近"
+      "zh-TW": "大西洋城 PILOT 延期法案推進，年底到期壓力迫近",
+      "zh-CN": "大西洋城 PILOT 延期法案推进，年底到期压力迫近"
     },
     "kicker": {
-      "en": "IGAMING BUSINESS WIRE",
-      "zh-TW": "iGaming Business 即時快訊",
-      "zh-CN": "iGaming Business 即时快讯"
+      "en": "NEWS WIRE",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
     },
     "excerpt": {
       "en": "New Jersey lawmakers are advancing a bill to extend Atlantic City's casino PILOT programme before it expires at year-end.",
@@ -1568,25 +1555,24 @@ window.ARTICLES_DATA = [
     "breaking": false,
     "date": "2026-12-11",
     "readTime": 2,
-    "author": "iGaming Business Wire",
+    "author": "BETORYN 編輯部",
     "image": "https://images.pexels.com/photos/36663499/pexels-photo-36663499.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1400&h=800",
     "affiliateId": "888casino",
     "sourceUrl": "https://igamingbusiness.com/sports-betting/ex-nba-f-ed-davis-facing-up-to-41-months/",
     "sourceName": "iGaming Business",
     "tags": [
-      "iGaming Business",
       "online-casino",
       "News Wire"
     ],
     "title": {
       "en": "Ex-NBA forward Ed Davis facing up to 41 months for assisting Beasley prop scheme",
-      "zh-TW": "[iGaming Business] 前 NBA 前鋒 Ed Davis 涉協助 Beasley 特殊投注計劃，面臨最高 41 個月刑期",
-      "zh-CN": "[iGaming Business] 前 NBA 前锋 Ed Davis 涉协助 Beasley 特殊投注计划，面临最高 41 个月刑期"
+      "zh-TW": "前 NBA 前鋒 Ed Davis 涉協助 Beasley 特殊投注計劃，面臨最高 41 個月刑期",
+      "zh-CN": "前 NBA 前锋 Ed Davis 涉协助 Beasley 特殊投注计划，面临最高 41 个月刑期"
     },
     "kicker": {
-      "en": "IGAMING BUSINESS WIRE",
-      "zh-TW": "iGaming Business 即時快訊",
-      "zh-CN": "iGaming Business 即时快讯"
+      "en": "NEWS WIRE",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
     },
     "excerpt": {
       "en": "Former NBA forward Ed Davis faces up to 41 months after pleading guilty in Brooklyn, the fourth ex-NBA player to do so in a gambling-related case since early 2024.",
@@ -1628,25 +1614,24 @@ window.ARTICLES_DATA = [
     "breaking": false,
     "date": "2026-12-11",
     "readTime": 1,
-    "author": "iGaming Business Wire",
+    "author": "BETORYN 編輯部",
     "image": "https://images.pexels.com/photos/14317218/pexels-photo-14317218.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://igamingbusiness.com/marketing-affiliates/luckia-euroleague-eurocup-sports-sponsorship-portfolio-through-2028/",
     "sourceName": "iGaming Business",
     "tags": [
-      "iGaming Business",
       "online-casino",
       "News Wire"
     ],
     "title": {
       "en": "Luckia adds EuroLeague and EuroCup to sports sponsorship portfolio through 2028",
-      "zh-TW": "[iGaming Business] Luckia 體育贊助組合加入 EuroLeague 與 EuroCup，合作至 2028 年",
-      "zh-CN": "[iGaming Business] Luckia 体育赞助组合加入 EuroLeague 与 EuroCup，合作至 2028 年"
+      "zh-TW": "Luckia 體育贊助組合加入 EuroLeague 與 EuroCup，合作至 2028 年",
+      "zh-CN": "Luckia 体育赞助组合加入 EuroLeague 与 EuroCup，合作至 2028 年"
     },
     "kicker": {
-      "en": "IGAMING BUSINESS WIRE",
-      "zh-TW": "iGaming Business 即時快訊",
-      "zh-CN": "iGaming Business 即时快讯"
+      "en": "NEWS WIRE",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
     },
     "excerpt": {
       "en": "Spanish entertainment and betting group Luckia will be an Official Partner of the EuroLeague and EuroCup in Spain until the end of the 2027–28 season.",
