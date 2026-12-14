@@ -419,8 +419,8 @@ ${mainHtml}
   </div>
 
   <script>window.__BETORYN_TICKER__ = ${JSON.stringify(tickerItems)};</script>
-  <script src="/js/ads-config.js?v=20261214-ads-live"></script>
-  <script src="/js/ads-manager.js?v=20261214-ads-live"></script>
+  <script src="/js/ads-config.js?v=20261214-adsterra-only"></script>
+  <script src="/js/ads-manager.js?v=20261214-adsterra-only"></script>
   <script src="/js/client.js?v=20261214-ads-live" defer></script>
 </body>
 </html>`;

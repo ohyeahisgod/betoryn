@@ -1,5 +1,5 @@
 /* ==========================================================================
-   BETORYN Monetization & Ad Network Configuration (ExoClick + Adsterra)
+   BETORYN Monetization & Ad Network Configuration (Adsterra only)
    --------------------------------------------------------------------------
    使用方式：
    1. 預設 mode: "preview" 會在畫面上顯示漂亮的廣告版位預覽框（方便排版檢查）。
@@ -34,7 +34,7 @@ window.ADS_CONFIG = {
     // 1. 頁首頂部橫幅（桌機 728x90 / 手機 320x50）
     header_leaderboard: {
       enabled: true,
-      network: "exoclick", // 可切換 'exoclick' 或 'adsterra'
+      network: "adsterra",
       format: "leaderboard",
       desktopSize: "728x90",
       mobileSize: "320x50",
@@ -43,8 +43,8 @@ window.ADS_CONFIG = {
         className: "eas6a97888e2"
       },
       adsterra: {
-        key: "YOUR_ADSTERRA_728X90_KEY",
-        invokeUrl: "https://www.highperformanceformat.com/YOUR_ADSTERRA_728X90_KEY/invoke.js",
+        key: "eb18761cc4e7d26135a70eaf058b09ac", // Adsterra betoryn_header_728x90
+        invokeUrl: "https://bauval.org/22/eb18761cc4e7d26135a70eaf058b09ac",
         width: 728,
         height: 90
       }
@@ -72,7 +72,7 @@ window.ADS_CONFIG = {
     // 3. 首頁原生推薦廣告（Native Widget — 與新聞卡片融合，點擊率高）
     home_native_feed: {
       enabled: true,
-      network: "exoclick",
+      network: "adsterra",
       format: "native",
       desktopSize: "Native 4-Column",
       mobileSize: "Native 2-Column",
@@ -81,15 +81,15 @@ window.ADS_CONFIG = {
         className: "eas6a97888e14"
       },
       adsterra: {
-        containerId: "container-YOUR_ADSTERRA_NATIVE_ID",
-        scriptUrl: "https://pl00000000.effectivegatecpm.com/YOUR_ADSTERRA_NATIVE_ID/invoke.js"
+        containerId: "container-0d9e84c52bf8f0c799002dddcf404e78", // Adsterra Native Banner (shared unit)
+        scriptUrl: "https://bauval.org/21/0d9e84c52bf8f0c799002dddcf404e78"
       }
     },
 
     // 4. 文章內文中段橫幅（讀者閱讀至 40% 處曝光，RPM 最高）
     article_mid_banner: {
       enabled: true,
-      network: "exoclick",
+      network: "adsterra",
       format: "leaderboard",
       desktopSize: "728x90",
       mobileSize: "300x250",
@@ -98,8 +98,8 @@ window.ADS_CONFIG = {
         className: "eas6a97888e2"
       },
       adsterra: {
-        key: "YOUR_ADSTERRA_IN_ARTICLE_KEY",
-        invokeUrl: "https://www.highperformanceformat.com/YOUR_ADSTERRA_IN_ARTICLE_KEY/invoke.js",
+        key: "eb18761cc4e7d26135a70eaf058b09ac", // Adsterra Banner 728x90 (shared unit)
+        invokeUrl: "https://bauval.org/22/eb18761cc4e7d26135a70eaf058b09ac",
         width: 728,
         height: 90
       }
@@ -125,7 +125,7 @@ window.ADS_CONFIG = {
     // 6. 底部固定置頂條（Sticky Banner / 可關閉）
     sticky_footer_bar: {
       enabled: true,
-      network: "exoclick",
+      network: "adsterra",
       format: "sticky",
       desktopSize: "728x90 Sticky",
       mobileSize: "728x90 Sticky",
@@ -134,8 +134,8 @@ window.ADS_CONFIG = {
         className: "eas6a97888e17"
       },
       adsterra: {
-        key: "YOUR_ADSTERRA_STICKY_KEY",
-        invokeUrl: "https://www.highperformanceformat.com/YOUR_ADSTERRA_STICKY_KEY/invoke.js",
+        key: "eb18761cc4e7d26135a70eaf058b09ac", // Adsterra Banner 728x90 (shared unit)
+        invokeUrl: "https://bauval.org/22/eb18761cc4e7d26135a70eaf058b09ac",
         width: 728,
         height: 90
       }
