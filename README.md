@@ -45,3 +45,5 @@ betoryn/
 2. 將 `mode: "preview"` 改為 `mode: "live"`。
 3. 在 `ads.txt` 填入官方提供的 Publisher ID 行並取消註解。
 4. 推送到 GitHub 觸發自動建置上線。
+
+> Production: Cloudflare Pages — https://betoryn.blog/ (auto-deploys on push to `main`).
