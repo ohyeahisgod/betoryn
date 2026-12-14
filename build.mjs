@@ -260,7 +260,7 @@ ${hreflangLinks}
   <link rel="alternate" type="application/rss+xml" title="${esc(CONFIG.brandName)} RSS" href="/rss.xml" />
   <link rel="icon" href="/assets/images/Szrap7FOVoeIylFdkgVFHrzULg.png" />
   <link rel="stylesheet" href="/styles/fonts.css" />
-  <link rel="stylesheet" href="/styles/main.css" />
+  <link rel="stylesheet" href="/styles/main.css?v=20261214-ads-live" />
 ${jsonLdScripts}
 </head>
 <body data-lang="${esc(lang.code)}" data-lang-slug="${esc(lang.slug)}">

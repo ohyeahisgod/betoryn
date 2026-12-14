@@ -1439,7 +1439,7 @@ button, input, select {
 .cookie-banner {
   position: fixed;
   left: 20px;
-  bottom: 84px;
+  bottom: 128px;
   z-index: 1050;
   width: calc(100% - 40px);
   max-width: 420px;

@@ -127,8 +127,8 @@ window.ADS_CONFIG = {
       enabled: true,
       network: "exoclick",
       format: "sticky",
-      desktopSize: "300x250 Sticky",
-      mobileSize: "300x250 Sticky",
+      desktopSize: "728x90 Sticky",
+      mobileSize: "728x90 Sticky",
       exoclick: {
         zoneId: "6134742", // ExoClick betoryn_sticky_footer Sticky Banner
         className: "eas6a97888e17"
