@@ -5,7 +5,7 @@
 
 window.SITE_CONFIG = {
   brandName: "BETORYN",
-  siteUrl: "https://betoryn.com", // 綁定正式網域後可在此修改
+  siteUrl: "https://betoryn.blog", // 正式網域
   defaultLang: "zh-TW", // 'en' | 'zh-TW' | 'zh-CN'
   languages: [
     { code: "en", slug: "en", label: "EN", htmlLang: "en", hreflang: "en", ogLocale: "en_US" },
