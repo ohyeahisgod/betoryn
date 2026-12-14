@@ -10,7 +10,7 @@
 window.ADS_CONFIG = {
   // 'preview' = 顯示版位預覽框（開發/展示用）
   // 'live'    = 正式載入 ExoClick / Adsterra 官方腳本投放真實廣告
-  mode: "preview",
+  mode: "live",
 
   // 全域開關
   enabled: true,
@@ -39,7 +39,7 @@ window.ADS_CONFIG = {
       desktopSize: "728x90",
       mobileSize: "320x50",
       exoclick: {
-        zoneId: "5000001", // ← 替換成你的 ExoClick Banner Zone ID
+        zoneId: "6134734", // ExoClick betoryn_header_leaderboard 728x90
         className: "eas6a97888e2"
       },
       adsterra: {
@@ -77,8 +77,8 @@ window.ADS_CONFIG = {
       desktopSize: "Native 4-Column",
       mobileSize: "Native 2-Column",
       exoclick: {
-        zoneId: "5000003", // ← 替換成你的 ExoClick Native Recommendation Zone ID
-        className: "eas6a97888e20"
+        zoneId: "6134740", // ExoClick betoryn_home_native Recommendation Widget
+        className: "eas6a97888e14"
       },
       adsterra: {
         containerId: "container-YOUR_ADSTERRA_NATIVE_ID",
@@ -94,7 +94,7 @@ window.ADS_CONFIG = {
       desktopSize: "728x90",
       mobileSize: "300x250",
       exoclick: {
-        zoneId: "5000004",
+        zoneId: "6134738", // ExoClick betoryn_article_mid 728x90
         className: "eas6a97888e2"
       },
       adsterra: {
@@ -127,10 +127,10 @@ window.ADS_CONFIG = {
       enabled: true,
       network: "exoclick",
       format: "sticky",
-      desktopSize: "728x90 Sticky",
-      mobileSize: "320x50 Sticky",
+      desktopSize: "300x250 Sticky",
+      mobileSize: "300x250 Sticky",
       exoclick: {
-        zoneId: "5000006",
+        zoneId: "6134742", // ExoClick betoryn_sticky_footer Sticky Banner
         className: "eas6a97888e17"
       },
       adsterra: {
