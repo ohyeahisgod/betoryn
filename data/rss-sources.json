@@ -1,0 +1,54 @@
+{
+  "maxItemsPerFeed": 3,
+  "maxTotalArticles": 45,
+  "sources": [
+    {
+      "id": "sbcnews",
+      "name": "SBC News",
+      "url": "https://sbcnews.co.uk/feed/",
+      "category": "sports-betting",
+      "affiliateId": "betpulse-sports",
+      "enabled": true
+    },
+    {
+      "id": "bbc-sport",
+      "name": "BBC Sport",
+      "url": "https://feeds.bbci.co.uk/sport/rss.xml",
+      "category": "sports-betting",
+      "affiliateId": "betpulse-sports",
+      "enabled": true
+    },
+    {
+      "id": "casinobeats",
+      "name": "CasinoBeats",
+      "url": "https://casinobeats.com/feed/",
+      "category": "slots-games",
+      "affiliateId": "velvet-spin",
+      "enabled": true
+    },
+    {
+      "id": "igamingbusiness",
+      "name": "iGaming Business",
+      "url": "https://igamingbusiness.com/feed/",
+      "category": "online-casino",
+      "affiliateId": "velvet-spin",
+      "enabled": true
+    },
+    {
+      "id": "esportsinsider",
+      "name": "Esports Insider",
+      "url": "https://esportsinsider.com/feed/",
+      "category": "esports-prediction",
+      "affiliateId": "nexus-esports",
+      "enabled": true
+    },
+    {
+      "id": "focusgn",
+      "name": "Focus Gaming News",
+      "url": "https://focusgn.com/feed",
+      "category": "online-casino",
+      "affiliateId": "velvet-spin",
+      "enabled": true
+    }
+  ]
+}

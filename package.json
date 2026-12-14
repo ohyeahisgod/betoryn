@@ -5,6 +5,8 @@
   "description": "BETORYN — B2C trilingual (EN / zh-TW / zh-CN) iGaming, sports betting & casino news portal with SSG SEO and ExoClick / Adsterra monetization.",
   "scripts": {
     "build": "node build.mjs",
+    "fetch:news": "node scripts/fetch-rss.mjs",
+    "sync": "node scripts/fetch-rss.mjs && node build.mjs",
     "preview": "node build.mjs && python3 -m http.server 8090 --directory dist"
   }
 }

@@ -1,0 +1,39 @@
+name: Scheduled RSS News Sync (BETORYN)
+
+on:
+  schedule:
+    # Runs automatically every 12 hours (00:00 and 12:00 UTC)
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-rss:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Fetch latest RSS news & verify SSG build
+        run: |
+          npm run fetch:news
+          npm run build
+
+      - name: Commit & push new articles if updated
+        run: |
+          git config user.name "betoryn-bot"
+          git config user.email "bot@betoryn.com"
+          if git diff --quiet data/articles.js; then
+            echo "No new RSS articles found."
+            exit 0
+          fi
+          git add data/articles.js
+          git commit -m "chore(rss): sync latest sports, casino & esports news"
+          git push
