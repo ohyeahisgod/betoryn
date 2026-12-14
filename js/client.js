@@ -194,5 +194,51 @@
         })
         .catch(() => {});
     }
+
+    // 13. GDPR / ePrivacy Cookie Consent Banner Controller
+    const CONSENT_KEY = "betoryn_consent_v1";
+    const cookieBanner = document.getElementById("cookie-banner");
+    const savedConsent = localStorage.getItem(CONSENT_KEY);
+    window.__BETORYN_CONSENT__ = savedConsent || "pending";
+
+    function saveConsent(level) {
+      localStorage.setItem(CONSENT_KEY, level);
+      window.__BETORYN_CONSENT__ = level;
+      if (cookieBanner) cookieBanner.classList.remove("visible");
+      document.dispatchEvent(new CustomEvent("betoryn:consent", { detail: { level } }));
+    }
+
+    if (cookieBanner && !savedConsent) {
+      cookieBanner.classList.add("visible");
+    }
+
+    const acceptBtn = document.getElementById("cookie-accept-all");
+    const essentialBtn = document.getElementById("cookie-essential-only");
+    const openPrefsBtn = document.getElementById("open-cookie-prefs");
+    if (acceptBtn) acceptBtn.addEventListener("click", () => saveConsent("all"));
+    if (essentialBtn) essentialBtn.addEventListener("click", () => saveConsent("essential"));
+    if (openPrefsBtn && cookieBanner) {
+      openPrefsBtn.addEventListener("click", () => cookieBanner.classList.add("visible"));
+    }
+
+    // 14. Affiliate Outbound Click Tracking Hook (/go/<id>/)
+    document.querySelectorAll("a[data-aff-id]").forEach((link) => {
+      link.addEventListener("click", () => {
+        const affId = link.getAttribute("data-aff-id");
+        const countKey = `betoryn_aff_clicks_${affId}`;
+        const nextCount = Number(localStorage.getItem(countKey) || 0) + 1;
+        localStorage.setItem(countKey, String(nextCount));
+        if (typeof window.gtag === "function") {
+          window.gtag("event", "affiliate_click", {
+            affiliate_id: affId,
+            language: lang,
+            source_path: window.location.pathname
+          });
+        }
+        if (typeof window.plausible === "function") {
+          window.plausible("Affiliate Click", { props: { affiliate: affId, lang } });
+        }
+      });
+    });
   });
 })();

@@ -24,6 +24,7 @@ function loadBrowserData() {
     "data/site-config.js",
     "data/affiliates.js",
     "data/articles.js",
+    "data/legal.js",
     "js/ads-config.js"
   ];
   for (const rel of files) {
@@ -34,11 +35,12 @@ function loadBrowserData() {
     CONFIG: sandbox.window.SITE_CONFIG,
     AFFILIATES: sandbox.window.AFFILIATES_DATA,
     ARTICLES: sandbox.window.ARTICLES_DATA,
+    LEGAL: sandbox.window.LEGAL_DATA,
     ADS_CONFIG: sandbox.window.ADS_CONFIG
   };
 }
 
-const { CONFIG, AFFILIATES, ARTICLES, ADS_CONFIG } = loadBrowserData();
+const { CONFIG, AFFILIATES, ARTICLES, LEGAL, ADS_CONFIG } = loadBrowserData();
 const SITE_URL = (CONFIG.siteUrl || "https://betoryn.com").replace(/\/+$/, "");
 
 function esc(str) {
@@ -151,7 +153,7 @@ function renderAffiliateCard(aff, lang) {
         ${pros.map((p) => `<li>${esc(p)}</li>`).join("")}
       </ul>
       <div class="aff-footer">
-        <a href="${esc(aff.ctaUrl)}" target="_blank" rel="sponsored noopener noreferrer" class="btn-primary btn-accent aff-cta">
+        <a href="/go/${esc(aff.id)}/?src=${esc(lang.slug)}" data-aff-id="${esc(aff.id)}" target="_blank" rel="sponsored nofollow noopener noreferrer" class="btn-primary btn-accent aff-cta">
           ${esc(t(CONFIG.ui.claimBonus, lang.code))}
         </a>
         <span class="aff-tc">${esc(t(aff.tc, lang.code))}</span>
@@ -382,6 +384,10 @@ ${mainHtml}
             <li><a href="${base}/advertise/">${esc(t(CONFIG.ui.adSlotsConfig, lang.code))}</a></li>
             <li><a href="${base}/about/">${esc(t(CONFIG.ui.about, lang.code))}</a></li>
             <li><a href="${base}/responsible-gaming/">${esc(t(CONFIG.ui.responsibleGaming, lang.code))}</a></li>
+            <li><a href="${base}/privacy/">${esc(t(LEGAL.pages.privacy.title, lang.code))}</a></li>
+            <li><a href="${base}/terms/">${esc(t(LEGAL.pages.terms.title, lang.code))}</a></li>
+            <li><a href="${base}/affiliate-disclosure/">${esc(t(LEGAL.pages["affiliate-disclosure"].title, lang.code))}</a></li>
+            <li><button type="button" class="footer-cookie-btn" id="open-cookie-prefs">${esc(t(LEGAL.cookieBanner.managePrefs, lang.code))}</button></li>
             <li><a href="/rss.xml">RSS Feed</a></li>
           </ul>
         </div>
@@ -393,6 +399,17 @@ ${mainHtml}
       </div>
     </div>
   </footer>
+
+  <!-- GDPR / ePrivacy Cookie Consent Banner -->
+  <aside class="cookie-banner" id="cookie-banner" role="dialog" aria-label="${esc(t(LEGAL.cookieBanner.title, lang.code))}">
+    <h3 class="cookie-banner-title">${esc(t(LEGAL.cookieBanner.title, lang.code))}</h3>
+    <p class="cookie-banner-text">${esc(t(LEGAL.cookieBanner.text, lang.code))}</p>
+    <div class="cookie-banner-actions">
+      <button type="button" class="btn-primary" id="cookie-accept-all" style="padding:7px 12px;font-size:12px;">${esc(t(LEGAL.cookieBanner.acceptAll, lang.code))}</button>
+      <button type="button" class="btn-outline" id="cookie-essential-only" style="padding:6px 11px;font-size:12px;">${esc(t(LEGAL.cookieBanner.essentialOnly, lang.code))}</button>
+      <a href="${base}/privacy/" class="cookie-banner-link">${esc(t(LEGAL.cookieBanner.learnMore, lang.code))}</a>
+    </div>
+  </aside>
 
   <!-- Sticky Footer Monetization Bar -->
   <div class="sticky-ad-bar" id="sticky-ad-bar" data-ad-slot="sticky_footer_bar">
@@ -912,6 +929,87 @@ function buildInfo(lang, slug, titleObj) {
   });
 }
 
+function buildLegalPage(lang, pageKey) {
+  const page = LEGAL.pages[pageKey];
+  const title = t(page.title, lang.code);
+  const sections = page.sections[lang.code] || page.sections.en;
+  const mainHtml = `
+    <div class="page-header-band">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="/${lang.slug}/">${esc(CONFIG.brandName)}</a>
+          <span>/</span>
+          <span>${esc(title)}</span>
+        </div>
+        <span class="kicker">LEGAL &amp; COMPLIANCE</span>
+        <h1>${esc(title)}</h1>
+        <p style="margin:0;font-size:13.5px;color:var(--subtle);">Last updated: ${esc(page.updated)}</p>
+      </div>
+    </div>
+    <div class="container" style="padding:32px 24px 60px;max-width:820px;">
+      <div class="article-prose">
+        ${sections.map((s) => `<h2>${esc(s.h)}</h2><p>${esc(s.p)}</p>`).join("\n")}
+      </div>
+    </div>
+  `;
+  return renderLayout({
+    lang,
+    routeSuffix: `${page.slug}/`,
+    title: `${title} — ${CONFIG.brandName}`,
+    description: sections[0] ? sections[0].p : title,
+    mainHtml
+  });
+}
+
+function buildAffiliateRedirect(aff) {
+  const targetUrl = aff.ctaUrl;
+  return `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta http-equiv="refresh" content="1;url=${esc(targetUrl)}" />
+  <title>Redirecting to ${esc(aff.brand)} — ${esc(CONFIG.brandName)}</title>
+  <style>
+    body { margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center; background:#f5f5f2; color:#111; font-family:-apple-system,BlinkMacSystemFont,"Inter",sans-serif; padding:24px; }
+    .box { max-width:440px; width:100%; background:#fff; border:1px solid #e6e6e1; border-top:3px solid #e03c31; border-radius:6px; padding:28px; text-align:center; }
+    .brand { font-weight:800; letter-spacing:-0.03em; font-size:18px; margin-bottom:8px; }
+    p { color:#4a4a48; font-size:14px; line-height:1.6; margin:8px 0 18px; }
+    a.btn { display:inline-block; background:#111; color:#fff; text-decoration:none; font-weight:600; font-size:13.5px; padding:10px 18px; border-radius:4px; }
+    a.btn:hover { background:#e03c31; }
+    .tc { font-size:11.5px; color:#767672; margin-top:16px; }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <div class="brand">${esc(CONFIG.brandName)} → ${esc(aff.brand)}</div>
+    <p>Redirecting you to our verified partner offer…<br />正在為您前往合作夥伴優惠頁面…</p>
+    <a class="btn" id="manual-go" href="${esc(targetUrl)}" rel="sponsored nofollow noopener noreferrer">Continue to ${esc(aff.brand)} →</a>
+    <div class="tc">18+ Only · Play Responsibly · Affiliate Disclosure applies</div>
+  </div>
+  <script>
+    (function () {
+      var target = ${JSON.stringify(targetUrl)};
+      var params = new URLSearchParams(window.location.search);
+      var src = params.get("src") || "direct";
+      try {
+        var key = "betoryn_go_hits_${esc(aff.id)}";
+        localStorage.setItem(key, String(Number(localStorage.getItem(key) || 0) + 1));
+        var url = new URL(target);
+        if (!url.searchParams.has("utm_source")) url.searchParams.set("utm_source", "betoryn");
+        if (!url.searchParams.has("utm_medium")) url.searchParams.set("utm_medium", "affiliate");
+        if (!url.searchParams.has("utm_campaign")) url.searchParams.set("utm_campaign", src);
+        target = url.toString();
+        document.getElementById("manual-go").href = target;
+      } catch (e) {}
+      setTimeout(function () { window.location.replace(target); }, 350);
+    })();
+  </script>
+</body>
+</html>`;
+}
+
 /* ---------- Load VIDEOS_DATA from sandbox ---------- */
 const sandbox2 = { window: {} };
 vm.runInNewContext(fs.readFileSync(path.join(__dirname, "data/affiliates.js"), "utf8"), sandbox2);
@@ -935,6 +1033,7 @@ function main() {
   }
 
   // 2. Collect route suffixes for sitemap.xml
+  const legalKeys = Object.keys(LEGAL.pages);
   const routeSuffixes = [
     "",
     "latest/",
@@ -944,7 +1043,8 @@ function main() {
     "videos/",
     "about/",
     "responsible-gaming/",
-    "advertise/"
+    "advertise/",
+    ...legalKeys.map((k) => `${LEGAL.pages[k].slug}/`)
   ];
 
   // 3. Render all pages across all 3 languages
@@ -971,6 +1071,17 @@ function main() {
     writeOut(`${p}/about/index.html`, buildInfo(lang, "about", CONFIG.ui.about));
     writeOut(`${p}/responsible-gaming/index.html`, buildInfo(lang, "responsible-gaming", CONFIG.ui.responsibleGaming));
     pageCount += 6;
+
+    for (const key of legalKeys) {
+      writeOut(`${p}/${LEGAL.pages[key].slug}/index.html`, buildLegalPage(lang, key));
+      pageCount += 1;
+    }
+  }
+
+  // Branded affiliate redirect & tracking routes: /go/<id>/
+  for (const aff of AFFILIATES) {
+    writeOut(`go/${aff.id}/index.html`, buildAffiliateRedirect(aff));
+    pageCount += 1;
   }
 
   // Root /index.html serves default language homepage directly (zero redirect flicker, canonical -> /zh-tw/)
@@ -1012,9 +1123,10 @@ ${urlEntries.join("\n")}
 `;
   writeOut("sitemap.xml", sitemapXml);
 
-  // 5. Generate robots.txt
+  // 5. Generate robots.txt (Disallow /go/ affiliate redirects from search indexing)
   const robotsTxt = `User-agent: *
 Allow: /
+Disallow: /go/
 
 Sitemap: ${SITE_URL}/sitemap.xml
 `;
