@@ -415,7 +415,7 @@ ${mainHtml}
             <li><a href="${base}/terms/">${esc(t(LEGAL.pages.terms.title, lang.code))}</a></li>
             <li><a href="${base}/affiliate-disclosure/">${esc(t(LEGAL.pages["affiliate-disclosure"].title, lang.code))}</a></li>
             <li><button type="button" class="footer-cookie-btn" id="open-cookie-prefs">${esc(t(LEGAL.cookieBanner.managePrefs, lang.code))}</button></li>
-            <li><a href="/rss.xml">RSS Feed</a></li>
+            <li><a href="/rss.xml">${lang.code === "en" ? "Subscribe" : lang.code === "zh-TW" ? "訂閱更新" : "订阅更新"}</a></li>
           </ul>
         </div>
       </div>
@@ -1120,6 +1120,16 @@ function main() {
   writeOut("index.html", buildHome(defaultLang));
   writeOut("404.html", buildInfo(defaultLang, "", { en: "404 — Page Not Found", "zh-TW": "404 — 找不到頁面", "zh-CN": "404 — 找不到页面" }));
   pageCount += 2;
+
+  // 3b. Redirect pages for renamed article slugs (old URLs keep working)
+  for (const lang of LANGS) {
+    for (const art of ARTICLES) {
+      if (!art.redirectFrom || art.redirectFrom === art.slug) continue;
+      const target = `/${lang.url}/articles/${art.slug}/`;
+      const html = `<!DOCTYPE html><html lang="${lang.code}"><head><meta charset="utf-8"><title>${esc(art.title[lang.code])} | ${esc(CONFIG.brandName)}</title><link rel="canonical" href="${SITE_URL}${target}"><meta http-equiv="refresh" content="0; url=${target}"></head><body><a href="${target}">${esc(art.title[lang.code])}</a></body></html>`;
+      writePage(`${lang.url}/articles/${art.redirectFrom}`, html);
+    }
+  }
 
   // 4. Generate sitemap.xml with xhtml:link hreflang alternates
   const today = new Date().toISOString().slice(0, 10);

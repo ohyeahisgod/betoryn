@@ -156,9 +156,9 @@ const CATEGORY_CONTEXT = {
 };
 
 const WATCH_NEXT = {
-  en: "This is a developing wire story. The original report linked below carries the full detail, named sources and any later updates; we will fold confirmed developments into our own coverage rather than repeating the brief. As always, check that any operator you use is licensed where you live, and never bet money you cannot afford to lose.",
-  "zh-TW": "這是發展中的即時快訊。下方原文連結有完整細節、消息來源與後續更新；有經查證的新進展時，我們會整理進自己的報導，而不是重複轉載快訊。一如既往，使用任何平台前請確認它在你所在地合法持牌，也永遠不要投入輸不起的金額。",
-  "zh-CN": "这是发展中的即时快讯。下方原文链接有完整细节、消息来源与后续更新；有经查证的新进展时，我们会整理进自己的报道，而不是重复转载快讯。一如既往，使用任何平台前请确认它在你所在地合法持牌，也永远不要投入输不起的金额。"
+  en: "This story is still developing. We will update our coverage as confirmed details emerge. As always, check that any operator you use is licensed where you live, and never bet money you cannot afford to lose.",
+  "zh-TW": "這則新聞仍在發展中，有經查證的新進展時，我們會更新報導。一如既往，使用任何平台前請確認它在你所在地合法持牌，也永遠不要投入輸不起的金額。",
+  "zh-CN": "这则新闻仍在发展中，有经查证的新进展时，我们会更新报道。一如既往，使用任何平台前请确认它在你所在地合法持牌，也永远不要投入输不起的金额。"
 };
 
 function truncateAtWord(text, max) {
@@ -170,7 +170,7 @@ function truncateAtWord(text, max) {
 
 function buildArticleFromRss(item, source, usedCounts) {
   const date = toIsoDate(item.pubDate);
-  const slug = `${source.id}-${slugify(item.title)}`;
+  const slug = slugify(item.title);
   const fullSummary = item.desc || item.title;
   const bodySummary = truncateAtWord(fullSummary, 600);
   const rawSummary = truncateAtWord(fullSummary, 260);
@@ -191,7 +191,7 @@ function buildArticleFromRss(item, source, usedCounts) {
     affiliateId: source.affiliateId || "bet365",
     sourceUrl: safeLink,
     sourceName: source.name,
-    tags: [source.category, "News Wire"],
+    tags: [source.category],
     title: {
       en: item.title,
       "zh-TW": item.title,
@@ -214,7 +214,7 @@ function buildArticleFromRss(item, source, usedCounts) {
         context.en,
         "## What to watch next",
         WATCH_NEXT.en,
-        `<div class="article-callout"><strong>Source Attribution:</strong> This news brief was aggregated via public RSS from <strong>${source.name}</strong>. <a href="${safeLink}" target="_blank" rel="noopener noreferrer nofollow" style="color:var(--accent);text-decoration:underline;">Read the full original report →</a></div>`
+        `<div class="article-callout">Reference: <a href="${safeLink}" target="_blank" rel="noopener noreferrer nofollow" style="color:var(--accent);text-decoration:underline;">${source.name} original report →</a></div>`
       ],
       "zh-TW": [
         bodySummary,
@@ -222,7 +222,7 @@ function buildArticleFromRss(item, source, usedCounts) {
         context["zh-TW"],
         "## 接下來看什麼",
         WATCH_NEXT["zh-TW"],
-        `<div class="article-callout"><strong>原文出處：</strong>本篇快訊透過公開 RSS 自動彙整自 <strong>${source.name}</strong>。<a href="${safeLink}" target="_blank" rel="noopener noreferrer nofollow" style="color:var(--accent);text-decoration:underline;">前往閱讀完整原文報導 →</a></div>`
+        `<div class="article-callout">參考資料：<a href="${safeLink}" target="_blank" rel="noopener noreferrer nofollow" style="color:var(--accent);text-decoration:underline;">${source.name} 原文報導 →</a></div>`
       ],
       "zh-CN": [
         bodySummary,
@@ -230,7 +230,7 @@ function buildArticleFromRss(item, source, usedCounts) {
         context["zh-CN"],
         "## 接下来看什么",
         WATCH_NEXT["zh-CN"],
-        `<div class="article-callout"><strong>原文出处：</strong>本篇快讯通过公开 RSS 自动汇总自 <strong>${source.name}</strong>。<a href="${safeLink}" target="_blank" rel="noopener noreferrer nofollow" style="color:var(--accent);text-decoration:underline;">前往阅读完整原文报道 →</a></div>`
+        `<div class="article-callout">参考资料：<a href="${safeLink}" target="_blank" rel="noopener noreferrer nofollow" style="color:var(--accent);text-decoration:underline;">${source.name} 原文报道 →</a></div>`
       ]
     }
   };
@@ -265,7 +265,7 @@ async function main() {
   const existing = loadExistingArticles();
 
   const existingUrls = new Set(existing.map((a) => a.sourceUrl).filter(Boolean));
-  const existingSlugs = new Set(existing.map((a) => a.slug));
+  const existingSlugs = new Set(existing.flatMap((a) => [a.slug, a.redirectFrom].filter(Boolean)));
 
   const enabledSources = (cfg.sources || []).filter((s) => s.enabled);
   const limit = cfg.maxItemsPerFeed || 3;
