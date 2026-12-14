@@ -7,7 +7,7 @@
       "name": "SBC News",
       "url": "https://sbcnews.co.uk/feed/",
       "category": "sports-betting",
-      "affiliateId": "betpulse-sports",
+      "affiliateId": "bet365",
       "enabled": true
     },
     {
@@ -15,7 +15,7 @@
       "name": "BBC Sport",
       "url": "https://feeds.bbci.co.uk/sport/rss.xml",
       "category": "sports-betting",
-      "affiliateId": "betpulse-sports",
+      "affiliateId": "bet365",
       "enabled": true
     },
     {
@@ -23,7 +23,7 @@
       "name": "CasinoBeats",
       "url": "https://casinobeats.com/feed/",
       "category": "slots-games",
-      "affiliateId": "velvet-spin",
+      "affiliateId": "888casino",
       "enabled": true
     },
     {
@@ -31,7 +31,7 @@
       "name": "iGaming Business",
       "url": "https://igamingbusiness.com/feed/",
       "category": "online-casino",
-      "affiliateId": "velvet-spin",
+      "affiliateId": "888casino",
       "enabled": true
     },
     {
@@ -39,7 +39,7 @@
       "name": "Esports Insider",
       "url": "https://esportsinsider.com/feed/",
       "category": "esports-prediction",
-      "affiliateId": "nexus-esports",
+      "affiliateId": "cloudbet",
       "enabled": true
     },
     {
@@ -47,7 +47,7 @@
       "name": "Focus Gaming News",
       "url": "https://focusgn.com/feed",
       "category": "online-casino",
-      "affiliateId": "velvet-spin",
+      "affiliateId": "888casino",
       "enabled": true
     }
   ]

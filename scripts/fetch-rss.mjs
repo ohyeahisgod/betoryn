@@ -117,7 +117,7 @@ function buildArticleFromRss(item, source) {
     readTime: 2,
     author: `${source.name} Wire`,
     image: pickImage(slug),
-    affiliateId: source.affiliateId || "betpulse-sports",
+    affiliateId: source.affiliateId || "bet365",
     sourceUrl: safeLink,
     sourceName: source.name,
     tags: [source.name, source.category, "News Wire"],

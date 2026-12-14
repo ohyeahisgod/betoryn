@@ -14,7 +14,7 @@ window.ARTICLES_DATA = [
     "readTime": 5,
     "author": "Marcus Lin",
     "image": "assets/images/RiUzXlxRoEcQtD7ggZncorb6c.jpg",
-    "affiliateId": "betpulse-sports",
+    "affiliateId": "bet365",
     "tags": [
       "Sports Betting",
       "Bet Builder",
@@ -75,7 +75,7 @@ window.ARTICLES_DATA = [
     "readTime": 4,
     "author": "Elena Vance",
     "image": "assets/images/23SLJSHLP8fghm0ZemFwbvJAxkQ.jpg",
-    "affiliateId": "velvet-spin",
+    "affiliateId": "888casino",
     "tags": [
       "Slots",
       "RTP",
@@ -127,7 +127,7 @@ window.ARTICLES_DATA = [
     "readTime": 6,
     "author": "Daniel Wu",
     "image": "assets/images/l2ytpi6kgJqvVIDlnLPpCNJdM.jpg",
-    "affiliateId": "velvet-spin",
+    "affiliateId": "888casino",
     "tags": [
       "Online Casino",
       "Withdrawals",
@@ -179,7 +179,7 @@ window.ARTICLES_DATA = [
     "readTime": 5,
     "author": "Sophie Chen",
     "image": "assets/images/yRnwDFGJUBGZZDCzwNxv3C8pX3s.jpg",
-    "affiliateId": "nexus-esports",
+    "affiliateId": "cloudbet",
     "tags": [
       "Prediction Markets",
       "Esports",
@@ -228,7 +228,7 @@ window.ARTICLES_DATA = [
     "readTime": 4,
     "author": "Marcus Lin",
     "image": "assets/images/UswQG1PoFUAGMzStSAQ2fcteHo.jpg",
-    "affiliateId": "velvet-spin",
+    "affiliateId": "888casino",
     "tags": [
       "Bonuses",
       "Wagering",
@@ -277,7 +277,7 @@ window.ARTICLES_DATA = [
     "readTime": 5,
     "author": "Sophie Chen",
     "image": "assets/images/xjxvPXAdq901BsY3EzIHo3dmcQ.jpg",
-    "affiliateId": "nexus-esports",
+    "affiliateId": "cloudbet",
     "tags": [
       "CS2",
       "Valorant",
@@ -323,7 +323,7 @@ window.ARTICLES_DATA = [
     "readTime": 5,
     "author": "Daniel Wu",
     "image": "assets/images/daMWmyqV6wDe7vV9N5C20XG8mA.jpg",
-    "affiliateId": "betpulse-sports",
+    "affiliateId": "bet365",
     "tags": [
       "Safety",
       "Licensing",
@@ -369,7 +369,7 @@ window.ARTICLES_DATA = [
     "readTime": 4,
     "author": "Elena Vance",
     "image": "assets/images/LwLuE51Qsjk41uNrFHhKczNjzA.jpg",
-    "affiliateId": "velvet-spin",
+    "affiliateId": "888casino",
     "tags": [
       "Live Casino",
       "Game Shows",
@@ -415,7 +415,7 @@ window.ARTICLES_DATA = [
     "readTime": 5,
     "author": "Marcus Lin",
     "image": "assets/images/cADFdmW8lVdJIIGro3UZmtx1Zlw.jpg",
-    "affiliateId": "betpulse-sports",
+    "affiliateId": "bet365",
     "tags": [
       "Bankroll",
       "Strategy",
@@ -461,7 +461,7 @@ window.ARTICLES_DATA = [
     "readTime": 2,
     "author": "BBC Sport Wire",
     "image": "assets/images/UswQG1PoFUAGMzStSAQ2fcteHo.jpg",
-    "affiliateId": "betpulse-sports",
+    "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/cricket/articles/cr62p1g19n0jo?at_medium=RSS&at_campaign=rss",
     "sourceName": "BBC Sport",
     "tags": [
@@ -508,7 +508,7 @@ window.ARTICLES_DATA = [
     "readTime": 2,
     "author": "BBC Sport Wire",
     "image": "assets/images/1i88oZRtN2aenLyo1oMNEveiyvc.jpg",
-    "affiliateId": "betpulse-sports",
+    "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/rugby-union/articles/c9n70dez2v31o?at_medium=RSS&at_campaign=rss",
     "sourceName": "BBC Sport",
     "tags": [
@@ -555,7 +555,7 @@ window.ARTICLES_DATA = [
     "readTime": 2,
     "author": "BBC Sport Wire",
     "image": "assets/images/yRnwDFGJUBGZZDCzwNxv3C8pX3s.jpg",
-    "affiliateId": "betpulse-sports",
+    "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo?at_medium=RSS&at_campaign=rss",
     "sourceName": "BBC Sport",
     "tags": [
@@ -602,7 +602,7 @@ window.ARTICLES_DATA = [
     "readTime": 2,
     "author": "CasinoBeats Wire",
     "image": "assets/images/yRnwDFGJUBGZZDCzwNxv3C8pX3s.jpg",
-    "affiliateId": "velvet-spin",
+    "affiliateId": "888casino",
     "sourceUrl": "https://casinobeats.com/2026/12/13/flutter-moves-paddy-power-and-sky-bingo-off-playtech-onto-in-house-tombola-network/",
     "sourceName": "CasinoBeats",
     "tags": [
@@ -649,7 +649,7 @@ window.ARTICLES_DATA = [
     "readTime": 2,
     "author": "Focus Gaming News Wire",
     "image": "assets/images/9DELZ9KqtDxGUunTANoMCrxlufE.jpg",
-    "affiliateId": "velvet-spin",
+    "affiliateId": "888casino",
     "sourceUrl": "https://focusgn.com/azerbaijan-online-casino-restrictions",
     "sourceName": "Focus Gaming News",
     "tags": [
@@ -696,7 +696,7 @@ window.ARTICLES_DATA = [
     "readTime": 2,
     "author": "CasinoBeats Wire",
     "image": "assets/images/9DELZ9KqtDxGUunTANoMCrxlufE.jpg",
-    "affiliateId": "velvet-spin",
+    "affiliateId": "888casino",
     "sourceUrl": "https://casinobeats.com/2026/12/12/fdj-united-quits-dutch-market-with-zebet-and-zeturf-leaving-unibet-as-its-only-brand/",
     "sourceName": "CasinoBeats",
     "tags": [
@@ -743,7 +743,7 @@ window.ARTICLES_DATA = [
     "readTime": 2,
     "author": "Focus Gaming News Wire",
     "image": "assets/images/yRnwDFGJUBGZZDCzwNxv3C8pX3s.jpg",
-    "affiliateId": "velvet-spin",
+    "affiliateId": "888casino",
     "sourceUrl": "https://focusgn.com/betblocker-unlicensed-gambling-survey",
     "sourceName": "Focus Gaming News",
     "tags": [
@@ -790,7 +790,7 @@ window.ARTICLES_DATA = [
     "readTime": 2,
     "author": "Focus Gaming News Wire",
     "image": "assets/images/l2ytpi6kgJqvVIDlnLPpCNJdM.jpg",
-    "affiliateId": "velvet-spin",
+    "affiliateId": "888casino",
     "sourceUrl": "https://focusgn.com/povaamo-finland-prediction-market-licence",
     "sourceName": "Focus Gaming News",
     "tags": [
@@ -837,7 +837,7 @@ window.ARTICLES_DATA = [
     "readTime": 2,
     "author": "SBC News Wire",
     "image": "assets/images/wuaXDen3jcQqaMsea6RzCARj7UI.jpg",
-    "affiliateId": "betpulse-sports",
+    "affiliateId": "bet365",
     "sourceUrl": "https://sbcnews.co.uk/features/2026/12/11/littler-world-champion-odds/",
     "sourceName": "SBC News",
     "tags": [
@@ -884,7 +884,7 @@ window.ARTICLES_DATA = [
     "readTime": 2,
     "author": "SBC News Wire",
     "image": "assets/images/l2ytpi6kgJqvVIDlnLPpCNJdM.jpg",
-    "affiliateId": "betpulse-sports",
+    "affiliateId": "bet365",
     "sourceUrl": "https://sbcnews.co.uk/features/2026/12/11/wall-street-football-prop/",
     "sourceName": "SBC News",
     "tags": [
@@ -931,7 +931,7 @@ window.ARTICLES_DATA = [
     "readTime": 2,
     "author": "SBC News Wire",
     "image": "assets/images/wuaXDen3jcQqaMsea6RzCARj7UI.jpg",
-    "affiliateId": "betpulse-sports",
+    "affiliateId": "bet365",
     "sourceUrl": "https://sbcnews.co.uk/asia/2026/12/11/vietnam-online-betting/",
     "sourceName": "SBC News",
     "tags": [
@@ -978,7 +978,7 @@ window.ARTICLES_DATA = [
     "readTime": 2,
     "author": "CasinoBeats Wire",
     "image": "assets/images/UswQG1PoFUAGMzStSAQ2fcteHo.jpg",
-    "affiliateId": "velvet-spin",
+    "affiliateId": "888casino",
     "sourceUrl": "https://casinobeats.com/2026/12/11/portugals-psd-reverses-promise-and-votes-down-all-six-online-gambling-reform-bills/",
     "sourceName": "CasinoBeats",
     "tags": [
@@ -1025,7 +1025,7 @@ window.ARTICLES_DATA = [
     "readTime": 2,
     "author": "iGaming Business Wire",
     "image": "assets/images/LwLuE51Qsjk41uNrFHhKczNjzA.jpg",
-    "affiliateId": "velvet-spin",
+    "affiliateId": "888casino",
     "sourceUrl": "https://igamingbusiness.com/finance/ac-pilot-extension/",
     "sourceName": "iGaming Business",
     "tags": [
@@ -1072,7 +1072,7 @@ window.ARTICLES_DATA = [
     "readTime": 2,
     "author": "iGaming Business Wire",
     "image": "assets/images/wuaXDen3jcQqaMsea6RzCARj7UI.jpg",
-    "affiliateId": "velvet-spin",
+    "affiliateId": "888casino",
     "sourceUrl": "https://igamingbusiness.com/sports-betting/ex-nba-f-ed-davis-facing-up-to-41-months/",
     "sourceName": "iGaming Business",
     "tags": [
@@ -1119,7 +1119,7 @@ window.ARTICLES_DATA = [
     "readTime": 2,
     "author": "iGaming Business Wire",
     "image": "assets/images/23SLJSHLP8fghm0ZemFwbvJAxkQ.jpg",
-    "affiliateId": "velvet-spin",
+    "affiliateId": "888casino",
     "sourceUrl": "https://igamingbusiness.com/marketing-affiliates/luckia-euroleague-eurocup-sports-sponsorship-portfolio-through-2028/",
     "sourceName": "iGaming Business",
     "tags": [
