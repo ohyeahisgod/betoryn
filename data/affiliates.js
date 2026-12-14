@@ -77,39 +77,39 @@ window.AFFILIATES_DATA = [
 
 window.VIDEOS_DATA = [
   {
-    id: "v-champions-odds",
-    duration: "06:42",
+    id: "v-betting-odds-explained",
+    duration: "08:59",
     thumb: "assets/images/wuaXDen3jcQqaMsea6RzCARj7UI.jpg",
     category: "sports-betting",
-    youtubeId: "6aioEoCdBJw",
+    youtubeId: "nSY2Hdpccm0",
     title: {
-      en: "Live Bet Builder Breakdown: How Sharp Bettors Read Second-Half Odds",
-      "zh-TW": "滾球同場串關實戰：資深玩家如何解讀下半場賠率異動",
-      "zh-CN": "滚球同场串关实战：资深玩家如何解读下半场赔率异动"
+      en: "How Betting Odds Work in 8 Minutes – Beginners Explanation 2026",
+      "zh-TW": "賠率到底怎麼運作？8 分鐘看懂運彩賠率（2026 新手解說）",
+      "zh-CN": "赔率到底怎么运作？8 分钟看懂体育博彩赔率（2026 新手解说）"
     }
   },
   {
-    id: "v-high-rtp-slots",
-    duration: "08:15",
+    id: "v-how-slots-work",
+    duration: "11:55",
     thumb: "assets/images/9DELZ9KqtDxGUunTANoMCrxlufE.jpg",
     category: "slots-games",
-    youtubeId: "6aioEoCdBJw",
+    youtubeId: "tcuk_R_ZbaE",
     title: {
-      en: "Top 5 High-Volatility Slots Released This Month: Bonus Buy Tested",
-      "zh-TW": "本月 5 款高波動老虎機實測：免費遊戲購買（Bonus Buy）回報統計",
-      "zh-CN": "本月 5 款高波动老虎机实测：免费游戏购买（Bonus Buy）回报统计"
+      en: "Slot Machine Myths & How Slots REALLY Work | Casino Guru Explains",
+      "zh-TW": "老虎機迷思破解：老虎機到底怎麼運作？｜Casino Guru 解說",
+      "zh-CN": "老虎机迷思破解：老虎机到底怎么运作？｜Casino Guru 解说"
     }
   },
   {
-    id: "v-crypto-withdrawals",
-    duration: "05:18",
+    id: "v-casino-maths-rtp",
+    duration: "11:37",
     thumb: "assets/images/1i88oZRtN2aenLyo1oMNEveiyvc.jpg",
     category: "online-casino",
-    youtubeId: "6aioEoCdBJw",
+    youtubeId: "s9fzMDzadtA",
     title: {
-      en: "USDT vs. Local Bank Payouts: Real-Time Withdrawal Speed Test Across 6 Sites",
-      "zh-TW": "USDT 對決傳統銀行轉帳：6 大熱門平台真實出金速度實測",
-      "zh-CN": "USDT 对决传统银行转账：6 大热门平台真实出金速度实测"
+      en: "Why People Are Losing Money in Casinos? Maths of Casino Games Explained",
+      "zh-TW": "為什麼玩家在娛樂城總是輸錢？娛樂城遊戲的數學解說",
+      "zh-CN": "为什么玩家在娱乐城总是输钱？娱乐城游戏的数学解说"
     }
   }
 ];
