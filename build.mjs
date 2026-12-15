@@ -1138,13 +1138,18 @@ function main() {
   writeOut("404.html", buildInfo(defaultLang, "", { en: "404 — Page Not Found", "zh-TW": "404 — 找不到頁面", "zh-CN": "404 — 找不到页面" }));
   pageCount += 2;
 
-  // 3b. Redirect pages for renamed article slugs (old URLs keep working)
+  // 3b. Redirect pages for renamed or merged-away article slugs (old URLs
+  // keep working). redirectFrom may be one slug or an array of slugs, e.g.
+  // when duplicate coverage of the same event is merged into one article.
   for (const lang of CONFIG.languages) {
     for (const art of ARTICLES) {
-      if (!art.redirectFrom || art.redirectFrom === art.slug) continue;
-      const target = `/${lang.slug}/articles/${art.slug}/`;
-      const html = `<!DOCTYPE html><html lang="${lang.code}"><head><meta charset="utf-8"><title>${esc(art.title[lang.code])} | ${esc(CONFIG.brandName)}</title><link rel="canonical" href="${SITE_URL}${target}"><meta http-equiv="refresh" content="0; url=${target}"></head><body><a href="${target}">${esc(art.title[lang.code])}</a></body></html>`;
-      writeOut(`${lang.slug}/articles/${art.redirectFrom}/index.html`, html);
+      const fromSlugs = (Array.isArray(art.redirectFrom) ? art.redirectFrom : [art.redirectFrom])
+        .filter((slug) => slug && slug !== art.slug);
+      for (const fromSlug of fromSlugs) {
+        const target = `/${lang.slug}/articles/${art.slug}/`;
+        const html = `<!DOCTYPE html><html lang="${lang.code}"><head><meta charset="utf-8"><title>${esc(art.title[lang.code])} | ${esc(CONFIG.brandName)}</title><link rel="canonical" href="${SITE_URL}${target}"><meta http-equiv="refresh" content="0; url=${target}"></head><body><a href="${target}">${esc(art.title[lang.code])}</a></body></html>`;
+        writeOut(`${lang.slug}/articles/${fromSlug}/index.html`, html);
+      }
     }
   }
 

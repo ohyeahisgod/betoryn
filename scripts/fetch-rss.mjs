@@ -215,7 +215,10 @@ async function main() {
   const existing = loadExistingArticles();
 
   const existingUrls = new Set(existing.map((a) => a.sourceUrl).filter(Boolean));
-  const existingSlugs = new Set(existing.flatMap((a) => [a.slug, a.redirectFrom].filter(Boolean)));
+  const existingSlugs = new Set(existing.flatMap((a) => [
+    a.slug,
+    ...(Array.isArray(a.redirectFrom) ? a.redirectFrom : [a.redirectFrom])
+  ].filter(Boolean)));
 
   const enabledSources = (cfg.sources || []).filter((s) => s.enabled);
   const limit = cfg.maxItemsPerFeed || 3;
