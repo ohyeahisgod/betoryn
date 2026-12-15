@@ -610,7 +610,7 @@ function buildHome(lang) {
           <a href="${base}/bonuses/" class="section-more">${esc(t(CONFIG.ui.viewAll, lang.code))}</a>
         </div>
         <div class="affiliate-grid">
-          ${AFFILIATES.map((a) => renderAffiliateCard(a, lang)).join("")}
+          ${AFFILIATES.slice(0, 3).map((a) => renderAffiliateCard(a, lang)).join("")}
         </div>
       </div>
     </section>

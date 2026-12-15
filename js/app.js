@@ -352,7 +352,7 @@
             <a href="#/bonuses" class="section-more">${t(CONFIG.ui.viewAll)}</a>
           </div>
           <div class="affiliate-grid">
-            ${AFFILIATES.map(renderAffiliateCard).join("")}
+            ${AFFILIATES.slice(0, 3).map(renderAffiliateCard).join("")}
           </div>
         </div>
       </section>
