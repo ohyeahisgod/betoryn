@@ -856,85 +856,6 @@ window.ARTICLES_DATA = [
     "imageCredit": "https://www.pexels.com/photo/60504/"
   },
   {
-    "slug": "bally-s-intralot-s-deal-for-evoke-will-go-ahead-after-gibraltar-s-ap",
-    "category": "sports-betting",
-    "featured": false,
-    "breaking": false,
-    "date": "2026-12-14",
-    "readTime": 1,
-    "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/12073658/pexels-photo-12073658.jpeg?auto=compress&cs=tinysrgb&w=1400",
-    "affiliateId": "bet365",
-    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/12/14/evoke-ballys-pass-hurdle/",
-    "sourceName": "SBC News",
-    "tags": [
-      "sports-betting"
-    ],
-    "title": {
-      "en": "Bally’s Intralot’s deal for evoke WILL go ahead after Gibraltar’s approval",
-      "zh-TW": "Bally’s Intralot 收購 evoke 掃除最後障礙，交易確定推進",
-      "zh-CN": "Bally’s Intralot 收购 evoke 扫除最后障碍，交易确定推进"
-    },
-    "kicker": {
-      "en": "LATEST",
-      "zh-TW": "即時快訊",
-      "zh-CN": "即时快讯"
-    },
-    "excerpt": {
-      "en": "Bally’s Intralot’s proposed £243m acquisition of evoke has cleared its final hurdle and will be completed as planned on 1 January 2027.",
-      "zh-TW": "Bally’s Intralot 以 2.43 億英鎊收購 evoke 的計劃已通過最後一關，交易將如期於 2027 年 1 月 1 日完成。",
-      "zh-CN": "Bally’s Intralot 以 2.43 亿英镑收购 evoke 的计划已通过最后一关，交易将如期于 2027 年 1 月 1 日完成。"
-    },
-    "body": {
-      "en": [
-        "Late in an acquisition, what remains is rarely negotiation. It is procedure, one gate after another. Bally’s Intralot’s proposed £243m acquisition of evoke has just cleared the last of those gates: the Supreme Court of Gibraltar has sanctioned the scheme of arrangement, and the deal will be completed as planned on 1 January 2027.",
-        "The most important word in that sentence is not the price. It is “final”. Before the sanction, the transaction still carried formal uncertainty. Now the remaining work changes character: no longer winning permission, but walking the completion timetable to its end.",
-        "## The court sanction was the last gate",
-        "This approval is described as the last regulatory approval the deal needed. In other words, the earlier checks are already behind it, and the court’s sanction of the scheme is the confirmation that moves the transaction from “proposed” to “executing”. For outsiders, it is the clearest credibility signal available: not an intention or a rumour, but a process with nothing left in front of it.",
-        "Seen as a deal timeline, that is exactly why this milestone matters. While one approval is still outstanding, employees, partners and the market all have to keep a contingency for the possibility that it falls through. Once the final hurdle is cleared, everyone can plan for a change of ownership rather than around it.",
-        "## 1 January 2027 is now a date, not a question",
-        "Completion is set for 1 January 2027, the first day of a new year. That precision says where the deal stands: no longer a vague hope of closing within some quarter, but a day for the calendar. Until then, the work is completing the transfer of ownership, not reopening whether to buy or sell.",
-        "For players, this in-between period is the easiest part to ignore. Nothing about anyone’s account changes today, and completion is still ahead. But because the timetable is now fixed, any later notice about brands, platforms, bonuses or terms should be read as part of a confirmed change of ownership, not as speculation.",
-        "## The question changes from approval to execution",
-        "Once the court has sanctioned the scheme, the real test begins, and it is a test of execution rather than approval. Changing the owner is the easy part on paper; how the combined business is actually run — how brands are positioned, how platforms are arranged, how promotions and terms are designed — is what will decide whether £243m was well spent. Those answers will emerge in plans announced after completion.",
-        "The headline price is therefore the wrong number for players to fixate on: it guarantees nothing about odds, offers or service. What players will actually feel is the product the new owner runs day to day, and whether investment improves it or quiet cuts erode it usually only becomes clear months after the keys change hands.",
-        "So the right way to read this news is simple: the uncertainty is over, and the observation period has begun. Completion on 1 January 2027 is the line where this stops being a story about procedure and becomes a story about management. Until then, put it in the calendar. After then, judge the new owner by its first decisions.",
-        "<div class=\"article-callout\">Reference:<a href=\"https://sbcnews.co.uk/sportsbook/2026/12/14/evoke-ballys-pass-hurdle/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
-      ],
-      "zh-TW": [
-        "一筆收購走到最後，剩下的往往不是談判桌上的討價還價，而是一道一道程序關卡。Bally’s Intralot 以 2.43 億英鎊收購 evoke 的計劃，剛剛通過了其中最後一道：直布羅陀最高法院已批准這項協議安排，交易確定如期推進，預計於 2027 年 1 月 1 日完成。",
-        "這句話裡最關鍵的不是金額，而是「最後」。在法院批准之前，無論雙方多有信心，交易在形式上仍存在變數；批准落定之後，剩下的工作從爭取許可，變成按時程把交割走完。",
-        "## 最後一道關卡，為什麼是法院",
-        "這次的批准被定位為整筆交易所需的最後一項監管核准。換句話說，在此之前該過的審查已經過了，法院對協議安排的認可，是把整件事從「計劃中」推向「執行中」的那一下確認。對外界而言，這也是判斷交易可信度最直接的訊號：不是意向，不是傳聞，而是程序上已經沒有擋在前面的關卡。",
-        "從交易進程的角度看，這種節點的意義在於消除折價的不確定性。只要還有一道審批未過，市場與員工、合作夥伴都得為「萬一不成」留一手；最後一道關卡清除後，各方才能真正按新東家接手的時間表做準備，包括內部交接與對外溝通的安排。",
-        "## 2027 年 1 月 1 日，時程不再是問號",
-        "完成日定在 2027 年 1 月 1 日，一個新年的第一天。這個時間點本身也說明了交易的狀態：它不再是「希望在某個季度完成」的模糊說法，而是一個可以寫進行事曆的日期。從現在到交割之間，交易將推進到最後的里程碑，焦點是把所有權移交的程序走完，而不是重新討論要不要買、賣不賣。",
-        "對玩家來說，這段空窗期其實最容易被忽略。消息公布的今天，沒有任何帳戶因此改變，完成日也還在前面；但正因為時程已經確定，之後若出現品牌、平台或條款調整的通知，就不再是捕風捉影，而是新所有權結構落地的一部分，值得認真讀完再決定下一步。",
-        "## 從「會不會成」到「怎麼接」",
-        "法院批准之後，真正的考題才開始，而且考的是執行而不是審批。所有權易手只是把名字換掉，合併後的業務如何運作——品牌如何定位、平台如何安排、優惠與條款如何設計——才是決定這筆 2.43 億英鎊花得值不值的部分。這些答案不會出現在批准文件裡，只會在交割後陸續公布的規劃中慢慢浮現。",
-        "這也是為什麼，交易金額從來不是玩家該盯著看的數字。金額反映的是買賣雙方對這家公司價值的共識，不保證賠率會更好、優惠會更大方，或客服會更到位。玩家真正感受到的，是新東家接手後每一天的產品與服務：是投入資源改善，還是悄悄縮水，往往要等交割後幾個月才看得出來。",
-        "所以這則消息的正確讀法很簡單：不確定性結束了，觀察期開始了。2027 年 1 月 1 日交割完成那天，是這筆交易從程序新聞變成經營新聞的分界線；在此之前，把它記在行事曆上即可，在此之後，看新東家交出的第一批決定。",
-        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/sportsbook/2026/12/14/evoke-ballys-pass-hurdle/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
-      ],
-      "zh-CN": [
-        "一笔收购走到最后，剩下的往往不是谈判桌上的讨价还价，而是一道一道程序关卡。Bally’s Intralot 以 2.43 亿英镑收购 evoke 的计划，刚刚通过了其中最后一道：直布罗陀最高法院已批准这项协议安排，交易确定如期推进，预计于 2027 年 1 月 1 日完成。",
-        "这句话里最关键的不是金额，而是“最后”。在法院批准之前，无论双方多有信心，交易在形式上仍存在变数；批准落定之后，剩下的工作从争取许可，变成按时间表把交割走完。",
-        "## 最后一道关卡，为什么是法院",
-        "这次的批准被定位为整笔交易所需的最后一项监管核准。换句话说，在此之前该过的审查已经过了，法院对协议安排的认可，是把整件事从“计划中”推向“执行中”的那一下确认。对外界而言，这也是判断交易可信度最直接的信号：不是意向，不是传闻，而是程序上已经没有挡在前面的关卡。",
-        "从交易进程的角度看，这种节点意义在于消除不确定性。只要还有一道审批未过，市场与员工、合作伙伴都得为“万一不成”留一手；最后一道关卡清除后，各方才能真正按新东家接手的时间表做准备，包括内部交接与对外沟通的安排。",
-        "## 2027 年 1 月 1 日，时间表不再是问号",
-        "完成日定在 2027 年 1 月 1 日，一个新年的第一天。这个时间点本身也说明了交易的状态：它不再是“希望在某个季度完成”的模糊说法，而是一个可以写进日历的日期。从现在到交割之间，交易将推进到最后的里程碑，焦点是把所有权移交的程序走完，而不是重新讨论要不要买、卖不卖。",
-        "对玩家来说，这段空窗期其实最容易被忽略。消息公布的今天，没有任何账户因此改变，完成日也还在前面；但正因为时间表已经确定，之后若出现品牌、平台或条款调整的通知，就不再是捕风捉影，而是新所有权结构落地的一部分，值得认真读完再决定下一步。",
-        "## 从“会不会成”到“怎么接”",
-        "法院批准之后，真正的考题才开始，而且考的是执行而不是审批。所有权易手只是把名字换掉，合并后的业务如何运作——品牌如何定位、平台如何安排、优惠与条款如何设计——才是决定这笔 2.43 亿英镑花得值不值的部分。这些答案不会出现在批准文件里，只会在交割后陆续公布的规划中慢慢浮现。",
-        "这也是为什么，交易金额从来不是玩家该盯着看的数字。金额反映的是买卖双方对这家公司价值的共识，不保证赔率会更好、优惠会更大方，或客服会更到位。玩家真正感受到的，是新东家接手后每一天的产品与服务：是投入资源改善，还是悄悄缩水，往往要等交割后几个月才看得出来。",
-        "所以这则消息的正确读法很简单：不确定性结束了，观察期开始了。2027 年 1 月 1 日交割完成那天，是这笔交易从程序新闻变成经营新闻的分界线；在此之前，把它记在日历上即可，在此之后，看新东家交出的第一批决定。",
-        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/sportsbook/2026/12/14/evoke-ballys-pass-hurdle/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
-      ]
-    },
-    "imageCredit": "https://www.pexels.com/photo/12073658/"
-  },
-  {
     "slug": "flutter-integrates-tombola-tech-stack-into-flagship-uk-brands",
     "category": "sports-betting",
     "featured": false,
@@ -968,6 +889,7 @@ window.ARTICLES_DATA = [
       "en": [
         "“Integration complete” may be industry news' most skippable phrase. But Flutter UK & Ireland has finished a move players will actually touch: Paddy Power and Sky Betting and Gaming bingo now run on the group’s tombola platform.",
         "Part of Flutter’s wider transformation programme, the move lets tombola supply both brands with proprietary technology and games. Two flagship UK brands now run bingo on owned technology, not separate arrangements.",
+        "The move also takes both brands off third-party supplier Playtech's technology. It follows the quiet closure of Betfair Bingo a few weeks earlier: rather than spreading its UK bingo players across suppliers and brands, Flutter is gathering them onto a platform it owns.",
         "## Two flagship bingo brands, one technology base",
         "One technology base matters more than it sounds. Separate systems mean separate fixes, testing and release calendars; converge, and one fix benefits both brands while new features are built once. For a multi-brand group, that trades duplicated effort for reusable capability. It also simplifies the unglamorous machinery behind the lobby: one set of monitoring tools, one support playbook for technical faults, one training path for the teams who keep games running at peak hours. Players never see that machinery when it works, which is rather the point — its absence is what they notice, usually at the worst possible moment in a game.",
         "The price is migration risk. Bingo involves live draws, chat, tickets and prize pools, all touching money and mood. If balances, offers or a favourite game fail to arrive, that bad experience becomes the player's lasting definition of “integration”.",
@@ -983,6 +905,7 @@ window.ARTICLES_DATA = [
       "zh-TW": [
         "「整合完成」是產業新聞裡最容易被跳過的四個字，聽起來像工程部門的結案報告。但 Flutter 英國與愛爾蘭部門這次完成的，是一次玩家真的會摸到的搬家：Paddy Power 與 Sky Betting and Gaming 的賓果產品，已經遷移到集團自家的 tombola 平台上。",
         "這次合併是 Flutter 更大規模業務轉型計劃的一部分。遷移完成後，兩個品牌都能由 tombola 供應自有技術與遊戲；集團在英國的兩個旗艦品牌，賓果產品如今跑在集團自己擁有的技術上，不再各自為政。",
+        "這次搬家也意味著兩個品牌正式離開第三方供應商 Playtech 的技術。數週前，Flutter 才低調關閉了 Betfair Bingo；如今把 Paddy Power 與 Sky 的賓果玩家匯聚到自有平台上，等於把集團在英國的賓果業務收攏成一條線，不再分散在不同供應商與品牌之間。",
         "## 兩個旗艦品牌的賓果，搬進同一個技術底座",
         "把兩個品牌的賓果放上同一套技術，營運上的意義比字面大得多。過去各自維護的系統，等於每一套都要自己修 bug、自己做測試、自己排上線時間；收斂到一個底座之後，修好一個問題，兩個品牌同時受益，新功能也只需要開發一次。對一個同時經營多個品牌的集團來說，這是把「重複勞動」換成「複用能力」的典型動作，也是業務轉型計劃最實際的那一面。",
         "代價則是遷移本身的風險。賓果不是靜態網頁，它有即時開獎、聊天室、票券與獎池，每一項都牽動玩家的錢與情緒。搬家過程中只要餘額、進行中的優惠或常玩的遊戲有一樣沒跟上，玩家對「整合」的印象就會定格在那次不愉快上，之後再多功能都補不回來。",
@@ -998,6 +921,7 @@ window.ARTICLES_DATA = [
       "zh-CN": [
         "“整合完成”是产业新闻里最容易被跳过的四个字，听起来像工程部门的结案报告。但 Flutter 英国与爱尔兰部门这次完成的，是一次玩家真的会摸到的搬家：Paddy Power 与 Sky Betting and Gaming 的宾果产品，已经迁移到集团自家的 tombola 平台上。",
         "这次合并是 Flutter 更大规模业务转型计划的一部分。迁移完成后，两个品牌都能由 tombola 供应自有技术与游戏；集团在英国的两个旗舰品牌，宾果产品如今跑在集团自己拥有的技术上，不再各自为政。",
+        "这次搬家也意味着两个品牌正式离开第三方供应商 Playtech 的技术。数周前，Flutter 才低调关闭了 Betfair Bingo；如今把 Paddy Power 与 Sky 的宾果玩家汇聚到自有平台上，等于把集团在英国的宾果业务收拢成一条线，不再分散在不同供应商与品牌之间。",
         "## 两个旗舰品牌的宾果，搬进同一个技术底座",
         "把两个品牌的宾果放上同一套技术，运营上的意义比字面大得多。过去各自维护的系统，等于每一套都要自己修问题、自己做测试、自己排上线时间；收敛到一个底座之后，修好一个问题，两个品牌同时受益，新功能也只需要开发一次。对一个同时经营多个品牌的集团来说，这是把“重复劳动”换成“复用能力”的典型动作，也是业务转型计划最实际的那一面。",
         "代价则是迁移本身的风险。宾果不是静态网页，它有实时开奖、聊天室、票券与奖池，每一项都牵动玩家的钱与情绪。搬家过程中只要余额、进行中的优惠或常玩的游戏有一样没跟上，玩家对“整合”的印象就会定格在那次不愉快上，之后再多功能都补不回来。",
@@ -1011,7 +935,11 @@ window.ARTICLES_DATA = [
         "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/technology/2026/12/14/flutter-bingo-upgrade/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
       ]
     },
-    "imageCredit": "https://www.pexels.com/photo/36402490/"
+    "imageCredit": "https://www.pexels.com/photo/36402490/",
+    "redirectFrom": [
+      "flutter-moves-paddy-power-and-sky-bingo-off-playtech-onto-in-house-t",
+      "casinobeats-flutter-moves-paddy-power-and-sky-bingo-off-playtech-onto-in-house-t"
+    ]
   },
   {
     "slug": "a-weird-and-chaotic-premier-league-low-quality-or-harder-than-ever",
@@ -1376,85 +1304,6 @@ window.ARTICLES_DATA = [
     "imageCredit": "https://www.pexels.com/photo/34692838/"
   },
   {
-    "slug": "gibraltar-supreme-court-sanctions-bally-s-intralot-acquisition-of-ev",
-    "category": "online-casino",
-    "featured": false,
-    "breaking": false,
-    "date": "2026-12-14",
-    "readTime": 1,
-    "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/32437898/pexels-photo-32437898.jpeg?auto=compress&cs=tinysrgb&w=1400",
-    "affiliateId": "888casino",
-    "sourceUrl": "https://igamingbusiness.com/strategy/supreme-court-sanctions-ballys-intralot-acquisition-evoke/",
-    "sourceName": "iGaming Business",
-    "tags": [
-      "online-casino"
-    ],
-    "title": {
-      "en": "Gibraltar Supreme Court sanctions Bally’s Intralot acquisition of Evoke",
-      "zh-TW": "直布羅陀最高法院批准 Bally's Intralot 收購 Evoke",
-      "zh-CN": "直布罗陀最高法院批准 Bally's Intralot 收购 Evoke"
-    },
-    "kicker": {
-      "en": "LATEST",
-      "zh-TW": "即時快訊",
-      "zh-CN": "即时快讯"
-    },
-    "excerpt": {
-      "en": "Gibraltar's Supreme Court has sanctioned Bally's Intralot's acquisition of Evoke, bringing Evoke's established betting brands into the group's portfolio.",
-      "zh-TW": "直布羅陀最高法院已批准 Bally's Intralot 收購 Evoke，Evoke 旗下成熟的博彩品牌將納入該集團版圖。",
-      "zh-CN": "直布罗陀最高法院已批准 Bally's Intralot 收购 Evoke，Evoke 旗下成熟的博彩品牌将纳入该集团版图。"
-    },
-    "body": {
-      "en": [
-        "A courtroom is an odd place for a betting takeover to climax. Surely buying a company means agreeing a price? The Gibraltar Supreme Court’s sanction of Bally's Intralot’s acquisition of Evoke shows the final step often happens not in a boardroom but before a judge.",
-        "The sanction clears a key legal step. For a Gibraltar-based group, such approval is typically one of the final formalities before completion — a word that sounds like a rubber stamp, yet covers where a mistake would be most expensive.",
-        "## Why a takeover needs a judge at all",
-        "A scheme of arrangement generally works like this: instead of many individual purchases, one package goes to the relevant shareholders, then to the court, which checks the process was fair and properly conducted. Once sanctioned, it binds everyone it covers. The court is no business partner here: it does not judge whether the price is clever, only whether anyone was treated unfairly.",
-        "That step answers what happens to holdouts. Without a sanctioned scheme, a buyer might own most of a company yet face a rump of shareholders and unresolved rights. Sanction says the process is complete, so ownership moves in one clean step.",
-        "## What the sanction confirms, and what it does not",
-        "What has been confirmed is legality and process, not commercial prospects. The court has not said Evoke's established betting brands will thrive inside Bally's Intralot's portfolio, nor that integration will be smooth. The group is pursuing a more ambitious international strategy, and adding recognised consumer brands gives it a larger footprint in regulated markets than its existing operations alone would provide. That is the buyer's wager. The court's stamp only says the wager has been placed lawfully.",
-        "The legal process answers “can this be bought?”; management must answer “what next?”. A sanction is no endorsement — it is a referee's whistle at kick-off, after which the contest begins and the result is out of the referee's hands.",
-        "## After the lawyers leave, what players should watch",
-        "For players, this step changes no account overnight, but it usually starts changes over the coming months: platform migrations, merged loyalty programmes, revised bonus terms. Account holders should watch for migration notices, check balances and pending bonuses carry over, re-read new terms, and screenshot loyalty balances before any migration date.",
-        "Consolidation also tends to standardise responsible-play tools and complaint routes. If the stronger standard wins, players gain protection; if the weaker one does, they will feel that too. None of it appears in court documents, which is why it deserves attention now.",
-        "With the stamp applied, the story moves from legal to business pages. Next comes completion, then how the combined group runs its brands; the speed of name, app and sponsorship changes will signal the integration's depth. Until brands confirm changes, existing terms should apply — that calm is what the court process buys.",
-        "<div class=\"article-callout\">Reference:<a href=\"https://igamingbusiness.com/strategy/supreme-court-sanctions-ballys-intralot-acquisition-evoke/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
-      ],
-      "zh-TW": [
-        "法院出現在一筆博彩收購的新聞標題裡，乍看有些違和：買賣公司不是雙方談好價錢就行了嗎？直布羅陀最高法院批准 Bally's Intralot 收購 Evoke，恰好提醒了外界，這類交易的最後一步往往不在會議室，而在法庭。",
-        "這項批准為交易清除了關鍵的法律步驟。對一家以直布羅陀為基地的集團而言，這類法院批准通常是收購完成前的最後幾道正式程序之一——聽起來像走過場，但它走的是整筆交易最不能出錯的一段路。",
-        "## 為什麼收購需要法院點頭",
-        "以協議安排方式進行的收購，一般機制是這樣的：交易不只是買方與個別股東之間的一連串買賣，而是把一整套安排提交給相關股東表決，再由法院審視整個程序是否公平、合規，確認後這套安排便對所有相關方具有約束力。法院在這裡扮演的不是生意夥伴，而是程序守門人：它不判斷價格划不划算，而是確認沒有人在過程中被不公平地對待。",
-        "這一步之所以不可省略，是因為它解決了「少數人不點頭怎麼辦」的問題。沒有法院認可的安排，收購方可能買下大部分股權，卻留下一小撮股東與未清的權利關係，公司治理長期處於半吊子狀態。法院批准等於為整筆交易蓋上「程序完整」的章，讓所有權移交一次到位，而不是拖成多年的拉鋸。",
-        "## 批准確認了什麼，又沒有確認什麼",
-        "值得分清的是，法院批准確認的是合法性與程序，不是商業前景。它不會告訴你 Evoke 旗下成熟的博彩品牌併入 Bally's Intralot 版圖後會不會賺錢，也不會保證整合順利。該集團正推動更具企圖心的國際策略，加入具知名度的消費者品牌後，它在受監管市場的覆蓋將比單靠原有業務更大——這是買方下的賭注，法院的章只代表這注下得合法。",
-        "換句話說，法律程序回答「能不能買」，經營團隊要回答「買來之後怎麼辦」。外界很容易把法院批准誤讀成對交易的背書，實際上它更像比賽的開球哨：確認雙方資格與規則無誤，然後真正的比賽才開始，輸贏與裁判無關。",
-        "## 法律程序退場之後，玩家要留意什麼",
-        "對玩家來說，法院這一步不會在一夜之間改變任何帳戶，但它通常是後續一連串變動的起點：接下來幾個月，平台遷移、會員計劃合併或彩金條款修訂都可能陸續出現。持有受影響品牌帳戶的人，實際要做的事情很具體——留意官方遷移通知、確認餘額與未完成彩金是否完整承接、接受新條款前先重新讀過，也建議在任何公告的遷移日期之前，截圖保存自己的會員點數與餘額紀錄。",
-        "集團整合還有一個常被忽略的面向：旗下品牌的理性博弈工具與申訴管道往往會被統一。若新集團採用的是較高的一套標準，玩家等於免費升級了保護；若採用較低的一套，感受就會完全相反。這種細節不會出現在法院文件裡，卻是批准之後最值得盯著看的東西之一。",
-        "法院的章蓋下去，故事就從法律欄移到了經營欄。接下來是交易正式完成，以及合併後集團如何經營旗下品牌的公告；品牌名稱、App 與贊助更換的速度，將透露這次整合打算做到多深。在品牌本身確認變動之前，現有條款應繼續適用——這段平靜，正是法院批准買來的東西。",
-        "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/strategy/supreme-court-sanctions-ballys-intralot-acquisition-evoke/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
-      ],
-      "zh-CN": [
-        "法院出现在一笔博彩收购的新闻标题里，乍看有些违和：买卖公司不是双方谈好价钱就行了吗？直布罗陀最高法院批准 Bally's Intralot 收购 Evoke，恰好提醒了外界，这类交易的最后一步往往不在会议室，而在法庭。",
-        "这项批准为交易清除了关键的法律步骤。对一家以直布罗陀为基地的集团而言，这类法院批准通常是收购完成前的最后几道正式程序之一——听起来像走过场，但它走的是整笔交易最不能出错的一段路。",
-        "## 为什么收购需要法院点头",
-        "以协议安排方式进行的收购，一般机制是这样的：交易不只是买方与个别股东之间的一连串买卖，而是把一整套安排提交给相关股东表决，再由法院审视整个程序是否公平、合规，确认后这套安排便对所有相关方具有约束力。法院在这里扮演的不是生意伙伴，而是程序守门人：它不判断价格划不划算，而是确认没有人在过程中被不公平地对待。",
-        "这一步之所以不可省略，是因为它解决了“少数人不点头怎么办”的问题。没有法院认可的安排，收购方可能买下大部分股权，却留下一小撮股东与未清的权利关系，公司治理长期处于半吊子状态。法院批准等于为整笔交易盖上“程序完整”的章，让所有权移交一次到位，而不是拖成多年的拉锯。",
-        "## 批准确认了什么，又没有确认什么",
-        "值得分清的是，法院批准确认的是合法性与程序，不是商业前景。它不会告诉你 Evoke 旗下成熟的博彩品牌并入 Bally's Intralot 版图后会不会赚钱，也不会保证整合顺利。该集团正推动更具企图心的国际策略，加入具知名度的消费者品牌后，它在受监管市场的覆盖将比单靠原有业务更大——这是买方下的赌注，法院的章只代表这注下得合法。",
-        "换句话说，法律程序回答“能不能买”，经营团队要回答“买来之后怎么办”。外界很容易把法院批准误读成对交易的背书，实际上它更像比赛的开球哨：确认双方资格与规则无误，然后真正的比赛才开始，输赢与裁判无关。",
-        "## 法律程序退场之后，玩家要留意什么",
-        "对玩家来说，法院这一步不会一夜之间改变任何账户，但它通常是后续一连串变动的起点：接下来几个月，平台迁移、会员计划合并或彩金条款修订都可能陆续出现。持有受影响品牌账户的人，实际要做的事情很具体——留意官方迁移通知、确认余额与未完成彩金是否完整承接、接受新条款前先重新读过，也建议在任何公告的迁移日期之前，截图保存自己的会员点数与余额记录。",
-        "集团整合还有一个常被忽略的面向：旗下品牌的理性博彩工具与申诉管道往往会被统一。若新集团采用的是较高的一套标准，玩家等于免费升级了保护；若采用较低的一套，感受就会完全相反。这种细节不会出现在法院文件里，却是批准之后最值得盯着看的东西之一。",
-        "法院的章盖下去，故事就从法律栏移到了经营栏。接下来是交易正式完成，以及合并后集团如何经营旗下品牌的公告；品牌名称、App 与赞助更换的速度，将透露这次整合打算做到多深。在品牌本身确认变动之前，现有条款应继续适用——这段平静，正是法院批准买来的东西。",
-        "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/strategy/supreme-court-sanctions-ballys-intralot-acquisition-evoke/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
-      ]
-    },
-    "imageCredit": "https://www.pexels.com/photo/32437898/"
-  },
-  {
     "slug": "how-igaming-operators-can-use-ai-to-make-the-most-of-their-bonus-bud",
     "category": "online-casino",
     "featured": false,
@@ -1562,7 +1411,7 @@ window.ARTICLES_DATA = [
     },
     "body": {
       "en": [
-        "For anyone who opens William Hill or 888 daily, a change in the shareholder register is normally intangible news. This time deserves a second look: Bally’s Intralot has final court approval for its £243m acquisition of Evoke, clearing the last major hurdle before completion at the beginning of 2027, and two familiar brands move under new ownership together.",
+        "For anyone who opens William Hill or 888 daily, a change in the shareholder register is normally intangible news. This time deserves a second look: Bally’s Intralot has final court approval for its £243m acquisition of Evoke, clearing the last major hurdle before completion on 1 January 2027, and two familiar brands move under new ownership together.",
         "The takeover significantly expands the group’s UK gambling presence. With the legal path clear, the question is where the new owner takes these brands. The stated agenda is plain: restructure the business and improve profitability.",
         "## What changes first when William Hill and 888 change hands",
         "Start with reassurance: ownership changes at this scale rarely alter anything overnight. Accounts, balances and open bets normally carry over, and tomorrow's app will look like today's. Takeover effects are chronic, seeping into everyday experience as “strategy”.",
@@ -1573,11 +1422,11 @@ window.ARTICLES_DATA = [
         "## Familiar brands, unfamiliar decision-makers",
         "Much of William Hill and 888's value is familiarity: players know where to bet, how rules read, who to contact. That trust is part of what £243m buys, and where integration gets hard. Change too little and the deal's logic never materialises; change too much and the familiarity evaporates.",
         "The player's response is unglamorous: keep balance and open-bet records, re-read updated terms, and open notification emails. Operators normally must give advance notice of term changes, and that email is often the first signal a brand is shifting.",
-        "After completion in early 2027, leadership, brand strategy and cost-saving announcements will follow. This moment is no full stop for two famous brands, but a new regime's starting line — one players will judge before shareholders do.",
+        "After completion on 1 January 2027, leadership, brand strategy and cost-saving announcements will follow. This moment is no full stop for two famous brands, but a new regime's starting line — one players will judge before shareholders do.",
         "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/ballys-intralot-evoke-takeover\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
       ],
       "zh-TW": [
-        "對 William Hill 或 888 的玩家來說，股東換人本來最無感。但這一次不一樣：Bally’s Intralot 以 2.43 億英鎊收購 Evoke 已取得法院最終批准，掃除了完成前的最後一道主要障礙，兩個你叫得出名字的品牌，確定要在 2027 年初一起換到新東家旗下。",
+        "對 William Hill 或 888 的玩家來說，股東換人本來最無感。但這一次不一樣：Bally’s Intralot 以 2.43 億英鎊收購 Evoke 已取得法院最終批准，掃除了完成前的最後一道主要障礙，兩個你叫得出名字的品牌，確定在 2027 年 1 月 1 日完成交割、一起換到新東家旗下。",
         "這次收購將明顯擴大該集團在英國博彩市場的版圖。法律程序告一段落後，焦點不再是交易成不成立，而是新東家接手之後，打算把這兩個品牌帶去哪裡——公開的課題寫得很直白：重組業務，改善獲利能力。",
         "## William Hill 與 888 易主，玩家先感受到什麼",
         "先說讓人安心的部分：這種規模的易主，通常不會一夜之間改變什麼。帳戶、餘額與未結注單一般都會延續，你明天登入時看到的介面，大概率和今天一樣。品牌易主的變化是慢性的，會一點一點滲進日常體驗。",
@@ -1588,11 +1437,11 @@ window.ARTICLES_DATA = [
         "## 熟悉的品牌，陌生的決策者",
         "William Hill 與 888 的價值，很大一部分來自熟悉感：玩家知道去哪裡下注、知道規則怎麼寫、知道出了問題找誰。這種信任是花很多年累積的，也是買方願意付 2.43 億英鎊的原因之一。整合的真正難題就在這裡——新東家既想把兩個品牌納入自己的經營邏輯，又不能把玩家認得的那個品牌改到面目全非；改得太少，收購的綜效出不來，改得太多，等於親手拆掉自己剛買下的資產。",
         "對玩家而言，應對方式其實很樸素：過渡期間保留餘額與未結注單的紀錄，常用平台的條款在更新時重新讀一次，營運商寄來的通知信不要直接略過。若條款有所變更，營運商通常須提前通知客戶，那封信往往就是品牌性格開始轉變的第一個訊號，比任何產業分析都早到。",
-        "2027 年初交割之後，管理層、品牌策略與成本節省的公布會陸續到來。到那時再回頭看這則「通過最後一關」的消息，它的意義會很清楚：它不是兩個品牌的句點，而是一段新經營的起跑線——跑得好不好，玩家會比股東更早知道。",
+        "2027 年 1 月 1 日交割之後，管理層、品牌策略與成本節省的公布會陸續到來。到那時再回頭看這則「通過最後一關」的消息，它的意義會很清楚：它不是兩個品牌的句點，而是一段新經營的起跑線——跑得好不好，玩家會比股東更早知道。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/ballys-intralot-evoke-takeover\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "对 William Hill 或 888 的玩家来说，股东换人本来最无感。但这一次不一样：Bally’s Intralot 以 2.43 亿英镑收购 Evoke 已取得法院最终批准，扫除了完成前的最后一道主要障碍，两个你叫得出名字的品牌，确定要在 2027 年初一起换到新东家旗下。",
+        "对 William Hill 或 888 的玩家来说，股东换人本来最无感。但这一次不一样：Bally’s Intralot 以 2.43 亿英镑收购 Evoke 已取得法院最终批准，扫除了完成前的最后一道主要障碍，两个你叫得出名字的品牌，确定在 2027 年 1 月 1 日完成交割、一起换到新东家旗下。",
         "这次收购将明显扩大该集团在英国博彩市场的版图。法律程序告一段落后，焦点不再是交易成不成立，而是新东家接手之后，打算把这两个品牌带去哪里——公开的课题写得很直白：重组业务，改善盈利能力。",
         "## William Hill 与 888 易主，玩家先感受到什么",
         "先说让人安心的部分：这种规模的易主，通常不会一夜之间改变什么。账户、余额与未结注单一般都会延续，你明天登录时看到的界面，大概率和今天一样。品牌易主的变化是慢性的，会一点一点渗进日常体验。",
@@ -1603,11 +1452,15 @@ window.ARTICLES_DATA = [
         "## 熟悉的品牌，陌生的决策者",
         "William Hill 与 888 的价值，很大一部分来自熟悉感：玩家知道去哪里下注、知道规则怎么写、知道出了问题找谁。这种信任是花很多年累积的，也是买方愿意付 2.43 亿英镑的原因之一。整合的真正难题就在这里——新东家既想把两个品牌纳入自己的经营逻辑，又不能把玩家认得的那个品牌改到面目全非；改得太少，收购的协同出不来，改得太多，等于亲手拆掉自己刚买下的资产。",
         "对玩家而言，应对方式其实很朴素：过渡期间保留余额与未结注单的记录，常用平台的条款在更新时重新读一次，运营商寄来的通知邮件不要直接略过。若条款有所变更，运营商通常须提前通知客户，那封邮件往往就是品牌性格开始转变的第一个信号，比任何产业分析都早到。",
-        "2027 年初交割之后，管理层、品牌策略与成本节省的公布会陆续到来。到那时再回头看这则“通过最后一关”的消息，它的意义会很清楚：它不是两个品牌的句点，而是一段新经营的起跑线——跑得好不好，玩家会比股东更早知道。",
+        "2027 年 1 月 1 日交割之后，管理层、品牌策略与成本节省的公布会陆续到来。到那时再回头看这则“通过最后一关”的消息，它的意义会很清楚：它不是两个品牌的句点，而是一段新经营的起跑线——跑得好不好，玩家会比股东更早知道。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/ballys-intralot-evoke-takeover\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
       ]
     },
-    "imageCredit": "https://www.pexels.com/photo/38363596/"
+    "imageCredit": "https://www.pexels.com/photo/38363596/",
+    "redirectFrom": [
+      "bally-s-intralot-s-deal-for-evoke-will-go-ahead-after-gibraltar-s-ap",
+      "gibraltar-supreme-court-sanctions-bally-s-intralot-acquisition-of-ev"
+    ]
   },
   {
     "slug": "mike-tyson-wins-2m-lawsuit-over-rabona-betting-promotion",
@@ -1970,80 +1823,6 @@ window.ARTICLES_DATA = [
     },
     "imageCredit": "https://www.pexels.com/de-de/suche/netz/",
     "redirectFrom": "bbc-sport-defensive-shambles-and-missed-chances-man-utd-survival-in-serious-do"
-  },
-  {
-    "slug": "flutter-moves-paddy-power-and-sky-bingo-off-playtech-onto-in-house-t",
-    "category": "slots-games",
-    "featured": false,
-    "breaking": false,
-    "date": "2026-12-13",
-    "readTime": 2,
-    "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
-    "affiliateId": "888casino",
-    "sourceUrl": "https://casinobeats.com/2026/12/13/flutter-moves-paddy-power-and-sky-bingo-off-playtech-onto-in-house-tombola-network/",
-    "sourceName": "CasinoBeats",
-    "tags": [
-      "slots-games"
-    ],
-    "title": {
-      "en": "Flutter moves Paddy Power and Sky Bingo off Playtech onto in-house tombola network",
-      "zh-TW": "Flutter 把 Paddy Power 與 Sky Bingo 從 Playtech 遷移到自家 tombola 平台",
-      "zh-CN": "Flutter 把 Paddy Power 与 Sky Bingo 从 Playtech 迁移到自家 tombola 平台"
-    },
-    "kicker": {
-      "en": "LATEST",
-      "zh-TW": "即時快訊",
-      "zh-CN": "即时快讯"
-    },
-    "excerpt": {
-      "en": "Flutter has moved Paddy Power Bingo and Sky Bingo off Playtech technology and onto its own tombola platform, weeks after quietly closing Betfair Bingo, pooling bingo players across its brands on technology it owns.",
-      "zh-TW": "Flutter 已把 Paddy Power Bingo 與 Sky Bingo 從 Playtech 技術遷移到自家 tombola 平台；數週前它才低調關閉 Betfair Bingo，如今把旗下品牌的賓果玩家匯聚到自有技術上。",
-      "zh-CN": "Flutter 已把 Paddy Power Bingo 与 Sky Bingo 从 Playtech 技术迁移到自家 tombola 平台；数周前它才低调关闭 Betfair Bingo，如今把旗下品牌的宾果玩家汇聚到自有技术上。"
-    },
-    "body": {
-      "en": [
-        "Two of the best-known bingo names in Flutter's portfolio have changed the engine room underneath them. Paddy Power Bingo and Sky Bingo have been moved off Playtech technology and onto tombola, the platform Flutter owns outright, only weeks after the group quietly closed Betfair Bingo. Strategically, it is Flutter deciding that bingo is a product it wants to run itself rather than rent from a supplier.",
-        "That distinction matters because bingo is not a product that can simply be stocked on a shelf. Rooms need enough players at the same time, games need to start on schedule, and prize pools need to feel worth joining. Whoever controls the platform controls how those pieces are assembled. Moving two brands at once, so soon after closing a third, reads less like routine maintenance and more like a deliberate tidying of the whole bingo estate.",
-        "## Leaving Playtech means taking the steering wheel back",
-        "Large operators rely on third-party suppliers for good reasons: proven technology, speed to market, and not having to build everything from scratch. The trade-off is dependence. Product roadmaps are negotiated rather than decided, changes queue behind other clients' priorities, and a slice of the economics leaves the building with every game played. For a group of Flutter's scale, that bargain gets harder to justify in a vertical where it already owns a platform of its own. Bringing Paddy Power and Sky Bingo in-house removes a layer of negotiation from every future decision about how bingo should look and behave.",
-        "There is also a defensive logic. The cost is that Flutter now carries the full weight of running, maintaining and improving the technology itself, with no supplier to point at when something breaks.",
-        "## Pooling players is where the move becomes visible",
-        "The most tangible change for players should be liquidity. Flutter now pools bingo players across its brands on its own technology, and in bingo, numbers are the product. A room with more players can sustain bigger prize pools and a fuller schedule of games; a quiet room struggles to offer either, however polished the software around it. If pooling works as intended, Paddy Power and Sky Bingo players should feel it as busier games rather than as a corporate restructuring.",
-        "That is also where the risk sits. Migrations ask loyal players to accept a new environment, sometimes new game formats and habits, in exchange for a benefit that only shows up if the pooled rooms genuinely fill. Bingo audiences are habitual, and a platform change that feels like a downgrade in the first few sessions can cost more goodwill than the technology saving is worth. A Malta licensing step attached to the move also needs handling cleanly.",
-        "## What Flutter has really bought itself is optionality",
-        "Seen from the supplier side, the move trims Playtech's role inside one of the industry's biggest groups, and it invites an obvious question: which other products, if any, follow the same route in-house? Flutter does not need to answer that today. What it has bought itself is the option to decide product by product, from a position of ownership rather than dependency. Whether players judge the switch a success will come down to something far simpler than strategy: whether the rooms feel fuller, the games run smoothly, and bingo under their familiar brands still feels like home.",
-        "<div class=\"article-callout\">Reference: <a href=\"https://casinobeats.com/2026/12/13/flutter-moves-paddy-power-and-sky-bingo-off-playtech-onto-in-house-tombola-network/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats original report →</a></div>"
-      ],
-      "zh-TW": [
-        "Flutter 旗下兩個最具代表性的賓果品牌，悄悄換掉了底層的引擎。Paddy Power Bingo 與 Sky Bingo 已從 Playtech 的技術平台，遷移到集團完全自有的 tombola 平台；就在數週前，Flutter 才低調關閉了 Betfair Bingo。從策略上看，這是 Flutter 決定：賓果這項產品，它要自己營運，而不是向供應商租用。",
-        "這個區別之所以重要，是因為賓果不是一款能上架就放著賣的產品。房間需要同一時間有足夠玩家，遊戲要準時開局，獎池也要讓人覺得值得加入。誰掌控平台，誰就決定這些零件如何組裝。短時間內先關掉一個品牌、再一次遷移兩個品牌，看起來不像例行維護，更像對整個賓果版圖的一次刻意整頓。",
-        "## 離開 Playtech，等於把方向盤拿回來",
-        "大型營運商依賴第三方供應商，自有其道理：技術成熟、上線速度快，不必一切從零打造。代價則是依賴。產品路線圖要用談的而不是自己說了算，改版要排在其他客戶的優先順序之後，每一局遊戲產生的收益也有一部分流出門外。對 Flutter 這種規模的集團來說，當手上已經握有自家平台時，這筆交易在賓果這個品類就越來越難成立。把 Paddy Power 與 Sky Bingo 收回自家平台，等於替未來每一個關於賓果樣貌與玩法的決定，拆掉一層協商。",
-        "這裡面也有防守的邏輯。代價是，Flutter 從此要獨自承擔營運、維護與升級這套技術的全部重量，出事時再也沒有供應商可以指著說是對方的責任。",
-        "## 玩家匯聚之後，改變才會被看見",
-        "對玩家來說，最實際的變化應該是流動性。Flutter 如今把旗下品牌的賓果玩家匯聚在自有技術上，而在賓果，人數本身就是產品。玩家越多的房間，越能支撐更大的獎池與更密集的遊戲排程；冷清的房間兩樣都給不了，軟體做得再精緻也沒用。如果匯聚的效果如預期，Paddy Power 與 Sky Bingo 的玩家感受到的，將是更熱鬧的遊戲，而不是一場企業重組。",
-        "風險也正藏在這裡。遷移要求忠實玩家接受新環境，有時還包括新的遊戲形式與操作習慣，換取一個只有在匯聚後的房間真的坐滿時才看得見的好處。賓果玩家向來講習慣，如果換平台後頭幾次體驗讓人覺得是降級，流失的好感可能比省下的技術成本更貴。這次遷移還涉及一個馬爾他牌照相關的步驟，那一端處理得是否乾淨，也會影響整個過渡是否無縫。",
-        "## Flutter 真正買到的，是選擇權",
-        "從供應商的角度看，這一步縮減了 Playtech 在業界最大集團之一內部的角色，也自然引出下一個問題：還有哪些產品會跟著走上自有平台的路？Flutter 不必今天就回答。它為自己買到的，是逐項產品做決定的選擇權，而且是站在擁有者的位置上決定，而不是依賴者的位置。至於玩家會不會認為這次切換成功，標準遠比策略簡單：房間是否更熱鬧、遊戲是否順暢，以及在熟悉的品牌之下打賓果，是否仍然像回到自己家。",
-        "<div class=\"article-callout\">參考資料：<a href=\"https://casinobeats.com/2026/12/13/flutter-moves-paddy-power-and-sky-bingo-off-playtech-onto-in-house-tombola-network/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文報導 →</a></div>"
-      ],
-      "zh-CN": [
-        "Flutter 旗下两个最具代表性的宾果品牌，悄悄换掉了底层的引擎。Paddy Power Bingo 与 Sky Bingo 已从 Playtech 的技术平台，迁移到集团完全自有的 tombola 平台；就在数周前，Flutter 才低调关闭了 Betfair Bingo。从策略上看，这是 Flutter 决定：宾果这项产品，它要自己运营，而不是向供应商租用。",
-        "这个区别之所以重要，是因为宾果不是一款能上架就放着卖的产品。房间需要同一时间有足够玩家，游戏要准时开局，奖池也要让人觉得值得加入。谁掌控平台，谁就决定这些零件如何组装。短时间内先关掉一个品牌、再一次迁移两个品牌，看起来不像例行维护，更像对整个宾果版图的一次刻意整顿。",
-        "## 离开 Playtech，等于把方向盘拿回来",
-        "大型运营商依赖第三方供应商，自有其道理：技术成熟、上线速度快，不必一切从零打造。代价则是依赖。产品路线图要用谈的而不是自己说了算，改版要排在其他客户的优先顺序之后，每一局游戏产生的收益也有一部分流出门外。对 Flutter 这种规模的集团来说，当手上已经握有自家平台时，这笔交易在宾果这个品类就越来越难成立。把 Paddy Power 与 Sky Bingo 收回自家平台，等于替未来每一个关于宾果样貌与玩法的决定，拆掉一层协商。",
-        "这里面也有防守的逻辑。代价是，Flutter 从此要独自承担运营、维护与升级这套技术的全部重量，出事时再也没有供应商可以指着说是对方的责任。",
-        "## 玩家汇聚之后，改变才会被看见",
-        "对玩家来说，最实际的变化应该是流动性。Flutter 如今把旗下品牌的宾果玩家汇聚在自有技术上，而在宾果，人数本身就是产品。玩家越多的房间，越能支撑更大的奖池与更密集的游戏排期；冷清的房间两样都给不了，软件做得再精致也没用。如果汇聚的效果如预期，Paddy Power 与 Sky Bingo 的玩家感受到的，将是更热闹的游戏，而不是一场企业重组。",
-        "风险也正藏在这里。迁移要求忠实玩家接受新环境，有时还包括新的游戏形式与操作习惯，换取一个只有在汇聚后的房间真的坐满时才看得见的好处。宾果玩家向来讲习惯，如果换平台后头几次体验让人觉得是降级，流失的好感可能比省下的技术成本更贵。这次迁移还涉及一个马耳他牌照相关的步骤，那一端处理得是否干净，也会影响整个过渡是否无缝。",
-        "## Flutter 真正买到的，是选择权",
-        "从供应商的角度看，这一步缩减了 Playtech 在业界最大集团之一内部的角色，也自然引出下一个问题：还有哪些产品会跟着走上自有平台的路？Flutter 不必今天就回答。它为自己买到的，是逐项产品做决定的选择权，而且是站在拥有者的位置上决定，而不是依赖者的位置。至于玩家会不会认为这次切换成功，标准远比策略简单：房间是否更热闹、游戏是否顺畅，以及在熟悉的品牌之下打宾果，是否仍然像回到自己家。",
-        "<div class=\"article-callout\">参考资料：<a href=\"https://casinobeats.com/2026/12/13/flutter-moves-paddy-power-and-sky-bingo-off-playtech-onto-in-house-tombola-network/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文报道 →</a></div>"
-      ]
-    },
-    "imageCredit": "https://www.teamstats.net/blog/the-emergence-of-football-bingo-a-unique-blend",
-    "redirectFrom": "casinobeats-flutter-moves-paddy-power-and-sky-bingo-off-playtech-onto-in-house-t"
   },
   {
     "slug": "azerbaijan-moves-to-tighten-online-casino-ban-and-set-new-taxes",
