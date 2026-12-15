@@ -2,8 +2,6 @@
    BETORYN — Trilingual B2C News & Guides Dataset (EN / zh-TW / zh-CN)
    - Manual curated stories are preserved automatically.
    - Fresh RSS wire items are synced automatically via `npm run fetch:news`.
-   - Article images are Pexels CDN photos (free commercial licence);
-     imageCredit keeps the source page found at selection time.
    ========================================================================== */
 
 window.ARTICLES_DATA = [
@@ -780,6 +778,747 @@ window.ARTICLES_DATA = [
       ]
     },
     "imageCredit": "https://www.pexels.com/photo/person-using-a-blue-calculator-5900186/"
+  },
+  {
+    "slug": "player-protection-are-operators-doing-enough-sbc-insights-webinar",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-14",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/17408748/pexels-photo-17408748.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/gambling-tv/2026/12/14/player-protection-1xcare/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Player Protection: Are Operators Doing Enough? | SBC Insights webinar",
+      "zh-TW": "Player Protection: Are Operators Doing Enough? | SBC Insights webinar",
+      "zh-CN": "Player Protection: Are Operators Doing Enough? | SBC Insights webinar"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "What does it really mean to protect a player? This is the question put forward by SBC Insights to a panel of gambling operators, safer gambling specialists and third-sector organisations as they examined the state of player protection in the gaming industry....",
+      "zh-TW": "What does it really mean to protect a player? This is the question put forward by SBC Insights to a panel of gambling operators, safer gambling specialists and third-sector organisations as they examined the state of player protection in the gaming industry....",
+      "zh-CN": "What does it really mean to protect a player? This is the question put forward by SBC Insights to a panel of gambling operators, safer gambling specialists and third-sector organisations as they examined the state of player protection in the gaming industry...."
+    },
+    "body": {
+      "en": [
+        "What does it really mean to protect a player? This is the question put forward by SBC Insights to a panel of gambling operators, safer gambling specialists and third-sector organisations as they examined the state of player protection in the gaming industry. Simon Westbury, Strategic Advisor at 1xCare, sat down with gambling researcher and Director […]",
+        "## Why it matters",
+        "For players, stories like this matter because team news, form and market moves feed straight into prices. Odds react quickly to confirmed line-ups and late information, so the value, if any, is usually in checking whether the market has already moved before you bet — and in remembering that a shorter price is not the same as a safer bet.",
+        "## What to watch next",
+        "This story is still developing. We will update our coverage as confirmed details emerge. As always, check that any operator you use is licensed where you live, and never bet money you cannot afford to lose.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/gambling-tv/2026/12/14/player-protection-1xcare/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "What does it really mean to protect a player? This is the question put forward by SBC Insights to a panel of gambling operators, safer gambling specialists and third-sector organisations as they examined the state of player protection in the gaming industry. Simon Westbury, Strategic Advisor at 1xCare, sat down with gambling researcher and Director […]",
+        "## 為什麼重要",
+        "對玩家來說，這類消息的重要性在於：球隊動態、近況與市場變化都會直接反映在賠率上。先發名單與臨場消息一確認，盤口通常很快就調整，所以下注前先確認市場是否已經反應，往往比追逐熱門方向更重要；也要記得，賠率變低不等於比較安全。",
+        "## 接下來看什麼",
+        "這則新聞仍在發展中，有經查證的新進展時，我們會更新報導。一如既往，使用任何平台前請確認它在你所在地合法持牌，也永遠不要投入輸不起的金額。",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/gambling-tv/2026/12/14/player-protection-1xcare/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "What does it really mean to protect a player? This is the question put forward by SBC Insights to a panel of gambling operators, safer gambling specialists and third-sector organisations as they examined the state of player protection in the gaming industry. Simon Westbury, Strategic Advisor at 1xCare, sat down with gambling researcher and Director […]",
+        "## 为什么重要",
+        "对玩家来说，这类消息的重要性在于：球队动态、近况与市场变化都会直接反映在赔率上。首发名单与临场消息一确认，盘口通常很快就调整，所以下注前先确认市场是否已经反应，往往比追逐热门方向更重要；也要记得，赔率变低不等于比较安全。",
+        "## 接下来看什么",
+        "这则新闻仍在发展中，有经查证的新进展时，我们会更新报道。一如既往，使用任何平台前请确认它在你所在地合法持牌，也永远不要投入输不起的金额。",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/gambling-tv/2026/12/14/player-protection-1xcare/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "bally-s-intralot-s-deal-for-evoke-will-go-ahead-after-gibraltar-s-ap",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-14",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/12705128/pexels-photo-12705128.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/12/14/evoke-ballys-pass-hurdle/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Bally’s Intralot’s deal for evoke WILL go ahead after Gibraltar’s approval",
+      "zh-TW": "Bally’s Intralot’s deal for evoke WILL go ahead after Gibraltar’s approval",
+      "zh-CN": "Bally’s Intralot’s deal for evoke WILL go ahead after Gibraltar’s approval"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Bally’s Intralot’s proposed £243m acquisition of evoke has today cleared its final hurdle, and will be completed as planned on 1 January 2027. The Supreme Court of Gibraltar sanctioned the scheme of arrangement today in the last regulatory approval needed,...",
+      "zh-TW": "Bally’s Intralot’s proposed £243m acquisition of evoke has today cleared its final hurdle, and will be completed as planned on 1 January 2027. The Supreme Court of Gibraltar sanctioned the scheme of arrangement today in the last regulatory approval needed,...",
+      "zh-CN": "Bally’s Intralot’s proposed £243m acquisition of evoke has today cleared its final hurdle, and will be completed as planned on 1 January 2027. The Supreme Court of Gibraltar sanctioned the scheme of arrangement today in the last regulatory approval needed,..."
+    },
+    "body": {
+      "en": [
+        "Bally’s Intralot’s proposed £243m acquisition of evoke has today cleared its final hurdle, and will be completed as planned on 1 January 2027. The Supreme Court of Gibraltar sanctioned the scheme of arrangement today in the last regulatory approval needed, meaning the deal can now progress to its last milestones. evoke will be deleted from […]",
+        "## Why it matters",
+        "For players, stories like this matter because team news, form and market moves feed straight into prices. Odds react quickly to confirmed line-ups and late information, so the value, if any, is usually in checking whether the market has already moved before you bet — and in remembering that a shorter price is not the same as a safer bet.",
+        "## What to watch next",
+        "This story is still developing. We will update our coverage as confirmed details emerge. As always, check that any operator you use is licensed where you live, and never bet money you cannot afford to lose.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/sportsbook/2026/12/14/evoke-ballys-pass-hurdle/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Bally’s Intralot’s proposed £243m acquisition of evoke has today cleared its final hurdle, and will be completed as planned on 1 January 2027. The Supreme Court of Gibraltar sanctioned the scheme of arrangement today in the last regulatory approval needed, meaning the deal can now progress to its last milestones. evoke will be deleted from […]",
+        "## 為什麼重要",
+        "對玩家來說，這類消息的重要性在於：球隊動態、近況與市場變化都會直接反映在賠率上。先發名單與臨場消息一確認，盤口通常很快就調整，所以下注前先確認市場是否已經反應，往往比追逐熱門方向更重要；也要記得，賠率變低不等於比較安全。",
+        "## 接下來看什麼",
+        "這則新聞仍在發展中，有經查證的新進展時，我們會更新報導。一如既往，使用任何平台前請確認它在你所在地合法持牌，也永遠不要投入輸不起的金額。",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/sportsbook/2026/12/14/evoke-ballys-pass-hurdle/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Bally’s Intralot’s proposed £243m acquisition of evoke has today cleared its final hurdle, and will be completed as planned on 1 January 2027. The Supreme Court of Gibraltar sanctioned the scheme of arrangement today in the last regulatory approval needed, meaning the deal can now progress to its last milestones. evoke will be deleted from […]",
+        "## 为什么重要",
+        "对玩家来说，这类消息的重要性在于：球队动态、近况与市场变化都会直接反映在赔率上。首发名单与临场消息一确认，盘口通常很快就调整，所以下注前先确认市场是否已经反应，往往比追逐热门方向更重要；也要记得，赔率变低不等于比较安全。",
+        "## 接下来看什么",
+        "这则新闻仍在发展中，有经查证的新进展时，我们会更新报道。一如既往，使用任何平台前请确认它在你所在地合法持牌，也永远不要投入输不起的金额。",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/sportsbook/2026/12/14/evoke-ballys-pass-hurdle/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "flutter-integrates-tombola-tech-stack-into-flagship-uk-brands",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-14",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/24709179/pexels-photo-24709179.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/technology/2026/12/14/flutter-bingo-upgrade/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Flutter integrates tombola tech stack into flagship UK brands",
+      "zh-TW": "Flutter integrates tombola tech stack into flagship UK brands",
+      "zh-CN": "Flutter integrates tombola tech stack into flagship UK brands"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Flutter UK & Ireland (UKI) has completed the integration of the Paddy Power and Sky Betting and Gaming bingo products onto the gambling international’s tombola platform. The consolidation is part of Flutter’s wider business transformation programme. It allows...",
+      "zh-TW": "Flutter UK & Ireland (UKI) has completed the integration of the Paddy Power and Sky Betting and Gaming bingo products onto the gambling international’s tombola platform. The consolidation is part of Flutter’s wider business transformation programme. It allows...",
+      "zh-CN": "Flutter UK & Ireland (UKI) has completed the integration of the Paddy Power and Sky Betting and Gaming bingo products onto the gambling international’s tombola platform. The consolidation is part of Flutter’s wider business transformation programme. It allows..."
+    },
+    "body": {
+      "en": [
+        "Flutter UK & Ireland (UKI) has completed the integration of the Paddy Power and Sky Betting and Gaming bingo products onto the gambling international’s tombola platform. The consolidation is part of Flutter’s wider business transformation programme. It allows for the supply of both brands with proprietary technology and games from tombola, without interfering with each […]",
+        "## Why it matters",
+        "For players, stories like this matter because team news, form and market moves feed straight into prices. Odds react quickly to confirmed line-ups and late information, so the value, if any, is usually in checking whether the market has already moved before you bet — and in remembering that a shorter price is not the same as a safer bet.",
+        "## What to watch next",
+        "This story is still developing. We will update our coverage as confirmed details emerge. As always, check that any operator you use is licensed where you live, and never bet money you cannot afford to lose.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/technology/2026/12/14/flutter-bingo-upgrade/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Flutter UK & Ireland (UKI) has completed the integration of the Paddy Power and Sky Betting and Gaming bingo products onto the gambling international’s tombola platform. The consolidation is part of Flutter’s wider business transformation programme. It allows for the supply of both brands with proprietary technology and games from tombola, without interfering with each […]",
+        "## 為什麼重要",
+        "對玩家來說，這類消息的重要性在於：球隊動態、近況與市場變化都會直接反映在賠率上。先發名單與臨場消息一確認，盤口通常很快就調整，所以下注前先確認市場是否已經反應，往往比追逐熱門方向更重要；也要記得，賠率變低不等於比較安全。",
+        "## 接下來看什麼",
+        "這則新聞仍在發展中，有經查證的新進展時，我們會更新報導。一如既往，使用任何平台前請確認它在你所在地合法持牌，也永遠不要投入輸不起的金額。",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/technology/2026/12/14/flutter-bingo-upgrade/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Flutter UK & Ireland (UKI) has completed the integration of the Paddy Power and Sky Betting and Gaming bingo products onto the gambling international’s tombola platform. The consolidation is part of Flutter’s wider business transformation programme. It allows for the supply of both brands with proprietary technology and games from tombola, without interfering with each […]",
+        "## 为什么重要",
+        "对玩家来说，这类消息的重要性在于：球队动态、近况与市场变化都会直接反映在赔率上。首发名单与临场消息一确认，盘口通常很快就调整，所以下注前先确认市场是否已经反应，往往比追逐热门方向更重要；也要记得，赔率变低不等于比较安全。",
+        "## 接下来看什么",
+        "这则新闻仍在发展中，有经查证的新进展时，我们会更新报道。一如既往，使用任何平台前请确认它在你所在地合法持牌，也永远不要投入输不起的金额。",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/technology/2026/12/14/flutter-bingo-upgrade/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "a-weird-and-chaotic-premier-league-low-quality-or-harder-than-ever",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-14",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/7821761/pexels-photo-7821761.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cmkg5wwpe4z8o",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "A 'weird' and 'chaotic' Premier League - low quality or harder than ever?",
+      "zh-TW": "A 'weird' and 'chaotic' Premier League - low quality or harder than ever?",
+      "zh-CN": "A 'weird' and 'chaotic' Premier League - low quality or harder than ever?"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Taking away Premier League leaders Arsenal, England's top-flight has rarely been more unpredictable. But why?",
+      "zh-TW": "Taking away Premier League leaders Arsenal, England's top-flight has rarely been more unpredictable. But why?",
+      "zh-CN": "Taking away Premier League leaders Arsenal, England's top-flight has rarely been more unpredictable. But why?"
+    },
+    "body": {
+      "en": [
+        "Taking away Premier League leaders Arsenal, England's top-flight has rarely been more unpredictable. But why?",
+        "## Why it matters",
+        "For players, stories like this matter because team news, form and market moves feed straight into prices. Odds react quickly to confirmed line-ups and late information, so the value, if any, is usually in checking whether the market has already moved before you bet — and in remembering that a shorter price is not the same as a safer bet.",
+        "## What to watch next",
+        "This story is still developing. We will update our coverage as confirmed details emerge. As always, check that any operator you use is licensed where you live, and never bet money you cannot afford to lose.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/cmkg5wwpe4z8o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Taking away Premier League leaders Arsenal, England's top-flight has rarely been more unpredictable. But why?",
+        "## 為什麼重要",
+        "對玩家來說，這類消息的重要性在於：球隊動態、近況與市場變化都會直接反映在賠率上。先發名單與臨場消息一確認，盤口通常很快就調整，所以下注前先確認市場是否已經反應，往往比追逐熱門方向更重要；也要記得，賠率變低不等於比較安全。",
+        "## 接下來看什麼",
+        "這則新聞仍在發展中，有經查證的新進展時，我們會更新報導。一如既往，使用任何平台前請確認它在你所在地合法持牌，也永遠不要投入輸不起的金額。",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cmkg5wwpe4z8o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Taking away Premier League leaders Arsenal, England's top-flight has rarely been more unpredictable. But why?",
+        "## 为什么重要",
+        "对玩家来说，这类消息的重要性在于：球队动态、近况与市场变化都会直接反映在赔率上。首发名单与临场消息一确认，盘口通常很快就调整，所以下注前先确认市场是否已经反应，往往比追逐热门方向更重要；也要记得，赔率变低不等于比较安全。",
+        "## 接下来看什么",
+        "这则新闻仍在发展中，有经查证的新进展时，我们会更新报道。一如既往，使用任何平台前请确认它在你所在地合法持牌，也永远不要投入输不起的金额。",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cmkg5wwpe4z8o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "de-zerbi-s-january-dilemma-as-tottenham-striker-problems-laid-bare",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-14",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/7594190/pexels-photo-7594190.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cmlyjld7l890o",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "De Zerbi's January dilemma as Tottenham striker problems laid bare",
+      "zh-TW": "De Zerbi's January dilemma as Tottenham striker problems laid bare",
+      "zh-CN": "De Zerbi's January dilemma as Tottenham striker problems laid bare"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Tottenham have been linked with signing a striker and calls from fans to bolster the forward line are increasing.",
+      "zh-TW": "Tottenham have been linked with signing a striker and calls from fans to bolster the forward line are increasing.",
+      "zh-CN": "Tottenham have been linked with signing a striker and calls from fans to bolster the forward line are increasing."
+    },
+    "body": {
+      "en": [
+        "Tottenham have been linked with signing a striker and calls from fans to bolster the forward line are increasing.",
+        "## Why it matters",
+        "For players, stories like this matter because team news, form and market moves feed straight into prices. Odds react quickly to confirmed line-ups and late information, so the value, if any, is usually in checking whether the market has already moved before you bet — and in remembering that a shorter price is not the same as a safer bet.",
+        "## What to watch next",
+        "This story is still developing. We will update our coverage as confirmed details emerge. As always, check that any operator you use is licensed where you live, and never bet money you cannot afford to lose.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/cmlyjld7l890o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Tottenham have been linked with signing a striker and calls from fans to bolster the forward line are increasing.",
+        "## 為什麼重要",
+        "對玩家來說，這類消息的重要性在於：球隊動態、近況與市場變化都會直接反映在賠率上。先發名單與臨場消息一確認，盤口通常很快就調整，所以下注前先確認市場是否已經反應，往往比追逐熱門方向更重要；也要記得，賠率變低不等於比較安全。",
+        "## 接下來看什麼",
+        "這則新聞仍在發展中，有經查證的新進展時，我們會更新報導。一如既往，使用任何平台前請確認它在你所在地合法持牌，也永遠不要投入輸不起的金額。",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cmlyjld7l890o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Tottenham have been linked with signing a striker and calls from fans to bolster the forward line are increasing.",
+        "## 为什么重要",
+        "对玩家来说，这类消息的重要性在于：球队动态、近况与市场变化都会直接反映在赔率上。首发名单与临场消息一确认，盘口通常很快就调整，所以下注前先确认市场是否已经反应，往往比追逐热门方向更重要；也要记得，赔率变低不等于比较安全。",
+        "## 接下来看什么",
+        "这则新闻仍在发展中，有经查证的新进展时，我们会更新报道。一如既往，使用任何平台前请确认它在你所在地合法持牌，也永远不要投入输不起的金额。",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cmlyjld7l890o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "hull-punish-spurs-early-errors-to-extend-unbeaten-run",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-14",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/videos/c98r7440xzgyo",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Hull punish Spurs' early errors to extend unbeaten run",
+      "zh-TW": "Hull punish Spurs' early errors to extend unbeaten run",
+      "zh-CN": "Hull punish Spurs' early errors to extend unbeaten run"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Hull climb to sixth in the Premier League after capitalising on two first-half errors to beat Tottenham 2-0, extending their unbeaten run to five matches. Goalkeeper Antonin Kinsky's 10th-minute own goal was followed by an Oli McBurnie penalty after a...",
+      "zh-TW": "Hull climb to sixth in the Premier League after capitalising on two first-half errors to beat Tottenham 2-0, extending their unbeaten run to five matches. Goalkeeper Antonin Kinsky's 10th-minute own goal was followed by an Oli McBurnie penalty after a...",
+      "zh-CN": "Hull climb to sixth in the Premier League after capitalising on two first-half errors to beat Tottenham 2-0, extending their unbeaten run to five matches. Goalkeeper Antonin Kinsky's 10th-minute own goal was followed by an Oli McBurnie penalty after a..."
+    },
+    "body": {
+      "en": [
+        "Hull climb to sixth in the Premier League after capitalising on two first-half errors to beat Tottenham 2-0, extending their unbeaten run to five matches. Goalkeeper Antonin Kinsky's 10th-minute own goal was followed by an Oli McBurnie penalty after a Mohammed Kudus handball.",
+        "## Why it matters",
+        "For players, stories like this matter because team news, form and market moves feed straight into prices. Odds react quickly to confirmed line-ups and late information, so the value, if any, is usually in checking whether the market has already moved before you bet — and in remembering that a shorter price is not the same as a safer bet.",
+        "## What to watch next",
+        "This story is still developing. We will update our coverage as confirmed details emerge. As always, check that any operator you use is licensed where you live, and never bet money you cannot afford to lose.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/videos/c98r7440xzgyo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Hull climb to sixth in the Premier League after capitalising on two first-half errors to beat Tottenham 2-0, extending their unbeaten run to five matches. Goalkeeper Antonin Kinsky's 10th-minute own goal was followed by an Oli McBurnie penalty after a Mohammed Kudus handball.",
+        "## 為什麼重要",
+        "對玩家來說，這類消息的重要性在於：球隊動態、近況與市場變化都會直接反映在賠率上。先發名單與臨場消息一確認，盤口通常很快就調整，所以下注前先確認市場是否已經反應，往往比追逐熱門方向更重要；也要記得，賠率變低不等於比較安全。",
+        "## 接下來看什麼",
+        "這則新聞仍在發展中，有經查證的新進展時，我們會更新報導。一如既往，使用任何平台前請確認它在你所在地合法持牌，也永遠不要投入輸不起的金額。",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/videos/c98r7440xzgyo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Hull climb to sixth in the Premier League after capitalising on two first-half errors to beat Tottenham 2-0, extending their unbeaten run to five matches. Goalkeeper Antonin Kinsky's 10th-minute own goal was followed by an Oli McBurnie penalty after a Mohammed Kudus handball.",
+        "## 为什么重要",
+        "对玩家来说，这类消息的重要性在于：球队动态、近况与市场变化都会直接反映在赔率上。首发名单与临场消息一确认，盘口通常很快就调整，所以下注前先确认市场是否已经反应，往往比追逐热门方向更重要；也要记得，赔率变低不等于比较安全。",
+        "## 接下来看什么",
+        "这则新闻仍在发展中，有经查证的新进展时，我们会更新报道。一如既往，使用任何平台前请确认它在你所在地合法持牌，也永远不要投入输不起的金额。",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/videos/c98r7440xzgyo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "mga-urges-licensees-to-answer-amla-drafts-on-aml-fines-and-outsourci",
+    "category": "slots-games",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-14",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/7821937/pexels-photo-7821937.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://casinobeats.com/2026/12/14/mga-urges-licensees-to-answer-amla-drafts-on-aml-fines-and-outsourcing-of-customer-checks/",
+    "sourceName": "CasinoBeats",
+    "tags": [
+      "slots-games"
+    ],
+    "title": {
+      "en": "MGA urges licensees to answer AMLA drafts on AML fines and outsourcing of customer checks",
+      "zh-TW": "MGA urges licensees to answer AMLA drafts on AML fines and outsourcing of customer checks",
+      "zh-CN": "MGA urges licensees to answer AMLA drafts on AML fines and outsourcing of customer checks"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "The Malta Gaming Authority has asked its licensees to comment on EU draft rules for setting AML fines and for outsourcing customer due diligence. For casino and poker operators, the drafts could shape the size of future penalties and how suppliers handle...",
+      "zh-TW": "The Malta Gaming Authority has asked its licensees to comment on EU draft rules for setting AML fines and for outsourcing customer due diligence. For casino and poker operators, the drafts could shape the size of future penalties and how suppliers handle...",
+      "zh-CN": "The Malta Gaming Authority has asked its licensees to comment on EU draft rules for setting AML fines and for outsourcing customer due diligence. For casino and poker operators, the drafts could shape the size of future penalties and how suppliers handle..."
+    },
+    "body": {
+      "en": [
+        "The Malta Gaming Authority has asked its licensees to comment on EU draft rules for setting AML fines and for outsourcing customer due diligence. For casino and poker operators, the drafts could shape the size of future penalties and how suppliers handle customer checks. The post MGA urges licensees to answer AMLA drafts on AML fines and outsourcing of customer checks appeared first on CasinoBeats .",
+        "## Why it matters",
+        "Behind every headline like this sits the same player question: what does it change at the machine? Platform and supplier moves can affect which games are available, what RTP settings they run at, and how bonuses are structured — all worth checking in the game information panel before you spin, because the same title can be configured differently on different sites.",
+        "## What to watch next",
+        "This story is still developing. We will update our coverage as confirmed details emerge. As always, check that any operator you use is licensed where you live, and never bet money you cannot afford to lose.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://casinobeats.com/2026/12/14/mga-urges-licensees-to-answer-amla-drafts-on-aml-fines-and-outsourcing-of-customer-checks/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats original report →</a></div>"
+      ],
+      "zh-TW": [
+        "The Malta Gaming Authority has asked its licensees to comment on EU draft rules for setting AML fines and for outsourcing customer due diligence. For casino and poker operators, the drafts could shape the size of future penalties and how suppliers handle customer checks. The post MGA urges licensees to answer AMLA drafts on AML fines and outsourcing of customer checks appeared first on CasinoBeats .",
+        "## 為什麼重要",
+        "這類消息背後，玩家真正該問的是：它對實際遊玩有什麼影響？平台與供應商的變動，可能牽動哪些遊戲上架、RTP 設定多少、彩金結構如何設計。開轉前先點開遊戲說明頁確認，因為同一款遊戲在不同網站的設定可能完全不同。",
+        "## 接下來看什麼",
+        "這則新聞仍在發展中，有經查證的新進展時，我們會更新報導。一如既往，使用任何平台前請確認它在你所在地合法持牌，也永遠不要投入輸不起的金額。",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://casinobeats.com/2026/12/14/mga-urges-licensees-to-answer-amla-drafts-on-aml-fines-and-outsourcing-of-customer-checks/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "The Malta Gaming Authority has asked its licensees to comment on EU draft rules for setting AML fines and for outsourcing customer due diligence. For casino and poker operators, the drafts could shape the size of future penalties and how suppliers handle customer checks. The post MGA urges licensees to answer AMLA drafts on AML fines and outsourcing of customer checks appeared first on CasinoBeats .",
+        "## 为什么重要",
+        "这类消息背后，玩家真正该问的是：它对实际游玩有什么影响？平台与供应商的变动，可能牵动哪些游戏上架、RTP 设置多少、彩金结构如何设计。开转前先点开游戏说明页确认，因为同一款游戏在不同网站的设置可能完全不同。",
+        "## 接下来看什么",
+        "这则新闻仍在发展中，有经查证的新进展时，我们会更新报道。一如既往，使用任何平台前请确认它在你所在地合法持牌，也永远不要投入输不起的金额。",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://casinobeats.com/2026/12/14/mga-urges-licensees-to-answer-amla-drafts-on-aml-fines-and-outsourcing-of-customer-checks/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "after-near-miss-in-2024-will-alabama-expand-gambling-in-2027",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-14",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/3645005/pexels-photo-3645005.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/alabama-gambling-expansion-2027/",
+    "sourceName": "iGaming Business",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "After near-miss in 2024, will Alabama expand gambling in 2027?",
+      "zh-TW": "After near-miss in 2024, will Alabama expand gambling in 2027?",
+      "zh-CN": "After near-miss in 2024, will Alabama expand gambling in 2027?"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Alabama is the lone state east of the Mississippi without a lottery, but gambling expansion is no guarantee next year.",
+      "zh-TW": "Alabama is the lone state east of the Mississippi without a lottery, but gambling expansion is no guarantee next year.",
+      "zh-CN": "Alabama is the lone state east of the Mississippi without a lottery, but gambling expansion is no guarantee next year."
+    },
+    "body": {
+      "en": [
+        "Alabama is the lone state east of the Mississippi without a lottery, but gambling expansion is no guarantee next year.",
+        "## Why it matters",
+        "Regulation, licensing and operator strategy decide what players can actually access: which sites are legal where you live, how payouts and identity checks work, and what protection you have if something goes wrong. Changes at this level rarely show up overnight, but they shape the market you will be playing in months from now.",
+        "## What to watch next",
+        "This story is still developing. We will update our coverage as confirmed details emerge. As always, check that any operator you use is licensed where you live, and never bet money you cannot afford to lose.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/legal-compliance/alabama-gambling-expansion-2027/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Alabama is the lone state east of the Mississippi without a lottery, but gambling expansion is no guarantee next year.",
+        "## 為什麼重要",
+        "監管、牌照與營運商策略，決定了玩家實際能用到什麼：你所在地哪些網站合法、出金與身分查核如何運作、出問題時有什麼保障。這一層的變化很少一夜之間見效，但它會塑造幾個月後你所面對的市場樣貌。",
+        "## 接下來看什麼",
+        "這則新聞仍在發展中，有經查證的新進展時，我們會更新報導。一如既往，使用任何平台前請確認它在你所在地合法持牌，也永遠不要投入輸不起的金額。",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/legal-compliance/alabama-gambling-expansion-2027/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Alabama is the lone state east of the Mississippi without a lottery, but gambling expansion is no guarantee next year.",
+        "## 为什么重要",
+        "监管、牌照与运营商策略，决定了玩家实际能用到什么：你所在地哪些网站合法、出金与身份查核如何运作、出问题时有什么保障。这一层的变化很少一夜之间见效，但它会塑造几个月后你所面对的市场样貌。",
+        "## 接下来看什么",
+        "这则新闻仍在发展中，有经查证的新进展时，我们会更新报道。一如既往，使用任何平台前请确认它在你所在地合法持牌，也永远不要投入输不起的金额。",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/legal-compliance/alabama-gambling-expansion-2027/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "gibraltar-supreme-court-sanctions-bally-s-intralot-acquisition-of-ev",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-14",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/13179775/pexels-photo-13179775.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://igamingbusiness.com/strategy/supreme-court-sanctions-ballys-intralot-acquisition-evoke/",
+    "sourceName": "iGaming Business",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Gibraltar Supreme Court sanctions Bally’s Intralot acquisition of Evoke",
+      "zh-TW": "Gibraltar Supreme Court sanctions Bally’s Intralot acquisition of Evoke",
+      "zh-CN": "Gibraltar Supreme Court sanctions Bally’s Intralot acquisition of Evoke"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "The acquisition brings Evoke’s established betting brands into Bally’s Intralot’s portfolio as the group pursues a more ambitious international strategy.",
+      "zh-TW": "The acquisition brings Evoke’s established betting brands into Bally’s Intralot’s portfolio as the group pursues a more ambitious international strategy.",
+      "zh-CN": "The acquisition brings Evoke’s established betting brands into Bally’s Intralot’s portfolio as the group pursues a more ambitious international strategy."
+    },
+    "body": {
+      "en": [
+        "The acquisition brings Evoke’s established betting brands into Bally’s Intralot’s portfolio as the group pursues a more ambitious international strategy.",
+        "## Why it matters",
+        "Regulation, licensing and operator strategy decide what players can actually access: which sites are legal where you live, how payouts and identity checks work, and what protection you have if something goes wrong. Changes at this level rarely show up overnight, but they shape the market you will be playing in months from now.",
+        "## What to watch next",
+        "This story is still developing. We will update our coverage as confirmed details emerge. As always, check that any operator you use is licensed where you live, and never bet money you cannot afford to lose.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/strategy/supreme-court-sanctions-ballys-intralot-acquisition-evoke/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
+      ],
+      "zh-TW": [
+        "The acquisition brings Evoke’s established betting brands into Bally’s Intralot’s portfolio as the group pursues a more ambitious international strategy.",
+        "## 為什麼重要",
+        "監管、牌照與營運商策略，決定了玩家實際能用到什麼：你所在地哪些網站合法、出金與身分查核如何運作、出問題時有什麼保障。這一層的變化很少一夜之間見效，但它會塑造幾個月後你所面對的市場樣貌。",
+        "## 接下來看什麼",
+        "這則新聞仍在發展中，有經查證的新進展時，我們會更新報導。一如既往，使用任何平台前請確認它在你所在地合法持牌，也永遠不要投入輸不起的金額。",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/strategy/supreme-court-sanctions-ballys-intralot-acquisition-evoke/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "The acquisition brings Evoke’s established betting brands into Bally’s Intralot’s portfolio as the group pursues a more ambitious international strategy.",
+        "## 为什么重要",
+        "监管、牌照与运营商策略，决定了玩家实际能用到什么：你所在地哪些网站合法、出金与身份查核如何运作、出问题时有什么保障。这一层的变化很少一夜之间见效，但它会塑造几个月后你所面对的市场样貌。",
+        "## 接下来看什么",
+        "这则新闻仍在发展中，有经查证的新进展时，我们会更新报道。一如既往，使用任何平台前请确认它在你所在地合法持牌，也永远不要投入输不起的金额。",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/strategy/supreme-court-sanctions-ballys-intralot-acquisition-evoke/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "how-igaming-operators-can-use-ai-to-make-the-most-of-their-bonus-bud",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-14",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/6248959/pexels-photo-6248959.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://igamingbusiness.com/gaming/ai-bonus-budgets/",
+    "sourceName": "iGaming Business",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "How iGaming operators can use AI to make the most of their bonus budgets",
+      "zh-TW": "How iGaming operators can use AI to make the most of their bonus budgets",
+      "zh-CN": "How iGaming operators can use AI to make the most of their bonus budgets"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Ali Craxton, a senior CRM consultant at Axom Gaming, explains to iGB how AI can help operators decide when to offer a bonus and how to test whether it was worth the spend.",
+      "zh-TW": "Ali Craxton, a senior CRM consultant at Axom Gaming, explains to iGB how AI can help operators decide when to offer a bonus and how to test whether it was worth the spend.",
+      "zh-CN": "Ali Craxton, a senior CRM consultant at Axom Gaming, explains to iGB how AI can help operators decide when to offer a bonus and how to test whether it was worth the spend."
+    },
+    "body": {
+      "en": [
+        "Ali Craxton, a senior CRM consultant at Axom Gaming, explains to iGB how AI can help operators decide when to offer a bonus and how to test whether it was worth the spend.",
+        "## Why it matters",
+        "Regulation, licensing and operator strategy decide what players can actually access: which sites are legal where you live, how payouts and identity checks work, and what protection you have if something goes wrong. Changes at this level rarely show up overnight, but they shape the market you will be playing in months from now.",
+        "## What to watch next",
+        "This story is still developing. We will update our coverage as confirmed details emerge. As always, check that any operator you use is licensed where you live, and never bet money you cannot afford to lose.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/gaming/ai-bonus-budgets/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Ali Craxton, a senior CRM consultant at Axom Gaming, explains to iGB how AI can help operators decide when to offer a bonus and how to test whether it was worth the spend.",
+        "## 為什麼重要",
+        "監管、牌照與營運商策略，決定了玩家實際能用到什麼：你所在地哪些網站合法、出金與身分查核如何運作、出問題時有什麼保障。這一層的變化很少一夜之間見效，但它會塑造幾個月後你所面對的市場樣貌。",
+        "## 接下來看什麼",
+        "這則新聞仍在發展中，有經查證的新進展時，我們會更新報導。一如既往，使用任何平台前請確認它在你所在地合法持牌，也永遠不要投入輸不起的金額。",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/gaming/ai-bonus-budgets/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Ali Craxton, a senior CRM consultant at Axom Gaming, explains to iGB how AI can help operators decide when to offer a bonus and how to test whether it was worth the spend.",
+        "## 为什么重要",
+        "监管、牌照与运营商策略，决定了玩家实际能用到什么：你所在地哪些网站合法、出金与身份查核如何运作、出问题时有什么保障。这一层的变化很少一夜之间见效，但它会塑造几个月后你所面对的市场样貌。",
+        "## 接下来看什么",
+        "这则新闻仍在发展中，有经查证的新进展时，我们会更新报道。一如既往，使用任何平台前请确认它在你所在地合法持牌，也永远不要投入输不起的金额。",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/gaming/ai-bonus-budgets/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "bally-s-intralot-takeover-of-evoke-clears-final-hurdle",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-14",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/7594177/pexels-photo-7594177.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://focusgn.com/ballys-intralot-evoke-takeover",
+    "sourceName": "Focus Gaming News",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Bally’s Intralot takeover of Evoke clears final hurdle",
+      "zh-TW": "Bally’s Intralot takeover of Evoke clears final hurdle",
+      "zh-CN": "Bally’s Intralot takeover of Evoke clears final hurdle"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "The £243m acquisition will bring William Hill and 888 under new ownership, with restructuring and profitability in focus. Key takeaways Bally’s Intralot has secured final court approval for its £243m acquisition of Evoke, clearing the way for the transaction...",
+      "zh-TW": "The £243m acquisition will bring William Hill and 888 under new ownership, with restructuring and profitability in focus. Key takeaways Bally’s Intralot has secured final court approval for its £243m acquisition of Evoke, clearing the way for the transaction...",
+      "zh-CN": "The £243m acquisition will bring William Hill and 888 under new ownership, with restructuring and profitability in focus. Key takeaways Bally’s Intralot has secured final court approval for its £243m acquisition of Evoke, clearing the way for the transaction..."
+    },
+    "body": {
+      "en": [
+        "The £243m acquisition will bring William Hill and 888 under new ownership, with restructuring and profitability in focus. Key takeaways Bally’s Intralot has secured final court approval for its £243m acquisition of Evoke, clearing the way for the transaction to complete at the beginning of 2027. The takeover will significantly expands the group’s UK gambling...",
+        "## Why it matters",
+        "Regulation, licensing and operator strategy decide what players can actually access: which sites are legal where you live, how payouts and identity checks work, and what protection you have if something goes wrong. Changes at this level rarely show up overnight, but they shape the market you will be playing in months from now.",
+        "## What to watch next",
+        "This story is still developing. We will update our coverage as confirmed details emerge. As always, check that any operator you use is licensed where you live, and never bet money you cannot afford to lose.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/ballys-intralot-evoke-takeover\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "The £243m acquisition will bring William Hill and 888 under new ownership, with restructuring and profitability in focus. Key takeaways Bally’s Intralot has secured final court approval for its £243m acquisition of Evoke, clearing the way for the transaction to complete at the beginning of 2027. The takeover will significantly expands the group’s UK gambling...",
+        "## 為什麼重要",
+        "監管、牌照與營運商策略，決定了玩家實際能用到什麼：你所在地哪些網站合法、出金與身分查核如何運作、出問題時有什麼保障。這一層的變化很少一夜之間見效，但它會塑造幾個月後你所面對的市場樣貌。",
+        "## 接下來看什麼",
+        "這則新聞仍在發展中，有經查證的新進展時，我們會更新報導。一如既往，使用任何平台前請確認它在你所在地合法持牌，也永遠不要投入輸不起的金額。",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/ballys-intralot-evoke-takeover\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "The £243m acquisition will bring William Hill and 888 under new ownership, with restructuring and profitability in focus. Key takeaways Bally’s Intralot has secured final court approval for its £243m acquisition of Evoke, clearing the way for the transaction to complete at the beginning of 2027. The takeover will significantly expands the group’s UK gambling...",
+        "## 为什么重要",
+        "监管、牌照与运营商策略，决定了玩家实际能用到什么：你所在地哪些网站合法、出金与身份查核如何运作、出问题时有什么保障。这一层的变化很少一夜之间见效，但它会塑造几个月后你所面对的市场样貌。",
+        "## 接下来看什么",
+        "这则新闻仍在发展中，有经查证的新进展时，我们会更新报道。一如既往，使用任何平台前请确认它在你所在地合法持牌，也永远不要投入输不起的金额。",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/ballys-intralot-evoke-takeover\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "mike-tyson-wins-2m-lawsuit-over-rabona-betting-promotion",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-14",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/24643920/pexels-photo-24643920.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://focusgn.com/mike-tyson-rabona-sponsorship-lawsuit",
+    "sourceName": "Focus Gaming News",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Mike Tyson wins $2m lawsuit over Rabona betting promotion",
+      "zh-TW": "Mike Tyson wins $2m lawsuit over Rabona betting promotion",
+      "zh-CN": "Mike Tyson wins $2m lawsuit over Rabona betting promotion"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "The High Court found that repeated contractual breaches justified terminating the endorsement deal, allowing Tyson to retain his advance payment. Key takeaways Former heavyweight boxing champion Mike Tyson has won a High Court dispute over a sponsorship...",
+      "zh-TW": "The High Court found that repeated contractual breaches justified terminating the endorsement deal, allowing Tyson to retain his advance payment. Key takeaways Former heavyweight boxing champion Mike Tyson has won a High Court dispute over a sponsorship...",
+      "zh-CN": "The High Court found that repeated contractual breaches justified terminating the endorsement deal, allowing Tyson to retain his advance payment. Key takeaways Former heavyweight boxing champion Mike Tyson has won a High Court dispute over a sponsorship..."
+    },
+    "body": {
+      "en": [
+        "The High Court found that repeated contractual breaches justified terminating the endorsement deal, allowing Tyson to retain his advance payment. Key takeaways Former heavyweight boxing champion Mike Tyson has won a High Court dispute over a sponsorship agreement involving the Rabona betting brand, defeating a $2m damages claim brought by gambling marketing company Medier. The...",
+        "## Why it matters",
+        "Regulation, licensing and operator strategy decide what players can actually access: which sites are legal where you live, how payouts and identity checks work, and what protection you have if something goes wrong. Changes at this level rarely show up overnight, but they shape the market you will be playing in months from now.",
+        "## What to watch next",
+        "This story is still developing. We will update our coverage as confirmed details emerge. As always, check that any operator you use is licensed where you live, and never bet money you cannot afford to lose.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/mike-tyson-rabona-sponsorship-lawsuit\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "The High Court found that repeated contractual breaches justified terminating the endorsement deal, allowing Tyson to retain his advance payment. Key takeaways Former heavyweight boxing champion Mike Tyson has won a High Court dispute over a sponsorship agreement involving the Rabona betting brand, defeating a $2m damages claim brought by gambling marketing company Medier. The...",
+        "## 為什麼重要",
+        "監管、牌照與營運商策略，決定了玩家實際能用到什麼：你所在地哪些網站合法、出金與身分查核如何運作、出問題時有什麼保障。這一層的變化很少一夜之間見效，但它會塑造幾個月後你所面對的市場樣貌。",
+        "## 接下來看什麼",
+        "這則新聞仍在發展中，有經查證的新進展時，我們會更新報導。一如既往，使用任何平台前請確認它在你所在地合法持牌，也永遠不要投入輸不起的金額。",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/mike-tyson-rabona-sponsorship-lawsuit\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "The High Court found that repeated contractual breaches justified terminating the endorsement deal, allowing Tyson to retain his advance payment. Key takeaways Former heavyweight boxing champion Mike Tyson has won a High Court dispute over a sponsorship agreement involving the Rabona betting brand, defeating a $2m damages claim brought by gambling marketing company Medier. The...",
+        "## 为什么重要",
+        "监管、牌照与运营商策略，决定了玩家实际能用到什么：你所在地哪些网站合法、出金与身份查核如何运作、出问题时有什么保障。这一层的变化很少一夜之间见效，但它会塑造几个月后你所面对的市场样貌。",
+        "## 接下来看什么",
+        "这则新闻仍在发展中，有经查证的新进展时，我们会更新报道。一如既往，使用任何平台前请确认它在你所在地合法持牌，也永远不要投入输不起的金额。",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/mike-tyson-rabona-sponsorship-lawsuit\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "dutch-lottery-licences-renewed-with-strict-charity-rules",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-14",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/6507967/pexels-photo-6507967.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://focusgn.com/ksa-dutch-lottery-licence-renewals",
+    "sourceName": "Focus Gaming News",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Dutch lottery licences renewed with strict charity rules",
+      "zh-TW": "Dutch lottery licences renewed with strict charity rules",
+      "zh-CN": "Dutch lottery licences renewed with strict charity rules"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "The five-year authorisations introduce detailed requirements covering charitable contributions, subscription cancellations and financial transparency. Key takeaways The Netherlands Gambling Authority (KSA) has renewed the licences of three recurring lottery...",
+      "zh-TW": "The five-year authorisations introduce detailed requirements covering charitable contributions, subscription cancellations and financial transparency. Key takeaways The Netherlands Gambling Authority (KSA) has renewed the licences of three recurring lottery...",
+      "zh-CN": "The five-year authorisations introduce detailed requirements covering charitable contributions, subscription cancellations and financial transparency. Key takeaways The Netherlands Gambling Authority (KSA) has renewed the licences of three recurring lottery..."
+    },
+    "body": {
+      "en": [
+        "The five-year authorisations introduce detailed requirements covering charitable contributions, subscription cancellations and financial transparency. Key takeaways The Netherlands Gambling Authority (KSA) has renewed the licences of three recurring lottery operators, allowing Beter Lot, Postcode Loterij and VriendenLoterij to continue operating until the end of 2031. The new five-year authorisations establish detailed conditions governing charitable contributions,...",
+        "## Why it matters",
+        "Regulation, licensing and operator strategy decide what players can actually access: which sites are legal where you live, how payouts and identity checks work, and what protection you have if something goes wrong. Changes at this level rarely show up overnight, but they shape the market you will be playing in months from now.",
+        "## What to watch next",
+        "This story is still developing. We will update our coverage as confirmed details emerge. As always, check that any operator you use is licensed where you live, and never bet money you cannot afford to lose.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/ksa-dutch-lottery-licence-renewals\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "The five-year authorisations introduce detailed requirements covering charitable contributions, subscription cancellations and financial transparency. Key takeaways The Netherlands Gambling Authority (KSA) has renewed the licences of three recurring lottery operators, allowing Beter Lot, Postcode Loterij and VriendenLoterij to continue operating until the end of 2031. The new five-year authorisations establish detailed conditions governing charitable contributions,...",
+        "## 為什麼重要",
+        "監管、牌照與營運商策略，決定了玩家實際能用到什麼：你所在地哪些網站合法、出金與身分查核如何運作、出問題時有什麼保障。這一層的變化很少一夜之間見效，但它會塑造幾個月後你所面對的市場樣貌。",
+        "## 接下來看什麼",
+        "這則新聞仍在發展中，有經查證的新進展時，我們會更新報導。一如既往，使用任何平台前請確認它在你所在地合法持牌，也永遠不要投入輸不起的金額。",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/ksa-dutch-lottery-licence-renewals\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "The five-year authorisations introduce detailed requirements covering charitable contributions, subscription cancellations and financial transparency. Key takeaways The Netherlands Gambling Authority (KSA) has renewed the licences of three recurring lottery operators, allowing Beter Lot, Postcode Loterij and VriendenLoterij to continue operating until the end of 2031. The new five-year authorisations establish detailed conditions governing charitable contributions,...",
+        "## 为什么重要",
+        "监管、牌照与运营商策略，决定了玩家实际能用到什么：你所在地哪些网站合法、出金与身份查核如何运作、出问题时有什么保障。这一层的变化很少一夜之间见效，但它会塑造几个月后你所面对的市场样貌。",
+        "## 接下来看什么",
+        "这则新闻仍在发展中，有经查证的新进展时，我们会更新报道。一如既往，使用任何平台前请确认它在你所在地合法持牌，也永远不要投入输不起的金额。",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/ksa-dutch-lottery-licence-renewals\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
+      ]
+    }
   },
   {
     "slug": "battles-england-must-win-to-have-any-chance-of-beating-sa",
