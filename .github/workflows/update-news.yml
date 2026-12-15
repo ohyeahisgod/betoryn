@@ -2,8 +2,8 @@ name: Scheduled RSS News Sync (BETORYN)
 
 on:
   schedule:
-    # Runs automatically every 12 hours (00:00 and 12:00 UTC)
-    - cron: "0 */12 * * *"
+    # Runs automatically every 12 hours (00:23 and 12:23 UTC)
+    - cron: "23 */12 * * *"
   workflow_dispatch:
 
 permissions:
