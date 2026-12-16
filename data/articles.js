@@ -780,6 +780,411 @@ window.ARTICLES_DATA = [
     "imageCredit": "https://www.pexels.com/photo/person-using-a-blue-calculator-5900186/"
   },
   {
+    "slug": "key-changes-to-gambling-regulation-in-the-isle-of-man-now-in-full-ef",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-16",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/8412720/pexels-photo-8412720.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/igaming/2026/12/16/isle-of-man-change-gambling/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Key changes to gambling regulation in the Isle of Man now in full effect",
+      "zh-TW": "Key changes to gambling regulation in the Isle of Man now in full effect",
+      "zh-CN": "Key changes to gambling regulation in the Isle of Man now in full effect"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Key changes for gambling operators in the Isle of Man come into effect today (16 December), following the Gambling Legislation (Amendment) Act 2026 receiving Royal Assent in October. Changes for the industry include stricter “fit and proper” checks for...",
+      "zh-TW": "Key changes for gambling operators in the Isle of Man come into effect today (16 December), following the Gambling Legislation (Amendment) Act 2026 receiving Royal Assent in October. Changes for the industry include stricter “fit and proper” checks for...",
+      "zh-CN": "Key changes for gambling operators in the Isle of Man come into effect today (16 December), following the Gambling Legislation (Amendment) Act 2026 receiving Royal Assent in October. Changes for the industry include stricter “fit and proper” checks for..."
+    },
+    "body": {
+      "en": [
+        "Key changes for gambling operators in the Isle of Man come into effect today (16 December), following the Gambling Legislation (Amendment) Act 2026 receiving Royal Assent in October. Changes for the industry include stricter “fit and proper” checks for business leaders, personal fines for compliance failures, a requirement to submit a surrender of licence notice […]",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/igaming/2026/12/16/isle-of-man-change-gambling/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Key changes for gambling operators in the Isle of Man come into effect today (16 December), following the Gambling Legislation (Amendment) Act 2026 receiving Royal Assent in October. Changes for the industry include stricter “fit and proper” checks for business leaders, personal fines for compliance failures, a requirement to submit a surrender of licence notice […]",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/igaming/2026/12/16/isle-of-man-change-gambling/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Key changes for gambling operators in the Isle of Man come into effect today (16 December), following the Gambling Legislation (Amendment) Act 2026 receiving Royal Assent in October. Changes for the industry include stricter “fit and proper” checks for business leaders, personal fines for compliance failures, a requirement to submit a surrender of licence notice […]",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/igaming/2026/12/16/isle-of-man-change-gambling/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "italy-orders-design-of-cost-heavy-b2b-gambling-registry",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-16",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/11742808/pexels-photo-11742808.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/featurednews/2026/12/16/italy-b2b-registry-2027/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Italy orders design of ‘cost-heavy’ B2B gambling registry",
+      "zh-TW": "Italy orders design of ‘cost-heavy’ B2B gambling registry",
+      "zh-CN": "Italy orders design of ‘cost-heavy’ B2B gambling registry"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Italy’s Customs and Monopolies Agency (ADM) may create a registry for the online gambling B2B supply chain. This depends on whether a proposed measure of the 2027 Budget law is approved. The measure has been suggested as a way to allow the ADM to operate a...",
+      "zh-TW": "Italy’s Customs and Monopolies Agency (ADM) may create a registry for the online gambling B2B supply chain. This depends on whether a proposed measure of the 2027 Budget law is approved. The measure has been suggested as a way to allow the ADM to operate a...",
+      "zh-CN": "Italy’s Customs and Monopolies Agency (ADM) may create a registry for the online gambling B2B supply chain. This depends on whether a proposed measure of the 2027 Budget law is approved. The measure has been suggested as a way to allow the ADM to operate a..."
+    },
+    "body": {
+      "en": [
+        "Italy’s Customs and Monopolies Agency (ADM) may create a registry for the online gambling B2B supply chain. This depends on whether a proposed measure of the 2027 Budget law is approved. The measure has been suggested as a way to allow the ADM to operate a “mandatory register of Remote Gaming Platform Suppliers.” Its provisions […]",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/featurednews/2026/12/16/italy-b2b-registry-2027/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Italy’s Customs and Monopolies Agency (ADM) may create a registry for the online gambling B2B supply chain. This depends on whether a proposed measure of the 2027 Budget law is approved. The measure has been suggested as a way to allow the ADM to operate a “mandatory register of Remote Gaming Platform Suppliers.” Its provisions […]",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/featurednews/2026/12/16/italy-b2b-registry-2027/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Italy’s Customs and Monopolies Agency (ADM) may create a registry for the online gambling B2B supply chain. This depends on whether a proposed measure of the 2027 Budget law is approved. The measure has been suggested as a way to allow the ADM to operate a “mandatory register of Remote Gaming Platform Suppliers.” Its provisions […]",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/featurednews/2026/12/16/italy-b2b-registry-2027/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "report-says-64-of-romania-s-online-gambling-is-illegal",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-16",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/12705128/pexels-photo-12705128.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/social-responsibility/2026/12/16/romania-illegal-gambling/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Report says 64% of Romania’s online gambling is illegal",
+      "zh-TW": "Report says 64% of Romania’s online gambling is illegal",
+      "zh-CN": "Report says 64% of Romania’s online gambling is illegal"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Billions of Euros from Romanian players may have been absorbed by illegal operators. This is according to a report conducted by Gambling Intel and commissioned by Romania’s trade body, the Federation of Gambling Organisers (FEDBET), covering online gambling...",
+      "zh-TW": "Billions of Euros from Romanian players may have been absorbed by illegal operators. This is according to a report conducted by Gambling Intel and commissioned by Romania’s trade body, the Federation of Gambling Organisers (FEDBET), covering online gambling...",
+      "zh-CN": "Billions of Euros from Romanian players may have been absorbed by illegal operators. This is according to a report conducted by Gambling Intel and commissioned by Romania’s trade body, the Federation of Gambling Organisers (FEDBET), covering online gambling..."
+    },
+    "body": {
+      "en": [
+        "Billions of Euros from Romanian players may have been absorbed by illegal operators. This is according to a report conducted by Gambling Intel and commissioned by Romania’s trade body, the Federation of Gambling Organisers (FEDBET), covering online gambling activity across 2024 and 2025. Findings suggest that in 2025, unlicensed operators generated a total of RON […]",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/social-responsibility/2026/12/16/romania-illegal-gambling/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Billions of Euros from Romanian players may have been absorbed by illegal operators. This is according to a report conducted by Gambling Intel and commissioned by Romania’s trade body, the Federation of Gambling Organisers (FEDBET), covering online gambling activity across 2024 and 2025. Findings suggest that in 2025, unlicensed operators generated a total of RON […]",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/social-responsibility/2026/12/16/romania-illegal-gambling/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Billions of Euros from Romanian players may have been absorbed by illegal operators. This is according to a report conducted by Gambling Intel and commissioned by Romania’s trade body, the Federation of Gambling Organisers (FEDBET), covering online gambling activity across 2024 and 2025. Findings suggest that in 2025, unlicensed operators generated a total of RON […]",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/social-responsibility/2026/12/16/romania-illegal-gambling/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "welsh-teams-not-a-serious-option-to-join-prem",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-16",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/7821761/pexels-photo-7821761.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/rugby-union/articles/c3zxvjvp80yxo",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Welsh teams 'not a serious option' to join Prem",
+      "zh-TW": "Welsh teams 'not a serious option' to join Prem",
+      "zh-CN": "Welsh teams 'not a serious option' to join Prem"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Welsh teams joining the English Prem is \"not a serious option\", says the top flight's chief executive Simon Massie-Taylor.",
+      "zh-TW": "Welsh teams joining the English Prem is \"not a serious option\", says the top flight's chief executive Simon Massie-Taylor.",
+      "zh-CN": "Welsh teams joining the English Prem is \"not a serious option\", says the top flight's chief executive Simon Massie-Taylor."
+    },
+    "body": {
+      "en": [
+        "Welsh teams joining the English Prem is \"not a serious option\", says the top flight's chief executive Simon Massie-Taylor.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/rugby-union/articles/c3zxvjvp80yxo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Welsh teams joining the English Prem is \"not a serious option\", says the top flight's chief executive Simon Massie-Taylor.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/rugby-union/articles/c3zxvjvp80yxo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Welsh teams joining the English Prem is \"not a serious option\", says the top flight's chief executive Simon Massie-Taylor.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/rugby-union/articles/c3zxvjvp80yxo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "after-slow-revolution-england-run-the-bullring",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-16",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/13179775/pexels-photo-13179775.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/cricket/articles/c9m2j6j0mnzgo",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "After slow revolution, England run the Bullring",
+      "zh-TW": "After slow revolution, England run the Bullring",
+      "zh-CN": "After slow revolution, England run the Bullring"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "A year in the making, England's new era could not face a tougher start than reigning world champions South Africa at the intimidating Wanderers, writes Stephan Shemilt.",
+      "zh-TW": "A year in the making, England's new era could not face a tougher start than reigning world champions South Africa at the intimidating Wanderers, writes Stephan Shemilt.",
+      "zh-CN": "A year in the making, England's new era could not face a tougher start than reigning world champions South Africa at the intimidating Wanderers, writes Stephan Shemilt."
+    },
+    "body": {
+      "en": [
+        "A year in the making, England's new era could not face a tougher start than reigning world champions South Africa at the intimidating Wanderers, writes Stephan Shemilt.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/cricket/articles/c9m2j6j0mnzgo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "A year in the making, England's new era could not face a tougher start than reigning world champions South Africa at the intimidating Wanderers, writes Stephan Shemilt.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/c9m2j6j0mnzgo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "A year in the making, England's new era could not face a tougher start than reigning world champions South Africa at the intimidating Wanderers, writes Stephan Shemilt.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/c9m2j6j0mnzgo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "fifa-to-revamp-peace-prize-after-trump-controversy",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-16",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/23391604/pexels-photo-23391604.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cm0ev00gwz47o",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Fifa to revamp Peace Prize after Trump controversy",
+      "zh-TW": "Fifa to revamp Peace Prize after Trump controversy",
+      "zh-CN": "Fifa to revamp Peace Prize after Trump controversy"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "The Fifa Peace Prize will not be awarded this year and it is to be reimagined after being controversially given to US President Donald Trump 12 months ago.",
+      "zh-TW": "The Fifa Peace Prize will not be awarded this year and it is to be reimagined after being controversially given to US President Donald Trump 12 months ago.",
+      "zh-CN": "The Fifa Peace Prize will not be awarded this year and it is to be reimagined after being controversially given to US President Donald Trump 12 months ago."
+    },
+    "body": {
+      "en": [
+        "The Fifa Peace Prize will not be awarded this year and it is to be reimagined after being controversially given to US President Donald Trump 12 months ago.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/cm0ev00gwz47o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "The Fifa Peace Prize will not be awarded this year and it is to be reimagined after being controversially given to US President Donald Trump 12 months ago.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cm0ev00gwz47o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "The Fifa Peace Prize will not be awarded this year and it is to be reimagined after being controversially given to US President Donald Trump 12 months ago.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cm0ev00gwz47o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "romania-s-illegal-gambling-market-estimated-at-64-share",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-16",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/12705128/pexels-photo-12705128.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://focusgn.com/romania-illegal-gambling-market-share",
+    "sourceName": "Focus Gaming News",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Romania’s illegal gambling market estimated at 64% share",
+      "zh-TW": "Romania’s illegal gambling market estimated at 64% share",
+      "zh-CN": "Romania’s illegal gambling market estimated at 64% share"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "An industry-backed study suggests unlicensed operators dominate online gambling revenue. Key takeaways Unlicensed gambling operators generated an estimated €4.5bn in gross gaming revenue in Romania during 2025, accounting for nearly two-thirds of the...",
+      "zh-TW": "An industry-backed study suggests unlicensed operators dominate online gambling revenue. Key takeaways Unlicensed gambling operators generated an estimated €4.5bn in gross gaming revenue in Romania during 2025, accounting for nearly two-thirds of the...",
+      "zh-CN": "An industry-backed study suggests unlicensed operators dominate online gambling revenue. Key takeaways Unlicensed gambling operators generated an estimated €4.5bn in gross gaming revenue in Romania during 2025, accounting for nearly two-thirds of the..."
+    },
+    "body": {
+      "en": [
+        "An industry-backed study suggests unlicensed operators dominate online gambling revenue. Key takeaways Unlicensed gambling operators generated an estimated €4.5bn in gross gaming revenue in Romania during 2025, accounting for nearly two-thirds of the country’s online gambling market, according to new research commissioned by industry association FEDBET. However, the findings show only a marginal increase in...",
+        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/romania-illegal-gambling-market-share\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "An industry-backed study suggests unlicensed operators dominate online gambling revenue. Key takeaways Unlicensed gambling operators generated an estimated €4.5bn in gross gaming revenue in Romania during 2025, accounting for nearly two-thirds of the country’s online gambling market, according to new research commissioned by industry association FEDBET. However, the findings show only a marginal increase in...",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/romania-illegal-gambling-market-share\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "An industry-backed study suggests unlicensed operators dominate online gambling revenue. Key takeaways Unlicensed gambling operators generated an estimated €4.5bn in gross gaming revenue in Romania during 2025, accounting for nearly two-thirds of the country’s online gambling market, according to new research commissioned by industry association FEDBET. However, the findings show only a marginal increase in...",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/romania-illegal-gambling-market-share\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "asa-bans-british-heart-foundation-lottery-ad-over-wording",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-16",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://focusgn.com/british-heart-foundation-lottery-asa-ruling",
+    "sourceName": "Focus Gaming News",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "ASA bans British Heart Foundation lottery ad over wording",
+      "zh-TW": "ASA bans British Heart Foundation lottery ad over wording",
+      "zh-CN": "ASA bans British Heart Foundation lottery ad over wording"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "The watchdog found that references to excitement and repeated play breached advertising rules despite the lottery’s charitable purpose. Key takeaways The UK’s Advertising Standards Authority has banned a British Heart Foundation radio advertisement promoting...",
+      "zh-TW": "The watchdog found that references to excitement and repeated play breached advertising rules despite the lottery’s charitable purpose. Key takeaways The UK’s Advertising Standards Authority has banned a British Heart Foundation radio advertisement promoting...",
+      "zh-CN": "The watchdog found that references to excitement and repeated play breached advertising rules despite the lottery’s charitable purpose. Key takeaways The UK’s Advertising Standards Authority has banned a British Heart Foundation radio advertisement promoting..."
+    },
+    "body": {
+      "en": [
+        "The watchdog found that references to excitement and repeated play breached advertising rules despite the lottery’s charitable purpose. Key takeaways The UK’s Advertising Standards Authority has banned a British Heart Foundation radio advertisement promoting its charity lottery after finding that its language encouraged socially irresponsible gambling behaviour. Although the charity defended the campaign’s wording and...",
+        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/british-heart-foundation-lottery-asa-ruling\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "The watchdog found that references to excitement and repeated play breached advertising rules despite the lottery’s charitable purpose. Key takeaways The UK’s Advertising Standards Authority has banned a British Heart Foundation radio advertisement promoting its charity lottery after finding that its language encouraged socially irresponsible gambling behaviour. Although the charity defended the campaign’s wording and...",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/british-heart-foundation-lottery-asa-ruling\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "The watchdog found that references to excitement and repeated play breached advertising rules despite the lottery’s charitable purpose. Key takeaways The UK’s Advertising Standards Authority has banned a British Heart Foundation radio advertisement promoting its charity lottery after finding that its language encouraged socially irresponsible gambling behaviour. Although the charity defended the campaign’s wording and...",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/british-heart-foundation-lottery-asa-ruling\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "isle-of-man-gambling-reforms-introduce-fines-for-executives",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-16",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/31160152/pexels-photo-31160152/free-photo-of-vibrant-football-match-at-night-stadium.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://focusgn.com/isle-man-gambling-regulatory-reforms",
+    "sourceName": "Focus Gaming News",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Isle of Man gambling reforms introduce fines for executives",
+      "zh-TW": "Isle of Man gambling reforms introduce fines for executives",
+      "zh-CN": "Isle of Man gambling reforms introduce fines for executives"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "The new framework strengthens individual accountability for compliance breaches and expands the gambling regulator’s supervisory powers. Key takeaways The Isle of Man has introduced new gambling regulations that strengthen oversight of licensed operators and...",
+      "zh-TW": "The new framework strengthens individual accountability for compliance breaches and expands the gambling regulator’s supervisory powers. Key takeaways The Isle of Man has introduced new gambling regulations that strengthen oversight of licensed operators and...",
+      "zh-CN": "The new framework strengthens individual accountability for compliance breaches and expands the gambling regulator’s supervisory powers. Key takeaways The Isle of Man has introduced new gambling regulations that strengthen oversight of licensed operators and..."
+    },
+    "body": {
+      "en": [
+        "The new framework strengthens individual accountability for compliance breaches and expands the gambling regulator’s supervisory powers. Key takeaways The Isle of Man has introduced new gambling regulations that strengthen oversight of licensed operators and increase the personal accountability of senior executives. Effective from December 16, 2026, the Gambling Legislation (Amendment) Act 2026 introduces enhanced suitability...",
+        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/isle-man-gambling-regulatory-reforms\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "The new framework strengthens individual accountability for compliance breaches and expands the gambling regulator’s supervisory powers. Key takeaways The Isle of Man has introduced new gambling regulations that strengthen oversight of licensed operators and increase the personal accountability of senior executives. Effective from December 16, 2026, the Gambling Legislation (Amendment) Act 2026 introduces enhanced suitability...",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/isle-man-gambling-regulatory-reforms\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "The new framework strengthens individual accountability for compliance breaches and expands the gambling regulator’s supervisory powers. Key takeaways The Isle of Man has introduced new gambling regulations that strengthen oversight of licensed operators and increase the personal accountability of senior executives. Effective from December 16, 2026, the Gambling Legislation (Amendment) Act 2026 introduces enhanced suitability...",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/isle-man-gambling-regulatory-reforms\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
     "slug": "portugal-pm-must-guarantee-gambling-review-in-2027",
     "category": "sports-betting",
     "featured": false,
@@ -2503,685 +2908,5 @@ window.ARTICLES_DATA = [
       ]
     },
     "imageCredit": "https://www.pexels.com/photo/38602682/"
-  },
-  {
-    "slug": "mga-urges-licensees-to-answer-amla-drafts-on-aml-fines-and-outsourci",
-    "category": "slots-games",
-    "featured": false,
-    "breaking": false,
-    "date": "2026-12-14",
-    "readTime": 1,
-    "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/37807535/pexels-photo-37807535.jpeg?auto=compress&cs=tinysrgb&w=1400",
-    "affiliateId": "888casino",
-    "sourceUrl": "https://casinobeats.com/2026/12/14/mga-urges-licensees-to-answer-amla-drafts-on-aml-fines-and-outsourcing-of-customer-checks/",
-    "sourceName": "CasinoBeats",
-    "tags": [
-      "slots-games"
-    ],
-    "title": {
-      "en": "MGA urges licensees to answer AMLA drafts on AML fines and outsourcing of customer checks",
-      "zh-TW": "馬爾他博彩管理局籲持牌商回應歐盟反洗錢罰款與客戶查核外包草案",
-      "zh-CN": "马耳他博彩管理局吁持牌商回应欧盟反洗钱罚款与客户查核外包草案"
-    },
-    "kicker": {
-      "en": "LATEST",
-      "zh-TW": "即時快訊",
-      "zh-CN": "即时快讯"
-    },
-    "excerpt": {
-      "en": "Malta's gaming regulator wants its licensees to comment on EU draft rules covering anti-money-laundering fines and the outsourcing of customer due diligence checks.",
-      "zh-TW": "馬爾他博彩管理局要求持牌商，就歐盟有關反洗錢罰款與客戶盡職查核外包的草案規則提出意見。",
-      "zh-CN": "马耳他博彩管理局要求持牌商，就欧盟有关反洗钱罚款与客户尽职查核外包的草案规则提出意见。"
-    },
-    "body": {
-      "en": [
-        "Consultation documents rarely make headlines, yet they are often where operating costs are decided. The Malta Gaming Authority has asked its licensees to comment on draft European Union rules being prepared by AMLA, the EU's anti-money-laundering authority,: how fines for anti-money-laundering failures should be set, and how customer due diligence checks may be outsourced.",
-        "For casino and poker operators holding a Malta licence, this is no abstract Brussels exercise. The final texts could shape future penalties when checks fall short and determine how suppliers may handle identity and source-of-funds checks on an operator's behalf. By pushing licensees to respond now, the regulator gives them a window to influence rules they will later live under.",
-        "## Two drafts, two different pressure points",
-        "The fines draft is about predictability as much as punishment. When operators cannot estimate what a compliance failure might cost, they price that uncertainty into legal budgets, market entry decisions and even player onboarding. A clearer method does not necessarily mean lighter penalties: a transparent formula makes a fine harder to treat as a negotiable expense and a larger one easier to justify.",
-        "That distinction matters. Arguing only for smaller fines is a narrow point; asking how repeat failures, cooperation and remediation are weighted is asking about the incentives the system creates. If fixing a problem early reduces exposure, operators have reason to self-report and repair; if not, the rational response is to lawyer up. The penalty ladder shapes behaviour long before any fine is issued.",
-        "## Why outsourcing checks is not a back-office detail",
-        "The second draft reaches deeper into daily operations. Due diligence is outsourced for understandable reasons: specialists verify documents at scale, across languages and time zones, and update tools faster than in-house teams. But outsourcing the task does not outsource responsibility. When a check is missed, the licence at risk is the operator's, not the vendor's.",
-        "These rules decide concrete things: how much control an operator must keep over a provider, what records must be available on demand, and how quickly a failing arrangement must be fixed or replaced. Tighten them and operators may change the documents they request, how long checks take, or which providers they use. Loosen them too far and the weakest vendor becomes everyone's de facto standard.",
-        "Players feel this layer only at verification or withdrawal. Stricter, earlier checks can annoy at sign-up, yet they beat a surprise document request that freezes a payout. Much frustration with these controls comes from timing rather than the checks themselves, and outsourcing rules influence that timing by shaping how confidently operators can automate.",
-        "## What licensees can still influence",
-        "That is why the authority's nudge deserves attention. Asking licensees to speak up also tells them not to complain later that rules were written without operational input. The feedback submitted now, and how the final EU texts land, will show whether the industry engaged with the detail or merely waited.",
-        "For players, the signs will arrive quietly: updated terms, an email about a new verification partner, a different upload flow. Those notices are worth reading, particularly from Malta-licensed brands. Behind them sits a negotiation that will partly decide how smooth the next verification request feels.",
-        "<div class=\"article-callout\">Reference:<a href=\"https://casinobeats.com/2026/12/14/mga-urges-licensees-to-answer-amla-drafts-on-aml-fines-and-outsourcing-of-customer-checks/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats original report →</a></div>"
-      ],
-      "zh-TW": [
-        "諮詢文件很少成為頭條，卻往往是營運成本被決定的地方。馬爾他博彩管理局已要求旗下持牌商，就歐盟反洗錢機構 AMLA 正在擬定的草案規則提出意見，桌面上的兩個議題再實際不過：一是反洗錢缺失的罰款應如何訂定，二是客戶盡職查核可以如何外包給第三方處理。",
-        "對持有馬爾他牌照的娛樂城與撲克營運商而言，這不是抽象的布魯塞爾文書作業。最終文本可能決定查核不力時的罰款規模，也可能決定供應商能如何代營運商執行身分與資金來源查核。監管機關催促持牌商現在回應，等於給了他們影響日後規則的窗口。",
-        "## 兩份草案，管的是兩種不同的壓力",
-        "罰款草案談的不只是懲罰，更是可預測性。當營運商無法估計一次合規缺失的代價，他們會把不確定性計入法務預算、市場評估，甚至招攬玩家的積極程度。罰款訂定更明確，不必然代表罰款變輕；透明的計算方式讓罰款更難被當成可談判的開支，也讓較重的處分更容易被提出理由。",
-        "這個區別很重要。只要求降低罰款，談的是狹窄訴求；追問重複缺失、配合調查與事後補救如何計入權重，談的則是制度將創造什麼誘因。若及早修復能降低處分風險，營運商就有理由主動通報；若不能，理性反應就是找律師爭辯。罰款階梯的設計，在罰單開出前就已在塑造行為。",
-        "## 客戶查核外包不是後台小事",
-        "第二份草案更深入日常營運。查核外包的理由不難理解：專業供應商能大規模驗證文件、跨語言與時區作業，工具更新也比內部團隊快。但工作外包不等於責任外包；查核出錯時，面臨牌照風險的是營運商，不是供應商軟體。",
-        "因此，這方面的規則決定的都是非常具體的事情：營運商必須對供應商保留多少控制權、監管機關詢問時必須能拿出哪些紀錄、出問題的安排要多快修復或更換。若要求收緊，部分營運商可能調整要求的文件種類、查核所需時間，或更換處理查核的第三方供應商；若放得太鬆，鏈條中最弱的那家供應商，就會變成所有使用者的實際標準。",
-        "玩家通常要到驗證或出金時，才會感受到這一層。更嚴、更早的查核在註冊時可能令人不耐，卻好過出金時突然被要求補件、款項凍結。許多不滿來自時機而非查核本身，而外包規則會影響營運商把流程自動化的信心。",
-        "## 持牌商現在還能影響什麼",
-        "這正是這次催促值得留意的原因。要求持牌商出聲，也等於告訴他們：日後不要抱怨規則是在沒有實務意見下寫成的。現在提交的意見與最終文本，將顯示業界是參與了細節，還是只等著接收完成版。",
-        "對玩家而言，變化會悄悄到來：條款更新、新驗證合作夥伴的通知信、不同的文件上傳流程。這些通知值得打開來看，馬爾他牌照品牌尤其如此。背後的談判，將部分決定下一次驗證是順暢還是折騰。",
-        "<div class=\"article-callout\">參考資料：<a href=\"https://casinobeats.com/2026/12/14/mga-urges-licensees-to-answer-amla-drafts-on-aml-fines-and-outsourcing-of-customer-checks/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文報導 →</a></div>"
-      ],
-      "zh-CN": [
-        "咨询文件很少成为头条，却往往是运营成本被决定的地方。马耳他博彩管理局已要求旗下持牌商，就欧盟反洗钱机构 AMLA 正在拟定的草案规则提出意见，桌面上的两个议题再实际不过：一是反洗钱缺失的罚款应如何订定，二是客户尽职查核可以如何外包给第三方处理。",
-        "对持有马耳他牌照的娱乐城与扑克运营商而言，这不是抽象的布鲁塞尔文书作业。最终文本可能决定查核不力时的罚款规模，也可能决定供应商能如何代运营商执行身份与资金来源查核。监管机构催促持牌商现在回应，等于给了他们影响日后规则的窗口。",
-        "## 两份草案，管的是两种不同的压力",
-        "罚款草案谈的不只是惩罚，更是可预测性。当运营商无法估计一次合规缺失的代价，他们会把不确定性计入法务预算、市场评估，甚至招揽玩家的积极程度。罚款订定更明确，不必然代表罚款变轻；透明的计算方式让罚款更难被当成可谈判的开支，也让较重的处分更容易被提出理由。",
-        "这个区别很重要。只要求降低罚款，谈的是狭窄诉求；追问重复缺失、配合调查与事后补救如何计入权重，谈的则是制度将创造什么激励。若及早修复能降低处分风险，运营商就有理由主动通报；若不能，理性反应就是找律师争辩。罚款阶梯的设计，在罚单开出前就已在塑造行为。",
-        "## 客户查核外包不是后台小事",
-        "第二份草案更深入日常运营。查核外包的理由不难理解：专业供应商能大规模验证文件、跨语言与时区作业，工具更新也比内部团队快。但工作外包不等于责任外包；查核出错时，面临牌照风险的是运营商，不是供应商软件。",
-        "因此，这方面的规则决定的都是非常具体的事情：运营商必须对供应商保留多少控制权、监管机构询问时必须能拿出哪些记录、出问题的安排要多快修复或更换。若要求收紧，部分运营商可能调整要求的文件种类、查核所需时间，或更换处理查核的第三方供应商；若放得太松，链条中最弱的那家供应商，就会变成所有使用者的实际标准。",
-        "玩家通常要到验证或提款时，才会感受到这一层。更严、更早的查核在注册时可能令人不耐，却好过提款时突然被要求补件、款项冻结。许多不满来自时机而非查核本身，而外包规则会影响运营商把流程自动化的信心。",
-        "## 持牌商现在还能影响什么",
-        "这正是这次催促值得留意的原因。要求持牌商出声，也等于告诉他们：日后不要抱怨规则是在没有实务意见下写成的。现在提交的意见与最终文本，将显示行业是参与了细节，还是只等着接收完成版。",
-        "对玩家而言，变化会悄悄到来：条款更新、新验证合作伙伴的通知邮件、不同的文件上传流程。这些通知值得打开来看，马耳他牌照品牌尤其如此。背后的谈判，将部分决定下一次验证是顺畅还是折腾。",
-        "<div class=\"article-callout\">参考资料：<a href=\"https://casinobeats.com/2026/12/14/mga-urges-licensees-to-answer-amla-drafts-on-aml-fines-and-outsourcing-of-customer-checks/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文报道 →</a></div>"
-      ]
-    },
-    "imageCredit": "https://www.pexels.com/photo/37807535/"
-  },
-  {
-    "slug": "after-near-miss-in-2024-will-alabama-expand-gambling-in-2027",
-    "category": "online-casino",
-    "featured": false,
-    "breaking": false,
-    "date": "2026-12-14",
-    "readTime": 1,
-    "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/34692838/pexels-photo-34692838.jpeg?auto=compress&cs=tinysrgb&w=1400",
-    "affiliateId": "888casino",
-    "sourceUrl": "https://igamingbusiness.com/legal-compliance/alabama-gambling-expansion-2027/",
-    "sourceName": "iGaming Business",
-    "tags": [
-      "online-casino"
-    ],
-    "title": {
-      "en": "After near-miss in 2024, will Alabama expand gambling in 2027?",
-      "zh-TW": "2024年功虧一簣後，阿拉巴馬州2027年會擴大博彩合法化嗎？",
-      "zh-CN": "2024年功亏一篑后，阿拉巴马州2027年会扩大博彩合法化吗？"
-    },
-    "kicker": {
-      "en": "LATEST",
-      "zh-TW": "即時快訊",
-      "zh-CN": "即时快讯"
-    },
-    "excerpt": {
-      "en": "Alabama remains the only state east of the Mississippi without a lottery, and whether gambling expands there in 2027 is far from guaranteed.",
-      "zh-TW": "阿拉巴馬州仍是密西西比河以東唯一沒有彩券的州，而該州2027年是否會擴大博彩合法化，仍充滿變數。",
-      "zh-CN": "阿拉巴马州仍是密西西比河以东唯一没有彩票的州，而该州2027年是否会扩大博彩合法化，仍充满变数。"
-    },
-    "body": {
-      "en": [
-        "On the US gambling map, Alabama is hard to miss: it is the only state east of the Mississippi River without a lottery. An effort to expand legal gambling fell just short in 2024, and attention has since shifted to 2027 as the next realistic window for another attempt. Whether that window actually opens is far from guaranteed.",
-        "The 2024 near-miss sent two signals at once. Support for expansion clearly exists, enough to push a proposal close to passage. Yet the final votes could not be assembled, and the obstacles that stalled the last push have not disappeared. If 2027 brings another attempt, the question is whether lawmakers can clear the step they missed last time.",
-        "## The step that fell short in 2024",
-        "A near-miss is easily misread as proof that success is only a matter of time. Legislation does not work like a queue. Falling just short can mean the disagreement sits where compromise is hardest: how far legalisation should go, who operates the market, how revenue is divided and how strict controls should be. The 2024 result was therefore both encouragement and warning, proving momentum while exposing each side's red lines for the next round.",
-        "That is why 2027 needs careful treatment. It is the next realistic window, not a scheduled date for passage. Supporters must reassemble the 2024 coalition and judge whether its compromises still hold; opponents have the same time to sharpen their case. The advantage will go to whichever side first turns its position into concrete bill language and moves the argument from declarations to drafting.",
-        "## The gates before 2027",
-        "The real tests arrive when a bill takes shape. The first is scope: only a lottery, or sports betting and online casino as well? A broader package may attract more supporters but widen the opposition; a narrower one may improve the odds of passage while disappointing those who want a larger opening. The second gate is design — how tax revenue is used, who supervises the market and how detailed the consumer protections are.",
-        "Neighbouring states' experience will feature heavily in the argument. Supporters will point to tax revenue and argue that demand does not vanish under a ban; it moves across state lines or to offshore sites without local oversight, where payout disputes and missing safeguards follow. Opponents will stress social costs and warn that licensing does not make gambling-related problems disappear. Both claims capture part of the reality.",
-        "## A lottery would not settle the rest",
-        "For players, the easiest mistake is treating gambling expansion as a single switch. A lottery, sports betting and online casino are separate questions, with different political resistance, regulatory difficulty and public acceptance. Even if Alabama first takes the lottery step, sportsbooks and online casinos would not automatically follow. A package tied too tightly together could also fail because one controversial element drags down parts that might otherwise pass.",
-        "So watch how early bill text appears in the run-up to 2027, how clearly its scope is drawn and how much of the 2024 coalition is willing to vote the same way again. Until a law actually passes, Alabama players remain in one of the most restrictive gambling environments in the eastern United States, and any claim that legal play is already available there deserves a question mark.",
-        "<div class=\"article-callout\">Reference:<a href=\"https://igamingbusiness.com/legal-compliance/alabama-gambling-expansion-2027/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
-      ],
-      "zh-TW": [
-        "在美國博彩地圖上，阿拉巴馬州的位置很難不被注意到：它是密西西比河以東唯一沒有彩券的州。2024 年，一次擴大博彩合法化的努力走到最後階段卻功虧一簣；如今外界把目光放到 2027 年，視為下一個可能重新嘗試的現實窗口。",
-        "但窗口不等於保證。2024 年的近失同時傳遞兩個訊號：支持擴大合法化的力量確實存在，足以把議案推到接近通過的位置；然而最後需要的票數始終湊不齊，顯示反對與猶豫同樣真實。如果 2027 年真的再戰，關鍵不只是把舊案重新拿出來，而是能否處理上次沒跨過去的那一步。",
-        "## 2024 年差的那一步",
-        "近失最容易被誤讀成「只差一點，所以下次就會過」。立法不是排隊買票，差一點有時恰恰說明分歧集中在最難妥協的地方：開放到什麼程度、誰來經營、收益怎麼分、管制要多嚴，2024 年的結果因此既是鼓勵也是警告——它證明議題有足夠動能進入決戰，卻也把各方底線暴露得更清楚，下一輪談判很難假裝那些底線不存在。",
-        "這也是為什麼 2027 年這個年份需要謹慎看待。它被視為下一個現實窗口，而不是已經排定的通過日期。從現在到那時，支持者要重新集結 2024 年的陣營，還要判斷當年的妥協方案是否仍然成立；反對者同樣有時間把論述磨得更完整。",
-        "## 2027 年之前要先過的關",
-        "真正的關卡會在法案成形時出現。第一關是範圍：這次談的到底只有彩券，還是連運彩、線上娛樂城都一併納入？範圍越大，能吸引的支持者可能越多，但觸發的反對也越廣；範圍越窄，通過機會或許提高，卻可能讓期待更大開放的人失望。第二關是收益與監管的設計，稅收怎麼用、由誰監督、消費者保障寫到多細，這些看似技術性的條文，往往才是票數移動的原因。",
-        "鄰近州的經驗幾乎必然會被搬進辯論。支持者會指向稅收，強調居民的需求不會因為禁令消失，只會流向外州或不受監管的境外網站；反對者則會強調社會成本，提醒合法化帶來的問題不會因為有牌照就自動消失。兩種說法都抓到一部分現實：沒有持牌選項時，境外網站填補空缺卻不受當地監管，出金糾紛與保障缺口隨之而來；有了持牌市場，監管成本與社會爭議也會正式進入州政府的責任範圍。",
-        "## 彩券過關，不代表其他項目跟上",
-        "對玩家而言，最容易混淆的是把「擴大博彩」當成單一開關。彩券、運彩與線上娛樂城是三個分開的問題，政治阻力、監管難度與公眾接受度都不相同。阿拉巴馬州即使先跨出彩券這一步，也不代表運彩或線上娛樂城會自動跟上；拆開看，才看得懂 2027 年的勝負會落在哪裡。",
-        "所以，2027 年真正值得觀察的，不是口號喊得多響，而是法案文本出現得多早、範圍劃得多清楚，以及 2024 年那批支持者還剩下多少願意再投一次。在任何法律通過之前，阿拉巴馬州玩家的處境沒有改變，仍身處美國東部最嚴格的博彩環境之一；宣稱當地已經可以合法遊玩的說法，在法案真正落地前都應該先打上問號。",
-        "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/legal-compliance/alabama-gambling-expansion-2027/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
-      ],
-      "zh-CN": [
-        "在美国博彩地图上，阿拉巴马州的位置很难不被注意到：它是密西西比河以东唯一没有彩票的州。2024 年，一次扩大博彩合法化的努力走到最后阶段却功亏一篑；如今外界把目光放到 2027 年，视为下一个可能重新尝试的现实窗口。",
-        "但窗口不等于保证。2024 年的近失同时传递两个信号：支持扩大合法化的力量确实存在，足以把议案推到接近通过的位置；然而最后需要的票数始终凑不齐，显示反对与犹豫同样真实。如果 2027 年真的再战，关键不只是把旧案重新拿出来，而是能否处理上次没跨过去的那一步。",
-        "## 2024 年差的那一步",
-        "近失最容易被误读成“只差一点，所以下次就会过”。立法不是排队买票，差一点有时恰恰说明分歧集中在最难妥协的地方：开放到什么程度、谁来经营、收益怎么分、管制要多严，2024 年的结果因此既是鼓励也是警告——它证明议题有足够动能进入决战，却也把各方底线暴露得更清楚，下一轮谈判很难假装那些底线不存在。",
-        "这也是为什么 2027 年这个年份需要谨慎看待。它被视为下一个现实窗口，而不是已经排定的通过日期。从现在到那时，支持者要重新集结 2024 年的阵营，还要判断当年的妥协方案是否仍然成立；反对者同样有时间把论述磨得更完整。",
-        "## 2027 年之前要先过的关",
-        "真正的关卡会在法案成形时出现。第一关是范围：这次谈的到底只有彩票，还是连体育博彩、线上赌场都一并纳入？范围越大，能吸引的支持者可能越多，但触发的反对也越广；范围越窄，通过机会或许提高，却可能让期待更大开放的人失望。第二关是收益与监管的设计，税收怎么用、由谁监督、消费者保障写到多细，这些看似技术性的条文，往往才是票数移动的原因。",
-        "邻近州的经验几乎必然会被搬进辩论。支持者会指向税收，强调居民的需求不会因为禁令消失，只会流向外州或不受监管的境外网站；反对者则会强调社会成本，提醒合法化带来的问题不会因为有牌照就自动消失。两种说法都抓到一部分现实：没有持牌选项时，境外网站填补空缺却不受当地监管，出金纠纷与保障缺口随之而来；有了持牌市场，监管成本与社会争议也会正式进入州政府的责任范围。",
-        "## 彩票过关，不代表其他项目跟上",
-        "对玩家而言，最容易混淆的是把“扩大博彩”当成单一开关。彩票、体育博彩与线上赌场是三个分开的问题，政治阻力、监管难度与公众接受度都不相同。阿拉巴马州即使先跨出彩票这一步，也不代表体育博彩或线上赌场会自动跟上；拆开看，才看得懂 2027 年的胜负会落在哪里。",
-        "所以，2027 年真正值得观察的，不是口号喊得多响，而是法案文本出现得多早、范围划得多清楚，以及 2024 年那批支持者还剩下多少愿意再投一次。在任何法律通过之前，阿拉巴马州玩家的处境没有改变，仍身处美国东部最严格的博彩环境之一；宣称当地已经可以合法游玩的说法，在法案真正落地前都应该先打上问号。",
-        "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/legal-compliance/alabama-gambling-expansion-2027/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
-      ]
-    },
-    "imageCredit": "https://www.pexels.com/photo/34692838/"
-  },
-  {
-    "slug": "how-igaming-operators-can-use-ai-to-make-the-most-of-their-bonus-bud",
-    "category": "online-casino",
-    "featured": false,
-    "breaking": false,
-    "date": "2026-12-14",
-    "readTime": 1,
-    "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/38808473/pexels-photo-38808473.jpeg?auto=compress&cs=tinysrgb&w=1400",
-    "affiliateId": "888casino",
-    "sourceUrl": "https://igamingbusiness.com/gaming/ai-bonus-budgets/",
-    "sourceName": "iGaming Business",
-    "tags": [
-      "online-casino"
-    ],
-    "title": {
-      "en": "How iGaming operators can use AI to make the most of their bonus budgets",
-      "zh-TW": "營運商如何用 AI 把彩金預算花在刀口上",
-      "zh-CN": "运营商如何用 AI 把彩金预算花在刀口上"
-    },
-    "kicker": {
-      "en": "LATEST",
-      "zh-TW": "即時快訊",
-      "zh-CN": "即时快讯"
-    },
-    "excerpt": {
-      "en": "A CRM specialist explains how AI can help operators decide when to offer a bonus — and test whether the spend was actually worth it.",
-      "zh-TW": "一位 CRM 專家說明，AI 如何協助營運商判斷何時該發彩金，並檢驗這筆支出是否真的值得。",
-      "zh-CN": "一位 CRM 专家说明，AI 如何协助运营商判断何时该发彩金，并检验这笔支出是否真的值得。"
-    },
-    "body": {
-      "en": [
-        "Every bonus in your inbox was paid for by someone, and operators are getting much more deliberate about deciding who that someone should be. Bonus budgets rank among the biggest costs an online operator carries, and as competition intensifies, spraying offers at everyone has become an expensive habit. Ali Craxton, a senior CRM consultant at Axom Gaming, argues that artificial intelligence can help operators work out when an offer is likely to change behaviour — and when it is simply giving margin away to a player who would have deposited anyway.",
-        "A player who was already reaching for their wallet does not need an incentive; paying one anyway buys nothing except a smaller return on the same deposit. AI-assisted targeting tries to judge something harder: whether the offer caused the activity, or merely arrived in time to take credit for it.",
-        "## From blanket promotions to player-by-player arithmetic",
-        "The shift Craxton describes is from calendar-driven promotions — the same offer, to everyone, on the same weekend — towards timing and personalisation at individual level. In practice that means models weighing signals about a player's habits to decide whether an incentive is worth sending, how large it needs to be, and when it is most likely to land. Done well, the same budget stretches further because less of it is spent subsidising deposits that were never in doubt.",
-        "For operators, the appeal is obvious: bonus spend starts behaving like an investment with a measurable return instead of a marketing tax paid to stay visible. Efficiency for the house and generosity for the player are not the same thing.",
-        "## Redemption is not proof the money worked",
-        "The other half of the argument is measurement. Craxton puts weight on AI-assisted testing that checks whether a bonus actually changed what a player did, rather than assuming every claimed offer equals success. A busy redemption chart can disguise how much of a campaign merely rewarded behaviour that would have happened for free.",
-        "Proper testing also changes which offers survive. Campaigns that look popular but add nothing get trimmed, while smaller, well-timed incentives that genuinely move behaviour get funded. Over time, that discipline reshapes what players see: fewer grand headline numbers sprayed at everyone, more modest offers arriving at moments chosen for a reason.",
-        "## What personalised offers ask of the player",
-        "For players, the practical consequence is that an offer's timing is now part of its design. A bonus that lands exactly when you were about to deposit anyway is worth less than it looks, and a personalised deal can quietly carry tougher wagering requirements than the public version. The defence has not changed: read the terms, convert the wagering requirement into real money, and treat any bonus as a discount with conditions rather than free cash. Personalisation cuts both ways, too — the same data that times an offer well can identify players who should not be encouraged to play more, and regulators are watching how personalised inducements are used.",
-        "As more operators adopt this targeting, comparing headline offers across sites will mean less than comparing their terms, and players who track what they actually receive will judge campaigns best. The simplest protection remains deciding your budget before the inbox starts negotiating with you — an offer timed to catch you at your most tempted is exactly the one to measure against a limit you set when you were not.",
-        "<div class=\"article-callout\">Reference:<a href=\"https://igamingbusiness.com/gaming/ai-bonus-budgets/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
-      ],
-      "zh-TW": [
-        "你信箱裡的每一筆彩金，都是有人買單的，而營運商正越來越講究：這筆錢到底該花在誰身上。彩金預算是線上營運商最大的成本之一，競爭越激烈，見人就發優惠的習慣就越昂貴。Axom Gaming 資深 CRM 顧問 Ali Craxton 主張，人工智慧能協助營運商分辨：一項優惠何時真的可能改變玩家行為，何時只是把利潤白白送給一個本來就會入金的人。",
-        "一個已經伸手拿錢包的玩家，根本不需要誘因；硬塞一筆優惠，買到的只是同一筆入金更低的回報。傳統活動很難分辨這兩種情況，因為它們用兌換量來判定成敗。AI 輔助投放想判斷的，是更難的一件事：這項優惠究竟促成了這次遊玩，還是只是剛好趕上、順手領了功勞。",
-        "## 從廣發優惠，到逐個玩家算帳",
-        "Craxton 描述的轉變，是從按日曆走的促銷——同一個週末、同一個優惠、發給所有人——轉向個人層級的時機與個人化。實務上，這意味著模型會權衡玩家習慣的各種訊號，決定一筆誘因值不值得發、要發多大、什麼時候發最容易奏效。做得好的話，同一筆預算能撐得更久，因為花在補貼「本來就確定會發生的入金」上的錢變少了。",
-        "對營運商來說，吸引力不言而喻：彩金支出開始像一筆能衡量回報的投資，而不是為了維持曝光而繳的行銷稅。對莊家有效率，和對玩家大方，從來不是同一件事。",
-        "## 有人兌換，不代表這筆錢花對了",
-        "這套論點的另一半是成效衡量。Craxton 強調運用 AI 輔助測試，檢驗一筆彩金是否真的改變了玩家的行為，而不是假設每次兌換都等於成功。這聽起來很基本，卻正好戳中促銷活動通常的內部報告方式：一張熱鬧的兌換圖表，可能掩蓋了活動其實大多在獎勵那些免費也會發生的行為。",
-        "像樣的測試也會改變哪些優惠能活下來。看似受歡迎、實際毫無增益的活動會被砍掉；金額較小、時機精準、真正能推動行為的誘因則會拿到預算。久而久之，這種紀律會重塑玩家看到的東西：少了撒向所有人的驚人標題數字，多了在刻意挑選的時刻送達的低調優惠。信箱會變安靜，但裡面的每一封信都算得更精。",
-        "## 個人化優惠，要求玩家多看一眼",
-        "對玩家來說，實際的影響是：優惠的送達時機，如今也是設計的一部分。一筆在你本來就打算入金時恰好送到的彩金，價值比看起來低；個人化優惠也可能悄悄附帶比公開版本更嚴苛的流水要求。應對方法沒有變：讀條款、把流水要求換算成實際金額、把任何彩金視為附條件的折扣而非免費現金。個人化也有另一面——同一套能精準抓時機的數據，也能辨識出不應被鼓勵加碼遊玩的玩家，而監管機關正盯著個人化誘因的使用方式。",
-        "隨著更多營運商採用這種投放，比較各站的優惠標題數字，將不如比較條款來得有意義；記錄自己實際拿到什麼的玩家，最能判斷這些活動的價值。最簡單的防線，仍然是在信箱開始跟你談判之前先決定預算——一項專挑你最心動時刻送達的優惠，正該拿你冷靜時訂下的上限來衡量。",
-        "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/gaming/ai-bonus-budgets/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
-      ],
-      "zh-CN": [
-        "你邮箱里的每一笔彩金，都是有人买单的，而运营商正越来越讲究：这笔钱到底该花在谁身上。彩金预算是线上运营商最大的成本之一，竞争越激烈，见人就发优惠的习惯就越昂贵。Axom Gaming 资深 CRM 顾问 Ali Craxton 主张，人工智能能协助运营商分辨：一项优惠何时真的可能改变玩家行为，何时只是把利润白白送给一个本来就会入金的人。",
-        "一个已经伸手拿钱包的玩家，根本不需要诱因；硬塞一笔优惠，买到的只是同一笔入金更低的回报。传统活动很难分辨这两种情况，因为它们用兑换量来判定成败。AI 辅助投放想判断的，是更难的一件事：这项优惠究竟促成了这次游玩，还是只是刚好赶上、顺手领了功劳。",
-        "## 从广发优惠，到逐个玩家算账",
-        "Craxton 描述的转变，是从按日历走的促销——同一个周末、同一个优惠、发给所有人——转向个人层级的时机与个性化。实务上，这意味着模型会权衡玩家习惯的各种信号，决定一笔诱因值不值得发、要发多大、什么时候发最容易奏效。做得好的话，同一笔预算能撑得更久，因为花在补贴「本来就确定会发生的入金」上的钱变少了。",
-        "对运营商来说，吸引力不言而喻：彩金支出开始像一笔能衡量回报的投资，而不是为了维持曝光而缴的营销税。对庄家有效率，和对玩家大方，从来不是同一件事。",
-        "## 有人兑换，不代表这笔钱花对了",
-        "这套论点的另一半是成效衡量。Craxton 强调运用 AI 辅助测试，检验一笔彩金是否真的改变了玩家的行为，而不是假设每次兑换都等于成功。这听起来很基本，却正好戳中促销活动通常的内部报告方式：一张热闹的兑换图表，可能掩盖了活动其实大多在奖励那些免费也会发生的行为。",
-        "像样的测试也会改变哪些优惠能活下来。看似受欢迎、实际毫无增益的活动会被砍掉；金额较小、时机精准、真正能推动行为的诱因则会拿到预算。久而久之，这种纪律会重塑玩家看到的东西：少了撒向所有人的惊人标题数字，多了在刻意挑选的时刻送达的低调优惠。邮箱会变安静，但里面的每一封信都算得更精。",
-        "## 个性化优惠，要求玩家多看一眼",
-        "对玩家来说，实际的影响是：优惠的送达时机，如今也是设计的一部分。一笔在你本来就打算入金时恰好送到的彩金，价值比看起来低；个性化优惠也可能悄悄附带比公开版本更严苛的流水要求。应对方法没有变：读条款、把流水要求换算成实际金额、把任何彩金视为附条件的折扣而非免费现金。个性化也有另一面——同一套能精准抓时机的资料，也能识别出不应被鼓励加码游玩的玩家，而监管机构正盯着个性化诱因的使用方式。",
-        "随着更多运营商采用这种投放，比较各站的优惠标题数字，将不如比较条款来得有意义；记录自己实际拿到什么的玩家，最能判断这些活动的价值。最简单的防线，仍然是在邮箱开始跟你谈判之前先决定预算——一项专挑你最心动时刻送达的优惠，正该拿你冷静时定下的上限来衡量。",
-        "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/gaming/ai-bonus-budgets/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
-      ]
-    },
-    "imageCredit": "https://www.pexels.com/photo/38808473/"
-  },
-  {
-    "slug": "bally-s-intralot-takeover-of-evoke-clears-final-hurdle",
-    "category": "online-casino",
-    "featured": false,
-    "breaking": false,
-    "date": "2026-12-14",
-    "readTime": 1,
-    "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/38363596/pexels-photo-38363596.jpeg?auto=compress&cs=tinysrgb&w=1400",
-    "affiliateId": "888casino",
-    "sourceUrl": "https://focusgn.com/ballys-intralot-evoke-takeover",
-    "sourceName": "Focus Gaming News",
-    "tags": [
-      "online-casino"
-    ],
-    "title": {
-      "en": "Bally’s Intralot takeover of Evoke clears final hurdle",
-      "zh-TW": "Bally’s Intralot 收購 Evoke 通過最後一關，William Hill 與 888 將易主",
-      "zh-CN": "Bally’s Intralot 收购 Evoke 通过最后一关，William Hill 与 888 将易主"
-    },
-    "kicker": {
-      "en": "LATEST",
-      "zh-TW": "即時快訊",
-      "zh-CN": "即时快讯"
-    },
-    "excerpt": {
-      "en": "Final court approval clears Bally’s Intralot’s £243m acquisition of Evoke, bringing William Hill and 888 under new ownership with restructuring and profitability in focus.",
-      "zh-TW": "Bally’s Intralot 以 2.43 億英鎊收購 Evoke 已取得法院最終批准，William Hill 與 888 將迎來新東家，後續重組與獲利能力成為焦點。",
-      "zh-CN": "Bally’s Intralot 以 2.43 亿英镑收购 Evoke 已取得法院最终批准，William Hill 与 888 将迎来新东家，后续重组与盈利能力成为焦点。"
-    },
-    "body": {
-      "en": [
-        "For anyone who opens William Hill or 888 daily, a change in the shareholder register is normally intangible news. This time deserves a second look: Bally’s Intralot has final court approval for its £243m acquisition of Evoke, clearing the last major hurdle before completion on 1 January 2027, and two familiar brands move under new ownership together.",
-        "The takeover significantly expands the group’s UK gambling presence. With the legal path clear, the question is where the new owner takes these brands. The stated agenda is plain: restructure the business and improve profitability.",
-        "## What changes first when William Hill and 888 change hands",
-        "Start with reassurance: ownership changes at this scale rarely alter anything overnight. Accounts, balances and open bets normally carry over, and tomorrow's app will look like today's. Takeover effects are chronic, seeping into everyday experience as “strategy”.",
-        "What changes gradually is where resources go: product investment, promotion design, staffing for support and safer-gambling tools. Players might see tighter odds margins, stricter bonus terms, or extra document requests at withdrawal. Trivial alone, together they change a brand's character. Promotions are usually where players notice first, because an offer calendar is easy to compare with last season's: fewer boosted prices, smaller free bets, tighter qualifying conditions. None of that is announced as a cut, of course. It simply arrives as the new normal, which is why keeping a mental baseline from before the takeover is genuinely useful.",
-        "## How to read “restructuring and profitability”",
-        "Players should translate “restructuring and profitability” into a watchlist. Restructuring means a cost review: duplicated teams, platforms and contracts merged or cut. That is not automatically bad — efficiency is often an acquisition's point — but taken too far it reaches support times, offer generosity and price competitiveness.",
-        "Profitability has two routes: build a better product attracting more play, or keep more from existing players. Identical in a financial report, opposite in experience. The first year will reveal the choice. Extra document requests may also follow as risk and affordability checks are standardised. The honest position for now is that nobody outside the new owner knows the balance between investment and extraction, and anyone claiming otherwise is guessing. What players can do is watch the evidence in the order it appears: leadership appointments first, then brand plans, then the terms and offers that reach their inbox.",
-        "## Familiar brands, unfamiliar decision-makers",
-        "Much of William Hill and 888's value is familiarity: players know where to bet, how rules read, who to contact. That trust is part of what £243m buys, and where integration gets hard. Change too little and the deal's logic never materialises; change too much and the familiarity evaporates.",
-        "The player's response is unglamorous: keep balance and open-bet records, re-read updated terms, and open notification emails. Operators normally must give advance notice of term changes, and that email is often the first signal a brand is shifting.",
-        "The Gibraltar sanction also sets the delisting clock: evoke leaves the FTSE All-Share and FTSE SmallCap on 18 December, dealing in its shares ends on 29 December, trading is suspended on 30 December and the London listing is cancelled by 8am on 4 January 2027, with the new Athens-listed shares and any cash due by 15 January. Mr Green moves across with William Hill and 888. Behind that timetable sits the debt — evoke's net debt stood at £1,862.7m at the end of 2025 — which is why possible asset sales are already being discussed, even as the new owner defends the Italian business as valuable and still growing.",
-        "After completion on 1 January 2027, leadership, brand strategy and cost-saving announcements will follow. This moment is no full stop for two famous brands, but a new regime's starting line — one players will judge before shareholders do.",
-        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/ballys-intralot-evoke-takeover\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
-      ],
-      "zh-TW": [
-        "對 William Hill 或 888 的玩家來說，股東換人本來最無感。但這一次不一樣：Bally’s Intralot 以 2.43 億英鎊收購 Evoke 已取得法院最終批准，掃除了完成前的最後一道主要障礙，兩個你叫得出名字的品牌，確定在 2027 年 1 月 1 日完成交割、一起換到新東家旗下。",
-        "這次收購將明顯擴大該集團在英國博彩市場的版圖。法律程序告一段落後，焦點不再是交易成不成立，而是新東家接手之後，打算把這兩個品牌帶去哪裡——公開的課題寫得很直白：重組業務，改善獲利能力。",
-        "## William Hill 與 888 易主，玩家先感受到什麼",
-        "先說讓人安心的部分：這種規模的易主，通常不會一夜之間改變什麼。帳戶、餘額與未結注單一般都會延續，你明天登入時看到的介面，大概率和今天一樣。品牌易主的變化是慢性的，會一點一點滲進日常體驗。",
-        "真正會逐步改變的，是資源投向。哪些產品獲得投資、優惠如何設計、客服與理性博弈工具投入多少人力，這些決策在新東家手裡都會重新排過優先順序。玩家感受到的版本可能是：某個常玩的市場賠率水位微調、彩金條件變嚴、提款審核多了一道文件要求。單看每一項都不起眼，累積起來就是一個品牌性格的改變。",
-        "## 「重組與獲利」這六個字，要這樣讀",
-        "當一家集團公開把重組與獲利能力放在檯面上，玩家應該把這句話翻譯成具體的觀察清單。重組通常意味著成本檢視：重複的團隊、平台與供應合約會被合併或砍掉，這本身未必是壞事，效率提升的空間有時正是收購的理由。但成本紀律若走得太遠，砍到的可能就是玩家每天接觸的那一層——客服回應速度、優惠的慷慨程度、賠率的競爭力。",
-        "獲利改善也有兩條路：一條是把產品做得更好、吸引更多人來玩；另一條是從現有玩家身上多留一點。兩條路在財報上長得一樣，在玩家體驗上天差地遠。易主後的第一年，看新東家走哪一條，比看任何新聞稿都準。順帶一提，易主也常伴隨風險與負擔能力查核的重新檢視，部分客戶被要求補交文件，未必是針對個人，而是新團隊在統一標準。",
-        "## 熟悉的品牌，陌生的決策者",
-        "William Hill 與 888 的價值，很大一部分來自熟悉感：玩家知道去哪裡下注、知道規則怎麼寫、知道出了問題找誰。這種信任是花很多年累積的，也是買方願意付 2.43 億英鎊的原因之一。整合的真正難題就在這裡——新東家既想把兩個品牌納入自己的經營邏輯，又不能把玩家認得的那個品牌改到面目全非；改得太少，收購的綜效出不來，改得太多，等於親手拆掉自己剛買下的資產。",
-        "對玩家而言，應對方式其實很樸素：過渡期間保留餘額與未結注單的紀錄，常用平台的條款在更新時重新讀一次，營運商寄來的通知信不要直接略過。若條款有所變更，營運商通常須提前通知客戶，那封信往往就是品牌性格開始轉變的第一個訊號，比任何產業分析都早到。",
-        "直布羅陀法院的裁決也定下了下市時程：Evoke 將於 12 月 18 日退出 FTSE All-Share 與 FTSE SmallCap 指數，12 月 29 日為股份最後交易日，12 月 30 日停牌，倫敦上市地位於 2027 年 1 月 4 日上午 8 時取消；新的雅典上市股份與現金對價最遲 1 月 15 日交付。Mr Green 也會與 William Hill、888 一起轉到新東家旗下。時程背後是債務壓力——Evoke 2025 年底淨債務達 18.627 億英鎊——這正是市場已在討論出售部分資產的原因，儘管新東家仍公開維護義大利業務的價值與成長。",
-        "2027 年 1 月 1 日交割之後，管理層、品牌策略與成本節省的公布會陸續到來。到那時再回頭看這則「通過最後一關」的消息，它的意義會很清楚：它不是兩個品牌的句點，而是一段新經營的起跑線——跑得好不好，玩家會比股東更早知道。",
-        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/ballys-intralot-evoke-takeover\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
-      ],
-      "zh-CN": [
-        "对 William Hill 或 888 的玩家来说，股东换人本来最无感。但这一次不一样：Bally’s Intralot 以 2.43 亿英镑收购 Evoke 已取得法院最终批准，扫除了完成前的最后一道主要障碍，两个你叫得出名字的品牌，确定在 2027 年 1 月 1 日完成交割、一起换到新东家旗下。",
-        "这次收购将明显扩大该集团在英国博彩市场的版图。法律程序告一段落后，焦点不再是交易成不成立，而是新东家接手之后，打算把这两个品牌带去哪里——公开的课题写得很直白：重组业务，改善盈利能力。",
-        "## William Hill 与 888 易主，玩家先感受到什么",
-        "先说让人安心的部分：这种规模的易主，通常不会一夜之间改变什么。账户、余额与未结注单一般都会延续，你明天登录时看到的界面，大概率和今天一样。品牌易主的变化是慢性的，会一点一点渗进日常体验。",
-        "真正会逐步改变的，是资源投向。哪些产品获得投资、优惠如何设计、客服与理性博彩工具投入多少人力，这些决策在新东家手里都会重新排过优先级。玩家感受到的版本可能是：某个常玩的市场赔率水位微调、奖金条件变严、提款审核多了一道文件要求。单看每一项都不起眼，累积起来就是一个品牌性格的改变。",
-        "## “重组与盈利”这几个字，要这样读",
-        "当一家集团公开把重组与盈利能力放在台面上，玩家应该把这句话翻译成具体的观察清单。重组通常意味着成本检视：重复的团队、平台与供应合约会被合并或砍掉，这本身未必是坏事，效率提升的空间有时正是收购的理由。但成本纪律若走得太远，砍到的可能就是玩家每天接触的那一层——客服回应速度、优惠的慷慨程度、赔率的竞争力。",
-        "盈利改善也有两条路：一条是把产品做得更好、吸引更多人来玩；另一条是从现有玩家身上多留一点。两条路在财报上长得一样，在玩家体验上天差地远。易主后的第一年，看新东家走哪一条，比看任何新闻稿都准。顺带一提，易主也常伴随风险与负担能力查核的重新检视，部分客户被要求补交文件，未必是针对个人，而是新团队在统一标准。",
-        "## 熟悉的品牌，陌生的决策者",
-        "William Hill 与 888 的价值，很大一部分来自熟悉感：玩家知道去哪里下注、知道规则怎么写、知道出了问题找谁。这种信任是花很多年累积的，也是买方愿意付 2.43 亿英镑的原因之一。整合的真正难题就在这里——新东家既想把两个品牌纳入自己的经营逻辑，又不能把玩家认得的那个品牌改到面目全非；改得太少，收购的协同出不来，改得太多，等于亲手拆掉自己刚买下的资产。",
-        "对玩家而言，应对方式其实很朴素：过渡期间保留余额与未结注单的记录，常用平台的条款在更新时重新读一次，运营商寄来的通知邮件不要直接略过。若条款有所变更，运营商通常须提前通知客户，那封邮件往往就是品牌性格开始转变的第一个信号，比任何产业分析都早到。",
-        "直布罗陀法院的裁决也定下了退市日程：Evoke 将于 12 月 18 日退出 FTSE All-Share 与 FTSE SmallCap 指数，12 月 29 日为股份最后交易日，12 月 30 日停牌，伦敦上市地位在 2027 年 1 月 4 日上午 8 时取消；新的雅典上市股份与现金对价最迟 1 月 15 日交付。Mr Green 也会与 William Hill、888 一起转到新东家旗下。日程背后是债务压力——Evoke 2025 年底净债务达 18.627 亿英镑——这正是市场已在讨论出售部分资产的原因，尽管新东家仍公开维护意大利业务的价值与增长。",
-        "2027 年 1 月 1 日交割之后，管理层、品牌策略与成本节省的公布会陆续到来。到那时再回头看这则“通过最后一关”的消息，它的意义会很清楚：它不是两个品牌的句点，而是一段新经营的起跑线——跑得好不好，玩家会比股东更早知道。",
-        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/ballys-intralot-evoke-takeover\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
-      ]
-    },
-    "imageCredit": "https://www.pexels.com/photo/38363596/",
-    "redirectFrom": [
-      "bally-s-intralot-s-deal-for-evoke-will-go-ahead-after-gibraltar-s-ap",
-      "gibraltar-supreme-court-sanctions-bally-s-intralot-acquisition-of-ev",
-      "gibraltar-court-clears-bally-s-intralot-takeover-of-evoke-ending-its"
-    ]
-  },
-  {
-    "slug": "mike-tyson-wins-2m-lawsuit-over-rabona-betting-promotion",
-    "category": "online-casino",
-    "featured": false,
-    "breaking": false,
-    "date": "2026-12-14",
-    "readTime": 1,
-    "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/34621804/pexels-photo-34621804.jpeg?auto=compress&cs=tinysrgb&w=1400",
-    "affiliateId": "888casino",
-    "sourceUrl": "https://focusgn.com/mike-tyson-rabona-sponsorship-lawsuit",
-    "sourceName": "Focus Gaming News",
-    "tags": [
-      "online-casino"
-    ],
-    "title": {
-      "en": "Mike Tyson wins $2m lawsuit over Rabona betting promotion",
-      "zh-TW": "Mike Tyson 贏下 Rabona 代言官司，擊退 200 萬美元索賠",
-      "zh-CN": "Mike Tyson 赢下 Rabona 代言官司，击退 200 万美元索赔"
-    },
-    "kicker": {
-      "en": "LATEST",
-      "zh-TW": "即時快訊",
-      "zh-CN": "即时快讯"
-    },
-    "excerpt": {
-      "en": "The High Court ruled that repeated contractual breaches justified Mike Tyson terminating his Rabona endorsement deal, defeating a $2m damages claim and letting him keep his advance.",
-      "zh-TW": "高等法院裁定，對方多次違約足以讓 Mike Tyson 終止 Rabona 代言合約，他不僅擊退 200 萬美元索賠，也能保留已收到的預付款。",
-      "zh-CN": "高等法院裁定，对方多次违约足以让 Mike Tyson 终止 Rabona 代言合约，他不仅击退 200 万美元索赔，也能保留已收到的预付款。"
-    },
-    "body": {
-      "en": [
-        "The most expensive face in the room turned out to be the one that walked away with the money. Former heavyweight boxing champion Mike Tyson has won a High Court dispute over his endorsement of the Rabona betting brand, defeating a $2m damages claim brought against him by gambling marketing company Medier. The court found that repeated contractual breaches justified Tyson terminating the deal — and that he is entitled to keep the advance payment he had already received.",
-        "On paper, celebrity endorsement deals look simple: a famous name lends its image, a brand pays for the association, and both sides count the exposure. This case is a reminder of how much machinery sits behind that simplicity. Somewhere between the signing and the campaign, obligations were, in the court's finding, breached repeatedly by the other side, and the relationship collapsed into litigation over who owed whom $2m.",
-        "## A $2m claim that collapsed on who breached first",
-        "The shape of the ruling matters. Medier's claim treated Tyson's exit from the agreement as the problem to be compensated; the court instead treated the repeated breaches on the other side as the event that entitled him to leave. That ordering turned the claim into a defeat and let Tyson keep his advance.",
-        "For anyone who signs endorsement contracts in this industry, that is the practical lesson. Termination rights are only as good as the record behind them, and a party that has itself been breaching an agreement is poorly placed to demand damages when the other side walks. Clear obligations, documented performance and payment terms that anticipate a breakdown are unglamorous details, right up until the moment they decide a seven-figure dispute.",
-        "## The famous face is the least informative part of the advert",
-        "For players, the case is worth reading from the other end. A heavyweight champion fronting a betting brand tells you that a marketing budget existed; it tells you nothing about the operator's licensing, payout reliability or terms. Endorsement is rented familiarity. The face is chosen because you already trust or recognise it, and that recognition is meant to do the work that scrutiny would otherwise do.",
-        "That gap between image and substance is where players get caught. A campaign can look established and permanent while the commercial relationship behind it is, as this dispute shows, unstable enough to end in court. The things that actually protect a player are boring by comparison: a licence in their own jurisdiction, clear terms, a known operator behind the brand, and a complaints process that exists outside the advert.",
-        "## What the Rabona dispute leaves behind",
-        "Attention now turns to whether Medier appeals, and to how the ruling echoes through other endorsement contracts in the sector, where agencies, operators and famous names are bound together by similar paperwork.",
-        "There is also a quieter arithmetic underneath every deal like this one. Sponsorship and endorsement money ultimately comes from player losses, so a lavish campaign is a cost of acquiring customers, not evidence of generous odds. Tyson kept his advance because the court found the other side broke the deal first. Players deciding where to deposit have no court to sort it out afterwards — which is why the licence and the terms, not the face on the poster, deserve the attention before any money moves.",
-        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/mike-tyson-rabona-sponsorship-lawsuit\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
-      ],
-      "zh-TW": [
-        "房間裡最貴的那張臉，最後是帶著錢離開的那一個。前重量級拳王 Mike Tyson 在一場涉及 Rabona 博彩品牌代言的官司中勝訴，擊退博彩行銷公司 Medier 對他提出的 200 萬美元損害賠償請求。高等法院認定，對方多次違反合約，足以構成 Tyson 終止協議的正當理由——而他有權保留已經收到的預付款。",
-        "紙面上，名人代言交易看起來很簡單：一個響亮的名字出借形象，一個品牌為這份連結付費，雙方一起計算曝光。但這起案件提醒人們，這份簡單背後藏著多少機械構造。在簽約與宣傳之間，法院認定對方的義務被一再違反，關係最終崩解成一場官司，爭的是誰欠誰 200 萬美元。",
-        "## 200 萬美元索賠，敗在誰先違約",
-        "裁決的形狀至關重要。Medier 的主張把 Tyson 退出協議視為需要賠償的問題；法院卻把對方多次違約視為讓他有權離開的事件。正是這個先後次序，讓索賠變成敗訴，也讓 Tyson 能保留預付款。",
-        "對任何在這個產業簽代言合約的人來說，這是最實際的一課。終止權的效力，取決於背後紀錄有多扎實；而一個自己一直在違約的一方，在對方離開時要求賠償，立場自然站不住。清楚的義務、有紀錄的履約、以及預先想好關係破裂時如何處理的付款條件，都是不光鮮的細節——直到它們決定一場七位數金額的糾紛為止。",
-        "## 明星臉，是廣告裡資訊量最低的部分",
-        "對玩家來說，這起案件值得從另一端讀起。一位重量級拳王為博彩品牌站台，只說明一件事：有一筆行銷預算存在；它對營運商的牌照、出金可靠性或條款，什麼都沒說。代言是租來的熟悉感。那張臉被選中，是因為你已經信任或認得它，而那份認得，正是要替你省下查核的功夫。",
-        "形象與實質之間的落差，正是玩家容易中招的地方。一場宣傳可以看起來規模宏大、穩固長久，而它背後的商業關係，卻如這場糾紛所示，不穩定到要鬧上法院。真正保護玩家的東西相比之下都很無聊：在自己所在地合法的牌照、清楚的條款、品牌背後可查的營運商，以及廣告之外真正存在的投訴管道。",
-        "## Rabona 這場糾紛留下了什麼",
-        "接下來要看 Medier 是否上訴，以及這項裁決如何在業界其他代言合約中迴盪——在那些合約裡，代理商、營運商與名人同樣被類似的文件綁在一起。營運商可能會發現，名人與其代表開始更仔細地讀終止條款；代理商則可能發現，在開口索賠之前，自己的履約表現會先被檢視。",
-        "每一筆這樣的交易底下，還有一道更安靜的算術。贊助與代言費用最終來自玩家的損失，因此大手筆的宣傳只是取得客戶的成本，不是賠率大方的證據。Tyson 能保留預付款，是因為法院認定對方先破壞了協議。決定把錢存進哪裡的玩家，事後沒有法院替他主持公道——這正是為什麼在任何資金移動之前，該被看仔細的是牌照與條款，而不是海報上的那張臉。",
-        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/mike-tyson-rabona-sponsorship-lawsuit\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
-      ],
-      "zh-CN": [
-        "房间里最贵的那张脸，最后是带着钱离开的那一个。前重量级拳王 Mike Tyson 在一场涉及 Rabona 博彩品牌代言的官司中胜诉，击退博彩营销公司 Medier 对他提出的 200 万美元损害赔偿请求。高等法院认定，对方多次违反合约，足以构成 Tyson 终止协议的正当理由——而他有权保留已经收到的预付款。",
-        "纸面上，名人代言交易看起来很简单：一个响亮的名字出借形象，一个品牌为这份连接付费，双方一起计算曝光。但这起案件提醒人们，这份简单背后藏着多少机械构造。在签约与宣传之间，法院认定对方的义务被一再违反，关系最终崩解成一场官司，争的是谁欠谁 200 万美元。",
-        "## 200 万美元索赔，败在谁先违约",
-        "裁决的形状至关重要。Medier 的主张把 Tyson 退出协议视为需要赔偿的问题；法院却把对方多次违约视为让他有权离开的事件。正是这个先后次序，让索赔变成败诉，也让 Tyson 能保留预付款。",
-        "对任何在这个产业签代言合约的人来说，这是最实际的一课。终止权的效力，取决于背后记录有多扎实；而一个自己一直在违约的一方，在对方离开时要求赔偿，立场自然站不住。清楚的义务、有记录的履约、以及预先想好关系破裂时如何处理的付款条件，都是不光鲜的细节——直到它们决定一场七位数金额的纠纷为止。",
-        "## 明星脸，是广告里信息量最低的部分",
-        "对玩家来说，这起案件值得从另一端读起。一位重量级拳王为博彩品牌站台，只说明一件事：有一笔营销预算存在；它对运营商的牌照、出金可靠性或条款，什么都没说。代言是租来的熟悉感。那张脸被选中，是因为你已经信任或认得它，而那份认得，正是要替你省下查核的功夫。",
-        "形象与实质之间的落差，正是玩家容易中招的地方。一场宣传可以看起来规模宏大、稳固长久，而它背后的商业关系，却如这场纠纷所示，不稳定到要闹上法院。真正保护玩家的东西相比之下都很无聊：在自己所在地合法的牌照、清楚的条款、品牌背后可查的运营商，以及广告之外真正存在的投诉渠道。",
-        "## Rabona 这场纠纷留下了什么",
-        "接下来要看 Medier 是否上诉，以及这项裁决如何在业界其他代言合约中回荡——在那些合约里，代理商、运营商与名人同样被类似的文件绑在一起。运营商可能会发现，名人与其代表开始更仔细地读终止条款；代理商则可能发现，在开口索赔之前，自己的履约表现会先被检视。",
-        "每一笔这样的交易底下，还有一道更安静的算术。赞助与代言费用最终来自玩家的损失，因此大手笔的宣传只是取得客户的成本，不是赔率大方的证据。Tyson 能保留预付款，是因为法院认定对方先破坏了协议。决定把钱存进哪里的玩家，事后没有法院替他主持公道——这正是为什么在任何资金移动之前，该被看仔细的是牌照与条款，而不是海报上的那张脸。",
-        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/mike-tyson-rabona-sponsorship-lawsuit\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
-      ]
-    },
-    "imageCredit": "https://www.pexels.com/photo/34621804/"
-  },
-  {
-    "slug": "dutch-lottery-licences-renewed-with-strict-charity-rules",
-    "category": "online-casino",
-    "featured": false,
-    "breaking": false,
-    "date": "2026-12-14",
-    "readTime": 1,
-    "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/37163661/pexels-photo-37163661.jpeg?auto=compress&cs=tinysrgb&w=1400",
-    "affiliateId": "888casino",
-    "sourceUrl": "https://focusgn.com/ksa-dutch-lottery-licence-renewals",
-    "sourceName": "Focus Gaming News",
-    "tags": [
-      "online-casino"
-    ],
-    "title": {
-      "en": "Dutch lottery licences renewed with strict charity rules",
-      "zh-TW": "荷蘭三家彩券牌照續期五年，慈善捐贈與退訂規則更嚴格",
-      "zh-CN": "荷兰三家彩票牌照续期五年，慈善捐赠与退订规则更严格"
-    },
-    "kicker": {
-      "en": "LATEST",
-      "zh-TW": "即時快訊",
-      "zh-CN": "即时快讯"
-    },
-    "excerpt": {
-      "en": "The Netherlands Gambling Authority has renewed three lottery licences until the end of 2031, with detailed new conditions on charitable contributions, subscription cancellations and financial transparency.",
-      "zh-TW": "荷蘭博彩管理局已續發三家彩券營運商的牌照至 2031 年底，新條件對慈善捐贈、訂閱取消與財務透明度訂下詳細要求。",
-      "zh-CN": "荷兰博彩管理局已续发三家彩票运营商的牌照至 2031 年底，新条件对慈善捐赠、订阅取消与财务透明度订下详细要求。"
-    },
-    "body": {
-      "en": [
-        "Three familiar Dutch lottery names will be around for another five years. The Netherlands Gambling Authority (KSA) has renewed the licences of Beter Lot, Postcode Loterij and VriendenLoterij, three recurring lottery operators, allowing them to continue operating until the end of 2031. The headline is continuity; the interesting part is what has been attached to it.",
-        "The new five-year authorisations come with detailed conditions covering charitable contributions, how subscriptions can be cancelled, and financial transparency. In effect, the regulator has used the renewal moment to tighten the rules these long-running lotteries must follow, rather than simply extending the status quo and moving on.",
-        "## Five more years, but not on autopilot",
-        "Licence renewals are one of the few moments when a regulator has maximum leverage. An operator that wants to keep trading has every reason to accept conditions it might resist mid-term, and a five-year horizon gives those conditions time to bite. Attaching detailed requirements to this renewal, instead of rubber-stamping it, signals that long-established formats are being held to the same consumer-protection standards as online gambling.",
-        "That matters because lotteries have occupied a softer corner of gambling. A draw tied to good causes feels different from a slot session, and that difference has often meant lighter scrutiny. The Dutch approach suggests the distinction is narrowing: the product may be gentler, but obligations around money, marketing and exit routes are written with the same seriousness.",
-        "## Charity money and the exit door",
-        "Charitable contributions are the obvious place to start, because good causes are central to how these lotteries sell themselves. Rules in this area determine how much of each ticket genuinely reaches the charities players think they are supporting. Without clear requirements and reporting, a player is buying a story as much as a ticket; with them, the share going to good causes becomes a number that can be compared across operators before committing to a monthly payment.",
-        "Subscription cancellation is the other half of the bargain, and arguably the more personal one. Recurring draws are easy to join and have historically been harder to leave. Small recurring payments are also easy to forget, and players can keep paying for draws they no longer follow. Clearer cancellation rules address a simple fairness test: leaving should not require more effort, more steps or more persistence than joining did.",
-        "Financial transparency ties the two together. Clearer reporting lets players see what they pay, where money goes and how to stop. It also disciplines operators between renewals, because a poor-looking contribution share or cancellation process attracts questions long before the next five-year decision.",
-        "## The softer product gets a harder look",
-        "None of this changes what a lottery ticket is, and players with subscriptions should still check their current terms and confirm how to cancel. The real test will be enforcement over the licence period: whether reporting actually becomes clearer, and whether cancelling becomes as simple in practice as signing up.",
-        "Other markets with charity lotteries will be watching how these conditions work in practice, because the underlying tension is universal. A product wrapped in good causes still takes recurring money from households, and regulators elsewhere face the same question the KSA has now answered in one direction: whether familiarity and charitable branding should earn a lighter rulebook. In the Netherlands, at least until the end of 2031, the answer appears to be no.",
-        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/ksa-dutch-lottery-licence-renewals\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
-      ],
-      "zh-TW": [
-        "三個荷蘭人熟悉的彩券名字，還會再陪伴市場五年。荷蘭博彩管理局（KSA）已續發 Beter Lot、Postcode Loterij 與 VriendenLoterij 三家定期彩券營運商的牌照，三者可繼續營運至 2031 年底。表面上的消息是延續，真正有意思的是附帶而來的條件。",
-        "這批為期五年的新授權附帶詳細條件，涵蓋慈善捐贈、訂閱取消方式與財務透明度等要求。監管機關等於利用續牌這個時點，把這些長年營運的彩券所須遵守的規則進一步收緊，而不是單純延長現狀就結案。",
-        "## 再續五年，但不是自動續約",
-        "牌照續期是監管機關籌碼最大的少數時刻之一。想繼續營運的業者，有充分理由接受那些在牌照期中段可能會抗拒的條件；而五年的期限，也讓這些條件有時間真正發揮作用。在這次續牌附上詳細要求、而非直接蓋章通過，顯示這類歷史悠久的產品，正被要求比照線上博彩的消費者保護標準。",
-        "這個訊號之所以重要，是因為彩券長久以來位居博彩版圖中較「柔軟」的角落。每週或每月開獎、又與公益綁在一起的產品，感受上與老虎機遊戲截然不同，而這種差異過去常換來較輕的審視。荷蘭這次的做法顯示，差距正在縮小：產品本身或許溫和，但圍繞金錢、行銷與退場路徑的義務，正以同樣的嚴肅程度被寫下來。",
-        "## 公益捐贈與退訂的出口",
-        "慈善捐贈是最自然的切入點，因為公益正是這些彩券自我行銷的核心。這方面的規則決定每一張彩券的金額，究竟有多少真的流向玩家以為自己在支持的慈善機構。沒有清楚的要求與報告，玩家買到的有一半是故事；有了之後，流向公益的比例就成為一個可以在決定每月付款前、跨營運商比較的數字。",
-        "訂閱取消則是這筆交易的另一半，而且可能更貼近個人經驗。定期開獎的訂閱容易加入，過去卻往往更難退出；小額定期扣款也很容易被遺忘，玩家可能持續為自己早已沒在關注的開獎付費。更清楚的取消規則，回應的是一個簡單的公平測試：離開所需要的力氣、步驟與堅持，不應比加入時更多。",
-        "財務透明度把兩者串在一起。若營運商公布更清楚的報告，玩家就能看懂自己在付什麼錢、錢流向哪裡，以及想停的時候如何停。透明度也能在兩次續牌之間約束營運商，因為一個在公開場合顯得難看的捐贈比例或取消流程，往往在下一個五年決策到來之前，就會先引來質問。",
-        "## 「軟性博彩」也被用同一把尺量",
-        "這些條件並不會改變彩券的本質，持有訂閱的玩家仍應檢查現行條款，確認取消方式。真正的考驗是牌照期內的執法落實：報告是否真的變清楚，取消訂閱在實務上是否跟加入一樣簡單。",
-        "其他有慈善彩券的市場，也會觀察這些條件實際運作的效果，因為背後的張力放諸四海皆然。一個以公益包裝的產品，仍然定期從家庭預算中收取金錢；其他地方的監管機關面對的，也是 KSA 這次已經給出方向的同一個問題：熟悉感與慈善形象，是否應該換來一本較輕的規則書。在荷蘭，至少到 2031 年底，答案看來是否定的。",
-        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/ksa-dutch-lottery-licence-renewals\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
-      ],
-      "zh-CN": [
-        "三个荷兰人熟悉的彩票名字，还会再陪伴市场五年。荷兰博彩管理局（KSA）已续发 Beter Lot、Postcode Loterij 与 VriendenLoterij 三家定期彩票运营商的牌照，三者可继续运营至 2031 年底。表面上的消息是延续，真正有意思的是附带而来的条件。",
-        "这批为期五年的新授权附带详细条件，涵盖慈善捐赠、订阅取消方式与财务透明度等要求。监管机构等于利用续牌这个时点，把这些长年运营的彩票所须遵守的规则进一步收紧，而不是单纯延长现状就结案。",
-        "## 再续五年，但不是自动续约",
-        "牌照续期是监管机构筹码最大的少数时刻之一。想继续运营的业者，有充分理由接受那些在牌照期中段可能会抗拒的条件；而五年的期限，也让这些条件有时间真正发挥作用。在这次续牌附上详细要求、而非直接盖章通过，显示这类历史悠久的产品，正被要求比照在线博彩的消费者保护标准。",
-        "这个信号之所以重要，是因为彩票长久以来位居博彩版图中较“柔软”的角落。每周或每月开奖、又与公益绑在一起的产品，感受上与老虎机游戏截然不同，而这种差异过去常换来较轻的审视。荷兰这次的做法显示，差距正在缩小：产品本身或许温和，但围绕金钱、营销与退场路径的义务，正以同样的严肃程度被写下来。",
-        "## 公益捐赠与退订的出口",
-        "慈善捐赠是最自然的切入点，因为公益正是这些彩票自我营销的核心。这方面的规则决定每一张彩票的金额，究竟有多少真的流向玩家以为自己在支持的慈善机构。没有清楚的要求与报告，玩家买到的有一半是故事；有了之后，流向公益的比例就成为一个可以在决定每月付款前、跨运营商比较的数字。",
-        "订阅取消则是这笔交易的另一半，而且可能更贴近个人经验。定期开奖的订阅容易加入，过去却往往更难退出；小额定期扣款也很容易被遗忘，玩家可能持续为自己早已没在关注的开奖付费。更清楚的取消规则，回应的是一个简单的公平测试：离开所需要的力气、步骤与坚持，不应比加入时更多。",
-        "财务透明度把两者串在一起。若运营商公布更清楚的报告，玩家就能看懂自己在付什么钱、钱流向哪里，以及想停的时候如何停。透明度也能在两次续牌之间约束运营商，因为一个在公开场合显得难看的捐赠比例或取消流程，往往在下一个五年决策到来之前，就会先引来质问。",
-        "## “软性博彩”也被用同一把尺量",
-        "这些条件并不会改变彩票的本质，持有订阅的玩家仍应检查现行条款，确认取消方式。真正的考验是牌照期内的执法落实：报告是否真的变清楚，取消订阅在实务上是否跟加入一样简单。",
-        "其他有慈善彩票的市场，也会观察这些条件实际运作的效果，因为背后的张力放诸四海皆然。一个以公益包装的产品，仍然定期从家庭预算中收取金钱；其他地方的监管机构面对的，也是 KSA 这次已经给出方向的同一个问题：熟悉感与慈善形象，是否应该换来一本较轻的规则书。在荷兰，至少到 2031 年底，答案看来是否定的。",
-        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/ksa-dutch-lottery-licence-renewals\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
-      ]
-    },
-    "imageCredit": "https://www.pexels.com/photo/37163661/"
-  },
-  {
-    "slug": "battles-england-must-win-to-have-any-chance-of-beating-sa",
-    "category": "sports-betting",
-    "featured": false,
-    "breaking": false,
-    "date": "2026-12-14",
-    "readTime": 1,
-    "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/3657154/pexels-photo-3657154.jpeg?auto=compress&cs=tinysrgb&w=1400",
-    "affiliateId": "bet365",
-    "sourceUrl": "https://www.bbc.co.uk/sport/cricket/articles/cr62p1g19n0jo",
-    "sourceName": "BBC Sport",
-    "tags": [
-      "sports-betting"
-    ],
-    "title": {
-      "en": "Battles England must win to have any chance of beating SA",
-      "zh-TW": "英格蘭想在南非贏下測試賽系列，必須先攻克的幾場關鍵對決",
-      "zh-CN": "英格兰想在南非赢下测试赛系列，必须先攻克的几场关键对决"
-    },
-    "kicker": {
-      "en": "LATEST",
-      "zh-TW": "即時快訊",
-      "zh-CN": "即时快讯"
-    },
-    "excerpt": {
-      "en": "England face a difficult task if they are to win another Test series in South Africa, and a handful of key battles will decide whether they have a realistic chance.",
-      "zh-TW": "英格蘭要在南非再贏下一個測試賽系列並不容易，重點在於他們必須先攻克的幾場關鍵對決，才談得上有機會。",
-      "zh-CN": "英格兰要在南非再赢下一个测试赛系列并不容易，重点在于他们必须先攻克的几场关键对决，才谈得上有机会。"
-    },
-    "body": {
-      "zh-TW": [
-        "英格蘭要在南非再贏下一個板球測試賽系列，難度從來不只寫在賽程表上。客場作戰意味著節奏、場地反應與主場壓力都不站在自己這一邊，而這次的賽前評估更直接：英格蘭幾乎沒有犯錯空間，機會取決於幾場必須攻克的關鍵對決。與其把系列賽看成一場勢均力敵的總體較量，不如把它拆開來看——哪幾個小戰場先倒向客隊，哪幾個環節一旦失守，整趟巡迴就會變得漫長。",
-        "## 新球時段：客隊開局打擊先要站穩",
-        "測試賽的開局往往決定一整天的語氣。新球在手的主場投球方通常最有侵略性，球速、彈跳與移動都處於最難應付的狀態；對客隊開局打擊手而言，第一項任務未必是搶分，而是把最危險的時段熬過去，讓後續打者面對的是一顆已經變舊、威脅下降的球。這場對決的勝負不只看記分板：若英格蘭能以少失三柱門的代價走過開局，南非投球群就必須提早調整長度與節奏；反之，早期連續出局會把中段打者提前推上場，連帶壓縮整局的得分計畫。賽前把這一點列為關鍵，正是因為它同時影響分數、體力與心理。",
-        "## 投球對位：誰先把對手壓回守勢",
-        "第二場對決在投球端。客場球隊要在測試賽站穩，不能只靠偶爾的突破球，還要在長時間內維持壓力：連續幾個回合把球送進讓打者不舒服的位置，迫使對方在得分與保命之間做選擇。當投球方能控制得分速度，打擊方的搭檔就難以建立節奏，隊長也有更多空間輪換投手、保留主力體力。反過來說，若南非打者能輕鬆輪換擊球端、把好球輕推得分，英格蘭的投球計畫就會被一點一點拆解——壓力散掉之後，再好的單球也只是孤立事件。對位是否成立，看的正是這種累積：不是某一球多精彩，而是對手被迫守了多久。",
-        "## 中段搭檔與尾段得分：把壓力轉成局數優勢",
-        "第三個戰場最容易被低估：中段搭檔的延續與尾段打者的抵抗。測試賽很少靠一個人的爆發定勝負，更多時候是兩名打者一起把時段拖長、把投球方磨累，讓局數慢慢往自己這邊傾斜。英格蘭若能在中段建立穩定的搭檔關係，即使得分速度不快，也能消耗南非投球群的體力與耐心，為後段得分創造條件；尾段打者多撐的每一回合，同樣可能把總分推過一個心理門檻。反之，中段一旦連續崩盤，前段累積的優勢會在短時間內蒸發，客隊還得在下一局重新面對同樣的壓力。這也是為什麼「關鍵對決」不全是明星對位——有時決定系列走向的，是最不起眼的抵抗。",
-        "把這幾場對決放在一起看，英格蘭的路徑其實很清楚：開局少犯錯、投球端維持壓力、中後段把搭檔關係撐住。任何一環提前失守，壓力都會以複利方式累積到下一場、下一局；但只要其中兩三個戰場先倒向客隊，南非的主場優勢就會被稀釋，系列賽的開放程度也會遠高於賽前評估。第一場比賽的開局時段，大概就足以告訴我們，這趟巡迴會是一場真正的較量，還是英格蘭從頭到尾都在追趕。",
-        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/cr62p1g19n0jo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
-      ],
-      "en": [
-        "Winning another Test series in South Africa was never going to be simple for England. Touring sides give up control of rhythm, conditions and crowd pressure, and the pre-series assessment is blunt: England have very little margin for error, and their chances hinge on a handful of battles they simply have to win. Rather than treating the series as one even contest, it is more useful to break it apart — which small contests need to fall the visitors' way first, and which failures would make the whole tour feel very long.",
-        "## The new-ball spell: England's openers must survive first",
-        "The opening phase usually sets the tone for the day. With a new ball, the home attack is at its most aggressive, and pace, bounce and movement are hardest to handle. For England's openers, the first job is not necessarily scoring quickly; it is getting through the most dangerous period so that later batters face an older, less threatening ball. The scoreboard alone does not settle this battle. If England come through the start with few wickets down, South Africa's bowlers must adjust lengths and tempo earlier than planned. Early wickets, by contrast, drag the middle order in ahead of schedule and squeeze the whole innings plan. That is why this contest matters so much: it shapes runs, energy and belief at the same time.",
-        "## Bowling pressure: who forces the other side to defend",
-        "The second battle sits with the ball. A touring attack cannot live on occasional breakthroughs; it must sustain pressure, repeatedly landing the ball where batters must choose between scoring and survival. When bowlers control the scoring rate, partnerships struggle to find rhythm, and the captain gains room to rotate the attack and protect his main options. If South Africa's batters can rotate the strike comfortably and work good balls into gaps, England's plans unravel slowly — once pressure leaks away, even an excellent delivery becomes an isolated event. Judging this match-up is therefore about accumulation: not how spectacular one ball looked, but how long the opposition was forced to defend.",
-        "## Middle-order partnerships and lower-order resistance",
-        "The third battleground is the easiest to underrate: partnerships through the middle order and resistance from the tail. Tests are rarely settled by one player's burst. More often, two batters together stretch a session, tire the attack and tilt the innings gradually. If England build stable partnerships in the middle, even at a modest scoring rate, they drain South Africa's bowlers and create conditions for later runs; every extra over the lower order survives can push a total past a psychological threshold. The reverse is brutal. A middle-order collapse can erase hours of work in minutes and send the visitors back out to face the same pressure again. That is why the decisive battles are not all star match-ups — sometimes the least glamorous resistance decides a series.",
-        "Put together, England's route is clear enough: survive the start, sustain pressure with the ball, and hold partnerships together through the middle and lower order. Lose any one of those early and the pressure compounds from innings to innings. Win two or three of them, though, and South Africa's home advantage starts to thin out, making the series far more open than the pre-series verdict suggests. The opening session of the first Test should tell us quickly whether this is a genuine contest or a tour spent chasing the game.",
-        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/cricket/articles/cr62p1g19n0jo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
-      ],
-      "zh-CN": [
-        "英格兰要在南非再赢下一个板球测试赛系列，难度从来不只写在赛程表上。客场作战意味着节奏、场地反应与主场压力都不站在自己这一边，而这次的赛前评估更直接：英格兰几乎没有犯错空间，机会取决于几场必须攻克的关键对决。与其把系列赛看成一场势均力敌的总体较量，不如把它拆开来看——哪几个小战场先倒向客队，哪几个环节一旦失守，整趟巡回就会变得漫长。",
-        "## 新球时段：客队开局打击先要站稳",
-        "测试赛的开局往往决定一整天的语气。新球在手的主场投球方通常最具侵略性，球速、弹跳与移动都处于最难应付的状态；对客队开局打击手而言，第一项任务未必是抢分，而是把最危险的时段熬过去，让后续打者面对的是一颗已经变旧、威胁下降的球。这场对决的胜负不只看记分板：若英格兰能以少失三柱门的代价走过开局，南非投球群就必须提早调整长度与节奏；反之，早期连续出局会把中段打者提前推上场，连带压缩整局的得分计划。赛前把这一点列为关键，正是因为它同时影响分数、体力与心理。",
-        "## 投球对位：谁先把对手压回守势",
-        "第二场对决在投球端。客场球队要在测试赛站稳，不能只靠偶尔的突破球，还要在长时间内维持压力：连续几个回合把球送进让打者不舒服的位置，迫使对方在得分与保命之间做选择。当投球方能控制得分速度，打击方的搭档就难以建立节奏，队长也有更多空间轮换投手、保留主力体力。反过来说，若南非打者能轻松轮换击球端、把好球轻推得分，英格兰的投球计划就会被一点一点拆解——压力散掉之后，再好的单球也只是孤立事件。对位是否成立，看的正是这种累积：不是某一球多精彩，而是对手被迫守了多久。",
-        "## 中段搭档与尾段得分：把压力转成局数优势",
-        "第三个战场最容易被低估：中段搭档的延续与尾段打者的抵抗。测试赛很少靠一个人的爆发定胜负，更多时候是两名打者一起把时段拖长、把投球方磨累，让局数慢慢往自己这边倾斜。英格兰若能在中段建立稳定的搭档关系，即使得分速度不快，也能消耗南非投球群的体力与耐心，为后段得分创造条件；尾段打者多撑的每一回合，同样可能把总分推过一个心理门槛。反之，中段一旦连续崩盘，前段累积的优势会在短时间内蒸发，客队还得在下一局重新面对同样的压力。这也是为什么“关键对决”不全是明星对位——有时决定系列走向的，是最不起眼的抵抗。",
-        "把这几场对决放在一起看，英格兰的路径其实很清楚：开局少犯错、投球端维持压力、中后段把搭档关系撑住。任何一环提前失守，压力都会以复利方式累积到下一场、下一局；但只要其中两三个战场先倒向客队，南非的主场优势就会被稀释，系列赛的开放程度也会远高于赛前评估。第一场比赛的开局时段，大概就足以告诉我们，这趟巡回会是一场真正的较量，还是英格兰从头到尾都在追赶。",
-        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/cr62p1g19n0jo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
-      ]
-    },
-    "imageCredit": "https://www.sportco.io/article/4-tips-for-organizing-a-successful-cricket-tournament-937152",
-    "redirectFrom": "bbc-sport-battles-england-must-win-to-have-any-chance-of-beating-sa"
-  },
-  {
-    "slug": "new-zealand-superstar-barrett-to-join-bristol",
-    "category": "sports-betting",
-    "featured": false,
-    "breaking": false,
-    "date": "2026-12-14",
-    "readTime": 1,
-    "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/3645005/pexels-photo-3645005.jpeg?auto=compress&cs=tinysrgb&w=1400",
-    "affiliateId": "bet365",
-    "sourceUrl": "https://www.bbc.co.uk/sport/rugby-union/articles/c9n70dez2v31o",
-    "sourceName": "BBC Sport",
-    "tags": [
-      "sports-betting"
-    ],
-    "title": {
-      "en": "New Zealand superstar Barrett to join Bristol",
-      "zh-TW": "紐西蘭巨星 Barrett 將加盟 Bristol，征戰英格蘭 Prem Rugby",
-      "zh-CN": "新西兰巨星 Barrett 将加盟 Bristol，征战英格兰 Prem Rugby"
-    },
-    "kicker": {
-      "en": "LATEST",
-      "zh-TW": "即時快訊",
-      "zh-CN": "即时快讯"
-    },
-    "excerpt": {
-      "en": "Bristol Bears have announced a deal to bring New Zealand star Beauden Barrett to English Prem Rugby next season.",
-      "zh-TW": "Bristol Bears 宣布達成協議，將在下個賽季把紐西蘭球星 Beauden Barrett 帶到英格蘭 Prem Rugby。",
-      "zh-CN": "Bristol Bears 宣布达成协议，将在下个赛季把新西兰球星 Beauden Barrett 带到英格兰 Prem Rugby。"
-    },
-    "body": {
-      "zh-TW": [
-        "有些簽約是補強陣容，有些簽約則是直接改寫一支球隊下個賽季的故事。Bristol Bears 宣布達成協議，將在下個賽季把紐西蘭球星 Beauden Barrett 帶到英格蘭 Prem Rugby——這顯然屬於後者。Barrett 是橄欖球界最具知名度的名字之一，他的到來還沒踢出第一場比賽，就已經先改變了外界看待 Bristol 的方式：從一支聯賽球隊，變成一支值得提前討論上限的球隊。",
-        "## 一個名字，如何抬高 Bristol 的賽季上限",
-        "巨星簽約最直接的影響，是期待值的重新定價。過去外界評估 Bristol 時，討論的是陣容深度、狀態起伏與賽程難度；Barrett 加入之後，問題會變成：這支球隊能不能把一位世界級球員的影響力，轉化成整個賽季的穩定輸出？對手教練團的備戰也會跟著改變——面對 Bristol 時，防守計畫必須為一個能隨時改變比賽節奏的名字預留答案，這本身就會牽動其他位置的對位空間。換句話說，Barrett 的價值不只在他親自完成的事情，也在他迫使對手提前付出的準備成本。Bristol 買下的，是一名球員，也是一種讓所有對手都不能輕忽的威懾。",
-        "## Prem Rugby 得到的不只是球星效應",
-        "把視角拉高到聯賽層面，這筆簽約的意義同樣具體。英格蘭俱樂部賽事要維持吸引力，需要的不只是本地競爭，還需要能讓中立球迷停下來的名字。紐西蘭巨星登陸 Prem Rugby，帶來的關注會外溢到 Bristol 之外的每一場比賽：轉播話題、門票需求、社群討論，都會因為一個全球球迷都認識的名字而升溫。對聯賽而言，這類簽約也是一種信號——它告訴其他球員與經紀人，這個舞台值得考慮；告訴贊助與轉播夥伴，這個產品仍在擴張。當然，球星效應有保存期限，熱度最終要靠場上表現續命，但起點的聲量，已經是許多俱樂部花錢也買不到的資產。",
-        "## 適應期，才是這筆簽約真正的考驗",
-        "不過，轉會特寫最容易忽略的，是球星落地之後的日常。Barrett 要適應的不只是新球隊，還有新聯賽的比賽節奏、不同的隊友習慣與戰術體系，以及英格蘭賽季的環境條件。即使是這個級別的球員，也需要時間把個人能力嵌進團隊結構：什麼時候自己處理、什麼時候把球交給隊友，這些默契無法靠名氣自動生成。Bristol 的課題因此是雙向的——既要圍繞 Barrett 設計能放大他優勢的打法，也要避免整支球隊變成等待一個人解決問題。適應得越快，這筆簽約越早從新聞標題變成戰績；適應得越慢，外界的期待就會越早轉成壓力。",
-        "目前這則消息尚未交代合約長度等細節，投入的完整規模仍有待後續公布。但可以確定的是，Bristol 已經把下個賽季的賭注押在一個足夠大的名字上。接下來真正值得看的，不是發布當天的聲量，而是當賽季進入消耗戰時，這支球隊能不能把一位紐西蘭巨星的存在，變成每週都能兌現的競爭力。",
-        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/rugby-union/articles/c9n70dez2v31o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
-      ],
-      "en": [
-        "Some signings fill a squad place. Others rewrite a club's story for the season ahead. Bristol Bears' deal to bring New Zealand star Beauden Barrett to English Prem Rugby next season belongs firmly in the second category. Barrett is one of rugby union's most recognisable names, and before he has played a single minute, his arrival changes how Bristol are viewed: no longer just another league side, but a team whose ceiling is suddenly worth debating.",
-        "## How one name raises Bristol's ceiling",
-        "The most immediate effect of a superstar signing is that expectations get repriced. Assessing Bristol used to mean talking about squad depth, form and the difficulty of the fixture list. With Barrett on board, the question becomes whether the club can convert one world-class player's influence into consistent output across a whole season. Opposing coaching teams will feel it too. Preparing for Bristol now means building a defensive plan with an answer ready for a player who can change a game's tempo at any moment, and that alone stretches match-ups elsewhere on the field. Barrett's value, in other words, is not only what he does himself; it is also the preparation cost he forces on everyone else. Bristol have bought a player, but they have also bought a deterrent no opponent can ignore.",
-        "## What Prem Rugby gains beyond star power",
-        "At league level, the significance is just as concrete. English club rugby needs more than internal competition to hold attention; it needs names that make neutrals stop and watch. A New Zealand superstar arriving in Prem Rugby brings attention that spills beyond Bristol's own fixtures — broadcast talking points, ticket demand and social conversation all rise around a name global fans already know. For the league, signings like this also send a signal: to other players and agents that this stage is worth considering, and to sponsors and broadcasters that the product is still expanding. Star power has a shelf life, of course, and the noise eventually has to be sustained by performances. But the opening volume is an asset many clubs could not buy at any price.",
-        "## The adaptation period is the real test",
-        "Transfer features tend to skip the unglamorous part: what happens after the star lands. Barrett must adapt not only to a new club but to a new league's rhythm, different team-mates' habits, a different tactical system and the conditions of an English season. Even a player of his standing needs time to fit individual ability into a team structure — when to take responsibility himself, when to move the ball on. Those instincts cannot be generated by reputation alone. Bristol's task therefore runs both ways: build patterns that amplify his strengths without letting the whole side become a team waiting for one man to solve problems. The faster that adaptation happens, the sooner this signing turns from headline into results; the slower it goes, the sooner expectation curdles into pressure.",
-        "The announcement has yet to spell out details such as the length of the deal, so the full scale of the commitment remains to be confirmed. What is already clear is that Bristol have placed next season's bet on a name big enough to carry it. The real measure will not be the noise on announcement day, but whether, deep into the grind of the season, this club can turn a New Zealand superstar's presence into competitiveness that shows up every single week.",
-        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/rugby-union/articles/c9n70dez2v31o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
-      ],
-      "zh-CN": [
-        "有些签约是补强阵容，有些签约则直接改写一支球队下个赛季的故事。Bristol Bears 宣布达成协议，将在下个赛季把新西兰球星 Beauden Barrett 带到英格兰 Prem Rugby——这显然属于后者。Barrett 是橄榄球界最具知名度的名字之一，他的到来还没踢出第一场比赛，就已经先改变了外界看待 Bristol 的方式：从一支联赛球队，变成一支值得提前讨论上限的球队。",
-        "## 一个名字，如何抬高 Bristol 的赛季上限",
-        "巨星签约最直接的影响，是期待值的重新定价。过去外界评估 Bristol 时，讨论的是阵容深度、状态起伏与赛程难度；Barrett 加入之后，问题会变成：这支球队能不能把一位世界级球员的影响力，转化成整个赛季的稳定输出？对手教练组的备战也会跟着改变——面对 Bristol 时，防守计划必须为一个能随时改变比赛节奏的名字预留答案，这本身就会牵动其他位置的对位空间。换句话说，Barrett 的价值不只在他亲自完成的事情，也在他迫使对手提前付出的准备成本。Bristol 买下的，是一名球员，也是一种让所有对手都不能轻忽的威慑。",
-        "## Prem Rugby 得到的不只是球星效应",
-        "把视角拉高到联赛层面，这笔签约的意义同样具体。英格兰俱乐部赛事要维持吸引力，需要的不只是本地竞争，还需要能让中立球迷停下来的名字。新西兰巨星登陆 Prem Rugby，带来的关注会外溢到 Bristol 之外的每一场比赛：转播话题、门票需求、社群讨论，都会因为一个全球球迷都认识的名字而升温。对联赛而言，这类签约也是一种信号——它告诉其他球员与经纪人，这个舞台值得考虑；告诉赞助与转播伙伴，这个产品仍在扩张。当然，球星效应有保存期限，热度最终要靠场上表现续命，但起点的声量，已经是许多俱乐部花钱也买不到的资产。",
-        "## 适应期，才是这笔签约真正的考验",
-        "不过，转会特写最容易忽略的，是球星落地之后的日常。Barrett 要适应的不只是新球队，还有新联赛的比赛节奏、不同的队友习惯与战术体系，以及英格兰赛季的环境条件。即使是这个级别的球员，也需要时间把个人能力嵌进团队结构：什么时候自己处理、什么时候把球交给队友，这些默契无法靠名气自动生成。Bristol 的课题因此是双向的——既要围绕 Barrett 设计能放大他优势的打法，也要避免整支球队变成等待一个人解决问题。适应得越快，这笔签约越早从新闻标题变成战绩；适应得越慢，外界的期待就会越早转成压力。",
-        "目前这则消息尚未交代合同长度等细节，投入的完整规模仍有待后续公布。但可以确定的是，Bristol 已经把下个赛季的赌注押在一个足够大的名字上。接下来真正值得看的，不是发布当天的声量，而是当赛季进入消耗战时，这支球队能不能把一位新西兰巨星的存在，变成每周都能兑现的竞争力。",
-        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/rugby-union/articles/c9n70dez2v31o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
-      ]
-    },
-    "imageCredit": "https://www.pexels.com/vi-vn/tim-kiem/rugby%20irb%20rankings/",
-    "redirectFrom": "bbc-sport-new-zealand-superstar-barrett-to-join-bristol"
-  },
-  {
-    "slug": "defensive-shambles-and-missed-chances-man-utd-survival-in-serious-do",
-    "category": "sports-betting",
-    "featured": false,
-    "breaking": false,
-    "date": "2026-12-13",
-    "readTime": 1,
-    "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/6507967/pexels-photo-6507967.jpeg?auto=compress&cs=tinysrgb&w=1400",
-    "affiliateId": "bet365",
-    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo",
-    "sourceName": "BBC Sport",
-    "tags": [
-      "sports-betting"
-    ],
-    "title": {
-      "en": "Defensive shambles and missed chances - Man Utd survival in serious doubt",
-      "zh-TW": "防守一團亂、機會又浪費——曼聯的保級前景亮起紅燈",
-      "zh-CN": "防守一团乱、机会又浪费——曼联的保级前景亮起红灯"
-    },
-    "kicker": {
-      "en": "LATEST",
-      "zh-TW": "即時快訊",
-      "zh-CN": "即时快讯"
-    },
-    "excerpt": {
-      "en": "Manchester United are facing the real prospect of being bottom of the Premier League on Christmas Day, with defensive problems and missed chances leaving their survival in serious doubt.",
-      "zh-TW": "曼聯正真切面臨聖誕節當天墊底英超的可能，防守問題加上浪費機會，讓他們的保級前景蒙上嚴重陰影。",
-      "zh-CN": "曼联正真切面临圣诞节当天垫底英超的可能，防守问题加上浪费机会，让他们的保级前景蒙上严重阴影。"
-    },
-    "body": {
-      "en": [
-        "There are bad seasons, and then there are seasons that force a club to say a word it never expected to say about itself. For Manchester United, that word is survival. United face the real prospect of being bottom of the Premier League on Christmas Day, and the most damning part is not the league position on its own. It is that the position looks earned: a defence in a shambles at one end, chances wasted at the other, and a team running out of ways to explain either.",
-        "Bottom at Christmas carries symbolic weight beyond arithmetic: a bad start becomes a verdict, the table a preview rather than a snapshot. For a club of United's stature, it publicly measures how far standards have fallen, on the one day nobody can pretend the season is still young.",
-        "## Warning sign one: a defence that gives matches away",
-        "Survival fights are usually lost at the back first. A defensive shambles does not merely concede goals; it removes the floor from every performance. When a team cannot trust itself to keep a match level, every attack carries extra weight, every missed chance feels more expensive, and every opponent knows that patience will probably be rewarded. This is no single bad afternoon; it is a pattern opponents can build a game plan around.",
-        "## Warning sign two: chances created, points left behind",
-        "The other end offers no rescue. Missed chances are survivable for a team that defends well, just as defensive lapses are survivable for a team that scores freely. United, at the moment, have neither protection. Even a good performance can slip away because the finishing does not cash in the work, and a poor performance becomes a defeat because there is no defensive resistance to fall back on. A side with no obvious route to points is not merely out of form. It is structurally vulnerable, and structure is much harder to fix in December than mood.",
-        "Hence the shift in language. Disappointment is what you feel about a team falling short of its ambitions; survival is what you talk about when the ambitions themselves have to be suspended. The shift in vocabulary is not media exaggeration for its own sake. It reflects a simple calculation: teams that cannot defend and cannot convert do not drift back to safety on reputation. They have to become hard to beat first, accumulate the ugly points, and only then think about looking like themselves again.",
-        "## Christmas Day is a deadline, not just a date",
-        "So the immediate question is whether United can stabilise before that Christmas Day table is printed: tighten up defensively, take the chances they create, and show some sign of a repeatable plan rather than a weekly improvisation. Results in the run-up to the festive period will decide whether bottom place becomes reality or is narrowly avoided, but the deeper test is whether performances start to look like something that can be repeated on purpose. Survival battles are won by teams that become difficult to beat before they become good to watch. United are not being asked to be great again by Christmas. They are being asked to prove they still know how to be safe — and right now, that is the most serious doubt of all.",
-        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
-      ],
-      "zh-TW": [
-        "有些賽季只是糟糕，有些賽季卻會逼一家俱樂部說出一個它從沒想過要用在自己身上的詞。對曼聯來說，那個詞是「保級」。他們正面對聖誕節當天排在英超積分榜最後一名的真實可能，而最刺耳的地方，不只是排名本身，而是這個排名看起來名副其實：後防一團亂，前場不斷浪費機會，一支球隊正在用完所有解釋的藉口。",
-        "在英格蘭足球裡，聖誕節時墊底帶有的象徵意義，遠超過算術本身。那是賽季裡一個分界點：糟糕的開局不再只是開局，而被當成判決；積分榜不再是快照，而被當成預告。對大多數俱樂部來說，這已經夠痛；對曼聯這種規模的俱樂部來說，更是另一回事——那是在一年裡所有人都盯著排名、誰也不能再假裝賽季還早的那一天，公開量出他們的標準到底滑落了多少。",
-        "## 警訊一：後防先把比賽送掉",
-        "先從後防說起，因為保級戰通常是從那裡先輸掉的。防守一團亂，代價不只是失球，而是抽掉每一場表現的地板。當一支球隊無法信任自己能把比分守住，每一次進攻的重量都會變大，每一次錯失機會都顯得更昂貴，而每一個對手都知道，只要有耐心，多半會得到回報。照目前的評估，曼聯的問題不是某一個糟糕的下午，也不是某一次個人失誤，而是一個穩定到足以讓對手圍繞它制定比賽計畫的模式——這才是最危險的部分。",
-        "## 警訊二：機會創造得出來，分數卻留不住",
-        "球場的另一端也提供不了救援，而這正是危機變成陷阱的原因。防守穩固的球隊，浪費機會還活得下去；進攻火力充足的球隊，防守偶有閃失也還活得下去。曼聯現在兩種保護都沒有。踢得好，終結能力兌現不了前面的努力，分數照樣溜走；踢得差，又沒有防線的抵抗力可以依靠，直接變成敗仗。一支找不到明顯拿分途徑的球隊，不只是狀態低迷，而是結構上脆弱——而結構，遠比士氣更難在十二月修好。",
-        "正是這種組合，讓圍繞曼聯的語言變了。「令人失望」是形容一支球隊達不到野心；「能否生存」則是野心本身必須先被擱置時才會出現的詞彙。這種語氣的轉變不是為了誇張而誇張，它反映的是一個簡單的算式：既守不住、又把握不住機會的球隊，不會靠名氣自己漂回安全區。他們必須先變得難被擊敗，先把那些難看的分數一分一分撿回來，然後才輪到談重新像回自己。觀賞性、身分、風格，全部都要排在「不要輸球」這件基本事務後面。",
-        "## 聖誕節不是一個日期，是一條死線",
-        "所以眼前的問題很具體：曼聯能否在聖誕節那張積分榜定格之前穩住陣腳——把防守收緊，把握住自己創造的機會，並且表現出某種可重複的比賽計畫，而不是每週即興發揮。節慶賽程之前的結果，將決定墊底會成真還是能驚險避開；但更深的考驗是，他們的表現是否開始看起來像一件可以刻意重複的事。保級戰是由先變得難被擊敗、其次才談好看的球隊贏下來的。沒有人要求曼聯在聖誕節前重新變得偉大，他們被要求證明的，只是自己還知道如何安全——而這，恰恰是此刻最嚴重的疑問。",
-        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
-      ],
-      "zh-CN": [
-        "有些赛季只是糟糕，有些赛季却会逼一家俱乐部说出一个它从没想过要用在自己身上的词。对曼联来说，那个词是“保级”。他们正面对圣诞节当天排在英超积分榜最后一名的真实可能，而最刺耳的地方，不只是排名本身，而是这个排名看起来名副其实：后防一团乱，前场不断浪费机会，一支球队正在用完所有解释的借口。",
-        "在英格兰足球里，圣诞节时垫底带有的象征意义，远超过算术本身。那是赛季里一个分界点：糟糕的开局不再只是开局，而被当成判决；积分榜不再是快照，而被当成预告。对大多数俱乐部来说，这已经够痛；对曼联这种规模的俱乐部来说，更是另一回事——那是在一年里所有人都盯着排名、谁也不能再假装赛季还早的那一天，公开量出他们的标准到底滑落了多少。",
-        "## 警讯一：后防先把比赛送掉",
-        "先从后防说起，因为保级战通常是从那里先输掉的。防守一团乱，代价不只是失球，而是抽掉每一场表现的地板。当一支球队无法信任自己能把比分守住，每一次进攻的重量都会变大，每一次错失机会都显得更昂贵，而每一个对手都知道，只要有耐心，多半会得到回报。照目前的评估，曼联的问题不是某一个糟糕的下午，也不是某一次个人失误，而是一个稳定到足以让对手围绕它制定比赛计划的模式——这才是最危险的部分。",
-        "## 警讯二：机会创造得出来，分数却留不住",
-        "球场的另一端也提供不了救援，而这正是危机变成陷阱的原因。防守稳固的球队，浪费机会还活得下去；进攻火力充足的球队，防守偶有闪失也还活得下去。曼联现在两种保护都没有。踢得好，终结能力兑换不了前面的努力，分数照样溜走；踢得差，又没有防线的抵抗力可以依靠，直接变成败仗。一支找不到明显拿分途径的球队，不只是状态低迷，而是结构上脆弱——而结构，远比士气更难在十二月修好。",
-        "正是这种组合，让围绕曼联的语言变了。“令人失望”是形容一支球队达不到野心；“能否生存”则是野心本身必须先被搁置时才会出现的词汇。这种语气的转变不是为了夸张而夸张，它反映的是一个简单的算式：既守不住、又把握不住机会的球队，不会靠名气自己漂回安全区。他们必须先变得难被击败，先把那些难看的分数一分一分捡回来，然后才轮到谈重新像回自己。观赏性、身份、风格，全部都要排在“不要输球”这件基本事务后面。",
-        "## 圣诞节不是一个日期，是一条死线",
-        "所以眼前的问题很具体：曼联能否在圣诞节那张积分榜定格之前稳住阵脚——把防守收紧，把握住自己创造的机会，并且表现出某种可重复的比赛计划，而不是每周即兴发挥。节庆赛程之前的结果，将决定垫底会成真还是能惊险避开；但更深的考验是，他们的表现是否开始看起来像一件可以刻意重复的事。保级战是由先变得难被击败、其次才谈好看的球队赢下来的。没有人要求曼联在圣诞节前重新变得伟大，他们被要求证明的，只是自己还知道如何安全——而这，恰恰是此刻最严重的疑问。",
-        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
-      ]
-    },
-    "imageCredit": "https://www.pexels.com/de-de/suche/netz/",
-    "redirectFrom": "bbc-sport-defensive-shambles-and-missed-chances-man-utd-survival-in-serious-do"
   }
 ];
