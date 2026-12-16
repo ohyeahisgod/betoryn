@@ -363,13 +363,13 @@ window.ADS_CONFIG = {
       count: 1
     },
 
-    // 5. 文章結尾推薦橫幅格柵（桌機 3 欄 300x250 / 手機 1 欄 300x250）
+    // 5. 文章結尾推薦橫幅格柵（桌機 2 欄 300x250 / 手機 1 欄 300x250）
     article_bottom_native: {
       enabled: true,
       format: "grid",
       desktopSize: "300x250",
       mobileSize: "300x250",
-      count: 3,
+      count: 2,
       mobileCount: 1
     },
 

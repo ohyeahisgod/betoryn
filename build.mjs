@@ -345,7 +345,7 @@ ${hreflangLinks}
   <link rel="alternate" type="application/rss+xml" title="${esc(CONFIG.brandName)} RSS" href="/rss.xml" />
   <link rel="icon" href="/assets/images/Szrap7FOVoeIylFdkgVFHrzULg.png" />
   <link rel="stylesheet" href="/styles/fonts.css" />
-  <link rel="stylesheet" href="/styles/main.css?v=20261214-ads-live" />
+  <link rel="stylesheet" href="/styles/main.css?v=20261216-ga-banners-v2" />
 ${jsonLdScripts}
 </head>
 <body data-lang="${esc(lang.code)}" data-lang-slug="${esc(lang.slug)}">
@@ -490,7 +490,7 @@ ${mainHtml}
   </div>
 
   <script>window.__BETORYN_TICKER__ = ${JSON.stringify(tickerItems)};</script>
-  <script src="/js/ads-config.js?v=20261216-ga-banners"></script>
+  <script src="/js/ads-config.js?v=20261216-ga-banners-v2"></script>
   <script src="/js/ads-manager.js?v=20261216-ga-banners"></script>
   <script src="/js/client.js?v=20261216-ga-banners" defer></script>
 </body>

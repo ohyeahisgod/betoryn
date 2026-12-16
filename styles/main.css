@@ -998,6 +998,10 @@ button, input, select {
   gap: 16px;
 }
 
+.article-layout .ad-banner-grid {
+  grid-template-columns: repeat(2, minmax(0, 300px));
+}
+
 .ad-banner-grid-item {
   display: flex;
   align-items: center;
@@ -1015,7 +1019,8 @@ button, input, select {
     min-height: 50px;
   }
 
-  .ad-banner-grid {
+  .ad-banner-grid,
+  .article-layout .ad-banner-grid {
     grid-template-columns: minmax(0, 300px);
   }
 }
