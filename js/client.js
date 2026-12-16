@@ -5,7 +5,7 @@
    - Homepage category filter tabs (zero reload)
    - Instant trilingual search via /search-index.json
    - Inline YouTube playback, mobile menu, copy link, reading progress bar
-   - ExoClick & Adsterra AdsManager initialization
+   - Self-hosted banner AdsManager initialization
    ========================================================================== */
 
 (function () {
@@ -13,7 +13,7 @@
     const lang = document.body.getAttribute("data-lang") || "zh-TW";
     const langSlug = document.body.getAttribute("data-lang-slug") || "zh-tw";
 
-    // 1. Mount ExoClick & Adsterra Ad Slots
+    // 1. Mount Self-Hosted Banner Slots
     if (window.AdsManager) {
       window.AdsManager.initAll(lang);
     }

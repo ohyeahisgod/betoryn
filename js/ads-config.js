@@ -1,144 +1,385 @@
 /* ==========================================================================
-   BETORYN Monetization & Ad Network Configuration (Adsterra only)
+   BETORYN Self-Hosted Banner Configuration (Gambling Affiliation Assets)
    --------------------------------------------------------------------------
    使用方式：
-   1. 預設 mode: "preview" 會在畫面上顯示漂亮的廣告版位預覽框（方便排版檢查）。
-   2. 當你在 ExoClick / Adsterra 後台建立好 Zone 後，把對應的 zoneId / key
-      填入下方設定，並將 mode 改成 "live" 即可正式開始投放賺取收益！
+   1. 素材檔案存放於 assets/banners/<尺寸>/，build.mjs 會自動複製到 dist/assets/banners/。
+   2. 每筆素材皆保留 campaignId 與 clickUrl（目前預設導向各品牌官網）；
+      日後於 Gambling Affiliation 後台核准活動並取得官方追蹤連結後，
+      直接替換對應的 clickUrl 即可開始計佣。
    ========================================================================== */
 
 window.ADS_CONFIG = {
-  // 'preview' = 顯示版位預覽框（開發/展示用）
-  // 'live'    = 正式載入 ExoClick / Adsterra 官方腳本投放真實廣告
-  mode: "live",
-
-  // 全域開關
+  // 全域開關與輪播設定
   enabled: true,
-  lazyLoadOffsetPx: 200, // 距離視窗 200px 時才載入下方廣告，提升 SEO 與速度
+  lazyLoadOffsetPx: 200,
+  rotateIntervalMs: 12000, // 每 12 秒自動輪播切換下一張 Banner
+  mobileBreakpointPx: 768,
 
-  // 各廣告聯播網共用設定
-  networks: {
-    exoclick: {
-      providerScript: "https://a.magsrv.com/ad-provider.js",
-      className: "eas6a97888e" // ExoClick Async Tag 標準 class 前綴
-    },
-    adsterra: {
-      // Adsterra Social Bar 腳本（全站只需載入一次，填入後台提供的 script src）
-      socialBarEnabled: false,
-      socialBarScript: "https://pl00000000.effectivegatecpm.com/xx/xx/xx/replace-with-your-social-bar.js"
-    }
+  // 依尺寸分類的自託管圖片橫幅庫（英文系優先，搭配知名國際 iGaming 品牌）
+  banners: {
+    "728x90": [
+      {
+        id: "2530_61687",
+        campaignId: "2530",
+        brand: "Bluefox Casino",
+        market: "UK",
+        src: "/assets/banners/728x90/2530_61687_728x90.gif",
+        width: 728,
+        height: 90,
+        alt: "Bluefox Casino",
+        clickUrl: "https://www.bluefoxcasino.com/"
+      },
+      {
+        id: "999_29000",
+        campaignId: "999",
+        brand: "Neteller",
+        market: "UK",
+        src: "/assets/banners/728x90/999_29000_728x90.gif",
+        width: 728,
+        height: 90,
+        alt: "Neteller Payment Solution",
+        clickUrl: "https://www.neteller.com/"
+      },
+      {
+        id: "1045_25318",
+        campaignId: "1045",
+        brand: "Skrill",
+        market: "UK",
+        src: "/assets/banners/728x90/1045_25318_728x90.gif",
+        width: 728,
+        height: 90,
+        alt: "Skrill Digital Wallet",
+        clickUrl: "https://www.skrill.com/"
+      },
+      {
+        id: "3334_66615",
+        campaignId: "3334",
+        brand: "Betfair",
+        market: "ES",
+        src: "/assets/banners/728x90/3334_66615_728x90.jpg",
+        width: 728,
+        height: 90,
+        alt: "Betfair Sportsbook",
+        clickUrl: "https://www.betfair.com/"
+      },
+      {
+        id: "1911_52119",
+        campaignId: "1911",
+        brand: "Betano",
+        market: "DE",
+        src: "/assets/banners/728x90/1911_52119_728x90.gif",
+        width: 728,
+        height: 90,
+        alt: "Betano Sportsbook",
+        clickUrl: "https://www.betano.com/"
+      },
+      {
+        id: "2698_66512",
+        campaignId: "2698",
+        brand: "Betsson",
+        market: "FR",
+        src: "/assets/banners/728x90/2698_66512_728x90.jpg",
+        width: 728,
+        height: 90,
+        alt: "Betsson Sports",
+        clickUrl: "https://www.betsson.com/"
+      },
+      {
+        id: "3525_67332",
+        campaignId: "3525",
+        brand: "Bwin",
+        market: "ES",
+        src: "/assets/banners/728x90/3525_67332_728x90.gif",
+        width: 728,
+        height: 90,
+        alt: "Bwin Sportsbook",
+        clickUrl: "https://www.bwin.com/"
+      },
+      {
+        id: "1277_51871",
+        campaignId: "1277",
+        brand: "LeoVegas",
+        market: "IT",
+        src: "/assets/banners/728x90/1277_51871_728x90.png",
+        width: 728,
+        height: 90,
+        alt: "LeoVegas Casino & Sports",
+        clickUrl: "https://www.leovegas.com/"
+      },
+      {
+        id: "2861_65852",
+        campaignId: "2861",
+        brand: "PokerStars",
+        market: "FR",
+        src: "/assets/banners/728x90/2861_65852_728x90.gif",
+        width: 728,
+        height: 90,
+        alt: "PokerStars",
+        clickUrl: "https://www.pokerstars.com/"
+      },
+      {
+        id: "2563_62835",
+        campaignId: "2563",
+        brand: "Betwinner",
+        market: "INTL",
+        src: "/assets/banners/728x90/2563_62835_728x90.png",
+        width: 728,
+        height: 90,
+        alt: "Betwinner Sports",
+        clickUrl: "https://betwinner.com/"
+      }
+    ],
+
+    "320x50": [
+      {
+        id: "2279_59531",
+        campaignId: "2279",
+        brand: "GGPoker",
+        market: "UK",
+        src: "/assets/banners/320x50/2279_59531_320x50.jpg",
+        width: 320,
+        height: 50,
+        alt: "GGPoker",
+        clickUrl: "https://ggpoker.com/"
+      },
+      {
+        id: "3334_66617",
+        campaignId: "3334",
+        brand: "Betfair",
+        market: "ES",
+        src: "/assets/banners/320x50/3334_66617_320x50.jpg",
+        width: 320,
+        height: 50,
+        alt: "Betfair Sportsbook",
+        clickUrl: "https://www.betfair.com/"
+      },
+      {
+        id: "2698_66517",
+        campaignId: "2698",
+        brand: "Betsson",
+        market: "FR",
+        src: "/assets/banners/320x50/2698_66517_320x50.jpg",
+        width: 320,
+        height: 50,
+        alt: "Betsson Sports",
+        clickUrl: "https://www.betsson.com/"
+      },
+      {
+        id: "1127_42680",
+        campaignId: "1127",
+        brand: "Ladbrokes",
+        market: "BE",
+        src: "/assets/banners/320x50/1127_42680_320x50.gif",
+        width: 320,
+        height: 50,
+        alt: "Ladbrokes",
+        clickUrl: "https://www.ladbrokes.com/"
+      },
+      {
+        id: "2800_65506",
+        campaignId: "2800",
+        brand: "NetBet",
+        market: "FR",
+        src: "/assets/banners/320x50/2800_65506_320x50.jpg",
+        width: 320,
+        height: 50,
+        alt: "NetBet",
+        clickUrl: "https://www.netbet.com/"
+      },
+      {
+        id: "3387_67034",
+        campaignId: "3387",
+        brand: "Matchbook",
+        market: "MX",
+        src: "/assets/banners/320x50/3387_67034_320x50.gif",
+        width: 320,
+        height: 50,
+        alt: "Matchbook Betting Exchange",
+        clickUrl: "https://www.matchbook.com/"
+      }
+    ],
+
+    "300x250": [
+      {
+        id: "3518_67612",
+        campaignId: "3518",
+        brand: "1xBet",
+        market: "CA",
+        src: "/assets/banners/300x250/3518_67612_300x250.gif",
+        width: 300,
+        height: 250,
+        alt: "1xBet Sportsbook",
+        clickUrl: "https://1xbet.com/"
+      },
+      {
+        id: "2279_59528",
+        campaignId: "2279",
+        brand: "GGPoker",
+        market: "UK",
+        src: "/assets/banners/300x250/2279_59528_300x250.jpg",
+        width: 300,
+        height: 250,
+        alt: "GGPoker",
+        clickUrl: "https://ggpoker.com/"
+      },
+      {
+        id: "999_28996",
+        campaignId: "999",
+        brand: "Neteller",
+        market: "UK",
+        src: "/assets/banners/300x250/999_28996_300x250.gif",
+        width: 300,
+        height: 250,
+        alt: "Neteller Payment Solution",
+        clickUrl: "https://www.neteller.com/"
+      },
+      {
+        id: "3334_66619",
+        campaignId: "3334",
+        brand: "Betfair",
+        market: "ES",
+        src: "/assets/banners/300x250/3334_66619_300x250.jpg",
+        width: 300,
+        height: 250,
+        alt: "Betfair Sportsbook",
+        clickUrl: "https://www.betfair.com/"
+      },
+      {
+        id: "1911_52117",
+        campaignId: "1911",
+        brand: "Betano",
+        market: "DE",
+        src: "/assets/banners/300x250/1911_52117_300x250.gif",
+        width: 300,
+        height: 250,
+        alt: "Betano Sportsbook",
+        clickUrl: "https://www.betano.com/"
+      },
+      {
+        id: "2697_66526",
+        campaignId: "2697",
+        brand: "Betsson",
+        market: "FR",
+        src: "/assets/banners/300x250/2697_66526_300x250.jpg",
+        width: 300,
+        height: 250,
+        alt: "Betsson Sports",
+        clickUrl: "https://www.betsson.com/"
+      },
+      {
+        id: "3525_67331",
+        campaignId: "3525",
+        brand: "Bwin",
+        market: "ES",
+        src: "/assets/banners/300x250/3525_67331_300x250.gif",
+        width: 300,
+        height: 250,
+        alt: "Bwin Sportsbook",
+        clickUrl: "https://www.bwin.com/"
+      },
+      {
+        id: "1277_51868",
+        campaignId: "1277",
+        brand: "LeoVegas",
+        market: "IT",
+        src: "/assets/banners/300x250/1277_51868_300x250.png",
+        width: 300,
+        height: 250,
+        alt: "LeoVegas Casino & Sports",
+        clickUrl: "https://www.leovegas.com/"
+      },
+      {
+        id: "2861_65845",
+        campaignId: "2861",
+        brand: "PokerStars",
+        market: "FR",
+        src: "/assets/banners/300x250/2861_65845_300x250.gif",
+        width: 300,
+        height: 250,
+        alt: "PokerStars",
+        clickUrl: "https://www.pokerstars.com/"
+      },
+      {
+        id: "1248_48202",
+        campaignId: "1248",
+        brand: "Ladbrokes",
+        market: "BE",
+        src: "/assets/banners/300x250/1248_48202_300x250.gif",
+        width: 300,
+        height: 250,
+        alt: "Ladbrokes",
+        clickUrl: "https://www.ladbrokes.com/"
+      },
+      {
+        id: "2563_62833",
+        campaignId: "2563",
+        brand: "Betwinner",
+        market: "INTL",
+        src: "/assets/banners/300x250/2563_62833_300x250.png",
+        width: 300,
+        height: 250,
+        alt: "Betwinner Sports",
+        clickUrl: "https://betwinner.com/"
+      }
+    ]
   },
 
-  // 站內各變現版位對應表
+  // 站內 6 個廣告版位設定
   slots: {
     // 1. 頁首頂部橫幅（桌機 728x90 / 手機 320x50）
     header_leaderboard: {
       enabled: true,
-      network: "adsterra",
       format: "leaderboard",
       desktopSize: "728x90",
       mobileSize: "320x50",
-      exoclick: {
-        zoneId: "6134734", // ExoClick betoryn_header_leaderboard 728x90
-        className: "eas6a97888e2"
-      },
-      adsterra: {
-        key: "eb18761cc4e7d26135a70eaf058b09ac", // Adsterra betoryn_header_728x90
-        invokeUrl: "https://bauval.org/22/eb18761cc4e7d26135a70eaf058b09ac",
-        width: 728,
-        height: 90
-      }
+      count: 1
     },
 
-    // 2. 右側欄矩形廣告（300x250 — 首頁與文章頁側欄高轉換版位）
+    // 2. 右側欄矩形廣告（300x250）
     sidebar_rect_top: {
       enabled: true,
-      network: "adsterra",
       format: "rectangle",
       desktopSize: "300x250",
       mobileSize: "300x250",
-      exoclick: {
-        zoneId: "5000002",
-        className: "eas6a97888e10"
-      },
-      adsterra: {
-        key: "815ed9b6580f8a8a5f86c2217593744c", // Adsterra betoryn_sidebar_300x250
-        invokeUrl: "https://bauval.org/22/815ed9b6580f8a8a5f86c2217593744c",
-        width: 300,
-        height: 250
-      }
+      count: 1
     },
 
-    // 3. 首頁原生推薦廣告（Native Widget — 與新聞卡片融合，點擊率高）
+    // 3. 首頁推薦橫幅格柵（桌機 3 欄 300x250 / 手機 1 欄 300x250）
     home_native_feed: {
       enabled: true,
-      network: "adsterra",
-      format: "native",
-      desktopSize: "Native 4-Column",
-      mobileSize: "Native 2-Column",
-      exoclick: {
-        zoneId: "6134740", // ExoClick betoryn_home_native Recommendation Widget
-        className: "eas6a97888e14"
-      },
-      adsterra: {
-        containerId: "container-0d9e84c52bf8f0c799002dddcf404e78", // Adsterra Native Banner (shared unit)
-        scriptUrl: "https://bauval.org/21/0d9e84c52bf8f0c799002dddcf404e78"
-      }
+      format: "grid",
+      desktopSize: "300x250",
+      mobileSize: "300x250",
+      count: 3,
+      mobileCount: 1
     },
 
-    // 4. 文章內文中段橫幅（讀者閱讀至 40% 處曝光，RPM 最高）
+    // 4. 文章內文中段橫幅（桌機 728x90 / 手機 300x250）
     article_mid_banner: {
       enabled: true,
-      network: "adsterra",
       format: "leaderboard",
       desktopSize: "728x90",
       mobileSize: "300x250",
-      exoclick: {
-        zoneId: "6134738", // ExoClick betoryn_article_mid 728x90
-        className: "eas6a97888e2"
-      },
-      adsterra: {
-        key: "eb18761cc4e7d26135a70eaf058b09ac", // Adsterra Banner 728x90 (shared unit)
-        invokeUrl: "https://bauval.org/22/eb18761cc4e7d26135a70eaf058b09ac",
-        width: 728,
-        height: 90
-      }
+      count: 1
     },
 
-    // 5. 文章結尾原生推薦（Adsterra Native Banner）
+    // 5. 文章結尾推薦橫幅格柵（桌機 3 欄 300x250 / 手機 1 欄 300x250）
     article_bottom_native: {
       enabled: true,
-      network: "adsterra",
-      format: "native",
-      desktopSize: "Native 4-Column",
-      mobileSize: "Native 2-Column",
-      exoclick: {
-        zoneId: "5000005",
-        className: "eas6a97888e20"
-      },
-      adsterra: {
-        containerId: "container-0d9e84c52bf8f0c799002dddcf404e78", // Adsterra betoryn_article_bottom_native
-        scriptUrl: "https://bauval.org/21/0d9e84c52bf8f0c799002dddcf404e78"
-      }
+      format: "grid",
+      desktopSize: "300x250",
+      mobileSize: "300x250",
+      count: 3,
+      mobileCount: 1
     },
 
-    // 6. 底部固定置頂條（Sticky Banner / 可關閉）
+    // 6. 底部固定置頂條（桌機 728x90 / 手機 320x50，可關閉）
     sticky_footer_bar: {
       enabled: true,
-      network: "adsterra",
       format: "sticky",
-      desktopSize: "728x90 Sticky",
-      mobileSize: "728x90 Sticky",
-      exoclick: {
-        zoneId: "6134742", // ExoClick betoryn_sticky_footer Sticky Banner
-        className: "eas6a97888e17"
-      },
-      adsterra: {
-        key: "eb18761cc4e7d26135a70eaf058b09ac", // Adsterra Banner 728x90 (shared unit)
-        invokeUrl: "https://bauval.org/22/eb18761cc4e7d26135a70eaf058b09ac",
-        width: 728,
-        height: 90
-      }
+      desktopSize: "728x90",
+      mobileSize: "320x50",
+      count: 1
     }
   }
 };

@@ -36,8 +36,8 @@ window.LEGAL_DATA = {
             p: "BETORYN is an independent news and review site. We do not require account registration to read articles. If you contact us by email, we receive only the address and message you choose to send."
           },
           {
-            h: "2. Cookies & Third-Party Advertising",
-            p: "To keep our editorial coverage free, BETORYN works with third-party advertising partners, including Adsterra. These partners may use cookies, local storage, or anonymized device identifiers to serve relevant ads, cap frequency, and prevent click fraud."
+            h: "2. Cookies & Promotional Banners",
+            p: "To keep our editorial coverage free, BETORYN displays self-hosted promotional banners and partner links. Clicking a partner banner directs you to the operator's website, where that operator may use cookies or referral tracking to attribute visits."
           },
           {
             h: "3. Partner Links",
@@ -54,8 +54,8 @@ window.LEGAL_DATA = {
             p: "BETORYN 為獨立運作的新聞與評測媒體，瀏覽站內文章不需要註冊帳號。若您來信與我們聯繫，我們只會收到您主動提供的電子信箱與信件內容。"
           },
           {
-            h: "2. Cookie 與第三方廣告",
-            p: "為維持全站新聞免費閱讀，BETORYN 與第三方廣告合作夥伴（包括 Adsterra）合作。合作夥伴可能透過 Cookie 或匿名裝置識別碼控制廣告曝光頻率、防範無效點擊並提供關聯廣告。"
+            h: "2. Cookie 與品牌橫幅廣告",
+            p: "為維持全站新聞免費閱讀，BETORYN 於站內展示自託管品牌橫幅與合作夥伴連結。當您點擊橫幅前往該平台官網時，目標網站可能透過 Cookie 或推薦追蹤機制記錄來源。"
           },
           {
             h: "3. 合作連結說明",
@@ -72,8 +72,8 @@ window.LEGAL_DATA = {
             p: "BETORYN 为独立运营的新闻与评测媒体，浏览站内文章无需注册账号。若您来信与我们联系，我们只会收到您主动提供的电子邮箱与信件内容。"
           },
           {
-            h: "2. Cookie 与第三方广告",
-            p: "为维持全站新闻免费阅读，BETORYN 与第三方广告合作伙伴（包括 Adsterra）合作。合作伙伴可能通过 Cookie 或匿名设备标识符控制广告展示频次、防范无效点击并提供相关广告。"
+            h: "2. Cookie 与品牌横幅广告",
+            p: "为维持全站新闻免费阅读，BETORYN 在站内展示自托管品牌横幅与合作伙伴链接。当您点击横幅前往该平台官网时，目标网站可能通过 Cookie 或推荐追踪机制记录来源。"
           },
           {
             h: "3. 合作链接说明",

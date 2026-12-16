@@ -1,7 +1,7 @@
 /* ==========================================================================
    BETORYN — B2C Trilingual Editorial Newsroom Application
    Zero-dependency vanilla JS SPA with hash routing, instant search,
-   EN / zh-TW / zh-CN switcher, and ExoClick / Adsterra ad injection.
+   EN / zh-TW / zh-CN switcher, and self-hosted banner injection.
    ========================================================================== */
 
 (function () {
@@ -334,7 +334,7 @@
             ${filteredArticles.slice(0, 6).map(renderArticleCard).join("")}
           </div>
 
-          <!-- Native Ad Widget (ExoClick / Adsterra) -->
+          <!-- Sponsored Banner Grid -->
           <div style="margin-top:28px;">
             ${window.AdsManager.renderSlotMarkup("home_native_feed", t(CONFIG.ui.sponsoredContent))}
           </div>
