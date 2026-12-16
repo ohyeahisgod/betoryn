@@ -787,7 +787,7 @@ window.ARTICLES_DATA = [
     "date": "2026-12-16",
     "readTime": 1,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/11742808/pexels-photo-11742808.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/7567223/pexels-photo-7567223.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://igamingbusiness.com/prediction-markets/cftc-roundtable-on-24-7-trading/",
     "sourceName": "iGaming Business",
@@ -796,8 +796,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "CFTC roundtable on 24/7 trading highlights disconnect between prediction markets and commodity stakeholders",
-      "zh-TW": "CFTC roundtable on 24/7 trading highlights disconnect between prediction markets and commodity stakeholders",
-      "zh-CN": "CFTC roundtable on 24/7 trading highlights disconnect between prediction markets and commodity stakeholders"
+      "zh-TW": "CFTC 全天候交易圓桌會，預測市場與大宗商品業者各說各話",
+      "zh-CN": "CFTC 全天候交易圆桌会，预测市场与大宗商品业者各说各话"
     },
     "kicker": {
       "en": "LATEST",
@@ -805,24 +805,49 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "As the CFTC faces scrutiny for its embrace of prediction markets, traditional commodity stakeholders are also frustrated with the regulator for its high-speed mentality.",
-      "zh-TW": "As the CFTC faces scrutiny for its embrace of prediction markets, traditional commodity stakeholders are also frustrated with the regulator for its high-speed mentality.",
-      "zh-CN": "As the CFTC faces scrutiny for its embrace of prediction markets, traditional commodity stakeholders are also frustrated with the regulator for its high-speed mentality."
+      "en": "Farmers, grain handlers and energy groups warned that round-the-clock derivatives would thin liquidity, while prediction-market and crypto firms argued that users already expect markets that never close.",
+      "zh-TW": "農民、穀物與能源業者警告，全天候衍生品交易只會攤薄流動性；預測市場與加密業者則認為，使用者早已習慣永不休市。",
+      "zh-CN": "农民、谷物与能源业者警告，全天候衍生品交易只会摊薄流动性；预测市场与加密业者则认为，用户早已习惯永不休市。"
     },
     "body": {
       "en": [
-        "As the CFTC faces scrutiny for its embrace of prediction markets, traditional commodity stakeholders are also frustrated with the regulator for its high-speed mentality.",
+        "A farmer checking grain prices before dawn and a phone trader tapping a contract at midnight do not keep the same hours, and that mismatch sat at the centre of a Washington roundtable on Tuesday. The Commodity Futures Trading Commission gathered agriculture, energy and metals interests alongside crypto and prediction-market exchanges to test whether derivatives should trade around the clock. The two camps described different markets: one built around physical delivery and business hours, the other around users who expect a price whenever news breaks.",
+        "## A calendar built for physical goods",
+        "The session was one of three the CFTC is holding on 24/7 derivatives trading, with the others covering risk and market structure. Chair Michael Selig has been exploring the idea since the summer, although he did not attend Tuesday's discussion. Traditional participants stressed that most physical commodity volume still arrives during business hours, when producers, processors and hedgers are active. Extending the clock, they argued, would stretch staffing and risk controls across thin overnight and weekend sessions rather than create genuinely deeper markets.",
+        "Matt Garmon of the National Grain and Feed Association warned, in effect, that an auction loses quality when its core participants are absent. Cynthia Niemeyer-Tieskoette of the American Petroleum Institute urged strong caution for crude oil and natural gas. Chris Prevatt of the Farm Bureau estimated weekend grain volumes might run 70 to 80 per cent below weekday levels, making reliable price discovery difficult precisely when a headline could move a sparsely traded contract furthest.",
+        "## The always-on camp counts a different user",
+        "Prediction-market and crypto representatives answered with demand rather than delivery schedules. Kalshi chief revenue officer Udesh Jha pointed to appetite for continuous price discovery and to the volatility that can build before markets reopen on Sunday or Monday. He also framed longer hours as a competitiveness question against offshore, unregulated venues. Brandon Ackley of Jump Trading, a market maker with stakes in Kalshi and Polymarket, argued liquidity tends to stick with first movers, rewarding whoever establishes an always-on pool earliest.",
+        "Robinhood's JB Mackenzie made the retail version of the same case. The platform counts more than 27 million users, roughly 8 per cent of the United States population, and its prediction-market volume rose 146 per cent between February and October. Mackenzie said customers already trade outside conventional hours and treated 24/7 access as inevitable. For that audience, a closed market looks less like a safeguard and more like a product that has stopped working.",
+        "## Sports is no longer the whole story",
+        "The argument lands while prediction markets face CFTC scrutiny and litigation, a backdrop that has plainly frustrated traditional stakeholders who see a newer sector gaining ground. Yet the newer sector is also broadening. Crypto, led by bitcoin, is now the second-largest prediction category; in the third quarter, crypto accounted for 13.5 per cent of notional volume across ten platforms, behind single-game sports at 40 per cent and combination contracts at 44 per cent. Jha contended cash-settled contracts with global demand are fair game for longer hours. Whether regulators can design one clock for grain elevators and phone screens alike remains the unresolved question.",
         "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/prediction-markets/cftc-roundtable-on-24-7-trading/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
       ],
       "zh-TW": [
-        "As the CFTC faces scrutiny for its embrace of prediction markets, traditional commodity stakeholders are also frustrated with the regulator for its high-speed mentality.",
+        "清晨查看穀物價格的農民，與半夜用手機點開合約的交易者，作息從來不在同一個頻道；週二華盛頓一場圓桌會談的，正是這種落差。美國商品期貨交易委員會（CFTC）把農業、能源與金屬業者，和加密及預測市場交易所請到同一張桌前，討論衍生品是否該全天候交易。兩邊描述的彷彿是兩個市場：一邊圍繞實物交割與營業時間運作，另一邊的使用者則期待新聞一出，價格立刻就有。",
+        "## 為實物而設的交易日曆",
+        "這場會議是 CFTC 針對全天候衍生品交易舉辦的三場討論之一，另外兩場談風險與市場結構。主席 Michael Selig 自夏天起便在研究這項構想，不過週二並未出席。傳統業者強調，多數實物商品交易量仍集中在營業時間，生產者、加工業者與避險者都在那段時間進場。把時鐘拉長，在他們看來不會創造更深的市場，只會讓人力與風險控管被攤到流動性稀薄的夜間與週末時段。",
+        "全國穀物與飼料協會的 Matt Garmon 提醒，一場拍賣若核心參與者不在場，品質自然打折。美國石油協會的 Cynthia Niemeyer-Tieskoette 則對原油與天然氣抱持強烈保留。農場局的 Chris Prevatt 估計，週末穀物交易量可能比平日低七至八成，價格發現本就困難；偏偏在那種時候，一則消息最容易把一檔少人交易的合約推得老遠。",
+        "## 永不休市那一派，算的是另一種使用者",
+        "預測市場與加密業者的回應，不談交割時程，談需求。Kalshi 營收長 Udesh Jha 指出，市場對即時價格發現有明確胃口，而週日或週一重新開市前累積的波動也不容忽視。他同時把延長時段定調為競爭力問題，矛頭指向海外不受監管的平台。Jump Trading 的 Brandon Ackley 則認為，流動性往往黏在先行者身上，誰先建立全天候資金池，誰就占便宜；該公司既是造市商，也持有 Kalshi 與 Polymarket 的股份。",
+        "Robinhood 的 JB Mackenzie 講的是同一論點的散戶版本。該平台使用者超過 2,700 萬，約占美國人口 8%，其預測市場交易量在 2 月至 10 月間成長 146%。Mackenzie 表示，客戶早已在傳統時段外交易，全天候開放只是遲早的事。對這群人而言，休市看起來不像保護機制，倒像產品突然停止運作。",
+        "## 體育之外，版圖正在擴大",
+        "這場辯論的背景，是預測市場正承受 CFTC 審視與訴訟壓力，眼看新興板塊步步進逼，傳統業者的不滿並不難理解。不過新興板塊的觸角也確實在伸展：以比特幣為首的加密類別已是第二大預測類別，第三季在十個平台的名目交易量中占 13.5%，僅次於單場體育的 40% 與組合合約的 44%。Jha 主張，具全球需求的現金結算合約，延長交易時段合情合理。監管者能否為穀倉與手機螢幕設計同一只時鐘，仍是未解的問題。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/prediction-markets/cftc-roundtable-on-24-7-trading/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "As the CFTC faces scrutiny for its embrace of prediction markets, traditional commodity stakeholders are also frustrated with the regulator for its high-speed mentality.",
+        "清晨查看谷物价格的农民，与半夜用手机点开合约的交易者，作息从来不在同一个频道；周二华盛顿一场圆桌会谈的，正是这种落差。美国商品期货交易委员会（CFTC）把农业、能源与金属业者，和加密及预测市场交易所请到同一张桌前，讨论衍生品是否该全天候交易。两边描述的仿佛是两个市场：一边围绕实物交割与营业时间运作，另一边用户则期待新闻一出，价格立刻就有。",
+        "## 为实物而设的交易日历",
+        "这场会议是 CFTC 针对全天候衍生品交易举办的三场讨论之一，另外两场谈风险与市场结构。主席 Michael Selig 自夏天起便在研究这项构想，不过周二并未出席。传统业者强调，多数实物商品交易量仍集中在营业时间，生产者、加工企业与套期保值者都在那段时间进场。把时钟拉长，在他们看来不会创造更深的市场，只会让人力与风险控制被摊到流动性稀薄的夜间与周末时段。",
+        "全国谷物与饲料协会的 Matt Garmon 提醒，一场拍卖若核心参与者不在场，品质自然打折。美国石油协会的 Cynthia Niemeyer-Tieskoette 则对原油与天然气抱持强烈保留。农场局的 Chris Prevatt 估计，周末谷物交易量可能比平日低七至八成，价格发现本就困难；偏偏在那种时候，一则消息最容易把一档少人交易的合约推得老远。",
+        "## 永不休市那一派，算的是另一种用户",
+        "预测市场与加密业者的回应，不谈交割日程，谈需求。Kalshi 首席营收官 Udesh Jha 指出，市场对即时价格发现有明确胃口，而周日或周一重新开市前累积的波动也不容忽视。他同时把延长时间定调为竞争力问题，矛头指向海外不受监管的平台。Jump Trading 的 Brandon Ackley 则认为，流动性往往黏在先行者身上，谁先建立全天候资金池，谁就占便宜；该公司既是做市商，也持有 Kalshi 与 Polymarket 的股份。",
+        "Robinhood 的 JB Mackenzie 讲的是同一论点的散户版本。该平台用户超过 2,700 万，约占美国人口 8%，其预测市场交易量在 2 月至 10 月间增长 146%。Mackenzie 表示，客户早已在传统时段外交易，全天候开放只是迟早的事。对这群人而言，休市看起来不像保护机制，倒像产品突然停止运作。",
+        "## 体育之外，版图正在扩大",
+        "这场辩论的背景，是预测市场正承受 CFTC 审视与诉讼压力，眼看新兴板块步步进逼，传统业者的不满并不难理解。不过新兴板块的触角也确实在伸展：以比特币为首的加密类别已是第二大预测类别，第三季度在十个平台的名义交易量中占 13.5%，仅次于单场体育的 40% 与组合合约的 44%。Jha 主张，具全球需求的现金结算合约，延长交易时段合情合理。监管者能否为谷仓与手机屏幕设计同一只时钟，仍是未解的问题。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/prediction-markets/cftc-roundtable-on-24-7-trading/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/7567223/"
   },
   {
     "slug": "dutch-study-proposes-total-gambling-ad-ban-and-21-age-limit",
@@ -832,7 +857,7 @@ window.ARTICLES_DATA = [
     "date": "2026-12-16",
     "readTime": 1,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/8412720/pexels-photo-8412720.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/39493563/pexels-photo-39493563.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://focusgn.com/netherlands-gambling-regulation-reform",
     "sourceName": "Focus Gaming News",
@@ -841,8 +866,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Dutch study proposes total gambling ad ban and 21 age limit",
-      "zh-TW": "Dutch study proposes total gambling ad ban and 21 age limit",
-      "zh-CN": "Dutch study proposes total gambling ad ban and 21 age limit"
+      "zh-TW": "荷蘭研究建議全面禁賭博廣告，投注年齡下限提高至 21 歲",
+      "zh-CN": "荷兰研究建议全面禁赌博广告，投注年龄下限提高至 21 岁"
     },
     "kicker": {
       "en": "LATEST",
@@ -850,24 +875,52 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "The recommendations also include independent player interventions and tighter oversight of gambling technology and AI. Key takeaways A panel of experts in the Netherlands has recommended major changes to gambling regulation, including a complete advertising...",
-      "zh-TW": "The recommendations also include independent player interventions and tighter oversight of gambling technology and AI. Key takeaways A panel of experts in the Netherlands has recommended major changes to gambling regulation, including a complete advertising...",
-      "zh-CN": "The recommendations also include independent player interventions and tighter oversight of gambling technology and AI. Key takeaways A panel of experts in the Netherlands has recommended major changes to gambling regulation, including a complete advertising..."
+      "en": "An expert panel wants the Netherlands to ban gambling advertising, promotions and sponsorship outright and raise the minimum age from 18 to 21, with the government due to respond by the end of February 2027.",
+      "zh-TW": "專家小組建議荷蘭全面禁止賭博廣告、促銷與贊助，並把最低年齡由 18 歲提高至 21 歲，政府預計 2027 年 2 月底前回應。",
+      "zh-CN": "专家小组建议荷兰全面禁止赌博广告、促销与赞助，并把最低年龄由 18 岁提高至 21 岁，政府预计 2027 年 2 月底前回应。"
     },
     "body": {
       "en": [
-        "The recommendations also include independent player interventions and tighter oversight of gambling technology and AI. Key takeaways A panel of experts in the Netherlands has recommended major changes to gambling regulation, including a complete advertising ban, a higher minimum gambling age and independent intervention measures for players at risk of harm. The proposals form part...",
+        "Twenty-one, not eighteen, and no gambling advertisements at all: that is the direction an expert panel wants the Netherlands to take. Its recommendations would ban advertising, promotions and sponsorship outright, raise the minimum gambling age to 21, tighten identity verification and make interventions with at-risk players independent of the operators who profit from them. None of it is law yet, but the package is considerably tougher than the measures the government had previously floated.",
+        "## Three reports land on parliament's desk",
+        "State Secretary Claudia van Bruggen sent three reports to parliament covering duty of care, artificial intelligence and algorithms, and bingo. The government will assess them alongside its review of online gambling legislation and deliver a substantive response by the end of February 2027. Land-based gambling is on a slower track, with its own review later in 2027. Van Bruggen and the regulator, the Kansspelautoriteit (KSA), will examine which ideas are practical, including some that might not need new legislation at all.",
+        "## The Trimbos panel redraws the duty of care",
+        "The sharpest proposals come from a multidisciplinary group convened through the Trimbos Institute's Expertise Centre. It wants statutory definitions of gambling harm and duty of care that apply across every product, rather than leaving each operator to interpret its obligations. A complete advertising ban goes well beyond the government's earlier plan to prohibit bonuses, while the age rise extends an idea previously discussed for online slots to gambling as a whole. Extra registration checks and market-wide identification of harm signals would follow a player between brands instead of resetting at each account.",
+        "The panel also wants technology suppliers brought inside the licensing perimeter, minimum standards for monitoring, intervention and duty of care, independent staff training, researcher access to operator data, and controls over product and interface design. One detail reaches into the self-exclusion system itself: it suggests considering a cooling-off period before someone can end a Cruks self-exclusion, so that leaving protection is not a single impulsive click.",
+        "## Algorithms as both shield and risk",
+        "A separate study by Considerati examined artificial intelligence from both sides. Algorithms could detect harm earlier, help the KSA monitor licensees and spot illegal offerings faster. The same tools, however, can target vulnerable people, shape influence and maximise engagement. That tension runs through the whole package: the panel is asking for better detection while warning against the commercial uses of the very data that makes detection possible. The distinction matters because an early-warning flag and a retention nudge can be built from similar behavioural signals, even though one is meant to protect a player and the other to keep that player active.",
+        "## Bingo waits at the back of the queue",
+        "The third report, on bingo, was prepared by Atlas with the WODC research centre as an optional brief. It notes interest in relaxing rules for social bingo, but the government does not treat that as an immediate priority and expects an update only by the end of 2027. For now, the consequential date is February 2027, when ministers must say which of these proposals they will adopt, dilute or drop.",
         "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/netherlands-gambling-regulation-reform\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
       ],
       "zh-TW": [
-        "The recommendations also include independent player interventions and tighter oversight of gambling technology and AI. Key takeaways A panel of experts in the Netherlands has recommended major changes to gambling regulation, including a complete advertising ban, a higher minimum gambling age and independent intervention measures for players at risk of harm. The proposals form part...",
+        "21 歲，而不是 18 歲；賭博廣告，一則都不留。這是專家小組希望荷蘭走的方向：全面禁止廣告、促銷與贊助，把最低投注年齡提高至 21 歲，收緊身分驗證，並讓針對高風險玩家的介入措施，獨立於從他們身上獲利的業者之外。這些都還不是法律，但整套方案明顯比政府先前釋出的措施更嚴厲。",
+        "## 三份報告送進國會",
+        "國務秘書 Claudia van Bruggen 向國會提交了三份報告，主題分別是照護義務、人工智慧與演算法，以及賓果。政府會把這些報告與線上賭博法規檢討一併評估，預計 2027 年 2 月底前提出實質回應。實體賭博的節奏較慢，相關檢討排在 2027 年稍後。van Bruggen 與監管機構 Kansspelautoriteit（KSA）將檢視哪些構想切實可行，其中有些甚至可能不需要修法就能推動。",
+        "## Trimbos 小組重畫照護義務的界線",
+        "最鋒利的建議，來自 Trimbos 研究所專家中心召集的跨學科小組。它主張把賭博危害與照護義務寫成法定定義，適用於所有產品，而不是讓每家業者自行詮釋責任。全面廣告禁令遠比政府先前只禁紅利的構想更進一步；年齡上限的提高，則把過去只針對線上老虎機討論的想法，擴大到所有賭博。額外的註冊查核與跨市場危害訊號識別，也意味著風險紀錄會跟著玩家走，不再因換一個帳戶就歸零。",
+        "小組還建議把技術供應商納入牌照監管範圍，為監測、介入與照護義務訂定最低標準，員工培訓須保持獨立，研究人員應能取得業者數據，產品與介面設計也要受控。其中一項細節甚至觸及自我排除制度本身：考慮在結束 Cruks 自我排除前設置冷靜期，讓離開保護網不再是一次衝動的點擊。",
+        "## 演算法既是盾，也是風險",
+        "另一份由 Considerati 完成的研究，從正反兩面檢視人工智慧。演算法可以更早偵測危害，協助 KSA 監測持牌業者，也能更快發現非法產品。但同一套工具也能鎖定脆弱族群、操縱影響力，並把參與度推到最高。這種張力貫穿整套方案：小組要求更精準的偵測，同時警告，正是那些讓偵測成為可能的數據，最容易被拿去做商業用途。畢竟，預警訊號與留客推播可能來自相似的行為數據，一個是為了保護玩家，另一個卻是為了讓玩家繼續留下來。",
+        "## 賓果排在隊伍最後",
+        "第三份關於賓果的報告，由 Atlas 與 WODC 研究中心以選配簡報形式完成。報告提到外界有意放寬社交賓果的規則，但政府不認為這是當務之急，預計要到 2027 年底才會更新進度。就目前而言，真正關鍵的日期是 2027 年 2 月：屆時部長們必須表態，這些建議哪些採納、哪些打折、哪些放棄。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/netherlands-gambling-regulation-reform\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "The recommendations also include independent player interventions and tighter oversight of gambling technology and AI. Key takeaways A panel of experts in the Netherlands has recommended major changes to gambling regulation, including a complete advertising ban, a higher minimum gambling age and independent intervention measures for players at risk of harm. The proposals form part...",
+        "21 岁，而不是 18 岁；赌博广告，一则都不留。这是专家小组希望荷兰走的方向：全面禁止广告、促销与赞助，把最低投注年龄提高至 21 岁，收紧身份验证，并让针对高风险玩家的干预措施，独立于从他们身上获利的业者之外。这些都还不是法律，但整套方案明显比政府先前释放的措施更严厉。",
+        "## 三份报告送进议会",
+        "国务秘书 Claudia van Bruggen 向议会提交了三份报告，主题分别是照护义务、人工智能与算法，以及宾果。政府会把这些报告与线上赌博法规检讨一并评估，预计 2027 年 2 月底前提出实质回应。实体赌博的节奏较慢，相关检讨排在 2027 年稍后。van Bruggen 与监管机构 Kansspelautoriteit（KSA）将检视哪些构想切实可行，其中有些甚至可能不需要修法就能推动。",
+        "## Trimbos 小组重画照护义务的界线",
+        "最锋利的建议，来自 Trimbos 研究所专家中心召集的跨学科小组。它主张把赌博危害与照护义务写成法定定义，适用于所有产品，而不是让每家业者自行诠释责任。全面广告禁令远比政府先前只禁红利的构想更进一步；年龄下限的提高，则把过去只针对线上老虎机讨论的想法，扩大到所有赌博。额外的注册核查与跨市场危害信号识别，也意味着风险记录会跟着玩家走，不再因换一个账户就归零。",
+        "小组还建议把技术供应商纳入牌照监管范围，为监测、干预与照护义务订定最低标准，员工培训须保持独立，研究人员应能取得业者数据，产品与界面设计也要受控。其中一项细节甚至触及自我排除制度本身：考虑在结束 Cruks 自我排除前设置冷静期，让离开保护网不再是一次冲动的点击。",
+        "## 算法既是盾，也是风险",
+        "另一份由 Considerati 完成的研究，从正反两面检视人工智能。算法可以更早侦测危害，协助 KSA 监测持牌业者，也能更快发现非法产品。但同一套工具也能锁定脆弱人群、操纵影响力，并把参与度推到最高。这种张力贯穿整套方案：小组要求更精准的侦测，同时警告，正是那些让侦测成为可能的数据，最容易被拿去做商业用途。毕竟，预警信号与留客推送可能来自相似的行为数据，一个是为了保护玩家，另一个却是为了让玩家继续留下来。",
+        "## 宾果排在队伍最后",
+        "第三份关于宾果的报告，由 Atlas 与 WODC 研究中心以选配简报形式完成。报告提到外界有意放宽社交宾果的规则，但政府不认为这是当务之急，预计要到 2027 年底才会更新进度。就目前而言，真正关键的日期是 2027 年 2 月：届时部长们必须表态，这些建议哪些采纳、哪些打折、哪些放弃。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/netherlands-gambling-regulation-reform\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/39493563/"
   },
   {
     "slug": "nyc-council-presses-prediction-market-execs-on-advertising-practises",
@@ -877,7 +930,7 @@ window.ARTICLES_DATA = [
     "date": "2026-12-15",
     "readTime": 1,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/7821937/pexels-photo-7821937.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/35494998/pexels-photo-35494998.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://igamingbusiness.com/prediction-markets/nyc-council-prediction-market-hearing-dec-2026/",
     "sourceName": "iGaming Business",
@@ -885,9 +938,9 @@ window.ARTICLES_DATA = [
       "online-casino"
     ],
     "title": {
-      "en": "NYC Council presses prediction market execs on advertising practises at contentious hearing",
-      "zh-TW": "NYC Council presses prediction market execs on advertising practises at contentious hearing",
-      "zh-CN": "NYC Council presses prediction market execs on advertising practises at contentious hearing"
+      "en": "NYC Council presses prediction market execs on advertising practises",
+      "zh-TW": "紐約市議會追問預測市場高層：廣告手法與年輕用戶數據",
+      "zh-CN": "纽约市议会追问预测市场高层：广告手法与年轻用户数据"
     },
     "kicker": {
       "en": "LATEST",
@@ -895,69 +948,49 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "As litigation continues in the Empire State, a panel of leading prediction market execs made their case on why the operators have offered resources to assist consumers prone to compulsivity.",
-      "zh-TW": "As litigation continues in the Empire State, a panel of leading prediction market execs made their case on why the operators have offered resources to assist consumers prone to compulsivity.",
-      "zh-CN": "As litigation continues in the Empire State, a panel of leading prediction market execs made their case on why the operators have offered resources to assist consumers prone to compulsivity."
+      "en": "New York City councillors confronted prediction-market executives over marketing and missing data after figures showed 18-to-20-year-olds accounted for about a sixth of Kalshi losses in the city, an estimated $8.9 million.",
+      "zh-TW": "數據顯示 18 至 20 歲族群約占 Kalshi 紐約市虧損的六分之一、估計達 890 萬美元後，市議員當面追問預測市場高層的廣告手法與缺交數據。",
+      "zh-CN": "数据显示 18 至 20 岁人群约占 Kalshi 纽约市亏损的六分之一、估计达 890 万美元后，市议员当面追问预测市场高层的广告手法与缺交数据。"
     },
     "body": {
       "en": [
-        "As litigation continues in the Empire State, a panel of leading prediction market execs made their case on why the operators have offered resources to assist consumers prone to compulsivity.",
+        "An estimated $8.9 million in losses, concentrated in one young age group, set the tone for Monday's New York City Council hearing. People aged 18 to 20 held roughly one in ten Kalshi accounts in the city during the first ten months of 2026, yet accounted for about one in six dollars lost. Speaker Julie Menin put the concern plainly in substance: young New Yorkers are losing heavily, and the council wanted the companies in the room to explain both their marketing and their numbers.",
+        "## Three hours, four executives in the room",
+        "The hearing ran for about three hours and followed a council report last month on prediction-market marketing practices. Executives from Kalshi, Polymarket, Novig and Coinbase appeared in person, with a fifth joining remotely. It took place against a harder legal backdrop: New York's attorney general is suing Kalshi over alleged illegal gambling, and Kalshi has complied with a temporary restraining order blocking new sports contracts for users under 21. Advertising, in other words, was only the most visible part of the argument. Beneath it sat a more basic dispute about classification and responsibility: whether these products should be treated like financial contracts, like gambling, or like something whose marketing needs rules of its own. The council's questions kept returning to that gap, because the age profile in the data does not resemble a niche product used only by seasoned traders.",
+        "## Menin and Polymarket clash over missing data",
+        "The sharpest exchange involved Polymarket's head of trust and safety, Malea Otranto, who joined in August after about seven years at Meta. Councillors had asked each company for New York City account numbers and for data on younger users' gains and losses. Only Kalshi and Gemini Titan answered both questions; Polymarket and Coinbase answered neither. Menin raised the prospect of a subpoena, while Otranto offered no assurance on timing and said she would check with her team.",
+        "## Eight per cent win more than $100",
+        "Councillors also pressed the industry on who actually profits. A JP Morgan study of Polymarket over five years to March 2026 found only 8 per cent of users won more than $100, while 0.38 per cent of users collected 76 per cent of all profits, a pattern the study treated as indicative of high-speed algorithmic bots and liquidity providers. Otranto said she was not aware of the research, an answer that did little to calm the room. For councillors, the figures sharpened the advertising question: recruitment aimed at a broad public sits uneasily beside outcomes concentrated among so few accounts.",
+        "## Tools exist, timelines do not",
+        "Companies pointed to safeguards already available, including self-exclusion, deposit limits and third-party care options. Kalshi enforcement chief Robert DeNault argued for nationwide self-exclusion, noting gaps between state lists, and mentioned the company's Manhattan office as part of its local presence. But when the discussion turned to marketing standards for 2027, no firm timeline emerged. The one firm date is immediate: formal data responses are due by the end of business on December 17, and the council has made clear it will judge the industry first on whether those numbers arrive.",
         "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/prediction-markets/nyc-council-prediction-market-hearing-dec-2026/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
       ],
       "zh-TW": [
-        "As litigation continues in the Empire State, a panel of leading prediction market execs made their case on why the operators have offered resources to assist consumers prone to compulsivity.",
+        "估計 890 萬美元的虧損，集中在一個年輕年齡層，為週一紐約市議會的聽證會定下基調。2026 年前十個月，18 至 20 歲族群約占 Kalshi 紐約市帳戶的一成，卻承擔了約六分之一的虧損金額。議長 Julie Menin 的意思很直白：年輕紐約人正在大額輸錢，市議會要這些公司當面交代廣告手法，也要交代數字。",
+        "## 三小時聽證，四家高層到場",
+        "聽證會歷時約三小時，源於市議會上月一份關於預測市場行銷手法的報告。Kalshi、Polymarket、Novig 與 Coinbase 的高層親自出席，第五家則以遠端方式參與。聽證背後的法律氣氛更為緊繃：紐約州檢察長正控告 Kalshi 涉嫌非法賭博，Kalshi 也已遵守臨時限制令，封鎖 21 歲以下使用者新增體育合約。換句話說，廣告只是這場爭論最表層的部分。底下還有更根本的分類與責任之爭：這些產品該被視為金融合約、賭博，還是需要自成一套行銷規則的新事物？市議員的問題不斷回到這個落差，因為數據呈現的年齡結構，看起來並不像只有老練交易者才會碰的小眾產品。",
+        "## Menin 與 Polymarket 為缺交數據交鋒",
+        "交鋒最激烈的一段，主角是 Polymarket 信任與安全主管 Malea Otranto。她今年 8 月加入，此前在 Meta 任職約七年。市議員先前要求每家公司提供紐約市帳戶數量，以及年輕使用者的盈虧數據。只有 Kalshi 與 Gemini Titan 兩題都答，Polymarket 與 Coinbase 則兩題都沒答。Menin 提出可能發出傳票，Otranto 則未承諾時間，只表示會回去向團隊確認。",
+        "## 只有 8% 的人贏超過 100 美元",
+        "市議員也追問，到底誰在真正獲利。摩根大通一項涵蓋 Polymarket 五年數據、截至 2026 年 3 月的研究發現，只有 8% 的使用者贏得超過 100 美元，而 0.38% 的使用者拿走了全部利潤的 76%，研究認為這顯示高速演算法機器人與流動性提供者占了主導。Otranto 表示她不知道這項研究，這個回答顯然沒能讓現場降溫。對市議員而言，這組數字也讓廣告問題更尖銳：面向大眾招攬使用者，與獲利集中在極少數帳戶，兩者放在一起格外刺眼。",
+        "## 工具都有，時程沒有",
+        "業者列舉了現有保護措施，包括自我排除、存款限額與第三方照護選項。Kalshi 執法主管 Robert DeNault 主張建立全國性自我排除制度，指出各州名單之間存在漏洞，並提到公司在曼哈頓設有辦公室，算是本地布局的一部分。但談到 2027 年的行銷標準，卻沒有任何明確時程。唯一確定的日期近在眼前：正式數據回覆須在 12 月 17 日營業結束前送交，市議會也已表明，會先看這些數字到底交不交得出來。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/prediction-markets/nyc-council-prediction-market-hearing-dec-2026/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "As litigation continues in the Empire State, a panel of leading prediction market execs made their case on why the operators have offered resources to assist consumers prone to compulsivity.",
+        "估计 890 万美元的亏损，集中在一个年轻年龄层，为周一纽约市议会的听证会定下基调。2026 年前十个月，18 至 20 岁人群约占 Kalshi 纽约市账户的一成，却承担了约六分之一的亏损金额。议长 Julie Menin 的意思很直白：年轻纽约人正在大额输钱，市议会要这些公司当面交代广告手法，也要交代数字。",
+        "## 三小时听证，四家高层到场",
+        "听证会历时约三小时，源于市议会上月一份关于预测市场营销手法的报告。Kalshi、Polymarket、Novig 与 Coinbase 的高层亲自出席，第五家则以远程方式参与。听证背后的法律气氛更为紧绷：纽约州总检察长正控告 Kalshi 涉嫌非法赌博，Kalshi 也已遵守临时限制令，封锁 21 岁以下用户新增体育合约。换句话说，广告只是这场争论最表层的一部分。底下还有更根本的分类与责任之争：这些产品该被视为金融合约、赌博，还是需要自成一套营销规则的新事物？市议员的问题不断回到这个落差，因为数据呈现的年龄结构，看起来并不像只有老练交易者才会碰的小众产品。",
+        "## Menin 与 Polymarket 为缺交数据交锋",
+        "交锋最激烈的一段，主角是 Polymarket 信任与安全主管 Malea Otranto。她今年 8 月加入，此前在 Meta 任职约七年。市议员先前要求每家公司提供纽约市账户数量，以及年轻用户的盈亏数据。只有 Kalshi 与 Gemini Titan 两题都答，Polymarket 与 Coinbase 则两题都没答。Menin 提出可能发出传票，Otranto 则未承诺时间，只表示会回去向团队确认。",
+        "## 只有 8% 的人赢超过 100 美元",
+        "市议员也追问，到底谁在真正获利。摩根大通一项涵盖 Polymarket 五年数据、截至 2026 年 3 月的研究发现，只有 8% 的用户赢得超过 100 美元，而 0.38% 的用户拿走了全部利润的 76%，研究认为这显示高速算法机器人与流动性提供者占了主导。Otranto 表示她不知道这项研究，这个回答显然没能让现场降温。对市议员而言，这组数字也让广告问题更尖锐：面向大众招揽用户，与获利集中在极少数账户，两者放在一起格外刺眼。",
+        "## 工具有，时程没有",
+        "业者列举了现有保护措施，包括自我排除、存款限额与第三方照护选项。Kalshi 执法主管 Robert DeNault 主张建立全国性自我排除制度，指出各州名单之间存在漏洞，并提到公司在曼哈顿设有办公室，算是本地布局的一部分。但谈到 2027 年的营销标准，却没有任何明确时程。唯一确定的日期近在眼前：正式数据回复须在 12 月 17 日营业结束前送交，市议会也已表明，会先看这些数字到底交不交得出来。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/prediction-markets/nyc-council-prediction-market-hearing-dec-2026/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
       ]
-    }
-  },
-  {
-    "slug": "betano-secures-four-year-sponsorship-of-conmebol-club-competitions",
-    "category": "online-casino",
-    "featured": false,
-    "breaking": false,
-    "date": "2026-12-15",
-    "readTime": 1,
-    "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/5900186/pexels-photo-5900186.jpeg?auto=compress&cs=tinysrgb&w=1400",
-    "affiliateId": "888casino",
-    "sourceUrl": "https://igamingbusiness.com/marketing-affiliates/betano-sponsorship-conmebol-club-competitions/",
-    "sourceName": "iGaming Business",
-    "tags": [
-      "online-casino"
-    ],
-    "title": {
-      "en": "Betano secures four-year sponsorship of CONMEBOL club competitions",
-      "zh-TW": "Betano secures four-year sponsorship of CONMEBOL club competitions",
-      "zh-CN": "Betano secures four-year sponsorship of CONMEBOL club competitions"
     },
-    "kicker": {
-      "en": "LATEST",
-      "zh-TW": "即時快訊",
-      "zh-CN": "即时快讯"
-    },
-    "excerpt": {
-      "en": "The agreement gives Betano sponsorship exposure across South American football’s biggest club tournaments, alongside women’s, futsal and beach competitions.",
-      "zh-TW": "The agreement gives Betano sponsorship exposure across South American football’s biggest club tournaments, alongside women’s, futsal and beach competitions.",
-      "zh-CN": "The agreement gives Betano sponsorship exposure across South American football’s biggest club tournaments, alongside women’s, futsal and beach competitions."
-    },
-    "body": {
-      "en": [
-        "The agreement gives Betano sponsorship exposure across South American football’s biggest club tournaments, alongside women’s, futsal and beach competitions.",
-        "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/marketing-affiliates/betano-sponsorship-conmebol-club-competitions/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
-      ],
-      "zh-TW": [
-        "The agreement gives Betano sponsorship exposure across South American football’s biggest club tournaments, alongside women’s, futsal and beach competitions.",
-        "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/marketing-affiliates/betano-sponsorship-conmebol-club-competitions/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
-      ],
-      "zh-CN": [
-        "The agreement gives Betano sponsorship exposure across South American football’s biggest club tournaments, alongside women’s, futsal and beach competitions.",
-        "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/marketing-affiliates/betano-sponsorship-conmebol-club-competitions/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
-      ]
-    }
+    "imageCredit": "https://www.pexels.com/photo/35494998/"
   },
   {
     "slug": "banijay-begrudgingly-accepts-betclic-french-vat-payment",
@@ -967,7 +1000,7 @@ window.ARTICLES_DATA = [
     "date": "2026-12-15",
     "readTime": 1,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/14317218/pexels-photo-14317218.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/6863192/pexels-photo-6863192.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/12/15/betclic-banijay-france/",
     "sourceName": "SBC News",
@@ -976,8 +1009,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Banijay begrudgingly accepts Betclic French VAT payment",
-      "zh-TW": "Banijay begrudgingly accepts Betclic French VAT payment",
-      "zh-CN": "Banijay begrudgingly accepts Betclic French VAT payment"
+      "zh-TW": "Banijay 認列 Betclic 法國增值稅，約 2.6 億歐元應收款全數沖銷",
+      "zh-CN": "Banijay 认列 Betclic 法国增值税，约 2.6 亿欧元应收款全数冲销"
     },
     "kicker": {
       "en": "LATEST",
@@ -985,24 +1018,55 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Banijay Group, owner of Betclic, has revised its French VAT accounting treatment following a court ruling regarding competitor sportsbook Reel Malta. The French Supreme Administrative Court has sided with tax authorities in a dispute over whether Reel Malta’s...",
-      "zh-TW": "Banijay Group, owner of Betclic, has revised its French VAT accounting treatment following a court ruling regarding competitor sportsbook Reel Malta. The French Supreme Administrative Court has sided with tax authorities in a dispute over whether Reel Malta’s...",
-      "zh-CN": "Banijay Group, owner of Betclic, has revised its French VAT accounting treatment following a court ruling regarding competitor sportsbook Reel Malta. The French Supreme Administrative Court has sided with tax authorities in a dispute over whether Reel Malta’s..."
+      "en": "A competitor's court defeat has forced Banijay to write down about €260 million linked to Betclic's French VAT dispute, even though the cash has already been paid.",
+      "zh-TW": "競爭對手在法國法院敗訴，迫使 Banijay 沖銷 Betclic 法國增值稅爭議相關約 2.6 億歐元應收款；相關稅款其實早已繳付。",
+      "zh-CN": "竞争对手在法国法院败诉，迫使 Banijay 冲销 Betclic 法国增值税争议相关约 2.6 亿欧元应收款；相关税款其实早已缴付。"
     },
     "body": {
       "en": [
-        "Banijay Group, owner of Betclic, has revised its French VAT accounting treatment following a court ruling regarding competitor sportsbook Reel Malta. The French Supreme Administrative Court has sided with tax authorities in a dispute over whether Reel Malta’s sports betting activities are subject to VAT. Betclic was not a party to the case. However, the […]",
+        "€260 million is the number that will dominate Banijay Group's accounts, but it is not a new cheque being written to the French state. The group, which owns Betclic, is revising how it accounts for French value-added tax after a court ruling in a competitor's case made an old dispute much harder to keep carrying as an asset. In practical terms, money Betclic has already paid is no longer being treated as money it expects to recover.",
+        "That distinction matters. This is first an accounting reset, not a sudden cash crisis. Yet the size of the write-down shows how long the argument has been running, and how much value Banijay had attached to winning it. A receivable built up over years is being removed in one decision, turning a legal disagreement about the design of VAT into a visible charge across two parts of the profit statement.",
+        "## A competitor's Reel Malta ruling reaches Betclic",
+        "The trigger was a decision by France's Supreme Administrative Court in favour of the tax authorities in the Reel Malta case. The question there was whether that operator's sports betting activity is subject to VAT. Betclic was not a party to those proceedings, so the judgment did not directly decide its own position. It nevertheless has a similar dispute pending, and the reasoning now sits uncomfortably close to home.",
+        "Since 2018, Betclic has paid VAT while claiming refunds on bets placed by players residing in France, continuously challenging the treatment. Its argument is that charging VAT on gross gaming revenue after deducting bonuses and sector taxes does not conform with general VAT principles or European law. Put simply, Betclic has been paying under protest while maintaining that the taxable base itself is wrongly constructed.",
+        "## €45 million through EBITDA, €215 million outside it",
+        "Banijay will book a full write-down of the state receivable of about €260 million, or £218 million, in the financial year ending 31 December 2026. Around €45 million will be recorded as a 2026 VAT charge under External Expenses and will therefore reduce FY26 Adjusted EBITDA. The remaining roughly €215 million relates to prior years and will sit in non-core other operating expenses, with no direct effect on Adjusted EBITDA.",
+        "The split is the clearest guide to how investors should read the announcement. The €45 million is the part that changes the current year's underlying earnings measure. The €215 million is large, but it is presented as the clearing of earlier years rather than a deterioration in 2026 trading. Banijay will also restate its FY25 Adjusted EBITDA comparable base, so future growth is measured against a like-for-like starting point.",
+        "## Cash stays put while the outlook is restated",
+        "There is no negative cash or net-debt impact, because the VAT has already been paid and Betclic will keep paying it. That is why Banijay can absorb a €260 million accounting charge while still standing by its 2026 outlook on a pro forma basis: low-to-mid-single-digit Adjusted EBITDA growth and about 80% adjusted free cash flow conversion. The operating story, as management presents it, has not moved with the receivable.",
+        "The reluctance is still plain. Betclic's objection was never simply that VAT was expensive; it was that the French method sits uneasily with broader VAT principles. Accepting the accounting consequence does not make that argument disappear, but after Reel Malta, carrying the full amount as recoverable was no longer a position Banijay was prepared to defend.",
         "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/sportsbook/2026/12/15/betclic-banijay-france/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
       ],
       "zh-TW": [
-        "Banijay Group, owner of Betclic, has revised its French VAT accounting treatment following a court ruling regarding competitor sportsbook Reel Malta. The French Supreme Administrative Court has sided with tax authorities in a dispute over whether Reel Malta’s sports betting activities are subject to VAT. Betclic was not a party to the case. However, the […]",
+        "約 2.6 億歐元，是 Banijay Group 這次帳目調整最醒目的數字，但它不是一張新開給法國政府的支票。旗下擁有 Betclic 的 Banijay，正在修訂法國增值稅的會計處理；原因是競爭對手一宗案件的裁決，令一場拖延多年的爭議再難繼續以資產形式掛在帳上。簡單說，Betclic 早已繳付的稅款，不再被視為預期可以取回的錢。",
+        "這首先是一次會計重置，不是現金危機。不過，沖銷金額之大，也說明爭議持續了多久，以及 Banijay 過去為勝訴機會賦予了多少價值。多年累積的應收款一次全數移除，法律分歧就此變成帳面費用。",
+        "## Reel Malta 的裁決，波及並非當事人的 Betclic",
+        "觸發點是法國最高行政法院在 Reel Malta 一案中裁定稅務機關勝訴，爭點是該營運商的體育博彩活動是否須繳增值稅。Betclic 並非該案當事人，裁決沒有直接判定它本身的處境；但它有一宗性質相近、仍待處理的爭議，而法院的裁決理由已貼近它的門口。",
+        "自 2018 年起，Betclic 一直繳付增值稅，同時就居於法國的玩家投注申請退稅，並持續提出挑戰。它的主張是，以博彩總收入扣除獎金與行業稅項後作為增值稅基礎，不符合一般增值稅原則與歐洲法律。換句話說，Betclic 多年來是一邊繳、一邊抗議，認為問題不在稅率，而在應稅基礎本身的構成方式。",
+        "## 4,500 萬歐元進 EBITDA，2.15 億歐元放在核心之外",
+        "Banijay 將在截至 2026 年 12 月 31 日的財政年度，全數沖銷約 2.6 億歐元、即約 2.18 億英鎊的政府應收款。其中約 4,500 萬歐元會列作 2026 年增值稅費用，歸入外部開支，因而拉低 2026 財年經調整 EBITDA；其餘約 2.15 億歐元涉及過往年度，列入非核心其他營運開支，對經調整 EBITDA 沒有直接影響。",
+        "這個拆分，是理解公告時最實用的線索。4,500 萬歐元才是改變本年度核心盈利指標的部分；2.15 億歐元金額雖大，呈現方式卻是清理過往年度，而非 2026 年經營突然轉差。Banijay 亦會重列 2025 財年經調整 EBITDA 的可比基數，讓往後增長有同口徑起點。",
+        "## 現金沒有被抽走，2026 年展望亦未改口",
+        "由於增值稅早已繳付，而且 Betclic 會繼續繳付，這次調整對現金與淨債務都沒有負面影響。正因如此，Banijay 才能在確認約 2.6 億歐元會計費用的同時，按備考口徑維持 2026 年展望：經調整 EBITDA 低至中單位數增長，經調整自由現金流轉換率約 80%。管理層傳達的訊息是，應收款消失了，但經營故事本身沒有跟著移動。",
+        "那份不情願仍然寫在字裡行間。Betclic 的反對從來不只是嫌增值稅太貴，而是認為法國的計算方法與更廣泛的增值稅原則難以相容。接受會計後果，並不等於那套論點自動消失；只是在 Reel Malta 之後，Banijay 已不願再為「全數可收回」這個帳面立場辯護。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/sportsbook/2026/12/15/betclic-banijay-france/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Banijay Group, owner of Betclic, has revised its French VAT accounting treatment following a court ruling regarding competitor sportsbook Reel Malta. The French Supreme Administrative Court has sided with tax authorities in a dispute over whether Reel Malta’s sports betting activities are subject to VAT. Betclic was not a party to the case. However, the […]",
+        "约 2.6 亿欧元，是 Banijay Group 这次账目调整最醒目的数字，但它不是一张新开给法国政府的支票。旗下拥有 Betclic 的 Banijay，正在修订法国增值税的会计处理；原因是竞争对手一宗案件的裁决，令一场拖延多年的争议再难继续以资产形式挂在账上。简单说，Betclic 早已缴付的税款，不再被视为预期可以取回的钱。",
+        "这首先是一次会计重置，不是现金危机。不过，冲销金额之大，也说明争议持续了多久，以及 Banijay 过去为胜诉机会赋予了多少价值。多年累积的应收款一次全数移除，法律分歧就此变成账面费用。",
+        "## Reel Malta 的裁决，波及并非当事人的 Betclic",
+        "触发点是法国最高行政法院在 Reel Malta 一案中裁定税务机关胜诉，争点是该运营商的体育博彩活动是否须缴增值税。Betclic 并非该案当事人，裁决没有直接判定它本身的处境；但它有一宗性质相近、仍待处理的争议，而法院的裁决理由已贴近它的门口。",
+        "自 2018 年起，Betclic 一直缴付增值税，同时就居于法国的玩家投注申请退税，并持续提出挑战。它的主张是，以博彩总收入扣除奖金与行业税项后作为增值税基础，不符合一般增值税原则与欧洲法律。换句话说，Betclic 多年来是一边缴、一边抗议，认为问题不在税率，而在应税基础本身的构成方式。",
+        "## 4,500 万欧元进 EBITDA，2.15 亿欧元放在核心之外",
+        "Banijay 将在截至 2026 年 12 月 31 日的财政年度，全数冲销约 2.6 亿欧元、即约 2.18 亿英镑的政府应收款。其中约 4,500 万欧元会列作 2026 年增值税费用，归入外部开支，因而拉低 2026 财年经调整 EBITDA；其余约 2.15 亿欧元涉及过往年度，列入非核心其他运营开支，对经调整 EBITDA 没有直接影响。",
+        "这个拆分，是理解公告时最实用的线索。4,500 万欧元才是改变本年度核心盈利指标的部分；2.15 亿欧元金额虽大，呈现方式却是清理过往年度，而非 2026 年经营突然转差。Banijay 亦会重列 2025 财年经调整 EBITDA 的可比基数，让往后增长有同口径起点。",
+        "## 现金没有被抽走，2026 年展望亦未改口",
+        "由于增值税早已缴付，而且 Betclic 会继续缴付，这次调整对现金与净债务都没有负面影响。正因如此，Banijay 才能在确认约 2.6 亿欧元会计费用的同时，按备考口径维持 2026 年展望：经调整 EBITDA 低至中单位数增长，经调整自由现金流转换率约 80%。管理层传达的信息是，应收款消失了，但经营故事本身没有跟着移动。",
+        "那份不情愿仍然写在字里行间。Betclic 的反对从来不只是嫌增值税太贵，而是认为法国的计算方法与更广泛的增值税原则难以相容。接受会计后果，并不等于那套论点自动消失；只是在 Reel Malta 之后，Banijay 已不愿再为“全数可收回”这个账面立场辩护。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/sportsbook/2026/12/15/betclic-banijay-france/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/6863192/"
   },
   {
     "slug": "betano-locks-in-on-football-led-marketing-as-conmebol-deal-renewed",
@@ -1012,7 +1076,7 @@ window.ARTICLES_DATA = [
     "date": "2026-12-15",
     "readTime": 1,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/7594177/pexels-photo-7594177.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/31160065/pexels-photo-31160065.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://sbcnews.co.uk/southamerica/2026/12/15/betano-conmebol-football-deal/",
     "sourceName": "SBC News",
@@ -1021,8 +1085,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Betano locks in on football-led marketing as CONMEBOL deal renewed",
-      "zh-TW": "Betano locks in on football-led marketing as CONMEBOL deal renewed",
-      "zh-CN": "Betano locks in on football-led marketing as CONMEBOL deal renewed"
+      "zh-TW": "Betano 續約 CONMEBOL，足球仍是拉美行銷的主櫥窗",
+      "zh-CN": "Betano 续约 CONMEBOL，足球仍是拉美营销的主橱窗"
     },
     "kicker": {
       "en": "LATEST",
@@ -1030,24 +1094,61 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Kaizen Gaming has followed its partnership with European football governing body UEFA by extending the deal between its Betano sportsbook and South America’s CONMEBOL. The renwed partnership makes Betano an official sponsor of the men’s and women’s CONMEBOL...",
-      "zh-TW": "Kaizen Gaming has followed its partnership with European football governing body UEFA by extending the deal between its Betano sportsbook and South America’s CONMEBOL. The renwed partnership makes Betano an official sponsor of the men’s and women’s CONMEBOL...",
-      "zh-CN": "Kaizen Gaming has followed its partnership with European football governing body UEFA by extending the deal between its Betano sportsbook and South America’s CONMEBOL. The renwed partnership makes Betano an official sponsor of the men’s and women’s CONMEBOL..."
+      "en": "Betano has extended its CONMEBOL partnership through the 2027-2030 club cycle, doubling down on South American football as Brazil's market turns hostile.",
+      "zh-TW": "Betano 把與 CONMEBOL 的合作延續至 2027 至 2030 年球會賽事周期，在巴西市場轉趨不利之際，繼續押注南美足球。",
+      "zh-CN": "Betano 把与 CONMEBOL 的合作延续至 2027 至 2030 年俱乐部赛事周期，在巴西市场转趋不利之际，继续押注南美足球。"
     },
     "body": {
       "en": [
-        "Kaizen Gaming has followed its partnership with European football governing body UEFA by extending the deal between its Betano sportsbook and South America’s CONMEBOL. The renwed partnership makes Betano an official sponsor of the men’s and women’s CONMEBOL Libertadores premier international club competitions, and the men’s Sudamericana second-tier international tournament. It will remain a partner […]",
+        "Football is Betano's shop window, and Kaizen Gaming has just decided to keep the lights on in South America for another cycle. The brand's renewed CONMEBOL agreement is less a logo purchase than a statement about where attention still gathers: club tournaments that travel across borders, languages and time zones, carrying a sponsor's name into living rooms far beyond any single domestic league.",
+        "The projected scale explains the attraction. The competitions are expected to reach a combined audience of 800 million across 190 countries through digital and television coverage. For a betting brand, that reach is not only advertising inventory. It is a way to look local in several markets at once, attached to the fixtures supporters already organise their weeks around.",
+        "## Libertadores and Sudamericana become the long-term stage",
+        "Kaizen has extended the Betano-CONMEBOL deal, following its UEFA partnership, to become official sponsor of the men's and women's Libertadores and the men's Sudamericana. Betano will be a partner of all CONMEBOL club competitions from 2027 to 2030, giving the brand a four-year runway rather than a single tournament burst.",
+        "Chief commercial officer Julio Iglesias framed South America as profoundly important to the company, with plans to double down on fan experiences and keep responsible gaming at the heart of the work. CONMEBOL president Alejandro Domínguez, for his part, praised Betano's commitment. The language is familiar sponsorship fare, but the duration gives it weight: this is infrastructure for a regional presence, not a seasonal campaign.",
+        "The Athens-headquartered operator has made football the centrepiece of its marketing. It was involved with the 2024 CONMEBOL Copa America, then added the Copa America Feminina 2026 and the first Liga de Naciones Femenina in 2025. Read together, the deals show a portfolio being built across men's and women's competitions, national teams and clubs, instead of dependence on one flagship property.",
+        "## Brazil's ban makes the Spanish-speaking map heavier",
+        "The timing sharpens the strategy. In September 2026, Brazil's President Lula opted to ban online gambling, and Betano said it would fight the decision in the courts. Whatever that legal battle produces, a market of Brazil's size becoming contested ground changes the value of every other audience Betano can reach with confidence.",
+        "That is why Spanish-speaking Latin America now carries even more weight, and why it is also more competitive. Kaizen's core regional markets include Argentina, Chile, Colombia, Ecuador and Mexico. A CONMEBOL club platform speaks across much of that map in one buy, while rivals chase the same supporters with their own sponsorships, ambassadors and promotions.",
+        "There is a tension inside the model. The bigger the football stage, the more visible the brand becomes, and the more its responsible-gaming promises are tested in public rather than in a policy document. Fan experiences can soften that scrutiny only if they are real and sustained across four years, not confined to launch week.",
+        "The renewed deal also reaches beyond the two headline tournaments: the Recopa, eLibertadores, futsal and beach football are inside the same 2027-2030 sponsorship, with matchday activities and interactive technology planned around the competitions and financial terms undisclosed.",
+        "Betano has therefore bought continuity at a moment of regional uncertainty. If Brazil remains a courtroom fight, the Libertadores and Sudamericana give it a South American identity that does not depend on one country's politics. The shop window stays open; the harder task is proving that what sits behind the glass deserves the crowd it draws.",
         "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/southamerica/2026/12/15/betano-conmebol-football-deal/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
       ],
       "zh-TW": [
-        "Kaizen Gaming has followed its partnership with European football governing body UEFA by extending the deal between its Betano sportsbook and South America’s CONMEBOL. The renwed partnership makes Betano an official sponsor of the men’s and women’s CONMEBOL Libertadores premier international club competitions, and the men’s Sudamericana second-tier international tournament. It will remain a partner […]",
+        "足球是 Betano 的主櫥窗，而 Kaizen Gaming 剛決定讓南美這扇櫥窗再亮一個周期。這次與 CONMEBOL 續約，與其說是買下一個標誌曝光位置，不如說是在表明注意力仍然聚集在哪裡：跨越邊界、語言與時區的球會賽事，能把贊助品牌帶進遠超單一本土聯賽的客廳。",
+        "預計規模說明了吸引力所在。這些賽事透過數位與電視轉播，合計受眾預計達 8 億，覆蓋 190 個國家。對博彩品牌而言，這不只是廣告版位，更是一種同時在多個市場顯得在地的方式——把名字掛在球迷早已用來安排一週生活的賽程旁邊。",
+        "## 自由盃與南美盃，成為長期舞台",
+        "在與 UEFA 的合作之後，Kaizen 延長了 Betano 與 CONMEBOL 的協議，成為男子與女子自由盃、男子南美盃的官方贊助商。2027 至 2030 年間，Betano 將是 CONMEBOL 所有球會賽事的合作夥伴，等於取得四年的跑道，而不是只換來一屆賽事的短暫聲量。",
+        "商務總監 Julio Iglesias 表示，南美對公司極為重要，未來會加倍投入球迷體驗，並把負責任博弈放在核心。CONMEBOL 主席 Alejandro Domínguez 則讚揚 Betano 的承諾。這類說法在贊助場合並不陌生，但合約年期令它有了分量：這是建立區域存在感的基礎設施，不是季節性宣傳。",
+        "總部設於雅典的 Kaizen，一直把足球放在行銷中心。它參與了 2024 年 CONMEBOL 美洲盃，其後在 2025 年再取得 2026 年女子美洲盃與首屆女子國家聯賽的相關合作。把這些協議放在一起看，是一個橫跨男子與女子賽事、國家隊與球會的組合，而不是把命運押在單一旗艦資產上。",
+        "## 巴西禁令之後，西語市場的重量上升",
+        "續約時機令策略更清晰。2026 年 9 月，巴西總統 Lula 選擇禁止線上博弈，Betano 表示會在法院抗爭。無論訴訟結果如何，一個巴西規模的市場變成爭議之地，都會改變 Betano 能夠安心觸及的其他受眾的價值。",
+        "這正是西語拉丁美洲如今更重要、也更競爭激烈的原因。Kaizen 在區內的核心市場包括阿根廷、智利、哥倫比亞、厄瓜多與墨西哥。CONMEBOL 球會平台一次就能對著這張地圖的大部分說話，而對手同樣在用贊助、代言與推廣爭奪同一批球迷。",
+        "這個模式內部存在張力。足球舞台越大，品牌越顯眼，負責任博弈的承諾就越要在公眾面前接受檢驗，而不是只留在政策文件裡。球迷體驗要能緩解這種注視，前提是它真實存在、並能持續四年，而不是只在發布那一週出現。",
+        "這次續約的涵蓋範圍也不只兩項主打賽事：南美超級盃、eLibertadores 電競賽、五人制足球與沙灘足球都在 2027 至 2030 年的贊助範圍內，賽事日活動與互動科技亦在規劃之中，財務條款則未公開。",
+        "因此，Betano 是在區域前景不明之際買下延續性。若巴西仍是一場法庭拉鋸，自由盃與南美盃能給它一個不依賴單一國家政治的南美身分。櫥窗會繼續亮著；更難的功課，是證明玻璃後面的東西配得上它吸引來的人群。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/southamerica/2026/12/15/betano-conmebol-football-deal/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Kaizen Gaming has followed its partnership with European football governing body UEFA by extending the deal between its Betano sportsbook and South America’s CONMEBOL. The renwed partnership makes Betano an official sponsor of the men’s and women’s CONMEBOL Libertadores premier international club competitions, and the men’s Sudamericana second-tier international tournament. It will remain a partner […]",
+        "足球是 Betano 的主橱窗，而 Kaizen Gaming 刚决定让南美这扇橱窗再亮一个周期。这次与 CONMEBOL 续约，与其说是买下一个标志曝光位置，不如说是在表明注意力仍然聚集在哪里：跨越边界、语言与时区的俱乐部赛事，能把赞助品牌带进远超单一本土联赛的客厅。",
+        "预计规模说明了吸引力所在。这些赛事透过数字与电视转播，合计受众预计达 8 亿，覆盖 190 个国家。对博彩品牌而言，这不只是广告版位，更是一种同时在多个市场显得在地的方式——把名字挂在球迷早已用来安排一周生活的赛程旁边。",
+        "## 解放者杯与南美杯，成为长期舞台",
+        "在与 UEFA 的合作之后，Kaizen 延长了 Betano 与 CONMEBOL 的协议，成为男子与女子解放者杯、男子南美杯的官方赞助商。2027 至 2030 年间，Betano 将是 CONMEBOL 所有俱乐部赛事的合作伙伴，等于取得四年的跑道，而不是只换来一届赛事的短暂声量。",
+        "商务总监 Julio Iglesias 表示，南美对公司极为重要，未来会加倍投入球迷体验，并把负责任博弈放在核心。CONMEBOL 主席 Alejandro Domínguez 则赞扬 Betano 的承诺。这类说法在赞助场合并不陌生，但合约年期令它有了分量：这是建立区域存在感的基础设施，不是季节性宣传。",
+        "总部设于雅典的 Kaizen，一直把足球放在营销中心。它参与了 2024 年 CONMEBOL 美洲杯，其后在 2025 年再取得 2026 年女子美洲杯与首届女子国家联赛的相关合作。把这些协议放在一起看，是一个横跨男子与女子赛事、国家队与俱乐部的组合，而不是把命运押在单一旗舰资产上。",
+        "## 巴西禁令之后，西语市场的重量上升",
+        "续约时机令策略更清晰。2026 年 9 月，巴西总统 Lula 选择禁止线上博弈，Betano 表示会在法院抗争。无论诉讼结果如何，一个巴西规模的市场变成争议之地，都会改变 Betano 能够安心触及的其他受众的价值。",
+        "这正是西语拉丁美洲如今更重要、也更竞争激烈的原因。Kaizen 在区内的核心市场包括阿根廷、智利、哥伦比亚、厄瓜多尔与墨西哥。CONMEBOL 俱乐部平台一次就能对着这张地图的大部分说话，而对手同样在用赞助、代言与推广争夺同一批球迷。",
+        "这个模式内部存在张力。足球舞台越大，品牌越显眼，负责任博弈的承诺就越要在公众面前接受检验，而不是只留在政策文件里。球迷体验要能缓解这种注视，前提是它真实存在、并能持续四年，而不是只在发布那一周出现。",
+        "这次续约的涵盖范围也不只两项主打赛事：南美超级杯、eLibertadores 电竞赛、五人制足球与沙滩足球都在 2027 至 2030 年的赞助范围内，赛事日活动与互动科技亦在规划之中，财务条款则未公开。",
+        "因此，Betano 是在区域前景不明之际买下延续性。若巴西仍是一场法庭拉锯，解放者杯与南美杯能给它一个不依赖单一国家政治的南美身份。橱窗会继续亮着；更难的功课，是证明玻璃后面的东西配得上它吸引来的人群。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/southamerica/2026/12/15/betano-conmebol-football-deal/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/31160065/",
+    "redirectFrom": [
+      "betano-secures-four-year-sponsorship-of-conmebol-club-competitions"
+    ]
   },
   {
     "slug": "kalshi-sent-packing-out-of-argentina",
@@ -1057,7 +1158,7 @@ window.ARTICLES_DATA = [
     "date": "2026-12-15",
     "readTime": 1,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/10543158/pexels-photo-10543158.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/23548946/pexels-photo-23548946.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://sbcnews.co.uk/southamerica/2026/12/15/argentina-kalshi-block/",
     "sourceName": "SBC News",
@@ -1066,8 +1167,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Kalshi sent packing out of Argentina",
-      "zh-TW": "Kalshi sent packing out of Argentina",
-      "zh-CN": "Kalshi sent packing out of Argentina"
+      "zh-TW": "阿根廷把 Kalshi 歸類為非法博弈，下令全國封鎖",
+      "zh-CN": "阿根廷把 Kalshi 归类为非法博弈，下令全国封锁"
     },
     "kicker": {
       "en": "LATEST",
@@ -1075,24 +1176,61 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Argentina has declared Kalshi an illegal gambling operator, as per the Specialised Prosecutor’s Office for Gambling (FEJA). First reported by SBC Noticias, a nationwide blocking order against the prediction markets platform has been ordered by Juan Rozas,...",
-      "zh-TW": "Argentina has declared Kalshi an illegal gambling operator, as per the Specialised Prosecutor’s Office for Gambling (FEJA). First reported by SBC Noticias, a nationwide blocking order against the prediction markets platform has been ordered by Juan Rozas,...",
-      "zh-CN": "Argentina has declared Kalshi an illegal gambling operator, as per the Specialised Prosecutor’s Office for Gambling (FEJA). First reported by SBC Noticias, a nationwide blocking order against the prediction markets platform has been ordered by Juan Rozas,..."
+      "en": "Argentina has ordered nationwide blocking of Kalshi, treating the prediction market as illegal gambling rather than a financial product.",
+      "zh-TW": "阿根廷已下令全國封鎖 Kalshi，把這個預測市場視為非法博弈，而不是金融產品。",
+      "zh-CN": "阿根廷已下令全国封锁 Kalshi，把这个预测市场视为非法博弈，而不是金融产品。"
     },
     "body": {
       "en": [
-        "Argentina has declared Kalshi an illegal gambling operator, as per the Specialised Prosecutor’s Office for Gambling (FEJA). First reported by SBC Noticias, a nationwide blocking order against the prediction markets platform has been ordered by Juan Rozas, President of FEJA. This followed a court ruling by Judge Maria Araceli Martinez who also told the National […]",
+        "A web address became part of the evidence. Kalshi operated in Argentina through a generic .com domain rather than the mandated .bet.ar suffix, a small detail that captured a larger classification fight: is a prediction market a financial investment, or is it gambling by another name? Argentina has now answered that question in the bluntest available way.",
+        "The country has declared Kalshi an illegal gambling operator. Unlike the United States, where prediction markets carry financial-investment status, Argentina treats them as gambling. Once that classification applies, the rest follows: a gambling operator needs a domestic licence, a compliant domain and player protections, and Kalshi had none of them.",
+        "## FEJA orders the block, ENACOM is told to enforce it",
+        "The declaration came through FEJA, the Specialised Prosecutor's Office for Gambling. Its president, Juan Rozas, ordered nationwide blocking, and Judge Maria Araceli Martinez instructed ENACOM, the communications regulator, to ban all internet access to the platform. This was not a warning letter or a request to geofence a product. It was a national shut-out.",
+        "The case was initiated by the Argentine Chamber of Casino Halls, CASCBA, which alleged that Kalshi had no licence from the Buenos Aires City Lottery, LOTBA. That origin matters: this began not as an abstract debate about market design, but with the licensed sector objecting to an unlicensed rival in its territory.",
+        "FEJA described Kalshi as a covert online betting website. The word covert does heavy work: in the prosecutor's view, the presentation disguised betting as something else, making classification both the legal basis and the public message.",
+        "## Licence, domain and identity checks all missing",
+        "The failures listed against Kalshi form a checklist of what Argentine regulation expects before a single bet is taken. There was no domestic licence, which also meant a .bet.ar domain was impossible to obtain. The generic .com address was thus both a symptom and a signal: the site had never entered the local licensing system that would have given it the mandated identity.",
+        "FEJA also found that the platform lacked comprehensive identity and age verification. For regulators, verification is where player protection becomes enforceable. A platform can argue about its contracts, but not easily that unknown users are protected users.",
+        "## Polymarket went first, and Spain has fined without a licence",
+        "Kalshi is not the first prediction market to be shown the door. Polymarket was banned earlier this year over player-protection concerns, establishing the precedent that Argentina would treat these platforms through a gambling lens. Kalshi's arrival, or persistence, after that decision left it exposed to the same treatment with an additional layer of defiance attached.",
+        "Europe offers little comfort either. The region is mostly hostile to prediction markets, even though some EU members have signed a collaborative agreement, and Spain recently imposed a €5 million penalty, about £4.2 million, for operating without a licence. The pattern is not uniform, but the direction of travel among gambling regulators is hard to miss.",
+        "For Kalshi, the Argentine block turns a semantic argument into an operational one. Calling a contract an investment may work in one jurisdiction; in another, the absence of a licence, a .bet.ar domain and robust checks is enough to close the site. The label on the product matters less than the law of the place where the customer sits.",
         "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/southamerica/2026/12/15/argentina-kalshi-block/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
       ],
       "zh-TW": [
-        "Argentina has declared Kalshi an illegal gambling operator, as per the Specialised Prosecutor’s Office for Gambling (FEJA). First reported by SBC Noticias, a nationwide blocking order against the prediction markets platform has been ordered by Juan Rozas, President of FEJA. This followed a court ruling by Judge Maria Araceli Martinez who also told the National […]",
+        "一個網址成了證據的一部分。Kalshi 在阿根廷以通用 .com 網域營運，而不是使用規定的 .bet.ar 後綴。這個小細節濃縮了一場更大的分類之爭：預測市場究竟是金融投資，還是換了名字的博弈？阿根廷如今用最直接的方式給出了答案。",
+        "阿根廷已宣布 Kalshi 為非法博弈營運商。與美國把預測市場視為金融投資不同，阿根廷把它們歸入博弈。一旦採用這個分類，其餘結論便如機械般接踵而至：博弈營運商需要本地牌照、合規網域與玩家保護，而 Kalshi 被指這幾樣必需品一樣都沒有。",
+        "## FEJA 下令封鎖，ENACOM 被要求執行",
+        "這項宣布來自博弈專責檢察辦公室 FEJA。其主席 Juan Rozas 下令全國封鎖，法官 Maria Araceli Martinez 則指示通訊監管機構 ENACOM 禁止所有對該平台的互聯網存取。這不是警告信，也不是要求把某項產品做地理封鎖，而是一次全國性的拒之門外。",
+        "案件由阿根廷賭場協會 CASCBA 啟動，指 Kalshi 沒有布宜諾斯艾利斯市彩票機構 LOTBA 的牌照。這個起點值得留意：爭議並非始於一場關於市場設計的抽象辯論，而是持牌業界主張，有未持牌對手在它的受監管地盤內營運。",
+        "FEJA 把 Kalshi 形容為隱蔽的線上投注網站。「隱蔽」一詞份量不輕，它暗示問題不只是欠缺許可，而是檢方認為其呈現方式把投注包裝成別的東西。分類因此既是法律基礎，也是對公眾傳達的訊息。",
+        "## 牌照、網域與身分查核，全部缺席",
+        "列在 Kalshi 名下的缺失，恰好是一張阿根廷監管期望的清單：在接受任何投注之前應具備什麼。它沒有本地牌照，也因此不可能取得 .bet.ar 網域。通用 .com 地址於是既是症狀、也是訊號——這個網站從未進入本地發牌制度，自然拿不到制度規定的身分標記。",
+        "FEJA 亦指平台欠缺全面的身分與年齡驗證。對監管者而言，這很少只是技術細節。驗證是玩家保護變得可執行的位置，把受監督的市場與敞開的大門區分開來。平台可以爭論合約的性質，卻很難主張身分不明的用戶是受保護的用戶。",
+        "## Polymarket 已先被逐，西班牙亦曾重罰無牌營運",
+        "Kalshi 不是第一個被請走的預測市場。Polymarket 今年較早時已因玩家保護疑慮被禁，確立了阿根廷會以博弈角度處理這類平台的先例。在該決定之後，Kalshi 仍然出現或持續營運，便令它暴露在同一待遇之下，還多了一層對抗的色彩。",
+        "歐洲也提供不了多少安慰。該地區大多對預測市場抱敵意，儘管部分歐盟成員國已簽署合作協議；西班牙最近更就無牌營運處以 500 萬歐元、約 420 萬英鎊的罰款。各地做法並不一致，但博弈監管者的方向已相當清楚。",
+        "對 Kalshi 而言，阿根廷的封鎖把一場語意之爭變成營運現實。把合約稱為投資，在一個司法管轄區或許行得通；在另一個地方，沒有牌照、沒有 .bet.ar 網域、查核又不足，已足以令網站被關上。產品貼什麼標籤，不及客戶所在地的法律重要。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/southamerica/2026/12/15/argentina-kalshi-block/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Argentina has declared Kalshi an illegal gambling operator, as per the Specialised Prosecutor’s Office for Gambling (FEJA). First reported by SBC Noticias, a nationwide blocking order against the prediction markets platform has been ordered by Juan Rozas, President of FEJA. This followed a court ruling by Judge Maria Araceli Martinez who also told the National […]",
+        "一个网址成了证据的一部分。Kalshi 在阿根廷以通用 .com 域名运营，而不是使用规定的 .bet.ar 后缀。这个小细节浓缩了一场更大的分类之争：预测市场究竟是金融投资，还是换了名字的博弈？阿根廷如今用最直接的方式给出了答案。",
+        "阿根廷已宣布 Kalshi 为非法博弈运营商。与美国把预测市场视为金融投资不同，阿根廷把它们归入博弈。一旦采用这个分类，其余结论便如机械般接踵而至：博弈运营商需要本地牌照、合规域名与玩家保护，而 Kalshi 被指这几样必需品一样都没有。",
+        "## FEJA 下令封锁，ENACOM 被要求执行",
+        "这项宣布来自博弈专责检察办公室 FEJA。其主席 Juan Rozas 下令全国封锁，法官 Maria Araceli Martinez 则指示通讯监管机构 ENACOM 禁止所有对该平台的互联网存取。这不是警告信，也不是要求把某项产品做地理封锁，而是一次全国性的拒之门外。",
+        "案件由阿根廷赌场协会 CASCBA 启动，指 Kalshi 没有布宜诺斯艾利斯市彩票机构 LOTBA 的牌照。这个起点值得留意：争议并非始于一场关于市场设计的抽象辩论，而是持牌业界主张，有未持牌对手在它的受监管地盘内运营。",
+        "FEJA 把 Kalshi 形容为隐蔽的线上投注网站。“隐蔽”一词分量不轻，它暗示问题不只是欠缺许可，而是检方认为其呈现方式把投注包装成别的东西。分类因此既是法律基础，也是对公众传达的信息。",
+        "## 牌照、域名与身份查核，全部缺席",
+        "列在 Kalshi 名下的缺失，恰好是一张阿根廷监管期望的清单：在接受任何投注之前应具备什么。它没有本地牌照，也因此不可能取得 .bet.ar 域名。通用 .com 地址于是既是症状、也是信号——这个网站从未进入本地发牌制度，自然拿不到制度规定的身份标记。",
+        "FEJA 亦指平台欠缺全面的身份与年龄验证。对监管者而言，这很少只是技术细节。验证是玩家保护变得可执行的位置，把受监督的市场与敞开的大门区分开来。平台可以争论合约的性质，却很难主张身份不明的用户是受保护的用户。",
+        "## Polymarket 已先被逐，西班牙亦曾重罚无牌运营",
+        "Kalshi 不是第一个被请走的预测市场。Polymarket 今年较早时已因玩家保护疑虑被禁，确立了阿根廷会以博弈角度处理这类平台的先例。在该决定之后，Kalshi 仍然出现或持续运营，便令它暴露在同一待遇之下，还多了一层对抗的色彩。",
+        "欧洲也提供不了多少安慰。该地区大多对预测市场抱敌意，尽管部分欧盟成员国已签署合作协议；西班牙最近更就无牌运营处以 500 万欧元、约 420 万英镑的罚款。各地做法并不一致，但博弈监管者的方向已相当清楚。",
+        "对 Kalshi 而言，阿根廷的封锁把一场语义之争变成运营现实。把合约称为投资，在一个司法管辖区或许行得通；在另一个地方，没有牌照、没有 .bet.ar 域名、查核又不足，已足以令网站被关上。产品贴什么标签，不及客户所在地的法律重要。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/southamerica/2026/12/15/argentina-kalshi-block/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/23548946/"
   },
   {
     "slug": "cherki-s-perfect-response-serves-as-reminder-of-magical-talent",
@@ -1102,7 +1240,7 @@ window.ARTICLES_DATA = [
     "date": "2026-12-15",
     "readTime": 1,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/7594190/pexels-photo-7594190.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/32190700/pexels-photo-32190700.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cqdj1vzym0rpo",
     "sourceName": "BBC Sport",
@@ -1111,8 +1249,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Cherki's perfect response serves as reminder of magical talent",
-      "zh-TW": "Cherki's perfect response serves as reminder of magical talent",
-      "zh-CN": "Cherki's perfect response serves as reminder of magical talent"
+      "zh-TW": "切爾基完美回應，再次提醒所有人他的魔術天賦",
+      "zh-CN": "谢尔基完美回应，再次提醒所有人他的魔术天赋"
     },
     "kicker": {
       "en": "LATEST",
@@ -1120,24 +1258,49 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "After a spell on the sidelines, Rayan Cherki showcased his talent as holders Manchester City swept Bradford City aside to reach the Carabao Cup semi-finals.",
-      "zh-TW": "After a spell on the sidelines, Rayan Cherki showcased his talent as holders Manchester City swept Bradford City aside to reach the Carabao Cup semi-finals.",
-      "zh-CN": "After a spell on the sidelines, Rayan Cherki showcased his talent as holders Manchester City swept Bradford City aside to reach the Carabao Cup semi-finals."
+      "en": "Rayan Cherki marked his return to Manchester City's starting line-up with a goal and three assists in a 5-0 Carabao Cup win over Bradford City.",
+      "zh-TW": "切爾基重返曼城先發便交出1球3助攻，帶領球隊在聯賽盃8強5比0大勝布拉福德城。",
+      "zh-CN": "谢尔基重返曼城首发便交出1球3助攻，带领球队在联赛杯四分之一决赛5比0大胜布拉德福德城。"
     },
     "body": {
       "en": [
-        "After a spell on the sidelines, Rayan Cherki showcased his talent as holders Manchester City swept Bradford City aside to reach the Carabao Cup semi-finals.",
+        "Rayan Cherki did not need long to make his point. Back in Manchester City's starting line-up after being left out, the 23-year-old French midfielder scored once and set up three more as the holders beat League One Bradford City 5-0 on Tuesday night to reach the Carabao Cup semi-finals. Whatever the debate about his habits, Cherki can bend a match around his imagination.",
+        "The context needs stating plainly. Bradford conceded in the third minute and had a man sent off in the seventh, leaving them to play almost the entire tie with ten men. That caveat explains the scoreline more than it explains Cherki: plenty of players look comfortable when a game opens up, far fewer keep choosing the pass or shot that makes the opening wider.",
+        "## A curled finish, three assists and a standing ovation",
+        "Cherki's goal came after half-time, curled into the top corner with the ease that has become his signature. Add his three assists and he was directly involved in four of City's five goals, taking his season tally to 10 in all competitions. When he was substituted with about 10 minutes remaining, the applause followed him off. The crowd had seen both the talent and the response.",
+        "That response mattered because of what came before it. Coach Enzo Maresca left Cherki out of the league match at Arsenal on 29 November, saying he had been unhappy with the midfielder in training. Cherki then came off the bench against Brentford and Barcelona before starting again here. Afterwards, he described football as more than a chance to perform; it is his life, something he gives for his teammates, and he was delighted with the night. Shay Given and Michael Brown both praised the freedom and skill in his play, the sense that he treats tight spaces as an invitation rather than a warning.",
+        "Maresca, though, was careful not to turn one evening into a full pardon. He called the episode small, said he admires Cherki's talent, and stressed that everyone is equal and must work every day at a big club. Cherki was good tonight, in Maresca's view, but he has to be good every day, with the team first.",
+        "## Foden lasted the distance while Cherki stole the argument",
+        "There were other encouraging notes for City. Rico Lewis and Rayan Ait-Nouri also scored, substitute goalkeeper Geronimo Rulli kept a clean sheet, and Vitor Reis drew praise. Phil Foden made his first start in seven matches and completed his first 90 minutes since October against Brighton, although he did not score and put a late chance into the side netting. His season has been stop-start: City have played 2,250 minutes, Foden 961 of them, and he has lost his England place. With a contract running to 2030, Wayne Rooney has suggested he would consider a move for more minutes if he were in Foden's position.",
+        "So Tuesday solved one problem and sharpened another. City are into the semi-finals, Cherki has answered his omission in the loudest available way, and Foden has at least put a full match back into his legs. Next comes Hull City at home in the league on Saturday at 15:00 GMT, and with Enzo Fernandez returning, Maresca must decide whether Cherki's brilliance has earned him the shirt again or whether the lesson still has another chapter.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/cqdj1vzym0rpo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "After a spell on the sidelines, Rayan Cherki showcased his talent as holders Manchester City swept Bradford City aside to reach the Carabao Cup semi-finals.",
+        "切爾基沒有花太久，就把話說清楚了。這位23歲法國中場在被排除在先發之外後重返曼城正選陣容，週二晚聯賽盃8強交出1球3助攻，帶領衛冕軍5比0大勝英甲布拉福德城，晉級4強。這是一場會把選人爭論拉回原點的演出：無論外界如何討論他的日常習慣，切爾基就是有本事用想像力改變一場比賽的形狀。",
+        "背景也必須講明白。布拉福德城第3分鐘先失球，第7分鐘又有人被逐出場，幾乎整場只能以10人應戰。一場對低組別球隊的盃賽8強，開局不久便人數佔優，本來就不是檢驗曼城控制力的公平試題。不過，這個但書能解釋比分，卻解釋不了切爾基。很多球員能在比賽打開後踢得舒服，少數人才會不斷選出那腳讓空間變得更大的傳球或射門。",
+        "## 一記捲射、三次助攻，還有全場起立鼓掌",
+        "切爾基的入球出現在下半場，他把球捲進球門上角，輕鬆得像招牌動作。再加上3次助攻，曼城5個入球裡有4個與他直接有關，本季各項賽事參與入球也累積到10個。比賽剩下約10分鐘他被換下時，掌聲一路陪他走出場邊。對一名先發位置不久前才受質疑的球員來說，這次起立鼓掌本身就是訊息：球迷同時看見了天賦，也看見了回應。",
+        "這次回應之所以重要，是因為前因擺在那裡。教練馬雷斯卡在11月29日作客阿森納的聯賽把切爾基排除在外，並表示不滿意他在訓練中的表現。其後切爾基先後在對布倫特福德與巴塞隆納時後備上陣，這場才重返先發。賽後他形容，足球不只是表演的機會，而是他的生活，他願意為隊友付出，也對這一晚感到非常高興。吉文與米高·布朗都稱讚他踢球的自由與技術，那種把狹窄空間當邀請、而不是警告的氣質。",
+        "不過馬雷斯卡沒有把一個晚上寫成全面特赦。他形容這只是一段小插曲，自己欣賞切爾基的天賦，但所有人地位平等，在大球會必須每天努力。照他的說法，切爾基今晚踢得好，卻必須每天都踢得好，而且球隊永遠優先。這正是圍繞切爾基的張力所在：魔術人人看得見，教練要求的卻是穩定。",
+        "## 福登踢滿全場，切爾基卻贏下選人辯論",
+        "曼城這一晚還有其他好消息。路易斯與艾特-努里同樣取得入球，後備門將魯利保持清白之身，域陀·雷斯也獲得稱讚。福登相隔7場再次先發，並踢出自10月對白禮頓以來第一場完整90分鐘，只是未能入球，尾段一次機會還射中邊網。他的球季一直斷斷續續：曼城本季已踢2,250分鐘，福登只佔961分鐘，也失去了英格蘭隊位置。他的合約到2030年，朗尼便認為，若換作自己，為了更多上陣時間會考慮離隊。",
+        "於是週二解決了一個問題，也讓另一個問題更尖銳。曼城晉級4強，切爾基用最響亮的方式回應落選，福登至少重新把一場完整比賽踢進雙腿。接下來是週六格林尼治時間15:00主場對侯城的聯賽；隨著安素·費南迪斯回歸，馬雷斯卡必須決定，切爾基的光芒是否已足夠讓他再次穿上先發球衣，還是這堂課還有下一章。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cqdj1vzym0rpo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "After a spell on the sidelines, Rayan Cherki showcased his talent as holders Manchester City swept Bradford City aside to reach the Carabao Cup semi-finals.",
+        "谢尔基没有花太久，就把话说清楚了。这位23岁法国中场在被排除在首发之外后重返曼城首发阵容，周二晚联赛杯四分之一决赛交出1球3助攻，带领卫冕冠军5比0大胜英甲布拉德福德城，晋级四强。这是一场会把选人争论拉回原点的演出：无论外界如何讨论他的日常习惯，谢尔基就是有本事用想象力改变一场比赛的形状。",
+        "背景也必须讲明白。布拉德福德城第3分钟先失球，第7分钟又有人被罚下，几乎整场只能以10人应战。一场对低级别球队的杯赛四分之一决赛，开局不久便人数占优，本来就不是检验曼城控制力的公平试题。不过，这个但书能解释比分，却解释不了谢尔基。很多球员能在比赛打开后踢得舒服，少数人才会不断选出那脚让空间变得更大的传球或射门。",
+        "## 一记弧线球、三次助攻，还有全场起立鼓掌",
+        "谢尔基的进球出现在下半场，他把球兜进球门上角，轻松得像招牌动作。再加上3次助攻，曼城5个进球里有4个与他直接有关，本赛季各项赛事参与进球也累积到10个。比赛剩下约10分钟他被换下时，掌声一路陪他走出场边。对一名首发位置不久前才受质疑的球员来说，这次起立鼓掌本身就是信息：球迷同时看见了天赋，也看见了回应。",
+        "这次回应之所以重要，是因为前因摆在那里。教练马雷斯卡在11月29日客场对阿森纳的联赛把谢尔基排除在外，并表示不满意他在训练中的表现。其后谢尔基先后在对布伦特福德与巴塞罗那时替补上阵，这场才重返首发。赛后他形容，足球不只是表演的机会，而是他的生活，他愿意为队友付出，也对这一晚感到非常高兴。吉文与迈克尔·布朗都称赞他踢球的自由与技术，那种把狭窄空间当邀请、而不是警告的气质。",
+        "不过马雷斯卡没有把一个晚上写成全面特赦。他形容这只是一段小插曲，自己欣赏谢尔基的天赋，但所有人地位平等，在大俱乐部必须每天努力。照他的说法，谢尔基今晚踢得好，却必须每天都踢得好，而且球队永远优先。这正是围绕谢尔基的张力所在：魔术人人看得见，教练要求的却是稳定。",
+        "## 福登踢满全场，谢尔基却赢下选人辩论",
+        "曼城这一晚还有其他好消息。刘易斯与艾特-努里同样取得进球，替补门将鲁利保持零封，维托尔·雷斯也获得称赞。福登相隔7场再次首发，并踢出自10月对布莱顿以来第一场完整90分钟，只是未能进球，尾段一次机会还射中边网。他的赛季一直断断续续：曼城本赛季已踢2,250分钟，福登只占961分钟，也失去了英格兰队位置。他的合同到2030年，鲁尼便认为，若换作自己，为了更多出场时间会考虑离队。",
+        "于是周二解决了一个问题，也让另一个问题更尖锐。曼城晋级四强，谢尔基用最响亮的方式回应落选，福登至少重新把一场完整比赛踢进双腿。接下来是周六格林尼治时间15:00主场对赫尔城的联赛；随着恩佐·费尔南德斯回归，马雷斯卡必须决定，谢尔基的光芒是否已足够让他再次穿上首发球衣，还是这堂课还有下一章。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cqdj1vzym0rpo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/32190700/"
   },
   {
     "slug": "teenager-self-becomes-second-youngest-main-draw-winner",
@@ -1147,7 +1310,7 @@ window.ARTICLES_DATA = [
     "date": "2026-12-15",
     "readTime": 1,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/13179775/pexels-photo-13179775.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/32254049/pexels-photo-32254049.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/darts/articles/c65y1n08nz57o",
     "sourceName": "BBC Sport",
@@ -1156,8 +1319,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Teenager Self becomes second-youngest main-draw winner",
-      "zh-TW": "Teenager Self becomes second-youngest main-draw winner",
-      "zh-CN": "Teenager Self becomes second-youngest main-draw winner"
+      "zh-TW": "17歲塞爾夫，成飛鏢世錦賽主賽圈史上第二年輕勝者",
+      "zh-CN": "17岁塞尔夫，成飞镖世锦赛正赛史上第二年轻胜者"
     },
     "kicker": {
       "en": "LATEST",
@@ -1165,24 +1328,52 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Teenage sensation Archie Self becomes the second-youngest player to win in the main draw of the PDC World Championship with a sparkling display against Spain's Cristo Reyes.",
-      "zh-TW": "Teenage sensation Archie Self becomes the second-youngest player to win in the main draw of the PDC World Championship with a sparkling display against Spain's Cristo Reyes.",
-      "zh-CN": "Teenage sensation Archie Self becomes the second-youngest player to win in the main draw of the PDC World Championship with a sparkling display against Spain's Cristo Reyes."
+      "en": "Archie Self, 17, beat Cristo Reyes 3-1 on his PDC World Championship debut to become the second-youngest main-draw winner in the event's history.",
+      "zh-TW": "17歲塞爾夫在PDC飛鏢世錦賽首秀以3比1擊敗雷耶斯，成為主賽圈史上第二年輕的勝者。",
+      "zh-CN": "17岁塞尔夫在PDC飞镖世锦赛首秀以3比1击败雷耶斯，成为正赛史上第二年轻的胜者。"
     },
     "body": {
       "en": [
-        "Teenage sensation Archie Self becomes the second-youngest player to win in the main draw of the PDC World Championship with a sparkling display against Spain's Cristo Reyes.",
+        "Seventeen years and 28 days. That is the age Archie Self will carry in the record books after a debut that refused to behave like one. On Tuesday at Alexandra Palace, the teenager from West Berkshire beat Spain's Cristo Reyes 3-1 in the PDC World Championship, becoming the second-youngest player ever to win a main-draw match at the tournament. Self turned a first night usually about survival into a statement of belonging.",
+        "The name above him tells you how high the bar sits. Luke Littler was 16 years and 333 days old when he beat Christian Kist in December 2023, still the youngest main-draw winner. There is a footnote that matters, too: Max Hopp won a preliminary match at 16 in 2013 but then lost in the first round, so his win does not count as a main-draw victory.",
+        "## Only Littler stands ahead of him",
+        "His numbers backed up the occasion. Self hit five 180s and checked out at 40.74%, figures that suggest composure rather than a hot streak carried by adrenaline. He said the experience was unbelievable and the crowd hard to describe, adding that he had not felt nervous in the third set. Perhaps the most telling part was his insistence that he wants to be himself, not the next Littler. At an age when comparisons arrive before the darts have even been retrieved from the board, that is a healthy kind of stubbornness.",
+        "The timeline makes the debut feel less like a sudden arrival and more like a second chapter. In October, Self became the youngest player to hit a televised nine-darter, breaking a record previously held by Littler. A nine-darter is darts' perfect leg; doing it on television before turning 18 announced his ceiling. Winning at Alexandra Palace showed he can also manage sets, pauses, noise and expectation.",
+        "## A nine-darter in October, a main-stage win now",
+        "That distinction is why the Reyes result carries weight beyond the age record. Plenty of young players can produce a burst; fewer can close. Self's checkout rate points to a player who finished his chances instead of merely creating them, and his calm third set suggests the match did not speed up on him when the finish line came into view.",
+        "## Next comes Hunt, the man who removed Clayton",
+        "His reward is a meeting with Joe Hunt for a place in round three, and Hunt arrives with a giant-killing of his own. The 34-year-old, ranked 82nd in the world and a Challenge Tour player, marked his debut by beating fifth seed Jonny Clayton 3-2. Hunt led 2-0, watched Clayton level, then broke in the deciding set and finished on double 16. He hit only one 180 to Clayton's seven and had the lower average, yet won the legs that mattered most. Clayton had been among the favourites for the Sid Waddell Trophy on 4 January, which underlines how abruptly this championship can rearrange its story.",
+        "Elsewhere, Hood, Gurney, Soutar, Searle, Manby and Heta also won, but the night belonged to the youngest name on the list. Self says he does not want to be Littler; against Hunt, a player who has just proved that averages do not always decide matches, he gets his first chance to show what being Archie Self looks like under pressure.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/darts/articles/c65y1n08nz57o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Teenage sensation Archie Self becomes the second-youngest player to win in the main draw of the PDC World Championship with a sparkling display against Spain's Cristo Reyes.",
+        "17歲又28天。這是塞爾夫將被寫進紀錄冊的年紀，而他的首秀一點也不像首秀。週二在亞歷山德拉宮，這名來自西伯克郡的少年在PDC飛鏢世錦賽以3比1擊敗西班牙的雷耶斯，成為這項賽事主賽圈史上第二年輕的勝者。第一次站上那個舞台，通常只求生存；塞爾夫卻把這一晚踢成了屬於這裡的宣言。",
+        "排在他前面的名字，足以說明門檻有多高。利特勒在2023年12月擊敗基斯特時只有16歲又333天，仍是最年輕的主賽圈勝者。這裡還有一個重要的註腳：霍普2013年16歲時贏過一場預賽，但隨後在首輪落敗，因此那場勝利不算主賽圈勝仗。於是塞爾夫夾在一個現代現象與一條技術細節之間；對17歲的他來說，這是很好的自我介紹位置。",
+        "## 排在他前面的，只有利特勒",
+        "他的數據也撐得起這個場合。塞爾夫打出5次180，結鏢成功率40.74%，這些數字顯示的是沉著，而不是靠腎上腺素燒出的一段手感。他形容這段經歷難以置信，現場氣氛難以言喻，又說自己在第三盤並不緊張。或許最值得記住的是他的堅持：他想做自己，不想成為下一個利特勒。在鏢還未從鏢靶拔下、比較已經先到的年紀，這種固執很健康。",
+        "把時間線拉開，這場首秀便不像突然冒起，更像第二章。今年10月，塞爾夫成為史上最年輕打出電視轉播九鏢滿分的選手，打破利特勒保持的紀錄。九鏢滿分是飛鏢的完美一局，九鏢完成、毫不浪費；未滿18歲便在電視鏡頭前做到，宣告的是他的上限。而在亞歷山德拉宮贏球，宣告的是另一件事：他能處理盤數、停頓、噪音與期待，那些不華麗卻決定天賦能否在這項賽事活下去的機械部分。",
+        "## 十月九鏢破紀錄，這次在主舞台贏球",
+        "正因如此，對雷耶斯這一勝的分量不只在年齡紀錄。很多年輕選手能打出一波爆發，少數人能完成收尾。塞爾夫的結鏢率顯示他不只是製造機會，而是把機會寫完；第三盤的冷靜也說明，當終點線進入視野，比賽沒有在他面前突然加速。紀錄會帶來關注，但對手真正會研究的，是他贏球的方式。",
+        "## 下一關，是剛淘汰克萊頓的亨特",
+        "他的獎勵，是與亨特爭奪第三輪席位，而亨特自己也剛完成一次以下犯上。這名34歲、世界排名第82位的挑戰巡迴賽選手，在首秀以3比2擊敗5號種子克萊頓。亨特先領先2比0，被克萊頓追平後，在決勝盤完成破發，並以雙倍16收尾。他全場只有1次180，克萊頓有7次，平均分也較低，卻贏下最重要的幾局。克萊頓原本是1月4日席德·瓦德爾獎盃的熱門之一，這也提醒所有人，這項世錦賽改寫故事的速度有多快。",
+        "其他賽果方面，胡德、格尼、蘇塔、瑟爾、曼比與赫塔同樣贏球，但這一晚屬於名單上最年輕的名字。塞爾夫說他不想成為利特勒；面對剛證明平均分不一定決定勝負的亨特，他將第一次有機會展示，在壓力之下做阿奇·塞爾夫是甚麼模樣。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/darts/articles/c65y1n08nz57o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Teenage sensation Archie Self becomes the second-youngest player to win in the main draw of the PDC World Championship with a sparkling display against Spain's Cristo Reyes.",
+        "17岁又28天。这是塞尔夫将被写进纪录册的年纪，而他的首秀一点也不像首秀。周二在亚历山德拉宫，这名来自西伯克郡的少年在PDC飞镖世锦赛以3比1击败西班牙的雷耶斯，成为这项赛事正赛史上第二年轻的胜者。第一次站上那个舞台，通常只求生存；塞尔夫却把这一晚打成了属于这里的宣言。",
+        "排在他前面的名字，足以说明门槛有多高。利特勒在2023年12月击败基斯特时只有16岁又333天，仍是最年轻的正赛胜者。这里还有一个重要的注脚：霍普2013年16岁时赢过一场预赛，但随后在首轮落败，因此那场胜利不算正赛胜仗。于是塞尔夫夹在一个现代现象与一条技术细节之间；对17岁的他来说，这是很好的自我介绍位置。",
+        "## 排在他前面的，只有利特勒",
+        "他的数据也撑得起这个场合。塞尔夫打出5次180，结镖成功率40.74%，这些数字显示的是沉着，而不是靠肾上腺素烧出的一段手感。他形容这段经历难以置信，现场气氛难以言喻，又说自己在第三盘并不紧张。或许最值得记住的是他的坚持：他想做自己，不想成为下一个利特勒。在镖还未从镖靶拔下、比较已经先到的年纪，这种固执很健康。",
+        "把时间线拉开，这场首秀便不像突然冒起，更像第二章。今年10月，塞尔夫成为史上最年轻打出电视转播九镖满分的选手，打破利特勒保持的纪录。九镖满分是飞镖的完美一局，九镖完成、毫不浪费；未满18岁便在电视镜头前做到，宣告的是他的上限。而在亚历山德拉宫赢球，宣告的是另一件事：他能处理盘数、停顿、噪音与期待，那些不华丽却决定天赋能否在这项赛事活下去的机械部分。",
+        "## 十月九镖破纪录，这次在主舞台赢球",
+        "正因如此，对雷耶斯这一胜的分量不只在年龄纪录。很多年轻选手能打出一波爆发，少数人能完成收尾。塞尔夫的结镖率显示他不只是制造机会，而是把机会写完；第三盘的冷静也说明，当终点线进入视野，比赛没有在他面前突然加速。纪录会带来关注，但对手真正会研究的，是他赢球的方式。",
+        "## 下一关，是刚淘汰克莱顿的亨特",
+        "他的奖励，是与亨特争夺第三轮席位，而亨特自己也刚完成一次以下犯上。这名34岁、世界排名第82位的挑战巡回赛选手，在首秀以3比2击败5号种子克莱顿。亨特先领先2比0，被克莱顿追平后，在决胜盘完成破发，并以双倍16收尾。他全场只有1次180，克莱顿有7次，平均分也较低，却赢下最重要的几局。克莱顿原本是1月4日西德·沃德尔奖杯的热门之一，这也提醒所有人，这项世锦赛改写故事的速度有多快。",
+        "其他赛果方面，胡德、格尼、苏塔、塞尔、曼比与赫塔同样赢球，但这一晚属于名单上最年轻的名字。塞尔夫说他不想成为利特勒；面对刚证明平均分不一定决定胜负的亨特，他将第一次有机会展示，在压力之下做阿奇·塞尔夫是什么模样。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/darts/articles/c65y1n08nz57o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/32254049/"
   },
   {
     "slug": "west-ham-co-owner-sullivan-faces-new-sexual-misconduct-claims",
@@ -1192,17 +1383,17 @@ window.ARTICLES_DATA = [
     "date": "2026-12-15",
     "readTime": 1,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/3657154/pexels-photo-3657154.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/28798490/pexels-photo-28798490.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo",
-    "sourceName": "BBC Sport",
+    "sourceName": "BBC News",
     "tags": [
       "sports-betting"
     ],
     "title": {
       "en": "West Ham co-owner Sullivan faces new sexual misconduct claims",
-      "zh-TW": "West Ham co-owner Sullivan faces new sexual misconduct claims",
-      "zh-CN": "West Ham co-owner Sullivan faces new sexual misconduct claims"
+      "zh-TW": "西漢姆聯共同班主蘇利文面對新增性不當行為指控",
+      "zh-CN": "西汉姆联共同老板沙利文面临新增性不当行为指控"
     },
     "kicker": {
       "en": "LATEST",
@@ -1210,69 +1401,55 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies.",
-      "zh-TW": "The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies.",
-      "zh-CN": "The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies."
+      "en": "Twelve more women have alleged sexual misconduct by West Ham co-owner David Sullivan, taking the total to 19. Sullivan denies all the allegations.",
+      "zh-TW": "再有12名女性指控西漢姆聯共同班主蘇利文涉及性不當行為，總數增至19人；蘇利文否認所有指控。",
+      "zh-CN": "再有12名女性指控西汉姆联共同老板沙利文涉及性不当行为，总数增至19人；沙利文否认所有指控。"
     },
     "body": {
       "en": [
-        "The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies.",
-        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+        "Twelve more women have come forward with allegations of sexual misconduct against West Ham co-owner David Sullivan, and Sullivan has denied the claims in full. The new accounts, gathered in a joint investigation, take the total number of women alleging sexual misconduct, abuse or predatory behaviour by the 77-year-old to 19. The allegations concern the 1980s and 1990s and have not been tested in court; Sullivan says they are false.",
+        "The first investigation, published in June, featured seven women. The 12 additional women came forward after that report, and some said they decided to speak after Sullivan described the June claims as lies. Most of the claimants were in their late teens or twenties at the time of the alleged incidents, and many were working in modelling.",
+        "## Nineteen women in total, allegations spanning two decades",
+        "In general terms, the women allege non-consensual sexual acts, sexual assault and touching, the use of job or modelling advertisements as a pretext for meetings, and pressure applied through power and career opportunities. Those are allegations, not findings. The reporters involved say they checked some details through confidants, archives, property records and personal documents, while also acknowledging that historical allegations about private encounters can be hard to verify. No criminal conviction or court finding against Sullivan has been reported.",
+        "That distinction matters. A pattern of similar accounts can justify formal investigation, but it is not a verdict; equally, a firm denial does not by itself close the questions raised.",
+        "## Sullivan's denial, and the legal action that followed",
+        "Sullivan denies ever engaging in non-consensual, exploitative or predatory sexual activity. He describes the claims as uncorroborated false historical allegations dating back 28 to 46 years, and his lawyers dispute details in the accounts. He dropped a bid for an interim injunction, and in September, after being approached about the reporting, he sued for £150 million in a defamation claim concerning an investigative programme. The size of that claim underlines how contested every part of this story remains.",
+        "Earlier this year, after the first claims were published, Sullivan resigned as West Ham's joint-chair. He remains a co-owner with a 40% stake, although he is no longer the club's largest single shareholder after Daniel Kretinsky increased his holding. He has stepped back from the chairmanship while remaining a major owner facing allegations from decades before his time at the club.",
+        "## The FA investigation and the regulator's position",
+        "The Football Association has been conducting a safeguarding investigation since 2023, during which Sullivan has been barred from involvement with West Ham's women's and youth teams. He says he accepted that restriction for a quiet life. The FA has not commented on the individual case. The Independent Football Regulator is understood to be looking at the matter but is not yet assessing Sullivan's suitability; it would have powers to act if it chose to make such an assessment.",
+        "West Ham say there have been no complaints about Sullivan's conduct during his 17 years at the club and point to robust safeguarding arrangements. For now, the public record holds three things at once: 19 women alleging serious misconduct, a complete denial from the man accused, and oversight bodies whose conclusions, if they reach any, have yet to be made public.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC News original report →</a></div>"
       ],
       "zh-TW": [
-        "The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies.",
-        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+        "再有12名女性提出指控，指西漢姆聯共同班主大衛·蘇利文涉及性不當行為；蘇利文則全盤否認。這些在一項聯合調查中收集的新說法，令指控這名77歲商人涉及性不當行為、性虐待或掠奪式行為的女性總數增至19人。相關指控涉及1980至1990年代，尚未經法庭檢驗；蘇利文稱指控並不屬實。",
+        "今年6月發表的首輪調查訪問了7名女性。其後再有12名女性站出來，其中一些人表示，是在蘇利文把6月的指控形容為謊言後，才決定開口。提出指控者大多在事發時處於十多歲後期至二十多歲，許多人當時從事模特兒工作。她們的說法橫跨一段時期，而在那段時間，蘇利文在她們試圖建立事業的行業與社交圈子裡握有相當權力。",
+        "## 指控者增至19人，說法橫跨兩個年代",
+        "概括而言，這些女性指控的內容包括未經同意的性行為、性侵犯與觸摸、以工作或模特兒招聘廣告作為見面藉口，以及利用權力與事業機會施壓。這些是尚待證實的指控，並非已確立的結論。參與調查的記者表示，他們曾透過知情者、檔案、物業紀錄與個人文件核對部分細節，同時承認，涉及私人會面的歷史指控往往難以核實。目前未有蘇利文因此被刑事定罪或經法庭裁定的報導。",
+        "這個區別對讀者與現正介入的機構都重要。多個相似說法構成的模式，可以成為嚴格審視與正式調查的理由，但不等同判決。同樣地，無論否認的措辭多麼堅決，本身也不足以結束這些問題。現階段存在的，是多項指控、一份全盤否認，以及數個未必能給出權威答案的程序。",
+        "## 蘇利文的否認，以及隨之而來的法律行動",
+        "蘇利文否認自己曾進行任何未經同意、剝削性或掠奪式的性活動。他把這些說法形容為未經佐證的虛假歷史指控，涉及28至46年前的事；他的律師亦對說法中的細節提出爭議。他已撤回申請臨時禁制令的行動；今年9月，在被接觸查詢相關報導後，他圍繞一檔調查節目提出1.5億英鎊的誹謗訴訟。索償金額之大，也顯示這宗事件的每一部分仍充滿爭議。",
+        "今年較早時，在首輪指控發表後，蘇利文辭去西漢姆聯聯合主席職務。他仍持有40%股權，是球會共同班主；不過在克雷廷斯基增持後，他已不再是最大單一股東。這形成一個不尋常的管治局面：一名已退出主席位置的人，仍是主要班主，同時面對早於他入主球會數十年的指控。",
+        "## 足總調查與獨立監管機構的立場",
+        "英格蘭足球總會自2023年起進行一項保障調查，期間蘇利文被禁止參與西漢姆聯女子隊與青年隊事務。他表示，自己接受限制是為了換取清靜。足總未有就個別個案置評。獨立足球監管機構據悉正留意事件，但尚未評估蘇利文是否適任；若決定進行評估，該機構擁有採取行動的權力。",
+        "西漢姆聯表示，蘇利文在球會17年間，未曾有人就其行為提出投訴，並指出球會設有嚴謹的保障安排。目前公開紀錄同時存在三件事：19名女性提出嚴重不當行為指控、被指控者全盤否認，以及監管機構尚未公開任何結論——如果它們最終會得出結論的話。",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies.",
-        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+        "再有12名女性提出指控，指西汉姆联共同老板大卫·沙利文涉及性不当行为；沙利文则全盘否认。这些在一项联合调查中收集的新说法，令指控这名77岁商人涉及性不当行为、性虐待或掠夺式行为的女性总数增至19人。相关指控涉及1980至1990年代，尚未经法庭检验；沙利文称指控并不属实。",
+        "今年6月发表的首轮调查访问了7名女性。其后又有12名女性站出来，其中一些人表示，是在沙利文把6月的指控形容为谎言后，才决定开口。提出指控者大多在事发时处于十多岁后期至二十多岁，许多人当时从事模特工作。她们的说法横跨一段时期，而在那段时间，沙利文在她们试图建立事业的行业与社交圈子里握有相当权力。",
+        "## 指控者增至19人，说法横跨两个年代",
+        "概括而言，这些女性指控的内容包括未经同意的性行为、性侵犯与触摸、以工作或模特招聘广告作为见面借口，以及利用权力与事业机会施压。这些是尚待证实的指控，并非已确立的结论。参与调查的记者表示，他们曾透过知情者、档案、物业纪录与个人文件核对部分细节，同时承认，涉及私人会面的历史指控往往难以核实。目前未有沙利文因此被刑事定罪或经法庭裁定的报道。",
+        "这个区别对读者与现正介入的机构都重要。多个相似说法构成的模式，可以成为严格审视与正式调查的理由，但不等同判决。同样地，无论否认的措辞多么坚决，本身也不足以结束这些问题。现阶段存在的，是多项指控、一份全盘否认，以及数个未必能给出权威答案的程序。",
+        "## 沙利文的否认，以及随之而来的法律行动",
+        "沙利文否认自己曾进行任何未经同意、剥削性或掠夺式的性活动。他把这些说法形容为未经佐证的虚假历史指控，涉及28至46年前的事；他的律师亦对说法中的细节提出争议。他已撤回申请临时禁令的行动；今年9月，在被接触查询相关报道后，他围绕一档调查节目提出1.5亿英镑的诽谤诉讼。索赔金额之大，也显示这宗事件的每一部分仍充满争议。",
+        "今年较早时，在首轮指控发表后，沙利文辞去西汉姆联联合主席职务。他仍持有40%股权，是俱乐部共同老板；不过在克雷廷斯基增持后，他已不再是最大单一股东。这形成一个不寻常的管治局面：一名已退出主席位置的人，仍是主要老板，同时面对早于他入主俱乐部数十年的指控。",
+        "## 足总调查与独立监管机构的立场",
+        "英格兰足球总会自2023年起进行一项保障调查，期间沙利文被禁止参与西汉姆联女足与青年队事务。他表示，自己接受限制是为了换取清静。足总未有就个别个案置评。独立足球监管机构据悉正留意事件，但尚未评估沙利文是否适任；若决定进行评估，该机构拥有采取行动的权力。",
+        "西汉姆联表示，沙利文在俱乐部17年间，未曾有人就其行为提出投诉，并指出俱乐部设有严谨的保障安排。目前公开纪录同时存在三件事：19名女性提出严重不当行为指控、被指控者全盘否认，以及监管机构尚未公开任何结论——如果它们最终会得出结论的话。",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC News 原文报道 →</a></div>"
       ]
-    }
-  },
-  {
-    "slug": "gibraltar-court-clears-bally-s-intralot-takeover-of-evoke-ending-its",
-    "category": "slots-games",
-    "featured": false,
-    "breaking": false,
-    "date": "2026-12-15",
-    "readTime": 1,
-    "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
-    "affiliateId": "888casino",
-    "sourceUrl": "https://casinobeats.com/2026/12/15/gibraltar-court-clears-ballys-intralot-takeover-of-evoke-ending-its-london-listing/",
-    "sourceName": "CasinoBeats",
-    "tags": [
-      "slots-games"
-    ],
-    "title": {
-      "en": "Gibraltar court clears Bally’s Intralot takeover of evoke, ending its London listing",
-      "zh-TW": "Gibraltar court clears Bally’s Intralot takeover of evoke, ending its London listing",
-      "zh-CN": "Gibraltar court clears Bally’s Intralot takeover of evoke, ending its London listing"
     },
-    "kicker": {
-      "en": "LATEST",
-      "zh-TW": "即時快訊",
-      "zh-CN": "即时快讯"
-    },
-    "excerpt": {
-      "en": "Bally's Intralot's all-share takeover of evoke has cleared the last approval it needed, in Gibraltar. William Hill, 888 and Mr Green will pass to Athens-listed ownership, with heavy debt and possible disposals in view. The post Gibraltar court clears Bally’s...",
-      "zh-TW": "Bally's Intralot's all-share takeover of evoke has cleared the last approval it needed, in Gibraltar. William Hill, 888 and Mr Green will pass to Athens-listed ownership, with heavy debt and possible disposals in view. The post Gibraltar court clears Bally’s...",
-      "zh-CN": "Bally's Intralot's all-share takeover of evoke has cleared the last approval it needed, in Gibraltar. William Hill, 888 and Mr Green will pass to Athens-listed ownership, with heavy debt and possible disposals in view. The post Gibraltar court clears Bally’s..."
-    },
-    "body": {
-      "en": [
-        "Bally's Intralot's all-share takeover of evoke has cleared the last approval it needed, in Gibraltar. William Hill, 888 and Mr Green will pass to Athens-listed ownership, with heavy debt and possible disposals in view. The post Gibraltar court clears Bally’s Intralot takeover of evoke, ending its London listing appeared first on CasinoBeats .",
-        "<div class=\"article-callout\">Reference: <a href=\"https://casinobeats.com/2026/12/15/gibraltar-court-clears-ballys-intralot-takeover-of-evoke-ending-its-london-listing/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats original report →</a></div>"
-      ],
-      "zh-TW": [
-        "Bally's Intralot's all-share takeover of evoke has cleared the last approval it needed, in Gibraltar. William Hill, 888 and Mr Green will pass to Athens-listed ownership, with heavy debt and possible disposals in view. The post Gibraltar court clears Bally’s Intralot takeover of evoke, ending its London listing appeared first on CasinoBeats .",
-        "<div class=\"article-callout\">參考資料：<a href=\"https://casinobeats.com/2026/12/15/gibraltar-court-clears-ballys-intralot-takeover-of-evoke-ending-its-london-listing/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文報導 →</a></div>"
-      ],
-      "zh-CN": [
-        "Bally's Intralot's all-share takeover of evoke has cleared the last approval it needed, in Gibraltar. William Hill, 888 and Mr Green will pass to Athens-listed ownership, with heavy debt and possible disposals in view. The post Gibraltar court clears Bally’s Intralot takeover of evoke, ending its London listing appeared first on CasinoBeats .",
-        "<div class=\"article-callout\">参考资料：<a href=\"https://casinobeats.com/2026/12/15/gibraltar-court-clears-ballys-intralot-takeover-of-evoke-ending-its-london-listing/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文报道 →</a></div>"
-      ]
-    }
+    "imageCredit": "https://www.pexels.com/photo/28798490/"
   },
   {
     "slug": "hesse-proposes-tougher-gambling-rules-and-machine-shutdowns",
@@ -1282,7 +1459,7 @@ window.ARTICLES_DATA = [
     "date": "2026-12-15",
     "readTime": 1,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/7821761/pexels-photo-7821761.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/31448295/pexels-photo-31448295.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://focusgn.com/hesse-gambling-machine-reforms",
     "sourceName": "Focus Gaming News",
@@ -1291,8 +1468,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Hesse proposes tougher gambling rules and machine shutdowns",
-      "zh-TW": "Hesse proposes tougher gambling rules and machine shutdowns",
-      "zh-CN": "Hesse proposes tougher gambling rules and machine shutdowns"
+      "zh-CN": "黑森邦拟收紧博弈规则，餐厅机台每天至少停机六小时",
+      "zh-TW": "黑森邦擬收緊博弈規則，餐廳機台每天至少停機六小時"
     },
     "kicker": {
       "en": "LATEST",
@@ -1300,24 +1477,55 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "The reforms would introduce mandatory daily shutdown periods for gaming machines and tighter controls on gambling venues. Key takeaways The Hessian government has unveiled legislation designed to strengthen gambling regulation through stricter player...",
-      "zh-TW": "The reforms would introduce mandatory daily shutdown periods for gaming machines and tighter controls on gambling venues. Key takeaways The Hessian government has unveiled legislation designed to strengthen gambling regulation through stricter player...",
-      "zh-CN": "The reforms would introduce mandatory daily shutdown periods for gaming machines and tighter controls on gambling venues. Key takeaways The Hessian government has unveiled legislation designed to strengthen gambling regulation through stricter player..."
+      "en": "Hesse's draft law would force gaming machines in bars and restaurants to shut down for at least six hours a day, tighten exclusion checks and require proof that betting-agency funds are legitimate.",
+      "zh-CN": "黑森邦草案要求酒吧与餐厅机台每天至少停机六小时，同时收紧自我排除查核，并要求投注代理店证明资金来源合法。",
+      "zh-TW": "黑森邦草案要求酒吧與餐廳機台每天至少停機六小時，同時收緊自我排除查核，並要求投注代理店證明資金來源合法。"
     },
     "body": {
       "en": [
-        "The reforms would introduce mandatory daily shutdown periods for gaming machines and tighter controls on gambling venues. Key takeaways The Hessian government has unveiled legislation designed to strengthen gambling regulation through stricter player protection and anti-money laundering measures. The proposals would introduce mandatory daily shutdown periods for gaming machines in restaurants and bars, while requiring...",
+        "Six hours of silence. Under a draft law from the Hesse state government, gaming machines in restaurants and bars would have to be switched off for at least six hours every day, and for eighteen hours on days such as Good Friday and Christmas Eve. It is a deliberately physical answer to a problem regulators usually describe abstractly: if a machine is always on where people eat and drink, the boundary between casual leisure and continuous play becomes very thin.",
+        "The proposal centres on stronger player protection and anti-money-laundering controls. Interior Minister Roman Poseck presented it in the state parliament in Wiesbaden, linking the shutdown periods to the closing times already applying to amusement arcades. Arcades, whose entire business is gaming, cannot operate around the clock; Hesse is asking why a machine beside a bar counter should enjoy a looser regime.",
+        "## Bars and restaurants are where the loophole became visible",
+        "That question has a history. After nationwide player bans were introduced in arcades in 2013, some excluded players shifted to slot machines in bars and restaurants, where oversight was weaker and anonymity easier. Illegal machines have also been rising in restaurants, and some venues exceed the legal limit of two machines. The draft targets a grey zone that grew because the stricter part of the market became harder to enter.",
+        "Training points the same way. Operators and employees in restaurants, betting shops and arcades would undergo regular addiction-awareness training from a publicly funded addiction organisation. The person who notices a regular deteriorating is rarely a head-office compliance officer; it is the staff member who sees the same face at the same machine, week after week. Hesse wants that observation backed by recognised preparation, not left to instinct.",
+        "## An exclusion list only works if someone checks it",
+        "The draft also tightens identity and age checks and verification against the exclusion database. A person who has excluded themselves, or been excluded, should be able to rely on enforcement rather than willpower in front of a lit machine. Without reliable checking at the point of play, exclusion is a private promise the industry can quietly ignore; with it, the promise becomes a duty owed by the venue.",
+        "There is a practical tension to manage. Small restaurants are not casinos and their staff are not security teams. Verification must stop excluded and underage users yet work in premises whose main trade is food and drink. The shutdown helps, reducing the hours when checking must be perfect, particularly overnight, when supervision is thinnest.",
+        "## Opening a betting agency would require proof of clean money",
+        "The anti-money-laundering side is narrower but pointed. Anyone opening or taking over a betting agency would need an auditor's confirmation that the funds are legitimate. That targets the moment of entry, when ownership changes and the source of capital can be hard to trace. A betting agency is a cash-facing operation whose financing deserves scrutiny before the first bet is accepted.",
+        "Together, the measures close the gap between Hesse's strictest and loosest gaming environments. Arcades already have closing times and player bans; bars and restaurants have been the softer edge. Shutdown hours, trained staff, database checks and cleaner financing papers pull that edge inward. Whether parliament keeps every element is the next question, but the direction is clear: convenience is no longer enough reason to leave a machine on.",
         "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/hesse-gambling-machine-reforms\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
       ],
-      "zh-TW": [
-        "The reforms would introduce mandatory daily shutdown periods for gaming machines and tighter controls on gambling venues. Key takeaways The Hessian government has unveiled legislation designed to strengthen gambling regulation through stricter player protection and anti-money laundering measures. The proposals would introduce mandatory daily shutdown periods for gaming machines in restaurants and bars, while requiring...",
-        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/hesse-gambling-machine-reforms\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
-      ],
       "zh-CN": [
-        "The reforms would introduce mandatory daily shutdown periods for gaming machines and tighter controls on gambling venues. Key takeaways The Hessian government has unveiled legislation designed to strengthen gambling regulation through stricter player protection and anti-money laundering measures. The proposals would introduce mandatory daily shutdown periods for gaming machines in restaurants and bars, while requiring...",
+        "六个小时的安静。依黑森邦政府提出的草案，餐厅与酒吧里的博弈机台每天至少要停机六小时，耶稣受难日、平安夜等日子更要停十八小时。这是一个很物理的答案：机台若在人们吃饭喝酒的地方永远亮着，休闲消遣与连续游玩之间的界线，很快就会薄得看不见。",
+        "这份草案的主轴是加强玩家保护与防制洗钱。内政部长 Roman Poseck 在威斯巴登的邦议会说明构想时，把停机时段连结到游艺场早已适用的打烊时间，逻辑是求一致。专门经营博弈的游艺场都不能全天候营业，黑森邦如今反问：放在吧台旁边的机台，凭什么适用更宽松的规则？",
+        "## 餐厅与酒吧，正是漏洞被看见的地方",
+        "这个问题有它的来历。2013 年游艺场实施全国性的玩家禁令后，一些被排除的玩家转向酒吧与餐厅里的老虎机，那里的监管较弱，也更容易保持匿名。餐厅里的非法机台同时增加，有些场所装的机台甚至超过法定上限的两台。换句话说，草案对准的不只是违规的持牌业者，还有那个因为市场严格的一端变难进入、才逐渐长大的灰色地带。",
+        "培训要求指向同一个方向。餐厅、投注店与游艺场的业者和员工，须定期接受由公帑资助的成瘾防治组织提供的成瘾意识培训。原因很实际：最先察觉常客状况恶化的人，很少是总公司的法遵主管，而是周复一周看见同一张脸、坐在同一台机台前、同一个时段出现的店员。黑森邦希望这种观察背后有正式的准备，而不是只靠直觉。",
+        "## 排除名单查得到，也要挡得住",
+        "草案同时收紧身分与年龄查核，以及与排除数据库的比对验证。原则并不复杂：已经自我排除或被排除的人，应该能依靠执法，而不是在亮着的机台前只靠自己的意志力。这是任何排除制度的道德核心。若游玩当下没有可靠查核，排除就只是一个业者可以悄悄忽略的私人承诺；有了查核，这个承诺才变成场所必须履行的义务。",
+        "当然，立法还得处理一个现实张力。小餐厅不是赌场，员工也不是保全团队。验证必须够严格，挡得住被排除者与未成年者，又要在以餐饮为主业的场所里做得下去。停机六小时在这方面也有帮助，因为它缩短了查核必须万无一失的时段，特别是监督最薄弱、问题游玩最难被打断的深夜。",
+        "## 开投注代理店，钱从哪里来要有人证明",
+        "防制洗钱的部分范围较窄，但指向明确。任何人开设或接手投注代理店，都需要审计师确认所涉资金来源合法。这锁定的是入场的那一刻：所有权易手时，资本来源往往最难追溯。它把投注代理店看成不只是碰巧接受投注的普通小生意，而是一个面对现金的营运型态，在接受第一注之前，融资就值得被检视。",
+        "合起来看，这些措施描绘出一个邦试图缩小最严格与最宽松博弈环境之间的落差。游艺场早有打烊时间与玩家禁令，酒吧与餐厅则一直是较软的那一端。黑森邦的草案用停机时段、员工培训、数据库查核，以及新投注代理店更干净的资金文件，把这一端往内拉。议会最后会保留多少内容，是下一个问题；但方向已经很清楚：方便，不再是让机台一直开着的充分理由。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/hesse-gambling-machine-reforms\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
+      ],
+      "zh-TW": [
+        "六個小時的安靜。依黑森邦政府提出的草案，餐廳與酒吧裡的博弈機台每天至少要停機六小時，耶穌受難日、平安夜等日子更要停十八小時。這是一個很物理的答案：機台若在人們吃飯喝酒的地方永遠亮著，休閒消遣與連續遊玩之間的界線，很快就會薄得看不見。",
+        "這份草案的主軸是加強玩家保護與防制洗錢。內政部長 Roman Poseck 在威斯巴登的邦議會說明構想時，把停機時段連結到遊藝場早已適用的打烊時間，邏輯是求一致。專門經營博弈的遊藝場都不能全天候營業，黑森邦如今反問：放在吧檯旁邊的機台，憑什麼適用更寬鬆的規則？",
+        "## 餐廳與酒吧，正是漏洞被看見的地方",
+        "這個問題有它的來歷。2013 年遊藝場實施全國性的玩家禁令後，一些被排除的玩家轉向酒吧與餐廳裡的老虎機，那裡的監管較弱，也更容易保持匿名。餐廳裡的非法機台同時增加，有些場所裝的機台甚至超過法定上限的兩台。換句話說，草案對準的不只是違規的持牌業者，還有那個因為市場嚴格的一端變難進入、才逐漸長大的灰色地帶。",
+        "培訓要求指向同一個方向。餐廳、投注店與遊藝場的業者和員工，須定期接受由公帑資助的成癮防治組織提供的成癮意識培訓。原因很實際：最先察覺常客狀況惡化的人，很少是總公司的法遵主管，而是週復一週看見同一張臉、坐在同一台機台前、同一個時段出現的店員。黑森邦希望這種觀察背後有正式的準備，而不是只靠直覺。",
+        "## 排除名單查得到，也要擋得住",
+        "草案同時收緊身分與年齡查核，以及與排除資料庫的比對驗證。原則並不複雜：已經自我排除或被排除的人，應該能依靠執法，而不是在亮著的機台前只靠自己的意志力。這是任何排除制度的道德核心。若遊玩當下沒有可靠查核，排除就只是一個業者可以悄悄忽略的私人承諾；有了查核，這個承諾才變成場所必須履行的義務。",
+        "當然，立法還得處理一個現實張力。小餐廳不是賭場，員工也不是保全團隊。驗證必須夠嚴格，擋得住被排除者與未成年者，又要在以餐飲為主業的場所裡做得下去。停機六小時在這方面也有幫助，因為它縮短了查核必須萬無一失的時段，特別是監督最薄弱、問題遊玩最難被打斷的深夜。",
+        "## 開投注代理店，錢從哪裡來要有人證明",
+        "防制洗錢的部分範圍較窄，但指向明確。任何人開設或接手投注代理店，都需要審計師確認所涉資金來源合法。這鎖定的是入場的那一刻：所有權易手時，資本來源往往最難追溯。它把投注代理店看成不只是碰巧接受投注的普通小生意，而是一個面對現金的營運型態，在接受第一注之前，融資就值得被檢視。",
+        "合起來看，這些措施描繪出一個邦試圖縮小最嚴格與最寬鬆博弈環境之間的落差。遊藝場早有打烊時間與玩家禁令，酒吧與餐廳則一直是較軟的那一端。黑森邦的草案用停機時段、員工培訓、資料庫查核，以及新投注代理店更乾淨的資金文件，把這一端往內拉。議會最後會保留多少內容，是下一個問題；但方向已經很清楚：方便，不再是讓機台一直開著的充分理由。",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/hesse-gambling-machine-reforms\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/31448295/"
   },
   {
     "slug": "emma-capital-buys-80-of-romania-s-get-s-bet-for-185-4m",
@@ -1327,7 +1535,7 @@ window.ARTICLES_DATA = [
     "date": "2026-12-15",
     "readTime": 1,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/17408748/pexels-photo-17408748.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/28898472/pexels-photo-28898472.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://focusgn.com/emma-capital-gets-bet-acquisition",
     "sourceName": "Focus Gaming News",
@@ -1335,9 +1543,9 @@ window.ARTICLES_DATA = [
       "online-casino"
     ],
     "title": {
-      "en": "EMMA Capital buys 80% of Romania’s Get’s Bet for €185.4m",
-      "zh-TW": "EMMA Capital buys 80% of Romania’s Get’s Bet for €185.4m",
-      "zh-CN": "EMMA Capital buys 80% of Romania’s Get’s Bet for €185.4m"
+      "en": "EMMA Capital buys 80% of Romania's Get's Bet for €185.4m",
+      "zh-CN": "EMMA Capital 以 1.854 亿欧元买下罗马尼亚 Get's Bet 八成股权",
+      "zh-TW": "EMMA Capital 以 1.854 億歐元買下羅馬尼亞 Get's Bet 八成股權"
     },
     "kicker": {
       "en": "LATEST",
@@ -1345,24 +1553,55 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "The acquisition adds brands including Princess Casino and Luck.com as EMMA continues to expand across Central and Eastern Europe. Key takeaways EMMA Capital has expanded its gambling portfolio through the acquisition of an 80 per cent stake in Romanian-facing...",
-      "zh-TW": "The acquisition adds brands including Princess Casino and Luck.com as EMMA continues to expand across Central and Eastern Europe. Key takeaways EMMA Capital has expanded its gambling portfolio through the acquisition of an 80 per cent stake in Romanian-facing...",
-      "zh-CN": "The acquisition adds brands including Princess Casino and Luck.com as EMMA continues to expand across Central and Eastern Europe. Key takeaways EMMA Capital has expanded its gambling portfolio through the acquisition of an 80 per cent stake in Romanian-facing..."
+      "en": "EMMA Capital has agreed to acquire 80% of Romanian-facing Get's Bet for €185.4m, taking control of the Princess Casino and Luck.com brands from Winvia Entertainment.",
+      "zh-CN": "EMMA Capital 同意以 1.854 亿欧元向 Winvia Entertainment 收购罗马尼亚 Get's Bet 八成股权，取得 Princess Casino 与 Luck.com 的控制权。",
+      "zh-TW": "EMMA Capital 同意以 1.854 億歐元向 Winvia Entertainment 收購羅馬尼亞 Get's Bet 八成股權，取得 Princess Casino 與 Luck.com 的控制權。"
     },
     "body": {
       "en": [
-        "The acquisition adds brands including Princess Casino and Luck.com as EMMA continues to expand across Central and Eastern Europe. Key takeaways EMMA Capital has expanded its gambling portfolio through the acquisition of an 80 per cent stake in Romanian-facing operator Get’s Bet in a deal valued at €185.4m. The transaction gives the investment group control...",
+        "This is EMMA Capital's second bite at Romania, and this time it brings control. The Czech investment group has agreed to acquire 80% of Romanian-facing Get's Bet for €185.4 million from Winvia Entertainment. EMMA already held 49.5% of the wider Get's Bet Group from its initial investment in 2022, so this reads less like an arrival than a decision: after years inside the business, it wants the steering wheel.",
+        "That distinction matters for the price. A first-time buyer discounts what it cannot verify. An existing shareholder moving to control pays partly to remove constraints — on strategy, investment pace and how far the Romanian operation can be combined with the rest of the portfolio. The €185.4 million is therefore not just a valuation today; it is what EMMA will pay to decide the future without negotiation.",
+        "## Princess Casino and Luck.com are the visible part of the deal",
+        "The brands are Princess Casino and Luck.com, the names Romanian players actually encounter. Behind them sits the Get's Bet Group, founded in 1993, including Cemarbet, Club King, Get's Bet Online and Vista Online — an older group heritage with online brands layered on top, typical of Central and Eastern European operators that grew up before online became the centre of gravity.",
+        "For EMMA, that heritage is practical. Established local brands carry recognition a new entrant would take years and heavy marketing to replicate, in a market where players already have plenty of choice. Control lets EMMA decide how much to invest behind Princess Casino and Luck.com and where Romania should compete on product rather than simply on promotion.",
+        "## From SuperSport to STS, the map keeps filling in",
+        "The deal extends a pattern. EMMA, founded by Jiří Šmejc, has built its Central and Eastern European sports betting and online casino position through organic growth and acquisitions. Earlier in 2026 it bought an additional 20% of Entain CEE, its link to Croatia's SuperSport and Poland's STS, while Entain has reportedly been negotiating a complete exit from that venture.",
+        "Against that backdrop, Get's Bet is another tile in a regional mosaic. Croatia, Poland and now a controlling position in Romania give EMMA locally strong brands in markets where local identity still counts. As Entain reportedly looks toward the exit, EMMA is deepening its direct holdings — preparing to run the region on its own terms rather than as a junior partner.",
+        "## Romania is crowded, so control buys speed",
+        "Investment director Pavel Horák has made no secret of the ambition: EMMA always wanted to grow in Romania organically and through acquisitions, increase its presence several-fold and become a more respected name in a competitive market. EMMA is not claiming Romania is undiscovered; it is saying the market justifies paying for scale inside it.",
+        "Competitive markets reward operators who can move quickly and punish those needing shareholder agreement for every major step. Control gives EMMA that speed, plus brands players know and a history back to 1993. Whether Horák's several-fold growth can be delivered where every rival chases the same players is the execution question. The cheque shows EMMA would rather answer it as owner than passenger.",
         "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/emma-capital-gets-bet-acquisition\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
       ],
-      "zh-TW": [
-        "The acquisition adds brands including Princess Casino and Luck.com as EMMA continues to expand across Central and Eastern Europe. Key takeaways EMMA Capital has expanded its gambling portfolio through the acquisition of an 80 per cent stake in Romanian-facing operator Get’s Bet in a deal valued at €185.4m. The transaction gives the investment group control...",
-        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/emma-capital-gets-bet-acquisition\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
-      ],
       "zh-CN": [
-        "The acquisition adds brands including Princess Casino and Luck.com as EMMA continues to expand across Central and Eastern Europe. Key takeaways EMMA Capital has expanded its gambling portfolio through the acquisition of an 80 per cent stake in Romanian-facing operator Get’s Bet in a deal valued at €185.4m. The transaction gives the investment group control...",
+        "这是 EMMA Capital 对罗马尼亚的第二口，而这一口带来的是控制权。这家捷克投资集团同意以 1.854 亿欧元向 Winvia Entertainment 收购面向罗马尼亚市场的 Get's Bet 八成股权。EMMA 自 2022 年首次投资以来，已持有 Get's Bet 集团 49.5% 股权，因此这笔交易读起来不像初来乍到，更像一个决定：在这门生意里待了几年之后，它想要方向盘。",
+        "既有股东走向控制权，付的有一部分是为了移除策略与投资节奏上的限制。因此 1.854 亿欧元不只是今天的估值，也是 EMMA 为能自己决定未来所付的代价。卖方 Winvia Entertainment 退出后，决策链也随之缩短，不必再为每一步重大投入反复协调。",
+        "## Princess Casino 与 Luck.com 是交易最看得见的部分",
+        "这笔收购的品牌是 Princess Casino 与 Luck.com，也就是罗马尼亚玩家实际接触的门面。背后是创立于 1993 年的 Get's Bet 集团，旗下包括 Cemarbet、Club King、Get's Bet Online 与 Vista Online——较早的集团根基上叠加在线品牌，正是中东欧业者在线成为重心前的典型样貌。",
+        "对 EMMA 而言，这份根基很实际。在地品牌的辨识度，新进者要花多年与庞大营销预算才能复制。取得控制权后，EMMA 能决定投入多少、如何与其他业务并置，以及罗马尼亚业务该在产品上竞争，而不是只靠促销。这种在地熟悉感，正是外来品牌最难用短期广告买到的资产。",
+        "## 从 SuperSport 到 STS，版图一格一格补上",
+        "这笔交易也延续了一个模式。由 Jiří Šmejc 创立的 EMMA，以有机成长加收购建立中东欧体育博彩与在线赌场的位置。2026 年稍早，它买下 Entain CEE 额外两成股权，透过该载体连结克罗地亚的 SuperSport 与波兰的 STS；Entain 据称正谈判完全退出。",
+        "放在这个背景下，Get's Bet 是区域拼图的另一块。克罗地亚、波兰，加上罗马尼亚的控制权，让 EMMA 拥有一组在地品牌强势的组合。当伙伴据称望向出口时，EMMA 加深直接持股，显示它正准备以自己的条件经营这个区域，而不是当小股东。三个市场彼此并不相同，但都奖励熟悉当地玩家习惯的经营者。",
+        "## 罗马尼亚市场够挤，控制权买的是速度",
+        "投资总监 Pavel Horák 从未掩饰企图：集团一直希望在罗马尼亚以有机成长与收购扩张数倍，成为更受敬重的名字。EMMA 不是宣称罗马尼亚未被发现，而是说这个市场值得付钱买下规模。",
+        "竞争激烈的市场奖励行动快速的业者，惩罚每一步都要反复取得同意的人。控制权给 EMMA 这种速度，外加玩家认识的品牌与 1993 年以来的历史。数倍成长能否在对手追逐同一批玩家时兑现，是执行问题；至少这张支票显示，EMMA 宁愿当老板，而不是乘客。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/emma-capital-gets-bet-acquisition\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
+      ],
+      "zh-TW": [
+        "這是 EMMA Capital 對羅馬尼亞的第二口，而這一口帶來的是控制權。這家捷克投資集團同意以 1.854 億歐元向 Winvia Entertainment 收購面向羅馬尼亞市場的 Get's Bet 八成股權。EMMA 自 2022 年首次投資以來，已持有 Get's Bet 集團 49.5% 股權，因此這筆交易讀起來不像初來乍到，更像一個決定：在這門生意裡待了幾年之後，它想要方向盤。",
+        "既有股東走向控制權，付的有一部分是為了移除策略與投資節奏上的限制。因此 1.854 億歐元不只是今天的估值，也是 EMMA 為能自己決定未來所付的代價。賣方 Winvia Entertainment 退出後，決策鏈也隨之縮短，不必再為每一步重大投入反覆協調。",
+        "## Princess Casino 與 Luck.com 是交易最看得見的部分",
+        "這筆收購的品牌是 Princess Casino 與 Luck.com，也就是羅馬尼亞玩家實際接觸的門面。背後是創立於 1993 年的 Get's Bet 集團，旗下包括 Cemarbet、Club King、Get's Bet Online 與 Vista Online——較早的集團根基上疊加線上品牌，正是中東歐業者在線上成為重心前的典型樣貌。",
+        "對 EMMA 而言，這份根基很實際。在地品牌的辨識度，新進者要花多年與龐大行銷預算才能複製。取得控制權後，EMMA 能決定投入多少、如何與其他業務並置，以及羅馬尼亞業務該在產品上競爭，而不是只靠促銷。這種在地熟悉感，正是外來品牌最難用短期廣告買到的資產。",
+        "## 從 SuperSport 到 STS，版圖一格一格補上",
+        "這筆交易也延續了一個模式。由 Jiří Šmejc 創立的 EMMA，以有機成長加收購建立中東歐體育博彩與線上賭場的位置。2026 年稍早，它買下 Entain CEE 額外兩成股權，透過該載體連結克羅埃西亞的 SuperSport 與波蘭的 STS；Entain 據稱正談判完全退出。",
+        "放在這個背景下，Get's Bet 是區域拼圖的另一塊。克羅埃西亞、波蘭，加上羅馬尼亞的控制權，讓 EMMA 擁有一組在地品牌強勢的組合。當夥伴據稱望向出口時，EMMA 加深直接持股，顯示它正準備以自己的條件經營這個區域，而不是當小股東。三個市場彼此並不相同，但都獎勵熟悉當地玩家習慣的經營者。",
+        "## 羅馬尼亞市場夠擠，控制權買的是速度",
+        "投資總監 Pavel Horák 從未掩飾企圖：集團一直希望在羅馬尼亞以有機成長與收購擴張數倍，成為更受敬重的名字。EMMA 不是宣稱羅馬尼亞未被發現，而是說這個市場值得付錢買下規模。",
+        "競爭激烈的市場獎勵行動快速的業者，懲罰每一步都要反覆取得同意的人。控制權給 EMMA 這種速度，外加玩家認識的品牌與 1993 年以來的歷史。數倍成長能否在對手追逐同一批玩家時兌現，是執行問題；至少這張支票顯示，EMMA 寧願當老闆，而不是乘客。",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/emma-capital-gets-bet-acquisition\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/28898472/"
   },
   {
     "slug": "virginia-proposal-would-bar-ai-targeted-gambling-promotions",
@@ -1372,7 +1611,7 @@ window.ARTICLES_DATA = [
     "date": "2026-12-15",
     "readTime": 1,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/6248959/pexels-photo-6248959.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/5077054/pexels-photo-5077054.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://focusgn.com/virginia-ai-gambling-advertising-proposal",
     "sourceName": "Focus Gaming News",
@@ -1381,8 +1620,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Virginia proposal would bar AI-targeted gambling promotions",
-      "zh-TW": "Virginia proposal would bar AI-targeted gambling promotions",
-      "zh-CN": "Virginia proposal would bar AI-targeted gambling promotions"
+      "zh-CN": "维吉尼亚州提案拟禁止以 AI 锁定弱点的博弈促销",
+      "zh-TW": "維吉尼亞州提案擬禁止以 AI 鎖定弱點的博弈促銷"
     },
     "kicker": {
       "en": "LATEST",
@@ -1390,24 +1629,61 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "The measure is part of a wider AI package, but it has no bill number yet, and its final scope depends on the legislation lawmakers introduce. Key takeaways: US.- Governor Abigail Spanberger and Democrat lawmakers are backing a proposal that would bar gambling...",
-      "zh-TW": "The measure is part of a wider AI package, but it has no bill number yet, and its final scope depends on the legislation lawmakers introduce. Key takeaways: US.- Governor Abigail Spanberger and Democrat lawmakers are backing a proposal that would bar gambling...",
-      "zh-CN": "The measure is part of a wider AI package, but it has no bill number yet, and its final scope depends on the legislation lawmakers introduce. Key takeaways: US.- Governor Abigail Spanberger and Democrat lawmakers are backing a proposal that would bar gambling..."
+      "en": "Governor Abigail Spanberger and Democratic lawmakers want to bar Virginia operators from using AI and algorithms to tailor gambling promotions to personal vulnerabilities.",
+      "zh-CN": "州长 Abigail Spanberger 与民主党议员希望禁止维吉尼亚州业者用 AI 与算法，依个人弱点量身打造博弈促销。",
+      "zh-TW": "州長 Abigail Spanberger 與民主黨議員希望禁止維吉尼亞州業者用 AI 與演算法，依個人弱點量身打造博弈促銷。"
     },
     "body": {
       "en": [
-        "The measure is part of a wider AI package, but it has no bill number yet, and its final scope depends on the legislation lawmakers introduce. Key takeaways: US.- Governor Abigail Spanberger and Democrat lawmakers are backing a proposal that would bar gambling operators in Virginia from using AI and algorithms to optimise promotions and...",
+        "Imagine a promotion that knows about your debt — not your favourite team, but that money is tight, you tend to chase losses, and a timed bonus might land when resistance is lowest. Should a Virginia gambling operator be allowed to build that offer with artificial intelligence? Governor Abigail Spanberger and Democratic lawmakers say no.",
+        "## What exactly would the proposal ban?",
+        "It would bar Virginia operators from using AI or algorithms to optimise promotions and advertising based on personal circumstances or vulnerabilities. The target is not advertising in general, but feeding psychosocial, financial and personal information into a system that decides who gets which inducement, and when. A generic bonus for everyone differs from an offer engineered around one person's weak points.",
+        "Operators have always segmented customers, but algorithmic targeting works at a scale and granularity manual marketing never could, adjusting offers as new data arrives. Virginia's question is whether that capability should exist when the product is gambling and the data describes vulnerability rather than taste.",
+        "## Which personal data would be put off limits?",
+        "The policy document names income, debt, social connections and propensity to chase losses. Combined, such data can build profiles, identify financial difficulty or risky behaviour and tailor promotions accordingly. Together they describe someone's capacity to absorb losses — precisely what a responsible operator should treat as a reason for restraint.",
+        "Dr Carolyn Hawley of the Virginia Council on Problem Gambling and the Virginia Partnership for Gaming & Health supports the idea. That frames it as a health measure, not merely a technology measure: algorithms can find the people least able to afford the product and address them most persuasively.",
+        "## Is this already law in Virginia?",
+        "No. It was announced on 10 December within a wider AI package, ahead of the 2027 General Assembly session starting 13 January. There is no bill number yet; scope depends on the legislation introduced. The package also covers AI safety and transparency, emergency limits on computing power for dangerous AI, algorithmic wage discrimination and personalised pricing from surveillance data.",
+        "This is a statement of intent entering a legislative process, not a rule operators must follow today. Its final shape could narrow or broaden, and definitions — what counts as using AI, what counts as vulnerability — will do much of the real work.",
+        "## Existing rules already cover problem gamblers, so what changes?",
+        "Virginia is not starting from zero. Its Sports Betting Consumer Protection Program, 11VAC5-80-150(D), already prohibits intentionally using at-risk or problem gamblers' characteristics to target vulnerable people. It restricts advertising to minors, requires responsible gambling information and stops targeted ads to self-excluded people. The state has already accepted the principle behind the proposal.",
+        "What changes is the focus on method. Existing rules ask whether an operator intended to exploit vulnerability; an algorithm can produce that result through optimisation without anyone stating the intention. By naming AI and the data types that should not drive promotions, Virginia would move from policing motive to policing machinery. Whether legislators can draft that line precisely enough to enforce is January's question — about a promotion that knows your debt, and whether it should ever be sent.",
         "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/virginia-ai-gambling-advertising-proposal\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
       ],
-      "zh-TW": [
-        "The measure is part of a wider AI package, but it has no bill number yet, and its final scope depends on the legislation lawmakers introduce. Key takeaways: US.- Governor Abigail Spanberger and Democrat lawmakers are backing a proposal that would bar gambling operators in Virginia from using AI and algorithms to optimise promotions and...",
-        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/virginia-ai-gambling-advertising-proposal\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
-      ],
       "zh-CN": [
-        "The measure is part of a wider AI package, but it has no bill number yet, and its final scope depends on the legislation lawmakers introduce. Key takeaways: US.- Governor Abigail Spanberger and Democrat lawmakers are backing a proposal that would bar gambling operators in Virginia from using AI and algorithms to optimise promotions and...",
+        "想像一则知道你债务的促销：不是知道你支持哪队，而是知道你手头紧、容易追逐亏损，奖金可能落在抵抗力最低的一刻。维吉尼亚州业者应该能用人工智能打造这种优惠吗？州长 Abigail Spanberger 与民主党议员的提案说：不应该。",
+        "## 这项提案到底想禁止哪一种 AI 营销？",
+        "它将禁止业者用 AI 或算法，依个人处境或弱点优化促销与广告。对准的不是一般广告，而是把心理社会、财务与个人信息喂进系统，决定谁收到哪种诱因、何时收到。通用奖金与围绕弱点设计的优惠，是两回事。",
+        "这个区别是提案的核心。业者一直都在区分客群，但算法锁定的规模与细致程度，是人工营销从未达到的，还能随新数据到来不断调整优惠。维吉尼亚州提出的问题是：当产品是博弈、数据描述的是弱点而非品味时，这种能力究竟应不应该存在。",
+        "## 哪些个人数据会被画进红线？",
+        "政策文件点名收入、债务、社交连结与追逐亏损的倾向。这些数据合起来可建立档案、辨识财务困难或风险行为，再量身打造促销。它们描述的正是承受亏损的能力——负责任的业者应视为克制的理由。",
+        "这项想法获得维吉尼亚州问题博弈委员会与维吉尼亚州博弈与健康伙伴组织的 Carolyn Hawley 博士支持。这份支持很重要，因为它把提案定位为健康措施，而不是科技措施。令人担心的不是算法很新，而是它能找到最负担不起这个产品的人，并对他们说出最有说服力的话。",
+        "## 这已经是维吉尼亚州的法律了吗？",
+        "还不是。提案于 12 月 10 日作为更广泛 AI 方案的一部分宣布，时点在 1 月 13 日开议的 2027 年州议会会期之前，尚无法案编号，范围取决于正式文本。方案也涵盖 AI 安全与透明度、紧急时限制危险 AI 运算能力、算法薪资歧视与监控数据个人化定价。",
+        "因此这是进入立法程序的意向声明，不是业者今天须遵守的规则。最终形状可能更窄或更宽，而什么算使用 AI、什么算弱点的定义，将承担大部分功夫。",
+        "## 现行规则已管到问题赌客，还要再加哪一层？",
+        "维吉尼亚州并非从零开始。体育博彩消费者保护计划 11VAC5-80-150(D) 已禁止故意利用高风险或问题赌客特征锁定弱势者，也限制未成年人广告、要求理性博弈信息，并停止向自我排除者投放锁定广告。",
+        "AI 提案增加的是对方法的关注。现行规则问业者是否意图利用弱点；算法却能透过优化产生同样结果，无人曾说出那种意图。点名 AI 与不应驱动促销的数据，州政府将从管动机转向管机器。议员能否把线画得足以执法，是 1 月会期的问题——终究回到那则知道你债务的促销，应不应该被送出。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/virginia-ai-gambling-advertising-proposal\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
+      ],
+      "zh-TW": [
+        "想像一則知道你債務的促銷：不是知道你支持哪隊，而是知道你手頭緊、容易追逐虧損，獎金可能落在抵抗力最低的一刻。維吉尼亞州業者應該能用人工智慧打造這種優惠嗎？州長 Abigail Spanberger 與民主黨議員的提案說：不應該。",
+        "## 這項提案到底想禁止哪一種 AI 行銷？",
+        "它將禁止業者用 AI 或演算法，依個人處境或弱點最佳化促銷與廣告。對準的不是一般廣告，而是把心理社會、財務與個人資訊餵進系統，決定誰收到哪種誘因、何時收到。通用獎金與圍繞弱點設計的優惠，是兩回事。",
+        "這個區別是提案的核心。業者一直都在區分客群，但演算法鎖定的規模與細緻程度，是人工行銷從未達到的，還能隨新資料到來不斷調整優惠。維吉尼亞州提出的問題是：當產品是博弈、資料描述的是弱點而非品味時，這種能力究竟應不應該存在。",
+        "## 哪些個人資料會被畫進紅線？",
+        "政策文件點名收入、債務、社交連結與追逐虧損的傾向。這些資料合起來可建立檔案、辨識財務困難或風險行為，再量身打造促銷。它們描述的正是承受虧損的能力——負責任的業者應視為克制的理由。",
+        "這項想法獲得維吉尼亞州問題博弈委員會與維吉尼亞州博弈與健康夥伴組織的 Carolyn Hawley 博士支持。這份支持很重要，因為它把提案定位為健康措施，而不是科技措施。令人擔心的不是演算法很新，而是它能找到最負擔不起這個產品的人，並對他們說出最有說服力的話。",
+        "## 這已經是維吉尼亞州的法律了嗎？",
+        "還不是。提案於 12 月 10 日作為更廣泛 AI 方案的一部分宣布，時點在 1 月 13 日開議的 2027 年州議會會期之前，尚無法案編號，範圍取決於正式文本。方案也涵蓋 AI 安全與透明度、緊急時限制危險 AI 運算能力、演算法薪資歧視與監控資料個人化定價。",
+        "因此這是進入立法程序的意向聲明，不是業者今天須遵守的規則。最終形狀可能更窄或更寬，而什麼算使用 AI、什麼算弱點的定義，將承擔大部分功夫。",
+        "## 現行規則已管到問題賭客，還要再加哪一層？",
+        "維吉尼亞州並非從零開始。體育博彩消費者保護計畫 11VAC5-80-150(D) 已禁止故意利用高風險或問題賭客特徵鎖定弱勢者，也限制未成年人廣告、要求理性博弈資訊，並停止向自我排除者投放鎖定廣告。",
+        "AI 提案增加的是對方法的關注。現行規則問業者是否意圖利用弱點；演算法卻能透過最佳化產生同樣結果，無人曾說出那種意圖。點名 AI 與不應驅動促銷的資料，州政府將從管動機轉向管機器。議員能否把線畫得足以執法，是 1 月會期的問題——終究回到那則知道你債務的促銷，應不應該被送出。",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/virginia-ai-gambling-advertising-proposal\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/5077054/"
   },
   {
     "slug": "player-protection-are-operators-doing-enough-sbc-insights-webinar",
@@ -2052,6 +2328,7 @@ window.ARTICLES_DATA = [
         "## Familiar brands, unfamiliar decision-makers",
         "Much of William Hill and 888's value is familiarity: players know where to bet, how rules read, who to contact. That trust is part of what £243m buys, and where integration gets hard. Change too little and the deal's logic never materialises; change too much and the familiarity evaporates.",
         "The player's response is unglamorous: keep balance and open-bet records, re-read updated terms, and open notification emails. Operators normally must give advance notice of term changes, and that email is often the first signal a brand is shifting.",
+        "The Gibraltar sanction also sets the delisting clock: evoke leaves the FTSE All-Share and FTSE SmallCap on 18 December, dealing in its shares ends on 29 December, trading is suspended on 30 December and the London listing is cancelled by 8am on 4 January 2027, with the new Athens-listed shares and any cash due by 15 January. Mr Green moves across with William Hill and 888. Behind that timetable sits the debt — evoke's net debt stood at £1,862.7m at the end of 2025 — which is why possible asset sales are already being discussed, even as the new owner defends the Italian business as valuable and still growing.",
         "After completion on 1 January 2027, leadership, brand strategy and cost-saving announcements will follow. This moment is no full stop for two famous brands, but a new regime's starting line — one players will judge before shareholders do.",
         "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/ballys-intralot-evoke-takeover\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
       ],
@@ -2067,6 +2344,7 @@ window.ARTICLES_DATA = [
         "## 熟悉的品牌，陌生的決策者",
         "William Hill 與 888 的價值，很大一部分來自熟悉感：玩家知道去哪裡下注、知道規則怎麼寫、知道出了問題找誰。這種信任是花很多年累積的，也是買方願意付 2.43 億英鎊的原因之一。整合的真正難題就在這裡——新東家既想把兩個品牌納入自己的經營邏輯，又不能把玩家認得的那個品牌改到面目全非；改得太少，收購的綜效出不來，改得太多，等於親手拆掉自己剛買下的資產。",
         "對玩家而言，應對方式其實很樸素：過渡期間保留餘額與未結注單的紀錄，常用平台的條款在更新時重新讀一次，營運商寄來的通知信不要直接略過。若條款有所變更，營運商通常須提前通知客戶，那封信往往就是品牌性格開始轉變的第一個訊號，比任何產業分析都早到。",
+        "直布羅陀法院的裁決也定下了下市時程：Evoke 將於 12 月 18 日退出 FTSE All-Share 與 FTSE SmallCap 指數，12 月 29 日為股份最後交易日，12 月 30 日停牌，倫敦上市地位於 2027 年 1 月 4 日上午 8 時取消；新的雅典上市股份與現金對價最遲 1 月 15 日交付。Mr Green 也會與 William Hill、888 一起轉到新東家旗下。時程背後是債務壓力——Evoke 2025 年底淨債務達 18.627 億英鎊——這正是市場已在討論出售部分資產的原因，儘管新東家仍公開維護義大利業務的價值與成長。",
         "2027 年 1 月 1 日交割之後，管理層、品牌策略與成本節省的公布會陸續到來。到那時再回頭看這則「通過最後一關」的消息，它的意義會很清楚：它不是兩個品牌的句點，而是一段新經營的起跑線——跑得好不好，玩家會比股東更早知道。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/ballys-intralot-evoke-takeover\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
       ],
@@ -2082,6 +2360,7 @@ window.ARTICLES_DATA = [
         "## 熟悉的品牌，陌生的决策者",
         "William Hill 与 888 的价值，很大一部分来自熟悉感：玩家知道去哪里下注、知道规则怎么写、知道出了问题找谁。这种信任是花很多年累积的，也是买方愿意付 2.43 亿英镑的原因之一。整合的真正难题就在这里——新东家既想把两个品牌纳入自己的经营逻辑，又不能把玩家认得的那个品牌改到面目全非；改得太少，收购的协同出不来，改得太多，等于亲手拆掉自己刚买下的资产。",
         "对玩家而言，应对方式其实很朴素：过渡期间保留余额与未结注单的记录，常用平台的条款在更新时重新读一次，运营商寄来的通知邮件不要直接略过。若条款有所变更，运营商通常须提前通知客户，那封邮件往往就是品牌性格开始转变的第一个信号，比任何产业分析都早到。",
+        "直布罗陀法院的裁决也定下了退市日程：Evoke 将于 12 月 18 日退出 FTSE All-Share 与 FTSE SmallCap 指数，12 月 29 日为股份最后交易日，12 月 30 日停牌，伦敦上市地位在 2027 年 1 月 4 日上午 8 时取消；新的雅典上市股份与现金对价最迟 1 月 15 日交付。Mr Green 也会与 William Hill、888 一起转到新东家旗下。日程背后是债务压力——Evoke 2025 年底净债务达 18.627 亿英镑——这正是市场已在讨论出售部分资产的原因，尽管新东家仍公开维护意大利业务的价值与增长。",
         "2027 年 1 月 1 日交割之后，管理层、品牌策略与成本节省的公布会陆续到来。到那时再回头看这则“通过最后一关”的消息，它的意义会很清楚：它不是两个品牌的句点，而是一段新经营的起跑线——跑得好不好，玩家会比股东更早知道。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/ballys-intralot-evoke-takeover\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
       ]
@@ -2089,7 +2368,8 @@ window.ARTICLES_DATA = [
     "imageCredit": "https://www.pexels.com/photo/38363596/",
     "redirectFrom": [
       "bally-s-intralot-s-deal-for-evoke-will-go-ahead-after-gibraltar-s-ap",
-      "gibraltar-supreme-court-sanctions-bally-s-intralot-acquisition-of-ev"
+      "gibraltar-supreme-court-sanctions-bally-s-intralot-acquisition-of-ev",
+      "gibraltar-court-clears-bally-s-intralot-takeover-of-evoke-ending-its"
     ]
   },
   {
