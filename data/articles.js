@@ -780,6 +780,456 @@ window.ARTICLES_DATA = [
     "imageCredit": "https://www.pexels.com/photo/person-using-a-blue-calculator-5900186/"
   },
   {
+    "slug": "portugal-pm-must-guarantee-gambling-review-in-2027",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-16",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/3645005/pexels-photo-3645005.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/europe/2026/12/16/portugal-pm-gambling-2027/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Portugal PM must guarantee Gambling Review in 2027",
+      "zh-TW": "Portugal PM must guarantee Gambling Review in 2027",
+      "zh-CN": "Portugal PM must guarantee Gambling Review in 2027"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "In Portugal, pressure mounts on PM Luís Montenegro to ensure that gambling laws and protections are significantly tightened in 2027, as a pledge made to left-wing parties. Lisbon’s Assembly will draw its 2026 affairs to a close with a committee review...",
+      "zh-TW": "In Portugal, pressure mounts on PM Luís Montenegro to ensure that gambling laws and protections are significantly tightened in 2027, as a pledge made to left-wing parties. Lisbon’s Assembly will draw its 2026 affairs to a close with a committee review...",
+      "zh-CN": "In Portugal, pressure mounts on PM Luís Montenegro to ensure that gambling laws and protections are significantly tightened in 2027, as a pledge made to left-wing parties. Lisbon’s Assembly will draw its 2026 affairs to a close with a committee review..."
+    },
+    "body": {
+      "en": [
+        "In Portugal, pressure mounts on PM Luís Montenegro to ensure that gambling laws and protections are significantly tightened in 2027, as a pledge made to left-wing parties. Lisbon’s Assembly will draw its 2026 affairs to a close with a committee review examining the ‘alternative proposals’ endorsed by the Social Democratic Party (PSD), the senior partner […]",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/europe/2026/12/16/portugal-pm-gambling-2027/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "In Portugal, pressure mounts on PM Luís Montenegro to ensure that gambling laws and protections are significantly tightened in 2027, as a pledge made to left-wing parties. Lisbon’s Assembly will draw its 2026 affairs to a close with a committee review examining the ‘alternative proposals’ endorsed by the Social Democratic Party (PSD), the senior partner […]",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/europe/2026/12/16/portugal-pm-gambling-2027/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "In Portugal, pressure mounts on PM Luís Montenegro to ensure that gambling laws and protections are significantly tightened in 2027, as a pledge made to left-wing parties. Lisbon’s Assembly will draw its 2026 affairs to a close with a committee review examining the ‘alternative proposals’ endorsed by the Social Democratic Party (PSD), the senior partner […]",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/europe/2026/12/16/portugal-pm-gambling-2027/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "dutch-research-moves-ai-and-gambling-harm-prevention-to-forefront",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-16",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/17408748/pexels-photo-17408748.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/social-responsibility/2026/12/16/ai-netherlands-gambling/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Dutch research moves AI and gambling harm prevention to forefront",
+      "zh-TW": "Dutch research moves AI and gambling harm prevention to forefront",
+      "zh-CN": "Dutch research moves AI and gambling harm prevention to forefront"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Gambling researchers have advised the Dutch government to treat gambling harm and addiction differently, with AI to potentially help with the separation. A total of three research papers were presented to Parliament by State Secretary for Justice and...",
+      "zh-TW": "Gambling researchers have advised the Dutch government to treat gambling harm and addiction differently, with AI to potentially help with the separation. A total of three research papers were presented to Parliament by State Secretary for Justice and...",
+      "zh-CN": "Gambling researchers have advised the Dutch government to treat gambling harm and addiction differently, with AI to potentially help with the separation. A total of three research papers were presented to Parliament by State Secretary for Justice and..."
+    },
+    "body": {
+      "en": [
+        "Gambling researchers have advised the Dutch government to treat gambling harm and addiction differently, with AI to potentially help with the separation. A total of three research papers were presented to Parliament by State Secretary for Justice and Security, Claudia van Bruggen, each proposing a different idea on how to better protect Dutch gamblers. The […]",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/social-responsibility/2026/12/16/ai-netherlands-gambling/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Gambling researchers have advised the Dutch government to treat gambling harm and addiction differently, with AI to potentially help with the separation. A total of three research papers were presented to Parliament by State Secretary for Justice and Security, Claudia van Bruggen, each proposing a different idea on how to better protect Dutch gamblers. The […]",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/social-responsibility/2026/12/16/ai-netherlands-gambling/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Gambling researchers have advised the Dutch government to treat gambling harm and addiction differently, with AI to potentially help with the separation. A total of three research papers were presented to Parliament by State Secretary for Justice and Security, Claudia van Bruggen, each proposing a different idea on how to better protect Dutch gamblers. The […]",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/social-responsibility/2026/12/16/ai-netherlands-gambling/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "rainbet-owner-unmasked-swedish-tv-network-claims-so",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-16",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/10543158/pexels-photo-10543158.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/featurednews/2026/12/16/rainbet-owner-unmasked/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Rainbet owner unmasked? Swedish TV network claims so…",
+      "zh-TW": "Rainbet owner unmasked? Swedish TV network claims so…",
+      "zh-CN": "Rainbet owner unmasked? Swedish TV network claims so…"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "The owner of offshore betting and casino platform Rainbet has been revealed as a Swedish national, according to the country’s public broadcaster. SVT claims to have unmasked Rainbet’s ultimate owner as Ali Adnan, a Swedish national, with the full tale...",
+      "zh-TW": "The owner of offshore betting and casino platform Rainbet has been revealed as a Swedish national, according to the country’s public broadcaster. SVT claims to have unmasked Rainbet’s ultimate owner as Ali Adnan, a Swedish national, with the full tale...",
+      "zh-CN": "The owner of offshore betting and casino platform Rainbet has been revealed as a Swedish national, according to the country’s public broadcaster. SVT claims to have unmasked Rainbet’s ultimate owner as Ali Adnan, a Swedish national, with the full tale..."
+    },
+    "body": {
+      "en": [
+        "The owner of offshore betting and casino platform Rainbet has been revealed as a Swedish national, according to the country’s public broadcaster. SVT claims to have unmasked Rainbet’s ultimate owner as Ali Adnan, a Swedish national, with the full tale explained in an episode of its investigative journalism series Uppdrag. Who is Rainbet’s owner? The […]",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/featurednews/2026/12/16/rainbet-owner-unmasked/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "The owner of offshore betting and casino platform Rainbet has been revealed as a Swedish national, according to the country’s public broadcaster. SVT claims to have unmasked Rainbet’s ultimate owner as Ali Adnan, a Swedish national, with the full tale explained in an episode of its investigative journalism series Uppdrag. Who is Rainbet’s owner? The […]",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/featurednews/2026/12/16/rainbet-owner-unmasked/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "The owner of offshore betting and casino platform Rainbet has been revealed as a Swedish national, according to the country’s public broadcaster. SVT claims to have unmasked Rainbet’s ultimate owner as Ali Adnan, a Swedish national, with the full tale explained in an episode of its investigative journalism series Uppdrag. Who is Rainbet’s owner? The […]",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/featurednews/2026/12/16/rainbet-owner-unmasked/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "newcastle-united-announce-plan-to-build-new-stadium",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-16",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cjqlqnxe06xlo",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Newcastle United announce plan to build new stadium",
+      "zh-TW": "Newcastle United announce plan to build new stadium",
+      "zh-CN": "Newcastle United announce plan to build new stadium"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Newcastle United announce that building a new stadium is the club's \"preferred direction\" for the future.",
+      "zh-TW": "Newcastle United announce that building a new stadium is the club's \"preferred direction\" for the future.",
+      "zh-CN": "Newcastle United announce that building a new stadium is the club's \"preferred direction\" for the future."
+    },
+    "body": {
+      "en": [
+        "Newcastle United announce that building a new stadium is the club's \"preferred direction\" for the future.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/cjqlqnxe06xlo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Newcastle United announce that building a new stadium is the club's \"preferred direction\" for the future.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cjqlqnxe06xlo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Newcastle United announce that building a new stadium is the club's \"preferred direction\" for the future.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cjqlqnxe06xlo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "nonsense-clubs-frustrated-by-potential-man-city-january-transfers",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-16",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/14317218/pexels-photo-14317218.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/ck792pyq3z9po",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "'Nonsense' - clubs frustrated by potential Man City January transfers",
+      "zh-TW": "'Nonsense' - clubs frustrated by potential Man City January transfers",
+      "zh-CN": "'Nonsense' - clubs frustrated by potential Man City January transfers"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Other Premier League clubs express frustration that Manchester City will be able to do business in this January transfer window.",
+      "zh-TW": "Other Premier League clubs express frustration that Manchester City will be able to do business in this January transfer window.",
+      "zh-CN": "Other Premier League clubs express frustration that Manchester City will be able to do business in this January transfer window."
+    },
+    "body": {
+      "en": [
+        "Other Premier League clubs express frustration that Manchester City will be able to do business in this January transfer window.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/ck792pyq3z9po\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Other Premier League clubs express frustration that Manchester City will be able to do business in this January transfer window.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/ck792pyq3z9po\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Other Premier League clubs express frustration that Manchester City will be able to do business in this January transfer window.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/ck792pyq3z9po\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "baker-becomes-ipl-s-most-expensive-england-player-stokes-returns",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-16",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/10543158/pexels-photo-10543158.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/cricket/articles/cmz9d824x33vo",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Baker becomes IPL's most expensive England player & Stokes returns",
+      "zh-TW": "Baker becomes IPL's most expensive England player & Stokes returns",
+      "zh-CN": "Baker becomes IPL's most expensive England player & Stokes returns"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Sonny Baker becomes the most expensive England player in Indian Premier League history as Ben Stokes is signed by Kolkata Knight Riders.",
+      "zh-TW": "Sonny Baker becomes the most expensive England player in Indian Premier League history as Ben Stokes is signed by Kolkata Knight Riders.",
+      "zh-CN": "Sonny Baker becomes the most expensive England player in Indian Premier League history as Ben Stokes is signed by Kolkata Knight Riders."
+    },
+    "body": {
+      "en": [
+        "Sonny Baker becomes the most expensive England player in Indian Premier League history as Ben Stokes is signed by Kolkata Knight Riders.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/cricket/articles/cmz9d824x33vo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Sonny Baker becomes the most expensive England player in Indian Premier League history as Ben Stokes is signed by Kolkata Knight Riders.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/cmz9d824x33vo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Sonny Baker becomes the most expensive England player in Indian Premier League history as Ben Stokes is signed by Kolkata Knight Riders.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/cmz9d824x33vo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "banijay-writes-off-260m-betclic-vat-claim-after-conseil-d-tat-rules-",
+    "category": "slots-games",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-16",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/36663499/pexels-photo-36663499.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1400&h=800",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://casinobeats.com/2026/12/16/banijay-writes-off-e260m-betclic-vat-claim-after-conseil-detat-rules-against-reel-malta/",
+    "sourceName": "CasinoBeats",
+    "tags": [
+      "slots-games"
+    ],
+    "title": {
+      "en": "Banijay writes off €260m Betclic VAT claim after Conseil d’État rules against Reel Malta",
+      "zh-TW": "Banijay writes off €260m Betclic VAT claim after Conseil d’État rules against Reel Malta",
+      "zh-CN": "Banijay writes off €260m Betclic VAT claim after Conseil d’État rules against Reel Malta"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Banijay will write off the full French VAT that Betclic has paid on sports bets since 2018 while claiming it back. The move follows a ruling against PokerStars France operator Reel Malta and signals that France's licensed sportsbooks face VAT on top of...",
+      "zh-TW": "Banijay will write off the full French VAT that Betclic has paid on sports bets since 2018 while claiming it back. The move follows a ruling against PokerStars France operator Reel Malta and signals that France's licensed sportsbooks face VAT on top of...",
+      "zh-CN": "Banijay will write off the full French VAT that Betclic has paid on sports bets since 2018 while claiming it back. The move follows a ruling against PokerStars France operator Reel Malta and signals that France's licensed sportsbooks face VAT on top of..."
+    },
+    "body": {
+      "en": [
+        "Banijay will write off the full French VAT that Betclic has paid on sports bets since 2018 while claiming it back. The move follows a ruling against PokerStars France operator Reel Malta and signals that France's licensed sportsbooks face VAT on top of already steep levies. The post Banijay writes off €260m Betclic VAT claim after Conseil d’État rules against Reel Malta appeared first on CasinoBeats .",
+        "<div class=\"article-callout\">Reference: <a href=\"https://casinobeats.com/2026/12/16/banijay-writes-off-e260m-betclic-vat-claim-after-conseil-detat-rules-against-reel-malta/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Banijay will write off the full French VAT that Betclic has paid on sports bets since 2018 while claiming it back. The move follows a ruling against PokerStars France operator Reel Malta and signals that France's licensed sportsbooks face VAT on top of already steep levies. The post Banijay writes off €260m Betclic VAT claim after Conseil d’État rules against Reel Malta appeared first on CasinoBeats .",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://casinobeats.com/2026/12/16/banijay-writes-off-e260m-betclic-vat-claim-after-conseil-detat-rules-against-reel-malta/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Banijay will write off the full French VAT that Betclic has paid on sports bets since 2018 while claiming it back. The move follows a ruling against PokerStars France operator Reel Malta and signals that France's licensed sportsbooks face VAT on top of already steep levies. The post Banijay writes off €260m Betclic VAT claim after Conseil d’État rules against Reel Malta appeared first on CasinoBeats .",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://casinobeats.com/2026/12/16/banijay-writes-off-e260m-betclic-vat-claim-after-conseil-detat-rules-against-reel-malta/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "getting-local-in-south-africa-what-it-means-for-altenar",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-16",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/5833747/pexels-photo-5833747.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://focusgn.com/altenar-south-africa-sportsbook-localisation",
+    "sourceName": "Focus Gaming News",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Getting local in South Africa: What it means for Altenar",
+      "zh-TW": "Getting local in South Africa: What it means for Altenar",
+      "zh-CN": "Getting local in South Africa: What it means for Altenar"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Local sports coverage, mobile accessibility and market-specific trading strategies are central to meeting South African players’ expectations, says Altenar. Key takeaways: Altenar has outlined how sportsbook localisation can help operators address South...",
+      "zh-TW": "Local sports coverage, mobile accessibility and market-specific trading strategies are central to meeting South African players’ expectations, says Altenar. Key takeaways: Altenar has outlined how sportsbook localisation can help operators address South...",
+      "zh-CN": "Local sports coverage, mobile accessibility and market-specific trading strategies are central to meeting South African players’ expectations, says Altenar. Key takeaways: Altenar has outlined how sportsbook localisation can help operators address South..."
+    },
+    "body": {
+      "en": [
+        "Local sports coverage, mobile accessibility and market-specific trading strategies are central to meeting South African players’ expectations, says Altenar. Key takeaways: Altenar has outlined how sportsbook localisation can help operators address South African market requirements, highlighting local sports coverage, mobile accessibility and tailored trading strategies. Regional director Brendon Jeacocks said operators need to understand local...",
+        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/altenar-south-africa-sportsbook-localisation\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Local sports coverage, mobile accessibility and market-specific trading strategies are central to meeting South African players’ expectations, says Altenar. Key takeaways: Altenar has outlined how sportsbook localisation can help operators address South African market requirements, highlighting local sports coverage, mobile accessibility and tailored trading strategies. Regional director Brendon Jeacocks said operators need to understand local...",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/altenar-south-africa-sportsbook-localisation\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Local sports coverage, mobile accessibility and market-specific trading strategies are central to meeting South African players’ expectations, says Altenar. Key takeaways: Altenar has outlined how sportsbook localisation can help operators address South African market requirements, highlighting local sports coverage, mobile accessibility and tailored trading strategies. Regional director Brendon Jeacocks said operators need to understand local...",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/altenar-south-africa-sportsbook-localisation\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "egt-won-true-leader-award-for-excellence-in-the-gaming-industry",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-16",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/7821937/pexels-photo-7821937.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://focusgn.com/egt-true-leader-award",
+    "sourceName": "Focus Gaming News",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "EGT won “True Leader” award for excellence in the gaming industry",
+      "zh-TW": "EGT won “True Leader” award for excellence in the gaming industry",
+      "zh-CN": "EGT won “True Leader” award for excellence in the gaming industry"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "EGT says that in nearly 25 years it has built a presence in over 100 markets across five continents. Key takeaways: Euro Games Technology (EGT) has been named a “True Leader” again, taking the award at a ceremony on December 10 in recognition of its 2025...",
+      "zh-TW": "EGT says that in nearly 25 years it has built a presence in over 100 markets across five continents. Key takeaways: Euro Games Technology (EGT) has been named a “True Leader” again, taking the award at a ceremony on December 10 in recognition of its 2025...",
+      "zh-CN": "EGT says that in nearly 25 years it has built a presence in over 100 markets across five continents. Key takeaways: Euro Games Technology (EGT) has been named a “True Leader” again, taking the award at a ceremony on December 10 in recognition of its 2025..."
+    },
+    "body": {
+      "en": [
+        "EGT says that in nearly 25 years it has built a presence in over 100 markets across five continents. Key takeaways: Euro Games Technology (EGT) has been named a “True Leader” again, taking the award at a ceremony on December 10 in recognition of its 2025 business results. The award honours leading Bulgarian enterprises selected...",
+        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/egt-true-leader-award\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "EGT says that in nearly 25 years it has built a presence in over 100 markets across five continents. Key takeaways: Euro Games Technology (EGT) has been named a “True Leader” again, taking the award at a ceremony on December 10 in recognition of its 2025 business results. The award honours leading Bulgarian enterprises selected...",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/egt-true-leader-award\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "EGT says that in nearly 25 years it has built a presence in over 100 markets across five continents. Key takeaways: Euro Games Technology (EGT) has been named a “True Leader” again, taking the award at a ceremony on December 10 in recognition of its 2025 business results. The award honours leading Bulgarian enterprises selected...",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/egt-true-leader-award\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "rachael-wood-named-vp-commercial-product-at-bede-gaming",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-16",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/3657154/pexels-photo-3657154.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://focusgn.com/bede-gaming-rachael-wood-commercial-product",
+    "sourceName": "Focus Gaming News",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Rachael Wood named VP Commercial Product at Bede Gaming",
+      "zh-TW": "Rachael Wood named VP Commercial Product at Bede Gaming",
+      "zh-CN": "Rachael Wood named VP Commercial Product at Bede Gaming"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Bede Expert Services Lead steps into new role to grow platform provider’s client relations, market strategy and product roadmap. Press release.- Bede Gaming has announced that it has added a new senior role of VP commercial product to strengthen its growing...",
+      "zh-TW": "Bede Expert Services Lead steps into new role to grow platform provider’s client relations, market strategy and product roadmap. Press release.- Bede Gaming has announced that it has added a new senior role of VP commercial product to strengthen its growing...",
+      "zh-CN": "Bede Expert Services Lead steps into new role to grow platform provider’s client relations, market strategy and product roadmap. Press release.- Bede Gaming has announced that it has added a new senior role of VP commercial product to strengthen its growing..."
+    },
+    "body": {
+      "en": [
+        "Bede Expert Services Lead steps into new role to grow platform provider’s client relations, market strategy and product roadmap. Press release.- Bede Gaming has announced that it has added a new senior role of VP commercial product to strengthen its growing commercial and product functions. Rachael Wood, with eight years of experience at Bede, moves...",
+        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/bede-gaming-rachael-wood-commercial-product\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Bede Expert Services Lead steps into new role to grow platform provider’s client relations, market strategy and product roadmap. Press release.- Bede Gaming has announced that it has added a new senior role of VP commercial product to strengthen its growing commercial and product functions. Rachael Wood, with eight years of experience at Bede, moves...",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/bede-gaming-rachael-wood-commercial-product\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Bede Expert Services Lead steps into new role to grow platform provider’s client relations, market strategy and product roadmap. Press release.- Bede Gaming has announced that it has added a new senior role of VP commercial product to strengthen its growing commercial and product functions. Rachael Wood, with eight years of experience at Bede, moves...",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/bede-gaming-rachael-wood-commercial-product\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
     "slug": "cftc-roundtable-on-24-7-trading-highlights-disconnect-between-predic",
     "category": "online-casino",
     "featured": false,
@@ -2733,606 +3183,5 @@ window.ARTICLES_DATA = [
     },
     "imageCredit": "https://www.pexels.com/de-de/suche/netz/",
     "redirectFrom": "bbc-sport-defensive-shambles-and-missed-chances-man-utd-survival-in-serious-do"
-  },
-  {
-    "slug": "azerbaijan-moves-to-tighten-online-casino-ban-and-set-new-taxes",
-    "category": "online-casino",
-    "featured": false,
-    "breaking": false,
-    "date": "2026-12-13",
-    "readTime": 1,
-    "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/8412720/pexels-photo-8412720.jpeg?auto=compress&cs=tinysrgb&w=1400",
-    "affiliateId": "888casino",
-    "sourceUrl": "https://focusgn.com/azerbaijan-online-casino-restrictions",
-    "sourceName": "Focus Gaming News",
-    "tags": [
-      "online-casino"
-    ],
-    "title": {
-      "en": "Azerbaijan moves to tighten online casino ban and set new taxes",
-      "zh-TW": "亞塞拜然擬收緊線上賭場禁令，並訂定新稅制",
-      "zh-CN": "阿塞拜疆拟收紧线上赌场禁令，并订定新税制"
-    },
-    "kicker": {
-      "en": "LATEST",
-      "zh-TW": "即時快訊",
-      "zh-CN": "即时快讯"
-    },
-    "excerpt": {
-      "en": "Azerbaijan is considering legislative amendments to strengthen restrictions on online gambling, with proposed reforms introducing new obligations for telecommunications providers, age restrictions and a revised casino tax regime.",
-      "zh-TW": "亞塞拜然正考慮修法加強對線上博彩的限制，改革提案包括對電信業者新增義務、年齡限制，以及修訂賭場稅制。",
-      "zh-CN": "阿塞拜疆正考虑修法加强对线上博彩的限制，改革提案包括对电信业者新增义务、年龄限制，以及修订赌场税制。"
-    },
-    "body": {
-      "en": [
-        "Azerbaijan is considering legislative amendments that pull in seemingly opposite directions. Restrictions on online gambling would be strengthened and the online casino ban tightened, while the casino tax regime is revised and new taxes are set. The proposals also add obligations for telecommunications providers and introduce age restrictions.",
-        "The revealing feature is that prohibition and taxation sit in the same package. A banned activity does not obviously need a tax regime; a taxed activity usually implies it may exist in some form. Putting both in one set of amendments looks contradictory, but it follows a familiar logic: the tighter the online channel is closed, the more carefully the fiscal arrangements around visible, existing gambling need to be redrawn.",
-        "## A tighter ban, rewritten taxes",
-        "Separated out, the two tracks address different problems. Tightening the online ban is about access and visibility: making online casinos harder for players to reach and harder for unlicensed operators to sustain inside the country. Revising the tax regime is about the state's fiscal relationship with gambling that remains — what is taxed, how, and at what level. Moving both at once suggests a wish to push gambling into a space the state can see and measure.",
-        "That logic has an appeal and a cost. The appeal is control: the ban shrinks the uncontrolled space, while tax rules bring what remains into fiscal order. The cost is a muddled signal. Operators will ask whether this market is being closed or simply repriced. If the final text draws the boundary unclearly, revised taxes could be read as tacit permission and weaken the ban's deterrent force.",
-        "## Telecom providers pulled into enforcement",
-        "Including telecommunications providers is the most practical element. An online ban's weakness is rarely its wording; it is where enforcement lands. Operators may sit abroad, and players cannot be relied on to cooperate. Obligations on the companies carrying internet traffic extend enforcement to the pipe connecting players and websites — a route governments use because pipes are easier to find and compel than the sites at the end of them.",
-        "Pipe-based enforcement raises its own questions. How much responsibility will providers carry, must they monitor actively or only respond when instructed, and who answers when legitimate services are blocked by mistake? None of that is settled yet. Vague obligations may push providers to over-enforce in self-protection; overly specific ones may show evaders where the gaps are. For players, the ban will be felt not as legal text but as sites that suddenly do not load.",
-        "## Where the age limit fits",
-        "Age restrictions look like the least surprising element, but they fill a specific gap. The ban answers whether play is allowed, the tax regime how money is collected, and the age limit who must not be involved at all. Binding the three together suggests an attempt to address access, revenue and protection at once, rather than expecting one prohibition to do all the work.",
-        "All of this remains proposed amendments, not settled law. The legislative process will decide whether the package advances and in what form, and implementation timelines will determine how quickly restrictions bite. Watch how the final text handles the central tension. If the line between ban and tax regime is clear, this reads as deliberate tightening and reordering. If not, operators, providers and players will each be left guessing where the rules stand.",
-        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/azerbaijan-online-casino-restrictions\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
-      ],
-      "zh-TW": [
-        "亞塞拜然正考慮一攬子修法，方向看似互相拉扯：一邊要加強對線上博彩的限制、收緊線上賭場禁令，另一邊卻同時修訂賭場稅制、訂定新的稅收規定。提案還包括對電信業者新增義務，以及引入年齡限制。把這幾件事放在一起看，它不像單一的禁令升級，更像一次對博彩管制與課稅方式的整體重置。",
-        "最值得玩味的，正是「禁止」與「課稅」並存。直覺上，被禁止的活動不需要稅制；需要稅制的活動，通常意味著它在某種形式下被允許存在。亞塞拜然的方案把兩者寫進同一個包裹，表面矛盾，背後其實是一套常見的監管邏輯：線上管道收得越緊，線下或既有賭場的財政安排就越需要重新劃清界線。",
-        "## 禁令收緊，稅制卻同時重寫",
-        "拆開來看，兩條線處理的是不同問題。收緊線上禁令，處理的是存取與可見度：讓玩家更難接觸到線上賭場，也讓未經許可的營運更難在境內立足。修訂稅制，處理的則是國家與既有博彩活動之間的財政關係：哪些收入要課、怎麼課、課多少。",
-        "這種邏輯有它的吸引力，也有它的代價。吸引力在於控制感：禁令負責縮小不受控的空間，稅制負責把剩下來的活動納入財政秩序。代價在於訊號混亂——營運商與投資者會問，到底這個市場是被關閉，還是被重新定價？如果最終文本沒有把界線寫清楚，稅制修訂反而可能被解讀成默許，削弱禁令本身的威懾。矛盾能不能成立，取決於條文如何分配這兩種訊號。",
-        "## 電信業者被拉進執法鏈",
-        "提案把電信業者納入，是這套方案裡最實際的一筆。線上禁令最大的弱點，從來不是條文寫得不夠嚴，而是執行落點：營運商可能不在境內，玩家也未必會主動配合。把義務加到承載網路流量的公司身上，等於把執法從博彩產業本身，延伸到連接玩家與網站的那條管道。",
-        "但管道式執法也會帶來新的問題。電信業者被要求承擔多少責任、要主動監測還是被動配合、誤擋正常服務時誰負責，這些細節目前都還沒有答案。義務寫得太模糊，業者可能過度執行以自保；寫得太具體，又可能讓規避者找到繞道的方法。對玩家來說，最直接的感受不會是法條，而是某些網站突然連不上、某些服務變得不穩定——禁令的實際形狀，往往由這些技術細節決定。",
-        "## 年齡門檻補上的是哪一塊",
-        "年齡限制看似是包裹裡最不意外的部分，卻補上了一個關鍵缺口：禁令處理的是「能不能玩」，稅制處理的是「怎麼收錢」，年齡門檻處理的則是「誰絕對不能碰」。把三者綁在一起，顯示這次修法想同時回答存取、財政與保護三個問題，而不是只靠一道禁令解決全部。",
-        "不過，這一切目前仍是修法提案，不是定案。接下來的立法程序會決定方案是否推進、以什麼形式通過，實施時間表則決定新限制多快生效。真正值得盯住的，是最終文本如何處理那個核心張力：如果禁令與稅制的界線劃得清楚，亞塞拜然的模式會是一次有意識的收緊與重整；如果劃不清楚，這個包裹留下的就只是一組互相抵銷的訊號，讓營運商、電信業者與玩家各自猜測規則到底站在哪一邊。",
-        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/azerbaijan-online-casino-restrictions\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
-      ],
-      "zh-CN": [
-        "阿塞拜疆正考虑一揽子修法，方向看似互相拉扯：一边要加强对线上博彩的限制、收紧线上赌场禁令，另一边却同时修订赌场税制、订定新的税收规定。提案还包括对电信运营商新增义务，以及引入年龄限制。把这几件事放在一起看，它不像单一的禁令升级，更像一次对博彩管制与课税方式的整体重置。",
-        "最值得玩味的，正是“禁止”与“课税”并存。直觉上，被禁止的活动不需要税制；需要税制的活动，通常意味着它在某种形式下被允许存在。阿塞拜疆的方案把两者写进同一个包裹，表面矛盾，背后其实是一套常见的监管逻辑：线上渠道收得越紧，线下或既有赌场的财政安排就越需要重新划清界线。",
-        "## 禁令收紧，税制却同时重写",
-        "拆开来看，两条线处理的是不同问题。收紧线上禁令，处理的是访问与可见度：让玩家更难接触到线上赌场，也让未经许可的运营更难在境内立足。修订税制，处理的则是国家与既有博彩活动之间的财政关系：哪些收入要课、怎么课、课多少。",
-        "这种逻辑有它的吸引力，也有它的代价。吸引力在于控制感：禁令负责缩小不受控的空间，税制负责把剩下下来的活动纳入财政秩序。代价在于信号混乱——运营商与投资者会问，到底这个市场是被关闭，还是被重新定价？如果最终文本没有把界线写清楚，税制修订反而可能被解读成默许，削弱禁令本身的威慑。矛盾能不能成立，取决于条文如何分配这两种信号。",
-        "## 电信运营商被拉进执法链",
-        "提案把电信运营商纳入，是这套方案里最实际的一笔。线上禁令最大的弱点，从来不是条文写得不够严，而是执行落点：运营商可能不在境内，玩家也未必会主动配合。把义务加到承载网络流量的公司身上，等于把执法从博彩产业本身，延伸到连接玩家与网站的那条管道。",
-        "但管道式执法也会带来新的问题。电信运营商被要求承担多少责任、要主动监测还是被动配合、误挡正常服务时谁负责，这些细节目前都还没有答案。义务写得太模糊，运营商可能过度执行以自保；写得太具体，又可能让规避者找到绕道的方法。对玩家来说，最直接的感受不会是法条，而是某些网站突然连不上、某些服务变得不稳定——禁令的实际形状，往往由这些技术细节决定。",
-        "## 年龄门槛补上的是哪一块",
-        "年龄限制看似是包裹里最不意外的部分，却补上了一个关键缺口：禁令处理的是“能不能玩”，税制处理的是“怎么收钱”，年龄门槛处理的则是“谁绝对不能碰”。把三者绑在一起，显示这次修法想同时回答访问、财政与保护三个问题，而不是只靠一道禁令解决全部。",
-        "不过，这一切目前仍是修法提案，不是定案。接下来的立法程序会决定方案是否推进、以什么形式通过，实施时间表则决定新限制多快生效。真正值得盯住的，是最终文本如何处理那个核心张力：如果禁令与税制的界线划得清楚，阿塞拜疆的模式会是一次有意识的收紧与重整；如果划不清楚，这个包裹留下的就只是一组互相抵消的信号，让运营商、电信运营商与玩家各自猜测规则到底站在哪一边。",
-        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/azerbaijan-online-casino-restrictions\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
-      ]
-    },
-    "imageCredit": "https://www.tourperia.com/azerbaycan-turlari",
-    "redirectFrom": "focusgn-azerbaijan-moves-to-tighten-online-casino-ban-and-set-new-taxes"
-  },
-  {
-    "slug": "fdj-united-quits-dutch-market-with-zebet-and-zeturf-leaving-unibet-a",
-    "category": "slots-games",
-    "featured": false,
-    "breaking": false,
-    "date": "2026-12-12",
-    "readTime": 1,
-    "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/12705128/pexels-photo-12705128.jpeg?auto=compress&cs=tinysrgb&w=1400",
-    "affiliateId": "888casino",
-    "sourceUrl": "https://casinobeats.com/2026/12/12/fdj-united-quits-dutch-market-with-zebet-and-zeturf-leaving-unibet-as-its-only-brand/",
-    "sourceName": "CasinoBeats",
-    "tags": [
-      "slots-games"
-    ],
-    "title": {
-      "en": "FDJ United quits Dutch market with ZEbet and ZEturf, leaving Unibet as its only brand",
-      "zh-TW": "FDJ United 退出荷蘭市場，ZEbet 與 ZEturf 將關閉，僅留 Unibet",
-      "zh-CN": "FDJ United 退出荷兰市场，ZEbet 与 ZEturf 将关闭，仅留 Unibet"
-    },
-    "kicker": {
-      "en": "LATEST",
-      "zh-TW": "即時快訊",
-      "zh-CN": "即时快讯"
-    },
-    "excerpt": {
-      "en": "FDJ United reportedly plans to let its Dutch licences lapse and close ZEbet and ZEturf online after steep tax rises and a sharp fall in Dutch revenue, leaving Unibet as its only brand in the market.",
-      "zh-TW": "據報導，FDJ United 計劃讓荷蘭牌照到期不續，關閉 ZEbet 與 ZEturf 線上業務；此舉跟隨稅負大幅上升與荷蘭營收明顯下滑，Unibet 將成為集團在當地唯一品牌。",
-      "zh-CN": "据报道，FDJ United 计划让荷兰牌照到期不续，关闭 ZEbet 与 ZEturf 线上业务；此举跟随税负大幅上升与荷兰营收明显下滑，Unibet 将成为集团在当地唯一品牌。"
-    },
-    "body": {
-      "en": [
-        "FDJ United is preparing to withdraw most of its presence from the Netherlands, and the way it is leaving says as much as the decision itself. Rather than renew ZEbetting & Gaming's Dutch licences, the group will reportedly allow them to lapse, bringing the online operations of ZEbet and ZEturf to a close. The move would also end its hold on the country's horse racing totalisator monopoly, leaving Unibet as the group's only brand in the market.",
-        "The reported drivers are blunt ones: steep tax rises and a sharp fall in Dutch revenue. When the cost of operating rises while income falls, even an established group may decide that maintaining several brands no longer makes commercial sense. This is a market exit written in arithmetic rather than drama.",
-        "## Keeping Unibet, letting the rest lapse",
-        "Allowing licences to lapse is a different gesture from selling a business or shutting a brand overnight. It is an orderly retreat, timed to the licence calendar, and it suggests the group sees more value in concentrating its Dutch effort on a single brand than in defending every position it holds. Unibet remains; ZEbet and ZEturf do not. That is a portfolio decision about where a shrinking return is still worth chasing.",
-        "Consolidation of this kind also changes the competitive picture. Fewer brands from one group means fewer distinct offers, fewer promotional voices and, for players, a narrower set of choices. Rival operators may welcome the reduced pressure, but they will also read the same numbers that prompted the exit, and some will wonder whether the pressure that squeezed ZEbet and ZEturf is heading their way next.",
-        "## A monopoly is not worth keeping at any price",
-        "The most striking element is the horse racing totalisator monopoly. Exclusive rights are normally treated as a valuable asset, the kind of position operators spend years trying to obtain and defend. Willingly letting go of one implies that, under current conditions, the exclusivity no longer pays for the obligations and costs attached to it. A monopoly on a shrinking or heavily taxed activity can be worth less than no position at all.",
-        "That is the broader lesson of the withdrawal: regulation and tax policy can reshape a market as quickly as consumer demand. Fiscal pressure does not merely trim margins; at some point it changes which products exist, which brands stay, and whether exclusive rights are prizes or burdens. The Dutch market is now a live example of that threshold being crossed by a major group.",
-        "## Accounts, race betting and the brands left behind",
-        "For players, the practical questions come first. The timetable for the licences to expire, how existing ZEbet and ZEturf customers will be handled, and what happens to balances and unsettled arrangements all need clear answers, communicated early rather than at the last moment. Account transitions are where orderly exits succeed or fail in players' eyes.",
-        "Beyond that sits the question of the totalisator rights afterwards: who, if anyone, takes them on, and on what terms. It will also be worth seeing whether other operators cite the same tax pressures in future decisions, and how FDJ United positions Unibet as its sole Dutch-facing brand once the withdrawal is complete. A group that keeps one brand in a market it is mostly leaving is making a bet of its own — that a focused presence can still earn its keep where a broad one could not.",
-        "<div class=\"article-callout\">Reference: <a href=\"https://casinobeats.com/2026/12/12/fdj-united-quits-dutch-market-with-zebet-and-zeturf-leaving-unibet-as-its-only-brand/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats original report →</a></div>"
-      ],
-      "zh-TW": [
-        "FDJ United 正準備大幅縮減在荷蘭的業務，而它離開的方式，和決定本身一樣說明問題。集團據悉不會續期 ZEbetting & Gaming 的荷蘭牌照，而是讓牌照自然到期，ZEbet 與 ZEturf 的線上業務亦將隨之關閉。這一步同時意味著集團將結束對荷蘭賽馬彩池專營權的持有，Unibet 將成為集團在荷蘭市場的唯一品牌。",
-        "傳出的原因很直接：當地稅負大幅上升，加上集團荷蘭營收明顯下滑。當營運成本上升、收入卻同時下滑，即使是具規模的集團，也可能認為同時維持多個品牌不再符合商業效益。這是一場用算術寫成的市場退出，沒有戲劇化的場面。",
-        "## 只留 Unibet，其餘讓牌照到期",
-        "讓牌照自然到期，與出售業務或一夜之間關閉品牌，是不同的姿態。這是一次配合牌照時程的有序撤退，顯示集團認為把荷蘭的資源集中在單一品牌，比守住手上的每一個位置更有價值。Unibet 留下，ZEbet 與 ZEturf 不留；這是一個關於「萎縮中的回報還值得在哪裡追」的組合決策。",
-        "這類整併也會改變競爭格局。同一個集團的品牌變少，代表不同的產品選項、促銷聲音變少，玩家面前的選擇也變窄。競爭對手或許樂見壓力減輕，但他們讀到的是同一組促使這次退出的數字，其中一些人難免會想：擠壓 ZEbet 與 ZEturf 的那股壓力，下一個會不會輪到自己。",
-        "## 專營權也不是不計代價都要留",
-        "最引人注目的一點，是賽馬彩池專營權。專營地位通常被視為重要資產，是營運商花多年時間爭取與捍衛的位置。願意主動放手，意味著在目前條件下，專營權帶來的價值已不足以覆蓋附帶的義務與成本。一個萎縮中、或被重稅壓著的業務的專營權，價值可以低於完全不持有任何位置。",
-        "這也是這次撤退更廣泛的啟示：稅務與監管環境足以迅速改變一個市場的競爭格局，速度不亞於消費者需求。財政壓力不只是壓縮利潤；到了某個臨界點，它會改變哪些產品還存在、哪些品牌還留下，以及專營權究竟是獎品還是負擔。荷蘭市場如今正是一個大型集團跨過那道門檻的活生生例子。",
-        "## 帳戶、賽馬彩池與留下的市場",
-        "對玩家而言，實際問題排在最前面。牌照到期的確切時間表、ZEbet 與 ZEturf 現有客戶將如何處理、餘額與未結算安排如何過渡，都需要清楚的答案，而且應該提早溝通、不是最後一刻才通知。帳戶過渡，正是有序退出在玩家眼中成功或失敗的分水嶺。",
-        "在此之外，是賽馬彩池專營權之後的安排：由誰接手、條件為何。同時亦可觀察其他營運商會否以相同稅務壓力為由調整荷蘭策略，以及 FDJ United 在退出完成後，如何以 Unibet 作為唯一品牌維持當地布局。一個集團在自己大致離開的市場裡只留一個品牌，其實也是在下自己的注——賭一個聚焦的據點，能在廣泛布局做不到的地方，仍然賺回自己的存在價值。",
-        "<div class=\"article-callout\">參考資料：<a href=\"https://casinobeats.com/2026/12/12/fdj-united-quits-dutch-market-with-zebet-and-zeturf-leaving-unibet-as-its-only-brand/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文報導 →</a></div>"
-      ],
-      "zh-CN": [
-        "FDJ United 正准备大幅缩减在荷兰的业务，而它离开的方式，和决定本身一样说明问题。集团据悉不会续期 ZEbetting & Gaming 的荷兰牌照，而是让牌照自然到期，ZEbet 与 ZEturf 的线上业务亦将随之关闭。这一步同时意味着集团将结束对荷兰赛马彩池专营权的持有，Unibet 将成为集团在荷兰市场的唯一品牌。",
-        "传出的原因很直接：当地税负大幅上升，加上集团荷兰营收明显下滑。当运营成本上升、收入却同时下滑，即使是具规模的集团，也可能认为同时维持多个品牌不再符合商业效益。这是一场用算术写成的市场退出，没有戏剧化的场面。",
-        "## 只留 Unibet，其余让牌照到期",
-        "让牌照自然到期，与出售业务或一夜之间关闭品牌，是不同的姿态。这是一次配合牌照时程的有序撤退，显示集团认为把荷兰的资源集中在单一品牌，比守住手上的每一个位置更有价值。Unibet 留下，ZEbet 与 ZEturf 不留；这是一个关于“萎缩中的回报还值得在哪里追”的组合决策。",
-        "这类整合也会改变竞争格局。同一个集团的品牌变少，代表不同的产品選項、促销声音变少，玩家面前的选择也变窄。竞争对手或许乐见压力减轻，但他们读到的是同一组促使这次退出的数字，其中一些人难免会想：挤压 ZEbet 与 ZEturf 的那股压力，下一个会不会轮到自己。",
-        "## 专营权也不是不计代价都要留",
-        "最引人注目的一点，是赛马彩池专营权。专营地位通常被视为重要资产，是运营商花多年时间争取与捍卫的位置。愿意主动放手，意味着在目前条件下，专营权带来的价值已不足以覆盖附带的义务与成本。一个萎缩中、或被重税压着的业务的专营权，价值可以低于完全不持有任何位置。",
-        "这也是这次撤退更广泛的启示：税务与监管环境足以迅速改变一个市场的竞争格局，速度不亚于消费者需求。财政压力不只是压缩利润；到了某个临界点，它会改变哪些产品还存在、哪些品牌还留下，以及专营权究竟是奖品还是负担。荷兰市场如今正是一个大型集团跨过那道门槛的活生生例子。",
-        "## 账户、赛马彩池与留下的市场",
-        "对玩家而言，实际问题排在最前面。牌照到期的确切时间表、ZEbet 与 ZEturf 现有客户将如何处理、余额与未结算安排如何过渡，都需要清楚的答案，而且应该提早沟通、不是最后一刻才通知。账户过渡，正是有序退出在玩家眼中成功或失败的分水岭。",
-        "在此之外，是赛马彩池专营权之后的安排：由谁接手、条件为何。同时亦可观察其他运营商会否以相同税务压力为由调整荷兰策略，以及 FDJ United 在退出完成后，如何以 Unibet 作为唯一品牌维持当地布局。一个集团在自己大致离开的市场里只留一个品牌，其实也是在下自己的注——赌一个聚焦的据点，能在广泛布局做不到的地方，仍然赚回自己的存在价值。",
-        "<div class=\"article-callout\">参考资料：<a href=\"https://casinobeats.com/2026/12/12/fdj-united-quits-dutch-market-with-zebet-and-zeturf-leaving-unibet-as-its-only-brand/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文报道 →</a></div>"
-      ]
-    },
-    "imageCredit": "https://www.routaya.com/blog/city-trip-amsterdam-3-jours",
-    "redirectFrom": "casinobeats-fdj-united-quits-dutch-market-with-zebet-and-zeturf-leaving-unibet-a"
-  },
-  {
-    "slug": "betblocker-study-finds-major-gaps-in-checks-on-unlicensed-gambling-s",
-    "category": "online-casino",
-    "featured": false,
-    "breaking": false,
-    "date": "2026-12-12",
-    "readTime": 1,
-    "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/7821761/pexels-photo-7821761.jpeg?auto=compress&cs=tinysrgb&w=1400",
-    "affiliateId": "888casino",
-    "sourceUrl": "https://focusgn.com/betblocker-unlicensed-gambling-survey",
-    "sourceName": "Focus Gaming News",
-    "tags": [
-      "online-casino"
-    ],
-    "title": {
-      "en": "BetBlocker study finds major gaps in checks on unlicensed gambling sites",
-      "zh-TW": "BetBlocker 研究：無牌博彩網站的查核存在重大缺口",
-      "zh-CN": "BetBlocker 研究：无牌博彩网站的查核存在重大缺口"
-    },
-    "kicker": {
-      "en": "LATEST",
-      "zh-TW": "即時快訊",
-      "zh-CN": "即时快讯"
-    },
-    "excerpt": {
-      "en": "A survey of BetBlocker users in Great Britain reportedly found significant gaps in awareness of gambling licensing, with many offshore-site users either not checking an operator's status or not knowing how to do so.",
-      "zh-TW": "一項針對英國 BetBlocker 用戶的調查據報發現，消費者對博彩牌照的認知存在明顯缺口；許多境外網站用戶不是沒有查核營運商牌照狀態，就是不知道如何查核。",
-      "zh-CN": "一项针对英国 BetBlocker 用户的调查据报发现，消费者对博彩牌照的认知存在明显缺口；许多境外网站用户不是没有查核营运商牌照状态，就是不知道如何查核。"
-    },
-    "body": {
-      "en": [
-        "The most dangerous moment on an unlicensed gambling site is not the first bet. It is the deposit that happens before anyone has asked who, if anyone, regulates the operator taking the money. Research drawn from a survey of BetBlocker users in Great Britain has put a shape around that moment: significant gaps in awareness of gambling licensing, with many people who use offshore sites either not checking an operator's status or not knowing how to check it at all.",
-        "Read that finding slowly, because it contains two different failures. Some users skip the check — a habit problem. Others cannot perform it — a design and education problem.",
-        "## The gap is not the licence, it is the checking",
-        "A licence only protects a player who can recognise it. In principle, verification sounds simple: find the licence details, confirm they match the operator, and check the regulator's register. In practice, each step leaks people. Licence text is often small, legalistic and placed where nobody scrolls; brand names and company names differ; offshore licences from unfamiliar jurisdictions look official at a glance.",
-        "That is why the survey's implication cuts deeper than 'players should be more careful'. If a meaningful share of consumers cannot distinguish a regulated operator from an unregulated one before depositing, then the protective framework is failing at its front door. A framework that depends on a check people do not know how to make is, functionally, a framework with a hole in it.",
-        "## Why unlicensed sites are so hard to police",
-        "Offshore operators exploit geography. A site can be hosted in one place, licensed — or not — in another, marketed through affiliates in a third, and take deposits from players in a fourth. The local regulator's strongest tools, such as fines or licence revocation, bite hardest on companies that hold a local licence and want to keep it.",
-        "This also explains why unlicensed sites can look more generous. An operator outside the regulated system does not carry the same costs: no local compliance burden, weaker or absent safer-gambling obligations, and freedom to offer bonuses and markets that licensed rivals cannot. When a dispute comes — a withheld withdrawal, a voided win — the player discovers that the absence of a regulator also means the absence of anyone to appeal to.",
-        "## What this means before you deposit",
-        "For players, the study's lesson is procedural, not moral. Checking a licence takes minutes, but only if you know what a real check looks like: the licence should name a regulator you can independently look up, the operator name on the licence should match the company running the site, and the register entry should be live.",
-        "The fuller findings, when they are examined in detail, should show how widespread each behaviour is and which groups are most exposed, and it will matter whether regulators, payment providers and licensed operators respond with clearer licence displays and verification that works at the moment of sign-up. Until then, the gap this research describes sits exactly where the money changes hands. Closing it will take more than telling players to check; it means building a check that an ordinary person can actually complete.",
-        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/betblocker-unlicensed-gambling-survey\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
-      ],
-      "zh-TW": [
-        "無牌博彩網站最危險的時刻，不是下第一注的時候，而是入金的那一刻——在那之前，沒有人問過：收錢的營運商到底由誰監管，甚至有沒有人監管。一項針對英國 BetBlocker 用戶的調查，正好為這個時刻描出了輪廓：消費者對博彩牌照的認知存在明顯缺口，許多境外網站用戶不是沒有查核營運商的牌照狀態，就是根本不知道該如何查核。",
-        "這項發現值得慢慢讀，因為它包含兩種不同的失敗。有些用戶是跳過查核，這是習慣問題；有些用戶是無力查核，這是設計與教育的問題。",
-        "## 缺口不在牌照本身，而在查核那一步",
-        "牌照只保護得了認得出它的人。原則上，查核聽起來很簡單：找到牌照資料、確認它與營運商相符、再到監管機構的名冊上核對。實務上，每一步都在漏人。牌照文字往往字體小、用語艱澀，又放在沒人會捲到的位置；品牌名稱與公司名稱不一致；來自陌生司法管轄區的境外牌照乍看之下同樣正式。",
-        "因此，這項調查的弦外之音比「玩家應該更小心」更深。如果相當一部分消費者在入金前無法分辨受監管與不受監管的營運商，保障框架就是在正門口失效。公平性、負責任博彩、投訴處理與客戶資金等規則，全都站在那扇門之後。一個依賴「人們不知道如何進行的查核」的框架，實際上就是一個有洞的框架。",
-        "## 無牌網站為什麼這麼難管",
-        "境外營運商利用的是地理。一家網站可以在一個地方架設、在另一個地方持牌——或根本無牌——透過第三地的聯盟行銷推廣，再向第四地的玩家收款。本地監管者最有力的工具，例如罰款或吊銷牌照，對持有本地牌照、且想保住牌照的公司最有效。",
-        "這也解釋了無牌網站為什麼看起來更慷慨。體制外的營運商不必承擔相同的成本：沒有本地合規負擔、安全博弈義務較弱或不存在，還能提供持牌對手不能提供的獎金與盤口。那份表面的慷慨不是禮物，而是缺失保護的可見面。當爭議發生——提款被扣、贏錢被作廢——玩家才會發現，沒有監管者，同時也意味著沒有任何人可以申訴。",
-        "## 入金之前，這對玩家意味什麼",
-        "對玩家而言，這項研究的啟示是程序性的，不是道德說教。查核牌照只需幾分鐘，前提是你知道真正的查核長什麼樣子：牌照應載明一個你可以獨立查證的監管機構、牌照上的營運商名稱應與經營網站的公司相符、名冊上的登記應處於有效狀態。",
-        "完整研究結果若能細看，應能顯示各種行為的普遍程度，以及哪些群體最容易受影響；監管機構、支付服務商與持牌營運商會否以更清楚的牌照展示、以及在註冊當下就能完成的查核方式作出回應，同樣值得留意。在那之前，這項研究描述的缺口，正好位於金錢易手的那一點。要堵住它，光是叫玩家去查核並不夠；必須把查核做成一個普通人真的能完成的動作。",
-        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/betblocker-unlicensed-gambling-survey\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
-      ],
-      "zh-CN": [
-        "无牌博彩网站最危险的时刻，不是下第一注的时候，而是入金的那一刻——在那之前，没有人问过：收钱的运营商到底由谁监管，甚至有没有人监管。一项针对英国 BetBlocker 用户的调查，正好为这个时刻描出了轮廓：消费者对博彩牌照的认知存在明显缺口，许多境外网站用户不是没有查核运营商的牌照状态，就是根本不知道该如何查核。",
-        "这项发现值得慢慢读，因为它包含两种不同的失败。有些用户是跳过查核，这是习惯问题；有些用户是无力查核，这是设计与教育的问题。",
-        "## 缺口不在牌照本身，而在查核那一步",
-        "牌照只保护得了认得出它的人。原则上，查核听起来很简单：找到牌照资料、确认它与运营商相符、再到监管机构的名册上核对。实务上，每一步都在漏人。牌照文字往往字体小、用语艰涩，又放在没人会滚到的位置；品牌名称与公司名称不一致；来自陌生司法管辖区的境外牌照乍看之下同样正式。",
-        "因此，这项调查的弦外之音比“玩家应该更小心”更深。如果相当一部分消费者在入金前无法分辨受监管与不受监管的运营商，保障框架就是在正门口失效。公平性、负责任博彩、投诉处理与客户资金等规则，全都站在那扇门之后。一个依赖“人们不知道如何进行的查核”的框架，实际上就是一个有洞的框架。",
-        "## 无牌网站为什么这么难管",
-        "境外运营商利用的是地理。一家网站可以在一个地方架设、在另一个地方持牌——或根本无牌——通过第三地的联盟营销推广，再向第四地的玩家收款。本地监管者最有力的工具，例如罚款或吊销牌照，对持有本地牌照、且想保住牌照的公司最有效。",
-        "这也解释了无牌网站为什么看起来更慷慨。体制外的运营商不必承担相同的成本：没有本地合规负担、安全博彩义务较弱或不存在，还能提供持牌对手不能提供的奖金与盘口。那份表面的慷慨不是礼物，而是缺失保护的可见面。当争议发生——提款被扣、赢钱被作废——玩家才会发现，没有监管者，同时也意味着没有任何人可以申诉。",
-        "## 入金之前，这对玩家意味着什么",
-        "对玩家而言，这项研究的启示是程序性的，不是道德说教。查核牌照只需几分钟，前提是你知道真正的查核长什么样子：牌照应载明一个你可以独立查证的监管机构、牌照上的运营商名称应与经营网站的公司相符、名册上的登记应处于有效状态。",
-        "完整研究结果若能细看，应能显示各种行为的普遍程度，以及哪些群体最容易受影响；监管机构、支付服务商与持牌运营商会否以更清楚的牌照展示、以及在注册当下就能完成的查核方式作出回应，同样值得留意。在那之前，这项研究描述的缺口，正好位于金钱易手的那一点。要堵住它，光是叫玩家去查核并不够；必须把查核做成一个普通人真的能完成的动作。",
-        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/betblocker-unlicensed-gambling-survey\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
-      ]
-    },
-    "imageCredit": "https://www.pexels.com/search/alert/",
-    "redirectFrom": "focusgn-betblocker-study-finds-major-gaps-in-checks-on-unlicensed-gambling-s"
-  },
-  {
-    "slug": "povaamo-tests-finland-s-gambling-laws-with-prediction-market-licence",
-    "category": "online-casino",
-    "featured": false,
-    "breaking": false,
-    "date": "2026-12-12",
-    "readTime": 1,
-    "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/17408748/pexels-photo-17408748.jpeg?auto=compress&cs=tinysrgb&w=1400",
-    "affiliateId": "888casino",
-    "sourceUrl": "https://focusgn.com/povaamo-finland-prediction-market-licence",
-    "sourceName": "Focus Gaming News",
-    "tags": [
-      "online-casino"
-    ],
-    "title": {
-      "en": "Povaamo tests Finland’s gambling laws with prediction market licence bid",
-      "zh-TW": "Povaamo 申請預測市場牌照，測試芬蘭博彩法規邊界",
-      "zh-CN": "Povaamo 申请预测市场牌照，测试芬兰博彩法规边界"
-    },
-    "kicker": {
-      "en": "LATEST",
-      "zh-TW": "即時快訊",
-      "zh-CN": "即时快讯"
-    },
-    "excerpt": {
-      "en": "Finnish startup Povaamo has reportedly applied for a gambling licence to offer real-money event contracts, as Finland prepares to open its online gambling market.",
-      "zh-TW": "據報導，芬蘭初創公司 Povaamo 已申請博彩牌照，計劃推出真錢事件合約預測市場；此時芬蘭正準備開放線上博彩市場。",
-      "zh-CN": "据报道，芬兰初创公司 Povaamo 已申请博彩牌照，计划推出真钱事件合约预测市场；此时芬兰正准备开放线上博彩市场。"
-    },
-    "body": {
-      "en": [
-        "Finnish startup Povaamo has done something that looks procedural but is quietly provocative: it has applied for a gambling licence to offer real-money event contracts through a prediction market. The application itself is not the story. The real question is the one it hands to the regulator — does a prediction market count as gambling? With Finland preparing to open its online gambling market, that question has been forced onto the table early.",
-        "Prediction markets are awkward because they resemble two things at once. A player stakes money on whether an event will happen, and the outcome decides who wins, which is not fundamentally different from a traditional bet. Yet contract prices move as participants buy and sell, and matching mechanics shape payout terms, carrying the shadow of a trading market. A product that looks like betting but operates like a market creates an obvious classification problem.",
-        "## One licence application, one classification question",
-        "Applying through the gambling licensing route is itself a strategy. Had Povaamo skirted gambling law and claimed to be a trading platform, the dispute would have become after-the-fact enforcement: launch first, face questions later, perhaps be forced to shut down. Applying reverses that order, asking the authorities to state their position before the product is finalised.",
-        "The move also transfers pressure to the regulator. Approval would formally place event contracts inside the gambling framework, and later applicants would treat it as a template. Refusal or delay would signal caution toward new product categories, which is just as much a market signal. Either way, Finland cannot leave classification until after the market opens; this application has brought its due date forward.",
-        "## The side that looks like a market",
-        "Classification matters because it decides which rulebook follows the product. Under gambling, consumer protection, advertising limits, taxation and market-integrity requirements apply on gambling terms. Under a trading or financial category, the regulatory logic, participation thresholds and disclosure duties look entirely different. Event contracts add a twist: the underlying subject is a real-world event, so which events may become contracts, who holds inside information and who determines the outcome become sharper questions than in traditional betting.",
-        "That is why licence conditions may matter more than the yes-or-no decision. Which event types are permitted, how contracts are priced and settled, how player funds are held and how the product may be advertised together form the regulator's working definition of a prediction market.",
-        "## Finland is being asked to decide before opening",
-        "Timing gives the case extra weight. Finland is preparing to open its online gambling market, and which products the new framework will accommodate must be answered before opening anyway. Povaamo inserts a boundary case before the framework hardens, testing its flexibility. If the regime can only handle conventional casino and betting products, hybrid products will wait outside. If it makes room for them, Finland's opening becomes more experimental than simple licence issuance.",
-        "What matters now is whether the licence is granted, what conditions attach and whether the regulator issues wider guidance on prediction markets. The timetable for the broader opening matters too: an answer arriving too late may find the market already shaped by other products. In the end, Povaamo is applying for more than a licence. It is applying for a definition — when a bet wears the clothes of a market, what does Finnish law call it?",
-        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/povaamo-finland-prediction-market-licence\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
-      ],
-      "zh-TW": [
-        "芬蘭初創公司 Povaamo 做了一件看似程序性、實際上頗具挑釁意味的事：它申請了博彩牌照，計劃推出真錢事件合約的預測市場。申請本身不算新聞，真正的問題在於它把球踢給了監管機構——預測市場到底算不算博彩？在芬蘭正準備開放線上博彩市場的節骨眼上，這個問題被一家初創公司提前擺上檯面。",
-        "預測市場的尷尬之處，在於它同時像兩種東西。玩家押注某個事件會不會發生，結果決定輸贏，這一點和傳統投注沒有本質差別；但合約價格隨參與者買賣浮動、由市場撮合決定賠付條件，又帶著交易市場的影子。產品長得像投注，運作起來像市場，監管分類自然就成了難題。",
-        "## 一張牌照，先問產品算什麼",
-        "Povaamo 選擇透過博彩牌照途徑申請，本身就是一種策略。如果它繞開博彩法規、主張自己是交易平台，爭議會變成事後執法：先上線、再被質疑、最後被迫停運或補件。主動申請牌照則把順序倒過來，先請當局表態，再決定產品怎麼設計。",
-        "但這一步也把壓力轉嫁給監管機構。批准，意味著事件合約被正式歸入博彩框架，後續申請者會拿這個先例當範本；拒絕或拖延，則顯示當局對新產品類別採取審慎態度，同樣會成為市場訊號。無論哪種結果，芬蘭都無法再把分類問題留到市場開放之後慢慢想——Povaamo 的申請讓這個問題提前到期。",
-        "## 像投注，也像市場的那一面",
-        "分類之所以重要，是因為它決定整套規則跟著哪一邊走。歸入博彩，消費者保障、廣告限制、稅務安排與市場誠信要求都會以博彩標準套用；歸入交易或金融類別，監管邏輯、參與門檻與披露要求則完全不同。事件合約還多一層特殊性：合約標的本身是真實事件，哪些事件可以被做成合約、誰掌握內線資訊、結果由誰判定，這些問題在傳統投注裡存在，在預測市場裡只會更尖銳。",
-        "這也是為什麼牌照條件可能比批准與否更值得看。哪些事件類型被容許、合約如何定價與結算、玩家資金如何保管、廣告可以怎麼打——這些條件實際上就是監管機構對「預測市場是什麼」給出的操作型定義。",
-        "## 芬蘭開市前先被迫表態",
-        "時間點讓這個個案更有分量。芬蘭正準備開放線上博彩市場，新框架將容納哪些產品類型，本來就是開放前必須回答的問題。Povaamo 的申請等於在框架定型之前，先塞進一個邊界案例，測試框架的彈性。如果新制度只能處理傳統的賭場與投注產品，預測市場這類混合型產品就會被迫在門外等待；如果制度願意為它留位置，芬蘭的開放就會比單純發牌更具實驗性。",
-        "接下來要看的，是牌照會否獲批、附帶什麼條件，以及監管機構會否順勢就預測市場發出進一步指引。芬蘭線上市場整體開放的時間表同樣關鍵，因為 Povaamo 的答案若來得太晚，市場可能已經用其他產品定型。說到底，這家初創公司申請的不只是一張牌照，而是一個定義：當投注穿上市場的外衣，芬蘭的法律打算把它叫作什麼。",
-        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/povaamo-finland-prediction-market-licence\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
-      ],
-      "zh-CN": [
-        "芬兰初创公司 Povaamo 做了一件看似程序性、实际上颇具挑衅意味的事：它申请了博彩牌照，计划推出真钱事件合约的预测市场。申请本身不算新闻，真正的问题在于它把球踢给了监管机构——预测市场到底算不算博彩？在芬兰正准备开放线上博彩市场的节骨眼上，这个问题被一家初创公司提前摆上台面。",
-        "预测市场的尴尬之处，在于它同时像两种东西。玩家押注某个事件会不会发生，结果决定输赢，这一点和传统投注没有本质差别；但合约价格随参与者买卖浮动、由市场撮合决定赔付条件，又带着交易市场的影子。产品长得像投注，运作起来像市场，监管分类自然就成了难题。",
-        "## 一张牌照，先问产品算什么",
-        "Povaamo 选择通过博彩牌照途径申请，本身就是一种策略。如果它绕开博彩法规、主张自己是交易平台，争议会变成事后执法：先上线、再被质疑、最后被迫停运或补件。主动申请牌照则把顺序倒过来，先请当局表态，再决定产品怎么设计。",
-        "但这一步也把压力转嫁给监管机构。批准，意味着事件合约被正式归入博彩框架，后续申请者会拿这个先例当范本；拒绝或拖延，则显示当局对新产品类别采取审慎态度，同样会成为市场信号。无论哪种结果，芬兰都无法再把分类问题留到市场开放之后慢慢想——Povaamo 的申请让这个问题提前到期。",
-        "## 像投注，也像市场的那一面",
-        "分类之所以重要，是因为它决定整套规则跟着哪一边走。归入博彩，消费者保障、广告限制、税务安排与市场诚信要求都会以博彩标准套用；归入交易或金融类别，监管逻辑、参与门槛与披露要求则完全不同。事件合约还多一层特殊性：合约标的本身是真实事件，哪些事件可以被做成合约、谁掌握内幕信息、结果由谁判定，这些问题在传统投注里存在，在预测市场里只会更尖锐。",
-        "这也是为什么牌照条件可能比批准与否更值得看。哪些事件类型被容许、合约如何定价与结算、玩家资金如何保管、广告可以怎么打——这些条件实际上就是监管机构对“预测市场是什么”给出的操作型定义。",
-        "## 芬兰开市前先被迫表态",
-        "时间点让这个个案更有分量。芬兰正准备开放线上博彩市场，新框架将容纳哪些产品类型，本来就是开放前必须回答的问题。Povaamo 的申请等于在框架定型之前，先塞进一个边界案例，测试框架的弹性。如果新制度只能处理传统的赌场与投注产品，预测市场这类混合型产品就会被迫在门外等待；如果制度愿意为它留位置，芬兰的开放就会比单纯发牌更具实验性。",
-        "接下来要看的，是牌照会否获批、附带什么条件，以及监管机构会否顺势就预测市场发出进一步指引。芬兰线上市场整体开放的时间表同样关键，因为 Povaamo 的答案若来得太晚，市场可能已经用其他产品定型。说到底，这家初创公司申请的不只是一张牌照，而是一个定义：当投注穿上市场的外衣，芬兰的法律打算把它叫作什么。",
-        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/povaamo-finland-prediction-market-licence\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
-      ]
-    },
-    "imageCredit": "https://www.pexels.com/photo/helsinki-cathedral-in-helsinki-finland-17408748/",
-    "redirectFrom": "focusgn-povaamo-tests-finland-s-gambling-laws-with-prediction-market-licence"
-  },
-  {
-    "slug": "bookies-corner-a-lot-of-interest-in-luke-littler-s-price-to-win-2027",
-    "category": "sports-betting",
-    "featured": false,
-    "breaking": false,
-    "date": "2026-12-11",
-    "readTime": 1,
-    "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/13179775/pexels-photo-13179775.jpeg?auto=compress&cs=tinysrgb&w=1400",
-    "affiliateId": "bet365",
-    "sourceUrl": "https://sbcnews.co.uk/features/2026/12/11/littler-world-champion-odds/",
-    "sourceName": "SBC News",
-    "tags": [
-      "sports-betting"
-    ],
-    "title": {
-      "en": "Bookies Corner: “A lot of interest” in Luke Littler’s price to win 2027 World Championship",
-      "zh-TW": "莊家視角：Luke Littler 奪 2027 年世界冠軍賠率引來大量關注",
-      "zh-CN": "庄家视角：Luke Littler 夺 2027 年世界冠军赔率引来大量关注"
-    },
-    "kicker": {
-      "en": "LATEST",
-      "zh-TW": "即時快訊",
-      "zh-CN": "即时快讯"
-    },
-    "excerpt": {
-      "en": "Bookmakers reportedly see strong interest in Luke Littler's price to win the 2027 PDC World Championship, a flagship darts event expected to be bigger than ever after moving within Alexandra Palace to the Great Hall.",
-      "zh-TW": "據報導，莊家留意到 Luke Littler 奪得 2027 年 PDC 世界錦標賽冠軍的賠率引來大量關注；這項飛鏢旗艦賽事移至 Alexandra Palace 的 Great Hall 後，規模預計將更勝以往。",
-      "zh-CN": "据报道，庄家留意到 Luke Littler 夺得 2027 年 PDC 世界锦标赛冠军的赔率引来大量关注；这项飞镖旗舰赛事移至 Alexandra Palace 的 Great Hall 后，规模预计将更胜以往。"
-    },
-    "body": {
-      "zh-TW": [
-        "冠軍賠率還沒等到比賽開打，就已經先成為話題。Luke Littler 奪得 2027 年 PDC 世界錦標賽冠軍的價格，正引來莊家口中的「大量關注」——在飛鏢這項運動裡，當一位選手的名字單獨被交易員點名，通常代表投注者的注意力已經高度集中，而不是平均分散在整個參賽陣容之中。更何況，2027 年一屆本身就在擴張：賽事將在 Alexandra Palace 內部遷移至主廳 Great Hall，規模預計更勝以往。舞台變大、名字夠響，盤口自然先熱起來。",
-        "## 「大量關注」在冠軍盤口代表什麼",
-        "先拆解這句話的含義。冠軍盤口賣的不是單場勝負，而是「誰能走完整個錦標賽」這種長線結果，價格同時反映兩件事：莊家對勝率的評估，以及市場需求的壓力。當關注集中在單一選手身上，莊家面對的就不只是機率問題，還有曝險問題——若 Littler 真的奪冠，所有在這個價格成交的注單會同時兌現。交易員因此會傾向提早收窄價格，一方面降低後續注單的賠付成本，另一方面也等於向市場發出訊號：這個名字正在被買進。讀者看到的「賠率變短」，很多時候正是這種供需與風險管理共同作用的結果，而不必然是莊家突然更看好他。",
-        "## 熱門選手的價格，為何總是先動",
-        "熱門選手在長線盤口裡有一種結構性劣勢：他們吸引的注單量通常遠高於其他競爭者，莊家為了平衡帳本，往往讓價格先行一步。這也是為什麼早期熱度需要冷靜解讀——價格移動可能來自真金白銀的集中流入，也可能只是莊家預防性的風險調整，兩者在外觀上幾乎一樣。對投注者而言，真正值得比較的不是價格有沒有動，而是移動之後還剩下多少價值：當一個名字被追捧到價格大幅收窄，潛在回報與實際風險之間的比例就會改變。換句話說，越多人相信一個結果，買進那個結果的價格通常就越不划算，這是冠軍盤口最反直覺、也最重要的一課。",
-        "## Great Hall 讓 2027 年一屆更像一場大秀",
-        "場地變化則是這則消息的另一半。把錦標賽移到 Alexandra Palace 的主廳 Great Hall，不只是換一個房間，而是把旗艦賽事的呈現規格再往上推：更大的舞台通常意味著更強的現場氛圍、更高的曝光，以及更多平時不追飛鏢的觀眾被吸引進來。而新觀眾進場時，第一個認識、第一個下注的名字，往往就是媒體版面上最常出現的那一個。從這個角度看，Littler 價格受到關注與賽事擴張其實是同一件事的兩面——賽事把舞台做大，熱門選手就成為承載這份關注的入口。莊家留意到的「大量關注」，某種程度上正是這場大秀提前開賣的證明。",
-        "接下來值得追蹤的，是隨著錦標賽臨近與進行，Littler 的價格如何變化、關注度能否持續，以及其他主要競爭者的價格相對如何調整。早期熱度說明的終究是注意力，不是結果；把價格當成資訊來讀、而不是當成保證，並為這類長線注單先劃好能承受的範圍，會比追著熱度跑更接近盤口的本質。",
-        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/features/2026/12/11/littler-world-champion-odds/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
-      ],
-      "en": [
-        "An outright price has become a story before a dart has been thrown. Luke Littler's odds to win the 2027 PDC World Championship are attracting what bookmakers call \"a lot of interest\" — and in darts, when traders single out one name, punter attention is usually concentrating rather than spreading evenly across the field. The context matters too: the 2027 edition is expanding, moving within Alexandra Palace to the Great Hall, its main room, in what is expected to be a bigger staging than ever. A larger stage and a headline name make for a market that heats up early.",
-        "## What \"a lot of interest\" means in an outright market",
-        "Start with what that phrase signals. An outright market does not sell a single match; it sells who survives the whole championship, and its price reflects two forces at once — the bookmaker's assessment of probability and the pressure of demand. When interest concentrates on one player, the problem becomes exposure as well: if Littler wins, every bet struck at that price pays out together. Traders therefore tend to shorten the price early, cutting the cost of later bets while signalling that this name is being backed. A shortening price is often supply, demand and risk management acting together, not proof the bookmaker suddenly rates his chances higher.",
-        "## Why a favourite's price moves first",
-        "Favourites carry a structural disadvantage in long-term markets: they attract far more bets than the rest of the field, so bookmakers protecting their book let the price move before anything has happened on stage. That is why early heat needs careful reading. A price shift can reflect genuine money arriving in volume, or simply a precautionary risk adjustment — from the outside, the two look almost identical. For punters, the useful comparison is not whether the price moved, but how much value remains after it has. Once a name is backed heavily enough for the price to contract sharply, the relationship between potential return and actual risk changes with it. The more people believe in an outcome, the worse the price for buying that outcome tends to become. It is the most counter-intuitive lesson of outright betting, and the most important.",
-        "## The Great Hall makes 2027 feel like a bigger show",
-        "The venue change is the other half of the story. Moving into Alexandra Palace's Great Hall is more than swapping rooms; it pushes a flagship event's presentation up another level. A bigger stage generally means a stronger atmosphere, greater exposure and more casual viewers — and when new audiences arrive, the first name they recognise, and often the first they back, is the one dominating coverage. Seen that way, interest in Littler's price and the event's expansion are two sides of one coin: the tournament builds a bigger stage, and the favourite becomes the doorway for attention. The \"lot of interest\" is early evidence the show is already selling.",
-        "From here, the things worth tracking are how Littler's price moves as the championship approaches and unfolds, whether the reported interest is sustained, and how the other leading contenders are priced by comparison. Early heat ultimately measures attention, not outcomes. Reading a price as information rather than a promise — and deciding in advance what a long-term bet like this is worth risking — gets closer to how these markets actually work than chasing the heat.",
-        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/features/2026/12/11/littler-world-champion-odds/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
-      ],
-      "zh-CN": [
-        "冠军赔率还没等到比赛开打，就已经先成为话题。Luke Littler 夺得 2027 年 PDC 世界锦标赛冠军的价格，正引来庄家口中的“大量关注”——在飞镖这项运动里，当一位选手的名字单独被交易员点名，通常代表投注者的注意力已经高度集中，而不是平均分散在整个参赛阵容之中。更何况，2027 年一届本身就在扩张：赛事将在 Alexandra Palace 内部迁移至主厅 Great Hall，规模预计更胜以往。舞台变大、名字够响，盘口自然先热起来。",
-        "## “大量关注”在冠军盘口代表什么",
-        "先拆解这句话的含义。冠军盘口卖的不是单场胜负，而是“谁能走完整个锦标赛”这种长线结果，价格同时反映两件事：庄家对胜率的评估，以及市场需求的压力。当关注集中在单一选手身上，庄家面对的就不只是概率问题，还有敞口问题——若 Littler 真的夺冠，所有在这个价格成交的注单会同时兑现。交易员因此会倾向提早收窄价格，一方面降低后续注单的赔付成本，另一方面也等于向市场发出信号：这个名字正在被买进。读者看到的“赔率变短”，很多时候正是这种供需与风险管理共同作用的结果，而不必然是庄家突然更看好他。",
-        "## 热门选手的价格，为何总是先动",
-        "热门选手在长线盘口里有一种结构性劣势：他们吸引的注单量通常远高于其他竞争者，庄家为了平衡账本，往往让价格先行一步。这也是为什么早期热度需要冷静解读——价格移动可能来自真金白银的集中流入，也可能只是庄家预防性的风险调整，两者在外观上几乎一样。对投注者而言，真正值得比较的不是价格有没有动，而是移动之后还剩下多少价值：当一个名字被追捧到价格大幅收窄，潜在回报与实际风险之间的比例就会改变。换句话说，越多人相信一个结果，买进那个结果的价格通常就越不划算，这是冠军盘口最反直觉、也最重要的一课。",
-        "## Great Hall 让 2027 年一届更像一场大秀",
-        "场地变化则是这则消息的另一半。把锦标赛移到 Alexandra Palace 的主厅 Great Hall，不只是换一个房间，而是把旗舰赛事的呈现规格再往上推：更大的舞台通常意味着更强的现场氛围、更高的曝光，以及更多平时不追飞镖的观众被吸引进来。而新观众进场时，第一个认识、第一个下注的名字，往往就是媒体版面上最常出现的那一个。从这个角度看，Littler 价格受到关注与赛事扩张其实是同一件事的两面——赛事把舞台做大，热门选手就成为承载这份关注的入口。庄家留意到的“大量关注”，某种程度上正是这场大秀提前开卖的证明。",
-        "接下来值得追踪的，是随着锦标赛临近与进行，Littler 的价格如何变化、关注度能否持续，以及其他主要竞争者的价格相对如何调整。早期热度说明的终究是注意力，不是结果；把价格当成信息来读、而不是当成保证，并为这类长线注单先划好能承受的范围，会比追着热度跑更接近盘口的本质。",
-        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/features/2026/12/11/littler-world-champion-odds/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
-      ]
-    },
-    "imageCredit": "https://www.pexels.com/photo/a-dart-hitting-the-board-s-bullseye-13179775/",
-    "redirectFrom": "sbcnews-bookies-corner-a-lot-of-interest-in-luke-littler-s-price-to-win-2027"
-  },
-  {
-    "slug": "wall-street-football-when-football-data-disagrees-who-decides-the-wi",
-    "category": "sports-betting",
-    "featured": false,
-    "breaking": false,
-    "date": "2026-12-11",
-    "readTime": 1,
-    "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/6248959/pexels-photo-6248959.jpeg?auto=compress&cs=tinysrgb&w=1400",
-    "affiliateId": "bet365",
-    "sourceUrl": "https://sbcnews.co.uk/features/2026/12/11/wall-street-football-prop/",
-    "sourceName": "SBC News",
-    "tags": [
-      "sports-betting"
-    ],
-    "title": {
-      "en": "Wall Street Football: When football data disagrees, who decides the winning bet?",
-      "zh-TW": "Wall Street Football：當足球數據不一致，誰決定注單輸贏？",
-      "zh-CN": "Wall Street Football：当足球数据不一致，谁决定注单输赢？"
-    },
-    "kicker": {
-      "en": "LATEST",
-      "zh-TW": "即時快訊",
-      "zh-CN": "即时快讯"
-    },
-    "excerpt": {
-      "en": "Wall Street Football product owner Filippo Celleno examines why football player prop settlement is complex, how statistical discrepancies challenge sportsbooks, and why operators should look beyond pricing.",
-      "zh-TW": "Wall Street Football 產品負責人 Filippo Celleno 探討足球球員道具盤結算為何複雜、統計數據差異如何為運彩商帶來營運挑戰，以及營運商為何不應只看價格。",
-      "zh-CN": "Wall Street Football 产品负责人 Filippo Celleno 探讨足球球员道具盘结算为何复杂、统计数据差异如何为运彩商带来营运挑战，以及营运商为何不应只看价格。"
-    },
-    "body": {
-      "zh-TW": [
-        "先想像一個假設情境——這不是某場真實比賽：你買了一注足球球員道具盤，賽後自己查到的統計顯示達標，注單卻被判輸；換一個數據網站查，數字又和結算對不上。這時你真正想問的不是「誰算錯了」，而是「到底誰說了算」。這正是 Wall Street Football（WSF）產品負責人 Filippo Celleno 提出的問題：當不同足球數據來源出現分歧，究竟由誰決定一注投注的輸贏？他的切入點很實際——球員道具盤的結算，遠比表面看起來複雜。",
-        "## 一次統計差異，如何變成結算爭議",
-        "球員道具盤把注單押在細緻的個人統計上，而不是比賽勝負這種一目了然的結果。問題在於，統計是被人與系統記錄、分類、彙總出來的：同一個場上動作，不同供應商可能採用不同定義；記錄時間點不同，數字就可能差一截；賽後再有更正，結算依據又會跟著移動。對勝負盤而言這些差異無關痛癢，但對邊際細微的道具盤，一次口徑差別就足以讓注單由贏變輸。爭議往往不是因為有人作弊，而是「事實」本身有好幾個版本，投注者卻只看得到其中一個。",
-        "## 定義、時間與更正：三個最容易吵起來的環節",
-        "把爭議拆開，通常落在三個環節。第一是定義：某項統計怎麼計算、邊界情況算不算，各家口徑未必一致。第二是時間：即時記錄、賽後核對還是隔天定版，不同節奏產生不同數字。第三是更正：供應商事後修正統計，已結算的注單要不要跟著改、改到什麼程度為止。Celleno 指出，這些差異對運彩商是營運挑戰，不只是技術問題——每一次不一致都可能變成客服爭議、人工覆核與信任消耗。價格再吸引人，若結算讓玩家覺得說不清，產品吸引力就會被慢慢磨掉。",
-        "## 最終決定權，通常寫在規則裡",
-        "回到最初的問題：誰決定輸贏？實務上的答案往往不在球場上，而在投注規則裡。營運商通常指定一個數據來源作為結算依據，並在條款中寫明更正如何處理；注單輸贏以那個來源的最終數字為準，而不是投注者自己查到的版本。對玩家而言，下注前查清三件事和看賠率一樣重要：結算依據是哪個來源、統計定義如何界定、賽後更正會不會推翻已結算結果。這些條款平時沒人讀，卻是爭議發生時唯一能對照的文本。規則越清楚，爭議越容易收尾；越含糊，每次數據分歧都會變成信任危機。",
-        "## 便宜的數據，為何可能最貴",
-        "Celleno 的核心主張，是營運商評估這類產品時不應只看價格。採購成本固然直觀，但錯誤、投訴與人工更正的成本是隱性的，往往事後才一次結清：客服工時、重新結算、流失的玩家，以及最難量化的信任損耗。可靠性與透明度因此不是加分項，而是產品本身的一部分——數據品質決定結算品質，結算品質決定玩家願不願意回來。業界如何回應值得觀察：規則會不會更明確、更正處理會不會公開、評估供應商時可靠性的權重會不會真正提高。當數據彼此不一致，決定注單輸贏的表面上是某個數字，實際上是整套事先講好的規則——講得夠不夠清楚，正是這場討論留給產業的功課。",
-        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/features/2026/12/11/wall-street-football-prop/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
-      ],
-      "en": [
-        "Start with a hypothetical — not a real match. You back a football player prop, check the statistics after full time and see your line cleared, yet the bet settles as a loser. Another data site shows a number matching neither. The real question is not \"who counted wrong\" but \"who gets to decide\". That is the question raised by Filippo Celleno, Product Owner at Wall Street Football (WSF): when football data sources disagree, who decides whether a bet has won? His starting point is practical — settling player props is far more complex than it looks.",
-        "## How one statistical difference becomes a settlement dispute",
-        "Player props tie a bet to granular individual statistics, not an unmistakable result like who won. But statistics are recorded, categorised and compiled by people and systems. The same action can be defined differently by different providers; record it at a different moment and the number shifts; correct it after the match and the settlement basis moves again. For a match-result market none of this matters, but for a fine-margin prop one definitional difference can flip a bet from winning to losing. Disputes usually arise not from cheating, but because the \"facts\" exist in several versions — and the bettor sees only one.",
-        "## Definitions, timing and corrections: where arguments start",
-        "Disputes usually land in one of three places. First, definitions: how a statistic is counted, and whether borderline cases qualify, varies between providers. Second, timing: live capture, post-match verification or next-day finalisation produce different numbers. Third, corrections: if a provider amends a statistic afterwards, should settled bets change, and where does that stop? Celleno's point is that these discrepancies are an operational challenge for sportsbooks, not merely a technical one. Each inconsistency can become customer disputes, manual reviews and a drain on trust. However attractive a price, if players feel settlement cannot be explained, the product's appeal erodes.",
-        "## The final say usually lives in the rules",
-        "So who decides? In practice the answer lives in the betting rules, not on the pitch. Operators typically nominate one data source for settlement and state in their terms how corrections are handled; bets settle on that source's final numbers, not the version a bettor found. Before backing fine-margin props, three checks matter as much as the odds: which source governs settlement, how the statistic is defined, and whether corrections can overturn a settled result. Nobody reads those clauses on a quiet day, but they are the only text to point to in a dispute. Clear rules end arguments quickly; vague ones turn every disagreement into a trust crisis.",
-        "## Why the cheapest data can cost the most",
-        "Celleno's central argument is that operators should look beyond pricing. Data costs are easy to see; the costs of errors, complaints and manual corrections are hidden and tend to arrive at once — service hours, re-settlement work, lost players and damaged trust. Reliability and transparency are therefore part of the product itself: data quality determines settlement quality, and settlement quality decides whether players return. How the industry responds is worth watching — clearer rules, openly published correction policies, real weight given to reliability beside price. When data disagrees, a bet is settled on the surface by a number, but underneath by rules agreed in advance. Whether they are clear enough is the homework this leaves the industry.",
-        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/features/2026/12/11/wall-street-football-prop/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
-      ],
-      "zh-CN": [
-        "先想象一个假设情境——这不是某场真实比赛：你买了一注足球球员道具盘，赛后自己查到的统计显示达标，注单却被判输；换一个数据网站查，数字又和结算对不上。这时你真正想问的不是“谁算错了”，而是“到底谁说了算”。这正是 Wall Street Football（WSF）产品负责人 Filippo Celleno 提出的问题：当不同足球数据来源出现分歧，究竟由谁决定一注投注的输赢？他的切入点很实际——球员道具盘的结算，远比表面看起来复杂。",
-        "## 一次统计差异，如何变成结算争议",
-        "球员道具盘把注单押在细致的个人统计上，而不是比赛胜负这种一目了然的结果。问题在于，统计是被人与系统记录、分类、汇总出来的：同一个场上动作，不同供应商可能采用不同定义；记录时间点不同，数字就可能差一截；赛后若再有更正，结算依据又会跟着移动。对胜负盘而言这些差异无关痛痒，但对边际细微的道具盘，一次口径差别就足以让注单由赢变输。争议往往不是因为有人作弊，而是“事实”本身有好几个版本，投注者却只看得到其中一个。",
-        "## 定义、时间与更正：三个最容易吵起来的环节",
-        "把争议拆开，通常落在三个环节。第一是定义：某项统计怎么计算、边界情况算不算，各家口径未必一致。第二是时间：实时记录、赛后核对还是隔天定版，不同节奏产生不同数字。第三是更正：供应商事后修正统计，已结算的注单要不要跟着改、改到什么程度为止。Celleno 指出，这些差异对运彩商是运营挑战，不只是技术问题——每一次不一致都可能变成客服争议、人工复核与信任消耗。价格再吸引人，若结算让玩家觉得说不清，产品吸引力就会被慢慢磨掉。",
-        "## 最终决定权，通常写在规则里",
-        "回到最初的问题：谁决定输赢？实务上的答案往往不在球场上，而在投注规则里。运营商通常指定一个数据来源作为结算依据，并在条款中写明更正如何处理；注单输赢以那个来源的最终数字为准，而不是投注者自己查到的版本。对玩家而言，下注前查清三件事和看赔率一样重要：结算依据是哪个来源、统计定义如何界定、赛后更正会不会推翻已结算结果。这些条款平时没人读，却是争议发生时唯一能对照的文本。规则越清楚，争议越容易收尾；越含糊，每次数据分歧都会变成信任危机。",
-        "## 便宜的数据，为何可能最贵",
-        "Celleno 的核心主张，是运营商评估这类产品时不应只看价格。采购成本固然直观，但错误、投诉与人工更正的成本是隐性的，往往事后才一次结清：客服工时、重新结算、流失的玩家，以及最难量化的信任损耗。可靠性与透明度因此不是加分项，而是产品本身的一部分——数据质量决定结算质量，结算质量决定玩家愿不愿意回来。业界如何回应值得观察：规则会不会更明确、更正处理会不会公开、评估供应商时可靠性的权重会不会真正提高。当数据彼此不一致，决定注单输赢的表面上是某个数字，实际上是整套事先讲好的规则——讲得够不够清楚，正是这场讨论留给产业的功课。",
-        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/features/2026/12/11/wall-street-football-prop/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
-      ]
-    },
-    "imageCredit": "https://longviewdesk.com/",
-    "redirectFrom": "sbcnews-wall-street-football-when-football-data-disagrees-who-decides-the-wi"
-  },
-  {
-    "slug": "vietnam-targets-2027-to-launch-five-year-betting-pilot",
-    "category": "sports-betting",
-    "featured": false,
-    "breaking": false,
-    "date": "2026-12-11",
-    "readTime": 2,
-    "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/11742808/pexels-photo-11742808.jpeg?auto=compress&cs=tinysrgb&w=1400",
-    "affiliateId": "bet365",
-    "sourceUrl": "https://sbcnews.co.uk/asia/2026/12/11/vietnam-online-betting/",
-    "sourceName": "SBC News",
-    "tags": [
-      "sports-betting"
-    ],
-    "title": {
-      "en": "Vietnam targets 2027 to launch five-year betting pilot",
-      "zh-TW": "越南目標 2027 年推出五年期博彩試點",
-      "zh-CN": "越南目标 2027 年推出五年期博彩试点"
-    },
-    "kicker": {
-      "en": "LATEST",
-      "zh-TW": "即時快訊",
-      "zh-CN": "即时快讯"
-    },
-    "excerpt": {
-      "en": "Vietnam could open a licensed pilot for international football betting, with a finance-ministry draft expected to be finalised and approved in 2027 for a five-year trial.",
-      "zh-TW": "越南可能為國際足球博彩推出持牌試點制度，財政部草案預計於 2027 年完成修訂並獲批，試行期為五年。",
-      "zh-CN": "越南可能为国际足球博彩推出持牌试点制度，财政部草案预计于 2027 年完成修订并获批，试行期为五年。"
-    },
-    "body": {
-      "en": [
-        "Vietnam has chosen a route toward international football betting that keeps an exit open. Rather than throwing the doors wide, the Ministry of Finance has drafted a decree for a licensed pilot regime, with final revisions and approval expected in 2027 and a trial period of five years.",
-        "The word pilot is the key. It signals that the government acknowledges demand and is willing to pull the activity into a regulated channel, while keeping the power to adjust or stop it. For a country long cautious about gambling, that is gradual opening that makes sense politically and regulatorily: prove the market can be controlled first, then discuss whether it should grow.",
-        "## Five years first, not a permanent opening",
-        "The five-year term itself sends a message. Too short, and operators would have no time to build systems, players no time to form habits, and the pilot would end before producing meaningful data. Too long, and it becomes indistinguishable from permanent legalisation, with review reduced to decoration. Five years sits in between: long enough for licensing, supervision and player behaviour to be observed, definite enough that a keep-or-close decision is clearly coming.",
-        "A deadline changes incentives. Operators know this is not a permanent ticket, so investment must factor in the end-of-term review; compliance becomes part of the case for continuation. Regulators work under pressure too, since data gathered and disputes handled become evidence for extending, revising or closing the pilot. Opening stops being a one-off decision and becomes a process that must keep proving itself.",
-        "## What a pilot can and cannot prove",
-        "A pilot tests best whether the regulatory machinery works: how licences are assessed, supervision carried out, accounts and payments managed, advertising rules enforced and disputes handled. Those institutional questions can be answered at limited scale. For operators, even a limited licensing regime is clearer than informal demand, because a legal channel means known obligations and the ability to operate openly and build a brand.",
-        "But a pilot cannot prove everything. A limited range of competitions and products will not reveal behaviour under full opening, and five years of player data may not represent long-term demand. If success criteria are not defined in advance, the final assessment becomes an argument between scorecards — operators citing revenue, regulators compliance, society negative effects. Half a pilot's value is the experiment; the other half is writing the scoring system first.",
-        "## The scope questions for the 2027 draft",
-        "That is why the final 2027 text deserves close reading: which competitions and products are covered, who may apply for licences, how far consumer-protection and reporting duties go, and how the approval timetable runs. Clearer scope makes results easier to interpret; vague scope makes it hard to say what was tested. Starting with international football is itself a choice — begin with a product that is relatively easy to define, not every form of gambling at once.",
-        "Until details are published, this remains a proposal, not a guarantee of a launch date. The year 2027 is the target for the draft to become a formal decision, and revision could still change its content. The direction is clear, though: Vietnam will neither leave international football betting in a grey zone nor open it in one step. It will try for five years and let results argue — which is precisely why pilots exist.",
-        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/asia/2026/12/11/vietnam-online-betting/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
-      ],
-      "zh-TW": [
-        "越南為國際足球博彩選的路，不是大門一開、全面放行，而是一條留了退路的路。財政部已草擬法令，準備建立持牌試點制度，草案預計在 2027 年完成最後修訂並獲批准，試行期規劃為五年。換句話說，越南先給自己一個有期限的實驗，而不是一開始就把市場永久打開。",
-        "「試點」這兩個字，是理解整件事的鑰匙。它代表政府承認需求存在、願意把活動拉進受監管的渠道，但同時保留隨時調整甚至喊停的權力。對一個長期對博彩保持謹慎的國家而言，試點是一種政治與監管上都說得通的漸進開放：先證明管得住，再談要不要擴大。",
-        "## 先試五年，不是一步到位",
-        "五年期限的設計本身就傳遞了訊息。太短，營運商來不及建立系統、玩家來不及形成習慣，試點還沒跑出有意義的數據就結束了；太長，試點就和永久開放沒有差別，檢討機制形同虛設。五年大致落在中間：夠長，讓牌照審批、日常監督與玩家行為都有時間被觀察；又夠明確，讓所有參與者知道期限屆滿時會有一次正式的去留決定。",
-        "期限也改變了各方的誘因。營運商知道這不是一張永久門票，投入時會把五年後的檢討算進去，合規表現本身就成了爭取延續的籌碼。試點模式把「開放」從一次性決定，變成一段需要持續證明自己的過程。",
-        "## 試點能驗證什麼，不能驗證什麼",
-        "試點最能驗證的，是監管機器本身能不能運轉：牌照怎麼審、監督怎麼做、帳戶與付款如何管理、廣告規範如何執行、爭議出現時由誰處理。這些是制度層面的問題，有限範圍內就能測出答案。對營運商而言，即使只是有限度的持牌制度，也比需求停留在非正式狀態清晰得多，因為合法渠道意味著明確義務，也意味著可以公開經營、建立品牌。",
-        "但試點驗證不了所有事。有限的賽事與產品範圍，測不出全面開放後的市場行為；五年內的玩家樣本，也未必代表長期需求。更重要的是，試點成功與否的標準如果沒有事先說清楚，期限屆滿時的評估就容易變成各說各話——營運商看營收、監管機關看合規、社會看負面影響，三把尺量出三種結論。試點的價值，一半在實驗本身，另一半在實驗開始前就把評分方式寫好。",
-        "## 2027 年草案要回答的範圍問題",
-        "因此，2027 年草案的最終文本值得逐項細看：試點涵蓋哪些賽事與產品、誰可以申請牌照、消費者保護與申報責任寫到什麼程度、批准時間表如何安排。國際足球博彩作為起點本身也是一種選擇——先從相對容易界定的產品開始，而不是一次開放所有博彩形式。",
-        "在細節公布之前，這項計劃仍應被視為已提出的提案，而不是博彩將在某個確定日期推出的保證。2027 年是草案走向正式決定的目標年份，中間的修訂與批准程序都可能改變內容。但方向已經相當清楚：越南不打算讓國際足球博彩繼續懸在灰色地帶，也不打算一步到位，而是選擇先試五年、用結果說話。這種漸進模型能不能走完，答案要等試點真正跑起來才知道——而這正是試點存在的理由。",
-        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/asia/2026/12/11/vietnam-online-betting/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
-      ],
-      "zh-CN": [
-        "越南为国际足球博彩选的路，不是大门一开、全面放行，而是一条留了退路的路。财政部已草拟法令，准备建立持牌试点制度，草案预计在 2027 年完成最后修订并获批准，试行期规划为五年。换句话说，越南先给自己一个有期限的实验，而不是一开始就把市场永久打开。",
-        "“试点”这两个字，是理解整件事的钥匙。它代表政府承认需求存在、愿意把活动拉进受监管的渠道，但同时保留随时调整甚至喊停的权力。对一个长期对博彩保持谨慎的国家而言，试点是一种政治与监管上都说得通的渐进开放：先证明管得住，再谈要不要扩大。",
-        "## 先试五年，不是一步到位",
-        "五年期限的设计本身就传递了信息。太短，运营商来不及建立系统、玩家来不及形成习惯，试点还没跑出有意义的数据就结束了；太长，试点就和永久开放没有差别，检讨机制形同虚设。五年大致落在中间：够长，让牌照审批、日常监督与玩家行为都有时间被观察；又够明确，让所有参与者知道期限届满时会有一次正式的去留决定。",
-        "期限也改变了各方的诱因。运营商知道这不是一张永久门票，投入时会把五年后的检讨算进去，合规表现本身就成了争取延续的筹码。试点模式把“开放”从一次性决定，变成一段需要持续证明自己的过程。",
-        "## 试点能验证什么，不能验证什么",
-        "试点最能验证的，是监管机器本身能不能运转：牌照怎么审、监督怎么做、账户与付款如何管理、广告规范如何执行、争议出现时由谁处理。这些是制度层面的问题，有限范围内就能测出答案。对运营商而言，即使只是有限度的持牌制度，也比需求停留在非正式状态清晰得多，因为合法渠道意味着明确义务，也意味着可以公开经营、建立品牌。",
-        "但试点验证不了所有事。有限的赛事与产品范围，测不出全面开放后的市场行为；五年内的玩家样本，也未必代表长期需求。更重要的是，试点成功与否的标准如果没有事先说清楚，期限届满时的评估就容易变成各说各话——运营商看营收、监管机关看合规、社会看负面影响，三把尺量出三种结论。试点的价值，一半在实验本身，另一半在实验开始前就把评分方式写好。",
-        "## 2027 年草案要回答的范围问题",
-        "因此，2027 年草案的最终文本值得逐项细看：试点涵盖哪些赛事与产品、谁可以申请牌照、消费者保护与申报责任写到什么程度、批准时间表如何安排。国际足球博彩作为起点本身也是一种选择——先从相对容易界定的产品开始，而不是一次开放所有博彩形式。",
-        "在细节公布之前，这项计划仍应被视为已提出的提案，而不是博彩将在某个确定日期推出的保证。2027 年是草案走向正式决定的目标年份，中间的修订与批准程序都可能改变内容。但方向已经相当清楚：越南不打算让国际足球博彩继续悬在灰色地带，也不打算一步到位，而是选择先试五年、用结果说话。这种渐进模型能不能走完，答案要等试点真正跑起来才知道——而这正是试点存在的理由。",
-        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/asia/2026/12/11/vietnam-online-betting/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
-      ]
-    },
-    "imageCredit": "https://www.teyreifeu.cloudns.biz/photo/sai-gon-25424421/",
-    "redirectFrom": "sbcnews-vietnam-targets-2027-to-launch-five-year-betting-pilot"
-  },
-  {
-    "slug": "portugal-s-psd-reverses-promise-and-votes-down-all-six-online-gambli",
-    "category": "slots-games",
-    "featured": false,
-    "breaking": false,
-    "date": "2026-12-11",
-    "readTime": 2,
-    "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/23391604/pexels-photo-23391604.jpeg?auto=compress&cs=tinysrgb&w=1400",
-    "affiliateId": "888casino",
-    "sourceUrl": "https://casinobeats.com/2026/12/11/portugals-psd-reverses-promise-and-votes-down-all-six-online-gambling-reform-bills/",
-    "sourceName": "CasinoBeats",
-    "tags": [
-      "slots-games"
-    ],
-    "title": {
-      "en": "Portugal’s PSD reverses promise and votes down all six online gambling reform bills",
-      "zh-TW": "葡萄牙 PSD 改變承諾，否決全部六項線上博彩改革法案",
-      "zh-CN": "葡萄牙 PSD 改变承诺，否决全部六项线上博彩改革法案"
-    },
-    "kicker": {
-      "en": "LATEST",
-      "zh-TW": "即時快訊",
-      "zh-CN": "即时快讯"
-    },
-    "excerpt": {
-      "en": "Portugal's ruling PSD and CDS-PP rejected all six opposition bills to reform the 2015 online gambling law, a day after the PSD said they could go to committee.",
-      "zh-TW": "葡萄牙執政的 PSD 與 CDS-PP 否決了全部六項改革 2015 年線上博彩法的反對派法案，而 PSD 前一天才表示可讓法案進入委員會審議。",
-      "zh-CN": "葡萄牙执政的 PSD 与 CDS-PP 否决了全部六项改革 2015 年线上博彩法的反对派法案，而 PSD 前一天才表示可让法案进入委员会审议。"
-    },
-    "body": {
-      "en": [
-        "Portugal's online gambling framework will not be reshaped by the latest opposition proposals — and the manner of their defeat is now part of the story. The ruling PSD and CDS-PP rejected all six opposition bills to reform the 2015 online gambling law, a day after the PSD promised to let them proceed to committee.",
-        "That sequence matters. A bill voted down after scrutiny is ordinary politics; bills promised a committee hearing one day and rejected the next is a reversal, and reversals cost more than the measures themselves. The vote removes a cross-operator deposit cap, a bonus ban and new advertising limits from the immediate agenda, leaving the existing law as the market's reference point.",
-        "## A day between committee and rejection",
-        "Committee stage is where proposals are tested rather than buried: evidence is heard, drafting problems surface, compromises emerge. Promising that process, then voting all six bills down before it happens, signals the objection was not to any single bill's detail. Six rejections in one move is a statement about who authors reform, as much as what it should contain.",
-        "Operators and campaigners are left unsure how to plan. If reform is paused, current rules are the horizon; if redesigned, rejected ideas may return in different clothing; if change is simply to stay under government control, the content may survive though the bills did not. One vote cannot distinguish those futures — precisely the uncertainty created.",
-        "## The deposit cap that never reached scrutiny",
-        "The measures themselves were player-protection and marketing tools, so their rejection leaves the current balance between commercial freedom and consumer safeguards unchanged for the time being. Among them, a cross-operator deposit cap stands out as the structural idea: it looks at a player's total deposits across brands rather than activity with one operator, which is how a determined player actually experiences limits — as a set of separate doors rather than one wall.",
-        "Whether such a cap is workable or enforceable is exactly what committee scrutiny exists to examine. The same applies to a bonus ban and advertising limits, with their trade-offs over competition and gambling's public visibility. None of those arguments was settled; they were postponed, the existing balance left in place by default rather than decision.",
-        "## Reform is reset, not settled",
-        "The timetable has been reset, not completed. Watch whether the government brings its own package, whether rejected ideas return amended, and whether deposit limits, bonuses and advertising are debated separately rather than as a bundle. Each path implies different politics: ownership, negotiation, or each measure standing on its own merits.",
-        "The tone of future committee discussions will also matter, because the promise to allow scrutiny was part of this story, and credibility spent on a reversal has to be rebuilt in public. Until a new proposal is tabled, readers should not assume the rejected measures are coming into force. Equally, a single vote does not mean the wider reform debate in Portugal is finished — it means the debate now restarts from a different place, with the 2015 law still standing and six defeated bills marking where the argument stopped.",
-        "<div class=\"article-callout\">Reference: <a href=\"https://casinobeats.com/2026/12/11/portugals-psd-reverses-promise-and-votes-down-all-six-online-gambling-reform-bills/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats original report →</a></div>"
-      ],
-      "zh-TW": [
-        "葡萄牙線上博彩制度暫時不會因最新一輪反對派提案而改變——而這些提案被擊敗的方式，如今也成了事件的一部分。執政的 PSD 與 CDS-PP 否決了全部六項旨在改革 2015 年線上博彩法的反對派法案，而就在前一天，PSD 才承諾讓這些法案進入委員會審議。",
-        "這個先後次序很重要。法案在審議後被否決，是尋常政治；一整批法案前一天被承諾送進委員會、隔天卻被全數直接否決，則是一次逆轉，而逆轉的代價超出了措施本身。這次表決使多項構想暫時退出即時議程，包括跨營運商存款上限、禁止獎金優惠，以及新的廣告限制，現行法律仍是市場運作的依據。",
-        "## 從委員會承諾到全數否決，只隔一天",
-        "委員會階段通常是檢驗提案、而非埋葬提案的地方：聽取證據、暴露草擬問題、讓妥協浮現。先承諾這個過程，然後在它發生之前就把六項法案全數否決，傳遞的訊號是：反對的對象其實不是任何單一法案的細節。一次動作否決六項，是一種關於「改革應該由誰來寫」的表態，程度不亞於關於改革內容本身的表態。",
-        "這種解讀，讓營運商與倡議者都難以規劃。如果改革是暫停，現行規則就是規劃的地平線；如果改革正在重新設計，被否決的構想可能換一身衣服回來；如果重點只是要由政府主導而非反對派提出，那麼內容可能存活，只是法案沒有。一次表決無法區分這幾種未來，而這正是逆轉所製造的不確定性。",
-        "## 跨平台存款上限連審議都沒走到",
-        "被否決的措施涉及玩家保護與市場推廣工具，因此在現階段，商業自由與消費者保障之間的現有平衡維持不變。其中，跨營運商存款上限是最具結構性的一項：它著眼於玩家在所有平台的總存款，而非單一品牌的活動——因為對一個下定決心的玩家來說，限制的實際體驗是一扇扇分開的門，而不是一堵牆。",
-        "這樣的上限是否可行、是否值得、能否執行，正是委員會審議存在要檢驗的問題。禁止獎金優惠與新的廣告限制亦然，它們牽涉營運商如何競爭、博彩在公共生活中保持多高能見度等不同取捨。這些論辯沒有一項被這次表決解決；它們被推遲了，現有平衡是因為「沒有決定」而留下，而不是因為「做了決定」。",
-        "## 改革時程被重置，問題沒有消失",
-        "因此，改革時程是被重置，而不是被完成。接下來要留意政府會否提出自己的改革方案、被否決的構想會否以修訂形式重返議程，以及存款上限、獎金與廣告限制會否分開討論而非綑綁處理。每條路徑都意味著不同的政治：政府方案是宣示主導權，修訂法案暗示談判，分開討論則讓每項措施憑自身的是非站立或倒下。",
-        "未來委員會討論的取向同樣重要，因為承諾容許審議本身就是這次事件的一部分，而在逆轉中消耗的信用，必須在公開場合重建。在新提案提出之前，讀者不應假設被否決的措施即將生效；同樣地，一次表決也不代表葡萄牙的整體改革辯論已經結束——它代表辯論將從不同的位置重新開始，2015 年的法律依然矗立，六項被否決的法案則標記著論辯停下的地方。",
-        "<div class=\"article-callout\">參考資料：<a href=\"https://casinobeats.com/2026/12/11/portugals-psd-reverses-promise-and-votes-down-all-six-online-gambling-reform-bills/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文報導 →</a></div>"
-      ],
-      "zh-CN": [
-        "葡萄牙线上博彩制度暂时不会因最新一轮反对派提案而改变——而这些提案被击败的方式，如今也成了事件的一部分。执政的 PSD 与 CDS-PP 否决了全部六项旨在改革 2015 年线上博彩法的反对派法案，而就在前一天，PSD 才承诺让这些法案进入委员会审议。",
-        "这个先后次序很重要。法案在审议后被否决，是寻常政治；一整批法案前一天被承诺送进委员会、隔天却被全数直接否决，则是一次逆转，而逆转的代价超出了措施本身。这次表决使多项构想暂时退出即时议程，包括跨运营商存款上限、禁止奖金优惠，以及新的广告限制，现行法律仍是市场运作的依据。",
-        "## 从委员会承诺到全数否决，只隔一天",
-        "委员会阶段通常是检验提案、而非埋葬提案的地方：听取证据、暴露草拟问题、让妥协浮现。先承诺这个过程，然后在它发生之前就把六项法案全数否决，传递的信号是：反对的对象其实不是任何单一法案的细节。一次动作否决六项，是一种关于“改革应该由谁来写”的表态，程度不亚于关于改革内容本身的表态。",
-        "这种解读，让运营商与倡议者都难以规划。如果改革是暂停，现行规则就是规划的地平线；如果改革正在重新设计，被否决的构想可能换一身衣服回来；如果重点只是要由政府主导而非反对派提出，那么内容可能存活，只是法案没有。一次表决无法区分这几种未来，而这正是逆转所制造的不确定性。",
-        "## 跨平台存款上限连审议都没走到",
-        "被否决的措施涉及玩家保护与市场推广工具，因此在现阶段，商业自由与消费者保障之间的现有平衡维持不变。其中，跨运营商存款上限是最具结构性的一项：它着眼于玩家在所有平台的总存款，而非单一品牌的活动——因为对一个下定决心的玩家来说，限制的实际体验是一扇扇分开的门，而不是一堵墙。",
-        "这样的上限是否可行、是否值得、能否执行，正是委员会审议存在要检验的问题。禁止奖金优惠与新的广告限制亦然，它们牵涉运营商如何竞争、博彩在公共生活中保持多高能见度等不同取舍。这些论辩没有一项被这次表决解决；它们被推迟了，现有平衡是因为“没有决定”而留下，而不是因为“做了决定”。",
-        "## 改革时程被重置，问题没有消失",
-        "因此，改革时程是被重置，而不是被完成。接下来要留意政府会否提出自己的改革方案、被否决的构想会否以修订形式重返议程，以及存款上限、奖金与广告限制会否分开讨论而非捆绑处理。每条路径都意味着不同的政治：政府方案是宣示主导权，修订法案暗示谈判，分开讨论则让每项措施凭自身的是非站立或倒下。",
-        "未来委员会讨论的取向同样重要，因为承诺容许审议本身就是这次事件的一部分，而在逆转中消耗的信用，必须在公开场合重建。在新提案提出之前，读者不应假设被否决的措施即将生效；同样地，一次表决也不代表葡萄牙的整体改革辩论已经结束——它代表辩论将从不同的位置重新开始，2015 年的法律依然矗立，六项被否决的法案则标记着论辩停下的地方。",
-        "<div class=\"article-callout\">参考资料：<a href=\"https://casinobeats.com/2026/12/11/portugals-psd-reverses-promise-and-votes-down-all-six-online-gambling-reform-bills/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文报道 →</a></div>"
-      ]
-    },
-    "imageCredit": "https://www.pexels.com/zh-cn/photo/23391604/",
-    "redirectFrom": "casinobeats-portugal-s-psd-reverses-promise-and-votes-down-all-six-online-gambli"
   }
 ];
