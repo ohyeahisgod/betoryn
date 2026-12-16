@@ -780,6 +780,186 @@ window.ARTICLES_DATA = [
     "imageCredit": "https://www.pexels.com/photo/person-using-a-blue-calculator-5900186/"
   },
   {
+    "slug": "cftc-roundtable-on-24-7-trading-highlights-disconnect-between-predic",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-16",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/11742808/pexels-photo-11742808.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://igamingbusiness.com/prediction-markets/cftc-roundtable-on-24-7-trading/",
+    "sourceName": "iGaming Business",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "CFTC roundtable on 24/7 trading highlights disconnect between prediction markets and commodity stakeholders",
+      "zh-TW": "CFTC roundtable on 24/7 trading highlights disconnect between prediction markets and commodity stakeholders",
+      "zh-CN": "CFTC roundtable on 24/7 trading highlights disconnect between prediction markets and commodity stakeholders"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "As the CFTC faces scrutiny for its embrace of prediction markets, traditional commodity stakeholders are also frustrated with the regulator for its high-speed mentality.",
+      "zh-TW": "As the CFTC faces scrutiny for its embrace of prediction markets, traditional commodity stakeholders are also frustrated with the regulator for its high-speed mentality.",
+      "zh-CN": "As the CFTC faces scrutiny for its embrace of prediction markets, traditional commodity stakeholders are also frustrated with the regulator for its high-speed mentality."
+    },
+    "body": {
+      "en": [
+        "As the CFTC faces scrutiny for its embrace of prediction markets, traditional commodity stakeholders are also frustrated with the regulator for its high-speed mentality.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/prediction-markets/cftc-roundtable-on-24-7-trading/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
+      ],
+      "zh-TW": [
+        "As the CFTC faces scrutiny for its embrace of prediction markets, traditional commodity stakeholders are also frustrated with the regulator for its high-speed mentality.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/prediction-markets/cftc-roundtable-on-24-7-trading/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "As the CFTC faces scrutiny for its embrace of prediction markets, traditional commodity stakeholders are also frustrated with the regulator for its high-speed mentality.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/prediction-markets/cftc-roundtable-on-24-7-trading/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "dutch-study-proposes-total-gambling-ad-ban-and-21-age-limit",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-16",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/8412720/pexels-photo-8412720.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://focusgn.com/netherlands-gambling-regulation-reform",
+    "sourceName": "Focus Gaming News",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Dutch study proposes total gambling ad ban and 21 age limit",
+      "zh-TW": "Dutch study proposes total gambling ad ban and 21 age limit",
+      "zh-CN": "Dutch study proposes total gambling ad ban and 21 age limit"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "The recommendations also include independent player interventions and tighter oversight of gambling technology and AI. Key takeaways A panel of experts in the Netherlands has recommended major changes to gambling regulation, including a complete advertising...",
+      "zh-TW": "The recommendations also include independent player interventions and tighter oversight of gambling technology and AI. Key takeaways A panel of experts in the Netherlands has recommended major changes to gambling regulation, including a complete advertising...",
+      "zh-CN": "The recommendations also include independent player interventions and tighter oversight of gambling technology and AI. Key takeaways A panel of experts in the Netherlands has recommended major changes to gambling regulation, including a complete advertising..."
+    },
+    "body": {
+      "en": [
+        "The recommendations also include independent player interventions and tighter oversight of gambling technology and AI. Key takeaways A panel of experts in the Netherlands has recommended major changes to gambling regulation, including a complete advertising ban, a higher minimum gambling age and independent intervention measures for players at risk of harm. The proposals form part...",
+        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/netherlands-gambling-regulation-reform\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "The recommendations also include independent player interventions and tighter oversight of gambling technology and AI. Key takeaways A panel of experts in the Netherlands has recommended major changes to gambling regulation, including a complete advertising ban, a higher minimum gambling age and independent intervention measures for players at risk of harm. The proposals form part...",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/netherlands-gambling-regulation-reform\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "The recommendations also include independent player interventions and tighter oversight of gambling technology and AI. Key takeaways A panel of experts in the Netherlands has recommended major changes to gambling regulation, including a complete advertising ban, a higher minimum gambling age and independent intervention measures for players at risk of harm. The proposals form part...",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/netherlands-gambling-regulation-reform\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "nyc-council-presses-prediction-market-execs-on-advertising-practises",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-15",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/7821937/pexels-photo-7821937.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://igamingbusiness.com/prediction-markets/nyc-council-prediction-market-hearing-dec-2026/",
+    "sourceName": "iGaming Business",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "NYC Council presses prediction market execs on advertising practises at contentious hearing",
+      "zh-TW": "NYC Council presses prediction market execs on advertising practises at contentious hearing",
+      "zh-CN": "NYC Council presses prediction market execs on advertising practises at contentious hearing"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "As litigation continues in the Empire State, a panel of leading prediction market execs made their case on why the operators have offered resources to assist consumers prone to compulsivity.",
+      "zh-TW": "As litigation continues in the Empire State, a panel of leading prediction market execs made their case on why the operators have offered resources to assist consumers prone to compulsivity.",
+      "zh-CN": "As litigation continues in the Empire State, a panel of leading prediction market execs made their case on why the operators have offered resources to assist consumers prone to compulsivity."
+    },
+    "body": {
+      "en": [
+        "As litigation continues in the Empire State, a panel of leading prediction market execs made their case on why the operators have offered resources to assist consumers prone to compulsivity.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/prediction-markets/nyc-council-prediction-market-hearing-dec-2026/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
+      ],
+      "zh-TW": [
+        "As litigation continues in the Empire State, a panel of leading prediction market execs made their case on why the operators have offered resources to assist consumers prone to compulsivity.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/prediction-markets/nyc-council-prediction-market-hearing-dec-2026/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "As litigation continues in the Empire State, a panel of leading prediction market execs made their case on why the operators have offered resources to assist consumers prone to compulsivity.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/prediction-markets/nyc-council-prediction-market-hearing-dec-2026/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "betano-secures-four-year-sponsorship-of-conmebol-club-competitions",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-15",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/5900186/pexels-photo-5900186.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://igamingbusiness.com/marketing-affiliates/betano-sponsorship-conmebol-club-competitions/",
+    "sourceName": "iGaming Business",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Betano secures four-year sponsorship of CONMEBOL club competitions",
+      "zh-TW": "Betano secures four-year sponsorship of CONMEBOL club competitions",
+      "zh-CN": "Betano secures four-year sponsorship of CONMEBOL club competitions"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "The agreement gives Betano sponsorship exposure across South American football’s biggest club tournaments, alongside women’s, futsal and beach competitions.",
+      "zh-TW": "The agreement gives Betano sponsorship exposure across South American football’s biggest club tournaments, alongside women’s, futsal and beach competitions.",
+      "zh-CN": "The agreement gives Betano sponsorship exposure across South American football’s biggest club tournaments, alongside women’s, futsal and beach competitions."
+    },
+    "body": {
+      "en": [
+        "The agreement gives Betano sponsorship exposure across South American football’s biggest club tournaments, alongside women’s, futsal and beach competitions.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/marketing-affiliates/betano-sponsorship-conmebol-club-competitions/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
+      ],
+      "zh-TW": [
+        "The agreement gives Betano sponsorship exposure across South American football’s biggest club tournaments, alongside women’s, futsal and beach competitions.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/marketing-affiliates/betano-sponsorship-conmebol-club-competitions/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "The agreement gives Betano sponsorship exposure across South American football’s biggest club tournaments, alongside women’s, futsal and beach competitions.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/marketing-affiliates/betano-sponsorship-conmebol-club-competitions/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
     "slug": "banijay-begrudgingly-accepts-betclic-french-vat-payment",
     "category": "sports-betting",
     "featured": false,
@@ -2874,236 +3054,5 @@ window.ARTICLES_DATA = [
     },
     "imageCredit": "https://www.pexels.com/zh-cn/photo/23391604/",
     "redirectFrom": "casinobeats-portugal-s-psd-reverses-promise-and-votes-down-all-six-online-gambli"
-  },
-  {
-    "slug": "atlantic-city-pilot-extension-bill-advances-as-end-of-year-expiratio",
-    "category": "online-casino",
-    "featured": false,
-    "breaking": false,
-    "date": "2026-12-11",
-    "readTime": 1,
-    "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/10543158/pexels-photo-10543158.jpeg?auto=compress&cs=tinysrgb&w=1400",
-    "affiliateId": "888casino",
-    "sourceUrl": "https://igamingbusiness.com/finance/ac-pilot-extension/",
-    "sourceName": "iGaming Business",
-    "tags": [
-      "online-casino"
-    ],
-    "title": {
-      "en": "Atlantic City PILOT extension bill advances as end-of-year expiration looms",
-      "zh-TW": "大西洋城 PILOT 延期法案推進，年底到期壓力迫近",
-      "zh-CN": "大西洋城 PILOT 延期法案推进，年底到期压力迫近"
-    },
-    "kicker": {
-      "en": "LATEST",
-      "zh-TW": "即時快訊",
-      "zh-CN": "即时快讯"
-    },
-    "excerpt": {
-      "en": "New Jersey lawmakers are advancing a bill to extend Atlantic City's casino PILOT programme before it expires at year-end.",
-      "zh-TW": "新澤西州議員正推進法案，趕在年底到期前延長大西洋城賭場的 PILOT 計劃。",
-      "zh-CN": "新泽西州议员正推进法案，赶在年底到期前延长大西洋城赌场的 PILOT 计划。"
-    },
-    "body": {
-      "en": [
-        "Atlantic City's casino PILOT programme is running into the one opponent no lobbyist can negotiate with: the calendar. New Jersey lawmakers are advancing a bill to extend the programme before it expires at year-end, and the urgency is the story. This is not yet a done deal or a settled set of terms; it is a legislative effort racing a fixed date, with the existing arrangement due to run out unless lawmakers act in time.",
-        "For readers outside New Jersey, the acronym needs unpacking before the politics makes sense. PILOT arrangements — payments in lieu of taxes — replace a conventional tax bill with an agreed payment. Instead of a casino's contribution rising and falling with assessed property values and tax appeals, the operator pays an amount set by the arrangement, and public bodies get revenue they can plan around.",
-        "## Swapping a tax bill for an agreed payment",
-        "That trade explains why PILOT-style programmes exist at all. Casino properties are unusual assets: large, specialised, and sensitive to the fortunes of a single industry in a single city. Taxing them like ordinary real estate can produce volatile valuations and long disputes, which helps nobody trying to budget. The operator gains certainty about a major fixed cost; the city and other public bodies gain a steadier revenue line than annual assessment fights would provide.",
-        "The same feature is also the source of criticism wherever such arrangements operate. A negotiated payment is only as fair as the negotiation, and it can drift away from what conventional taxation would have produced as conditions change. An extension debate is therefore never just administrative. It is a scheduled renegotiation of who pays what for the privilege of operating casinos in Atlantic City.",
-        "## Year-end turns 'more time' into a luxury",
-        "Deadlines change legislative behaviour. While a programme has years to run, disagreements over its terms can be deferred, studied and traded against other priorities. As expiry approaches, deferral stops being free. Casinos planning investment, local government setting budgets and investors pricing risk all need to know which rules apply next year, not eventually.",
-        "That pressure cuts both ways. It concentrates minds and makes compromise more likely, because the alternative to an imperfect extension may be a lapse into a framework nobody has prepared for. But deadline pressure can also produce rushed terms that store up the next dispute.",
-        "## A bill advancing is not a programme extended",
-        "It is worth holding that distinction firmly. A bill moving through the legislature is progress, not confirmation: it still has a path to complete before the deadline, and the length of any extension, plus any new conditions attached to it, will decide what the extension actually means. Conditions attached along the way could matter as much as the headline decision to continue.",
-        "The year-end date makes all of this concrete. When the calendar turns, either Atlantic City's casinos are operating under an extended arrangement whose terms can be inspected, or the framework lapses and everyone discovers what the fallback really costs. That is the test now in front of New Jersey lawmakers.",
-        "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/finance/ac-pilot-extension/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
-      ],
-      "zh-TW": [
-        "大西洋城賭場的 PILOT 計劃，正撞上一個任何遊說者都無法談判的對手：日曆。新澤西州議員正推進法案，趕在計劃年底到期前予以延長，而這份急迫感正是新聞本身。這還不是塵埃落定的交易，也沒有已敲定的條款；它是一場與固定日期賽跑的立法行動——除非議員及時行動，現有安排將屆滿失效。",
-        "對新澤西以外的讀者來說，要理解這場政治角力，先得拆解這個縮寫。PILOT 安排——即以協議付款取代稅款——是把傳統稅單換成一筆約定的付款。賭場的繳納金額不再隨物業估值與稅務上訴起伏，營運商按安排支付定額，公共機構則得到可以據以規劃的收入。",
-        "## 把稅單換成一張協議",
-        "這場交換解釋了 PILOT 一類計劃存在的原因。賭場物業是特殊的資產：規模龐大、用途專門，又對單一城市單一產業的景氣高度敏感。把它們當普通房地產課稅，容易產生劇烈波動的估值與漫長的爭議，對任何需要編預算的人都沒有幫助。約定付款把這種波動熨平了：營運商對一項重大固定成本有了確定性，市政府與其他公共機構則得到比逐年估值攻防更穩定的收入線。",
-        "同一個特點，也是這類安排在各地引發批評的源頭。協議付款的公平程度，取決於談判本身；隨著環境改變，它可能逐漸偏離傳統課稅原本會產生的金額。因此，延期辯論從來不只是行政程序，它是一場預先排定的重新談判——為了在大西洋城經營賭場的權利，誰該付多少。",
-        "## 年底到期，讓「再談談」變成奢侈",
-        "期限會改變立法行為。當計劃還有數年才到期，對條款的分歧可以擱置、研究，或拿去與其他優先事項交換；但到期日一逼近，擱置就不再免費。規劃投資的賭場、編列預算的地方政府、為風險定價的投資者，都需要知道明年適用的是哪套規則，而不是「遲早會知道」。",
-        "這種壓力是雙刃的。它能集中注意力、提高妥協的機會，因為不完美延期的替代選項，可能是一套沒人準備好的框架突然失效；但期限壓力也可能催生倉促的條款，為下一場爭議埋下種子。議員面對的問題不只是要不要延期，而是他們來得及通過的那個版本，是否也是他們在時間充裕時願意捍衛的版本。這是兩道不同的考題，而年底到期，迫使它們擠進同一次表決。",
-        "## 法案推進，不等於延期落定",
-        "這個分別值得牢牢守住。法案在立法程序中前進，是進展，不是確認：它仍須在期限前走完程序，而延期的長度、以及附加的任何新條件，才決定這次延期真正意味著什麼。",
-        "年底這個日期，讓一切變得具體：日曆翻頁之時，大西洋城的賭場要麼在一套條款可供檢視的延期安排下運作，要麼框架失效，所有人一起發現備案的真正代價。這就是新澤西議員眼前這道考題的全部內容。",
-        "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/finance/ac-pilot-extension/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
-      ],
-      "zh-CN": [
-        "大西洋城赌场的 PILOT 计划，正撞上一个任何游说者都无法谈判的对手：日历。新泽西州议员正推进法案，赶在计划年底到期前予以延长，而这份急迫感正是新闻本身。这还不是尘埃落定的交易，也没有已敲定的条款；它是一场与固定日期赛跑的立法行动——除非议员及时行动，现有安排将届满失效。",
-        "对新泽西以外的读者来说，要理解这场政治角力，先得拆解这个缩写。PILOT 安排——即以协议付款取代税款——是把传统税单换成一笔约定的付款。赌场的缴纳金额不再随物业估值与税务上诉起伏，运营商按安排支付定额，公共机构则得到可以据以规划的收入。",
-        "## 把税单换成一张协议",
-        "这场交换解释了 PILOT 一类计划存在的原因。赌场物业是特殊的资产：规模庞大、用途专门，又对单一城市单一产业的景气高度敏感。把它们当普通房地产课税，容易产生剧烈波动的估值与漫长的争议，对任何需要编预算的人都没有帮助。约定付款把这种波动熨平了：运营商对一项重大固定成本有了确定性，市政府与其他公共机构则得到比逐年估值攻防更稳定的收入线。",
-        "同一个特点，也是这类安排在各地引发批评的源头。协议付款的公平程度，取决于谈判本身；随着环境改变，它可能逐渐偏离传统课税原本会产生的金额。因此，延期辩论从来不只是行政程序，它是一场预先排定的重新谈判——为了在大西洋城经营赌场的权利，谁该付多少。",
-        "## 年底到期，让“再谈谈”变成奢侈",
-        "期限会改变立法行为。当计划还有数年才到期，对条款的分歧可以搁置、研究，或拿去与其他优先事项交换；但到期日一逼近，搁置就不再免费。规划投资的赌场、编制预算的地方政府、为风险定价的投资者，都需要知道明年适用的是哪套规则，而不是“迟早会知道”。",
-        "这种压力是双刃的。它能集中注意力、提高妥协的机会，因为不完美延期的替代选项，可能是一套没人准备好的框架突然失效；但期限压力也可能催生仓促的条款，为下一场争议埋下种子。议员面对的问题不只是要不要延期，而是他们来得及通过的那个版本，是否也是他们在时间充裕时愿意捍卫的版本。这是两道不同的考题，而年底到期，迫使它们挤进同一次表决。",
-        "## 法案推进，不等于延期落定",
-        "这个分别值得牢牢守住。法案在立法程序中前进，是进展，不是确认：它仍须在期限前走完程序，而延期的长度、以及附加的任何新条件，才决定这次延期真正意味着什么。",
-        "年底这个日期，让一切变得具体：日历翻页之时，大西洋城的赌场要么在一套条款可供检视的延期安排下运作，要么框架失效，所有人一起发现备选方案的真正代价。这就是新泽西议员眼前这道考题的全部内容。",
-        "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/finance/ac-pilot-extension/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
-      ]
-    },
-    "imageCredit": "https://www.pexels.com/nb-no/sok/broadwalk/",
-    "redirectFrom": "igamingbusiness-atlantic-city-pilot-extension-bill-advances-as-end-of-year-expiratio"
-  },
-  {
-    "slug": "ex-nba-forward-ed-davis-facing-up-to-41-months-for-assisting-beasley",
-    "category": "online-casino",
-    "featured": false,
-    "breaking": false,
-    "date": "2026-12-11",
-    "readTime": 2,
-    "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/36663499/pexels-photo-36663499.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1400&h=800",
-    "affiliateId": "888casino",
-    "sourceUrl": "https://igamingbusiness.com/sports-betting/ex-nba-f-ed-davis-facing-up-to-41-months/",
-    "sourceName": "iGaming Business",
-    "tags": [
-      "online-casino"
-    ],
-    "title": {
-      "en": "Ex-NBA forward Ed Davis facing up to 41 months for assisting Beasley prop scheme",
-      "zh-TW": "前 NBA 前鋒 Ed Davis 涉協助 Beasley 特殊投注計劃，面臨最高 41 個月刑期",
-      "zh-CN": "前 NBA 前锋 Ed Davis 涉协助 Beasley 特殊投注计划，面临最高 41 个月刑期"
-    },
-    "kicker": {
-      "en": "LATEST",
-      "zh-TW": "即時快訊",
-      "zh-CN": "即时快讯"
-    },
-    "excerpt": {
-      "en": "Former NBA forward Ed Davis faces up to 41 months after pleading guilty in Brooklyn, the fourth ex-NBA player to do so in a gambling-related case since early 2024.",
-      "zh-TW": "前 NBA 前鋒 Ed Davis 在布魯克林認罪後面臨最高 41 個月刑期；他是自 2024 年初以來，第四名在涉賭案件中認罪的前 NBA 球員。",
-      "zh-CN": "前 NBA 前锋 Ed Davis 在布鲁克林认罪后面临最高 41 个月刑期；他是自 2024 年初以来，第四名在涉赌案件中认罪的前 NBA 球员。"
-    },
-    "body": {
-      "en": [
-        "Forty-one months is a long time to spend paying for someone else's betting scheme. Former NBA forward Ed Davis faces up to that long after pleading guilty in Brooklyn in connection with assisting a Beasley prop-betting scheme — the fourth former NBA player to plead guilty in a gambling-related case there since the start of 2024.",
-        "Precision matters here. What has been established is a guilty plea, an assisting role in a scheme built around prop bets, and a possible custodial sentence of up to 41 months. The finer mechanics of the scheme and Davis's exact part in it have not been laid out in the reporting available, and filling those gaps with guesswork would be its own kind of integrity failure.",
-        "## Why prop bets sit at the centre of integrity fears",
-        "A prop bet — a wager on a specific player's statistical line rather than on who wins the game — changes the geometry of manipulation. Influencing a final score usually requires bending the behaviour of many people in public. Influencing one player's rebounds, assists or minutes can, in principle, turn on decisions that look ordinary from the stands: a substitution pattern, a reluctance to chase a loose ball, a few possessions played at half speed.",
-        "That is why player-specific markets draw such scrutiny from leagues and sportsbooks even as they draw heavy betting interest. They are entertaining precisely because they isolate individual performance, and risky for the same reason. Monitoring systems therefore watch for unusual money on obscure lines, sudden odds movement without public news, and patterns that repeat across games.",
-        "## What 'up to 41 months' actually signals",
-        "A maximum sentence in a headline is not a prediction; it is the ceiling the court could reach, and actual terms often land below it depending on the plea, cooperation and the defendant's record. Still, a ceiling measured in years rather than months tells its own story. It signals that assisting a betting scheme is treated as serious criminal conduct, not as a regulatory slap or a league disciplinary matter.",
-        "The word 'assisting' deserves attention too. Integrity schemes rarely need every participant to be the person on the court or the person placing the bet; they need connectors — people who pass information, move money or lend credibility. Prosecuting the connective tissue is how enforcement dismantles a network rather than merely removing one node.",
-        "## The fourth guilty plea changes the frame",
-        "One former player pleading guilty is a scandal. Four since early 2024 is a pattern, and patterns invite institutional questions. Are players — including those whose careers have ended and whose income has stopped — being educated clearly enough about where betting lines are drawn? Those questions will outlast this sentencing hearing.",
-        "For now, the case rests where the plea left it: Davis has admitted guilt in Brooklyn, the court will decide how much of those 41 months he actually serves, and basketball betting will absorb another reminder that its most granular markets carry its most concentrated risk. The next facts that matter will come from the sentencing itself — and from whether the institutions around the game treat a fourth guilty plea as a warning they intend to act on.",
-        "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/sports-betting/ex-nba-f-ed-davis-facing-up-to-41-months/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
-      ],
-      "zh-TW": [
-        "四十一個月，是為別人的投注計劃付出代價的一段很長的時間。前 NBA 前鋒 Ed Davis 在布魯克林認罪，承認協助一項涉及 Beasley 的特殊投注（prop）計劃，面臨最高 41 個月刑期；他是自 2024 年初以來，第四名在當地涉賭案件中認罪的前 NBA 球員。認罪已經完成，剩下的是判刑，而最高刑期與最終刑期之間的距離，將透露法院如何衡量他在其中的角色。",
-        "這裡需要精確。目前已確立的是：他已經認罪、他在一個圍繞特殊投注運作的計劃中扮演協助角色、他可能面對最高 41 個月的監禁。至於該計劃的細部運作與 Davis 的確切參與方式，現有報導並未交代，用猜測填補空白，本身就是另一種誠信失敗。",
-        "## 特殊投注為什麼特別脆弱",
-        "特殊投注——賭的是個別球員的數據線，而不是誰贏下比賽——改變了操縱的幾何形狀。影響最終比分，通常需要在眾目睽睽下扭曲許多人的行為；影響一名球員的籃板、助攻或上場時間，理論上可能取決於看台上看來再普通不過的決定：一次換人節奏、對一顆爭球的遲疑、幾個回合的半速進攻。",
-        "這正是球員專屬盤口一邊吸引大量投注興趣、一邊引來聯盟與博彩公司高度審視的原因。它們好看，恰恰因為把個人表現獨立出來；它們危險，也是同一個原因。因此監察系統會盯著冷門盤口上的異常資金、沒有公開消息卻突然移動的賠率，以及跨場次重複出現的模式。",
-        "## 最高四十一個月，訊號大於數字",
-        "標題裡的最高刑期不是預測，而是法院能觸及的天花板；實際刑期往往低於上限，取決於認罪情況、合作程度與被告紀錄。儘管如此，一個以年而非月計算的天花板，本身就在說故事：它表明協助投注計劃被視為嚴重的刑事行為，而不是監管層面的輕罰或聯盟的紀律處分。對現役與退役球員而言，這個分別正是嚇阻所在——後果是坐牢，不是悄悄繳一筆罰款。",
-        "「協助」這個詞也值得留意。誠信犯罪計劃很少需要每個參與者都是場上的人或下注的人；它需要的是連接者——傳遞資訊、移動資金或出借信譽的人。起訴這些連接組織，是執法拆解一個網絡、而不只是移除單一節點的方法。",
-        "## 第四名認罪者帶來的制度問題",
-        "一名退役球員認罪，是醜聞；自 2024 年初以來四名，則是模式，而模式會引出制度層面的問題。",
-        "眼下，案件停在認罪留下的位置：Davis 已在布魯克林承認罪行，法院將決定那 41 個月他實際要服多少，而籃球博彩將再次吸收一個提醒——它最細顆粒的盤口，承載著它最集中的風險。下一批真正重要的事實，將來自判刑本身，以及球賽周邊的機構是否把第四次認罪，當成一個打算付諸行動的警告。",
-        "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/sports-betting/ex-nba-f-ed-davis-facing-up-to-41-months/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
-      ],
-      "zh-CN": [
-        "四十一个月，是为别人的投注计划付出代价的一段很长的时间。前 NBA 前锋 Ed Davis 在布鲁克林认罪，承认协助一项涉及 Beasley 的特殊投注（prop）计划，面临最高 41 个月刑期；他是自 2024 年初以来，第四名在当地涉赌案件中认罪的前 NBA 球员。认罪已经完成，剩下的是判刑，而最高刑期与最终刑期之间的距离，将透露法院如何衡量他在其中的角色。",
-        "这里需要精确。目前已确立的是：他已经认罪、他在一个围绕特殊投注运作的计划中扮演协助角色、他可能面对最高 41 个月的监禁。至于该计划的细部运作与 Davis 的确切参与方式，现有报道并未交代，用猜测填补空白，本身就是另一种诚信失败。",
-        "## 特殊投注为什么特别脆弱",
-        "特殊投注——赌的是个别球员的数据线，而不是谁赢下比赛——改变了操纵的几何形状。影响最终比分，通常需要在众目睽睽下扭曲许多人的行为；影响一名球员的篮板、助攻或上场时间，理论上可能取决于看台上看来再普通不过的决定：一次换人节奏、对一颗争球的迟疑、几个回合的半速进攻。",
-        "这正是球员专属盘口一边吸引大量投注兴趣、一边引来联盟与博彩公司高度审视的原因。它们好看，恰恰因为把个人表现独立出来；它们危险，也是同一个原因。因此监察系统会盯着冷门盘口上的异常资金、没有公开消息却突然移动的赔率，以及跨场次重复出现的模式。",
-        "## 最高四十一个月，信号大于数字",
-        "标题里的最高刑期不是预测，而是法院能触及的天花板；实际刑期往往低于上限，取决于认罪情况、合作程度与被告记录。尽管如此，一个以年而非月计算的天花板，本身就在说故事：它表明协助投注计划被视为严重的刑事行为，而不是监管层面的轻罚或联盟的纪律处分。对现役与退役球员而言，这个分别正是威慑所在——后果是坐牢，不是悄悄缴一笔罚款。",
-        "“协助”这个词也值得留意。诚信犯罪计划很少需要每个参与者都是场上的人或下注的人；它需要的是连接者——传递信息、移动资金或出借信誉的人。起诉这些连接组织，是执法拆解一个网络、而不只是移除单一节点的方法。",
-        "## 第四名认罪者带来的制度问题",
-        "一名退役球员认罪，是丑闻；自 2024 年初以来四名，则是模式，而模式会引出制度层面的问题。",
-        "眼下，案件停在认罪留下的位置：Davis 已在布鲁克林承认罪行，法院将决定那 41 个月他实际要服多少，而篮球博彩将再次吸收一个提醒——它最细颗粒的盘口，承载着它最集中的风险。下一批真正重要的事实，将来自判刑本身，以及球赛周边的机构是否把第四次认罪，当成一个打算付诸行动的警告。",
-        "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/sports-betting/ex-nba-f-ed-davis-facing-up-to-41-months/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
-      ]
-    },
-    "imageCredit": "https://cyclingtips.help/tag/outdoor-fitness/page/16/",
-    "redirectFrom": "igamingbusiness-ex-nba-forward-ed-davis-facing-up-to-41-months-for-assisting-beasley"
-  },
-  {
-    "slug": "luckia-adds-euroleague-and-eurocup-to-sports-sponsorship-portfolio-t",
-    "category": "online-casino",
-    "featured": false,
-    "breaking": false,
-    "date": "2026-12-11",
-    "readTime": 1,
-    "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/14317218/pexels-photo-14317218.jpeg?auto=compress&cs=tinysrgb&w=1400",
-    "affiliateId": "888casino",
-    "sourceUrl": "https://igamingbusiness.com/marketing-affiliates/luckia-euroleague-eurocup-sports-sponsorship-portfolio-through-2028/",
-    "sourceName": "iGaming Business",
-    "tags": [
-      "online-casino"
-    ],
-    "title": {
-      "en": "Luckia adds EuroLeague and EuroCup to sports sponsorship portfolio through 2028",
-      "zh-TW": "Luckia 體育贊助組合加入 EuroLeague 與 EuroCup，合作至 2028 年",
-      "zh-CN": "Luckia 体育赞助组合加入 EuroLeague 与 EuroCup，合作至 2028 年"
-    },
-    "kicker": {
-      "en": "LATEST",
-      "zh-TW": "即時快訊",
-      "zh-CN": "即时快讯"
-    },
-    "excerpt": {
-      "en": "Spanish entertainment and betting group Luckia will be an Official Partner of the EuroLeague and EuroCup in Spain until the end of the 2027–28 season.",
-      "zh-TW": "西班牙娛樂與博彩集團 Luckia 將成為 EuroLeague 與 EuroCup 在西班牙的官方合作夥伴，協議至 2027–28 賽季結束。",
-      "zh-CN": "西班牙娱乐与博彩集团 Luckia 将成为 EuroLeague 与 EuroCup 在西班牙的官方合作伙伴，协议至 2027–28 赛季结束。"
-    },
-    "body": {
-      "en": [
-        "European club basketball has a new name in Spain. Luckia, the Spanish entertainment and betting group, will be an Official Partner of both the EuroLeague and the EuroCup in Spain, under an agreement running until the end of the 2027–28 season. The full package of rights has not been spelled out, so what is confirmed is the status, the Spanish scope and the duration — but those three facts say much about what Luckia is buying.",
-        "Start with the pairing. The EuroLeague sits at the top of European club basketball, and the EuroCup runs beneath it, which means one agreement puts the brand across two tiers of the same sport rather than a single competition. That breadth attaches the brand to the rhythm of a whole basketball calendar, not one team's colours.",
-        "## An official partner buys presence, not just advertising",
-        "There is a difference between advertising around a sport and being woven into it. Perimeter boards and broadcast spots can be bought by anyone with the budget, and they disappear the moment the spend stops. Official partner status works differently: the brand appears inside the competition's own presentation of itself, in the places fans look when they are following the sport rather than being sold to. That association lends the brand a borrowed sense of establishment.",
-        "That borrowed credibility is precisely why sponsorship remains such a contested tool for gambling brands. Visibility inside a beloved competition normalises the brand for audiences who never asked to see it, including younger fans, which is why partnerships of this kind draw scrutiny about how responsible-gambling messages are presented alongside the logo. The question is never only how often the name appears, but what appears with it.",
-        "## A deal through 2027–28 is a statement about patience",
-        "The length of the agreement is its own message. A single-season deal is a campaign; a commitment running to the end of the 2027–28 season is a position. Multi-season sponsorships give a brand time to become familiar rather than merely visible — recognition compounds when the same name shows up season after season, through good years and bad ones for the teams involved. It also signals to competitors that this particular patch of Spanish basketball is occupied, and that dislodging the incumbent will take more than a bigger cheque next summer.",
-        "Length cuts the other way too: if rules on betting visibility tighten during the deal, the value of what was bought changes with them. Committing through 2028 is therefore also a bet that the current sponsorship environment in Spain remains broadly workable for the next few seasons.",
-        "## The Spanish frame is the point, not a limitation",
-        "It is worth noticing what the agreement is not: it is not a pan-European takeover, but a partnership scoped to Spain, Luckia's home market. That focus is commercially honest. Sponsorship works best where the brand can actually convert attention into customers, and a domestic operator gains little from being famous in markets where it does not trade.",
-        "How the partnership shows up in practice — where the branding sits, what fan-facing activity accompanies it, and how prominently player-protection messages feature — will determine whether this reads as smart portfolio-building or simply another logo in the arena. As the end of the 2027–28 season approaches, renewal or expansion will tell its own story. For now, Luckia has bought itself a seat inside Spanish basketball for the next few seasons, and seats like that are rarely given up quietly.",
-        "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/marketing-affiliates/luckia-euroleague-eurocup-sports-sponsorship-portfolio-through-2028/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
-      ],
-      "zh-TW": [
-        "歐洲球會籃球在西班牙，多了一個新的名字。西班牙娛樂與博彩集團 Luckia 將成為 EuroLeague 與 EuroCup 在西班牙的官方合作夥伴，協議有效期至 2027–28 賽季結束。完整的贊助權益內容尚未公布，目前可確認的是合作地位、西班牙市場範圍與協議年期——但光是這三件事，已經說明了 Luckia 買的是什麼。",
-        "先看這個組合。EuroLeague 位於歐洲球會籃球的頂端，EuroCup 則在其下一層，一份協議就讓品牌同時覆蓋同一項運動的兩個層級，而不是單一賽事。這種廣度把品牌綁進整個籃球行事曆的節奏，而不是某一支球隊的顏色。",
-        "## 官方合作夥伴買到的，是存在感而不只是廣告",
-        "在運動周邊打廣告，和被編織進運動本身，是兩回事。場邊看板與轉播廣告誰有預算都能買，支出一停就消失。官方合作夥伴的運作方式不同：品牌出現在賽事自我呈現的畫面裡，出現在球迷專心追比賽、而不是被推銷時目光所及之處。那種連結感借給品牌一種「站穩腳跟」的感覺。",
-        "而這份借來的可信度，正是贊助對博彩品牌始終具爭議的原因。出現在一項深受喜愛的賽事裡，會讓品牌在從未要求看到它的觀眾眼中變得理所當然，包括年輕球迷；因此這類合作總會引來檢視：負責任博彩訊息如何與標誌一同呈現。問題從來不只是名字出現多少次，還包括什麼跟著它一起出現。",
-        "## 綁到 2027–28 賽季，是一種耐心的表態",
-        "協議的長度本身就是訊息。單一賽季的合作是一場活動；承諾到 2027–28 賽季結束，則是一個站位。跨越多個賽季的贊助，讓品牌有時間從「被看見」變成「被熟悉」——同一個名字年復一年出現，無論相關球隊的年景好壞，認知都會累積。它同時向競爭對手宣告：西班牙籃球的這一格已經有人佔了，想把現任者擠走，不是明年夏天開一張更大的支票就夠。",
-        "長約也有另一面：如果協議期間博彩曝光的規則收緊，當初買下的東西價值也會跟著改變。因此，承諾到 2028 年，同時也是一場賭注：賭西班牙目前的贊助環境，在未來數個賽季大致維持可運作。",
-        "## 西班牙這個框架是重點，不是限制",
-        "值得留意這份協議不是什麼：它不是一場橫掃歐洲的佔領，而是一項範圍限定在西班牙——Luckia 本土市場——的合作。這種聚焦在商業上很誠實。贊助在品牌真正能把注意力轉化為客戶的地方最有效，一家本土營運商在自己不經營的市場出名，幾乎沒有好處。",
-        "合作實際如何呈現——品牌出現在哪些位置、有什麼面向球迷的活動、玩家保護訊息有多突出——將決定這一步看起來是精明的組合布局，還是球場裡又一個標誌。隨著 2027–28 賽季結束臨近，續約與否、擴大與否，都會說出自己的故事。就目前而言，Luckia 已為自己買下未來數個賽季在西班牙籃球裡的一個席位，而這樣的席位，很少有人會悄悄讓出。",
-        "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/marketing-affiliates/luckia-euroleague-eurocup-sports-sponsorship-portfolio-through-2028/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
-      ],
-      "zh-CN": [
-        "欧洲俱乐部篮球在西班牙，多了一个新的名字。西班牙娱乐与博彩集团 Luckia 将成为 EuroLeague 与 EuroCup 在西班牙的官方合作伙伴，协议有效期至 2027–28 赛季结束。完整的赞助权益内容尚未公布，目前可确认的是合作地位、西班牙市场范围与协议年期——但光是这三件事，已经说明了 Luckia 买的是什么。",
-        "先看这个组合。EuroLeague 位于欧洲俱乐部篮球的顶端，EuroCup 则在其下一层，一份协议就让品牌同时覆盖同一项运动的两个层级，而不是单一赛事。这种广度把品牌绑进整个篮球赛程的节奏，而不是某一支球队的颜色。",
-        "## 官方合作伙伴买到的，是存在感而不只是广告",
-        "在运动周边打广告，和被编织进运动本身，是两回事。场边广告牌与转播广告谁有预算都能买，支出一停就消失。官方合作伙伴的运作方式不同：品牌出现在赛事自我呈现的画面里，出现在球迷专心看比赛、而不是被推销时目光所及之处。那种连接感借给品牌一种「站稳脚跟」的感觉。",
-        "而这份借来的可信度，正是赞助对博彩品牌始终具争议的原因。出现在一项深受喜爱的赛事里，会让品牌在从未要求看到它的观众眼中变得理所当然，包括年轻球迷；因此这类合作总会引来审视：负责任博彩讯息如何与标志一同呈现。问题从来不只是名字出现多少次，还包括什么跟着它一起出现。",
-        "## 绑到 2027–28 赛季，是一种耐心的表态",
-        "协议的长度本身就是讯息。单一赛季的合作是一场活动；承诺到 2027–28 赛季结束，则是一个站位。跨越多个赛季的赞助，让品牌有时间从「被看见」变成「被熟悉」——同一个名字年复一年出现，无论相关球队的年景好坏，认知都会累积。它同时向竞争对手宣告：西班牙篮球的这一格已经有人占了，想把现任者挤走，不是明年夏天开一张更大的支票就够。",
-        "长约也有另一面：如果协议期间博彩曝光的规则收紧，当初买下的东西价值也会跟着改变。因此，承诺到 2028 年，同时也是一场赌注：赌西班牙目前的赞助环境，在未来数个赛季大致维持可运作。",
-        "## 西班牙这个框架是重点，不是限制",
-        "值得留意这份协议不是什么：它不是一场横扫欧洲的占领，而是一项范围限定在西班牙——Luckia 本土市场——的合作。这种聚焦在商业上很诚实。赞助在品牌真正能把注意力转化为客户的地方最有效，一家本土运营商在自己不经营的市场出名，几乎没有好处。",
-        "合作实际如何呈现——品牌出现在哪些位置、有什么面向球迷的活动、玩家保护讯息有多突出——将决定这一步看起来是精明的组合布局，还是球场里又一个标志。随着 2027–28 赛季结束临近，续约与否、扩大与否，都会说出自己的故事。就目前而言，Luckia 已为自己买下未来数个赛季在西班牙篮球里的一个席位，而这样的席位，很少有人会悄悄让出。",
-        "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/marketing-affiliates/luckia-euroleague-eurocup-sports-sponsorship-portfolio-through-2028/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
-      ]
-    },
-    "imageCredit": "https://www.pexels.com/photo/photo-of-a-basketball-player-jumping-to-a-backboard-14317218/",
-    "redirectFrom": "igamingbusiness-luckia-adds-euroleague-and-eurocup-to-sports-sponsorship-portfolio-t"
   }
 ];
