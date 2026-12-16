@@ -780,6 +780,456 @@ window.ARTICLES_DATA = [
     "imageCredit": "https://www.pexels.com/photo/person-using-a-blue-calculator-5900186/"
   },
   {
+    "slug": "banijay-begrudgingly-accepts-betclic-french-vat-payment",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-15",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/14317218/pexels-photo-14317218.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/12/15/betclic-banijay-france/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Banijay begrudgingly accepts Betclic French VAT payment",
+      "zh-TW": "Banijay begrudgingly accepts Betclic French VAT payment",
+      "zh-CN": "Banijay begrudgingly accepts Betclic French VAT payment"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Banijay Group, owner of Betclic, has revised its French VAT accounting treatment following a court ruling regarding competitor sportsbook Reel Malta. The French Supreme Administrative Court has sided with tax authorities in a dispute over whether Reel Malta’s...",
+      "zh-TW": "Banijay Group, owner of Betclic, has revised its French VAT accounting treatment following a court ruling regarding competitor sportsbook Reel Malta. The French Supreme Administrative Court has sided with tax authorities in a dispute over whether Reel Malta’s...",
+      "zh-CN": "Banijay Group, owner of Betclic, has revised its French VAT accounting treatment following a court ruling regarding competitor sportsbook Reel Malta. The French Supreme Administrative Court has sided with tax authorities in a dispute over whether Reel Malta’s..."
+    },
+    "body": {
+      "en": [
+        "Banijay Group, owner of Betclic, has revised its French VAT accounting treatment following a court ruling regarding competitor sportsbook Reel Malta. The French Supreme Administrative Court has sided with tax authorities in a dispute over whether Reel Malta’s sports betting activities are subject to VAT. Betclic was not a party to the case. However, the […]",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/sportsbook/2026/12/15/betclic-banijay-france/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Banijay Group, owner of Betclic, has revised its French VAT accounting treatment following a court ruling regarding competitor sportsbook Reel Malta. The French Supreme Administrative Court has sided with tax authorities in a dispute over whether Reel Malta’s sports betting activities are subject to VAT. Betclic was not a party to the case. However, the […]",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/sportsbook/2026/12/15/betclic-banijay-france/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Banijay Group, owner of Betclic, has revised its French VAT accounting treatment following a court ruling regarding competitor sportsbook Reel Malta. The French Supreme Administrative Court has sided with tax authorities in a dispute over whether Reel Malta’s sports betting activities are subject to VAT. Betclic was not a party to the case. However, the […]",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/sportsbook/2026/12/15/betclic-banijay-france/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "betano-locks-in-on-football-led-marketing-as-conmebol-deal-renewed",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-15",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/7594177/pexels-photo-7594177.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/southamerica/2026/12/15/betano-conmebol-football-deal/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Betano locks in on football-led marketing as CONMEBOL deal renewed",
+      "zh-TW": "Betano locks in on football-led marketing as CONMEBOL deal renewed",
+      "zh-CN": "Betano locks in on football-led marketing as CONMEBOL deal renewed"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Kaizen Gaming has followed its partnership with European football governing body UEFA by extending the deal between its Betano sportsbook and South America’s CONMEBOL. The renwed partnership makes Betano an official sponsor of the men’s and women’s CONMEBOL...",
+      "zh-TW": "Kaizen Gaming has followed its partnership with European football governing body UEFA by extending the deal between its Betano sportsbook and South America’s CONMEBOL. The renwed partnership makes Betano an official sponsor of the men’s and women’s CONMEBOL...",
+      "zh-CN": "Kaizen Gaming has followed its partnership with European football governing body UEFA by extending the deal between its Betano sportsbook and South America’s CONMEBOL. The renwed partnership makes Betano an official sponsor of the men’s and women’s CONMEBOL..."
+    },
+    "body": {
+      "en": [
+        "Kaizen Gaming has followed its partnership with European football governing body UEFA by extending the deal between its Betano sportsbook and South America’s CONMEBOL. The renwed partnership makes Betano an official sponsor of the men’s and women’s CONMEBOL Libertadores premier international club competitions, and the men’s Sudamericana second-tier international tournament. It will remain a partner […]",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/southamerica/2026/12/15/betano-conmebol-football-deal/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Kaizen Gaming has followed its partnership with European football governing body UEFA by extending the deal between its Betano sportsbook and South America’s CONMEBOL. The renwed partnership makes Betano an official sponsor of the men’s and women’s CONMEBOL Libertadores premier international club competitions, and the men’s Sudamericana second-tier international tournament. It will remain a partner […]",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/southamerica/2026/12/15/betano-conmebol-football-deal/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Kaizen Gaming has followed its partnership with European football governing body UEFA by extending the deal between its Betano sportsbook and South America’s CONMEBOL. The renwed partnership makes Betano an official sponsor of the men’s and women’s CONMEBOL Libertadores premier international club competitions, and the men’s Sudamericana second-tier international tournament. It will remain a partner […]",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/southamerica/2026/12/15/betano-conmebol-football-deal/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "kalshi-sent-packing-out-of-argentina",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-15",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/10543158/pexels-photo-10543158.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/southamerica/2026/12/15/argentina-kalshi-block/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Kalshi sent packing out of Argentina",
+      "zh-TW": "Kalshi sent packing out of Argentina",
+      "zh-CN": "Kalshi sent packing out of Argentina"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Argentina has declared Kalshi an illegal gambling operator, as per the Specialised Prosecutor’s Office for Gambling (FEJA). First reported by SBC Noticias, a nationwide blocking order against the prediction markets platform has been ordered by Juan Rozas,...",
+      "zh-TW": "Argentina has declared Kalshi an illegal gambling operator, as per the Specialised Prosecutor’s Office for Gambling (FEJA). First reported by SBC Noticias, a nationwide blocking order against the prediction markets platform has been ordered by Juan Rozas,...",
+      "zh-CN": "Argentina has declared Kalshi an illegal gambling operator, as per the Specialised Prosecutor’s Office for Gambling (FEJA). First reported by SBC Noticias, a nationwide blocking order against the prediction markets platform has been ordered by Juan Rozas,..."
+    },
+    "body": {
+      "en": [
+        "Argentina has declared Kalshi an illegal gambling operator, as per the Specialised Prosecutor’s Office for Gambling (FEJA). First reported by SBC Noticias, a nationwide blocking order against the prediction markets platform has been ordered by Juan Rozas, President of FEJA. This followed a court ruling by Judge Maria Araceli Martinez who also told the National […]",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/southamerica/2026/12/15/argentina-kalshi-block/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Argentina has declared Kalshi an illegal gambling operator, as per the Specialised Prosecutor’s Office for Gambling (FEJA). First reported by SBC Noticias, a nationwide blocking order against the prediction markets platform has been ordered by Juan Rozas, President of FEJA. This followed a court ruling by Judge Maria Araceli Martinez who also told the National […]",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/southamerica/2026/12/15/argentina-kalshi-block/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Argentina has declared Kalshi an illegal gambling operator, as per the Specialised Prosecutor’s Office for Gambling (FEJA). First reported by SBC Noticias, a nationwide blocking order against the prediction markets platform has been ordered by Juan Rozas, President of FEJA. This followed a court ruling by Judge Maria Araceli Martinez who also told the National […]",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/southamerica/2026/12/15/argentina-kalshi-block/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "cherki-s-perfect-response-serves-as-reminder-of-magical-talent",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-15",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/7594190/pexels-photo-7594190.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cqdj1vzym0rpo",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Cherki's perfect response serves as reminder of magical talent",
+      "zh-TW": "Cherki's perfect response serves as reminder of magical talent",
+      "zh-CN": "Cherki's perfect response serves as reminder of magical talent"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "After a spell on the sidelines, Rayan Cherki showcased his talent as holders Manchester City swept Bradford City aside to reach the Carabao Cup semi-finals.",
+      "zh-TW": "After a spell on the sidelines, Rayan Cherki showcased his talent as holders Manchester City swept Bradford City aside to reach the Carabao Cup semi-finals.",
+      "zh-CN": "After a spell on the sidelines, Rayan Cherki showcased his talent as holders Manchester City swept Bradford City aside to reach the Carabao Cup semi-finals."
+    },
+    "body": {
+      "en": [
+        "After a spell on the sidelines, Rayan Cherki showcased his talent as holders Manchester City swept Bradford City aside to reach the Carabao Cup semi-finals.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/cqdj1vzym0rpo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "After a spell on the sidelines, Rayan Cherki showcased his talent as holders Manchester City swept Bradford City aside to reach the Carabao Cup semi-finals.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cqdj1vzym0rpo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "After a spell on the sidelines, Rayan Cherki showcased his talent as holders Manchester City swept Bradford City aside to reach the Carabao Cup semi-finals.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cqdj1vzym0rpo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "teenager-self-becomes-second-youngest-main-draw-winner",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-15",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/13179775/pexels-photo-13179775.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/darts/articles/c65y1n08nz57o",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Teenager Self becomes second-youngest main-draw winner",
+      "zh-TW": "Teenager Self becomes second-youngest main-draw winner",
+      "zh-CN": "Teenager Self becomes second-youngest main-draw winner"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Teenage sensation Archie Self becomes the second-youngest player to win in the main draw of the PDC World Championship with a sparkling display against Spain's Cristo Reyes.",
+      "zh-TW": "Teenage sensation Archie Self becomes the second-youngest player to win in the main draw of the PDC World Championship with a sparkling display against Spain's Cristo Reyes.",
+      "zh-CN": "Teenage sensation Archie Self becomes the second-youngest player to win in the main draw of the PDC World Championship with a sparkling display against Spain's Cristo Reyes."
+    },
+    "body": {
+      "en": [
+        "Teenage sensation Archie Self becomes the second-youngest player to win in the main draw of the PDC World Championship with a sparkling display against Spain's Cristo Reyes.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/darts/articles/c65y1n08nz57o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Teenage sensation Archie Self becomes the second-youngest player to win in the main draw of the PDC World Championship with a sparkling display against Spain's Cristo Reyes.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/darts/articles/c65y1n08nz57o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Teenage sensation Archie Self becomes the second-youngest player to win in the main draw of the PDC World Championship with a sparkling display against Spain's Cristo Reyes.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/darts/articles/c65y1n08nz57o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "west-ham-co-owner-sullivan-faces-new-sexual-misconduct-claims",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-15",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/3657154/pexels-photo-3657154.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "West Ham co-owner Sullivan faces new sexual misconduct claims",
+      "zh-TW": "West Ham co-owner Sullivan faces new sexual misconduct claims",
+      "zh-CN": "West Ham co-owner Sullivan faces new sexual misconduct claims"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies.",
+      "zh-TW": "The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies.",
+      "zh-CN": "The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies."
+    },
+    "body": {
+      "en": [
+        "The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "gibraltar-court-clears-bally-s-intralot-takeover-of-evoke-ending-its",
+    "category": "slots-games",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-15",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://casinobeats.com/2026/12/15/gibraltar-court-clears-ballys-intralot-takeover-of-evoke-ending-its-london-listing/",
+    "sourceName": "CasinoBeats",
+    "tags": [
+      "slots-games"
+    ],
+    "title": {
+      "en": "Gibraltar court clears Bally’s Intralot takeover of evoke, ending its London listing",
+      "zh-TW": "Gibraltar court clears Bally’s Intralot takeover of evoke, ending its London listing",
+      "zh-CN": "Gibraltar court clears Bally’s Intralot takeover of evoke, ending its London listing"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Bally's Intralot's all-share takeover of evoke has cleared the last approval it needed, in Gibraltar. William Hill, 888 and Mr Green will pass to Athens-listed ownership, with heavy debt and possible disposals in view. The post Gibraltar court clears Bally’s...",
+      "zh-TW": "Bally's Intralot's all-share takeover of evoke has cleared the last approval it needed, in Gibraltar. William Hill, 888 and Mr Green will pass to Athens-listed ownership, with heavy debt and possible disposals in view. The post Gibraltar court clears Bally’s...",
+      "zh-CN": "Bally's Intralot's all-share takeover of evoke has cleared the last approval it needed, in Gibraltar. William Hill, 888 and Mr Green will pass to Athens-listed ownership, with heavy debt and possible disposals in view. The post Gibraltar court clears Bally’s..."
+    },
+    "body": {
+      "en": [
+        "Bally's Intralot's all-share takeover of evoke has cleared the last approval it needed, in Gibraltar. William Hill, 888 and Mr Green will pass to Athens-listed ownership, with heavy debt and possible disposals in view. The post Gibraltar court clears Bally’s Intralot takeover of evoke, ending its London listing appeared first on CasinoBeats .",
+        "<div class=\"article-callout\">Reference: <a href=\"https://casinobeats.com/2026/12/15/gibraltar-court-clears-ballys-intralot-takeover-of-evoke-ending-its-london-listing/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Bally's Intralot's all-share takeover of evoke has cleared the last approval it needed, in Gibraltar. William Hill, 888 and Mr Green will pass to Athens-listed ownership, with heavy debt and possible disposals in view. The post Gibraltar court clears Bally’s Intralot takeover of evoke, ending its London listing appeared first on CasinoBeats .",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://casinobeats.com/2026/12/15/gibraltar-court-clears-ballys-intralot-takeover-of-evoke-ending-its-london-listing/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Bally's Intralot's all-share takeover of evoke has cleared the last approval it needed, in Gibraltar. William Hill, 888 and Mr Green will pass to Athens-listed ownership, with heavy debt and possible disposals in view. The post Gibraltar court clears Bally’s Intralot takeover of evoke, ending its London listing appeared first on CasinoBeats .",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://casinobeats.com/2026/12/15/gibraltar-court-clears-ballys-intralot-takeover-of-evoke-ending-its-london-listing/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "hesse-proposes-tougher-gambling-rules-and-machine-shutdowns",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-15",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/7821761/pexels-photo-7821761.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://focusgn.com/hesse-gambling-machine-reforms",
+    "sourceName": "Focus Gaming News",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Hesse proposes tougher gambling rules and machine shutdowns",
+      "zh-TW": "Hesse proposes tougher gambling rules and machine shutdowns",
+      "zh-CN": "Hesse proposes tougher gambling rules and machine shutdowns"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "The reforms would introduce mandatory daily shutdown periods for gaming machines and tighter controls on gambling venues. Key takeaways The Hessian government has unveiled legislation designed to strengthen gambling regulation through stricter player...",
+      "zh-TW": "The reforms would introduce mandatory daily shutdown periods for gaming machines and tighter controls on gambling venues. Key takeaways The Hessian government has unveiled legislation designed to strengthen gambling regulation through stricter player...",
+      "zh-CN": "The reforms would introduce mandatory daily shutdown periods for gaming machines and tighter controls on gambling venues. Key takeaways The Hessian government has unveiled legislation designed to strengthen gambling regulation through stricter player..."
+    },
+    "body": {
+      "en": [
+        "The reforms would introduce mandatory daily shutdown periods for gaming machines and tighter controls on gambling venues. Key takeaways The Hessian government has unveiled legislation designed to strengthen gambling regulation through stricter player protection and anti-money laundering measures. The proposals would introduce mandatory daily shutdown periods for gaming machines in restaurants and bars, while requiring...",
+        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/hesse-gambling-machine-reforms\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "The reforms would introduce mandatory daily shutdown periods for gaming machines and tighter controls on gambling venues. Key takeaways The Hessian government has unveiled legislation designed to strengthen gambling regulation through stricter player protection and anti-money laundering measures. The proposals would introduce mandatory daily shutdown periods for gaming machines in restaurants and bars, while requiring...",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/hesse-gambling-machine-reforms\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "The reforms would introduce mandatory daily shutdown periods for gaming machines and tighter controls on gambling venues. Key takeaways The Hessian government has unveiled legislation designed to strengthen gambling regulation through stricter player protection and anti-money laundering measures. The proposals would introduce mandatory daily shutdown periods for gaming machines in restaurants and bars, while requiring...",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/hesse-gambling-machine-reforms\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "emma-capital-buys-80-of-romania-s-get-s-bet-for-185-4m",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-15",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/17408748/pexels-photo-17408748.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://focusgn.com/emma-capital-gets-bet-acquisition",
+    "sourceName": "Focus Gaming News",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "EMMA Capital buys 80% of Romania’s Get’s Bet for €185.4m",
+      "zh-TW": "EMMA Capital buys 80% of Romania’s Get’s Bet for €185.4m",
+      "zh-CN": "EMMA Capital buys 80% of Romania’s Get’s Bet for €185.4m"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "The acquisition adds brands including Princess Casino and Luck.com as EMMA continues to expand across Central and Eastern Europe. Key takeaways EMMA Capital has expanded its gambling portfolio through the acquisition of an 80 per cent stake in Romanian-facing...",
+      "zh-TW": "The acquisition adds brands including Princess Casino and Luck.com as EMMA continues to expand across Central and Eastern Europe. Key takeaways EMMA Capital has expanded its gambling portfolio through the acquisition of an 80 per cent stake in Romanian-facing...",
+      "zh-CN": "The acquisition adds brands including Princess Casino and Luck.com as EMMA continues to expand across Central and Eastern Europe. Key takeaways EMMA Capital has expanded its gambling portfolio through the acquisition of an 80 per cent stake in Romanian-facing..."
+    },
+    "body": {
+      "en": [
+        "The acquisition adds brands including Princess Casino and Luck.com as EMMA continues to expand across Central and Eastern Europe. Key takeaways EMMA Capital has expanded its gambling portfolio through the acquisition of an 80 per cent stake in Romanian-facing operator Get’s Bet in a deal valued at €185.4m. The transaction gives the investment group control...",
+        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/emma-capital-gets-bet-acquisition\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "The acquisition adds brands including Princess Casino and Luck.com as EMMA continues to expand across Central and Eastern Europe. Key takeaways EMMA Capital has expanded its gambling portfolio through the acquisition of an 80 per cent stake in Romanian-facing operator Get’s Bet in a deal valued at €185.4m. The transaction gives the investment group control...",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/emma-capital-gets-bet-acquisition\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "The acquisition adds brands including Princess Casino and Luck.com as EMMA continues to expand across Central and Eastern Europe. Key takeaways EMMA Capital has expanded its gambling portfolio through the acquisition of an 80 per cent stake in Romanian-facing operator Get’s Bet in a deal valued at €185.4m. The transaction gives the investment group control...",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/emma-capital-gets-bet-acquisition\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "virginia-proposal-would-bar-ai-targeted-gambling-promotions",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-15",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/6248959/pexels-photo-6248959.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://focusgn.com/virginia-ai-gambling-advertising-proposal",
+    "sourceName": "Focus Gaming News",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Virginia proposal would bar AI-targeted gambling promotions",
+      "zh-TW": "Virginia proposal would bar AI-targeted gambling promotions",
+      "zh-CN": "Virginia proposal would bar AI-targeted gambling promotions"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "The measure is part of a wider AI package, but it has no bill number yet, and its final scope depends on the legislation lawmakers introduce. Key takeaways: US.- Governor Abigail Spanberger and Democrat lawmakers are backing a proposal that would bar gambling...",
+      "zh-TW": "The measure is part of a wider AI package, but it has no bill number yet, and its final scope depends on the legislation lawmakers introduce. Key takeaways: US.- Governor Abigail Spanberger and Democrat lawmakers are backing a proposal that would bar gambling...",
+      "zh-CN": "The measure is part of a wider AI package, but it has no bill number yet, and its final scope depends on the legislation lawmakers introduce. Key takeaways: US.- Governor Abigail Spanberger and Democrat lawmakers are backing a proposal that would bar gambling..."
+    },
+    "body": {
+      "en": [
+        "The measure is part of a wider AI package, but it has no bill number yet, and its final scope depends on the legislation lawmakers introduce. Key takeaways: US.- Governor Abigail Spanberger and Democrat lawmakers are backing a proposal that would bar gambling operators in Virginia from using AI and algorithms to optimise promotions and...",
+        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/virginia-ai-gambling-advertising-proposal\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "The measure is part of a wider AI package, but it has no bill number yet, and its final scope depends on the legislation lawmakers introduce. Key takeaways: US.- Governor Abigail Spanberger and Democrat lawmakers are backing a proposal that would bar gambling operators in Virginia from using AI and algorithms to optimise promotions and...",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/virginia-ai-gambling-advertising-proposal\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "The measure is part of a wider AI package, but it has no bill number yet, and its final scope depends on the legislation lawmakers introduce. Key takeaways: US.- Governor Abigail Spanberger and Democrat lawmakers are backing a proposal that would bar gambling operators in Virginia from using AI and algorithms to optimise promotions and...",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/virginia-ai-gambling-advertising-proposal\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
     "slug": "player-protection-are-operators-doing-enough-sbc-insights-webinar",
     "category": "sports-betting",
     "featured": false,
