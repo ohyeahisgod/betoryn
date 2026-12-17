@@ -780,6 +780,321 @@ window.ARTICLES_DATA = [
     "imageCredit": "https://www.pexels.com/photo/person-using-a-blue-calculator-5900186/"
   },
   {
+    "slug": "no-more-gambling-ads-on-apple-news-and-stocks-in-australia",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-17",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/7594190/pexels-photo-7594190.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/marketing/2026/12/17/apple-australia-gambling/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "No more gambling ads on Apple News and Stocks in Australia",
+      "zh-TW": "No more gambling ads on Apple News and Stocks in Australia",
+      "zh-CN": "No more gambling ads on Apple News and Stocks in Australia"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Apple has announced a major revamp of its Australia gambling advertising rules ahead of the country’s stricter gambling regime coming into force from the start of 2027. Of note, news outlet Mumbrella reported that the tech company has obliged all...",
+      "zh-TW": "Apple has announced a major revamp of its Australia gambling advertising rules ahead of the country’s stricter gambling regime coming into force from the start of 2027. Of note, news outlet Mumbrella reported that the tech company has obliged all...",
+      "zh-CN": "Apple has announced a major revamp of its Australia gambling advertising rules ahead of the country’s stricter gambling regime coming into force from the start of 2027. Of note, news outlet Mumbrella reported that the tech company has obliged all..."
+    },
+    "body": {
+      "en": [
+        "Apple has announced a major revamp of its Australia gambling advertising rules ahead of the country’s stricter gambling regime coming into force from the start of 2027. Of note, news outlet Mumbrella reported that the tech company has obliged all Australia-based advertisers to comply with its new marketing rules by today, 17 December. These rules […]",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/marketing/2026/12/17/apple-australia-gambling/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Apple has announced a major revamp of its Australia gambling advertising rules ahead of the country’s stricter gambling regime coming into force from the start of 2027. Of note, news outlet Mumbrella reported that the tech company has obliged all Australia-based advertisers to comply with its new marketing rules by today, 17 December. These rules […]",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/marketing/2026/12/17/apple-australia-gambling/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Apple has announced a major revamp of its Australia gambling advertising rules ahead of the country’s stricter gambling regime coming into force from the start of 2027. Of note, news outlet Mumbrella reported that the tech company has obliged all Australia-based advertisers to comply with its new marketing rules by today, 17 December. These rules […]",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/marketing/2026/12/17/apple-australia-gambling/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "british-gambling-commission-revisits-plans-to-simplify-regulatory-pa",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-17",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/13179775/pexels-photo-13179775.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/igaming/2026/12/17/gambling-commission-panels/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "British Gambling Commission revisits plans to simplify regulatory panels",
+      "zh-TW": "British Gambling Commission revisits plans to simplify regulatory panels",
+      "zh-CN": "British Gambling Commission revisits plans to simplify regulatory panels"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Great Britain’s Gambling Commission is looking for feedback from industry stakeholders to improve the efficiency of its regulatory decisions process. A 12-week consultation has been launched, which will close on 12 March 2027, as the Commission seeks to...",
+      "zh-TW": "Great Britain’s Gambling Commission is looking for feedback from industry stakeholders to improve the efficiency of its regulatory decisions process. A 12-week consultation has been launched, which will close on 12 March 2027, as the Commission seeks to...",
+      "zh-CN": "Great Britain’s Gambling Commission is looking for feedback from industry stakeholders to improve the efficiency of its regulatory decisions process. A 12-week consultation has been launched, which will close on 12 March 2027, as the Commission seeks to..."
+    },
+    "body": {
+      "en": [
+        "Great Britain’s Gambling Commission is looking for feedback from industry stakeholders to improve the efficiency of its regulatory decisions process. A 12-week consultation has been launched, which will close on 12 March 2027, as the Commission seeks to “streamline procedures for reviewing decisions”. This could result in the removal of subsequent hearings in order to […]",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/igaming/2026/12/17/gambling-commission-panels/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Great Britain’s Gambling Commission is looking for feedback from industry stakeholders to improve the efficiency of its regulatory decisions process. A 12-week consultation has been launched, which will close on 12 March 2027, as the Commission seeks to “streamline procedures for reviewing decisions”. This could result in the removal of subsequent hearings in order to […]",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/igaming/2026/12/17/gambling-commission-panels/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Great Britain’s Gambling Commission is looking for feedback from industry stakeholders to improve the efficiency of its regulatory decisions process. A 12-week consultation has been launched, which will close on 12 March 2027, as the Commission seeks to “streamline procedures for reviewing decisions”. This could result in the removal of subsequent hearings in order to […]",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/igaming/2026/12/17/gambling-commission-panels/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "nortje-derails-england-s-solid-start-to-fleming-era",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-17",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/24709179/pexels-photo-24709179.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/cricket/articles/ckd6112259v1o",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Nortje derails England's solid start to Fleming era",
+      "zh-TW": "Nortje derails England's solid start to Fleming era",
+      "zh-CN": "Nortje derails England's solid start to Fleming era"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "England’s promising start to the reign of coach Stephen Fleming is derailed by a thunderous spell from South Africa’s Anrich Nortje and mistakes out of the Bazball era on the first day of the first Test.",
+      "zh-TW": "England’s promising start to the reign of coach Stephen Fleming is derailed by a thunderous spell from South Africa’s Anrich Nortje and mistakes out of the Bazball era on the first day of the first Test.",
+      "zh-CN": "England’s promising start to the reign of coach Stephen Fleming is derailed by a thunderous spell from South Africa’s Anrich Nortje and mistakes out of the Bazball era on the first day of the first Test."
+    },
+    "body": {
+      "en": [
+        "England’s promising start to the reign of coach Stephen Fleming is derailed by a thunderous spell from South Africa’s Anrich Nortje and mistakes out of the Bazball era on the first day of the first Test.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/cricket/articles/ckd6112259v1o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "England’s promising start to the reign of coach Stephen Fleming is derailed by a thunderous spell from South Africa’s Anrich Nortje and mistakes out of the Bazball era on the first day of the first Test.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/ckd6112259v1o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "England’s promising start to the reign of coach Stephen Fleming is derailed by a thunderous spell from South Africa’s Anrich Nortje and mistakes out of the Bazball era on the first day of the first Test.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/ckd6112259v1o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "fan-protests-relegation-fears-lazio-are-serie-a-s-surprise-leaders",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-17",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/36663499/pexels-photo-36663499.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1400&h=800",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Fan protests, relegation fears - Lazio are Serie A's surprise leaders",
+      "zh-TW": "Fan protests, relegation fears - Lazio are Serie A's surprise leaders",
+      "zh-CN": "Fan protests, relegation fears - Lazio are Serie A's surprise leaders"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "With the fans boycotting their home matches and the team suffering a humiliating cup exit, Lazio were a team in crisis. Now they are top of Serie A and aiming for their first title since 2000.",
+      "zh-TW": "With the fans boycotting their home matches and the team suffering a humiliating cup exit, Lazio were a team in crisis. Now they are top of Serie A and aiming for their first title since 2000.",
+      "zh-CN": "With the fans boycotting their home matches and the team suffering a humiliating cup exit, Lazio were a team in crisis. Now they are top of Serie A and aiming for their first title since 2000."
+    },
+    "body": {
+      "en": [
+        "With the fans boycotting their home matches and the team suffering a humiliating cup exit, Lazio were a team in crisis. Now they are top of Serie A and aiming for their first title since 2000.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "With the fans boycotting their home matches and the team suffering a humiliating cup exit, Lazio were a team in crisis. Now they are top of Serie A and aiming for their first title since 2000.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "With the fans boycotting their home matches and the team suffering a humiliating cup exit, Lazio were a team in crisis. Now they are top of Serie A and aiming for their first title since 2000.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "1spin4win-adds-collect-and-win-mechanic-to-december-lineup",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-17",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://focusgn.com/1spin4win-collect-win-december-releases",
+    "sourceName": "Focus Gaming News",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "1spin4win adds Collect and Win mechanic to December lineup",
+      "zh-TW": "1spin4win adds Collect and Win mechanic to December lineup",
+      "zh-CN": "1spin4win adds Collect and Win mechanic to December lineup"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "The provider closes 2026 with four new slots featuring updated bonus gameplay, classic fruit symbols and festive winter themes. Key takeaways: 1spin4win will close 2026 with four new slot releases in December, including Burning Spins 243 Collect and Win,...",
+      "zh-TW": "The provider closes 2026 with four new slots featuring updated bonus gameplay, classic fruit symbols and festive winter themes. Key takeaways: 1spin4win will close 2026 with four new slot releases in December, including Burning Spins 243 Collect and Win,...",
+      "zh-CN": "The provider closes 2026 with four new slots featuring updated bonus gameplay, classic fruit symbols and festive winter themes. Key takeaways: 1spin4win will close 2026 with four new slot releases in December, including Burning Spins 243 Collect and Win,..."
+    },
+    "body": {
+      "en": [
+        "The provider closes 2026 with four new slots featuring updated bonus gameplay, classic fruit symbols and festive winter themes. Key takeaways: 1spin4win will close 2026 with four new slot releases in December, including Burning Spins 243 Collect and Win, which introduces a new bonus mechanic to the provider’s portfolio. The lineup also features two Christmas-themed...",
+        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/1spin4win-collect-win-december-releases\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "The provider closes 2026 with four new slots featuring updated bonus gameplay, classic fruit symbols and festive winter themes. Key takeaways: 1spin4win will close 2026 with four new slot releases in December, including Burning Spins 243 Collect and Win, which introduces a new bonus mechanic to the provider’s portfolio. The lineup also features two Christmas-themed...",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/1spin4win-collect-win-december-releases\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "The provider closes 2026 with four new slots featuring updated bonus gameplay, classic fruit symbols and festive winter themes. Key takeaways: 1spin4win will close 2026 with four new slot releases in December, including Burning Spins 243 Collect and Win, which introduces a new bonus mechanic to the provider’s portfolio. The lineup also features two Christmas-themed...",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/1spin4win-collect-win-december-releases\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "amusnet-launches-santa-run-crash-game-under-insomnia-mode",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-17",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/5900186/pexels-photo-5900186.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://focusgn.com/amusnet-santa-run-crash-game",
+    "sourceName": "Focus Gaming News",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Amusnet launches Santa Run crash game under Insomnia Mode",
+      "zh-TW": "Amusnet launches Santa Run crash game under Insomnia Mode",
+      "zh-CN": "Amusnet launches Santa Run crash game under Insomnia Mode"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "The December release opens a series that the company plans to expand in 2027. Key takeaways: Amusnet is taking its portfolio in a bolder direction with the December debut of Santa Run, the first release in its Insomnia Mode series. The title turns the...",
+      "zh-TW": "The December release opens a series that the company plans to expand in 2027. Key takeaways: Amusnet is taking its portfolio in a bolder direction with the December debut of Santa Run, the first release in its Insomnia Mode series. The title turns the...",
+      "zh-CN": "The December release opens a series that the company plans to expand in 2027. Key takeaways: Amusnet is taking its portfolio in a bolder direction with the December debut of Santa Run, the first release in its Insomnia Mode series. The title turns the..."
+    },
+    "body": {
+      "en": [
+        "The December release opens a series that the company plans to expand in 2027. Key takeaways: Amusnet is taking its portfolio in a bolder direction with the December debut of Santa Run, the first release in its Insomnia Mode series. The title turns the familiar festive figure into a fugitive, with agents on his trail...",
+        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/amusnet-santa-run-crash-game\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "The December release opens a series that the company plans to expand in 2027. Key takeaways: Amusnet is taking its portfolio in a bolder direction with the December debut of Santa Run, the first release in its Insomnia Mode series. The title turns the familiar festive figure into a fugitive, with agents on his trail...",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/amusnet-santa-run-crash-game\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "The December release opens a series that the company plans to expand in 2027. Key takeaways: Amusnet is taking its portfolio in a bolder direction with the December debut of Santa Run, the first release in its Insomnia Mode series. The title turns the familiar festive figure into a fugitive, with agents on his trail...",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/amusnet-santa-run-crash-game\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "south-carolina-could-revisit-online-sports-betting-in-2027",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-17",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/7594177/pexels-photo-7594177.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://focusgn.com/south-carolina-online-sports-betting-proposal",
+    "sourceName": "Focus Gaming News",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "South Carolina could revisit online sports betting in 2027",
+      "zh-TW": "South Carolina could revisit online sports betting in 2027",
+      "zh-CN": "South Carolina could revisit online sports betting in 2027"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Rep. Heath Sessions plans a new bill taxing operators at 18 to 18.5 per cent, with governor-elect Alan Wilson supportive of legalisation. Key takeaways: US.- South Carolina could revisit the possibility of a legalisation of online sports betting in 2027....",
+      "zh-TW": "Rep. Heath Sessions plans a new bill taxing operators at 18 to 18.5 per cent, with governor-elect Alan Wilson supportive of legalisation. Key takeaways: US.- South Carolina could revisit the possibility of a legalisation of online sports betting in 2027....",
+      "zh-CN": "Rep. Heath Sessions plans a new bill taxing operators at 18 to 18.5 per cent, with governor-elect Alan Wilson supportive of legalisation. Key takeaways: US.- South Carolina could revisit the possibility of a legalisation of online sports betting in 2027...."
+    },
+    "body": {
+      "en": [
+        "Rep. Heath Sessions plans a new bill taxing operators at 18 to 18.5 per cent, with governor-elect Alan Wilson supportive of legalisation. Key takeaways: US.- South Carolina could revisit the possibility of a legalisation of online sports betting in 2027. Republican representative Heath Sessions has said that he intends to introduce two proposals in the...",
+        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/south-carolina-online-sports-betting-proposal\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Rep. Heath Sessions plans a new bill taxing operators at 18 to 18.5 per cent, with governor-elect Alan Wilson supportive of legalisation. Key takeaways: US.- South Carolina could revisit the possibility of a legalisation of online sports betting in 2027. Republican representative Heath Sessions has said that he intends to introduce two proposals in the...",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/south-carolina-online-sports-betting-proposal\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Rep. Heath Sessions plans a new bill taxing operators at 18 to 18.5 per cent, with governor-elect Alan Wilson supportive of legalisation. Key takeaways: US.- South Carolina could revisit the possibility of a legalisation of online sports betting in 2027. Republican representative Heath Sessions has said that he intends to introduce two proposals in the...",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/south-carolina-online-sports-betting-proposal\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
     "slug": "nhs-seeks-gambling-lived-experience-function-independent-from-indust",
     "category": "sports-betting",
     "featured": false,
