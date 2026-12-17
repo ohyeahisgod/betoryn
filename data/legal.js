@@ -11,9 +11,9 @@ window.LEGAL_DATA = {
       "zh-CN": "Cookie 与广告偏好设置"
     },
     text: {
-      en: "We use essential cookies to keep BETORYN running, plus third-party advertising cookies that help keep our news free.",
-      "zh-TW": "本網站使用必要 Cookie 維持正常運作，並使用第三方廣告 Cookie，支持免費新聞內容。",
-      "zh-CN": "本网站使用必要 Cookie 维持正常运行，并使用第三方广告 Cookie，支持免费新闻内容。"
+      en: "We use essential cookies to keep BETORYN running, plus advertising and audience-measurement cookies that help keep our news free and show us which stories readers value.",
+      "zh-TW": "本網站使用必要 Cookie 維持正常運作，並使用廣告與流量統計 Cookie，支持免費新聞內容，也幫助我們了解讀者喜歡哪些報導。",
+      "zh-CN": "本网站使用必要 Cookie 维持正常运行，并使用广告与流量统计 Cookie，支持免费新闻内容，也帮助我们了解读者喜欢哪些报道。"
     },
     acceptAll: { en: "Accept All", "zh-TW": "全部接受", "zh-CN": "全部接受" },
     essentialOnly: { en: "Essential Only", "zh-TW": "僅必要 Cookie", "zh-CN": "仅必要 Cookie" },
@@ -28,7 +28,7 @@ window.LEGAL_DATA = {
         "zh-TW": "隱私權與 Cookie 政策",
         "zh-CN": "隐私权与 Cookie 政策"
       },
-      updated: "2026-12-15",
+      updated: "2026-12-17",
       sections: {
         en: [
           {
@@ -36,8 +36,8 @@ window.LEGAL_DATA = {
             p: "BETORYN is an independent news and review site. We do not require account registration to read articles. If you contact us by email, we receive only the address and message you choose to send."
           },
           {
-            h: "2. Cookies & Promotional Banners",
-            p: "To keep our editorial coverage free, BETORYN displays self-hosted promotional banners and partner links. Clicking a partner banner directs you to the operator's website, where that operator may use cookies or referral tracking to attribute visits."
+            h: "2. Cookies, Ads & Audience Measurement",
+            p: "To keep our editorial coverage free, BETORYN displays promotional banners and partner links, and uses Google Analytics to measure readership in aggregate — which pages are read, where readers arrive from, and which stories hold attention. Analytics cookies are only set after you accept them in the cookie banner; choosing Essential Only keeps measurement anonymous. Clicking a partner banner directs you to the operator's website, where that operator may use cookies or referral tracking to attribute visits."
           },
           {
             h: "3. Partner Links",
@@ -54,8 +54,8 @@ window.LEGAL_DATA = {
             p: "BETORYN 為獨立運作的新聞與評測媒體，瀏覽站內文章不需要註冊帳號。若您來信與我們聯繫，我們只會收到您主動提供的電子信箱與信件內容。"
           },
           {
-            h: "2. Cookie 與品牌橫幅廣告",
-            p: "為維持全站新聞免費閱讀，BETORYN 於站內展示自託管品牌橫幅與合作夥伴連結。當您點擊橫幅前往該平台官網時，目標網站可能透過 Cookie 或推薦追蹤機制記錄來源。"
+            h: "2. Cookie、廣告與流量統計",
+            p: "為維持全站新聞免費閱讀，BETORYN 於站內展示品牌橫幅與合作夥伴連結，並使用 Google Analytics 統計整體閱讀情形——哪些頁面有人看、讀者從哪裡來、哪些報導最受關注。流量統計 Cookie 只會在您於 Cookie 橫幅按下接受後才啟用；若選擇「僅必要 Cookie」，統計將維持匿名。當您點擊橫幅前往合作平台官網時，目標網站可能透過 Cookie 或推薦追蹤機制記錄來源。"
           },
           {
             h: "3. 合作連結說明",
@@ -72,8 +72,8 @@ window.LEGAL_DATA = {
             p: "BETORYN 为独立运营的新闻与评测媒体，浏览站内文章无需注册账号。若您来信与我们联系，我们只会收到您主动提供的电子邮箱与信件内容。"
           },
           {
-            h: "2. Cookie 与品牌横幅广告",
-            p: "为维持全站新闻免费阅读，BETORYN 在站内展示自托管品牌横幅与合作伙伴链接。当您点击横幅前往该平台官网时，目标网站可能通过 Cookie 或推荐追踪机制记录来源。"
+            h: "2. Cookie、广告与流量统计",
+            p: "为维持全站新闻免费阅读，BETORYN 在站内展示品牌横幅与合作伙伴链接，并使用 Google Analytics 统计整体阅读情形——哪些页面有人看、读者从哪里来、哪些报道最受关注。流量统计 Cookie 只会在您于 Cookie 横幅按下接受后才启用；若选择“仅必要 Cookie”，统计将维持匿名。当您点击横幅前往合作平台官网时，目标网站可能通过 Cookie 或推荐追踪机制记录来源。"
           },
           {
             h: "3. 合作链接说明",

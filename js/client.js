@@ -204,6 +204,11 @@
     function saveConsent(level) {
       localStorage.setItem(CONSENT_KEY, level);
       window.__BETORYN_CONSENT__ = level;
+      if (typeof window.gtag === "function") {
+        window.gtag("consent", "update", {
+          analytics_storage: level === "all" ? "granted" : "denied"
+        });
+      }
       if (cookieBanner) cookieBanner.classList.remove("visible");
       document.dispatchEvent(new CustomEvent("betoryn:consent", { detail: { level } }));
     }

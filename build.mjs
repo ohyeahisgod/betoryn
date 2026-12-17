@@ -377,6 +377,26 @@ function renderLayout({
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Google Analytics 4: analytics cookies only after the reader accepts (consent mode) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-CL20RLMZ1G"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+      analytics_storage: 'denied',
+      wait_for_update: 500
+    });
+    try {
+      if (localStorage.getItem('betoryn_consent_v1') === 'all') {
+        gtag('consent', 'update', { analytics_storage: 'granted' });
+      }
+    } catch (e) {}
+    gtag('js', new Date());
+    gtag('config', 'G-CL20RLMZ1G');
+  </script>
   <meta name="6a97888e-site-verification" content="f2a52370996fa8e016c701c907ff71ef" />
   <title>${esc(title)}</title>
   <meta name="description" content="${esc(description)}" />
@@ -543,7 +563,7 @@ ${mainHtml}
   <script>window.__BETORYN_TICKER__ = ${JSON.stringify(tickerItems)};</script>
   <script src="/js/ads-config.js?v=20261216-ga-banners-v2"></script>
   <script src="/js/ads-manager.js?v=20261216-ga-banners"></script>
-  <script src="/js/client.js?v=20261216-ga-banners" defer></script>
+  <script src="/js/client.js?v=20261217-ga4" defer></script>
 </body>
 </html>`;
 }
