@@ -780,6 +780,96 @@ window.ARTICLES_DATA = [
     "imageCredit": "https://www.pexels.com/photo/person-using-a-blue-calculator-5900186/"
   },
   {
+    "slug": "special-nyoni-impresses-as-youngsters-bring-excitement-back-to-anfie",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-16",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/6507967/pexels-photo-6507967.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/ckp800ld82mpo",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "'Special' Nyoni impresses as youngsters bring excitement back to Anfield",
+      "zh-TW": "'Special' Nyoni impresses as youngsters bring excitement back to Anfield",
+      "zh-CN": "'Special' Nyoni impresses as youngsters bring excitement back to Anfield"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Teenager Trey Nyoni's breakout season continues as he scores a special individual goal to put Liverpool into the EFL Cup semi-finals.",
+      "zh-TW": "Teenager Trey Nyoni's breakout season continues as he scores a special individual goal to put Liverpool into the EFL Cup semi-finals.",
+      "zh-CN": "Teenager Trey Nyoni's breakout season continues as he scores a special individual goal to put Liverpool into the EFL Cup semi-finals."
+    },
+    "body": {
+      "en": [
+        "Teenager Trey Nyoni's breakout season continues as he scores a special individual goal to put Liverpool into the EFL Cup semi-finals.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/ckp800ld82mpo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Teenager Trey Nyoni's breakout season continues as he scores a special individual goal to put Liverpool into the EFL Cup semi-finals.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/ckp800ld82mpo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Teenager Trey Nyoni's breakout season continues as he scores a special individual goal to put Liverpool into the EFL Cup semi-finals.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/ckp800ld82mpo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "hearn-considering-offers-for-matchroom-sport",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-16",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/11742808/pexels-photo-11742808.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/articles/c6vg22wv0eqxo",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Hearn considering offers for Matchroom Sport",
+      "zh-TW": "Hearn considering offers for Matchroom Sport",
+      "zh-CN": "Hearn considering offers for Matchroom Sport"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Eddie Hearn says offers to buy a stake in family business Matchroom Sport - or complete a full purchase of the company - are being taken \"seriously\".",
+      "zh-TW": "Eddie Hearn says offers to buy a stake in family business Matchroom Sport - or complete a full purchase of the company - are being taken \"seriously\".",
+      "zh-CN": "Eddie Hearn says offers to buy a stake in family business Matchroom Sport - or complete a full purchase of the company - are being taken \"seriously\"."
+    },
+    "body": {
+      "en": [
+        "Eddie Hearn says offers to buy a stake in family business Matchroom Sport - or complete a full purchase of the company - are being taken \"seriously\".",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/articles/c6vg22wv0eqxo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Eddie Hearn says offers to buy a stake in family business Matchroom Sport - or complete a full purchase of the company - are being taken \"seriously\".",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/articles/c6vg22wv0eqxo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Eddie Hearn says offers to buy a stake in family business Matchroom Sport - or complete a full purchase of the company - are being taken \"seriously\".",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/articles/c6vg22wv0eqxo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
     "slug": "key-changes-to-gambling-regulation-in-the-isle-of-man-now-in-full-ef",
     "category": "sports-betting",
     "featured": false,
@@ -1778,6 +1868,51 @@ window.ARTICLES_DATA = [
     "imageCredit": "https://www.pexels.com/photo/39493563/"
   },
   {
+    "slug": "gibraltar-court-clears-bally-s-intralot-takeover-of-evoke-ending-its",
+    "category": "slots-games",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-15",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/7821761/pexels-photo-7821761.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://casinobeats.com/2026/12/15/gibraltar-court-clears-ballys-intralot-takeover-of-evoke-ending-its-london-listing/",
+    "sourceName": "CasinoBeats",
+    "tags": [
+      "slots-games"
+    ],
+    "title": {
+      "en": "Gibraltar court clears Bally’s Intralot takeover of evoke, ending its London listing",
+      "zh-TW": "Gibraltar court clears Bally’s Intralot takeover of evoke, ending its London listing",
+      "zh-CN": "Gibraltar court clears Bally’s Intralot takeover of evoke, ending its London listing"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Bally's Intralot's all-share takeover of evoke has cleared the last approval it needed, in Gibraltar. William Hill, 888 and Mr Green will pass to Athens-listed ownership, with heavy debt and possible disposals in view. The post Gibraltar court clears Bally’s...",
+      "zh-TW": "Bally's Intralot's all-share takeover of evoke has cleared the last approval it needed, in Gibraltar. William Hill, 888 and Mr Green will pass to Athens-listed ownership, with heavy debt and possible disposals in view. The post Gibraltar court clears Bally’s...",
+      "zh-CN": "Bally's Intralot's all-share takeover of evoke has cleared the last approval it needed, in Gibraltar. William Hill, 888 and Mr Green will pass to Athens-listed ownership, with heavy debt and possible disposals in view. The post Gibraltar court clears Bally’s..."
+    },
+    "body": {
+      "en": [
+        "Bally's Intralot's all-share takeover of evoke has cleared the last approval it needed, in Gibraltar. William Hill, 888 and Mr Green will pass to Athens-listed ownership, with heavy debt and possible disposals in view. The post Gibraltar court clears Bally’s Intralot takeover of evoke, ending its London listing appeared first on CasinoBeats .",
+        "<div class=\"article-callout\">Reference: <a href=\"https://casinobeats.com/2026/12/15/gibraltar-court-clears-ballys-intralot-takeover-of-evoke-ending-its-london-listing/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Bally's Intralot's all-share takeover of evoke has cleared the last approval it needed, in Gibraltar. William Hill, 888 and Mr Green will pass to Athens-listed ownership, with heavy debt and possible disposals in view. The post Gibraltar court clears Bally’s Intralot takeover of evoke, ending its London listing appeared first on CasinoBeats .",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://casinobeats.com/2026/12/15/gibraltar-court-clears-ballys-intralot-takeover-of-evoke-ending-its-london-listing/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Bally's Intralot's all-share takeover of evoke has cleared the last approval it needed, in Gibraltar. William Hill, 888 and Mr Green will pass to Athens-listed ownership, with heavy debt and possible disposals in view. The post Gibraltar court clears Bally’s Intralot takeover of evoke, ending its London listing appeared first on CasinoBeats .",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://casinobeats.com/2026/12/15/gibraltar-court-clears-ballys-intralot-takeover-of-evoke-ending-its-london-listing/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
     "slug": "nyc-council-presses-prediction-market-execs-on-advertising-practises",
     "category": "online-casino",
     "featured": false,
@@ -2541,6 +2676,51 @@ window.ARTICLES_DATA = [
     "imageCredit": "https://www.pexels.com/photo/5077054/"
   },
   {
+    "slug": "mga-urges-licensees-to-answer-amla-drafts-on-aml-fines-and-outsourci",
+    "category": "slots-games",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-14",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/5900186/pexels-photo-5900186.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://casinobeats.com/2026/12/14/mga-urges-licensees-to-answer-amla-drafts-on-aml-fines-and-outsourcing-of-customer-checks/",
+    "sourceName": "CasinoBeats",
+    "tags": [
+      "slots-games"
+    ],
+    "title": {
+      "en": "MGA urges licensees to answer AMLA drafts on AML fines and outsourcing of customer checks",
+      "zh-TW": "MGA urges licensees to answer AMLA drafts on AML fines and outsourcing of customer checks",
+      "zh-CN": "MGA urges licensees to answer AMLA drafts on AML fines and outsourcing of customer checks"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "The Malta Gaming Authority has asked its licensees to comment on EU draft rules for setting AML fines and for outsourcing customer due diligence. For casino and poker operators, the drafts could shape the size of future penalties and how suppliers handle...",
+      "zh-TW": "The Malta Gaming Authority has asked its licensees to comment on EU draft rules for setting AML fines and for outsourcing customer due diligence. For casino and poker operators, the drafts could shape the size of future penalties and how suppliers handle...",
+      "zh-CN": "The Malta Gaming Authority has asked its licensees to comment on EU draft rules for setting AML fines and for outsourcing customer due diligence. For casino and poker operators, the drafts could shape the size of future penalties and how suppliers handle..."
+    },
+    "body": {
+      "en": [
+        "The Malta Gaming Authority has asked its licensees to comment on EU draft rules for setting AML fines and for outsourcing customer due diligence. For casino and poker operators, the drafts could shape the size of future penalties and how suppliers handle customer checks. The post MGA urges licensees to answer AMLA drafts on AML fines and outsourcing of customer checks appeared first on CasinoBeats .",
+        "<div class=\"article-callout\">Reference: <a href=\"https://casinobeats.com/2026/12/14/mga-urges-licensees-to-answer-amla-drafts-on-aml-fines-and-outsourcing-of-customer-checks/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats original report →</a></div>"
+      ],
+      "zh-TW": [
+        "The Malta Gaming Authority has asked its licensees to comment on EU draft rules for setting AML fines and for outsourcing customer due diligence. For casino and poker operators, the drafts could shape the size of future penalties and how suppliers handle customer checks. The post MGA urges licensees to answer AMLA drafts on AML fines and outsourcing of customer checks appeared first on CasinoBeats .",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://casinobeats.com/2026/12/14/mga-urges-licensees-to-answer-amla-drafts-on-aml-fines-and-outsourcing-of-customer-checks/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "The Malta Gaming Authority has asked its licensees to comment on EU draft rules for setting AML fines and for outsourcing customer due diligence. For casino and poker operators, the drafts could shape the size of future penalties and how suppliers handle customer checks. The post MGA urges licensees to answer AMLA drafts on AML fines and outsourcing of customer checks appeared first on CasinoBeats .",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://casinobeats.com/2026/12/14/mga-urges-licensees-to-answer-amla-drafts-on-aml-fines-and-outsourcing-of-customer-checks/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
     "slug": "player-protection-are-operators-doing-enough-sbc-insights-webinar",
     "category": "sports-betting",
     "featured": false,
@@ -2615,298 +2795,5 @@ window.ARTICLES_DATA = [
       ]
     },
     "imageCredit": "https://www.pexels.com/photo/60504/"
-  },
-  {
-    "slug": "flutter-integrates-tombola-tech-stack-into-flagship-uk-brands",
-    "category": "sports-betting",
-    "featured": false,
-    "breaking": false,
-    "date": "2026-12-14",
-    "readTime": 1,
-    "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/36402490/pexels-photo-36402490.jpeg?auto=compress&cs=tinysrgb&w=1400",
-    "affiliateId": "bet365",
-    "sourceUrl": "https://sbcnews.co.uk/technology/2026/12/14/flutter-bingo-upgrade/",
-    "sourceName": "SBC News",
-    "tags": [
-      "sports-betting"
-    ],
-    "title": {
-      "en": "Flutter integrates tombola tech stack into flagship UK brands",
-      "zh-TW": "Flutter 完成整合：Paddy Power 與 Sky 賓果遷移到 tombola 平台",
-      "zh-CN": "Flutter 完成整合：Paddy Power 与 Sky 宾果迁移到 tombola 平台"
-    },
-    "kicker": {
-      "en": "LATEST",
-      "zh-TW": "即時快訊",
-      "zh-CN": "即时快讯"
-    },
-    "excerpt": {
-      "en": "Flutter UK & Ireland has completed moving the Paddy Power and Sky Betting and Gaming bingo products onto its tombola platform.",
-      "zh-TW": "Flutter 英國與愛爾蘭部門已完成整合，把 Paddy Power 與 Sky Betting and Gaming 的賓果產品遷移到自家的 tombola 平台。",
-      "zh-CN": "Flutter 英国与爱尔兰部门已完成整合，把 Paddy Power 与 Sky Betting and Gaming 的宾果产品迁移到自家的 tombola 平台。"
-    },
-    "body": {
-      "en": [
-        "“Integration complete” may be industry news' most skippable phrase. But Flutter UK & Ireland has finished a move players will actually touch: Paddy Power and Sky Betting and Gaming bingo now run on the group’s tombola platform.",
-        "Part of Flutter’s wider transformation programme, the move lets tombola supply both brands with proprietary technology and games. Two flagship UK brands now run bingo on owned technology, not separate arrangements.",
-        "The move also takes both brands off third-party supplier Playtech's technology. It follows the quiet closure of Betfair Bingo a few weeks earlier: rather than spreading its UK bingo players across suppliers and brands, Flutter is gathering them onto a platform it owns.",
-        "## Two flagship bingo brands, one technology base",
-        "One technology base matters more than it sounds. Separate systems mean separate fixes, testing and release calendars; converge, and one fix benefits both brands while new features are built once. For a multi-brand group, that trades duplicated effort for reusable capability. It also simplifies the unglamorous machinery behind the lobby: one set of monitoring tools, one support playbook for technical faults, one training path for the teams who keep games running at peak hours. Players never see that machinery when it works, which is rather the point — its absence is what they notice, usually at the worst possible moment in a game.",
-        "The price is migration risk. Bingo involves live draws, chat, tickets and prize pools, all touching money and mood. If balances, offers or a favourite game fail to arrive, that bad experience becomes the player's lasting definition of “integration”.",
-        "## Completion is where operations actually begin",
-        "Proprietary technology's strongest argument is tempo: new games and features no longer wait on an outside supplier’s roadmap. For bingo, built on lobby atmosphere and community, promotions, chat and updates can fit its own players instead of a shared template.",
-        "Power brings responsibility: with an in-house platform, no third party shares blame for downtime, lag or disputed settlements. The announcement lasts a day; the examination is every bingo evening after — clean draws, lively chat, quick support. There is a subtler operational prize too: a single platform produces comparable data across both brands, so the group can see which rooms, schedules and ticket prices actually hold players' attention, and adjust the weaker offer instead of guessing. Used well, that feedback loop is how a bingo product quietly gets better month after month.",
-        "## Players get to grade the new bingo lobby",
-        "For players, migration is where experience is won or lost: lobby, games, ticket pricing, chat, and how balances and bonuses carry over. Completion only counts if accounts, funds and offers arrived intact — worth logging in to check all three. Beyond the checklist, the first few sessions are the real review: does the lobby load as quickly, do the chat hosts and room schedules feel familiar, and does anything you relied on seem to have quietly disappeared? Migration projects are judged by players on exactly those details, not on the architecture diagram behind them.",
-        "Watch whether consolidation extends to other products or brands. Bingo often goes first: clear boundaries, measurable success. A smooth move makes wider migration obvious; complaints mean fixing this room before renovating the house.",
-        "So the next time you step into a Paddy Power or Sky bingo lobby, look a little closer. What you are seeing is not just a new layout, but a group betting its flagship brands on its own technology. Whether that bet pays off will not be decided in a press release. It will be decided in your next game.",
-        "<div class=\"article-callout\">Reference:<a href=\"https://sbcnews.co.uk/technology/2026/12/14/flutter-bingo-upgrade/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
-      ],
-      "zh-TW": [
-        "「整合完成」是產業新聞裡最容易被跳過的四個字，聽起來像工程部門的結案報告。但 Flutter 英國與愛爾蘭部門這次完成的，是一次玩家真的會摸到的搬家：Paddy Power 與 Sky Betting and Gaming 的賓果產品，已經遷移到集團自家的 tombola 平台上。",
-        "這次合併是 Flutter 更大規模業務轉型計劃的一部分。遷移完成後，兩個品牌都能由 tombola 供應自有技術與遊戲；集團在英國的兩個旗艦品牌，賓果產品如今跑在集團自己擁有的技術上，不再各自為政。",
-        "這次搬家也意味著兩個品牌正式離開第三方供應商 Playtech 的技術。數週前，Flutter 才低調關閉了 Betfair Bingo；如今把 Paddy Power 與 Sky 的賓果玩家匯聚到自有平台上，等於把集團在英國的賓果業務收攏成一條線，不再分散在不同供應商與品牌之間。",
-        "## 兩個旗艦品牌的賓果，搬進同一個技術底座",
-        "把兩個品牌的賓果放上同一套技術，營運上的意義比字面大得多。過去各自維護的系統，等於每一套都要自己修 bug、自己做測試、自己排上線時間；收斂到一個底座之後，修好一個問題，兩個品牌同時受益，新功能也只需要開發一次。對一個同時經營多個品牌的集團來說，這是把「重複勞動」換成「複用能力」的典型動作，也是業務轉型計劃最實際的那一面。",
-        "代價則是遷移本身的風險。賓果不是靜態網頁，它有即時開獎、聊天室、票券與獎池，每一項都牽動玩家的錢與情緒。搬家過程中只要餘額、進行中的優惠或常玩的遊戲有一樣沒跟上，玩家對「整合」的印象就會定格在那次不愉快上，之後再多功能都補不回來。",
-        "## 「完成」之後，營運才真正開始",
-        "自有技術最大的賣點是節奏掌握在自己手裡。新遊戲與新功能推出的速度，不必再看外部供應商的開發排程，集團想先推什麼、為哪個品牌推，都能自己排優先順序。對賓果這種講究大廳氛圍與社群感的產品來說，這意味著活動設計、聊天功能與遊戲更新可以更貼近自家玩家的習慣，而不是套用供應商給所有客戶的同一套模板。",
-        "但權力與責任是同一枚硬幣。平台跑在自家技術上之後，任何當機、延遲或結算爭議，都沒有第三方可以分擔，玩家找的、監管看的，都是集團自己。整合完成的新聞稿只寫了一天，真正的考試是之後每一個賓果夜晚：開獎順不順、聊天室熱不熱、客服處理問題快不快。這些日常指標，才是整合值不值得的答案。",
-        "## 賓果大廳會不會變好，玩家自己驗收",
-        "對賓果玩家來說，平台遷移正是體驗好壞的分水嶺：大廳版面、遊戲種類、票價、聊天功能，以及餘額與彩金如何承接，全都受影響。遷移「完成」只有在帳戶、資金與優惠都完好抵達新平台時，才算真正的好消息。如果你是這兩個品牌的賓果玩家，值得登入確認一次：餘額對不對、進行中的優惠還在不在、常玩的遊戲是否還找得到。",
-        "接下來值得觀察的，是同樣的整合模式會不會擴及集團其他產品或品牌。賓果先行通常有它的道理：產品邊界相對清楚，成敗容易衡量。若這次搬家被證明順暢，把更多產品收進自有技術底座就會變成順理成章的下一步；若玩家抱怨不斷，集團就得先修好這一間房，再談整棟樓。",
-        "所以下次走進 Paddy Power 或 Sky 的賓果大廳時，不妨多看一眼：你看到的不只是一個新版面，而是一家集團把旗艦品牌押在自家技術上的決定。這個決定對不對，答案不在新聞稿裡，在你下一局賓果的體驗裡。",
-        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/technology/2026/12/14/flutter-bingo-upgrade/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
-      ],
-      "zh-CN": [
-        "“整合完成”是产业新闻里最容易被跳过的四个字，听起来像工程部门的结案报告。但 Flutter 英国与爱尔兰部门这次完成的，是一次玩家真的会摸到的搬家：Paddy Power 与 Sky Betting and Gaming 的宾果产品，已经迁移到集团自家的 tombola 平台上。",
-        "这次合并是 Flutter 更大规模业务转型计划的一部分。迁移完成后，两个品牌都能由 tombola 供应自有技术与游戏；集团在英国的两个旗舰品牌，宾果产品如今跑在集团自己拥有的技术上，不再各自为政。",
-        "这次搬家也意味着两个品牌正式离开第三方供应商 Playtech 的技术。数周前，Flutter 才低调关闭了 Betfair Bingo；如今把 Paddy Power 与 Sky 的宾果玩家汇聚到自有平台上，等于把集团在英国的宾果业务收拢成一条线，不再分散在不同供应商与品牌之间。",
-        "## 两个旗舰品牌的宾果，搬进同一个技术底座",
-        "把两个品牌的宾果放上同一套技术，运营上的意义比字面大得多。过去各自维护的系统，等于每一套都要自己修问题、自己做测试、自己排上线时间；收敛到一个底座之后，修好一个问题，两个品牌同时受益，新功能也只需要开发一次。对一个同时经营多个品牌的集团来说，这是把“重复劳动”换成“复用能力”的典型动作，也是业务转型计划最实际的那一面。",
-        "代价则是迁移本身的风险。宾果不是静态网页，它有实时开奖、聊天室、票券与奖池，每一项都牵动玩家的钱与情绪。搬家过程中只要余额、进行中的优惠或常玩的游戏有一样没跟上，玩家对“整合”的印象就会定格在那次不愉快上，之后再多功能都补不回来。",
-        "## “完成”之后，运营才真正开始",
-        "自有技术最大的卖点是节奏掌握在自己手里。新游戏与新功能推出的速度，不必再看外部供应商的开发排程，集团想先推什么、为哪个品牌推，都能自己排优先级。对宾果这种讲究大厅氛围与社群感的产品来说，这意味着活动设计、聊天功能与游戏更新可以更贴近自家玩家的习惯，而不是套用供应商给所有客户的同一套模板。",
-        "但权力与责任是同一枚硬币。平台跑在自家技术上之后，任何宕机、延迟或结算争议，都没有第三方可以分担，玩家找的、监管看的，都是集团自己。整合完成的新闻稿只写了一天，真正的考试是之后每一个宾果夜晚：开奖顺不顺、聊天室热不热、客服处理问题快不快。这些日常指标，才是整合值不值得的答案。",
-        "## 宾果大厅会不会变好，玩家自己验收",
-        "对宾果玩家来说，平台迁移正是体验好坏的分水岭：大厅版面、游戏种类、票价、聊天功能，以及余额与彩金如何承接，全都受影响。迁移“完成”只有在账户、资金与优惠都完好抵达新平台时，才算真正的好消息。如果你是这两个品牌的宾果玩家，值得登录确认一次：余额对不对、进行中的优惠还在不在、常玩的游戏是否还找得到。",
-        "接下来值得观察的，是同样的整合模式会不会扩及集团其他产品或品牌。宾果先行通常有它的道理：产品边界相对清楚，成败容易衡量。若这次搬家被证明顺畅，把更多产品收进自有技术底座就会变成顺理成章的下一步；若玩家抱怨不断，集团就得先修好这一间房，再谈整栋楼。",
-        "所以下次走进 Paddy Power 或 Sky 的宾果大厅时，不妨多看一眼：你看到的不只是一个新版面，而是一家集团把旗舰品牌押在自家技术上的决定。这个决定对不对，答案不在新闻稿里，在你下一局宾果的体验里。",
-        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/technology/2026/12/14/flutter-bingo-upgrade/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
-      ]
-    },
-    "imageCredit": "https://www.pexels.com/photo/36402490/",
-    "redirectFrom": [
-      "flutter-moves-paddy-power-and-sky-bingo-off-playtech-onto-in-house-t",
-      "casinobeats-flutter-moves-paddy-power-and-sky-bingo-off-playtech-onto-in-house-t"
-    ]
-  },
-  {
-    "slug": "a-weird-and-chaotic-premier-league-low-quality-or-harder-than-ever",
-    "category": "sports-betting",
-    "featured": false,
-    "breaking": false,
-    "date": "2026-12-14",
-    "readTime": 1,
-    "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/31160095/pexels-photo-31160095.jpeg?auto=compress&cs=tinysrgb&w=1400",
-    "affiliateId": "bet365",
-    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cmkg5wwpe4z8o",
-    "sourceName": "BBC Sport",
-    "tags": [
-      "sports-betting"
-    ],
-    "title": {
-      "en": "A 'weird' and 'chaotic' Premier League - low quality or harder than ever?",
-      "zh-TW": "「怪異」又「混亂」的英超：是水準下滑，還是競爭前所未有地激烈？",
-      "zh-CN": "“怪异”又“混乱”的英超：是水平下滑，还是竞争前所未有地激烈？"
-    },
-    "kicker": {
-      "en": "LATEST",
-      "zh-TW": "即時快訊",
-      "zh-CN": "即时快讯"
-    },
-    "excerpt": {
-      "en": "Take away Premier League leaders Arsenal, and England’s top flight has rarely been more unpredictable. But why?",
-      "zh-TW": "撇開英超領頭羊阿森納不談，英格蘭頂級聯賽很少像現在這樣難以預測。原因何在？",
-      "zh-CN": "撇开英超领头羊阿森纳不谈，英格兰顶级联赛很少像现在这样难以预测。原因何在？"
-    },
-    "body": {
-      "en": [
-        "Take Arsenal out of the picture and the Premier League looks like a fight in which nobody dares blink first. The leaders have given the top of the table a measure of order; below them, very little feels settled. Hence “weird” and “chaotic”: the line between strong and vulnerable can disappear inside a single weekend.",
-        "The argument worth having is not whether the chaos exists. It is what the chaos means. One reading says standards have slipped: inconsistency is what weaker teams look like, and results swing because nobody is good enough to impose themselves. The other reading reaches the opposite conclusion. The league, on this view, has become harder than ever, the gaps compressed so tightly that almost any side can take points off almost any other when form, availability or small in-game details tilt their way.",
-        "## Below the leaders, nobody owns their place",
-        "Arsenal's presence sharpens the contrast rather than resolving it. A team at the top has managed to separate itself from the scramble, which tells us order is still possible; the problem is that the order seems to stop at that first layer. Beneath it, favourites look fragile and sides further down no longer behave like supporting acts. Reputation, history and the memory of previous seasons still shape how teams are priced and discussed, yet the narrower the real gap becomes, the less those old labels can be trusted to predict the next ninety minutes.",
-        "## Collective decline, or a higher floor for everyone?",
-        "The decline theory has an obvious appeal because it explains the errors and the mood swings in one move: teams are simply not as good, so nobody can protect an advantage. The harder-league theory is less comforting. It suggests the middle and lower reaches have become difficult to beat, that strong sides are punished more reliably for every lapse, and that an upset is often less an accident than a sign of how little margin anyone carries. Telling the two apart means looking beyond the scoreline — at whether matches generally lose their shape, or whether the supposed underdog is genuinely dragging a favourite into a contest it cannot control.",
-        "## A few months of noise, or the league's new shape?",
-        "Sample size may decide this debate. A chaotic few months can be noise: fixtures, absences and luck stacking up until the table looks stranger than the football underneath it. But if the pattern survives deep into the season — if the pack behind Arsenal never settles into a clear order and keeps trading places — then “chaotic” stops being a description of a strange spell and becomes a structural feature of the competition. Every round reshuffles the argument, and every confident judgement has to be made with a question mark attached.",
-        "For anyone reading the markets, this is not an academic quarrel. If the unpredictability comes from a compressed league, short prices on favourites outside the very top start to look like a tax on reputation, and current form and availability deserve to outrank past meetings. If it is a dip in quality, the caution is the same even if the reasoning is not. Either way, the season punishes anyone who prices this Premier League as though it were the one they remember. Admitting you do not yet know which league you are watching is, for now, the most honest position available.",
-        "<div class=\"article-callout\">Reference:<a href=\"https://www.bbc.co.uk/sport/football/articles/cmkg5wwpe4z8o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
-      ],
-      "zh-TW": [
-        "把阿森納從畫面裡拿掉，剩下的英超看起來像一場誰都不敢先眨眼的混戰。領頭羊讓榜首多少維持了秩序，榜首之外卻很少有位置能讓人安心。這個賽季之所以被形容為「怪異」又「混亂」，不是因為強隊消失了，而是強弱之間的界線，常常在一個週末之內就被抹平；昨天還被視為穩妥的判斷，今天就可能被賽果推翻。",
-        "真正值得吵的，不是混亂存不存在，而是混亂代表什麼。一派認為聯賽水準下滑，表現起伏正是球隊變弱的症狀，誰都無法穩定地把優勢守住；另一派的結論正好相反，認為聯賽變得前所未有地難打，各隊實力差距被壓縮到幾乎任何球隊在任何一個週末，都能從對手身上搶下分數。同一批賽果，放在兩種解讀底下，藏著的是兩個完全不同的聯賽。",
-        "## 榜首之外，沒有誰的位置是保險的",
-        "阿森納的存在，反而讓對照變得更尖銳。榜首有一支球隊能把自己和身後的混戰拉開，說明秩序並非不存在；問題在於，秩序似乎只停在最上面那一層。再往下看，熱門球隊的優勢變得脆弱，排名靠後的球隊也不再只是陪跑。這種結構最容易誤導人：我們習慣用名氣、歷史交鋒和過去幾個賽季留下的印象替球隊定價，但當真實差距縮小，那些舊標籤對下一場九十分鐘的預測力，就會跟著打折。",
-        "## 是集體變弱，還是每支球隊的下限都被抬高了",
-        "「水準下滑」的說法有它的吸引力，因為它能用一個理由解釋失誤、起伏與不穩定：球隊不夠好，所以誰都守不住領先。「競爭更激烈」的說法則更不討喜，也更殘酷——它意味著中下游球隊變得更難被輕鬆擊敗，強隊每一次鬆懈都會被更可靠地懲罰，而所謂爆冷，未必是意外，更像是任何人都沒有多少犯錯空間的證明。要分辨兩者，不能只數爆冷的次數，還要看比賽內容：是雙方普遍失去控制，還是被看低的一方確實有辦法把熱門球隊拖進一場它無法主導的比賽。",
-        "## 幾個月的雜訊，還是聯賽的新常態",
-        "樣本大小是這場辯論裡最容易被跳過、卻可能最關鍵的一環。幾個月的混亂可以只是雜訊：賽程、陣容缺口與運氣疊在一起，讓積分榜看起來比實際的足球內容更奇怪。但如果這種型態一路延續到賽季後段，阿森納身後的集團始終排不出穩定座次、位置不斷互換，那就很難再用偶然來解釋。到了那一步，「混亂」就不再是形容一段怪異時期的詞，而是聯賽的結構性特徵：每一輪都重新洗牌，每一次看似有把握的判斷，前面都要先加一個問號。",
-        "對關注盤口的人來說，這從來不只是學術之爭。如果不可預測來自實力接近、競爭壓縮的聯賽，那麼榜首之外熱門球隊的低賠率，就更像是在為名氣付費，近況與陣容完整度理應排在歷史交鋒前面；如果它只是水準下滑，謹慎的理由不同，結論卻殊途同歸。無論哪一種解讀成立，這個賽季懲罰的都是同一種人：把記憶中的英超，當成眼前這個英超的人。在答案揭曉之前，先承認自己還不知道正在看的是哪一個聯賽，本身就是一種判斷。",
-        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cmkg5wwpe4z8o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
-      ],
-      "zh-CN": [
-        "把阿森纳从画面里拿掉，剩下的英超看起来像一场谁都不敢先眨眼的混战。领头羊让榜首多少维持了秩序，榜首之外却很少有位置能让人安心。这个赛季之所以被形容为“怪异”又“混乱”，不是因为强队消失了，而是强弱之间的界线，常常在一个周末之内就被抹平；昨天还被视为稳妥的判断，今天就可能被赛果推翻。",
-        "真正值得吵的，不是混乱存不存在，而是混乱代表什么。一派认为联赛水平下滑，表现起伏正是球队变弱的症状，谁都无法稳定地把优势守住；另一派的结论正好相反，认为联赛变得前所未有地难打，各队实力差距被压缩到几乎任何球队在任何一个周末，都能从对手身上抢下分数。同一批赛果，放在两种解读底下，藏着的是两个完全不同的联赛。",
-        "## 榜首之外，没有谁的位置是保险的",
-        "阿森纳的存在，反而让对照变得更尖锐。榜首有一支球队能把自己和身后的混战拉开，说明秩序并非不存在；问题在于，秩序似乎只停在最上面那一层。再往下看，热门球队的优势变得脆弱，排名靠后的球队也不再只是陪跑。这种结构最容易误导人：我们习惯用名气、历史交锋和过去几个赛季留下的印象替球队定价，但当真实差距缩小，那些旧标签对下一场九十分钟的预测力，就会跟着打折。",
-        "## 是集体变弱，还是每支球队的下限都被抬高了",
-        "“水平下滑”的说法有它的吸引力，因为它能用一个理由解释失误、起伏与不稳定：球队不够好，所以谁都守不住领先。“竞争更激烈”的说法则更不讨喜，也更残酷——它意味着中下游球队变得更难被轻松击败，强队每一次松懈都会被更可靠地惩罚，而所谓爆冷，未必是意外，更像是任何人都没有多少犯错空间的证明。要分辨两者，不能只数爆冷的次数，还要看比赛内容：是双方普遍失去控制，还是被看低的一方确实有办法把热门球队拖进一场它无法主导的比赛。",
-        "## 几个月的杂讯，还是联赛的新常态",
-        "样本大小是这场辩论里最容易被跳过、却可能最关键的一环。几个月的混乱可以只是杂讯：赛程、阵容缺口与运气叠在一起，让积分榜看起来比实际的足球内容更奇怪。但如果这种形态一路延续到赛季后段，阿森纳身后的集团始终排不出稳定座次、位置不断互换，那就很难再用偶然来解释。到了那一步，“混乱”就不再是形容一段怪异时期的词，而是联赛的结构性特征：每一轮都重新洗牌，每一次看似有把握的判断，前面都要先加一个问号。",
-        "对关注盘口的人来说，这从来不只是学术之争。如果不可预测来自实力接近、竞争压缩的联赛，那么榜首之外热门球队的低赔率，就更像是在为名气付费，近况与阵容完整度理应排在历史交锋前面；如果它只是水平下滑，谨慎的理由不同，结论却殊途同归。无论哪一种解读成立，这个赛季惩罚的都是同一种人：把记忆中的英超，当成眼前这个英超的人。在答案揭晓之前，先承认自己还不知道正在看的是哪一个联赛，本身就是一种判断。",
-        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cmkg5wwpe4z8o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
-      ]
-    },
-    "imageCredit": "https://www.pexels.com/photo/31160095/"
-  },
-  {
-    "slug": "de-zerbi-s-january-dilemma-as-tottenham-striker-problems-laid-bare",
-    "category": "sports-betting",
-    "featured": false,
-    "breaking": false,
-    "date": "2026-12-14",
-    "readTime": 1,
-    "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/38060945/pexels-photo-38060945.jpeg?auto=compress&cs=tinysrgb&w=1400",
-    "affiliateId": "bet365",
-    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cmlyjld7l890o",
-    "sourceName": "BBC Sport",
-    "tags": [
-      "sports-betting"
-    ],
-    "title": {
-      "en": "De Zerbi’s January dilemma as Tottenham striker problems laid bare",
-      "zh-TW": "熱刺鋒線問題攤在陽光下，De Zerbi 面臨一月轉會難題",
-      "zh-CN": "热刺锋线问题摊在阳光下，De Zerbi 面临一月转会难题"
-    },
-    "kicker": {
-      "en": "LATEST",
-      "zh-TW": "即時快訊",
-      "zh-CN": "即时快讯"
-    },
-    "excerpt": {
-      "en": "Tottenham have been linked with signing a striker, and calls from fans to bolster the forward line are increasing.",
-      "zh-TW": "熱刺被傳出有意簽下一名前鋒，球迷要求補強鋒線的呼聲也越來越高。",
-      "zh-CN": "热刺被传出有意签下一名前锋，球迷要求补强锋线的呼声也越来越高。"
-    },
-    "body": {
-      "en": [
-        "How long can a team keep creating the outline of a goal without anyone to finish the sentence? That is the question hanging over Tottenham, whose striker problems have been laid bare in public and whose supporters are calling, with increasing volume, for the forward line to be reinforced. The club have been linked with signing a striker, and the January window has become a dilemma for De Zerbi.",
-        "The need is not difficult to diagnose. A side short of a reliable finisher lives in a particular kind of frustration: attacks reach promising areas, chances are made, and the final action keeps failing to match the work that produced it. It changes how opponents defend, how much risk the team feels it must take late in matches, and how every dropped point is interpreted. The problem stops being one position and starts colouring the whole performance.",
-        "## The missing piece is the last touch, not the idea",
-        "That decides what a signing must fix. Tottenham do not need January to invent an attacking identity from nothing; they need someone who can turn existing threat into scorelines. A finisher who arrives fit, understands the movements around him and takes the first clear chance that falls his way can change the temperature of a season very quickly. One who needs weeks to reach match sharpness, or whose strengths do not match the service the team actually provides, can leave the same questions sitting exactly where they were — only with a new name attached to them.",
-        "## January punishes the buyer who looks desperate",
-        "January is rarely a simple month to solve a goalscoring problem. Selling clubs know which buyers are under pressure, prices inflate accordingly, and the right player is not always available at any sensible number. Tottenham's need is obvious to everyone, including the people they would be negotiating with, and obvious need is expensive. Move early and the club may pay a premium for certainty; wait, and the risk is that the market narrows, the calls from the stands grow louder, and the team spends more weeks trying to win matches with the weakness everyone can already see.",
-        "## A new striker rearranges more than the teamsheet",
-        "A January arrival does not simply add goals to a spreadsheet; he changes roles for the forwards already at the club, alters who starts, who waits, and whose future suddenly looks less secure. He has almost no time to learn the system before being judged, and every missed chance will be read as evidence about the signing rather than about a player settling in. Buy well and the pressure lifts from everyone. Buy badly and an already strained attacking rotation becomes harder, not easier, for De Zerbi to manage.",
-        "For anyone following Tottenham's prices, separate noise from substance. Transfer links alone should not move expectations very far, because links are cheap and January is full of them. What matters is who actually arrives, how quickly he is fit to start, and whether the goals follow once he does. Until then, De Zerbi is left coaching around a problem his own supporters can name. The dilemma is not whether Tottenham need a striker. It is what they are willing to pay — in money, in patience, and in disruption — to get the right one.",
-        "<div class=\"article-callout\">Reference:<a href=\"https://www.bbc.co.uk/sport/football/articles/cmlyjld7l890o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
-      ],
-      "zh-TW": [
-        "一支球隊能把進球的輪廓一次次畫出來、卻始終沒有人完成最後一筆，多久之後，這會從遺憾變成危機？這正是懸在熱刺頭上的問題。他們的前鋒問題已經攤在陽光下，球迷要求補強鋒線的呼聲越來越高，球會也被傳出有意簽下一名前鋒。於是，一月轉會窗對主帥 De Zerbi 而言，不再是例行的陣容修補，而是一道必須正面回答的難題。",
-        "病灶本身並不難診斷。缺乏可靠終結者的球隊，會活在一種特定的挫折裡：進攻能推進到有威脅的位置，機會也創造得出來，偏偏最後一下總是配不上前面的鋪陳。時間一久，代價就不只是少進幾球。對手防守時的心態會改變，球隊在比賽後段被迫承擔的風險會上升，每一次失分也都會被放回同一個框架裡解讀。問題從一個位置開始，慢慢染上整支球隊的表現。",
-        "## 缺的不是進攻想法，是把機會寫成比分的人",
-        "這個區別很重要，因為它決定了新援到底要修好什麼。熱刺不需要在一月從零發明一套進攻身分，他們需要的是能把既有威脅兌換成比分的人。一名到隊時身體狀態在線、理解身邊隊友跑動、並能把握住第一個清楚機會的前鋒，可以很快改變整個賽季的溫度；反過來，如果新援需要好幾週才能找回比賽節奏，或他的特點根本對不上球隊實際提供的傳球方式，那麼原來的問題只會原地不動，只是多了一個被拿來檢討的名字。",
-        "## 一月市場，專門懲罰看起來很急的買家",
-        "難題真正收緊的地方在這裡。一月向來不是解決進球問題的簡單月份：賣方球會很清楚哪些買家正承受壓力，價格自然被抬高，合適的人選也不一定在任何合理價位上買得到。熱刺的需求所有人都看得見，包括談判桌對面的人，而一目了然的需求，向來最貴。早出手，可能要為確定性付溢價；拖下去，則要冒市場選擇變少、看台呼聲更高、球隊還得帶著人人皆知的弱點繼續打比賽的風險。進退之間，沒有哪一邊是免費的。",
-        "## 新前鋒進門，更衣室也要重新排位",
-        "更衣室的因素同樣不能忽略。一月加盟的球員，不只是往數據表裡添加進球；他會改變現有鋒線球員的角色，誰先發、誰等待、誰的未來突然變得不確定，都要重新計算。而他幾乎沒有時間熟悉戰術體系，就要立刻接受檢驗，每一次錯失機會都會被解讀成對這筆簽約的判決，而不是一名球員還在適應。買對人，壓力會從所有人身上卸下來；買錯人，原本就緊繃的鋒線輪換只會更難管理，這正是 De Zerbi 必須掂量的部分。",
-        "對關注熱刺盤口的人來說，要分清的是噪音與實質。單是轉會傳聞，不該大幅改變預期，因為傳聞最便宜，一月從來不缺傳聞；真正重要的是誰實際加盟、多久能以先發狀態出賽，以及進球是否隨之而來。在那之前，De Zerbi 只能圍繞一個連自家球迷都叫得出名字的問題排兵布陣，還要在一個專門讓解決問題變得彆扭的市場裡做決定。這道難題從來不是熱刺需不需要前鋒，而是他們願意付出多少——金錢、耐心，以及更衣室的震盪——去換來對的那一個。",
-        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cmlyjld7l890o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
-      ],
-      "zh-CN": [
-        "一支球队能把进球的轮廓一次次画出来、却始终没有人完成最后一笔，多久之后，这会从遗憾变成危机？这正是悬在热刺头上的问题。他们的前锋问题已经摊在阳光下，球迷要求补强锋线的呼声越来越高，球会也被传出有意签下一名前锋。于是，一月转会窗对主帅 De Zerbi 而言，不再是例行的阵容修补，而是一道必须正面回答的难题。",
-        "病灶本身并不难诊断。缺乏可靠终结者的球队，会活在一种特定的挫折里：进攻能推进到有威胁的位置，机会也创造得出来，偏偏最后一下总是配不上前面的铺陈。时间一久，代价就不只是少进几球。对手防守时的心态会改变，球队在比赛后段被迫承担的风险会上升，每一次失分也都会被放回同一个框架里解读。问题从一个位置开始，慢慢染上整支球队的表现。",
-        "## 缺的不是进攻想法，是把机会写成比分的人",
-        "这个区别很重要，因为它决定了新援到底要修好什么。热刺不需要在一月从零发明一套进攻身份，他们需要的是能把既有威胁兑换成比分的人。一名到队时身体状态在线、理解身边队友跑动、并能把握住第一个清楚机会的前锋，可以很快改变整个赛季的温度；反过来，如果新援需要好几周才能找回比赛节奏，或他的特点根本对不上球队实际提供的传球方式，那么原来的问题只会原地不动，只是多了一个被拿来检讨的名字。",
-        "## 一月市场，专门惩罚看起来很急的买家",
-        "难题真正收紧的地方在这里。一月向来不是解决进球问题的简单月份：卖方球会很清楚哪些买家正承受压力，价格自然被抬高，合适的人选也不一定在任何合理价位上买得到。热刺的需求所有人都看得见，包括谈判桌对面的人，而一目了然的需求，向来最贵。早出手，可能要为确定性付溢价；拖下去，则要冒市场选择变少、看台呼声更高、球队还得带着人人皆知的弱点继续打比赛的风险。进退之间，没有哪一边是免费的。",
-        "## 新前锋进门，更衣室也要重新排位",
-        "更衣室的因素同样不能忽略。一月加盟的球员，不只是往数据表里添加进球；他会改变现有锋线球员的角色，谁首发、谁等待、谁的未来突然变得不确定，都要重新计算。而他几乎没有时间熟悉战术体系，就要立刻接受检验，每一次错失机会都会被解读成对这笔签约的判决，而不是一名球员还在适应。买对人，压力会从所有人身上卸下来；买错人，原本就紧绷的锋线轮换只会更难管理，这正是 De Zerbi 必须掂量的部分。",
-        "对关注热刺盘口的人来说，要分清的是噪音与实质。单是转会传闻，不该大幅改变预期，因为传闻最便宜，一月从来不缺传闻；真正重要的是谁实际加盟、多久能以首发状态出赛，以及进球是否随之而来。在那之前，De Zerbi 只能围绕一个连自家球迷都叫得出名字的问题排兵布阵，还要在一个专门让解决问题变得别扭的市场里做决定。这道难题从来不是热刺需不需要前锋，而是他们愿意付出多少——金钱、耐心，以及更衣室的震荡——去换来对的那一个。",
-        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cmlyjld7l890o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
-      ]
-    },
-    "imageCredit": "https://www.pexels.com/photo/38060945/"
-  },
-  {
-    "slug": "hull-punish-spurs-early-errors-to-extend-unbeaten-run",
-    "category": "sports-betting",
-    "featured": false,
-    "breaking": false,
-    "date": "2026-12-14",
-    "readTime": 1,
-    "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/38602682/pexels-photo-38602682.jpeg?auto=compress&cs=tinysrgb&w=1400",
-    "affiliateId": "bet365",
-    "sourceUrl": "https://www.bbc.co.uk/sport/football/videos/c98r7440xzgyo",
-    "sourceName": "BBC Sport",
-    "tags": [
-      "sports-betting"
-    ],
-    "title": {
-      "en": "Hull punish Spurs' early errors to extend unbeaten run",
-      "zh-TW": "赫爾城把握熱刺上半場兩次失誤，2比0取勝延續五場不敗",
-      "zh-CN": "赫尔城把握热刺上半场两次失误，2比0取胜延续五场不败"
-    },
-    "kicker": {
-      "en": "LATEST",
-      "zh-TW": "即時快訊",
-      "zh-CN": "即时快讯"
-    },
-    "excerpt": {
-      "en": "Hull climbed to sixth in the Premier League by punishing two first-half Tottenham errors in a 2-0 win that stretched their unbeaten run to five matches.",
-      "zh-TW": "赫爾城把握托特納姆熱刺上半場的兩次失誤，以2比0取勝，英超排名升上第六，不敗紀錄也延續到五場。",
-      "zh-CN": "赫尔城把握托特纳姆热刺上半场的两次失误，以2比0取胜，英超排名升上第六，不败纪录也延续到五场。"
-    },
-    "body": {
-      "en": [
-        "Hull beat Tottenham 2-0, climbed to sixth in the Premier League and stretched their unbeaten run to five matches — but two first-half Spurs errors decided it more than sustained pressure did. By half-time the contest had its shape, and Hull's job for the rest of the afternoon was to protect what Tottenham had given them.",
-        "The first gift arrived after only ten minutes. Goalkeeper Antonin Kinsky put the ball into his own net, the kind of early mistake that changes the emotional terms of a match before tactics have had a chance to. Tottenham were chasing the game almost from the start, and chasing it with the knowledge that the deficit was self-inflicted. Hull, meanwhile, were handed the most valuable thing a side in their position can receive: a lead to defend, and an opponent forced to take the initiative whether it suited them or not.",
-        "## A handball, a penalty, and a mountain before the break",
-        "The second goal deepened the hole. Mohammed Kudus was penalised for handball, Hull were awarded a penalty, and Oli McBurnie converted it to make the advantage two. Again, the decisive moment came from a Tottenham error rather than a passage of Hull dominance, and again the timing mattered as much as the goal itself. Two down before the break, Spurs had to spend the remainder of the match attacking a problem of their own making, while Hull could manage the game from in front — choosing when to engage, when to sit, and how much risk the afternoon actually required.",
-        "Punishing mistakes is a skill, and plenty of teams are offered gifts they fail to accept. Hull accepted both, kept their unbeaten run alive and took the three points that lift them into sixth. But a result built on an own goal and a handball penalty tells a different story from one built on control, and the distinction matters when judging what this win proves. It proves Hull are organised enough and composed enough to close out a favourable position. It does not, on its own, prove they would have created the same margin without Tottenham's help.",
-        "## Five unbeaten — and a price that may run ahead of the proof",
-        "That gap between result and evidence is where the market angle sits. Five matches unbeaten and a place in the top six will naturally shorten Hull's prices in the coming weeks, in handicaps and in longer-term markets alike, because momentum is easy to price and harder to interrogate. Checking how goals were scored, not just the final score, is how you judge whether a price is paying for genuine quality or for a flattering sequence. A few results like this one can move numbers a long way before performances have actually caught up with them.",
-        "The next test, then, is a simple one for both clubs. Hull have to show they can keep collecting points when opponents stop handing them goals; Tottenham have to show they can get through the opening phase of a match without handing them over in the first place. Team news and defensive availability will shape both sides' prices in their next fixtures, but the underlying questions are already clear. Hull leave with sixth place and a run worth respecting. Spurs leave with the knowledge that this match was lost in the moments they controlled least — their own.",
-        "<div class=\"article-callout\">Reference:<a href=\"https://www.bbc.co.uk/sport/football/videos/c98r7440xzgyo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
-      ],
-      "zh-TW": [
-        "赫爾城以2比0擊敗托特納姆熱刺，英超排名升上第六，不敗紀錄延續到五場。但這個比分旁邊應該加一個註腳：決定比賽的不是長時間的壓制進攻，而是熱刺上半場送出的兩次失誤。半場結束前，勝負的形狀已經大致定下來，赫爾城下半場要做的，是守住對手親手交到他們手上的優勢。",
-        "第一份禮物在第10分鐘就送到了。熱刺門將 Antonin Kinsky 不慎把球送進自家球門，這種開賽早段的錯誤，會在戰術真正展開之前，先改變整場比賽的情緒條件。熱刺幾乎從一開始就得追趕比分，而且很清楚落後是自己造成的；赫爾城則拿到了一支處於他們位置的球隊最想要的東西：一個可以守的領先，以及一個被迫主動進攻的對手——不管那是不是對手最舒服的踢法。",
-        "## 一次手球、一顆點球，半場前就堆成高山",
-        "第二顆進球讓坑挖得更深。Mohammed Kudus 在禁區內手球犯規，赫爾城獲得點球，由 Oli McBurnie 主罰命中，比分變成2比0。同樣地，決定性的瞬間來自熱刺的失誤，而不是赫爾城一段壓倒性的攻勢；同樣地，時機和進球本身一樣重要。半場前就落後兩球，熱刺剩下的時間只能去攻擊一個自己製造出來的問題，赫爾城則可以從領先的位置管理比賽：什麼時候上搶、什麼時候退守、這場球到底需要冒多少風險，主動權都在他們手上。",
-        "這並不是要抹掉赫爾城的功勞。把握對手的失誤本身就是一種能力，很多球隊拿到禮物也未必收得下；赫爾城兩次都收下了，保住不敗紀錄，拿走三分，排名升上第六。但靠烏龍球和手球點球贏下的比賽，和靠掌控力贏下的比賽，講的是兩個不同的故事，這個區別決定了這場勝利到底證明了什麼。它證明赫爾城有足夠的組織與冷靜，能把有利局面守到底；它並不能單獨證明，沒有熱刺的幫忙，他們也能創造出同樣的差距。",
-        "## 五場不敗，賠率可能跑在證據前面",
-        "結果與證據之間的落差，正是盤口上值得留意的地方。五場不敗加上排名前六，赫爾城接下來幾週的賠率自然會被壓低，無論是讓分盤還是較長期的市場，因為氣勢最容易被定價，也最少人去追問它。下注前多看一眼進球是怎麼來的、而不只是最終比分，才能判斷賠率買到的是真正的實力，還是一段被比分美化的走勢。幾場這樣的勝利，就足以讓數字移動很遠，而球隊的表現未必跟得上。",
-        "所以兩支球隊接下來的考題都很簡單。赫爾城要證明，當對手不再送禮時，他們還能持續拿分；熱刺要證明，他們能先安穩度過比賽的開局階段，不再把球送到對手腳下。兩隊下一場的陣容消息與防線人手，都會影響賠率走向，但根本問題已經擺在眼前。赫爾城帶走的是第六名和一段值得尊重的不敗紀錄；熱刺帶走的，是一個更刺耳的認知：這場球輸掉的時刻，恰恰是他們最應該掌控的那些時刻——他們自己的時刻。",
-        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/videos/c98r7440xzgyo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
-      ],
-      "zh-CN": [
-        "赫尔城以2比0击败托特纳姆热刺，英超排名升上第六，不败纪录延续到五场。但这个比分旁边应该加一个注脚：决定比赛的不是长时间的压制进攻，而是热刺上半场送出的两次失误。半场结束前，胜负的形状已经大致定下来，赫尔城下半场要做的，是守住对手亲手交到他们手上的优势。",
-        "第一份礼物在第10分钟就送到了。热刺门将 Antonin Kinsky 不慎把球送进自家球门，这种开赛早段的错误，会在战术真正展开之前，先改变整场比赛的情绪条件。热刺几乎从一开始就得追赶比分，而且很清楚落后是自己造成的；赫尔城则拿到了一支处于他们位置的球队最想要的东西：一个可以守的领先，以及一个被迫主动进攻的对手——不管那是不是对手最舒服的踢法。",
-        "## 一次手球、一粒点球，半场前就堆成高山",
-        "第二粒进球让坑挖得更深。Mohammed Kudus 在禁区内手球犯规，赫尔城获得点球，由 Oli McBurnie 主罚命中，比分变成2比0。同样地，决定性的瞬间来自热刺的失误，而不是赫尔城一段压倒性的攻势；同样地，时机和进球本身一样重要。半场前就落后两球，热刺剩下的时间只能去攻击一个自己制造出来的问题，赫尔城则可以从领先的位置管理比赛：什么时候上抢、什么时候退守、这场球到底需要冒多少风险，主动权都在他们手上。",
-        "这并不是要抹掉赫尔城的功劳。把握对手的失误本身就是一种能力，很多球队拿到礼物也未必收得下；赫尔城两次都收下了，保住不败纪录，拿走三分，排名升上第六。但靠乌龙球和手球点球赢下的比赛，和靠掌控力赢下的比赛，讲的是两个不同的故事，这个区别决定了这场胜利到底证明了什么。它证明赫尔城有足够的组织与冷静，能把有利局面守到底；它并不能单独证明，没有热刺的帮忙，他们也能创造出同样的差距。",
-        "## 五场不败，赔率可能跑在证据前面",
-        "结果与证据之间的落差，正是盘口上值得留意的地方。五场不败加上排名前六，赫尔城接下来几周的赔率自然会被压低，无论是让分盘还是较长期的市场，因为气势最容易被定价，也最少人去追问它。下注前多看一眼进球是怎么来的、而不只是最终比分，才能判断赔率买到的是真正的实力，还是一段被比分美化的走势。几场这样的胜利，就足以让数字移动很远，而球队的表现未必跟得上。",
-        "所以两支球队接下来的考题都很简单。赫尔城要证明，当对手不再送礼时，他们还能持续拿分；热刺要证明，他们能先安稳度过比赛的开局阶段，不再把球送到对手脚下。两队下一场的阵容消息与防线人手，都会影响赔率走向，但根本问题已经摆在眼前。赫尔城带走的是第六名和一段值得尊重的不败纪录；热刺带走的，是一个更刺耳的认知：这场球输掉的时刻，恰恰是他们最应该掌控的那些时刻——他们自己的时刻。",
-        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/videos/c98r7440xzgyo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
-      ]
-    },
-    "imageCredit": "https://www.pexels.com/photo/38602682/"
   }
 ];
