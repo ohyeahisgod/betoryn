@@ -124,6 +124,10 @@ window.SITE_CONFIG = {
     responsibleGaming: { en: "Responsible Play", "zh-TW": "理性博弈", "zh-CN": "理性博彩" },
     adSlotsConfig: { en: "Advertise With Us", "zh-TW": "廣告合作", "zh-CN": "广告合作" },
     advertiseContact: { en: "Email us: hello@betoryn.blog", "zh-TW": "來信洽談：hello@betoryn.blog", "zh-CN": "来信洽谈：hello@betoryn.blog" },
+    paginationPrev: { en: "← Previous", "zh-TW": "← 上一頁", "zh-CN": "← 上一页" },
+    paginationNext: { en: "Next →", "zh-TW": "下一頁 →", "zh-CN": "下一页 →" },
+    paginationPage: { en: "Page {n}", "zh-TW": "第 {n} 頁", "zh-CN": "第 {n} 页" },
+    paginationLabel: { en: "Pagination", "zh-TW": "分頁導覽", "zh-CN": "分页导航" },
     noResults: {
       en: "No matching stories found. Try another keyword.",
       "zh-TW": "找不到符合條件的文章，請嘗試其他關鍵字。",

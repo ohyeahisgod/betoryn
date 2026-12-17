@@ -55,6 +55,57 @@ for (const art of ARTICLES) {
   art.readTime = Math.max(1, Math.round(Math.max(zhChars / 400, enWords / 200)));
 }
 
+// Listing pages (home grid, /latest/, category pages) show the newest
+// articles first. ARTICLES itself keeps manual guides first (hero/stack),
+// so listings sort by date; Array.prototype.sort is stable, so same-date
+// articles keep their existing order.
+const PAGE_SIZE = 12;
+const ARTICLES_BY_DATE = [...ARTICLES].sort((a, b) =>
+  String(b.date || "").localeCompare(String(a.date || ""))
+);
+
+function listingItems(catSlug) {
+  return catSlug === "latest"
+    ? ARTICLES_BY_DATE
+    : ARTICLES_BY_DATE.filter((a) => a.category === catSlug);
+}
+
+function listingPageCount(catSlug) {
+  return Math.max(1, Math.ceil(listingItems(catSlug).length / PAGE_SIZE));
+}
+
+function listingRoute(catSlug, page) {
+  const baseRoute = catSlug === "latest" ? "latest/" : `topics/${catSlug}/`;
+  return page > 1 ? `${baseRoute}page/${page}/` : baseRoute;
+}
+
+function renderPagination(lang, catSlug, page, totalPages) {
+  if (totalPages <= 1) return "";
+  const href = (n) => `/${lang.slug}/${listingRoute(catSlug, n)}`;
+  const pageLabel = (n) => t(CONFIG.ui.paginationPage, lang.code).replace("{n}", n);
+  // Windowed page numbers so the nav stays short as the archive grows.
+  const wanted = new Set([1, totalPages, page - 2, page - 1, page, page + 1, page + 2]);
+  const numbers = [...wanted].filter((n) => n >= 1 && n <= totalPages).sort((a, b) => a - b);
+  const parts = [];
+  if (page > 1) {
+    parts.push(`<a class="pagination-link" href="${href(page - 1)}" rel="prev">${esc(t(CONFIG.ui.paginationPrev, lang.code))}</a>`);
+  }
+  let prev = 0;
+  for (const n of numbers) {
+    if (prev && n - prev > 1) parts.push(`<span class="pagination-ellipsis" aria-hidden="true">…</span>`);
+    parts.push(
+      n === page
+        ? `<span class="pagination-link pagination-current" aria-current="page" aria-label="${esc(pageLabel(n))}">${n}</span>`
+        : `<a class="pagination-link" href="${href(n)}" aria-label="${esc(pageLabel(n))}">${n}</a>`
+    );
+    prev = n;
+  }
+  if (page < totalPages) {
+    parts.push(`<a class="pagination-link" href="${href(page + 1)}" rel="next">${esc(t(CONFIG.ui.paginationNext, lang.code))}</a>`);
+  }
+  return `<nav class="pagination" aria-label="${esc(t(CONFIG.ui.paginationLabel, lang.code))}">${parts.join("")}</nav>`;
+}
+
 function esc(str) {
   return String(str ?? "")
     .replace(/&/g, "&amp;")
@@ -345,7 +396,7 @@ ${hreflangLinks}
   <link rel="alternate" type="application/rss+xml" title="${esc(CONFIG.brandName)} RSS" href="/rss.xml" />
   <link rel="icon" href="/assets/images/Szrap7FOVoeIylFdkgVFHrzULg.png" />
   <link rel="stylesheet" href="/styles/fonts.css" />
-  <link rel="stylesheet" href="/styles/main.css?v=20261216-ga-banners-v2" />
+  <link rel="stylesheet" href="/styles/main.css?v=20261217-pagination" />
 ${jsonLdScripts}
 </head>
 <body data-lang="${esc(lang.code)}" data-lang-slug="${esc(lang.slug)}">
@@ -585,14 +636,14 @@ function buildHome(lang) {
           <h2 class="section-title">${esc(t(CONFIG.ui.latestDispatches, lang.code))}</h2>
           <a href="${base}/latest/" class="section-more">${esc(t(CONFIG.ui.viewAll, lang.code))}</a>
         </div>
-        <div class="filter-tabs" id="home-filter-tabs">
-          <button class="filter-tab active" data-cat="all">${esc(t(CONFIG.ui.allTopics, lang.code))}</button>
+        <nav class="filter-tabs" aria-label="${esc(t(CONFIG.ui.footerSections.topics, lang.code))}">
+          <a class="filter-tab active" href="${base}/latest/">${esc(t(CONFIG.ui.allTopics, lang.code))}</a>
           ${CONFIG.categories
-            .map((c) => `<button class="filter-tab" data-cat="${esc(c.slug)}">${esc(t(c.name, lang.code))}</button>`)
+            .map((c) => `<a class="filter-tab" href="${base}/topics/${esc(c.slug)}/">${esc(t(c.name, lang.code))}</a>`)
             .join("")}
-        </div>
+        </nav>
         <div class="cards-grid-3" id="home-articles-grid">
-          ${ARTICLES.map((a) => renderArticleCard(a, lang)).join("")}
+          ${ARTICLES_BY_DATE.slice(0, PAGE_SIZE).map((a) => renderArticleCard(a, lang)).join("")}
         </div>
         <div style="margin-top:28px;">
           ${renderAdSlot("home_native_feed", t(CONFIG.ui.sponsoredContent, lang.code))}
@@ -651,14 +702,20 @@ function buildHome(lang) {
   });
 }
 
-function buildCategory(lang, catSlug) {
+function buildCategory(lang, catSlug, page = 1) {
   const base = `/${lang.slug}`;
   const isLatest = catSlug === "latest";
   const cat = isLatest ? null : getCategory(catSlug);
   const title = isLatest ? t(CONFIG.ui.navLatest, lang.code) : t(cat.name, lang.code);
   const desc = isLatest ? t(CONFIG.tagline, lang.code) : t(cat.desc, lang.code);
-  const items = isLatest ? ARTICLES : ARTICLES.filter((a) => a.category === catSlug);
-  const routeSuffix = isLatest ? "latest/" : `topics/${catSlug}/`;
+  const allItems = listingItems(catSlug);
+  const totalPages = listingPageCount(catSlug);
+  const items = allItems.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE);
+  const routeSuffix = listingRoute(catSlug, page);
+  const pageTitle =
+    page > 1
+      ? `${title} — ${t(CONFIG.ui.paginationPage, lang.code).replace("{n}", page)}`
+      : title;
 
   const mainHtml = `
     <div class="page-header-band">
@@ -678,6 +735,7 @@ function buildCategory(lang, catSlug) {
       <div class="cards-grid-3" style="margin-top:22px;">
         ${items.map((a) => renderArticleCard(a, lang)).join("")}
       </div>
+      ${renderPagination(lang, catSlug, page, totalPages)}
       <div style="margin-top:32px;">
         ${renderAdSlot("home_native_feed", t(CONFIG.ui.sponsoredContent, lang.code))}
       </div>
@@ -687,7 +745,7 @@ function buildCategory(lang, catSlug) {
   return renderLayout({
     lang,
     routeSuffix,
-    title: `${title} — ${CONFIG.brandName}`,
+    title: `${pageTitle} — ${CONFIG.brandName}`,
     description: desc,
     activeNav: isLatest ? "latest" : `topic:${catSlug}`,
     mainHtml
@@ -1084,8 +1142,10 @@ function main() {
   const legalKeys = Object.keys(LEGAL.pages);
   const routeSuffixes = [
     "",
-    "latest/",
-    ...CONFIG.categories.map((c) => `topics/${c.slug}/`),
+    ...Array.from({ length: listingPageCount("latest") }, (_, i) => listingRoute("latest", i + 1)),
+    ...CONFIG.categories.flatMap((c) =>
+      Array.from({ length: listingPageCount(c.slug) }, (_, i) => listingRoute(c.slug, i + 1))
+    ),
     ...ARTICLES.map((a) => `articles/${a.slug}/`),
     "bonuses/",
     "videos/",
@@ -1100,12 +1160,17 @@ function main() {
   for (const lang of CONFIG.languages) {
     const p = lang.slug;
     writeOut(`${p}/index.html`, buildHome(lang));
-    writeOut(`${p}/latest/index.html`, buildCategory(lang, "latest"));
-    pageCount += 2;
+    pageCount += 1;
+    for (let page = 1; page <= listingPageCount("latest"); page++) {
+      writeOut(`${p}/${listingRoute("latest", page)}index.html`, buildCategory(lang, "latest", page));
+      pageCount += 1;
+    }
 
     for (const c of CONFIG.categories) {
-      writeOut(`${p}/topics/${c.slug}/index.html`, buildCategory(lang, c.slug));
-      pageCount += 1;
+      for (let page = 1; page <= listingPageCount(c.slug); page++) {
+        writeOut(`${p}/${listingRoute(c.slug, page)}index.html`, buildCategory(lang, c.slug, page));
+        pageCount += 1;
+      }
     }
     for (const art of ARTICLES) {
       writeOut(`${p}/articles/${art.slug}/index.html`, buildArticle(lang, art));
@@ -1195,8 +1260,9 @@ Sitemap: ${SITE_URL}/sitemap.xml
 `;
   writeOut("robots.txt", robotsTxt);
 
-  // 6. Generate RSS 2.0 feed (/rss.xml)
-  const rssItems = ARTICLES.map(
+  // 6. Generate RSS 2.0 feed (/rss.xml) — newest 30 only; the full
+  // archive stays on the site and in the sitemap.
+  const rssItems = ARTICLES_BY_DATE.slice(0, 30).map(
     (a) => `    <item>
       <title><![CDATA[${t(a.title, defaultLang.code)}]]></title>
       <link>${SITE_URL}/${defaultLang.slug}/articles/${a.slug}/</link>
@@ -1220,7 +1286,7 @@ ${rssItems}
   writeOut("rss.xml", rssXml);
 
   // 7. Generate search-index.json for instant trilingual search
-  const searchIndex = ARTICLES.map((a) => ({
+  const searchIndex = ARTICLES_BY_DATE.map((a) => ({
     slug: a.slug,
     category: a.category,
     categoryName: getCategory(a.category).name,

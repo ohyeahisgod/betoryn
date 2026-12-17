@@ -243,14 +243,14 @@ async function main() {
     return;
   }
 
-  // Keep curated manual articles intact; put manual featured articles first, then newest RSS items
+  // Keep curated manual articles intact; put manual featured articles first,
+  // then all news newest-first. Old articles are kept as the archive (the
+  // listing pages paginate), never deleted to make room for new ones.
   const manual = existing.filter((a) => !a.sourceUrl);
   const previousRss = existing.filter((a) => Boolean(a.sourceUrl));
   const allRss = [...incoming, ...previousRss].sort((a, b) => (b.date || "").localeCompare(a.date || ""));
 
-  const maxTotal = cfg.maxTotalArticles || 45;
-  const maxRss = Math.max(0, maxTotal - manual.length);
-  const merged = [...manual, ...allRss.slice(0, maxRss)];
+  const merged = [...manual, ...allRss];
 
   const header = `/* ==========================================================================
    BETORYN — Trilingual B2C News & Guides Dataset (EN / zh-TW / zh-CN)

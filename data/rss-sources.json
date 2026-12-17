@@ -1,6 +1,5 @@
 {
   "maxItemsPerFeed": 3,
-  "maxTotalArticles": 45,
   "sources": [
     {
       "id": "sbcnews",

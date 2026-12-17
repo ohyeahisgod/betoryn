@@ -785,6 +785,8 @@ button, input, select {
 }
 
 .filter-tab {
+  display: inline-block;
+  text-decoration: none;
   font-family: var(--font-ui);
   font-size: 13px;
   font-weight: 500;
@@ -805,6 +807,47 @@ button, input, select {
   background: var(--ink);
   color: #fff;
   border-color: var(--ink);
+}
+
+/* Pagination (latest / category listing pages) */
+.pagination {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 32px;
+}
+
+.pagination-link {
+  font-family: var(--font-ui);
+  font-size: 13px;
+  font-weight: 500;
+  min-width: 36px;
+  text-align: center;
+  padding: 7px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--ink-2);
+  text-decoration: none;
+  transition: all var(--transition);
+}
+
+a.pagination-link:hover {
+  border-color: var(--ink);
+  color: var(--ink);
+}
+
+.pagination-current {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: #fff;
+}
+
+.pagination-ellipsis {
+  color: var(--muted);
+  padding: 0 2px;
 }
 
 /* ==========================================================================
