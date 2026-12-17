@@ -780,6 +780,546 @@ window.ARTICLES_DATA = [
     "imageCredit": "https://www.pexels.com/photo/person-using-a-blue-calculator-5900186/"
   },
   {
+    "slug": "nhs-seeks-gambling-lived-experience-function-independent-from-indust",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-17",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/social-responsibility/2026/12/17/nhs-dhsc-lived-experience/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "NHS seeks ‘gambling lived experience function’ independent from industry",
+      "zh-TW": "NHS seeks ‘gambling lived experience function’ independent from industry",
+      "zh-CN": "NHS seeks ‘gambling lived experience function’ independent from industry"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "The Department of Health and Social Care (DHSC) is looking to form a lived experience-led gambling harm prevention function – which must be independent of the gambling industry. NHS England, which is leading the redesign of key services and functions needed...",
+      "zh-TW": "The Department of Health and Social Care (DHSC) is looking to form a lived experience-led gambling harm prevention function – which must be independent of the gambling industry. NHS England, which is leading the redesign of key services and functions needed...",
+      "zh-CN": "The Department of Health and Social Care (DHSC) is looking to form a lived experience-led gambling harm prevention function – which must be independent of the gambling industry. NHS England, which is leading the redesign of key services and functions needed..."
+    },
+    "body": {
+      "en": [
+        "The Department of Health and Social Care (DHSC) is looking to form a lived experience-led gambling harm prevention function – which must be independent of the gambling industry. NHS England, which is leading the redesign of key services and functions needed to improve gambling harms prevention, treatment and support under the new framework of UK […]",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/social-responsibility/2026/12/17/nhs-dhsc-lived-experience/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "The Department of Health and Social Care (DHSC) is looking to form a lived experience-led gambling harm prevention function – which must be independent of the gambling industry. NHS England, which is leading the redesign of key services and functions needed to improve gambling harms prevention, treatment and support under the new framework of UK […]",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/social-responsibility/2026/12/17/nhs-dhsc-lived-experience/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "The Department of Health and Social Care (DHSC) is looking to form a lived experience-led gambling harm prevention function – which must be independent of the gambling industry. NHS England, which is leading the redesign of key services and functions needed to improve gambling harms prevention, treatment and support under the new framework of UK […]",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/social-responsibility/2026/12/17/nhs-dhsc-lived-experience/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "is-austria-s-gambling-overhaul-a-gift-to-the-black-market",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-17",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/9072321/pexels-photo-9072321.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/featurednews/2026/12/17/austria-gambling-framework/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Is Austria’s gambling overhaul a “gift to the black market”?",
+      "zh-TW": "Is Austria’s gambling overhaul a “gift to the black market”?",
+      "zh-CN": "Is Austria’s gambling overhaul a “gift to the black market”?"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Austria’s Federal Council has just approved the modalities around the opening of the country’s online gambling market, but one particular provision has been described as potentially detrimental for channelisation rates. Currently dominated by the state-backed...",
+      "zh-TW": "Austria’s Federal Council has just approved the modalities around the opening of the country’s online gambling market, but one particular provision has been described as potentially detrimental for channelisation rates. Currently dominated by the state-backed...",
+      "zh-CN": "Austria’s Federal Council has just approved the modalities around the opening of the country’s online gambling market, but one particular provision has been described as potentially detrimental for channelisation rates. Currently dominated by the state-backed..."
+    },
+    "body": {
+      "en": [
+        "Austria’s Federal Council has just approved the modalities around the opening of the country’s online gambling market, but one particular provision has been described as potentially detrimental for channelisation rates. Currently dominated by the state-backed online monopoly of Win2Day, the online market is scheduled to open up for competition on 1 October 2027. Legitimate operators […]",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/featurednews/2026/12/17/austria-gambling-framework/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Austria’s Federal Council has just approved the modalities around the opening of the country’s online gambling market, but one particular provision has been described as potentially detrimental for channelisation rates. Currently dominated by the state-backed online monopoly of Win2Day, the online market is scheduled to open up for competition on 1 October 2027. Legitimate operators […]",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/featurednews/2026/12/17/austria-gambling-framework/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Austria’s Federal Council has just approved the modalities around the opening of the country’s online gambling market, but one particular provision has been described as potentially detrimental for channelisation rates. Currently dominated by the state-backed online monopoly of Win2Day, the online market is scheduled to open up for competition on 1 October 2027. Legitimate operators […]",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/featurednews/2026/12/17/austria-gambling-framework/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "zenith-expands-oneapi-portfolio-with-playbro-integration",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-17",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/7821761/pexels-photo-7821761.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/featurednews/2026/12/17/zenith-openapi-playbro/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Zenith expands OneAPI portfolio with Playbro integration",
+      "zh-TW": "Zenith expands OneAPI portfolio with Playbro integration",
+      "zh-CN": "Zenith expands OneAPI portfolio with Playbro integration"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Zenith has added Playbro to its OneAPI aggregation platform after agreeing a content distribution deal with the games developer. Under the agreement, Zenith’s operator partners will have access to Playbro’s full catalogue of slots and instant win games...",
+      "zh-TW": "Zenith has added Playbro to its OneAPI aggregation platform after agreeing a content distribution deal with the games developer. Under the agreement, Zenith’s operator partners will have access to Playbro’s full catalogue of slots and instant win games...",
+      "zh-CN": "Zenith has added Playbro to its OneAPI aggregation platform after agreeing a content distribution deal with the games developer. Under the agreement, Zenith’s operator partners will have access to Playbro’s full catalogue of slots and instant win games..."
+    },
+    "body": {
+      "en": [
+        "Zenith has added Playbro to its OneAPI aggregation platform after agreeing a content distribution deal with the games developer. Under the agreement, Zenith’s operator partners will have access to Playbro’s full catalogue of slots and instant win games through their existing OneAPI integration. Vitalii Smoliarenko, Business Development Manager at Zenith, said: “Playbro brings an exciting […]",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/featurednews/2026/12/17/zenith-openapi-playbro/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Zenith has added Playbro to its OneAPI aggregation platform after agreeing a content distribution deal with the games developer. Under the agreement, Zenith’s operator partners will have access to Playbro’s full catalogue of slots and instant win games through their existing OneAPI integration. Vitalii Smoliarenko, Business Development Manager at Zenith, said: “Playbro brings an exciting […]",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/featurednews/2026/12/17/zenith-openapi-playbro/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Zenith has added Playbro to its OneAPI aggregation platform after agreeing a content distribution deal with the games developer. Under the agreement, Zenith’s operator partners will have access to Playbro’s full catalogue of slots and instant win games through their existing OneAPI integration. Vitalii Smoliarenko, Business Development Manager at Zenith, said: “Playbro brings an exciting […]",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/featurednews/2026/12/17/zenith-openapi-playbro/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "mcilroy-goes-close-to-hole-in-one-with-putter",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-17",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/12705128/pexels-photo-12705128.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/golf/articles/cm0l33n1pwk6o",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "McIlroy goes close to hole-in-one with putter",
+      "zh-TW": "McIlroy goes close to hole-in-one with putter",
+      "zh-CN": "McIlroy goes close to hole-in-one with putter"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Rory McIlroy almost holes a wonder shot from 150 yards with a putter at the Optum Golf Channel Games in Jupiter, Florida.",
+      "zh-TW": "Rory McIlroy almost holes a wonder shot from 150 yards with a putter at the Optum Golf Channel Games in Jupiter, Florida.",
+      "zh-CN": "Rory McIlroy almost holes a wonder shot from 150 yards with a putter at the Optum Golf Channel Games in Jupiter, Florida."
+    },
+    "body": {
+      "en": [
+        "Rory McIlroy almost holes a wonder shot from 150 yards with a putter at the Optum Golf Channel Games in Jupiter, Florida.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/golf/articles/cm0l33n1pwk6o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Rory McIlroy almost holes a wonder shot from 150 yards with a putter at the Optum Golf Channel Games in Jupiter, Florida.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/golf/articles/cm0l33n1pwk6o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Rory McIlroy almost holes a wonder shot from 150 yards with a putter at the Optum Golf Channel Games in Jupiter, Florida.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/golf/articles/cm0l33n1pwk6o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "belgian-fa-considers-legal-action-against-fifa-over-balogun",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-17",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/3645005/pexels-photo-3645005.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/crlyee33l4x1o",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Belgian FA considers legal action against Fifa over Balogun",
+      "zh-TW": "Belgian FA considers legal action against Fifa over Balogun",
+      "zh-CN": "Belgian FA considers legal action against Fifa over Balogun"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "The Belgian FA says it will \"seek external legal expertise\" after failing to receive answers over the suspended ban for US striker Folarin Balogun at the World Cup.",
+      "zh-TW": "The Belgian FA says it will \"seek external legal expertise\" after failing to receive answers over the suspended ban for US striker Folarin Balogun at the World Cup.",
+      "zh-CN": "The Belgian FA says it will \"seek external legal expertise\" after failing to receive answers over the suspended ban for US striker Folarin Balogun at the World Cup."
+    },
+    "body": {
+      "en": [
+        "The Belgian FA says it will \"seek external legal expertise\" after failing to receive answers over the suspended ban for US striker Folarin Balogun at the World Cup.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/crlyee33l4x1o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "The Belgian FA says it will \"seek external legal expertise\" after failing to receive answers over the suspended ban for US striker Folarin Balogun at the World Cup.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/crlyee33l4x1o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "The Belgian FA says it will \"seek external legal expertise\" after failing to receive answers over the suspended ban for US striker Folarin Balogun at the World Cup.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/crlyee33l4x1o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "i-ve-always-been-called-slow-now-i-know-why-joyce",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-17",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/8412720/pexels-photo-8412720.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/boxing/articles/cme3d0g0wglno",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "I've always been called slow & now I know why - Joyce",
+      "zh-TW": "I've always been called slow & now I know why - Joyce",
+      "zh-CN": "I've always been called slow & now I know why - Joyce"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Joe Joyce reveals how a neurodivergence diagnosis has changed his outlook after spending 40 years living in \"hard mode\".",
+      "zh-TW": "Joe Joyce reveals how a neurodivergence diagnosis has changed his outlook after spending 40 years living in \"hard mode\".",
+      "zh-CN": "Joe Joyce reveals how a neurodivergence diagnosis has changed his outlook after spending 40 years living in \"hard mode\"."
+    },
+    "body": {
+      "en": [
+        "Joe Joyce reveals how a neurodivergence diagnosis has changed his outlook after spending 40 years living in \"hard mode\".",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/boxing/articles/cme3d0g0wglno\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Joe Joyce reveals how a neurodivergence diagnosis has changed his outlook after spending 40 years living in \"hard mode\".",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/boxing/articles/cme3d0g0wglno\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Joe Joyce reveals how a neurodivergence diagnosis has changed his outlook after spending 40 years living in \"hard mode\".",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/boxing/articles/cme3d0g0wglno\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "netherlands-drafts-cross-operator-deposit-limit-as-channelisation-ri",
+    "category": "slots-games",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-17",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/23391604/pexels-photo-23391604.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://casinobeats.com/2026/12/17/netherlands-drafts-cross-operator-deposit-limit-as-channelisation-rises-to-59/",
+    "sourceName": "CasinoBeats",
+    "tags": [
+      "slots-games"
+    ],
+    "title": {
+      "en": "Netherlands drafts cross-operator deposit limit as channelisation rises to 59%",
+      "zh-TW": "Netherlands drafts cross-operator deposit limit as channelisation rises to 59%",
+      "zh-CN": "Netherlands drafts cross-operator deposit limit as channelisation rises to 59%"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "The Dutch government is drafting a single deposit limit counted across every licensed online operator, backed by an affordability test. Its rejection of claims that tighter rules push players to the black market suggests the wider crackdown announced in June...",
+      "zh-TW": "The Dutch government is drafting a single deposit limit counted across every licensed online operator, backed by an affordability test. Its rejection of claims that tighter rules push players to the black market suggests the wider crackdown announced in June...",
+      "zh-CN": "The Dutch government is drafting a single deposit limit counted across every licensed online operator, backed by an affordability test. Its rejection of claims that tighter rules push players to the black market suggests the wider crackdown announced in June..."
+    },
+    "body": {
+      "en": [
+        "The Dutch government is drafting a single deposit limit counted across every licensed online operator, backed by an affordability test. Its rejection of claims that tighter rules push players to the black market suggests the wider crackdown announced in June is still on track. The post Netherlands drafts cross-operator deposit limit as channelisation rises to 59% appeared first on CasinoBeats .",
+        "<div class=\"article-callout\">Reference: <a href=\"https://casinobeats.com/2026/12/17/netherlands-drafts-cross-operator-deposit-limit-as-channelisation-rises-to-59/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats original report →</a></div>"
+      ],
+      "zh-TW": [
+        "The Dutch government is drafting a single deposit limit counted across every licensed online operator, backed by an affordability test. Its rejection of claims that tighter rules push players to the black market suggests the wider crackdown announced in June is still on track. The post Netherlands drafts cross-operator deposit limit as channelisation rises to 59% appeared first on CasinoBeats .",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://casinobeats.com/2026/12/17/netherlands-drafts-cross-operator-deposit-limit-as-channelisation-rises-to-59/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "The Dutch government is drafting a single deposit limit counted across every licensed online operator, backed by an affordability test. Its rejection of claims that tighter rules push players to the black market suggests the wider crackdown announced in June is still on track. The post Netherlands drafts cross-operator deposit limit as channelisation rises to 59% appeared first on CasinoBeats .",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://casinobeats.com/2026/12/17/netherlands-drafts-cross-operator-deposit-limit-as-channelisation-rises-to-59/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "veritas-apex-to-adopt-delulu-team-name-on-linkedin",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-17",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/31160152/pexels-photo-31160152/free-photo-of-vibrant-football-match-at-night-stadium.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://focusgn.com/veritas-apex-delulu-team-linkedin",
+    "sourceName": "Focus Gaming News",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Veritas Apex to adopt Delulu Team name on LinkedIn",
+      "zh-TW": "Veritas Apex to adopt Delulu Team name on LinkedIn",
+      "zh-CN": "Veritas Apex to adopt Delulu Team name on LinkedIn"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "The rename aligns the company’s LinkedIn presence with its Delulu and Delulu Gaming brands, while the existing page continues to represent the same business. Key takeaways: Veritas Apex, the company behind the Delulu and Delulu Gaming brands, will rename its...",
+      "zh-TW": "The rename aligns the company’s LinkedIn presence with its Delulu and Delulu Gaming brands, while the existing page continues to represent the same business. Key takeaways: Veritas Apex, the company behind the Delulu and Delulu Gaming brands, will rename its...",
+      "zh-CN": "The rename aligns the company’s LinkedIn presence with its Delulu and Delulu Gaming brands, while the existing page continues to represent the same business. Key takeaways: Veritas Apex, the company behind the Delulu and Delulu Gaming brands, will rename its..."
+    },
+    "body": {
+      "en": [
+        "The rename aligns the company’s LinkedIn presence with its Delulu and Delulu Gaming brands, while the existing page continues to represent the same business. Key takeaways: Veritas Apex, the company behind the Delulu and Delulu Gaming brands, will rename its official LinkedIn company page Delulu Team. The change is a branding decision that does not...",
+        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/veritas-apex-delulu-team-linkedin\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "The rename aligns the company’s LinkedIn presence with its Delulu and Delulu Gaming brands, while the existing page continues to represent the same business. Key takeaways: Veritas Apex, the company behind the Delulu and Delulu Gaming brands, will rename its official LinkedIn company page Delulu Team. The change is a branding decision that does not...",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/veritas-apex-delulu-team-linkedin\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "The rename aligns the company’s LinkedIn presence with its Delulu and Delulu Gaming brands, while the existing page continues to represent the same business. Key takeaways: Veritas Apex, the company behind the Delulu and Delulu Gaming brands, will rename its official LinkedIn company page Delulu Team. The change is a branding decision that does not...",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/veritas-apex-delulu-team-linkedin\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "n1-partners-wins-best-cpa-affiliate-program-at-2026-awards",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-17",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/6507967/pexels-photo-6507967.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://focusgn.com/n1-partners-best-cpa-affiliate-program",
+    "sourceName": "Focus Gaming News",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "N1 Partners wins Best CPA Affiliate Program at 2026 awards",
+      "zh-TW": "N1 Partners wins Best CPA Affiliate Program at 2026 awards",
+      "zh-CN": "N1 Partners wins Best CPA Affiliate Program at 2026 awards"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "The recognition at Conversion Club’s event puts the spotlight on the direct advertiser’s offering for casino and betting affiliates. Key takeaways: N1 Partners has been recognised for its CPA affiliate offering at the Affiliate Space Awards 2026. The company,...",
+      "zh-TW": "The recognition at Conversion Club’s event puts the spotlight on the direct advertiser’s offering for casino and betting affiliates. Key takeaways: N1 Partners has been recognised for its CPA affiliate offering at the Affiliate Space Awards 2026. The company,...",
+      "zh-CN": "The recognition at Conversion Club’s event puts the spotlight on the direct advertiser’s offering for casino and betting affiliates. Key takeaways: N1 Partners has been recognised for its CPA affiliate offering at the Affiliate Space Awards 2026. The company,..."
+    },
+    "body": {
+      "en": [
+        "The recognition at Conversion Club’s event puts the spotlight on the direct advertiser’s offering for casino and betting affiliates. Key takeaways: N1 Partners has been recognised for its CPA affiliate offering at the Affiliate Space Awards 2026. The company, which supports partners from choosing an offer through to launching campaigns, said the award reflects its...",
+        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/n1-partners-best-cpa-affiliate-program\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "The recognition at Conversion Club’s event puts the spotlight on the direct advertiser’s offering for casino and betting affiliates. Key takeaways: N1 Partners has been recognised for its CPA affiliate offering at the Affiliate Space Awards 2026. The company, which supports partners from choosing an offer through to launching campaigns, said the award reflects its...",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/n1-partners-best-cpa-affiliate-program\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "The recognition at Conversion Club’s event puts the spotlight on the direct advertiser’s offering for casino and betting affiliates. Key takeaways: N1 Partners has been recognised for its CPA affiliate offering at the Affiliate Space Awards 2026. The company, which supports partners from choosing an offer through to launching campaigns, said the award reflects its...",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/n1-partners-best-cpa-affiliate-program\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "closing-arguments-set-for-polymarket-insider-trading-trial-as-maduro",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-16",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/5833747/pexels-photo-5833747.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://igamingbusiness.com/prediction-markets/closing-arguments-set-for-polymarket-insider-trading-trial-as-maduro-returns-to-court/",
+    "sourceName": "iGaming Business",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Closing arguments set for Polymarket insider trading trial as Maduro returns to court",
+      "zh-TW": "Closing arguments set for Polymarket insider trading trial as Maduro returns to court",
+      "zh-CN": "Closing arguments set for Polymarket insider trading trial as Maduro returns to court"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Nearly a year after a daring excursion, Nicolas Maduro and Gannon Van Dyke are scheduled to appear in New York court blocks apart on Thursday",
+      "zh-TW": "Nearly a year after a daring excursion, Nicolas Maduro and Gannon Van Dyke are scheduled to appear in New York court blocks apart on Thursday",
+      "zh-CN": "Nearly a year after a daring excursion, Nicolas Maduro and Gannon Van Dyke are scheduled to appear in New York court blocks apart on Thursday"
+    },
+    "body": {
+      "en": [
+        "Nearly a year after a daring excursion, Nicolas Maduro and Gannon Van Dyke are scheduled to appear in New York court blocks apart on Thursday",
+        "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/prediction-markets/closing-arguments-set-for-polymarket-insider-trading-trial-as-maduro-returns-to-court/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Nearly a year after a daring excursion, Nicolas Maduro and Gannon Van Dyke are scheduled to appear in New York court blocks apart on Thursday",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/prediction-markets/closing-arguments-set-for-polymarket-insider-trading-trial-as-maduro-returns-to-court/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Nearly a year after a daring excursion, Nicolas Maduro and Gannon Van Dyke are scheduled to appear in New York court blocks apart on Thursday",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/prediction-markets/closing-arguments-set-for-polymarket-insider-trading-trial-as-maduro-returns-to-court/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "ngcb-chairman-dreitzer-reappointed-for-new-term-by-governor-elect-fo",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-16",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/7594177/pexels-photo-7594177.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/dreitzer-reappointed-ngcb-chair/",
+    "sourceName": "iGaming Business",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "NGCB Chairman Dreitzer reappointed for new term by Governor-elect Ford",
+      "zh-TW": "NGCB Chairman Dreitzer reappointed for new term by Governor-elect Ford",
+      "zh-CN": "NGCB Chairman Dreitzer reappointed for new term by Governor-elect Ford"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Dreitzer is set to become the first NGCB chair to serve a full four-year term in nearly a decade.",
+      "zh-TW": "Dreitzer is set to become the first NGCB chair to serve a full four-year term in nearly a decade.",
+      "zh-CN": "Dreitzer is set to become the first NGCB chair to serve a full four-year term in nearly a decade."
+    },
+    "body": {
+      "en": [
+        "Dreitzer is set to become the first NGCB chair to serve a full four-year term in nearly a decade.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/legal-compliance/dreitzer-reappointed-ngcb-chair/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Dreitzer is set to become the first NGCB chair to serve a full four-year term in nearly a decade.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/legal-compliance/dreitzer-reappointed-ngcb-chair/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Dreitzer is set to become the first NGCB chair to serve a full four-year term in nearly a decade.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/legal-compliance/dreitzer-reappointed-ngcb-chair/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "suspect-or-patient-how-spain-s-press-built-the-stigma-around-gamblin",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-16",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/10543158/pexels-photo-10543158.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://igamingbusiness.com/uncategorized/suspect-or-patient-how-spains-press-built-the-stigma-around-gambling/",
+    "sourceName": "iGaming Business",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Suspect or patient: how Spain’s press built the stigma around gambling",
+      "zh-TW": "Suspect or patient: how Spain’s press built the stigma around gambling",
+      "zh-CN": "Suspect or patient: how Spain’s press built the stigma around gambling"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "A study of 726 Spanish newspaper articles, funded by the ICE Research Institute, argues that the way the press portrays gambling may be keeping people from seeking help.",
+      "zh-TW": "A study of 726 Spanish newspaper articles, funded by the ICE Research Institute, argues that the way the press portrays gambling may be keeping people from seeking help.",
+      "zh-CN": "A study of 726 Spanish newspaper articles, funded by the ICE Research Institute, argues that the way the press portrays gambling may be keeping people from seeking help."
+    },
+    "body": {
+      "en": [
+        "A study of 726 Spanish newspaper articles, funded by the ICE Research Institute, argues that the way the press portrays gambling may be keeping people from seeking help.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/uncategorized/suspect-or-patient-how-spains-press-built-the-stigma-around-gambling/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
+      ],
+      "zh-TW": [
+        "A study of 726 Spanish newspaper articles, funded by the ICE Research Institute, argues that the way the press portrays gambling may be keeping people from seeking help.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/uncategorized/suspect-or-patient-how-spains-press-built-the-stigma-around-gambling/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "A study of 726 Spanish newspaper articles, funded by the ICE Research Institute, argues that the way the press portrays gambling may be keeping people from seeking help.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/uncategorized/suspect-or-patient-how-spains-press-built-the-stigma-around-gambling/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
     "slug": "special-nyoni-impresses-as-youngsters-bring-excitement-back-to-anfie",
     "category": "sports-betting",
     "featured": false,
