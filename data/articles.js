@@ -780,6 +780,186 @@ window.ARTICLES_DATA = [
     "imageCredit": "https://www.pexels.com/photo/person-using-a-blue-calculator-5900186/"
   },
   {
+    "slug": "why-arsenal-man-city-enter-play-offs-without-fear",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-17",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/24709179/pexels-photo-24709179.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c8p3vv946kdvo",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Why Arsenal & Man City enter play-offs without fear",
+      "zh-TW": "Why Arsenal & Man City enter play-offs without fear",
+      "zh-CN": "Why Arsenal & Man City enter play-offs without fear"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Manchester City and Arsenal will have expected better campaigns in the Women's Champions League, but they will go into the knockout play-offs confident of progressing further.",
+      "zh-TW": "Manchester City and Arsenal will have expected better campaigns in the Women's Champions League, but they will go into the knockout play-offs confident of progressing further.",
+      "zh-CN": "Manchester City and Arsenal will have expected better campaigns in the Women's Champions League, but they will go into the knockout play-offs confident of progressing further."
+    },
+    "body": {
+      "en": [
+        "Manchester City and Arsenal will have expected better campaigns in the Women's Champions League, but they will go into the knockout play-offs confident of progressing further.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/c8p3vv946kdvo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Manchester City and Arsenal will have expected better campaigns in the Women's Champions League, but they will go into the knockout play-offs confident of progressing further.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/c8p3vv946kdvo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Manchester City and Arsenal will have expected better campaigns in the Women's Champions League, but they will go into the knockout play-offs confident of progressing further.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/c8p3vv946kdvo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "closing-arguments-set-for-polymarket-insider-trading-trial-as-maduro",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-16",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/7594177/pexels-photo-7594177.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://igamingbusiness.com/prediction-markets/closing-arguments-set-for-polymarket-insider-trading-trial-as-maduro-returns-to-court/",
+    "sourceName": "iGaming Business",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Closing arguments set for Polymarket insider trading trial as Maduro returns to court",
+      "zh-TW": "Closing arguments set for Polymarket insider trading trial as Maduro returns to court",
+      "zh-CN": "Closing arguments set for Polymarket insider trading trial as Maduro returns to court"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Nearly a year after a daring excursion, Nicolas Maduro and Gannon Van Dyke are scheduled to appear in New York court blocks apart on Thursday",
+      "zh-TW": "Nearly a year after a daring excursion, Nicolas Maduro and Gannon Van Dyke are scheduled to appear in New York court blocks apart on Thursday",
+      "zh-CN": "Nearly a year after a daring excursion, Nicolas Maduro and Gannon Van Dyke are scheduled to appear in New York court blocks apart on Thursday"
+    },
+    "body": {
+      "en": [
+        "Nearly a year after a daring excursion, Nicolas Maduro and Gannon Van Dyke are scheduled to appear in New York court blocks apart on Thursday",
+        "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/prediction-markets/closing-arguments-set-for-polymarket-insider-trading-trial-as-maduro-returns-to-court/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Nearly a year after a daring excursion, Nicolas Maduro and Gannon Van Dyke are scheduled to appear in New York court blocks apart on Thursday",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/prediction-markets/closing-arguments-set-for-polymarket-insider-trading-trial-as-maduro-returns-to-court/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Nearly a year after a daring excursion, Nicolas Maduro and Gannon Van Dyke are scheduled to appear in New York court blocks apart on Thursday",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/prediction-markets/closing-arguments-set-for-polymarket-insider-trading-trial-as-maduro-returns-to-court/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "ngcb-chairman-dreitzer-reappointed-for-new-term-by-governor-elect-fo",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-16",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/13179775/pexels-photo-13179775.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/dreitzer-reappointed-ngcb-chair/",
+    "sourceName": "iGaming Business",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "NGCB Chairman Dreitzer reappointed for new term by Governor-elect Ford",
+      "zh-TW": "NGCB Chairman Dreitzer reappointed for new term by Governor-elect Ford",
+      "zh-CN": "NGCB Chairman Dreitzer reappointed for new term by Governor-elect Ford"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Dreitzer is set to become the first NGCB chair to serve a full four-year term in nearly a decade.",
+      "zh-TW": "Dreitzer is set to become the first NGCB chair to serve a full four-year term in nearly a decade.",
+      "zh-CN": "Dreitzer is set to become the first NGCB chair to serve a full four-year term in nearly a decade."
+    },
+    "body": {
+      "en": [
+        "Dreitzer is set to become the first NGCB chair to serve a full four-year term in nearly a decade.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/legal-compliance/dreitzer-reappointed-ngcb-chair/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Dreitzer is set to become the first NGCB chair to serve a full four-year term in nearly a decade.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/legal-compliance/dreitzer-reappointed-ngcb-chair/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Dreitzer is set to become the first NGCB chair to serve a full four-year term in nearly a decade.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/legal-compliance/dreitzer-reappointed-ngcb-chair/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "suspect-or-patient-how-spain-s-press-built-the-stigma-around-gamblin",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-16",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/36663499/pexels-photo-36663499.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1400&h=800",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://igamingbusiness.com/uncategorized/suspect-or-patient-how-spains-press-built-the-stigma-around-gambling/",
+    "sourceName": "iGaming Business",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Suspect or patient: how Spain’s press built the stigma around gambling",
+      "zh-TW": "Suspect or patient: how Spain’s press built the stigma around gambling",
+      "zh-CN": "Suspect or patient: how Spain’s press built the stigma around gambling"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "A study of 726 Spanish newspaper articles, funded by the ICE Research Institute, argues that the way the press portrays gambling may be keeping people from seeking help.",
+      "zh-TW": "A study of 726 Spanish newspaper articles, funded by the ICE Research Institute, argues that the way the press portrays gambling may be keeping people from seeking help.",
+      "zh-CN": "A study of 726 Spanish newspaper articles, funded by the ICE Research Institute, argues that the way the press portrays gambling may be keeping people from seeking help."
+    },
+    "body": {
+      "en": [
+        "A study of 726 Spanish newspaper articles, funded by the ICE Research Institute, argues that the way the press portrays gambling may be keeping people from seeking help.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/uncategorized/suspect-or-patient-how-spains-press-built-the-stigma-around-gambling/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
+      ],
+      "zh-TW": [
+        "A study of 726 Spanish newspaper articles, funded by the ICE Research Institute, argues that the way the press portrays gambling may be keeping people from seeking help.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/uncategorized/suspect-or-patient-how-spains-press-built-the-stigma-around-gambling/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "A study of 726 Spanish newspaper articles, funded by the ICE Research Institute, argues that the way the press portrays gambling may be keeping people from seeking help.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/uncategorized/suspect-or-patient-how-spains-press-built-the-stigma-around-gambling/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
     "slug": "special-nyoni-impresses-as-youngsters-bring-excitement-back-to-anfie",
     "category": "sports-betting",
     "featured": false,
@@ -2516,284 +2696,5 @@ window.ARTICLES_DATA = [
       ]
     },
     "imageCredit": "https://www.pexels.com/photo/31448295/"
-  },
-  {
-    "slug": "emma-capital-buys-80-of-romania-s-get-s-bet-for-185-4m",
-    "category": "online-casino",
-    "featured": false,
-    "breaking": false,
-    "date": "2026-12-15",
-    "readTime": 1,
-    "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/28898472/pexels-photo-28898472.jpeg?auto=compress&cs=tinysrgb&w=1400",
-    "affiliateId": "888casino",
-    "sourceUrl": "https://focusgn.com/emma-capital-gets-bet-acquisition",
-    "sourceName": "Focus Gaming News",
-    "tags": [
-      "online-casino"
-    ],
-    "title": {
-      "en": "EMMA Capital buys 80% of Romania's Get's Bet for €185.4m",
-      "zh-CN": "EMMA Capital 以 1.854 亿欧元买下罗马尼亚 Get's Bet 八成股权",
-      "zh-TW": "EMMA Capital 以 1.854 億歐元買下羅馬尼亞 Get's Bet 八成股權"
-    },
-    "kicker": {
-      "en": "LATEST",
-      "zh-TW": "即時快訊",
-      "zh-CN": "即时快讯"
-    },
-    "excerpt": {
-      "en": "EMMA Capital has agreed to acquire 80% of Romanian-facing Get's Bet for €185.4m, taking control of the Princess Casino and Luck.com brands from Winvia Entertainment.",
-      "zh-CN": "EMMA Capital 同意以 1.854 亿欧元向 Winvia Entertainment 收购罗马尼亚 Get's Bet 八成股权，取得 Princess Casino 与 Luck.com 的控制权。",
-      "zh-TW": "EMMA Capital 同意以 1.854 億歐元向 Winvia Entertainment 收購羅馬尼亞 Get's Bet 八成股權，取得 Princess Casino 與 Luck.com 的控制權。"
-    },
-    "body": {
-      "en": [
-        "This is EMMA Capital's second bite at Romania, and this time it brings control. The Czech investment group has agreed to acquire 80% of Romanian-facing Get's Bet for €185.4 million from Winvia Entertainment. EMMA already held 49.5% of the wider Get's Bet Group from its initial investment in 2022, so this reads less like an arrival than a decision: after years inside the business, it wants the steering wheel.",
-        "That distinction matters for the price. A first-time buyer discounts what it cannot verify. An existing shareholder moving to control pays partly to remove constraints — on strategy, investment pace and how far the Romanian operation can be combined with the rest of the portfolio. The €185.4 million is therefore not just a valuation today; it is what EMMA will pay to decide the future without negotiation.",
-        "## Princess Casino and Luck.com are the visible part of the deal",
-        "The brands are Princess Casino and Luck.com, the names Romanian players actually encounter. Behind them sits the Get's Bet Group, founded in 1993, including Cemarbet, Club King, Get's Bet Online and Vista Online — an older group heritage with online brands layered on top, typical of Central and Eastern European operators that grew up before online became the centre of gravity.",
-        "For EMMA, that heritage is practical. Established local brands carry recognition a new entrant would take years and heavy marketing to replicate, in a market where players already have plenty of choice. Control lets EMMA decide how much to invest behind Princess Casino and Luck.com and where Romania should compete on product rather than simply on promotion.",
-        "## From SuperSport to STS, the map keeps filling in",
-        "The deal extends a pattern. EMMA, founded by Jiří Šmejc, has built its Central and Eastern European sports betting and online casino position through organic growth and acquisitions. Earlier in 2026 it bought an additional 20% of Entain CEE, its link to Croatia's SuperSport and Poland's STS, while Entain has reportedly been negotiating a complete exit from that venture.",
-        "Against that backdrop, Get's Bet is another tile in a regional mosaic. Croatia, Poland and now a controlling position in Romania give EMMA locally strong brands in markets where local identity still counts. As Entain reportedly looks toward the exit, EMMA is deepening its direct holdings — preparing to run the region on its own terms rather than as a junior partner.",
-        "## Romania is crowded, so control buys speed",
-        "Investment director Pavel Horák has made no secret of the ambition: EMMA always wanted to grow in Romania organically and through acquisitions, increase its presence several-fold and become a more respected name in a competitive market. EMMA is not claiming Romania is undiscovered; it is saying the market justifies paying for scale inside it.",
-        "Competitive markets reward operators who can move quickly and punish those needing shareholder agreement for every major step. Control gives EMMA that speed, plus brands players know and a history back to 1993. Whether Horák's several-fold growth can be delivered where every rival chases the same players is the execution question. The cheque shows EMMA would rather answer it as owner than passenger.",
-        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/emma-capital-gets-bet-acquisition\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
-      ],
-      "zh-CN": [
-        "这是 EMMA Capital 对罗马尼亚的第二口，而这一口带来的是控制权。这家捷克投资集团同意以 1.854 亿欧元向 Winvia Entertainment 收购面向罗马尼亚市场的 Get's Bet 八成股权。EMMA 自 2022 年首次投资以来，已持有 Get's Bet 集团 49.5% 股权，因此这笔交易读起来不像初来乍到，更像一个决定：在这门生意里待了几年之后，它想要方向盘。",
-        "既有股东走向控制权，付的有一部分是为了移除策略与投资节奏上的限制。因此 1.854 亿欧元不只是今天的估值，也是 EMMA 为能自己决定未来所付的代价。卖方 Winvia Entertainment 退出后，决策链也随之缩短，不必再为每一步重大投入反复协调。",
-        "## Princess Casino 与 Luck.com 是交易最看得见的部分",
-        "这笔收购的品牌是 Princess Casino 与 Luck.com，也就是罗马尼亚玩家实际接触的门面。背后是创立于 1993 年的 Get's Bet 集团，旗下包括 Cemarbet、Club King、Get's Bet Online 与 Vista Online——较早的集团根基上叠加在线品牌，正是中东欧业者在线成为重心前的典型样貌。",
-        "对 EMMA 而言，这份根基很实际。在地品牌的辨识度，新进者要花多年与庞大营销预算才能复制。取得控制权后，EMMA 能决定投入多少、如何与其他业务并置，以及罗马尼亚业务该在产品上竞争，而不是只靠促销。这种在地熟悉感，正是外来品牌最难用短期广告买到的资产。",
-        "## 从 SuperSport 到 STS，版图一格一格补上",
-        "这笔交易也延续了一个模式。由 Jiří Šmejc 创立的 EMMA，以有机成长加收购建立中东欧体育博彩与在线赌场的位置。2026 年稍早，它买下 Entain CEE 额外两成股权，透过该载体连结克罗地亚的 SuperSport 与波兰的 STS；Entain 据称正谈判完全退出。",
-        "放在这个背景下，Get's Bet 是区域拼图的另一块。克罗地亚、波兰，加上罗马尼亚的控制权，让 EMMA 拥有一组在地品牌强势的组合。当伙伴据称望向出口时，EMMA 加深直接持股，显示它正准备以自己的条件经营这个区域，而不是当小股东。三个市场彼此并不相同，但都奖励熟悉当地玩家习惯的经营者。",
-        "## 罗马尼亚市场够挤，控制权买的是速度",
-        "投资总监 Pavel Horák 从未掩饰企图：集团一直希望在罗马尼亚以有机成长与收购扩张数倍，成为更受敬重的名字。EMMA 不是宣称罗马尼亚未被发现，而是说这个市场值得付钱买下规模。",
-        "竞争激烈的市场奖励行动快速的业者，惩罚每一步都要反复取得同意的人。控制权给 EMMA 这种速度，外加玩家认识的品牌与 1993 年以来的历史。数倍成长能否在对手追逐同一批玩家时兑现，是执行问题；至少这张支票显示，EMMA 宁愿当老板，而不是乘客。",
-        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/emma-capital-gets-bet-acquisition\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
-      ],
-      "zh-TW": [
-        "這是 EMMA Capital 對羅馬尼亞的第二口，而這一口帶來的是控制權。這家捷克投資集團同意以 1.854 億歐元向 Winvia Entertainment 收購面向羅馬尼亞市場的 Get's Bet 八成股權。EMMA 自 2022 年首次投資以來，已持有 Get's Bet 集團 49.5% 股權，因此這筆交易讀起來不像初來乍到，更像一個決定：在這門生意裡待了幾年之後，它想要方向盤。",
-        "既有股東走向控制權，付的有一部分是為了移除策略與投資節奏上的限制。因此 1.854 億歐元不只是今天的估值，也是 EMMA 為能自己決定未來所付的代價。賣方 Winvia Entertainment 退出後，決策鏈也隨之縮短，不必再為每一步重大投入反覆協調。",
-        "## Princess Casino 與 Luck.com 是交易最看得見的部分",
-        "這筆收購的品牌是 Princess Casino 與 Luck.com，也就是羅馬尼亞玩家實際接觸的門面。背後是創立於 1993 年的 Get's Bet 集團，旗下包括 Cemarbet、Club King、Get's Bet Online 與 Vista Online——較早的集團根基上疊加線上品牌，正是中東歐業者在線上成為重心前的典型樣貌。",
-        "對 EMMA 而言，這份根基很實際。在地品牌的辨識度，新進者要花多年與龐大行銷預算才能複製。取得控制權後，EMMA 能決定投入多少、如何與其他業務並置，以及羅馬尼亞業務該在產品上競爭，而不是只靠促銷。這種在地熟悉感，正是外來品牌最難用短期廣告買到的資產。",
-        "## 從 SuperSport 到 STS，版圖一格一格補上",
-        "這筆交易也延續了一個模式。由 Jiří Šmejc 創立的 EMMA，以有機成長加收購建立中東歐體育博彩與線上賭場的位置。2026 年稍早，它買下 Entain CEE 額外兩成股權，透過該載體連結克羅埃西亞的 SuperSport 與波蘭的 STS；Entain 據稱正談判完全退出。",
-        "放在這個背景下，Get's Bet 是區域拼圖的另一塊。克羅埃西亞、波蘭，加上羅馬尼亞的控制權，讓 EMMA 擁有一組在地品牌強勢的組合。當夥伴據稱望向出口時，EMMA 加深直接持股，顯示它正準備以自己的條件經營這個區域，而不是當小股東。三個市場彼此並不相同，但都獎勵熟悉當地玩家習慣的經營者。",
-        "## 羅馬尼亞市場夠擠，控制權買的是速度",
-        "投資總監 Pavel Horák 從未掩飾企圖：集團一直希望在羅馬尼亞以有機成長與收購擴張數倍，成為更受敬重的名字。EMMA 不是宣稱羅馬尼亞未被發現，而是說這個市場值得付錢買下規模。",
-        "競爭激烈的市場獎勵行動快速的業者，懲罰每一步都要反覆取得同意的人。控制權給 EMMA 這種速度，外加玩家認識的品牌與 1993 年以來的歷史。數倍成長能否在對手追逐同一批玩家時兌現，是執行問題；至少這張支票顯示，EMMA 寧願當老闆，而不是乘客。",
-        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/emma-capital-gets-bet-acquisition\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
-      ]
-    },
-    "imageCredit": "https://www.pexels.com/photo/28898472/"
-  },
-  {
-    "slug": "virginia-proposal-would-bar-ai-targeted-gambling-promotions",
-    "category": "online-casino",
-    "featured": false,
-    "breaking": false,
-    "date": "2026-12-15",
-    "readTime": 1,
-    "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/5077054/pexels-photo-5077054.jpeg?auto=compress&cs=tinysrgb&w=1400",
-    "affiliateId": "888casino",
-    "sourceUrl": "https://focusgn.com/virginia-ai-gambling-advertising-proposal",
-    "sourceName": "Focus Gaming News",
-    "tags": [
-      "online-casino"
-    ],
-    "title": {
-      "en": "Virginia proposal would bar AI-targeted gambling promotions",
-      "zh-CN": "维吉尼亚州提案拟禁止以 AI 锁定弱点的博弈促销",
-      "zh-TW": "維吉尼亞州提案擬禁止以 AI 鎖定弱點的博弈促銷"
-    },
-    "kicker": {
-      "en": "LATEST",
-      "zh-TW": "即時快訊",
-      "zh-CN": "即时快讯"
-    },
-    "excerpt": {
-      "en": "Governor Abigail Spanberger and Democratic lawmakers want to bar Virginia operators from using AI and algorithms to tailor gambling promotions to personal vulnerabilities.",
-      "zh-CN": "州长 Abigail Spanberger 与民主党议员希望禁止维吉尼亚州业者用 AI 与算法，依个人弱点量身打造博弈促销。",
-      "zh-TW": "州長 Abigail Spanberger 與民主黨議員希望禁止維吉尼亞州業者用 AI 與演算法，依個人弱點量身打造博弈促銷。"
-    },
-    "body": {
-      "en": [
-        "Imagine a promotion that knows about your debt — not your favourite team, but that money is tight, you tend to chase losses, and a timed bonus might land when resistance is lowest. Should a Virginia gambling operator be allowed to build that offer with artificial intelligence? Governor Abigail Spanberger and Democratic lawmakers say no.",
-        "## What exactly would the proposal ban?",
-        "It would bar Virginia operators from using AI or algorithms to optimise promotions and advertising based on personal circumstances or vulnerabilities. The target is not advertising in general, but feeding psychosocial, financial and personal information into a system that decides who gets which inducement, and when. A generic bonus for everyone differs from an offer engineered around one person's weak points.",
-        "Operators have always segmented customers, but algorithmic targeting works at a scale and granularity manual marketing never could, adjusting offers as new data arrives. Virginia's question is whether that capability should exist when the product is gambling and the data describes vulnerability rather than taste.",
-        "## Which personal data would be put off limits?",
-        "The policy document names income, debt, social connections and propensity to chase losses. Combined, such data can build profiles, identify financial difficulty or risky behaviour and tailor promotions accordingly. Together they describe someone's capacity to absorb losses — precisely what a responsible operator should treat as a reason for restraint.",
-        "Dr Carolyn Hawley of the Virginia Council on Problem Gambling and the Virginia Partnership for Gaming & Health supports the idea. That frames it as a health measure, not merely a technology measure: algorithms can find the people least able to afford the product and address them most persuasively.",
-        "## Is this already law in Virginia?",
-        "No. It was announced on 10 December within a wider AI package, ahead of the 2027 General Assembly session starting 13 January. There is no bill number yet; scope depends on the legislation introduced. The package also covers AI safety and transparency, emergency limits on computing power for dangerous AI, algorithmic wage discrimination and personalised pricing from surveillance data.",
-        "This is a statement of intent entering a legislative process, not a rule operators must follow today. Its final shape could narrow or broaden, and definitions — what counts as using AI, what counts as vulnerability — will do much of the real work.",
-        "## Existing rules already cover problem gamblers, so what changes?",
-        "Virginia is not starting from zero. Its Sports Betting Consumer Protection Program, 11VAC5-80-150(D), already prohibits intentionally using at-risk or problem gamblers' characteristics to target vulnerable people. It restricts advertising to minors, requires responsible gambling information and stops targeted ads to self-excluded people. The state has already accepted the principle behind the proposal.",
-        "What changes is the focus on method. Existing rules ask whether an operator intended to exploit vulnerability; an algorithm can produce that result through optimisation without anyone stating the intention. By naming AI and the data types that should not drive promotions, Virginia would move from policing motive to policing machinery. Whether legislators can draft that line precisely enough to enforce is January's question — about a promotion that knows your debt, and whether it should ever be sent.",
-        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/virginia-ai-gambling-advertising-proposal\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
-      ],
-      "zh-CN": [
-        "想像一则知道你债务的促销：不是知道你支持哪队，而是知道你手头紧、容易追逐亏损，奖金可能落在抵抗力最低的一刻。维吉尼亚州业者应该能用人工智能打造这种优惠吗？州长 Abigail Spanberger 与民主党议员的提案说：不应该。",
-        "## 这项提案到底想禁止哪一种 AI 营销？",
-        "它将禁止业者用 AI 或算法，依个人处境或弱点优化促销与广告。对准的不是一般广告，而是把心理社会、财务与个人信息喂进系统，决定谁收到哪种诱因、何时收到。通用奖金与围绕弱点设计的优惠，是两回事。",
-        "这个区别是提案的核心。业者一直都在区分客群，但算法锁定的规模与细致程度，是人工营销从未达到的，还能随新数据到来不断调整优惠。维吉尼亚州提出的问题是：当产品是博弈、数据描述的是弱点而非品味时，这种能力究竟应不应该存在。",
-        "## 哪些个人数据会被画进红线？",
-        "政策文件点名收入、债务、社交连结与追逐亏损的倾向。这些数据合起来可建立档案、辨识财务困难或风险行为，再量身打造促销。它们描述的正是承受亏损的能力——负责任的业者应视为克制的理由。",
-        "这项想法获得维吉尼亚州问题博弈委员会与维吉尼亚州博弈与健康伙伴组织的 Carolyn Hawley 博士支持。这份支持很重要，因为它把提案定位为健康措施，而不是科技措施。令人担心的不是算法很新，而是它能找到最负担不起这个产品的人，并对他们说出最有说服力的话。",
-        "## 这已经是维吉尼亚州的法律了吗？",
-        "还不是。提案于 12 月 10 日作为更广泛 AI 方案的一部分宣布，时点在 1 月 13 日开议的 2027 年州议会会期之前，尚无法案编号，范围取决于正式文本。方案也涵盖 AI 安全与透明度、紧急时限制危险 AI 运算能力、算法薪资歧视与监控数据个人化定价。",
-        "因此这是进入立法程序的意向声明，不是业者今天须遵守的规则。最终形状可能更窄或更宽，而什么算使用 AI、什么算弱点的定义，将承担大部分功夫。",
-        "## 现行规则已管到问题赌客，还要再加哪一层？",
-        "维吉尼亚州并非从零开始。体育博彩消费者保护计划 11VAC5-80-150(D) 已禁止故意利用高风险或问题赌客特征锁定弱势者，也限制未成年人广告、要求理性博弈信息，并停止向自我排除者投放锁定广告。",
-        "AI 提案增加的是对方法的关注。现行规则问业者是否意图利用弱点；算法却能透过优化产生同样结果，无人曾说出那种意图。点名 AI 与不应驱动促销的数据，州政府将从管动机转向管机器。议员能否把线画得足以执法，是 1 月会期的问题——终究回到那则知道你债务的促销，应不应该被送出。",
-        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/virginia-ai-gambling-advertising-proposal\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
-      ],
-      "zh-TW": [
-        "想像一則知道你債務的促銷：不是知道你支持哪隊，而是知道你手頭緊、容易追逐虧損，獎金可能落在抵抗力最低的一刻。維吉尼亞州業者應該能用人工智慧打造這種優惠嗎？州長 Abigail Spanberger 與民主黨議員的提案說：不應該。",
-        "## 這項提案到底想禁止哪一種 AI 行銷？",
-        "它將禁止業者用 AI 或演算法，依個人處境或弱點最佳化促銷與廣告。對準的不是一般廣告，而是把心理社會、財務與個人資訊餵進系統，決定誰收到哪種誘因、何時收到。通用獎金與圍繞弱點設計的優惠，是兩回事。",
-        "這個區別是提案的核心。業者一直都在區分客群，但演算法鎖定的規模與細緻程度，是人工行銷從未達到的，還能隨新資料到來不斷調整優惠。維吉尼亞州提出的問題是：當產品是博弈、資料描述的是弱點而非品味時，這種能力究竟應不應該存在。",
-        "## 哪些個人資料會被畫進紅線？",
-        "政策文件點名收入、債務、社交連結與追逐虧損的傾向。這些資料合起來可建立檔案、辨識財務困難或風險行為，再量身打造促銷。它們描述的正是承受虧損的能力——負責任的業者應視為克制的理由。",
-        "這項想法獲得維吉尼亞州問題博弈委員會與維吉尼亞州博弈與健康夥伴組織的 Carolyn Hawley 博士支持。這份支持很重要，因為它把提案定位為健康措施，而不是科技措施。令人擔心的不是演算法很新，而是它能找到最負擔不起這個產品的人，並對他們說出最有說服力的話。",
-        "## 這已經是維吉尼亞州的法律了嗎？",
-        "還不是。提案於 12 月 10 日作為更廣泛 AI 方案的一部分宣布，時點在 1 月 13 日開議的 2027 年州議會會期之前，尚無法案編號，範圍取決於正式文本。方案也涵蓋 AI 安全與透明度、緊急時限制危險 AI 運算能力、演算法薪資歧視與監控資料個人化定價。",
-        "因此這是進入立法程序的意向聲明，不是業者今天須遵守的規則。最終形狀可能更窄或更寬，而什麼算使用 AI、什麼算弱點的定義，將承擔大部分功夫。",
-        "## 現行規則已管到問題賭客，還要再加哪一層？",
-        "維吉尼亞州並非從零開始。體育博彩消費者保護計畫 11VAC5-80-150(D) 已禁止故意利用高風險或問題賭客特徵鎖定弱勢者，也限制未成年人廣告、要求理性博弈資訊，並停止向自我排除者投放鎖定廣告。",
-        "AI 提案增加的是對方法的關注。現行規則問業者是否意圖利用弱點；演算法卻能透過最佳化產生同樣結果，無人曾說出那種意圖。點名 AI 與不應驅動促銷的資料，州政府將從管動機轉向管機器。議員能否把線畫得足以執法，是 1 月會期的問題——終究回到那則知道你債務的促銷，應不應該被送出。",
-        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/virginia-ai-gambling-advertising-proposal\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
-      ]
-    },
-    "imageCredit": "https://www.pexels.com/photo/5077054/"
-  },
-  {
-    "slug": "mga-urges-licensees-to-answer-amla-drafts-on-aml-fines-and-outsourci",
-    "category": "slots-games",
-    "featured": false,
-    "breaking": false,
-    "date": "2026-12-14",
-    "readTime": 1,
-    "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/5900186/pexels-photo-5900186.jpeg?auto=compress&cs=tinysrgb&w=1400",
-    "affiliateId": "888casino",
-    "sourceUrl": "https://casinobeats.com/2026/12/14/mga-urges-licensees-to-answer-amla-drafts-on-aml-fines-and-outsourcing-of-customer-checks/",
-    "sourceName": "CasinoBeats",
-    "tags": [
-      "slots-games"
-    ],
-    "title": {
-      "en": "MGA urges licensees to answer AMLA drafts on AML fines and outsourcing of customer checks",
-      "zh-TW": "MGA urges licensees to answer AMLA drafts on AML fines and outsourcing of customer checks",
-      "zh-CN": "MGA urges licensees to answer AMLA drafts on AML fines and outsourcing of customer checks"
-    },
-    "kicker": {
-      "en": "LATEST",
-      "zh-TW": "即時快訊",
-      "zh-CN": "即时快讯"
-    },
-    "excerpt": {
-      "en": "The Malta Gaming Authority has asked its licensees to comment on EU draft rules for setting AML fines and for outsourcing customer due diligence. For casino and poker operators, the drafts could shape the size of future penalties and how suppliers handle...",
-      "zh-TW": "The Malta Gaming Authority has asked its licensees to comment on EU draft rules for setting AML fines and for outsourcing customer due diligence. For casino and poker operators, the drafts could shape the size of future penalties and how suppliers handle...",
-      "zh-CN": "The Malta Gaming Authority has asked its licensees to comment on EU draft rules for setting AML fines and for outsourcing customer due diligence. For casino and poker operators, the drafts could shape the size of future penalties and how suppliers handle..."
-    },
-    "body": {
-      "en": [
-        "The Malta Gaming Authority has asked its licensees to comment on EU draft rules for setting AML fines and for outsourcing customer due diligence. For casino and poker operators, the drafts could shape the size of future penalties and how suppliers handle customer checks. The post MGA urges licensees to answer AMLA drafts on AML fines and outsourcing of customer checks appeared first on CasinoBeats .",
-        "<div class=\"article-callout\">Reference: <a href=\"https://casinobeats.com/2026/12/14/mga-urges-licensees-to-answer-amla-drafts-on-aml-fines-and-outsourcing-of-customer-checks/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats original report →</a></div>"
-      ],
-      "zh-TW": [
-        "The Malta Gaming Authority has asked its licensees to comment on EU draft rules for setting AML fines and for outsourcing customer due diligence. For casino and poker operators, the drafts could shape the size of future penalties and how suppliers handle customer checks. The post MGA urges licensees to answer AMLA drafts on AML fines and outsourcing of customer checks appeared first on CasinoBeats .",
-        "<div class=\"article-callout\">參考資料：<a href=\"https://casinobeats.com/2026/12/14/mga-urges-licensees-to-answer-amla-drafts-on-aml-fines-and-outsourcing-of-customer-checks/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文報導 →</a></div>"
-      ],
-      "zh-CN": [
-        "The Malta Gaming Authority has asked its licensees to comment on EU draft rules for setting AML fines and for outsourcing customer due diligence. For casino and poker operators, the drafts could shape the size of future penalties and how suppliers handle customer checks. The post MGA urges licensees to answer AMLA drafts on AML fines and outsourcing of customer checks appeared first on CasinoBeats .",
-        "<div class=\"article-callout\">参考资料：<a href=\"https://casinobeats.com/2026/12/14/mga-urges-licensees-to-answer-amla-drafts-on-aml-fines-and-outsourcing-of-customer-checks/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文报道 →</a></div>"
-      ]
-    }
-  },
-  {
-    "slug": "player-protection-are-operators-doing-enough-sbc-insights-webinar",
-    "category": "sports-betting",
-    "featured": false,
-    "breaking": false,
-    "date": "2026-12-14",
-    "readTime": 1,
-    "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/60504/security-protection-anti-virus-software-60504.jpeg?auto=compress&cs=tinysrgb&w=1400",
-    "affiliateId": "bet365",
-    "sourceUrl": "https://sbcnews.co.uk/gambling-tv/2026/12/14/player-protection-1xcare/",
-    "sourceName": "SBC News",
-    "tags": [
-      "sports-betting"
-    ],
-    "title": {
-      "en": "Player Protection: Are Operators Doing Enough? | SBC Insights webinar",
-      "zh-TW": "玩家保護：營運商做得夠嗎？產業座談直面難題",
-      "zh-CN": "玩家保护：运营商做得够吗？产业座谈直面难题"
-    },
-    "kicker": {
-      "en": "LATEST",
-      "zh-TW": "即時快訊",
-      "zh-CN": "即时快讯"
-    },
-    "excerpt": {
-      "en": "What does it really mean to protect a player? Operators, safer-gambling specialists and third-sector organisations examined the state of player protection across the gaming industry.",
-      "zh-TW": "「保護玩家」到底是什麼意思？營運商、安全博弈專家與第三部門組織齊聚一堂，檢視整個博弈產業的玩家保護現況。",
-      "zh-CN": "“保护玩家”到底是什么意思？运营商、安全博彩专家与第三部门组织齐聚一堂，检视整个博彩产业的玩家保护现状。"
-    },
-    "body": {
-      "en": [
-        "Every operator can point to a safer-gambling page. Fewer can answer the harder question that sat at the centre of a recent industry webinar: when a real player starts to lose control, does anything in the product actually reach them in time? Operators, safer-gambling specialists and third-sector organisations gathered to examine the state of player protection across the industry, and the framing was deliberately uncomfortable — not whether tools exist, but whether operators are doing enough.",
-        "Among the participants was Simon Westbury, Strategic Advisor at 1xCare, who spoke with a gambling researcher and director about where the industry stands. That mix of voices matters. A conversation held only among operators tends to drift toward compliance milestones; bringing researchers and third-sector groups into the same room forces the discussion back to outcomes for people, including the ones who never read a responsible-play policy. That breadth is the point: protection fails at the joins between product design, commercial pressure and human behaviour, so no single department can credibly claim to own it.",
-        "## Having tools is not the same as protecting people",
-        "Deposit limits, reality checks, self-exclusion and affordability checks are now familiar furniture in regulated markets. Yet familiarity can hide uneven quality. A limit that takes six taps to find, a reality check written in legal language, or a self-exclusion route buried under promotional banners may satisfy a checklist while doing little at the moment of risk.",
-        "There is also a tension operators cannot design away. Protection tools work best when they interrupt play, and interruption is precisely what a commercial product is built to avoid. Without that architecture, 'doing enough' remains a slogan each company grades for itself.",
-        "## The last mile: limits, reminders and stepping away",
-        "Consider how different the tools feel in practice. A deposit limit set in a calm moment is a pre-commitment; it only protects if raising it is slower and harder than setting it. Self-exclusion is the strongest step, which is exactly why it must be findable in seconds, not after a search through account menus while someone is already chasing losses.",
-        "Affordability checks raise the sharpest questions of all, because they sit at the border between protection and privacy. Done badly, they feel like surveillance or a pretext to close winning accounts; done well, they catch spending that plainly does not fit a player's circumstances before debt does.",
-        "## Why the third sector changes the question",
-        "That last risk is the one industry self-assessment most often misses. Tightening protection inside the licensed market is only a win if players stay inside it.",
-        "So, are operators doing enough? For players, the practical move is unglamorous: set the limit while you are calm, turn on the reminders before a session rather than during one, and treat an operator that hides its protection tools as telling you something about its priorities. The next webinar will judge progress by whether those tools got easier to find — and easier to feel working. Progress, in other words, will be visible in the product long before it is announced in a press release.",
-        "<div class=\"article-callout\">Reference:<a href=\"https://sbcnews.co.uk/gambling-tv/2026/12/14/player-protection-1xcare/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
-      ],
-      "zh-TW": [
-        "每家營運商都拿得出一個「負責任博弈」頁面，但很少有人能回答一場產業線上座談拋出的更難的問題：當一名真實玩家開始失控時，產品裡的東西是否真的來得及觸及他？營運商、安全博弈專家與第三部門組織齊聚一堂，檢視整個產業的玩家保護現況，而這場討論的定位刻意令人不安——問題不在工具是否存在，而在營運商做得夠不夠。",
-        "與談者之一是 1xCare 策略顧問 Simon Westbury，他與一位博弈研究者兼機構負責人對談產業目前走到哪一步。這樣的組合本身就有意義：只在營運商之間進行的對話，很容易滑向合規里程碑的盤點；把研究者與第三部門請進同一個房間，討論就被迫回到「對人造成什麼結果」，包括那些從不閱讀負責任博弈政策的人。",
-        "## 「有工具」不等於「有人被保護到」",
-        "存款限額、遊玩時間提醒、自我排除與負擔能力查核，如今已是受監管市場的標準配備，但熟悉感會掩蓋品質的落差。一個要點六下才找得到的限額設定、一則用法律語言寫成的提醒、一個埋在促銷橫幅底下的自我排除入口，或許能通過清單檢查，卻在風險真正發生的那一刻幾乎幫不上忙。",
-        "營運商還有一個靠設計消除不了的張力：保護工具最有效的時候，正是它打斷遊玩的時候，而打斷恰恰是商業產品極力避免的事。缺少這套架構，「做得夠」就只是一句由每家公司自己打分的口號。",
-        "## 限額、提醒與離場，難在最後一哩",
-        "想想這些工具實際用起來的差別。在冷靜時設下的存款限額是一種預先承諾；只有當調高它比設定它更慢、更難時，它才真的有保護作用。自我排除是最強的一步，也正因如此，它必須在幾秒內找得到，而不是讓一個正在追輸的人先在帳戶選單裡翻找半天。",
-        "負擔能力查核引發的疑問最尖銳，因為它站在保護與隱私的交界。做得差，它像監視，甚至像關閉贏錢帳戶的藉口；做得好，它能在債務形成之前，攔下明顯與玩家經濟狀況不相稱的支出。",
-        "## 第三部門在場，改變了問題的問法",
-        "最後這個風險，是產業自我評估最常漏掉的一環。在持牌市場內收緊保護，只有當玩家留在市場內才算勝利。處理傷害已經發生之後個案的第三部門，問的問題往往與監管者或營運商不同：不是「這條規則有沒有被滿足」，而是「這個人是從哪個縫隙掉下去的」。",
-        "所以，營運商做得夠嗎？這類座談給出的誠實答案是：產業已經把工具箱建好，卻還在爭論使用工具的標準。對玩家而言，實際的做法並不光鮮：在冷靜時先把限額設好，在開玩之前而不是玩到一半才打開提醒，並把「藏起保護工具的平台」視為一種表態。下一次座談檢驗進展的標準，不會是多了多少頁面，而是這些工具是否變得更容易找到、也更容易讓人感受到它真的在運作。",
-        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/gambling-tv/2026/12/14/player-protection-1xcare/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
-      ],
-      "zh-CN": [
-        "每家运营商都拿得出一个“负责任博彩”页面，但很少有人能回答一场产业在线研讨会抛出的更难的问题：当一名真实玩家开始失控时，产品里的东西是否真的来得及触及他？运营商、安全博彩专家与第三部门组织齐聚一堂，检视整个产业的玩家保护现状，而这场讨论的定位刻意令人不安——问题不在工具是否存在，而在运营商做得够不够。",
-        "与谈者之一是 1xCare 策略顾问 Simon Westbury，他与一位博彩研究者兼机构负责人对谈产业目前走到哪一步。这样的组合本身就有意义：只在运营商之间进行的对话，很容易滑向合规里程碑的盘点；把研究者与第三部门请进同一个房间，讨论就被迫回到“对人造成什么结果”，包括那些从不阅读负责任博彩政策的人。",
-        "## “有工具”不等于“有人被保护到”",
-        "存款限额、游玩时间提醒、自我排除与负担能力查核，如今已是受监管市场的标准配置，但熟悉感会掩盖质量的落差。一个要点六下才找得到的限额设置、一则用法律语言写成的提醒、一个埋在促销横幅底下的自我排除入口，或许能通过清单检查，却在风险真正发生的那一刻几乎帮不上忙。",
-        "运营商还有一个靠设计消除不了的张力：保护工具最有效的时候，正是它打断游玩的时候，而打断恰恰是商业产品极力避免的事。缺少这套架构，“做得够”就只是一句由每家公司自己打分的口号。",
-        "## 限额、提醒与离场，难在最后一公里",
-        "想想这些工具实际用起来的差别。在冷静时设下的存款限额是一种预先承诺；只有当调高它比设定它更慢、更难时，它才真的有保护作用。自我排除是最强的一步，也正因如此，它必须在几秒内找得到，而不是让一个正在追输的人先在账户菜单里翻找半天。",
-        "负担能力查核引发的疑问最尖锐，因为它站在保护与隐私的交界。做得差，它像监视，甚至像关闭赢钱账户的借口；做得好，它能在债务形成之前，拦下明显与玩家经济状况不相称的支出。",
-        "## 第三部门在场，改变了问题的问法",
-        "最后这个风险，是产业自我评估最常漏掉的一环。在持牌市场内收紧保护，只有当玩家留在市场内才算胜利。处理伤害已经发生之后个案的第三部门，问的问题往往与监管者或运营商不同：不是“这条规则有没有被满足”，而是“这个人是从哪个缝隙掉下去的”。",
-        "所以，运营商做得够吗？这类研讨会给出的诚实答案是：产业已经把工具箱建好，却还在争论使用工具的标准。对玩家而言，实际的做法并不光鲜：在冷静时先把限额设好，在开玩之前而不是玩到一半才打开提醒，并把“藏起保护工具的平台”视为一种表态。下一次研讨会检验进展的标准，不会是多了多少页面，而是这些工具是否变得更容易找到、也更容易让人感受到它真的在运作。",
-        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/gambling-tv/2026/12/14/player-protection-1xcare/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
-      ]
-    },
-    "imageCredit": "https://www.pexels.com/photo/60504/"
   }
 ];
