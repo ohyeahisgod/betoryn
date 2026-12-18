@@ -780,6 +780,276 @@ window.ARTICLES_DATA = [
     "imageCredit": "https://www.pexels.com/photo/person-using-a-blue-calculator-5900186/"
   },
   {
+    "slug": "how-debutant-tribe-seized-the-day-in-the-bullring",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-17",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/6248959/pexels-photo-6248959.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/cricket/articles/cxlyll07zm1qo",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "How debutant Tribe seized the day in the Bullring",
+      "zh-TW": "How debutant Tribe seized the day in the Bullring",
+      "zh-CN": "How debutant Tribe seized the day in the Bullring"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "In little more than 24 hours, Asa Tribe went from being outside the England squad to scoring a half-century on his Test debut - this is how he seized the day in Johannesburg.",
+      "zh-TW": "In little more than 24 hours, Asa Tribe went from being outside the England squad to scoring a half-century on his Test debut - this is how he seized the day in Johannesburg.",
+      "zh-CN": "In little more than 24 hours, Asa Tribe went from being outside the England squad to scoring a half-century on his Test debut - this is how he seized the day in Johannesburg."
+    },
+    "body": {
+      "en": [
+        "In little more than 24 hours, Asa Tribe went from being outside the England squad to scoring a half-century on his Test debut - this is how he seized the day in Johannesburg.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/cricket/articles/cxlyll07zm1qo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "In little more than 24 hours, Asa Tribe went from being outside the England squad to scoring a half-century on his Test debut - this is how he seized the day in Johannesburg.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/cxlyll07zm1qo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "In little more than 24 hours, Asa Tribe went from being outside the England squad to scoring a half-century on his Test debut - this is how he seized the day in Johannesburg.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/cxlyll07zm1qo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "man-city-to-face-everton-liverpool-land-palace-in-efl-cup-semis",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-17",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/17408748/pexels-photo-17408748.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
+      "zh-TW": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
+      "zh-CN": "Man City to face Everton, Liverpool land Palace in EFL Cup semis"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Holders Manchester City will face Everton in the semi-finals of the Carabao Cup, with Liverpool taking on Crystal Palace.",
+      "zh-TW": "Holders Manchester City will face Everton in the semi-finals of the Carabao Cup, with Liverpool taking on Crystal Palace.",
+      "zh-CN": "Holders Manchester City will face Everton in the semi-finals of the Carabao Cup, with Liverpool taking on Crystal Palace."
+    },
+    "body": {
+      "en": [
+        "Holders Manchester City will face Everton in the semi-finals of the Carabao Cup, with Liverpool taking on Crystal Palace.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Holders Manchester City will face Everton in the semi-finals of the Carabao Cup, with Liverpool taking on Crystal Palace.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Holders Manchester City will face Everton in the semi-finals of the Carabao Cup, with Liverpool taking on Crystal Palace.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "third-seed-price-knocked-out-of-world-championship",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-17",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/3657154/pexels-photo-3657154.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/darts/articles/ckpdwwj6jqy3o",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Third seed Price knocked out of World Championship",
+      "zh-TW": "Third seed Price knocked out of World Championship",
+      "zh-CN": "Third seed Price knocked out of World Championship"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Gerwyn Price suffers the biggest shock of the PDC World Championship so far - suffering an opening-round exit after an under-par performance against Australian Raymond Smith.",
+      "zh-TW": "Gerwyn Price suffers the biggest shock of the PDC World Championship so far - suffering an opening-round exit after an under-par performance against Australian Raymond Smith.",
+      "zh-CN": "Gerwyn Price suffers the biggest shock of the PDC World Championship so far - suffering an opening-round exit after an under-par performance against Australian Raymond Smith."
+    },
+    "body": {
+      "en": [
+        "Gerwyn Price suffers the biggest shock of the PDC World Championship so far - suffering an opening-round exit after an under-par performance against Australian Raymond Smith.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/darts/articles/ckpdwwj6jqy3o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Gerwyn Price suffers the biggest shock of the PDC World Championship so far - suffering an opening-round exit after an under-par performance against Australian Raymond Smith.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/darts/articles/ckpdwwj6jqy3o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Gerwyn Price suffers the biggest shock of the PDC World Championship so far - suffering an opening-round exit after an under-par performance against Australian Raymond Smith.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/darts/articles/ckpdwwj6jqy3o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "austria-ends-win2day-monopoly-with-online-gambling-reform",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-17",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/31160152/pexels-photo-31160152/free-photo-of-vibrant-football-match-at-night-stadium.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://focusgn.com/austria-online-gambling-reform-licensing",
+    "sourceName": "Focus Gaming News",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Austria ends Win2Day monopoly with online gambling reform",
+      "zh-TW": "Austria ends Win2Day monopoly with online gambling reform",
+      "zh-CN": "Austria ends Win2Day monopoly with online gambling reform"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Applications open on January 1, 2027 ahead of an October 1, 2027 market launch, with officials projecting €467m in additional revenue between 2026 and 2030. Key takeaways Austria’s upper house, the Bundesrat, has approved legislative reforms replacing Casinos...",
+      "zh-TW": "Applications open on January 1, 2027 ahead of an October 1, 2027 market launch, with officials projecting €467m in additional revenue between 2026 and 2030. Key takeaways Austria’s upper house, the Bundesrat, has approved legislative reforms replacing Casinos...",
+      "zh-CN": "Applications open on January 1, 2027 ahead of an October 1, 2027 market launch, with officials projecting €467m in additional revenue between 2026 and 2030. Key takeaways Austria’s upper house, the Bundesrat, has approved legislative reforms replacing Casinos..."
+    },
+    "body": {
+      "en": [
+        "Applications open on January 1, 2027 ahead of an October 1, 2027 market launch, with officials projecting €467m in additional revenue between 2026 and 2030. Key takeaways Austria’s upper house, the Bundesrat, has approved legislative reforms replacing Casinos Austria’s online gambling monopoly with a competitive licensing regime on January 1, 2027. Following earlier Nationalrat backing...",
+        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/austria-online-gambling-reform-licensing\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Applications open on January 1, 2027 ahead of an October 1, 2027 market launch, with officials projecting €467m in additional revenue between 2026 and 2030. Key takeaways Austria’s upper house, the Bundesrat, has approved legislative reforms replacing Casinos Austria’s online gambling monopoly with a competitive licensing regime on January 1, 2027. Following earlier Nationalrat backing...",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/austria-online-gambling-reform-licensing\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Applications open on January 1, 2027 ahead of an October 1, 2027 market launch, with officials projecting €467m in additional revenue between 2026 and 2030. Key takeaways Austria’s upper house, the Bundesrat, has approved legislative reforms replacing Casinos Austria’s online gambling monopoly with a competitive licensing regime on January 1, 2027. Following earlier Nationalrat backing...",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/austria-online-gambling-reform-licensing\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "italy-plans-gambling-b2b-register-with-20-000-platform-fees",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-17",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/5900186/pexels-photo-5900186.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://focusgn.com/italy-gambling-b2b-supplier-register",
+    "sourceName": "Focus Gaming News",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Italy plans gambling B2B register with €20,000 platform fees",
+      "zh-TW": "Italy plans gambling B2B register with €20,000 platform fees",
+      "zh-CN": "Italy plans gambling B2B register with €20,000 platform fees"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "The proposed framework would introduce compulsory supplier registration and financial penalties without establishing a full B2B licensing regime. Key takeaways Italy is considering mandatory registration for online gambling technology suppliers under...",
+      "zh-TW": "The proposed framework would introduce compulsory supplier registration and financial penalties without establishing a full B2B licensing regime. Key takeaways Italy is considering mandatory registration for online gambling technology suppliers under...",
+      "zh-CN": "The proposed framework would introduce compulsory supplier registration and financial penalties without establishing a full B2B licensing regime. Key takeaways Italy is considering mandatory registration for online gambling technology suppliers under..."
+    },
+    "body": {
+      "en": [
+        "The proposed framework would introduce compulsory supplier registration and financial penalties without establishing a full B2B licensing regime. Key takeaways Italy is considering mandatory registration for online gambling technology suppliers under proposals backed by the Chamber of Deputies’ Budget Committee as part of the 2027 Budget Law. The measure would establish an ADM-supervised register covering...",
+        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/italy-gambling-b2b-supplier-register\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "The proposed framework would introduce compulsory supplier registration and financial penalties without establishing a full B2B licensing regime. Key takeaways Italy is considering mandatory registration for online gambling technology suppliers under proposals backed by the Chamber of Deputies’ Budget Committee as part of the 2027 Budget Law. The measure would establish an ADM-supervised register covering...",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/italy-gambling-b2b-supplier-register\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "The proposed framework would introduce compulsory supplier registration and financial penalties without establishing a full B2B licensing regime. Key takeaways Italy is considering mandatory registration for online gambling technology suppliers under proposals backed by the Chamber of Deputies’ Budget Committee as part of the 2027 Budget Law. The measure would establish an ADM-supervised register covering...",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/italy-gambling-b2b-supplier-register\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "hungarian-lottery-operator-files-complaint-over-pre-election-spendin",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-17",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/7821761/pexels-photo-7821761.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://focusgn.com/hungarian-lottery-sponsorship-criminal-complaint",
+    "sourceName": "Focus Gaming News",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Hungarian lottery operator files complaint over pre-election spending surge",
+      "zh-TW": "Hungarian lottery operator files complaint over pre-election spending surge",
+      "zh-CN": "Hungarian lottery operator files complaint over pre-election spending surge"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "An external review raised concerns about potential financial mismanagement and political interference in sponsorship and grant decisions. Key takeaways Hungary’s state-owned lottery operator Szerencsejáték Zrt and a subsidiary have filed a criminal complaint...",
+      "zh-TW": "An external review raised concerns about potential financial mismanagement and political interference in sponsorship and grant decisions. Key takeaways Hungary’s state-owned lottery operator Szerencsejáték Zrt and a subsidiary have filed a criminal complaint...",
+      "zh-CN": "An external review raised concerns about potential financial mismanagement and political interference in sponsorship and grant decisions. Key takeaways Hungary’s state-owned lottery operator Szerencsejáték Zrt and a subsidiary have filed a criminal complaint..."
+    },
+    "body": {
+      "en": [
+        "An external review raised concerns about potential financial mismanagement and political interference in sponsorship and grant decisions. Key takeaways Hungary’s state-owned lottery operator Szerencsejáték Zrt and a subsidiary have filed a criminal complaint against an unidentified individual following an external investigation into potential irregularities in historic sponsorship and grant agreements. The review identified concerns about...",
+        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/hungarian-lottery-sponsorship-criminal-complaint\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "An external review raised concerns about potential financial mismanagement and political interference in sponsorship and grant decisions. Key takeaways Hungary’s state-owned lottery operator Szerencsejáték Zrt and a subsidiary have filed a criminal complaint against an unidentified individual following an external investigation into potential irregularities in historic sponsorship and grant agreements. The review identified concerns about...",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/hungarian-lottery-sponsorship-criminal-complaint\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "An external review raised concerns about potential financial mismanagement and political interference in sponsorship and grant decisions. Key takeaways Hungary’s state-owned lottery operator Szerencsejáték Zrt and a subsidiary have filed a criminal complaint against an unidentified individual following an external investigation into potential irregularities in historic sponsorship and grant agreements. The review identified concerns about...",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/hungarian-lottery-sponsorship-criminal-complaint\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
     "slug": "no-more-gambling-ads-on-apple-news-and-stocks-in-australia",
     "category": "sports-betting",
     "featured": false,
