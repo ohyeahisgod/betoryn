@@ -780,6 +780,141 @@ window.ARTICLES_DATA = [
     "imageCredit": "https://www.pexels.com/photo/person-using-a-blue-calculator-5900186/"
   },
   {
+    "slug": "pennsylvania-regulator-fines-casino-70-000-after-seven-under-21s-gam",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-17",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/24709179/pexels-photo-24709179.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/pennsylvania-regulator-fines-casino-70000-after-seven-under-21s-gambled/",
+    "sourceName": "iGaming Business",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Pennsylvania regulator fines casino $70,000 after seven under-21s gambled",
+      "zh-TW": "Pennsylvania regulator fines casino $70,000 after seven under-21s gambled",
+      "zh-CN": "Pennsylvania regulator fines casino $70,000 after seven under-21s gambled"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "The Pennsylvania Gaming Control Board also added seven adults to its involuntary casino exclusion list in separate cases involving minors and other conduct.",
+      "zh-TW": "The Pennsylvania Gaming Control Board also added seven adults to its involuntary casino exclusion list in separate cases involving minors and other conduct.",
+      "zh-CN": "The Pennsylvania Gaming Control Board also added seven adults to its involuntary casino exclusion list in separate cases involving minors and other conduct."
+    },
+    "body": {
+      "en": [
+        "The Pennsylvania Gaming Control Board also added seven adults to its involuntary casino exclusion list in separate cases involving minors and other conduct.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/legal-compliance/pennsylvania-regulator-fines-casino-70000-after-seven-under-21s-gambled/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
+      ],
+      "zh-TW": [
+        "The Pennsylvania Gaming Control Board also added seven adults to its involuntary casino exclusion list in separate cases involving minors and other conduct.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/legal-compliance/pennsylvania-regulator-fines-casino-70000-after-seven-under-21s-gambled/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "The Pennsylvania Gaming Control Board also added seven adults to its involuntary casino exclusion list in separate cases involving minors and other conduct.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/legal-compliance/pennsylvania-regulator-fines-casino-70000-after-seven-under-21s-gambled/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "brazil-congress-postpones-debate-on-betting-ban-until-2027",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-17",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/12705128/pexels-photo-12705128.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://igamingbusiness.com/uncategorized/brazil-congress-postpones-debate-betting-ban-2027/",
+    "sourceName": "iGaming Business",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Brazil Congress postpones debate on betting ban until 2027",
+      "zh-TW": "Brazil Congress postpones debate on betting ban until 2027",
+      "zh-CN": "Brazil Congress postpones debate on betting ban until 2027"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Brazil’s betting ban faces growing uncertainty as Congress postpones discussions until 2027, leaving its future increasingly unclear.",
+      "zh-TW": "Brazil’s betting ban faces growing uncertainty as Congress postpones discussions until 2027, leaving its future increasingly unclear.",
+      "zh-CN": "Brazil’s betting ban faces growing uncertainty as Congress postpones discussions until 2027, leaving its future increasingly unclear."
+    },
+    "body": {
+      "en": [
+        "Brazil’s betting ban faces growing uncertainty as Congress postpones discussions until 2027, leaving its future increasingly unclear.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/uncategorized/brazil-congress-postpones-debate-betting-ban-2027/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Brazil’s betting ban faces growing uncertainty as Congress postpones discussions until 2027, leaving its future increasingly unclear.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/uncategorized/brazil-congress-postpones-debate-betting-ban-2027/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Brazil’s betting ban faces growing uncertainty as Congress postpones discussions until 2027, leaving its future increasingly unclear.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/uncategorized/brazil-congress-postpones-debate-betting-ban-2027/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "morocco-to-gradually-reduce-tax-on-foreign-online-gambling-winnings-",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-17",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/7594190/pexels-photo-7594190.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://igamingbusiness.com/finance/morocco-tax-foreign-online-gambling-winnings/",
+    "sourceName": "iGaming Business",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Morocco to gradually reduce tax on foreign online gambling winnings to 20% by 2031",
+      "zh-TW": "Morocco to gradually reduce tax on foreign online gambling winnings to 20% by 2031",
+      "zh-CN": "Morocco to gradually reduce tax on foreign online gambling winnings to 20% by 2031"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "State-owned MDJS holds the exclusive rights to run sports betting in Morocco, including online wagering and virtual events.",
+      "zh-TW": "State-owned MDJS holds the exclusive rights to run sports betting in Morocco, including online wagering and virtual events.",
+      "zh-CN": "State-owned MDJS holds the exclusive rights to run sports betting in Morocco, including online wagering and virtual events."
+    },
+    "body": {
+      "en": [
+        "State-owned MDJS holds the exclusive rights to run sports betting in Morocco, including online wagering and virtual events.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/finance/morocco-tax-foreign-online-gambling-winnings/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
+      ],
+      "zh-TW": [
+        "State-owned MDJS holds the exclusive rights to run sports betting in Morocco, including online wagering and virtual events.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/finance/morocco-tax-foreign-online-gambling-winnings/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "State-owned MDJS holds the exclusive rights to run sports betting in Morocco, including online wagering and virtual events.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/finance/morocco-tax-foreign-online-gambling-winnings/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
     "slug": "how-debutant-tribe-seized-the-day-in-the-bullring",
     "category": "sports-betting",
     "featured": false,
