@@ -780,6 +780,411 @@ window.ARTICLES_DATA = [
     "imageCredit": "https://www.pexels.com/photo/person-using-a-blue-calculator-5900186/"
   },
   {
+    "slug": "o-hara-and-cundy-to-the-danish-king-five-of-the-strangest-festive-be",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-18",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/36663499/pexels-photo-36663499.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1400&h=800",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/features/2026/12/18/cundy-ohara-christmas-no-1/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "O’Hara and Cundy to the Danish King: Five of the strangest festive betting markets",
+      "zh-TW": "O’Hara and Cundy to the Danish King: Five of the strangest festive betting markets",
+      "zh-CN": "O’Hara and Cundy to the Danish King: Five of the strangest festive betting markets"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "It’s the most wonderful time of the year, and with that comes some of the most bizarre betting markets of the year. The excitement of the classic festive football and horse racing schedule or the world class arrowsmiths at the PDC World Darts Championship are...",
+      "zh-TW": "It’s the most wonderful time of the year, and with that comes some of the most bizarre betting markets of the year. The excitement of the classic festive football and horse racing schedule or the world class arrowsmiths at the PDC World Darts Championship are...",
+      "zh-CN": "It’s the most wonderful time of the year, and with that comes some of the most bizarre betting markets of the year. The excitement of the classic festive football and horse racing schedule or the world class arrowsmiths at the PDC World Darts Championship are..."
+    },
+    "body": {
+      "en": [
+        "It’s the most wonderful time of the year, and with that comes some of the most bizarre betting markets of the year. The excitement of the classic festive football and horse racing schedule or the world class arrowsmiths at the PDC World Darts Championship are well-known events which entice the punters. However, some operators are […]",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/features/2026/12/18/cundy-ohara-christmas-no-1/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "It’s the most wonderful time of the year, and with that comes some of the most bizarre betting markets of the year. The excitement of the classic festive football and horse racing schedule or the world class arrowsmiths at the PDC World Darts Championship are well-known events which entice the punters. However, some operators are […]",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/features/2026/12/18/cundy-ohara-christmas-no-1/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "It’s the most wonderful time of the year, and with that comes some of the most bizarre betting markets of the year. The excitement of the classic festive football and horse racing schedule or the world class arrowsmiths at the PDC World Darts Championship are well-known events which entice the punters. However, some operators are […]",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/features/2026/12/18/cundy-ohara-christmas-no-1/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "world-tote-association-names-new-leadership-duo",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-18",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/5833747/pexels-photo-5833747.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/sport-business/horseracing/2026/12/18/world-tote-association-chair/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "World Tote Association names new leadership duo",
+      "zh-TW": "World Tote Association names new leadership duo",
+      "zh-CN": "World Tote Association names new leadership duo"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Stephen Kennelly, currently Director of Wagering Products at The Hong Kong Jockey Club (HKJC), has been appointed new Chairman of the World Tote Association (WoTA). Kennelly will be joined by WoTA Co-Chairman Alex Frost, who served in the position between...",
+      "zh-TW": "Stephen Kennelly, currently Director of Wagering Products at The Hong Kong Jockey Club (HKJC), has been appointed new Chairman of the World Tote Association (WoTA). Kennelly will be joined by WoTA Co-Chairman Alex Frost, who served in the position between...",
+      "zh-CN": "Stephen Kennelly, currently Director of Wagering Products at The Hong Kong Jockey Club (HKJC), has been appointed new Chairman of the World Tote Association (WoTA). Kennelly will be joined by WoTA Co-Chairman Alex Frost, who served in the position between..."
+    },
+    "body": {
+      "en": [
+        "Stephen Kennelly, currently Director of Wagering Products at The Hong Kong Jockey Club (HKJC), has been appointed new Chairman of the World Tote Association (WoTA). Kennelly will be joined by WoTA Co-Chairman Alex Frost, who served in the position between 2022-2024, and is currently the Chief Executive Officer of the UK Tote Group. The duo […]",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/sport-business/horseracing/2026/12/18/world-tote-association-chair/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Stephen Kennelly, currently Director of Wagering Products at The Hong Kong Jockey Club (HKJC), has been appointed new Chairman of the World Tote Association (WoTA). Kennelly will be joined by WoTA Co-Chairman Alex Frost, who served in the position between 2022-2024, and is currently the Chief Executive Officer of the UK Tote Group. The duo […]",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/sport-business/horseracing/2026/12/18/world-tote-association-chair/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Stephen Kennelly, currently Director of Wagering Products at The Hong Kong Jockey Club (HKJC), has been appointed new Chairman of the World Tote Association (WoTA). Kennelly will be joined by WoTA Co-Chairman Alex Frost, who served in the position between 2022-2024, and is currently the Chief Executive Officer of the UK Tote Group. The duo […]",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/sport-business/horseracing/2026/12/18/world-tote-association-chair/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "betby-signs-world-chess-deal-to-boost-the-sport-s-expansion",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-18",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/7594177/pexels-photo-7594177.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/12/18/betby-world-chess-deal/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "BETBY signs World Chess deal to boost the sport’s expansion",
+      "zh-TW": "BETBY signs World Chess deal to boost the sport’s expansion",
+      "zh-CN": "BETBY signs World Chess deal to boost the sport’s expansion"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "BETBY has signed a memorandum of understanding (MoU) with World Chess with a long-term end goal of offering betting on more chess events. The deal follows a variety of moves made by the sportsbook provider in the sport, the latest of which came when it...",
+      "zh-TW": "BETBY has signed a memorandum of understanding (MoU) with World Chess with a long-term end goal of offering betting on more chess events. The deal follows a variety of moves made by the sportsbook provider in the sport, the latest of which came when it...",
+      "zh-CN": "BETBY has signed a memorandum of understanding (MoU) with World Chess with a long-term end goal of offering betting on more chess events. The deal follows a variety of moves made by the sportsbook provider in the sport, the latest of which came when it..."
+    },
+    "body": {
+      "en": [
+        "BETBY has signed a memorandum of understanding (MoU) with World Chess with a long-term end goal of offering betting on more chess events. The deal follows a variety of moves made by the sportsbook provider in the sport, the latest of which came when it launched its “Keep Changing the Game” initiative – the most […]",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/sportsbook/2026/12/18/betby-world-chess-deal/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "BETBY has signed a memorandum of understanding (MoU) with World Chess with a long-term end goal of offering betting on more chess events. The deal follows a variety of moves made by the sportsbook provider in the sport, the latest of which came when it launched its “Keep Changing the Game” initiative – the most […]",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/sportsbook/2026/12/18/betby-world-chess-deal/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "BETBY has signed a memorandum of understanding (MoU) with World Chess with a long-term end goal of offering betting on more chess events. The deal follows a variety of moves made by the sportsbook provider in the sport, the latest of which came when it launched its “Keep Changing the Game” initiative – the most […]",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/sportsbook/2026/12/18/betby-world-chess-deal/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "superb-england-take-charge-of-first-test-in-sa",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-18",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Superb England take charge of first Test in SA",
+      "zh-TW": "Superb England take charge of first Test in SA",
+      "zh-CN": "Superb England take charge of first Test in SA"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "England’s new era is given lift-off by a sensational bowling display that hands the tourists complete control of the first Test against South Africa.",
+      "zh-TW": "England’s new era is given lift-off by a sensational bowling display that hands the tourists complete control of the first Test against South Africa.",
+      "zh-CN": "England’s new era is given lift-off by a sensational bowling display that hands the tourists complete control of the first Test against South Africa."
+    },
+    "body": {
+      "en": [
+        "England’s new era is given lift-off by a sensational bowling display that hands the tourists complete control of the first Test against South Africa.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "England’s new era is given lift-off by a sensational bowling display that hands the tourists complete control of the first Test against South Africa.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "England’s new era is given lift-off by a sensational bowling display that hands the tourists complete control of the first Test against South Africa.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "why-arsenal-spent-850k-to-make-cushing-head-coach",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-18",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/7821937/pexels-photo-7821937.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Why Arsenal spent £850k to make Cushing head coach",
+      "zh-TW": "Why Arsenal spent £850k to make Cushing head coach",
+      "zh-CN": "Why Arsenal spent £850k to make Cushing head coach"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Arsenal Women appoint Nick Cushing as their new head coach after buying out his contract at Denver Summit for £850,000.",
+      "zh-TW": "Arsenal Women appoint Nick Cushing as their new head coach after buying out his contract at Denver Summit for £850,000.",
+      "zh-CN": "Arsenal Women appoint Nick Cushing as their new head coach after buying out his contract at Denver Summit for £850,000."
+    },
+    "body": {
+      "en": [
+        "Arsenal Women appoint Nick Cushing as their new head coach after buying out his contract at Denver Summit for £850,000.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Arsenal Women appoint Nick Cushing as their new head coach after buying out his contract at Denver Summit for £850,000.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Arsenal Women appoint Nick Cushing as their new head coach after buying out his contract at Denver Summit for £850,000.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "nyoni-the-teenage-midfielder-who-saved-liverpool-a-fortune",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-18",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/7821761/pexels-photo-7821761.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
+      "zh-TW": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
+      "zh-CN": "Nyoni - the teenage midfielder who saved Liverpool a fortune"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the \"perfect goal\" and working under Andoni Iraola.",
+      "zh-TW": "Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the \"perfect goal\" and working under Andoni Iraola.",
+      "zh-CN": "Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the \"perfect goal\" and working under Andoni Iraola."
+    },
+    "body": {
+      "en": [
+        "Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the \"perfect goal\" and working under Andoni Iraola.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the \"perfect goal\" and working under Andoni Iraola.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the \"perfect goal\" and working under Andoni Iraola.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "iosif-garstea-pay-partners-managers-often-underestimate-how-much-of-",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-18",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/11742808/pexels-photo-11742808.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://focusgn.com/igaming-ad-spend-management",
+    "sourceName": "Focus Gaming News",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Iosif Garstea, Pay.Partners: “Managers often underestimate how much of their own time goes into checking balances, handling top-ups and reconciling payments”",
+      "zh-TW": "Iosif Garstea, Pay.Partners: “Managers often underestimate how much of their own time goes into checking balances, handling top-ups and reconciling payments”",
+      "zh-CN": "Iosif Garstea, Pay.Partners: “Managers often underestimate how much of their own time goes into checking balances, handling top-ups and reconciling payments”"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Iosif Garstea of Pay.Partners explains how acquisition teams can allocate budgets, delegate spending authority and track payments across multiple units. Key takeaways: Exclusive interview.- With a handful of media buyers, the head of acquisition can approve...",
+      "zh-TW": "Iosif Garstea of Pay.Partners explains how acquisition teams can allocate budgets, delegate spending authority and track payments across multiple units. Key takeaways: Exclusive interview.- With a handful of media buyers, the head of acquisition can approve...",
+      "zh-CN": "Iosif Garstea of Pay.Partners explains how acquisition teams can allocate budgets, delegate spending authority and track payments across multiple units. Key takeaways: Exclusive interview.- With a handful of media buyers, the head of acquisition can approve..."
+    },
+    "body": {
+      "en": [
+        "Iosif Garstea of Pay.Partners explains how acquisition teams can allocate budgets, delegate spending authority and track payments across multiple units. Key takeaways: Exclusive interview.- With a handful of media buyers, the head of acquisition can approve card top-ups in chat and reconcile spending in a single spreadsheet. Once a second unit launches, urgent requests start...",
+        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/igaming-ad-spend-management\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Iosif Garstea of Pay.Partners explains how acquisition teams can allocate budgets, delegate spending authority and track payments across multiple units. Key takeaways: Exclusive interview.- With a handful of media buyers, the head of acquisition can approve card top-ups in chat and reconcile spending in a single spreadsheet. Once a second unit launches, urgent requests start...",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/igaming-ad-spend-management\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Iosif Garstea of Pay.Partners explains how acquisition teams can allocate budgets, delegate spending authority and track payments across multiple units. Key takeaways: Exclusive interview.- With a handful of media buyers, the head of acquisition can approve card top-ups in chat and reconcile spending in a single spreadsheet. Once a second unit launches, urgent requests start...",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/igaming-ad-spend-management\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "1xbet-takes-home-top-honours-at-affiliate-space-awards-in-bangkok",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-18",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/3645005/pexels-photo-3645005.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://focusgn.com/1xbet-takes-home-top-honours-at-affiliate-space-awards-in-bangkok",
+    "sourceName": "Focus Gaming News",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "1xBet takes home top honours at Affiliate Space Awards in Bangkok",
+      "zh-TW": "1xBet takes home top honours at Affiliate Space Awards in Bangkok",
+      "zh-CN": "1xBet takes home top honours at Affiliate Space Awards in Bangkok"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Press release.- The international Affiliate Space Awards, organised under the Conversion Conf brand, concluded in Bangkok. The awards bring together leading players in affiliate marketing and iGaming: affiliate programs, direct advertisers, operators, media...",
+      "zh-TW": "Press release.- The international Affiliate Space Awards, organised under the Conversion Conf brand, concluded in Bangkok. The awards bring together leading players in affiliate marketing and iGaming: affiliate programs, direct advertisers, operators, media...",
+      "zh-CN": "Press release.- The international Affiliate Space Awards, organised under the Conversion Conf brand, concluded in Bangkok. The awards bring together leading players in affiliate marketing and iGaming: affiliate programs, direct advertisers, operators, media..."
+    },
+    "body": {
+      "en": [
+        "Press release.- The international Affiliate Space Awards, organised under the Conversion Conf brand, concluded in Bangkok. The awards bring together leading players in affiliate marketing and iGaming: affiliate programs, direct advertisers, operators, media buying teams, and industry media. Winners are selected based on votes from the community and industry experts, so 1xBet’s victory in two...",
+        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/1xbet-takes-home-top-honours-at-affiliate-space-awards-in-bangkok\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Press release.- The international Affiliate Space Awards, organised under the Conversion Conf brand, concluded in Bangkok. The awards bring together leading players in affiliate marketing and iGaming: affiliate programs, direct advertisers, operators, media buying teams, and industry media. Winners are selected based on votes from the community and industry experts, so 1xBet’s victory in two...",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/1xbet-takes-home-top-honours-at-affiliate-space-awards-in-bangkok\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Press release.- The international Affiliate Space Awards, organised under the Conversion Conf brand, concluded in Bangkok. The awards bring together leading players in affiliate marketing and iGaming: affiliate programs, direct advertisers, operators, media buying teams, and industry media. Winners are selected based on votes from the community and industry experts, so 1xBet’s victory in two...",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/1xbet-takes-home-top-honours-at-affiliate-space-awards-in-bangkok\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "traffic-calendar-key-sporting-events-in-january-for-melbet-partners-",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-18",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/7594190/pexels-photo-7594190.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://focusgn.com/melbet-partners-affiliates-sporting-events-january",
+    "sourceName": "Focus Gaming News",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Traffic calendar: Key sporting events in January for MelBet Partners & Affiliates",
+      "zh-TW": "Traffic calendar: Key sporting events in January for MelBet Partners & Affiliates",
+      "zh-CN": "Traffic calendar: Key sporting events in January for MelBet Partners & Affiliates"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "MelBet Partners & Affiliates has shared a list of key events to consider when planning advertising campaigns, engaging with audiences, and preparing content. Key takeaways: MelBet Partners & Affiliates has shared key January 2027 sports and esports...",
+      "zh-TW": "MelBet Partners & Affiliates has shared a list of key events to consider when planning advertising campaigns, engaging with audiences, and preparing content. Key takeaways: MelBet Partners & Affiliates has shared key January 2027 sports and esports...",
+      "zh-CN": "MelBet Partners & Affiliates has shared a list of key events to consider when planning advertising campaigns, engaging with audiences, and preparing content. Key takeaways: MelBet Partners & Affiliates has shared key January 2027 sports and esports..."
+    },
+    "body": {
+      "en": [
+        "MelBet Partners & Affiliates has shared a list of key events to consider when planning advertising campaigns, engaging with audiences, and preparing content. Key takeaways: MelBet Partners & Affiliates has shared key January 2027 sports and esports tournaments to help affiliates plan campaigns and prepare content. While some advertisers are only easing back from the...",
+        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/melbet-partners-affiliates-sporting-events-january\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "MelBet Partners & Affiliates has shared a list of key events to consider when planning advertising campaigns, engaging with audiences, and preparing content. Key takeaways: MelBet Partners & Affiliates has shared key January 2027 sports and esports tournaments to help affiliates plan campaigns and prepare content. While some advertisers are only easing back from the...",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/melbet-partners-affiliates-sporting-events-january\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "MelBet Partners & Affiliates has shared a list of key events to consider when planning advertising campaigns, engaging with audiences, and preparing content. Key takeaways: MelBet Partners & Affiliates has shared key January 2027 sports and esports tournaments to help affiliates plan campaigns and prepare content. While some advertisers are only easing back from the...",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/melbet-partners-affiliates-sporting-events-january\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
     "slug": "a-game-of-cat-and-mouse-the-growing-risks-ai-poses-for-gambling",
     "category": "sports-betting",
     "featured": false,
