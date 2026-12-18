@@ -785,9 +785,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-18",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/17408748/pexels-photo-17408748.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/8294662/pexels-photo-8294662.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://sbcnews.co.uk/features/2026/12/18/gambling-ai-risks/",
     "sourceName": "SBC News",
@@ -795,9 +795,9 @@ window.ARTICLES_DATA = [
       "sports-betting"
     ],
     "title": {
-      "en": "‘A game of cat and mouse” – the growing risks AI poses for gambling",
-      "zh-TW": "‘A game of cat and mouse” – the growing risks AI poses for gambling",
-      "zh-CN": "‘A game of cat and mouse” – the growing risks AI poses for gambling"
+      "en": "A game of cat and mouse: AI raises the stakes for gambling security",
+      "zh-CN": "猫捉老鼠的攻防战：AI 让博彩业的网络安全赌注全面升高",
+      "zh-TW": "貓捉老鼠的攻防戰：AI 讓博弈業的資安賭注全面升高"
     },
     "kicker": {
       "en": "LATEST",
@@ -805,24 +805,55 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Advancements in AI technology are seemingly cruising at the speed of light given just how complex they’ve become over the last three years. This is seen as both an opportunity and risk for many commercial sectors, with gambling certainly not an exception....",
-      "zh-TW": "Advancements in AI technology are seemingly cruising at the speed of light given just how complex they’ve become over the last three years. This is seen as both an opportunity and risk for many commercial sectors, with gambling certainly not an exception....",
-      "zh-CN": "Advancements in AI technology are seemingly cruising at the speed of light given just how complex they’ve become over the last three years. This is seen as both an opportunity and risk for many commercial sectors, with gambling certainly not an exception...."
+      "en": "Deepfakes have broken the old rule of seeing is believing. Gambling security teams now face attackers whose tools improve as fast as their own defences.",
+      "zh-CN": "深度伪造让“眼见为凭”失效，博彩业安全团队面对的攻击者，工具进步速度不输防守方。",
+      "zh-TW": "深偽技術讓「眼見為憑」失效，博弈業資安團隊面對的攻擊者，工具進步速度不輸防守方。"
     },
     "body": {
       "en": [
-        "Advancements in AI technology are seemingly cruising at the speed of light given just how complex they’ve become over the last three years. This is seen as both an opportunity and risk for many commercial sectors, with gambling certainly not an exception. During this year’s SBC Summit Lisbon, the ‘Trust Test’ panel, moderated by Roberta […]",
+        "A face on a video call, a passport scan, a voice on the phone: for years, each of these counted as evidence. In the age of AI-generated deepfakes, none of them can be taken at face value any more. That was the uncomfortable starting point of a panel in Lisbon this year, held under the title \"Trust Test\", and it is a problem gambling operators can no longer treat as someone else's.",
+        "AI has grown sharply in sophistication and speed over the past three years, and for many commercial sectors it is simultaneously an opportunity and a risk. Gambling is no exception. The same technology that helps operators personalise products and detect suspicious behaviour also helps fraudsters manufacture convincing identities at scale.",
+        "## Fake documents are old; the scale is new",
+        "The panel, moderated by Roberta Nicholls of the AI Collective, brought together Mile Kuzmanovski, head of security engineering for Central and Eastern Europe at Flutter, and Ian Perrygrove, chief risk officer at Kwiff. Perrygrove's first point was a deflating one: using fake documents for gain is nothing new. He joked about fake IDs used to buy alcohol in his younger days. The seed, in other words, was planted long ago.",
+        "What has changed is the scale, the sophistication and the cost. Producing a convincing forgery once took skill, time and money; generative tools have collapsed all three. Attackers can iterate quickly, test what passes, and refine. Defenders, meanwhile, are deploying AI of their own to spot anomalies that human reviewers would miss. Both sides' toolkits are improving at once, which is why Kuzmanovski described the contest as increasingly like a game of cat and mouse.",
+        "## The boardroom finally gets it",
+        "One shift works in security teams' favour: attitudes in management. In the past, security staff had to persuade executives to buy a firewall that would, among other things, slow processes down. That was a hard sell when the threat was abstract and the friction was immediate. Now the threat is visible, demonstrable and easy to grasp — a deepfake demo makes the point in seconds — and security is far easier to get accepted at management level.",
+        "That change matters because verification is where gambling is most exposed. Opening accounts, checking identity, confirming the source of funds: the industry runs on documents and faces. If those can be fabricated cheaply, every control built on top of them weakens. The question for operators is no longer whether to invest, but how to invest without smothering the product.",
+        "## Too much armour slows you down",
+        "Perrygrove's warning was about balance. Pile defence upon defence and the bloat itself becomes a liability: systems grow heavy, reaction times slow, and a sluggish operator becomes a target in its own right. Security that cannot keep pace with the attack is not security at all, however thick it looks on paper.",
+        "That may be the real lesson of the Lisbon discussion. The cat-and-mouse game will not be won by whoever builds the highest wall, but by whoever adapts fastest — spotting the new forgery, updating the check, and doing it again next month. Trust, in this industry, is no longer something you verify once. It is something you have to keep re-earning, at machine speed.",
         "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/features/2026/12/18/gambling-ai-risks/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
       ],
       "zh-TW": [
-        "Advancements in AI technology are seemingly cruising at the speed of light given just how complex they’ve become over the last three years. This is seen as both an opportunity and risk for many commercial sectors, with gambling certainly not an exception. During this year’s SBC Summit Lisbon, the ‘Trust Test’ panel, moderated by Roberta […]",
+        "視訊畫面裡的一張臉、一份護照掃描檔、電話那頭的聲音——過去這些都算證據。但在 AI 生成深偽（deepfake）的時代，沒有一樣能再照單全收。今年里斯本一場以「Trust Test（信任考驗）」為題的座談，正是從這個令人不安的現實談起，而博弈業者已經不能再把這當成別人的問題。",
+        "過去三年，AI 的複雜度與速度大幅躍進，對許多商業領域同時是機會也是風險，博弈業並不例外。同一套技術，一邊幫業者做個人化產品、偵測異常行為，另一邊也幫詐騙者大規模製造以假亂真的身分。",
+        "## 假文件不新鮮，新的是規模",
+        "座談由 AI Collective 的 Roberta Nicholls 主持，與談者包括 Flutter 中東歐安全工程主管 Mile Kuzmanovski，以及 Kwiff 風險長 Ian Perrygrove。Perrygrove 先潑了一盆冷水：用假文件謀利根本不是新事，他還笑談年輕時用假證件買酒的往事。換句話說，種子早就埋下了。",
+        "真正改變的是規模、複雜度與成本。過去偽造一份像樣的文件需要技術、時間和金錢，生成式工具把三者同時壓到最低。攻擊者可以快速試錯、測試什麼能蒙混過關、再不斷修正；防守方則部署自己的 AI，抓出人工審核容易漏掉的異常。雙方工具的品質同時提升，Kuzmanovski 因此形容這場對抗「越來越像貓捉老鼠」。",
+        "## 管理層終於聽得進去了",
+        "有一個轉變對資安團隊有利：管理層的態度。過去資安人員要說服主管買一套防火牆，還得承認它會拖慢流程——威脅很抽象、摩擦卻很具體，這筆帳很難說服人。現在威脅看得見、摸得著，一段深偽示範幾秒鐘就能說明問題，安全措施在管理層面前好推動得多。",
+        "這個轉變對博弈業尤其關鍵，因為身分驗證正是整個行業最脆弱的一環。開戶、核身、查資金來源，產業的運作建立在文件與臉孔之上；如果這些都能廉價偽造，架在上面的每一道控管都會跟著鬆動。業者現在要問的不是要不要投資，而是怎麼投資才不把產品悶死。",
+        "## 防禦堆太厚，反應就變慢",
+        "Perrygrove 的提醒在於平衡：防禦一層層往上堆，臃腫本身就會變成負擔。系統變重、反應變慢，動作遲緩的業者反而成為目標。跟不上攻擊速度的安全措施，紙面上再厚實也不是真正的安全。",
+        "這或許是里斯本這場討論真正的啟示。貓捉老鼠的勝負，不取決於誰的牆築得最高，而取決於誰適應得最快——發現新的偽造手法、更新查核方式，下個月再來一次。在這個行業，信任不再是驗證一次就一勞永逸的事，而是必須以機器的速度，不斷重新贏回來的東西。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/features/2026/12/18/gambling-ai-risks/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Advancements in AI technology are seemingly cruising at the speed of light given just how complex they’ve become over the last three years. This is seen as both an opportunity and risk for many commercial sectors, with gambling certainly not an exception. During this year’s SBC Summit Lisbon, the ‘Trust Test’ panel, moderated by Roberta […]",
+        "视频画面里的一张脸、一份护照扫描件、电话那头的声音——过去这些都算证据。但在 AI 生成深度伪造（deepfake）的时代，没有一样能再照单全收。今年里斯本一场以“Trust Test（信任考验）”为题的座谈，正是从这个令人不安的现实谈起，而博彩运营商已经不能再把这当成别人的问题。",
+        "过去三年，AI 的复杂程度与速度大幅跃进，对许多商业领域同时是机会也是风险，博彩业并不例外。同一套技术，一边帮运营商做个性化产品、侦测异常行为，另一边也帮诈骗者大规模制造以假乱真的身份。",
+        "## 假文件不新鲜，新的是规模",
+        "座谈由 AI Collective 的 Roberta Nicholls 主持，与谈者包括 Flutter 中东欧安全工程主管 Mile Kuzmanovski，以及 Kwiff 首席风险官 Ian Perrygrove。Perrygrove 先泼了一盆冷水：用假文件谋利根本不是新事，他还笑谈年轻时用假证件买酒的往事。换句话说，种子早就埋下了。",
+        "真正改变的是规模、复杂程度与成本。过去伪造一份像样的文件需要技术、时间和金钱，生成式工具把三者同时压到最低。攻击者可以快速试错、测试什么能蒙混过关、再不断修正；防守方则部署自己的 AI，抓出人工审核容易漏掉的异常。双方工具的质量同时提升，Kuzmanovski 因此形容这场对抗“越来越像猫捉老鼠”。",
+        "## 管理层终于听得进去了",
+        "有一个转变对安全团队有利：管理层的态度。过去安全人员要说服主管买一套防火墙，还得承认它会拖慢流程——威胁很抽象、摩擦却很具体，这笔账很难说服人。现在威胁看得见、摸得着，一段深度伪造演示几秒钟就能说明问题，安全措施在管理层面前好推动得多。",
+        "这个转变对博彩业尤其关键，因为身份验证正是整个行业最脆弱的一环。开户、核身、查资金来源，行业的运转建立在文件与面孔之上；如果这些都能廉价伪造，架在上面的每一道管控都会跟着松动。运营商现在要问的不是要不要投资，而是怎么投资才不把产品闷死。",
+        "## 防御堆太厚，反应就变慢",
+        "Perrygrove 的提醒在于平衡：防御一层层往上堆，臃肿本身就会变成负担。系统变重、反应变慢，动作迟缓的运营商反而成为目标。跟不上攻击速度的安全措施，纸面上再厚实也不是真正的安全。",
+        "这或许是里斯本这场讨论真正的启示。猫捉老鼠的胜负，不取决于谁的墙筑得最高，而取决于谁适应得最快——发现新的伪造手法、更新核查方式，下个月再来一次。在这个行业，信任不再是验证一次就一劳永逸的事，而是必须以机器的速度，不断重新赢回来的东西。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/features/2026/12/18/gambling-ai-risks/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/8294662/"
   },
   {
     "slug": "dutch-regulator-plans-rapid-and-effective-strikes-against-illegal-ga",
@@ -830,9 +861,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-18",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/6507967/pexels-photo-6507967.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/32953037/pexels-photo-32953037.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://sbcnews.co.uk/igaming/2026/12/18/dutch-regulator-illegal-gambling/",
     "sourceName": "SBC News",
@@ -840,9 +871,9 @@ window.ARTICLES_DATA = [
       "sports-betting"
     ],
     "title": {
-      "en": "Dutch regulator plans “rapid and effective” strikes against illegal gambling",
-      "zh-TW": "Dutch regulator plans “rapid and effective” strikes against illegal gambling",
-      "zh-CN": "Dutch regulator plans “rapid and effective” strikes against illegal gambling"
+      "en": "Dutch regulator plans \"rapid and effective\" strikes against illegal gambling",
+      "zh-CN": "荷兰监管机构备妥逾 3,700 万欧元预算，要对非法博彩“快速有效”出手",
+      "zh-TW": "荷蘭監管機構備妥逾 3,700 萬歐元預算，要對非法博弈「快速有效」出手"
     },
     "kicker": {
       "en": "LATEST",
@@ -850,24 +881,55 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "The Dutch gambling regulator, the Kansspelautoriteit (KSA), has amassed a budget of over €37m (£31m) for 2027, and has made combatting illegal gambling a top priority for the new year. In its annual plan for 2027, the regulator detailed an objective of...",
-      "zh-TW": "The Dutch gambling regulator, the Kansspelautoriteit (KSA), has amassed a budget of over €37m (£31m) for 2027, and has made combatting illegal gambling a top priority for the new year. In its annual plan for 2027, the regulator detailed an objective of...",
-      "zh-CN": "The Dutch gambling regulator, the Kansspelautoriteit (KSA), has amassed a budget of over €37m (£31m) for 2027, and has made combatting illegal gambling a top priority for the new year. In its annual plan for 2027, the regulator detailed an objective of..."
+      "en": "With an estimated half of Dutch gambling revenue leaking offshore, the KSA is making enforcement its top priority for 2027 — targeting visibility, money flows and alliances.",
+      "zh-CN": "荷兰估计约半数博彩收入流向境外，监管机构 KSA 把执法列为 2027 年首要任务，锁定可见度、资金流与联盟合作。",
+      "zh-TW": "荷蘭估計約半數博弈收入流向境外，監管機構 KSA 把執法列為 2027 年首要任務，鎖定能見度、金流與聯盟合作。"
     },
     "body": {
       "en": [
-        "The Dutch gambling regulator, the Kansspelautoriteit (KSA), has amassed a budget of over €37m (£31m) for 2027, and has made combatting illegal gambling a top priority for the new year. In its annual plan for 2027, the regulator detailed an objective of ensuring “rapid and effective risk-driven interventions that demonstrably frustrate and reduce illegal online […]",
+        "More than €37 million — roughly £31 million. That is the budget the Netherlands Gambling Authority, the Kansspelautoriteit (KSA), will work with in 2027, and it has put the fight against illegal gambling at the top of its list for the new year.",
+        "The authority's 2027 annual plan sets the ambition plainly: \"rapid and effective risk-based interventions that demonstrably frustrate and reduce the illegal online gambling supply targeting the Netherlands.\" The wording matters. This is not a promise to eradicate the black market, but to make it measurably harder to operate.",
+        "## Half the money is leaving the licensed market",
+        "The backdrop is a legal market that is failing to hold its own players. Channelisation in the Netherlands is poor, with an estimated 50% of gross gambling revenue (GGR) flowing to offshore operators. The industry blames high taxes and advertising restrictions for pushing players away — but tax rates and advertising policy are matters for the government, not the KSA. The regulator cannot rewrite the economics of the legal offer; what it can do is raise the cost of operating illegally.",
+        "That division of labour explains the shape of the 2027 plan. Rather than relitigating tax policy, the KSA has set itself three goals: frustrate the online findability and visibility of illegal sites; frustrate the money flows heading to illegal operators; and strengthen its \"alliance\" work with a wide range of stakeholders, international partners and the supply chain around gambling.",
+        "## Fines and IP blocks have run their course",
+        "The plan is also an admission that the old tools are not enough. Until now, enforcement has relied mainly on fines and IP blocking. Both have obvious limits. An illegal operator with no Dutch licence can simply refuse to pay a fine, and blocking one domain achieves little when a replacement springs up immediately. Chasing mirror sites one by one is a game the regulator cannot win at scale.",
+        "Cutting off the money is widely seen as the most effective lever, but it is also the hardest. It requires extensive cooperation from banks and the financial sector, and many offshore operators are crypto casinos, which complicates the picture further. Payments that never touch the conventional banking system are far harder to intercept.",
+        "## Visibility is the third front",
+        "The visibility goal has already produced its most public test. In September 2026, the Dutch industry body VNLOK took Meta — the parent company of Facebook and Instagram — to court, accusing it of allowing large volumes of illegal gambling advertising on its platforms without doing enough to stop it. If illegal operators cannot advertise where Dutch players actually are, their customer acquisition becomes far more expensive.",
+        "Taken together, the three goals describe a shift from punishment to disruption: make illegal sites harder to find, harder to pay, and harder to promote. Whether €37 million buys that outcome will depend less on the KSA's own inspectors than on the banks, platforms and foreign partners it is trying to pull into the alliance. The 2027 plan is, in effect, a bet that enforcement works better as a network than as a lone regulator with a fine book.",
         "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/igaming/2026/12/18/dutch-regulator-illegal-gambling/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
       ],
       "zh-TW": [
-        "The Dutch gambling regulator, the Kansspelautoriteit (KSA), has amassed a budget of over €37m (£31m) for 2027, and has made combatting illegal gambling a top priority for the new year. In its annual plan for 2027, the regulator detailed an objective of ensuring “rapid and effective risk-driven interventions that demonstrably frustrate and reduce illegal online […]",
+        "逾 3,700 萬歐元，約合 3,100 萬英鎊——這是荷蘭博弈監管機構 Kansspelautoriteit（KSA）2027 年的預算規模，而它已把打擊非法博弈列為新年度的首要任務。",
+        "KSA 的 2027 年度計畫把目標寫得很直白：「快速有效的風險導向干預，可證明地挫敗並減少針對荷蘭的非法線上博弈供應。」這句話的措辭值得留意：它承諾的不是根除黑市，而是讓非法經營變得可量測地更困難。",
+        "## 一半的錢流出了合法市場",
+        "背景是合法市場留不住自己的玩家。荷蘭的導流率表現不佳，估計約 50% 的博弈總收入（GGR）流向境外業者。業界把玩家外流歸咎於高稅率與廣告限制，但稅率與廣告政策是政府的權責，不是 KSA 能決定的。監管機構改不了合法產品的經濟條件，它能做的，是提高非法經營的成本。",
+        "這種分工也解釋了 2027 年計畫的形狀。KSA 不打算重炒稅制辯論，而是給自己訂了三大目標：挫敗非法網站的線上可尋性與能見度；挫敗流向非法業者的金流；以及強化與廣泛利害關係人、國際夥伴和博弈供應鏈的「聯盟」合作。",
+        "## 罰款與封 IP 已經走到盡頭",
+        "這份計畫同時也承認，舊工具已經不夠用了。過去執法主要靠罰款與封鎖 IP，兩者都有明顯的極限：在荷蘭沒有牌照的非法業者，大可不繳罰款；封掉一個域名也沒什麼用，新的鏡像站馬上冒出來。一個一個追著封，是監管機構在規模上贏不了的遊戲。",
+        "切斷金流被普遍認為是最有效的槓桿，卻也是最難的一環。它需要銀行與金融業的大量配合，而許多境外業者本身是加密貨幣賭場，情況更複雜——不經過傳統銀行體系的付款，攔截起來困難得多。",
+        "## 能見度是第三條戰線",
+        "能見度這個目標，已經迎來最公開的一次考驗。2026 年 9 月，荷蘭業界團體 VNLOK 把 Facebook 與 Instagram 的母公司 Meta 告上法院，指控其放任平台上大量非法博弈廣告、未盡把關責任。如果非法業者不能在荷蘭玩家真正出沒的地方打廣告，它們獲取客人的成本就會大幅上升。這類案件的結果，將決定平台業者今後要為廣告把關負起多大責任，也會影響非法業者在主流平台上買曝光的難易程度。",
+        "三大目標合起來看，描繪的是一次從「懲罰」到「干擾」的轉向：讓非法網站更難被找到、更難收到錢、更難宣傳。3,700 萬歐元能不能買到這個結果，關鍵恐怕不在 KSA 自己的稽查人力，而在它試圖拉進聯盟的銀行、平台與國際夥伴。說到底，2027 年計畫押的是一個賭注：執法作為一張網絡，會比一個拿著罰單簿的孤單監管者更有效。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/igaming/2026/12/18/dutch-regulator-illegal-gambling/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "The Dutch gambling regulator, the Kansspelautoriteit (KSA), has amassed a budget of over €37m (£31m) for 2027, and has made combatting illegal gambling a top priority for the new year. In its annual plan for 2027, the regulator detailed an objective of ensuring “rapid and effective risk-driven interventions that demonstrably frustrate and reduce illegal online […]",
+        "逾 3,700 万欧元，约合 3,100 万英镑——这是荷兰博彩监管机构 Kansspelautoriteit（KSA）2027 年的预算规模，而它已把打击非法博彩列为新年度的首要任务。",
+        "KSA 的 2027 年度计划把目标写得很直白：“快速有效的风险导向干预，可证明地挫败并减少针对荷兰的非法线上博彩供应。”这句话的措辞值得留意：它承诺的不是根除黑市，而是让非法经营变得可量测地更困难。",
+        "## 一半的钱流出了合法市场",
+        "背景是合法市场留不住自己的玩家。荷兰的导流率表现不佳，估计约 50% 的博彩总收入（GGR）流向境外运营商。业界把玩家外流归咎于高税率与广告限制，但税率与广告政策是政府的权责，不是 KSA 能决定的。监管机构改不了合法产品的经济条件，它能做的，是提高非法经营的成本。",
+        "这种分工也解释了 2027 年计划的形状。KSA 不打算重炒税制辩论，而是给自己订了三大目标：挫败非法网站的线上可寻性与可见度；挫败流向非法运营商的资金流；以及强化与广泛利益相关方、国际伙伴和博彩供应链的“联盟”合作。",
+        "## 罚款与封 IP 已经走到尽头",
+        "这份计划同时也承认，旧工具已经不够用了。过去执法主要靠罚款与封锁 IP，两者都有明显的极限：在荷兰没有牌照的非法运营商，大可不缴罚款；封掉一个域名也没什么用，新的镜像站马上冒出来。一个一个追着封，是监管机构在规模上赢不了的游戏。",
+        "切断资金流被普遍认为是最有效的杠杆，却也是最难的一环。它需要银行与金融业的大量配合，而许多境外运营商本身是加密货币赌场，情况更复杂——不经过传统银行体系的付款，拦截起来困难得多。",
+        "## 可见度是第三条战线",
+        "可见度这个目标，已经迎来最公开的一次考验。2026 年 9 月，荷兰业界团体 VNLOK 把 Facebook 与 Instagram 的母公司 Meta 告上法院，指控其放任平台上大量非法博彩广告、未尽把关责任。如果非法运营商不能在荷兰玩家真正出没的地方打广告，它们获取客人的成本就会大幅上升。这类案件的结果，将决定平台运营商今后要为广告把关负起多大责任，也会影响非法运营商在主流平台上买曝光的难易程度。",
+        "三大目标合起来看，描绘的是一次从“惩罚”到“干扰”的转向：让非法网站更难被找到、更难收到钱、更难宣传。3,700 万欧元能不能买到这个结果，关键恐怕不在 KSA 自己的稽查人力，而在它试图拉进联盟的银行、平台与国际伙伴。说到底，2027 年计划押的是一个赌注：执法作为一张网络，会比一个拿着罚单簿的孤单监管者更有效。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/igaming/2026/12/18/dutch-regulator-illegal-gambling/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/32953037/"
   },
   {
     "slug": "lithuania-backs-500-limit-for-gambling-affordability-checks",
@@ -875,9 +937,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-18",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/23391604/pexels-photo-23391604.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/28975994/pexels-photo-28975994.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://sbcnews.co.uk/europe/2026/12/18/lithuania-500-check/",
     "sourceName": "SBC News",
@@ -886,8 +948,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Lithuania backs €500 limit for gambling affordability checks",
-      "zh-TW": "Lithuania backs €500 limit for gambling affordability checks",
-      "zh-CN": "Lithuania backs €500 limit for gambling affordability checks"
+      "zh-CN": "立陶宛敲定 500 欧元门槛：月支出超过就得申报收入",
+      "zh-TW": "立陶宛敲定 500 歐元門檻：月支出超過就得申報收入"
     },
     "kicker": {
       "en": "LATEST",
@@ -895,24 +957,55 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Lithuania has advanced plans to introduce affordability controls on gambling spend, to be applied as a safety mechanism of the government’s ongoing overhaul of the Republic’s Gambling Law of 2011. On Wednesday, the Seimas (Parliament) ministers approved a...",
-      "zh-TW": "Lithuania has advanced plans to introduce affordability controls on gambling spend, to be applied as a safety mechanism of the government’s ongoing overhaul of the Republic’s Gambling Law of 2011. On Wednesday, the Seimas (Parliament) ministers approved a...",
-      "zh-CN": "Lithuania has advanced plans to introduce affordability controls on gambling spend, to be applied as a safety mechanism of the government’s ongoing overhaul of the Republic’s Gambling Law of 2011. On Wednesday, the Seimas (Parliament) ministers approved a..."
+      "en": "Lithuania has cut its proposed affordability-check threshold from €20,000 to €500 a month. It is not a spending cap — but anyone above it will have to prove they can afford to lose.",
+      "zh-CN": "立陶宛把负担能力核查门槛从原提案的 20,000 欧元砍到每月 500 欧元。这不是支出上限，但超过的人得证明自己输得起。",
+      "zh-TW": "立陶宛把負擔能力查核門檻從原提案的 20,000 歐元砍到每月 500 歐元。這不是支出上限，但超過的人得證明自己輸得起。"
     },
     "body": {
       "en": [
-        "Lithuania has advanced plans to introduce affordability controls on gambling spend, to be applied as a safety mechanism of the government’s ongoing overhaul of the Republic’s Gambling Law of 2011. On Wednesday, the Seimas (Parliament) ministers approved a motion to introduce a €500 monthly spend gambling-check threshold, branded as an affordability control on gambling licences. […]",
+        "€500 or €20,000? That was, in effect, the question before Lithuania's parliament — and the answer came down firmly on the smaller number. The Seimas voted on Wednesday (16 December) to back a monthly spending threshold of €500 as the trigger for gambling affordability checks, cutting the government's original €20,000 proposal by 97.5%.",
+        "The measure is the safety mechanism inside a much larger overhaul of Lithuania's 2011 Gambling Act. Drafted by the Seimas Committee on Budget and Finance, the threshold will form part of the reform amendments, which are expected to apply in full from 2029. Here is how the numbers break down.",
+        "## Is €500 a cap on what people can spend?",
+        "No — and the distinction is the whole design. The €500 figure, recommended by the Ministry of Finance as a uniform standard across Lithuania's 12 gambling licences, is a trigger, not a ceiling. Anyone spending more than €500 in a month will have to declare their income. Players who can demonstrate the financial capacity to support their spending will be free to spend more.",
+        "## Why €500, and not €20,000?",
+        "The committee's chair, Algirdas Sysas, defended the figure against the backdrop of an average monthly salary of around €1,500. \"A person needs to live, support a family, pay rent, go to work, dress... We propose allowing him to lose a third of his salary; he can lose more, but from €500, he should declare that he has such income.\" A €20,000 threshold, by that arithmetic, would have caught almost nobody; €500 catches the point at which losses start to compete with rent.",
+        "## Who does the checking?",
+        "Licensed operators. When a customer sets or raises a monthly deposit limit, the operator will be directly responsible for assessing that customer's financial situation. That puts the burden of proof inside the betting shop and the app, rather than leaving affordability as a slogan in the legislation.",
+        "## When does all of this start?",
+        "In stages, and still subject to further approval. Mandatory affordability assessments are scheduled from 1 November 2027. Mandatory gambling cards and cashless payments follow from 1 July 2029 — six months later than originally planned, to give operators time to adapt. From the same date, land-based venues must meet new premises requirements, including a separate external entrance. The committee also recommends that bingo halls be allowed inside shops and shopping centres, alongside betting shops and slot-machine halls.",
+        "The reform still has to pass further scrutiny, with a parliamentary vote expected in spring 2027. Operators, player groups and affordability campaigners will all have their say before the final text is settled, and the detail of how income is declared and verified could still shift. But the direction is set: Lithuania is moving from asking players to limit themselves to asking them, past a fairly modest monthly figure, to show their workings. Whether €500 proves to be the right line will be argued about for years. That it is now the line, rather than €20,000, tells you how seriously the Seimas intends to take it.",
         "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/europe/2026/12/18/lithuania-500-check/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
       ],
       "zh-TW": [
-        "Lithuania has advanced plans to introduce affordability controls on gambling spend, to be applied as a safety mechanism of the government’s ongoing overhaul of the Republic’s Gambling Law of 2011. On Wednesday, the Seimas (Parliament) ministers approved a motion to introduce a €500 monthly spend gambling-check threshold, branded as an affordability control on gambling licences. […]",
+        "500 歐元，還是 20,000 歐元？這實際上就是立陶宛國會面前的問題，而答案明確落在比較小的那個數字上。國會 Seimas 週三（12 月 16 日）通過動議，支持以每月支出 500 歐元作為博弈負擔能力查核的觸發門檻，把政府原提案的 20,000 歐元一口氣砍掉 97.5%。",
+        "這項措施是立陶宛修訂 2011 年《博弈法》大改革中的安全機制。門檻由 Seimas 預算與財政委員會起草，將成為修法修正案的一部分，改革預計 2029 年全面適用。以下把數字逐一拆開來看。",
+        "## 500 歐元是支出上限嗎？",
+        "不是——而這個區別正是整套設計的核心。500 歐元是財政部建議的統一標準，適用於立陶宛全部 12 張博弈牌照；它是觸發點，不是天花板。每月支出超過 500 歐元的人必須申報收入，能證明自己財務能力足以支撐支出者，仍然可以花得更多。",
+        "## 為什麼是 500，不是 20,000？",
+        "委員會主席 Algirdas Sysas 以平均月薪約 1,500 歐元為背景辯護這個數字：「人要生活、養家、付房租、上班、穿衣……我們提議讓他可以輸掉三分之一薪水；可以輸更多，但從 500 歐元起，他應該申報自己有這份收入。」照這個算法，20,000 歐元的門檻幾乎攔不到任何人；500 歐元攔下的，則是損失開始跟房租搶錢的那個點。換句話說，查核的重點不是阻止所有人花錢，而是把「花超過負擔」這件事，從事後才發現的悲劇，提前變成事前就要回答的問題。",
+        "## 由誰負責查核？",
+        "持牌業者。當客人設立或提高每月存款限額時，業者須直接負責評估該客人的財務狀況。這把舉證責任放進投注站和 App 裡，而不是讓「負擔能力」只停留在法條裡的口號。",
+        "## 什麼時候開始實施？",
+        "分階段推進，且仍待進一步核准。強制負擔能力評估預定自 2027 年 11 月 1 日起實施；強制博弈卡與無現金支付則自 2029 年 7 月 1 日起，比原訂延後六個月，給業者適應時間。同一天起，實體場所須符合新的場所要求，包括獨立的對外入口。委員會也建議，賓果廳可設於商店與購物中心內，與投注站、老虎機場並列。",
+        "改革仍待進一步審議，國會表決預計在 2027 年春季。業者、玩家團體與主張加強負擔能力管控的一方，在最終文本定案前都還有發言機會，收入如何申報、如何查證的細節也仍可能調整。但方向已經定下：立陶宛正從「請玩家自我節制」，轉向「超過一個不算高的月支出數字，就請拿出證明」。500 歐元是不是劃對了線，未來幾年還會吵下去；但這條線如今劃在 500 而不是 20,000，已經說明 Seimas 這次是認真的。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/europe/2026/12/18/lithuania-500-check/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Lithuania has advanced plans to introduce affordability controls on gambling spend, to be applied as a safety mechanism of the government’s ongoing overhaul of the Republic’s Gambling Law of 2011. On Wednesday, the Seimas (Parliament) ministers approved a motion to introduce a €500 monthly spend gambling-check threshold, branded as an affordability control on gambling licences. […]",
+        "500 欧元，还是 20,000 欧元？这实际上就是立陶宛国会面前的问题，而答案明确落在比较小的那个数字上。国会 Seimas 周三（12 月 16 日）通过动议，支持以每月支出 500 欧元作为博彩负担能力核查的触发门槛，把政府原提案的 20,000 欧元一口气砍掉 97.5%。",
+        "这项措施是立陶宛修订 2011 年《博彩法》大改革中的安全机制。门槛由 Seimas 预算与财政委员会起草，将成为修法修正案的一部分，改革预计 2029 年全面适用。以下把数字逐一拆开来看。",
+        "## 500 欧元是支出上限吗？",
+        "不是——而这个区别正是整套设计的核心。500 欧元是财政部建议的统一标准，适用于立陶宛全部 12 张博彩牌照；它是触发点，不是天花板。每月支出超过 500 欧元的人必须申报收入，能证明自己财务能力足以支撑支出者，仍然可以花得更多。",
+        "## 为什么是 500，不是 20,000？",
+        "委员会主席 Algirdas Sysas 以平均月薪约 1,500 欧元为背景辩护这个数字：“人要生活、养家、付房租、上班、穿衣……我们提议让他可以输掉三分之一薪水；可以输更多，但从 500 欧元起，他应该申报自己有这份收入。”照这个算法，20,000 欧元的门槛几乎拦不到任何人；500 欧元拦下的，则是损失开始跟房租抢钱的那个点。换句话说，核查的重点不是阻止所有人花钱，而是把“花超过负担”这件事，从事后才发现的悲剧，提前变成事前就要回答的问题。",
+        "## 由谁负责核查？",
+        "持牌运营商。当客人设立或提高每月存款限额时，运营商须直接负责评估该客人的财务状况。这把举证责任放进投注站和 App 里，而不是让“负担能力”只停留在法条里的口号。",
+        "## 什么时候开始实施？",
+        "分阶段推进，且仍待进一步批准。强制负担能力评估预定自 2027 年 11 月 1 日起实施；强制博彩卡与无现金支付则自 2029 年 7 月 1 日起，比原订延后六个月，给运营商适应时间。同一天起，实体场所须符合新的场所要求，包括独立的对外入口。委员会也建议，宾果厅可设于商店与购物中心内，与投注站、老虎机场并列。",
+        "改革仍待进一步审议，国会表决预计在 2027 年春季。运营商、玩家团体与主张加强负担能力管控的一方，在最终文本定案前都还有发言机会，收入如何申报、如何核查的细节也仍可能调整。但方向已经定下：立陶宛正从“请玩家自我节制”，转向“超过一个不算高的月支出数字，就请拿出证明”。500 欧元是不是划对了线，未来几年还会吵下去；但这条线如今划在 500 而不是 20,000，已经说明 Seimas 这次是认真的。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/europe/2026/12/18/lithuania-500-check/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/28975994/"
   },
   {
     "slug": "pochettino-happy-with-rashford-talks-over-nightclub-appearance",
@@ -920,9 +1013,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-18",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/6754996/pexels-photo-6754996.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo",
     "sourceName": "BBC Sport",
@@ -931,8 +1024,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Pochettino happy with Rashford talks over nightclub appearance",
-      "zh-TW": "Pochettino happy with Rashford talks over nightclub appearance",
-      "zh-CN": "Pochettino happy with Rashford talks over nightclub appearance"
+      "zh-TW": "波切蒂諾談拉什福德夜店風波：那次私下對話令我滿意",
+      "zh-CN": "波切蒂诺谈拉什福德夜店风波：那次私下对话令我满意"
     },
     "kicker": {
       "en": "LATEST",
@@ -940,24 +1033,55 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Manchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford.",
-      "zh-TW": "Manchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford.",
-      "zh-CN": "Manchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford."
+      "en": "Marcus Rashford was first into Mauricio Pochettino's office on Tuesday, and the Manchester United manager says their private conversation left him satisfied.",
+      "zh-TW": "週二回到訓練基地，拉什福德第一個走進波切蒂諾的辦公室；曼聯主帥說，那次私下談話令他滿意。",
+      "zh-CN": "周二回到训练基地，拉什福德第一个走进波切蒂诺的办公室；曼联主帅说，那次私下谈话令他满意。"
     },
     "body": {
       "en": [
-        "Manchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford.",
+        "On Tuesday morning at Carrington, the first player through Mauricio Pochettino's office door was Marcus Rashford. There was no public dressing-down and no attempt to turn a nightclub photograph into a disciplinary drama. Instead, the Manchester United manager chose a closed door, a direct conversation and, afterwards, a deliberately calm verdict: he was happy with how the talks had gone. For a club sitting 19th and searching for stability, the method itself sent a message about how standards will be handled.",
+        "## Sunday: a comeback inside a defeat",
+        "Rashford's week had begun with a return that should have carried a different feeling. After two months out with a hip problem, the 29-year-old came on in the second half away to bottom club Crystal Palace and set up Bryan Mbeumo's goal. Yet United still lost 2-1 and sit 19th, second from bottom, so even a productive comeback arrived wrapped in another damaging result for a side short of momentum.",
+        "## Monday: the photograph, but no rule broken",
+        "Then came the image that shifted attention away from football: Rashford photographed at a London nightclub at 3.30am on Monday. Pochettino was clear that this did not amount to a breach. United had played on Sunday, Monday was a day off for the whole squad and training resumed on Tuesday. The issue, in the manager's framing, was not punishment for breaking a rule that had not been broken.",
+        "## Tuesday: face to face in the office",
+        "\"I called him in to talk, it was a good, private conversation and I am happy with that conversation, that is it,\" Pochettino said. He stressed why speaking face to face matters: noise from outside can create a problem, but a player still has to perform, prepare properly and be part of the discipline and rules of the team. The message was firm without being theatrical.",
+        "That balance sits at the centre of the plan Pochettino described. United are trying to change habits and mentality, not simply to catch individuals out, and the aim is to help Rashford perform. Everyone, he said, must be united, contribute their quality and respect rules built together. It is a culture argument as much as a selection one: standards only work when players recognise them as shared.",
+        "## A history that makes optics matter",
+        "Rashford's past explains why a legally harmless night out still draws scrutiny. In October 2023 he partied at a nightclub hours after a heavy Manchester derby defeat, which then manager Erik ten Hag called unacceptable, and in December 2022 he was benched by Ten Hag for missing a team meeting. Pochettino did not reopen those episodes, but they form the background against which supporters judge every new photograph.",
+        "The next test comes quickly, away to league leaders Arsenal on Sunday at 16:30 GMT. Pochettino has also used a week without a midweek match to hold individual talks with several players, making Rashford's meeting part of a wider reset rather than a singled-out sanction. Whether that quieter method works will be judged where Pochettino wants it judged: in preparation, discipline and performance on the pitch.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Manchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford.",
+        "週二早上回到卡靈頓訓練基地，第一個走進波切蒂諾辦公室的球員是拉什福德。沒有公開訓斥，也沒有把一張夜店照片擴大成紀律事件；曼聯主帥選擇關上門直接談，談完之後只給出一個刻意平靜的結論：他對這次談話感到滿意。對一支排名倒數第二、急需穩住更衣室的球隊來說，處理方式本身就是訊息，也讓外界看到他想建立的紀律文化：先把話說清楚，再要求球員用行動回應，而不是靠公開懲罰製造聲量。",
+        "## 週日：復出助攻，卻換來另一場敗仗",
+        "這一切的起點原本應該是復出。因髖部問題缺陣兩個月後，29歲的拉什福德週日客場對墊底的水晶宮下半場替補登場，並助攻姆貝烏莫進球，證明自己仍能改變比賽節奏。但曼聯最終1比2落敗，排名第19，只比墊底高一位。於是一次本可帶來希望的回歸，又被另一場傷士氣的失利蓋過。",
+        "## 週一凌晨三點半：照片出現，但沒有違規",
+        "接著焦點被場外畫面搶走：拉什福德被拍到週一凌晨3點30分出現在倫敦一家夜店。波切蒂諾把時間線說得很清楚，週日比賽、週一全隊休假、週二恢復訓練，因此這並不構成違規。他沒有假裝照片不存在，也沒有順著外界情緒把休假日的行程寫成犯錯，這條界線劃得相當明確，也避免把紀律變成看風向辦事；若規則可以隨輿論伸縮，球員反而無所適從，更衣室的信任也會被一點點磨掉。",
+        "## 週二辦公室裡：面對面把話說完",
+        "「我叫他來談，那是一次很好的、私下的談話，我對那次談話感到滿意，就是這樣。」波切蒂諾如此形容。他特別強調面對面溝通的重要：外界可以製造問題，但球員仍要上場表現、做好準備，並成為球隊紀律與規則的一部分。語氣不重，意思卻沒有含糊，該守的標準一樣不少。",
+        "這正是他口中改變計畫的核心。球隊正在調整習慣與心態，目的不是抓人把柄，而是幫助拉什福德發揮；所有人要團結、貢獻自己的品質，同時尊重共同建立的規則。當規則被說成「共同建立」，紀律就不再只是主帥單方面的命令，而是更衣室必須一起承擔的約定。",
+        "## 為什麼一張照片仍會被放大",
+        "拉什福德的過去，讓這類畫面很難被當成小事。2023年10月，他在曼市德比慘敗後數小時去夜店派對，當時主帥滕哈格直言「不可接受」；2022年12月，他也曾因錯過球隊會議被滕哈格放在板凳。波切蒂諾沒有翻舊帳，但球迷看待新照片時，腦中浮現的正是這些前例。",
+        "下一道考驗來得很快，曼聯週日將客場挑戰榜首兵工廠，英國時間16時30分開球。本週沒有週中比賽，波切蒂諾也把握訓練時間與多名球員個別談話，讓拉什福德這次會面成為整體調整的一部分，而非單獨懲處。這種低調處理能否奏效，最終仍要看球員的準備、紀律，以及在場上交出的表現。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Manchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford.",
+        "周二早上回到卡灵顿训练基地，第一个走进波切蒂诺办公室的球员是拉什福德。没有公开训斥，也没有把一张夜店照片扩大成纪律事件；曼联主帅选择关上门直接谈，谈完之后只给出一个刻意平静的结论：他对这次谈话感到满意。对一支排名倒数第二、急需稳住更衣室的球队来说，处理方式本身就是信号，也让外界看到他想建立的纪律文化：先把话说清楚，再要求球员用行动回应，而不是靠公开惩罚制造声量。",
+        "## 周日：复出助攻，却换来另一场败仗",
+        "这一切的起点原本应该是复出。因髋部问题缺阵两个月后，29岁的拉什福德周日客场对垫底的水晶宫下半场替补登场，并助攻姆贝乌莫进球，证明自己仍能改变比赛节奏。但曼联最终1比2落败，排名第19，只比垫底高一位。于是一次本可带来希望的回归，又被另一场伤士气的失利盖过。",
+        "## 周一凌晨三点半：照片出现，但没有违规",
+        "接着焦点被场外画面抢走：拉什福德被拍到周一凌晨3点30分出现在伦敦一家夜店。波切蒂诺把时间线说得很清楚，周日比赛、周一全队休假、周二恢复训练，因此这并不构成违规。他没有假装照片不存在，也没有顺着外界情绪把休假日的行程写成犯错，这条界线划得相当明确，也避免把纪律变成看风向办事；若规则可以随舆论伸缩，球员反而无所适从，更衣室的信任也会被一点点磨掉。",
+        "## 周二办公室里：面对面把话说完",
+        "“我叫他来谈，那是一次很好的、私下的谈话，我对那次谈话感到满意，就是这样。”波切蒂诺如此形容。他特别强调面对面沟通的重要：外界可以制造问题，但球员仍要上场表现、做好准备，并成为球队纪律与规则的一部分。语气不重，意思却没有含糊，该守的标准一样不少。",
+        "这正是他口中改变计划的核心。球队正在调整习惯与心态，目的不是抓人把柄，而是帮助拉什福德发挥；所有人要团结、贡献自己的品质，同时尊重共同建立的规则。当规则被说成“共同建立”，纪律就不再只是主帅单方面的命令，而是更衣室必须一起承担的约定。",
+        "## 为什么一张照片仍会被放大",
+        "拉什福德的过去，让这类画面很难被当成小事。2023年10月，他在曼市德比惨败后数小时去夜店派对，当时主帅滕哈格直言“不可接受”；2022年12月，他也曾因错过球队会议被滕哈格放在替补席。波切蒂诺没有翻旧账，但球迷看待新照片时，脑中浮现的正是这些前例。",
+        "下一道考验来得很快，曼联周日将客场挑战榜首阿森纳，英国时间16时30分开球。本周没有周中比赛，波切蒂诺也把握训练时间与多名球员个别谈话，让拉什福德这次会面成为整体调整的一部分，而非单独惩处。这种低调处理能否奏效，最终仍要看球员的准备、纪律，以及在场上交出的表现。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/6754996/"
   },
   {
     "slug": "ferrari-fire-head-of-track-engineering-togninalli",
@@ -965,9 +1089,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-18",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/7821761/pexels-photo-7821761.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/11202308/pexels-photo-11202308.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo",
     "sourceName": "BBC Sport",
@@ -976,8 +1100,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Ferrari fire head of track engineering Togninalli",
-      "zh-TW": "Ferrari fire head of track engineering Togninalli",
-      "zh-CN": "Ferrari fire head of track engineering Togninalli"
+      "zh-TW": "法拉利再震盪：賽道工程主管托尼納利遭解雇",
+      "zh-CN": "法拉利再震荡：赛道工程主管托尼纳利遭解雇"
     },
     "kicker": {
       "en": "LATEST",
@@ -985,24 +1109,55 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Ferrari fire Matteo Togninalli from his position as head of track engineering.",
-      "zh-TW": "Ferrari fire Matteo Togninalli from his position as head of track engineering.",
-      "zh-CN": "Ferrari fire Matteo Togninalli from his position as head of track engineering."
+      "en": "A week after Frederic Vasseur resigned, Ferrari have dismissed long-serving track engineering chief Matteo Togninalli as Benedetto Vigna reshapes the team.",
+      "zh-TW": "瓦瑟爾辭職一週後，法拉利再解雇效力多年的賽道工程主管托尼納利，維尼亞的整頓仍在進行。",
+      "zh-CN": "瓦塞尔辞职一周后，法拉利再解雇效力多年的赛道工程主管托尼纳利，维尼亚的整顿仍在进行。"
     },
     "body": {
       "en": [
-        "Ferrari fire Matteo Togninalli from his position as head of track engineering.",
+        "One senior departure in a week can be presented as a personal decision. A second, only days later, looks like a clear-out. Ferrari team principal Frederic Vasseur resigned on Monday for personal reasons after four years in charge, and by Friday the team had also dismissed Matteo Togninalli, their head of track engineering for around a decade. The decision was taken by chief executive Benedetto Vigna.",
+        "## Vigna takes charge, then starts asking questions",
+        "Vigna has stepped in as interim team principal, with Vasseur leaving after guiding Ferrari to second in this year's constructors' championship. At the team's Christmas lunch on Wednesday, Vigna said he was speaking to people at every level of the factory to understand how the team could be in the best possible shape. It was framed as listening, but the sequence that followed was decisive.",
+        "He first interviewed the first layer of executives who had reported to Vasseur, then spoke to the people beneath them, with those conversations finishing on Thursday. Togninalli's name, it is understood, came up repeatedly during that internal review, particularly when Vigna asked what was limiting the smooth running of the team. By the end of the week, listening had turned into removal.",
+        "## A short statement and no successor",
+        "Ferrari's public words on Friday were brief: \"Scuderia Ferrari HP announces that Matteo Togninalli has ended his collaboration with Ferrari. The team thanks Matteo for his contribution over many years and wishes him well for the future.\" No reason was given and no replacement was named, leaving one of the most operationally sensitive jobs in the team formally vacant.",
+        "Togninalli, 49, was no recent arrival. He joined Ferrari in 2005, starting in the factory's remote garage, became a vehicle dynamics engineer in 2008 and head of race performance engineering in 2010. From 2015/16 he led track engineering, coordinating the technical activity at the circuit across a race weekend. Removing him therefore cuts into institutional memory as well as the current structure.",
+        "## Race operations under the microscope",
+        "The timing cannot be separated from Ferrari's 2026 season, in which repeated operational errors in race management became a defining weakness. Italian media had speculated about friction between Togninalli and Lewis Hamilton, but the decision is understood not to be related to Hamilton, who was not involved. Vigna, instead, has emphasised teamwork and concluded that this area needed change.",
+        "Who replaces him may depend on the larger appointment still to come. Ferrari could promote from within, or wait until a new team principal is confirmed and let that person shape the structure. That choice matters: an internal appointment would signal continuity beneath the upheaval, while waiting would admit that the next leader must own the rebuild from the pit wall outward.",
+        "Pre-season testing for 2027 runs from 24 to 27 February in Bahrain, so the clock is already audible. Rumoured candidates for team principal include Aprilia MotoGP chief executive Massimo Rivola, formerly Ferrari's sporting director, the head of Ferrari's sports car division Antonello Coletta, and former Red Bull principal Christian Horner. For now, though, Vigna is the man making the calls, and Togninalli's exit shows how quickly he is making them.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Ferrari fire Matteo Togninalli from his position as head of track engineering.",
+        "一週之內一位高層離開，還可以說是個人決定；幾天後再走一位，就更像一場整頓。法拉利領隊瓦瑟爾週一以個人理由辭職，結束四年任期；到了週五，車隊又解雇擔任賽道工程主管約十年的托尼納利。做出決定的，是執行長維尼亞，而他顯然不打算讓檢討停留在口頭。",
+        "## 維尼亞暫代領隊，隨即展開訪談",
+        "瓦瑟爾離開時，法拉利今年拿下車隊年度第二，維尼亞暫代領隊一職。週三車隊聖誕午餐上，他表示正與工廠各層級人員談話，了解如何讓車隊處於最佳狀態。表面上是傾聽，實際節奏卻很快：先訪談原本向瓦瑟爾匯報的第一層高管，再往下訪談其下屬，談話週四結束。",
+        "在這輪內部檢視中，托尼納利的名字被反覆提及，尤其當維尼亞追問是什麼限制了車隊順暢運作時。換句話說，這不是某一次比賽失誤後的衝動處分，而是多個層級的聲音匯集後指向同一個位置。週四談話結束，週五人事決定公布，中間幾乎沒有留下緩衝。",
+        "## 聲明只有幾句，接任者仍是空白",
+        "法拉利週五的聲明相當簡短：「Scuderia Ferrari HP 宣布，托尼納利已結束與 Ferrari 的合作。車隊感謝 Matteo 多年來的貢獻，祝他未來一切順利。」聲明沒有說明原因，也沒有公布接任者。一個統籌比賽週末賽道技術活動的關鍵職位，就這樣暫時懸空。",
+        "現年49歲的托尼納利絕非新人。他2005年加入法拉利，從工廠的遠端車庫起步，2008年成為車輛動力學工程師，2010年擔任賽事性能工程主管，2015/2016年起出任賽道工程主管。解雇這樣一位老將，動到的不只是組織圖上的一個格子，也包括多年累積的運作記憶與人脈。",
+        "## 比賽操作失誤，成了檢討焦點",
+        "這個時間點很難與2026賽季切割，法拉利今年多次出現比賽管理操作失誤，幾乎成了車隊的標籤。義大利媒體曾揣測托尼納利與漢米爾頓有摩擦，但消息指這次決定與漢米爾頓無關，他也未參與其中。維尼亞強調的是團隊合作，並認定這個領域需要改變。",
+        "接任人選可能由內部產生，也可能等新領隊確定後再決定。兩條路代表不同訊號：內部晉升意味著在震盪之下保留連續性；等新領隊定奪，則承認重建的權力應交到下一任領導者手上。無論哪一種，賽道工程都已成為這場整頓最先被點名的地方。",
+        "2027賽季季前測試將於2月24至27日在巴林舉行，時間並不寬裕。新領隊人選傳聞包括 Aprilia MotoGP 執行長里沃拉，他曾任法拉利體育總監；法拉利跑車部門主管科萊塔；以及前紅牛領隊霍納。傳聞歸傳聞，眼前真正拍板的人是維尼亞，而托尼納利的離開已經說明，他出手的速度比外界預期更快。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Ferrari fire Matteo Togninalli from his position as head of track engineering.",
+        "一周之内一位高层离开，还可以说是个人决定；几天后再走一位，就更像一场整顿。法拉利领队瓦塞尔周一以个人理由辞职，结束四年任期；到了周五，车队又解雇担任赛道工程主管约十年的托尼纳利。做出决定的，是首席执行官维尼亚，而他显然不打算让检讨停留在口头。",
+        "## 维尼亚暂代领队，随即展开访谈",
+        "瓦塞尔离开时，法拉利今年拿下车队年度第二，维尼亚暂代领队一职。周三车队圣诞午餐上，他表示正与工厂各层级人员谈话，了解如何让车队处于最佳状态。表面上是倾听，实际节奏却很快：先访谈原本向瓦塞尔汇报的第一层高管，再往下访谈其下属，谈话周四结束。",
+        "在这轮内部检视中，托尼纳利的名字被反复提及，尤其当维尼亚追问是什么限制了车队顺畅运作时。换句话说，这不是某一次比赛失误后的冲动处分，而是多个层级的声音汇集后指向同一个位置。周四谈话结束，周五人事决定公布，中间几乎没有留下缓冲。",
+        "## 声明只有几句，接任者仍是空白",
+        "法拉利周五的声明相当简短：“Scuderia Ferrari HP 宣布，托尼纳利已结束与 Ferrari 的合作。车队感谢 Matteo 多年来的贡献，祝他未来一切顺利。”声明没有说明原因，也没有公布接任者。一个统筹比赛周末赛道技术活动的关键职位，就这样暂时悬空。",
+        "现年49岁的托尼纳利绝非新人。他2005年加入法拉利，从工厂的远程车库起步，2008年成为车辆动力学工程师，2010年担任赛事性能工程主管，2015/2016年起出任赛道工程主管。解雇这样一位老将，动到的不只是组织图上的一个格子，也包括多年积累的运作记忆与人脉。",
+        "## 比赛操作失误，成了检讨焦点",
+        "这个时间点很难与2026赛季切割，法拉利今年多次出现比赛管理操作失误，几乎成了车队的标签。意大利媒体曾揣测托尼纳利与汉密尔顿有摩擦，但消息指这次决定与汉密尔顿无关，他也未参与其中。维尼亚强调的是团队合作，并认定这个领域需要改变。",
+        "接任人选可能由内部产生，也可能等新领队确定后再决定。两条路代表不同信号：内部晋升意味着在震荡之下保留连续性；等新领队定夺，则承认重建的权力应交到下一任领导者手上。无论哪一种，赛道工程都已成为这场整顿最先被点名的地方。",
+        "2027赛季季前测试将于2月24至27日在巴林举行，时间并不宽裕。新领队人选传闻包括 Aprilia MotoGP 首席执行官里沃拉，他曾任法拉利体育总监；法拉利跑车部门主管科莱塔；以及前红牛领队霍纳。传闻归传闻，眼前真正拍板的人是维尼亚，而托尼纳利的离开已经说明，他出手的速度比外界预期更快。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/11202308/"
   },
   {
     "slug": "the-vulnerability-of-liverpool-s-new-cult-hero",
@@ -1010,9 +1165,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-18",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/36663499/pexels-photo-36663499.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1400&h=800",
+    "image": "https://images.pexels.com/photos/12153268/pexels-photo-12153268.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko",
     "sourceName": "BBC Sport",
@@ -1021,8 +1176,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "The vulnerability of Liverpool's new cult hero",
-      "zh-TW": "The vulnerability of Liverpool's new cult hero",
-      "zh-CN": "The vulnerability of Liverpool's new cult hero"
+      "zh-TW": "利物浦新寵阿勞霍：繃帶包住的腳踝，與說不出口的脆弱",
+      "zh-CN": "利物浦新宠阿劳霍：绷带包住的脚踝，与说不出口的脆弱"
     },
     "kicker": {
       "en": "LATEST",
@@ -1030,69 +1185,58 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Ronald Araujo's parents would wrap cloth bandages around his ankles to stop him being kicked, now he's becoming a favourite at Liverpool.",
-      "zh-TW": "Ronald Araujo's parents would wrap cloth bandages around his ankles to stop him being kicked, now he's becoming a favourite at Liverpool.",
-      "zh-CN": "Ronald Araujo's parents would wrap cloth bandages around his ankles to stop him being kicked, now he's becoming a favourite at Liverpool."
+      "en": "Ronald Araujo has quickly won over Anfield, but the defender's journey from Rivera to Liverpool has carried a quieter, harder struggle.",
+      "zh-TW": "阿勞霍很快贏得安菲爾德球迷的心，但他從里韋拉走到利物浦的路上，還有一段更安靜、更艱難的掙扎。",
+      "zh-CN": "阿劳霍很快赢得安菲尔德球迷的心，但他从里韦拉走到利物浦的路上，还有一段更安静、更艰难的挣扎。"
     },
     "body": {
       "en": [
-        "Ronald Araujo's parents would wrap cloth bandages around his ankles to stop him being kicked, now he's becoming a favourite at Liverpool.",
+        "At 13, Ronald Araujo was playing senior football for Huracan de Rivera, a tall boy among grown men, kicked for an entire match. His parents and club staff wrapped his ankles in cloth bandages, where the blows landed most often. He says he was not afraid; he understood why, and kept playing.",
+        "## A bottle of soda and a ball he slept with",
+        "Araujo grew up in Rivera, on Uruguay's border with Brazil, playing on small pitches and in the street against older cousins and neighbours, winners taking home a bottle of soda. Toes split against the ground and the game went on. His mother spent a lot on his first proper ball; he slept with it nightly.",
+        "He began as a forward; his idol remains Ronaldinho, a clue to the joy beneath the defending. Home was hard: his grandmother helped care for the brothers, his father left for work two weeks at a time, his mother cleaned houses, and sometimes there was not enough food.",
+        "His parents sent him to football to keep him off the street and give him purpose, teaching him courage, persistence and gratitude, even for a piece of bread. Those lessons travelled with him, though for years the road kept sending him back.",
+        "## Always going home, until he finally left",
+        "Teenage trials with capital clubs always ended the same way: home again, unsure whether they wanted him, his mother saying he was too young. \"I always worked hard, yet I always went home,\" At 17 he finally left, crediting his mother.",
+        "Capital life was austere: training with Rentistas in Las Piedras meant rising at 5am, two or three buses each way, and most of his 500-peso weekly wage spent on fares. At Barcelona he passed 200 appearances and won three La Liga titles, shrugging off claims he lacked \"Barca DNA\".",
+        "## The embrace Anfield understood",
+        "Liverpool supporters have taken to him quickly. Scoring in the 2-2 comeback draw with Villarreal, from 2-0 down, he leapt into the crowd; he experiences football \"very passionately, good and bad\". A young girl who missed that embrace was later given her hug by the club; her family campaigns for type 1 diabetes.",
+        "Behind that openness sits vulnerability. Araujo kept everything inside from childhood; his father rarely showed emotion, and where he comes from you simply keep going. For about a year something felt wrong, at home and on the pitch, and for over a year he relied on sleeping pills.",
+        "His wife hid the pills; they argued, because he needed them to sleep. A month away from playing, plus faith, family and professional help, followed. \"I realised I am not alone; we need to talk more about these things,\" His father, who never discussed such matters, supported him and wanted only his happiness. Araujo now feels stronger than before — a different kind of courage from the bandaged boy of Rivera. It is also why his popularity at Anfield feels like more than a honeymoon: supporters are responding not only to the defender who throws himself into duels, but to the honesty of a man willing to say that the armour sometimes failed him, and that asking for help was part of surviving it.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Ronald Araujo's parents would wrap cloth bandages around his ankles to stop him being kicked, now he's becoming a favourite at Liverpool.",
+        "13歲那年，阿勞霍已經為里韋拉颶風一線隊出賽。一個高個子男孩站在大人之間，整場比賽不斷被踢；賽前，父母與球會人員會用布繃帶包住他的腳踝，因為那裡最常挨踢。他說自己並不害怕，他知道原因，然後繼續踢。那畫面幾乎濃縮了他的人生：先忍住，再往前。",
+        "## 一瓶汽水，與抱著睡的那顆球",
+        "阿勞霍出身烏拉圭與巴西邊境小鎮里韋拉，小時候在小球場和街頭跟年長的表親、鄰居踢球，贏的人得到一瓶汽水。腳趾踢到地面破了，比賽還是繼續。媽媽花了不少錢買下他的第一顆好球，他每晚抱著那顆球睡覺。對當時的他來說，足球不是消遣，是珍貴得要守在身邊的東西。",
+        "他原本踢前鋒，偶像至今仍是羅納迪尼奧，強悍防守底下藏著的快樂，大概就從那裡來。家境卻很清寒：奶奶在附近照顧兄弟，父親一次離家工作兩週、週末才回家，母親幫人打掃房子，有時食物不夠。父母送他踢球，是想讓他遠離街頭、找到目標。",
+        "他們教他勇敢、有勇氣、永不放棄、不要害怕，也教他感恩，哪怕只是一塊麵包。這些話陪他走了很遠，只是少年時代的路，總像在把他往回推。去首都球會試訓，他一次次回家，不知道對方是否想留下他，母親總說他還太年輕。",
+        "## 一直回家的人，17歲終於離家",
+        "「我一直努力，卻總是回家。」他這樣形容那段挫折。直到17歲，他終於離開家鄉，而他把功勞歸給母親。首都生活並不浪漫：在拉斯皮耶德拉斯的倫蒂斯塔斯訓練，凌晨5點起床，來回要搭兩三班公車，週薪500披索大半花在車資上，剩下的日子只能自己撐。",
+        "後來在巴塞隆納，他出賽超過200場、拿下三座西甲冠軍。剛到時有人說他沒有「巴薩 DNA」，他並不在乎別人的想法。這種不在乎曾經是盔甲，讓一個邊境小鎮的男孩在豪門站穩；但盔甲穿久了，也可能讓人忘了怎麼開口求助。",
+        "## 跳進球迷群的那個擁抱",
+        "在利物浦，他很快贏得安菲爾德球迷的心。對比利亞雷亞爾從0比2落後追成2比2，他進球後跳進球迷群慶祝，說自己「非常熱情地體驗足球，好壞都是」。一名錯過擁抱的小女孩，球會特地安排兩人見面補上擁抱；她的家人正為第一型糖尿病倡議。球迷愛的，正是這份不設防。",
+        "脆弱藏在這份熱情背後。阿勞霍自小把一切放在心裡，父親很少表達情緒，在他的家鄉，人就是一直往前。近一年他感覺不對勁，在家與妻女相處時如此，踢球時也是。他首次公開說，自己超過一年靠安眠藥入睡，妻子甚至把藥藏起來，兩人為此爭吵，因為他說：「我需要它們才能睡。」",
+        "他停賽一個月，靠信仰、家人與專業人士的幫助慢慢走出來。「我意識到我並不孤單，我們需要多談這些。」他說。父親是鄉下人，從不談這種事，卻支持他的決定，只希望他快樂。阿勞霍現在自認比以往更強壯。對那個腳踝包著布繃帶的男孩而言，真正的勇敢，或許正是學會把痛說出口。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Ronald Araujo's parents would wrap cloth bandages around his ankles to stop him being kicked, now he's becoming a favourite at Liverpool.",
+        "13岁那年，阿劳霍已经为里韦拉飓风一线队出赛。一个高个子男孩站在大人之间，整场比赛不断被踢；赛前，父母与俱乐部人员会用布绷带包住他的脚踝，因为那里最常挨踢。他说自己并不害怕，他知道原因，然后继续踢。那画面几乎浓缩了他的人生：先忍住，再往前。",
+        "## 一瓶汽水，与抱着睡的那颗球",
+        "阿劳霍出身乌拉圭与巴西边境小镇里韦拉，小时候在小球场和街头跟年长的表亲、邻居踢球，赢的人得到一瓶汽水。脚趾踢到地面破了，比赛还是继续。妈妈花了不少钱买下他的第一颗好球，他每晚抱着那颗球睡觉。对当时的他来说，足球不是消遣，是珍贵得要守在身边的东西。",
+        "他原本踢前锋，偶像至今仍是罗纳尔迪尼奥，强悍防守底下藏着的快乐，大概就从那里来。家境却很清寒：奶奶在附近照顾兄弟，父亲一次离家工作两周、周末才回家，母亲帮人打扫房子，有时食物不够。父母送他踢球，是想让他远离街头、找到目标。",
+        "他们教他勇敢、有勇气、永不放弃、不要害怕，也教他感恩，哪怕只是一块面包。这些话陪他走了很远，只是少年时代的路，总像在把他往回推。去首都俱乐部试训，他一次次回家，不知道对方是否想留下他，母亲总说他还太年轻。",
+        "## 一直回家的人，17岁终于离家",
+        "“我一直努力，却总是回家。”他这样形容那段挫折。直到17岁，他终于离开家乡，而他把功劳归给母亲。首都生活并不浪漫：在拉斯皮耶德拉斯的伦蒂斯塔斯训练，凌晨5点起床，来回要搭两三班公交车，周薪500比索大半花在车费上，剩下的日子只能自己撑。",
+        "后来在巴塞罗那，他出赛超过200场、拿下三座西甲冠军。刚到时有人说他没有“巴萨 DNA”，他并不在乎别人的想法。这种不在乎曾经是盔甲，让一个边境小镇的男孩在豪门站稳；但盔甲穿久了，也可能让人忘了怎么开口求助。",
+        "## 跳进球迷群的那个拥抱",
+        "在利物浦，他很快赢得安菲尔德球迷的心。对比利亚雷亚尔从0比2落后追成2比2，他进球后跳进球迷群庆祝，说自己“非常热情地体验足球，好坏都是”。一名错过拥抱的小女孩，俱乐部特地安排两人见面补上拥抱；她的家人正为1型糖尿病倡议。球迷爱的，正是这份不设防。",
+        "脆弱藏在这份热情背后。阿劳霍自小把一切放在心里，父亲很少表达情绪，在他的家乡，人就是一直往前。近一年他感觉不对劲，在家与妻女相处时如此，踢球时也是。他首次公开说，自己超过一年靠安眠药入睡，妻子甚至把药藏起来，两人为此争吵，因为他说：“我需要它们才能睡。”",
+        "他停赛一个月，靠信仰、家人与专业人士的帮助慢慢走出来。“我意识到我并不孤单，我们需要多谈这些。”他说。父亲是乡下人，从不谈这种事，却支持他的决定，只希望他快乐。阿劳霍现在自认比以往更强壮。对那个脚踝包着布绷带的男孩而言，真正的勇敢，或许正是学会把痛说出口。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
-  },
-  {
-    "slug": "isle-of-man-executives-face-personal-50-000-aml-fines-as-licence-exi",
-    "category": "slots-games",
-    "featured": false,
-    "breaking": false,
-    "date": "2026-12-18",
-    "readTime": 1,
-    "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/14317218/pexels-photo-14317218.jpeg?auto=compress&cs=tinysrgb&w=1400",
-    "affiliateId": "888casino",
-    "sourceUrl": "https://casinobeats.com/2026/12/18/isle-of-man-executives-face-personal-50000-aml-fines-as-licence-exits-need-gsc-approval/",
-    "sourceName": "CasinoBeats",
-    "tags": [
-      "slots-games"
-    ],
-    "title": {
-      "en": "Isle of Man executives face personal £50,000 AML fines as licence exits need GSC approval",
-      "zh-TW": "Isle of Man executives face personal £50,000 AML fines as licence exits need GSC approval",
-      "zh-CN": "Isle of Man executives face personal £50,000 AML fines as licence exits need GSC approval"
     },
-    "kicker": {
-      "en": "LATEST",
-      "zh-TW": "即時快訊",
-      "zh-CN": "即时快讯"
-    },
-    "excerpt": {
-      "en": "Since 16 December, Isle of Man gambling executives can be fined personally for their firm's anti-money-laundering failures, and online licensees can no longer leave without the regulator's sign-off. The changes put individual directors at risk in a key...",
-      "zh-TW": "Since 16 December, Isle of Man gambling executives can be fined personally for their firm's anti-money-laundering failures, and online licensees can no longer leave without the regulator's sign-off. The changes put individual directors at risk in a key...",
-      "zh-CN": "Since 16 December, Isle of Man gambling executives can be fined personally for their firm's anti-money-laundering failures, and online licensees can no longer leave without the regulator's sign-off. The changes put individual directors at risk in a key..."
-    },
-    "body": {
-      "en": [
-        "Since 16 December, Isle of Man gambling executives can be fined personally for their firm's anti-money-laundering failures, and online licensees can no longer leave without the regulator's sign-off. The changes put individual directors at risk in a key licensing base for UK-facing online casino and poker operators and B2B suppliers. The post Isle of Man executives face personal £50,000 AML fines as licence exits need GSC approval appeared first on CasinoBeats .",
-        "<div class=\"article-callout\">Reference: <a href=\"https://casinobeats.com/2026/12/18/isle-of-man-executives-face-personal-50000-aml-fines-as-licence-exits-need-gsc-approval/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats original report →</a></div>"
-      ],
-      "zh-TW": [
-        "Since 16 December, Isle of Man gambling executives can be fined personally for their firm's anti-money-laundering failures, and online licensees can no longer leave without the regulator's sign-off. The changes put individual directors at risk in a key licensing base for UK-facing online casino and poker operators and B2B suppliers. The post Isle of Man executives face personal £50,000 AML fines as licence exits need GSC approval appeared first on CasinoBeats .",
-        "<div class=\"article-callout\">參考資料：<a href=\"https://casinobeats.com/2026/12/18/isle-of-man-executives-face-personal-50000-aml-fines-as-licence-exits-need-gsc-approval/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文報導 →</a></div>"
-      ],
-      "zh-CN": [
-        "Since 16 December, Isle of Man gambling executives can be fined personally for their firm's anti-money-laundering failures, and online licensees can no longer leave without the regulator's sign-off. The changes put individual directors at risk in a key licensing base for UK-facing online casino and poker operators and B2B suppliers. The post Isle of Man executives face personal £50,000 AML fines as licence exits need GSC approval appeared first on CasinoBeats .",
-        "<div class=\"article-callout\">参考资料：<a href=\"https://casinobeats.com/2026/12/18/isle-of-man-executives-face-personal-50000-aml-fines-as-licence-exits-need-gsc-approval/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文报道 →</a></div>"
-      ]
-    }
+    "imageCredit": "https://www.pexels.com/photo/12153268/"
   },
   {
     "slug": "weekend-conversation-corner-december-18",
@@ -1100,9 +1244,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-18",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/12705128/pexels-photo-12705128.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/1796717/pexels-photo-1796717.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://focusgn.com/weekend-conversation-corner-2026-12-18",
     "sourceName": "Focus Gaming News",
@@ -1110,9 +1254,9 @@ window.ARTICLES_DATA = [
       "online-casino"
     ],
     "title": {
-      "en": "Weekend Conversation Corner – December, 18",
-      "zh-TW": "Weekend Conversation Corner – December, 18",
-      "zh-CN": "Weekend Conversation Corner – December, 18"
+      "en": "Weekend briefing: Europe redraws its gambling boundaries",
+      "zh-CN": "周末综述：欧洲同一周同时开放与收紧博彩边界",
+      "zh-TW": "週末綜述：歐洲同一週同時開放與收緊博弈邊界"
     },
     "kicker": {
       "en": "LATEST",
@@ -1120,24 +1264,46 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Welcome to another edition of the Focus Gaming News Weekend Conversation Corner, your quick breakdown of the week’s biggest global headlines. As we distil this whirlwind of events into a sharp, focused summary, we’ll highlight the pivotal stories that have...",
-      "zh-TW": "Welcome to another edition of the Focus Gaming News Weekend Conversation Corner, your quick breakdown of the week’s biggest global headlines. As we distil this whirlwind of events into a sharp, focused summary, we’ll highlight the pivotal stories that have...",
-      "zh-CN": "Welcome to another edition of the Focus Gaming News Weekend Conversation Corner, your quick breakdown of the week’s biggest global headlines. As we distil this whirlwind of events into a sharp, focused summary, we’ll highlight the pivotal stories that have..."
+      "en": "Austria and Finland are ending monopolies while the Netherlands, Germany and Azerbaijan tighten controls, and British research shows why self-exclusion can feed the black market.",
+      "zh-CN": "奥地利与芬兰结束垄断，荷兰、德国与阿塞拜疆却同步收紧；英国调查则显示，自我排除为何可能把玩家推向黑市。",
+      "zh-TW": "奧地利與芬蘭結束壟斷，荷蘭、德國與亞塞拜然卻同步收緊；英國調查則顯示，自我排除為何可能把玩家推向黑市。"
     },
     "body": {
       "en": [
-        "Welcome to another edition of the Focus Gaming News Weekend Conversation Corner, your quick breakdown of the week’s biggest global headlines. As we distil this whirlwind of events into a sharp, focused summary, we’ll highlight the pivotal stories that have shaped the narrative, influenced policies, and sparked conversations. Join us as we cut through the...",
+        "The same week produced two directions of travel. Some European governments are preparing to admit competing licensed operators after decades of monopoly. Others are discussing advertising bans, machine shutdowns, higher age limits and tougher action against unlicensed sites. The contradiction is only apparent. Legal supply is being widened in places, but the conditions attached to it are becoming stricter.",
+        "## Austria and Finland: monopolies make way for licences",
+        "Austria's Bundesrat has approved online gambling reform ending the Win2Day monopoly held by Casinos Austria. Competitive licensing replaces the old model from 1 January 2027, with the market due to go live that October and an official estimate of €467 million in additional revenue from 2026 to 2030. Entry will require at least €3 million in capital, tax clearance and compliance with player-protection rulings. Slot stakes are capped at €5, a break is mandatory after 90 minutes, and ISP blocking plus payment bans target unlicensed sites. Finland will replace its monopoly with licensing in July 2027. Interior ministry adviser Jukka Tukia says application volumes have far exceeded initial estimates, so regulatory resources must keep pace. High-channelisation games will remain exclusive, other products will open to competition, and Finland's Institute for Health and Welfare will monitor harm.",
+        "## Advertising, machines and age limits come under pressure",
+        "The Netherlands is considering a stricter perimeter: an expert group recommends a complete advertising ban, a minimum age of 21 and stronger technology oversight, with three reports now before parliament and a substantive government response expected by February 2027. In Germany's Hesse state, proposed rules would shut bar and restaurant gambling machines for six hours daily, tighten identity and age checks, require addiction-awareness training and oblige betting operators to verify the source of funds. Commercial expansion continues alongside the caution, however, as Casinos Austria International has won the Schleswig-Holstein casino tender for €105 million. Azerbaijan is moving differently again, considering a stronger online ban alongside regulated casinos on artificial islands, blocking duties for telecom providers and websites, a minimum age of 21, no tobacco products as prizes, and new land-based taxes including 850 manat a month per table and 170 manat per slot machine, plus a 5% levy.",
+        "## Britain's black-market warning sits underneath the reforms",
+        "Research involving BetBlocker users in Britain shows why licensing and enforcement must be designed together. Many people using unlicensed sites do not check for a Gambling Commission licence or do not know how. Most strikingly, 69% first turned offshore because they wanted to keep gambling after registering with GAMSTOP self-exclusion. A protection tool can therefore become a route into the black market when the illegal alternative remains easy to find. Some 84% had seen unlicensed promotion, often on Facebook or Instagram, though advertising was rarely the main reason for using those sites; the same share supported blocking websites and apps. Most had suffered serious harm and financial difficulty, while about two-thirds said BetBlocker helped them reduce or stop illegal-site use.",
+        "Europe is neither simply liberalising nor simply tightening. Austria and Finland are betting that licensed competition, backed by blocking and payments controls, can pull activity into view. Dutch and German proposals start with visibility and availability; Azerbaijan wants a contained land-based sector separated from a prohibited online market. The shared project is control of the perimeter. The harder question is what happens to people turned away at that perimeter: whether they stop, or reappear somewhere darker.",
         "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/weekend-conversation-corner-2026-12-18\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
       ],
       "zh-TW": [
-        "Welcome to another edition of the Focus Gaming News Weekend Conversation Corner, your quick breakdown of the week’s biggest global headlines. As we distil this whirlwind of events into a sharp, focused summary, we’ll highlight the pivotal stories that have shaped the narrative, influenced policies, and sparked conversations. Join us as we cut through the...",
+        "同一個星期，歐洲出現了兩個方向。一邊是政府準備結束維持多年的壟斷，讓持牌業者進場競爭；另一邊則是廣告禁令、機台強制關機、提高最低年齡，以及更強硬地封鎖無牌網站。表面上互相矛盾，實際訊號卻很清楚：合法供應可以擴大，附帶條件只會愈來愈嚴格。",
+        "## 奧地利與芬蘭：壟斷退場，牌照進場",
+        "奧地利聯邦參議院已批准線上博弈改革，Casinos Austria 旗下 Win2Day 的壟斷將告結束。競爭性牌照制度自 2027 年 1 月 1 日取代舊制，市場預計同年 10 月上線，官方估計 2026 至 2030 年可增加 4.67 億歐元收入。申請者須具備至少 300 萬歐元資本、稅務結清並遵守玩家保護裁定；老虎機每局上限 5 歐元，遊玩 90 分鐘須強制休息，政府也會以網路封鎖與付款禁令打擊無牌站。芬蘭將於 2027 年 7 月以牌照取代壟斷，內政部顧問 Jukka Tukia 指出申請量遠超最初估計，監管資源必須跟上。導流率高的遊戲保留專營、其他產品開放競爭，芬蘭健康與福利研究所將監測博弈傷害。",
+        "## 廣告、機台與年齡門檻同時被收緊",
+        "荷蘭正考慮更嚴格的邊界：專家小組建議全面禁止博弈廣告、最低年齡升至 21 歲並加強科技監管，三份報告已提交國會，政府預計 2027 年 2 月前實質回應。德國黑森邦擬規定酒吧與餐廳機台每日強制關機六小時，加強身分年齡查核與成癮意識培訓，並要求投注業者核實資金來源。收緊之際商業擴張並未停下，Casinos Austria International 已以 1.05 億歐元取得 Schleswig-Holstein 賭場經營標案。亞塞拜然則考慮加強線上禁令、同時規範人工島賭場，要求電信業者與網站封鎖虛擬賭場，最低年齡 21 歲、禁止菸草作獎品，實體業者每張賭桌每月課 850 馬納特、每台老虎機 170 馬納特，另課 5% 稅款。",
+        "## 英國黑市調查，點出改革最難的一角",
+        "英國 BetBlocker 用戶調查顯示，牌照設計與執法不能分開看。許多無牌網站使用者不查博弈委員會牌照，或根本不知道如何查；更值得警惕的是，69% 受訪者最初轉向境外業者，是因為登記 GAMSTOP 自我排除後仍想繼續賭。若非法選項隨手可得，保護工具反而可能成為通往黑市的入口。84% 看過無牌博弈宣傳，常見於 Facebook 與 Instagram，但廣告很少是使用非法站的主因；同樣 84% 支持封鎖網站與 App。多數人經歷嚴重傷害與財務困難，約三分之二表示 BetBlocker 幫助他們減少或停止使用非法站。",
+        "歐洲不是單純走向寬鬆或嚴格。奧地利與芬蘭押注持牌競爭加上封鎖與付款管制，能把活動拉回監管視野；荷蘭與德國先處理曝光與可近性，亞塞拜然則切開受控的實體賭場與被禁的線上市場。共同點都是控制邊界。更難的問題是：被擋在邊界外的人會停下來，還是只會在更陰暗的地方重新出現？",
         "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/weekend-conversation-corner-2026-12-18\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Welcome to another edition of the Focus Gaming News Weekend Conversation Corner, your quick breakdown of the week’s biggest global headlines. As we distil this whirlwind of events into a sharp, focused summary, we’ll highlight the pivotal stories that have shaped the narrative, influenced policies, and sparked conversations. Join us as we cut through the...",
+        "同一个星期，欧洲出现了两个方向。一边是政府准备结束维持多年的垄断，让持牌运营商进场竞争；另一边则是广告禁令、机台强制关机、提高最低年龄，以及更强硬地封锁无牌网站。表面上互相矛盾，实际信号却很清楚：合法供应可以扩大，附带条件只会越来越严格。",
+        "## 奥地利与芬兰：垄断退场，牌照进场",
+        "奥地利联邦参议院已批准线上博彩改革，Casinos Austria 旗下 Win2Day 的垄断将告结束。竞争性牌照制度自 2027 年 1 月 1 日取代旧制，市场预计同年 10 月上线，官方估计 2026 至 2030 年可增加 4.67 亿欧元收入。申请者须具备至少 300 万欧元资本、税务结清并遵守玩家保护裁定；老虎机每局上限 5 欧元，游玩 90 分钟须强制休息，政府也会以网络封锁与付款禁令打击无牌站。芬兰将于 2027 年 7 月以牌照取代垄断，内政部顾问 Jukka Tukia 指出申请量远超最初估计，监管资源必须跟上。导流率高的游戏保留专营、其他产品开放竞争，芬兰健康与福利研究所将监测博彩伤害。",
+        "## 广告、机台与年龄门槛同时被收紧",
+        "荷兰正考虑更严格的边界：专家小组建议全面禁止博彩广告、最低年龄升至 21 岁并加强科技监管，三份报告已提交国会，政府预计 2027 年 2 月前实质回应。德国黑森邦拟规定酒吧与餐厅机台每日强制关机六小时，加强身份年龄查核与成瘾意识培训，并要求投注运营商核实资金来源。收紧之际商业扩张并未停下，Casinos Austria International 已以 1.05 亿欧元取得 Schleswig-Holstein 赌场经营标案。阿塞拜疆则考虑加强线上禁令、同时规范人工岛赌场，要求电信运营商与网站封锁虚拟赌场，最低年龄 21 岁、禁止烟草作奖品，实体运营商每张赌桌每月课 850 马纳特、每台老虎机 170 马纳特，另课 5% 税款。",
+        "## 英国黑市调查，点出改革最难的一角",
+        "英国 BetBlocker 用户调查显示，牌照设计与执法不能分开看。许多无牌网站使用者不查博彩委员会牌照，或根本不知道如何查；更值得警惕的是，69% 受访者最初转向境外运营商，是因为登记 GAMSTOP 自我排除后仍想继续赌。若非法选项随手可得，保护工具反而可能成为通往黑市的入口。84% 看过无牌博彩宣传，常见于 Facebook 与 Instagram，但广告很少是使用非法站的主因；同样 84% 支持封锁网站与 App。多数人经历严重伤害与财务困难，约三分之二表示 BetBlocker 帮助他们减少或停止使用非法站。",
+        "欧洲不是单纯走向宽松或严格。奥地利与芬兰押注持牌竞争加上封锁与付款管制，能把活动拉回监管视野；荷兰与德国先处理曝光与可近性，阿塞拜疆则切开受控的实体赌场与被禁的线上市场。共同点都是控制边界。更难的问题是：被挡在边界外的人会停下来，还是只会在更阴暗的地方重新出现？",
         "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/weekend-conversation-corner-2026-12-18\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/1796717/"
   },
   {
     "slug": "betby-and-world-chess-sign-exclusive-partnership-to-bring-chess-even",
@@ -1145,9 +1311,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-18",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/10543158/pexels-photo-10543158.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/4114595/pexels-photo-4114595.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://focusgn.com/betby-world-chess-betting-partnership",
     "sourceName": "Focus Gaming News",
@@ -1156,8 +1322,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "BETBY and World Chess sign exclusive partnership to bring chess events to sportsbooks",
-      "zh-TW": "BETBY and World Chess sign exclusive partnership to bring chess events to sportsbooks",
-      "zh-CN": "BETBY and World Chess sign exclusive partnership to bring chess events to sportsbooks"
+      "zh-CN": "BETBY 与 World Chess 独家合作，把国际象棋赛事带进投注市场",
+      "zh-TW": "BETBY 與 World Chess 獨家合作，把西洋棋賽事帶進投注市場"
     },
     "kicker": {
       "en": "LATEST",
@@ -1165,24 +1331,43 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Partnership aims to expand chess betting through a regular calendar of over-the-board and online events. Key takeaways: BETBY has signed a memorandum of understanding with World Chess for a long-term, exclusive partnership to bring more chess events to...",
-      "zh-TW": "Partnership aims to expand chess betting through a regular calendar of over-the-board and online events. Key takeaways: BETBY has signed a memorandum of understanding with World Chess for a long-term, exclusive partnership to bring more chess events to...",
-      "zh-CN": "Partnership aims to expand chess betting through a regular calendar of over-the-board and online events. Key takeaways: BETBY has signed a memorandum of understanding with World Chess for a long-term, exclusive partnership to bring more chess events to..."
+      "en": "BETBY and World Chess plan a year-round calendar of chess events for sportsbooks, with integrity controls at the centre of the exclusive partnership.",
+      "zh-CN": "BETBY 与 World Chess 计划为体育博彩平台建立全年国际象棋赛事日历，并把赛事诚信放在独家合作的核心。",
+      "zh-TW": "BETBY 與 World Chess 計畫為運動博彩平台建立全年西洋棋賽事日曆，並把賽事誠信放在獨家合作的核心。"
     },
     "body": {
       "en": [
-        "Partnership aims to expand chess betting through a regular calendar of over-the-board and online events. Key takeaways: BETBY has signed a memorandum of understanding with World Chess for a long-term, exclusive partnership to bring more chess events to sportsbooks. The partnership would start with World Chess’s own tournaments and online events, with BETBY providing odds...",
+        "Chess has long occupied a narrow corner of the betting market. A few elite tournaments appear on sportsbooks, but the sport has lacked a regular calendar, consistent pricing and a trusted pipeline of events. Without those, occasional interest rarely becomes a durable betting product. BETBY and World Chess have now signed a memorandum of understanding for a long-term exclusive partnership to bring many more chess events to sportsbooks.",
+        "## From a few elite tournaments to a year-round calendar",
+        "The partnership begins with World Chess's own over-the-board championships and special online events. BETBY will provide odds and make them available to its sportsbook partners. Events run by chess federations and other organisers may follow if they meet World Chess's fair-play standards. That sequence matters. A sportsbook cannot build a dependable category around a handful of prestige dates separated by long gaps; it needs recurring fixtures, formats bettors can learn and continuity that lets trading teams price with confidence. The goal is a regular year-round calendar, not a one-off showcase. BETBY chief executive Leonid Pertsovskiy sees huge potential in chess betting, but says it needs the right technology, a stable calendar and trust in integrity if it is to become a sustainable ecosystem reaching a wider audience.",
+        "## Integrity is the product, not an accessory",
+        "Trust will decide whether that ecosystem grows. Chess faces an unusual integrity problem: engines are extraordinarily strong, and even unproven suspicion of outside assistance can damage confidence. Fair play is therefore central to the design. Over-the-board events will have arbiters and on-site checks; online events will use proctoring and anti-cheating analysis. BETBY will monitor betting patterns and report suspicious activity to World Chess, while players and organisers may not bet on their own matches. In our analysis, these controls are part of what BETBY would sell to sportsbooks: not merely a fixture list, but a framework meant to make prices credible. The harder test comes if the calendar expands beyond World Chess's own events, when standards must hold across federations and independent organisers, especially online.",
+        "## World Chess wants betting money to pay for the sport",
+        "World Chess chief executive Ilya Merenzon makes the commercial case bluntly: money is the lifeblood of sport, and chess has too little of it. In football, tennis and darts, betting helps fund broadcasts, sponsorship and prize money. He wants that money brought into chess, turning events from something organisers pay to stage into competitions that earn from every game. It is time, he says, for chess to be paid like a sport. That is the real wager. Betting could give chess a new revenue stream, but only if sportsbooks trust the events, bettors return beyond marquee names and the calendar generates enough liquidity to justify permanent shelf space. Technical preparations have begun, yet the memorandum is non-binding apart from confidentiality and a 60-day exclusivity period, with a formal agreement and regulatory requirements still ahead. For sportsbooks, the test will be practical rather than rhetorical: a calendar they can plan around, markets that stay open without integrity scares, and events that give chess a weekly presence instead of a cameo whenever a world title is at stake.",
         "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/betby-world-chess-betting-partnership\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
       ],
       "zh-TW": [
-        "Partnership aims to expand chess betting through a regular calendar of over-the-board and online events. Key takeaways: BETBY has signed a memorandum of understanding with World Chess for a long-term, exclusive partnership to bring more chess events to sportsbooks. The partnership would start with World Chess’s own tournaments and online events, with BETBY providing odds...",
+        "西洋棋在投注市場長期只有精英賽事。少數頂級錦標賽偶爾會出現在運動博彩平台上，但這項運動一直缺少常規賽曆、穩定盤口，以及足以讓業者信任的賽事來源；沒有這些條件，短暫關注很難變成長期產品。BETBY 與 World Chess 如今簽署合作備忘錄，計畫以長期獨家合作，把更多西洋棋賽事帶進投注市場，試圖補上這塊缺口。",
+        "## 從少數精英賽，走向全年常規日曆",
+        "合作初期將以 World Chess 自辦的實體錦標賽與特別線上賽事為主，BETBY 負責提供賠率，並把賽事上架給旗下運動博彩合作夥伴。之後若能擴大，符合 World Chess 公平競賽標準的西洋棋聯盟與其他主辦方賽事，也有機會納入。這個順序很重要：運動博彩平台無法只靠幾場相隔甚遠的明星賽事，建立一個可靠品類；它需要反覆出現的賽程、投注者能逐漸熟悉的賽制，以及讓交易團隊有信心定價的連續性。因此，雙方目標不是辦一場大型展示，而是建立全年常規賽事日曆，讓平台能持續上架。BETBY 執行長 Leonid Pertsovskiy 認為，西洋棋投注潛力巨大，但必須具備正確技術、穩定日曆，以及對賽事誠信的信任。",
+        "## 誠信不是附加品，而是產品本身",
+        "信任將決定這個生態能否擴大。西洋棋面對的誠信難題，與投注板上多數運動不同：電腦引擎棋力極強，即使沒有證據證明違規，只要出現使用外部協助的疑慮，就足以傷害市場信心。雙方因此把公平競賽放在合作核心。實體賽事會有裁判與現場查核；線上賽事則採用監考與反作弊分析。BETBY 也會監測投注模式，發現異常活動便通報 World Chess，選手與主辦方則不得投注自己的比賽。以 BETORYN 的分析來看，這些措施不只是防弊，更是 BETBY 向運動博彩平台出售的價值的一部分：它提供的不能只是一張賽程表，還必須是一套讓賠率可信的框架。真正的考驗，會在賽曆擴展到 World Chess 自辦賽事之外時出現。當賽事改由聯盟與獨立主辦方供應，標準能否一致執行，尤其在較難監督的線上賽，將影響平台是否長期投入。",
+        "## 把投注收入，變成棋賽的養分",
+        "World Chess 執行長 Ilya Merenzon 對商業理由說得很直接：錢是運動的命脈，而西洋棋太缺錢。在足球、網球與飛鏢，投注已是支撐轉播、贊助與獎金的一部分收入；他希望把這筆錢帶進西洋棋，讓賽事從花錢舉辦，變成每一局都能創造收益。用他的話說，是時候讓西洋棋像一項運動一樣得到報酬。這正是備忘錄背後真正的賭注。投注確實可能為西洋棋帶來新收入，但前提是運動博彩平台相信賽事乾淨、投注者不只在明星對局時出現，而且常規賽曆能產生足夠流動性，值得平台保留固定版位。雙方已開始技術準備，並朝正式協議推進；不過，備忘錄除保密條款與 60 天獨家談判期外不具約束力，最終安排仍待正式協議及適用法規要求。棋盤已經擺好，西洋棋能否在投注市場站穩，取決於誠信與商業價值能否同時向前。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/betby-world-chess-betting-partnership\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Partnership aims to expand chess betting through a regular calendar of over-the-board and online events. Key takeaways: BETBY has signed a memorandum of understanding with World Chess for a long-term, exclusive partnership to bring more chess events to sportsbooks. The partnership would start with World Chess’s own tournaments and online events, with BETBY providing odds...",
+        "国际象棋在投注市场长期只有精英赛事。少数顶级锦标赛偶尔会出现在体育博彩平台上，但这项运动一直缺少常规赛历、稳定盘口，以及足以让运营商信任的赛事来源；没有这些条件，短暂关注很难变成长期产品。BETBY 与 World Chess 如今签署合作备忘录，计划以长期独家合作，把更多国际象棋赛事带进投注市场，试图补上这块缺口。",
+        "## 从少数精英赛，走向全年常规日历",
+        "合作初期将以 World Chess 自办的线下锦标赛与特别线上赛事为主，BETBY 负责提供赔率，并把赛事上架给旗下体育博彩合作伙伴。之后若能扩大，符合 World Chess 公平竞赛标准的国际象棋联盟与其他主办方赛事，也有机会纳入。这个顺序很重要：体育博彩平台无法只靠几场相隔甚远的明星赛事，建立一个可靠品类；它需要反复出现的赛程、投注者能逐渐熟悉的赛制，以及让交易团队有信心定价的连续性。因此，双方目标不是办一场大型展示，而是建立全年常规赛事日历，让平台能持续上架。BETBY 首席执行官 Leonid Pertsovskiy 认为，国际象棋投注潜力巨大，但必须具备正确技术、稳定日历，以及对赛事诚信的信任。",
+        "## 诚信不是附加品，而是产品本身",
+        "信任将决定这个生态能否扩大。国际象棋面对的诚信难题，与投注板上多数运动不同：电脑引擎棋力极强，即使没有证据证明违规，只要出现使用外部协助的疑虑，就足以伤害市场信心。双方因此把公平竞赛放在合作核心。线下赛事会有裁判与现场查核；线上赛事则采用监考与反作弊分析。BETBY 也会监测投注模式，发现异常活动便通报 World Chess，选手与主办方则不得投注自己的比赛。以 BETORYN 的分析来看，这些措施不只是防弊，更是 BETBY 向体育博彩平台出售的价值的一部分：它提供的不能只是一张赛程表，还必须是一套让赔率可信的框架。真正的考验，会在赛历扩展到 World Chess 自办赛事之外时出现。当赛事改由联盟与独立主办方供应，标准能否一致执行，尤其在较难监管的线上赛，将影响平台是否长期投入。",
+        "## 把投注收入，变成棋赛的养分",
+        "World Chess 首席执行官 Ilya Merenzon 对商业理由说得很直接：钱是运动的命脉，而国际象棋太缺钱。在足球、网球与飞镖，投注已是支撑转播、赞助与奖金的一部分收入；他希望把这笔钱带进国际象棋，让赛事从花钱举办，变成每一局都能创造收益。用他的话说，是时候让国际象棋像一项运动一样得到报酬。这正是备忘录背后真正的赌注。投注确实可能为国际象棋带来新收入，但前提是体育博彩平台相信赛事干净、投注者不只在明星对局时出现，而且常规赛历能产生足够流动性，值得平台保留固定版位。双方已开始技术准备，并朝正式协议推进；不过，备忘录除保密条款与 60 天独家谈判期外不具约束力，最终安排仍待正式协议及适用法规要求。棋盘已经摆好，国际象棋能否在投注市场站稳，取决于诚信与商业价值能否同时向前。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/betby-world-chess-betting-partnership\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/4114595/"
   },
   {
     "slug": "play-n-go-enters-uae-via-play971-the-only-licensed-operator",
@@ -1190,9 +1375,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-18",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/13179775/pexels-photo-13179775.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/325193/pexels-photo-325193.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://focusgn.com/play-n-go-uae-play971",
     "sourceName": "Focus Gaming News",
@@ -1200,9 +1385,9 @@ window.ARTICLES_DATA = [
       "online-casino"
     ],
     "title": {
-      "en": "Play’n GO enters UAE via Play971, the only licensed operator",
-      "zh-TW": "Play’n GO enters UAE via Play971, the only licensed operator",
-      "zh-CN": "Play’n GO enters UAE via Play971, the only licensed operator"
+      "en": "Play'n GO enters UAE via Play971, the only licensed operator",
+      "zh-CN": "Play'n GO 经唯一持牌运营商 Play971 进军阿联酋",
+      "zh-TW": "Play'n GO 經唯一持牌業者 Play971 進軍阿聯酋"
     },
     "kicker": {
       "en": "LATEST",
@@ -1210,24 +1395,43 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "The Swedish supplier’s titles will reach players on a platform supervised by the federal GCGRA, as Play’n GO takes its regulated-market strategy into one of the industry’s newest jurisdictions. Key takeaways: Play’n GO has made its debut in the UAE by teaming...",
-      "zh-TW": "The Swedish supplier’s titles will reach players on a platform supervised by the federal GCGRA, as Play’n GO takes its regulated-market strategy into one of the industry’s newest jurisdictions. Key takeaways: Play’n GO has made its debut in the UAE by teaming...",
-      "zh-CN": "The Swedish supplier’s titles will reach players on a platform supervised by the federal GCGRA, as Play’n GO takes its regulated-market strategy into one of the industry’s newest jurisdictions. Key takeaways: Play’n GO has made its debut in the UAE by teaming..."
+      "en": "Play'n GO will supply its games to Play971, the UAE's first and currently only licensed sports betting and iGaming platform.",
+      "zh-CN": "Play'n GO 将为阿联酋第一家、目前唯一获牌的体育投注与网络博彩平台 Play971 供应游戏。",
+      "zh-TW": "Play'n GO 將為阿聯酋第一家、目前唯一獲牌的運動投注與網路博弈平台 Play971 供應遊戲。"
     },
     "body": {
       "en": [
-        "The Swedish supplier’s titles will reach players on a platform supervised by the federal GCGRA, as Play’n GO takes its regulated-market strategy into one of the industry’s newest jurisdictions. Key takeaways: Play’n GO has made its debut in the UAE by teaming up with Play971, the only operator so far licensed to offer sports wagering...",
+        "A market with only one licence changes the meaning of entry. There is no long list of operators to court and no uncertainty about which platform sits inside the regulatory perimeter; the decision rests on a single partnership. That is the setting for Play'n GO's arrival in the United Arab Emirates, announced on 18 December through an agreement with Play971.",
+        "## One licence, one federal regulator",
+        "Play971 is the UAE's first and currently only licensed sports betting and iGaming platform. It operates under the General Commercial Gaming Regulatory Authority, the GCGRA, an independent federal body with exclusive authority to regulate, license and supervise commercial gaming across the Emirates. Its players will gain access to several of Play'n GO's most popular, internationally recognised games. For a new market, the structure is unusually clear. Rather than entering through multiple local arrangements, the Swedish supplier is placing its content with the one platform presently authorised to offer it, giving the launch a defined regulatory home from the outset. Play971's own positioning matters too: it presents itself as locally rooted and focused on player protection, a significant claim where commercial gaming is being introduced under one federal framework rather than through competing licensees.",
+        "## A regulated-market strategy meets a new jurisdiction",
+        "Play'n GO has long treated regulated markets as the basis of its growth strategy, and a new market supervised by a single federal authority fits that approach. The UAE sector is attracting global industry attention not only because a new audience may emerge, but because suppliers can see who regulates it and through whom access currently runs. Chief commercial officer Magnus Olsson called entry an important milestone reflecting the company's commitment to regulated-market growth. New regulated markets, he argued, are vital to the industry's long-term future, creating sustainable opportunities for operators, suppliers and regulators; Play'n GO wants a long-term UAE presence built with trusted partners. Play971's director of gaming commercial, Philippa Bowland, called the supplier a strategic addition whose recognised games strengthen its offer and support a locally rooted platform for eligible players. Both sides emphasised a trusted, regulated environment prioritising player protection.",
+        "## First-mover clarity, unanswered scale",
+        "In our analysis, the attraction and the risk come from the same fact: Play971 is currently alone. Arriving early lets a supplier claim a visible place in the only licensed catalogue, learn the regulator's expectations and shape the market's first impression. Regulatory certainty is easier to read when one federal authority holds the mandate and one operator holds the licence. Concentration cuts both ways, though. Play'n GO's UAE reach will depend on Play971's development, eligible players' response and whether licensing changes over time. The announcement does not establish the market's eventual size, and global attention should not be mistaken for immediate scale. What it establishes is position: while the UAE's regulated offer is still being defined, Play'n GO has taken a place with the sole licensee rather than waiting for the field to fill.",
         "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/play-n-go-uae-play971\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
       ],
       "zh-TW": [
-        "The Swedish supplier’s titles will reach players on a platform supervised by the federal GCGRA, as Play’n GO takes its regulated-market strategy into one of the industry’s newest jurisdictions. Key takeaways: Play’n GO has made its debut in the UAE by teaming up with Play971, the only operator so far licensed to offer sports wagering...",
+        "只有一張牌照的市場，會改變「進軍」這件事的意義。供應商不必逐一接觸一長串業者，也沒有分散的玩家入口，更不用猜測哪個平台目前真正位於監管範圍內；所有選擇都集中在一個合作夥伴身上。瑞典供應商 Play'n GO 12 月 18 日宣布進軍阿聯酋，正是在這樣的市場結構下，與 Play971 達成合作。",
+        "## 一張牌照，一個聯邦監管者",
+        "Play971 是阿聯酋第一家、也是目前唯一獲牌的運動投注與網路博弈平台，在聯邦機構「商業博弈監管總局」（GCGRA）監督下營運。GCGRA 是獨立聯邦機構，對阿聯酋商業博弈擁有專屬的監管、發牌與監督權。Play971 玩家將可玩到 Play'n GO 多款最受歡迎、國際知名的遊戲。對一個新市場而言，這樣的結構異常清楚：Play'n GO 不必透過多個在地安排切入，而是把內容放上目前唯一獲准提供服務的平台。上市從一開始便有明確的監管歸屬，Play971 自身的定位也因此格外重要。該業者強調在地扎根與玩家保護；在單一聯邦框架下，這種定位也是向監管者與玩家說明其存在方式。",
+        "## 受監管市場策略，遇上新興司法管轄區",
+        "Play'n GO 長期把受監管市場視為成長策略核心，進軍一個由單一聯邦機構監督的新市場，正符合這條路線。阿聯酋商業博弈產業正吸引全球業界注意，供應商能清楚看見由誰監管、透過誰接觸市場。Play'n GO 商務長 Magnus Olsson 稱，進軍阿聯酋是重要里程碑，反映公司對全球受監管市場成長的承諾；他認為，新的受監管市場對產業長期未來至關重要，能為業者、供應商與監管者創造永續機會。公司希望在阿聯酋建立長期據點，與受信任夥伴合作，並在強健基礎上交付優質娛樂。Play971 博弈商務總監 Philippa Bowland 則稱，歡迎 Play'n GO 是其內容組合的策略性補強；這些全球知名遊戲能強化現有供應，支持 Play971 打造在地扎根平台，為阿聯酋合格玩家提供優質娛樂。雙方都強調，將在受信任、受監管且重視玩家保護的環境中營運。",
+        "## 先行者的確定性，與尚未回答的規模",
+        "以 BETORYN 的分析來看，這次合作的吸引力與風險來自同一個事實：Play971 目前是唯一一家。及早進場的供應商，能在唯一持牌目錄中取得醒目位置，熟悉監管者的期待，也成為市場第一印象的一部分。當單一聯邦機構掌握授權、單一業者持有牌照時，監管確定性確實較容易判讀。但集中也有另一面：Play'n GO 在阿聯酋的觸及，將取決於 Play971 如何發展、合格玩家如何回應，以及牌照格局日後是否改變。這次宣布並未證明市場最終規模，把全球關注直接等同於立即龐大的需求，也並不恰當。它真正確立的是位置。當阿聯酋受監管產品仍在成形時，Play'n GO 沒有站在場外等待更多業者出現，而是先進入唯一持牌業者的目錄。若日後發出更多牌照，早期布局可能成為優勢；若單一業者結構延續，這場合作的成敗，就要看那一道門究竟能承載多少需求。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/play-n-go-uae-play971\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "The Swedish supplier’s titles will reach players on a platform supervised by the federal GCGRA, as Play’n GO takes its regulated-market strategy into one of the industry’s newest jurisdictions. Key takeaways: Play’n GO has made its debut in the UAE by teaming up with Play971, the only operator so far licensed to offer sports wagering...",
+        "只有一张牌照的市场，会改变“进军”这件事的意义。供应商不必逐一接触一长串运营商，也没有分散的玩家入口，更不用猜测哪个平台目前真正位于监管范围内；所有选择都集中在一个合作伙伴身上。瑞典供应商 Play'n GO 12 月 18 日宣布进军阿联酋，正是在这样的市场结构下，与 Play971 达成合作。",
+        "## 一张牌照，一个联邦监管者",
+        "Play971 是阿联酋第一家、也是目前唯一获牌的体育投注与网络博彩平台，在联邦机构“商业博彩监管总局”（GCGRA）监督下运营。GCGRA 是独立联邦机构，对阿联酋商业博彩拥有专属的监管、发牌与监督权。Play971 玩家将可玩到 Play'n GO 多款最受欢迎、国际知名的游戏。对一个新市场而言，这样的结构异常清楚：Play'n GO 不必透过多个本地安排切入，而是把内容放上目前唯一获准提供服务的平台。上线从一开始便有明确的监管归属，Play971 自身的定位也因此格外重要。该运营商强调本地扎根与玩家保护；在单一联邦框架下，这种定位也是向监管者与玩家说明其存在方式。",
+        "## 受监管市场策略，遇上新兴司法管辖区",
+        "Play'n GO 长期把受监管市场视为成长策略核心，进军一个由单一联邦机构监督的新市场，正符合这条路线。阿联酋商业博彩产业正吸引全球业界注意，供应商能清楚看见由谁监管、透过谁接触市场。Play'n GO 商务长 Magnus Olsson 称，进军阿联酋是重要里程碑，反映公司对全球受监管市场成长的承诺；他认为，新的受监管市场对产业长期未来至关重要，能为运营商、供应商与监管者创造可持续机会。公司希望在阿联酋建立长期据点，与受信任伙伴合作，并在强健基础上交付优质娱乐。Play971 博彩商务总监 Philippa Bowland 则称，欢迎 Play'n GO 是其内容组合的策略性补强；这些全球知名游戏能强化现有供应，支持 Play971 打造本地扎根平台，为阿联酋合格玩家提供优质娱乐。双方都强调，将在受信任、受监管且重视玩家保护的环境中运营。",
+        "## 先行者的确定性，与尚未回答的规模",
+        "以 BETORYN 的分析来看，这次合作的吸引力与风险来自同一个事实：Play971 目前是唯一一家。及早进场的供应商，能在唯一持牌目录中取得醒目位置，熟悉监管者的期待，也成为市场第一印象的一部分。当单一联邦机构掌握授权、单一运营商持有牌照时，监管确定性确实较容易判读。但集中也有另一面：Play'n GO 在阿联酋的触及，将取决于 Play971 如何发展、合格玩家如何回应，以及牌照格局日后是否改变。这次宣布并未证明市场最终规模，把全球关注直接等同于立即庞大的需求，也并不恰当。它真正确立的是位置。当阿联酋受监管产品仍在成形时，Play'n GO 没有站在场外等待更多运营商出现，而是先进入唯一持牌运营商的目录。若日后发出更多牌照，早期布局可能成为优势；若单一运营商结构延续，这场合作的成败，就要看那一道门究竟能承载多少需求。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/play-n-go-uae-play971\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/325193/"
   },
   {
     "slug": "pennsylvania-regulator-fines-casino-70-000-after-seven-under-21s-gam",
@@ -3320,23 +3524,23 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "The Isle of Man's Gambling Legislation (Amendment) Act 2026 is now fully in force, tightening fit-and-proper checks on business leaders, adding personal fines for compliance failures and requiring licence surrender notices.",
-      "zh-TW": "曼島《2026 年博弈立法（修訂）法》已全面生效：企業領袖的「適當人選」審查更嚴格，合規失誤可招致個人罰款，交回牌照也須正式通知。",
-      "zh-CN": "马恩岛《2026 年博彩立法（修订）法》已全面生效：企业领袖的“适格”审查更严格，合规失误可招致个人罚款，交回牌照也须正式通知。"
+      "en": "The Isle of Man's Gambling Legislation (Amendment) Act 2026 is now fully in force, tightening fit-and-proper checks on business leaders, adding personal fines of up to £50,000 for anti-money-laundering failures and requiring licence surrender notices.",
+      "zh-TW": "曼島《2026 年博弈立法（修訂）法》已全面生效：企業領袖的「適當人選」審查更嚴格，反洗錢失誤可招致最高 5 萬英鎊個人罰款，交回牌照也須正式通知。",
+      "zh-CN": "马恩岛《2026 年博彩立法（修订）法》已全面生效：企业领袖的“适格”审查更严格，反洗钱失误可招致最高 5 万英镑个人罚款，交回牌照也须正式通知。"
     },
     "body": {
       "en": [
         "16 December is the date Isle of Man gambling operators had circled. The key changes under the Gambling Legislation (Amendment) Act 2026 are now in full effect, after the Act received Royal Assent in October. For a jurisdiction whose licence has long travelled far beyond its own shores, this is a deliberate tightening of who gets to run a gambling business, and what happens to them personally when compliance fails.",
-        "The headline is not a new tax or a new product rule. It is accountability. The framework strengthens individual responsibility for compliance breaches and expands the gambling regulator's supervisory powers, moving the centre of gravity from the company as an abstraction towards the named people at the top of it.",
+        "The headline is not a new tax or a new product rule. It is accountability. The framework strengthens individual responsibility and expands the regulator's supervisory powers, shifting the centre of gravity from the company to the named people at its top.",
         "## Fit and proper, with the emphasis on proof",
-        "Stricter \"fit and proper\" checks for business leaders sit at the front of the package. Suitability tests are familiar in gambling regulation, but their bite depends on how deeply a regulator can look and how often it can ask again. Enhanced checks raise the evidential bar for the people who control an operator: their background, their judgement and their fitness to hold a position where player money and market integrity are at stake.",
-        "That matters because leadership is where compliance culture is set. A board that treats anti-money-laundering controls or safer-gambling duties as paperwork will produce a business that does the same. Testing the people, rather than only the policies they sign, is the regulator's way of reaching that culture before a failure makes it visible.",
+        "Stricter \"fit and proper\" checks for business leaders sit at the front of the package. Suitability tests are familiar in gambling regulation, but their bite depends on how deeply a regulator can look and how often it can ask again. The test also runs for the whole life of a licence or appointment, not just at application. Enhanced checks raise the evidential bar for the people who control an operator: their background, their judgement and their fitness to hold a position where player money and market integrity are at stake.",
+        "That matters because leadership sets compliance culture. A board that treats anti-money-laundering controls as paperwork will produce a business that does the same; testing people, not only policies, reaches that culture before failure makes it visible.",
         "## Personal fines change the arithmetic of failure",
-        "The second change gives that accountability a price. Personal fines for compliance failures mean an individual can no longer assume that a breach is only a corporate cost, absorbed by the company and explained away in a statement. When the penalty can land on the person who presided over the failure, the internal conversation about risk changes: escalation becomes self-protection as well as good practice.",
-        "Used well, personal liability sharpens attention in exactly the rooms where decisions are made. Used bluntly, it could make senior roles harder to fill or push decision-making into defensive box-ticking. The calibration will show in enforcement: whether fines follow clear personal responsibility, or simply proximity to a problem.",
+        "The second change gives that accountability a price: directors, controllers, key persons and senior managers whose consent, connivance or neglect leads to an anti-money-laundering breach face personal civil penalties capped at £50,000. The regime only looks forward — earlier breaches cannot be penalised unless they continue. Personal fines for compliance failures mean an individual can no longer assume that a breach is only a corporate cost, absorbed by the company and explained away in a statement. When the penalty can land on the person who presided over the failure, the internal conversation about risk changes: escalation becomes self-protection as well as good practice.",
+        "Used well, personal liability sharpens attention where decisions are made. Used bluntly, it could make senior roles harder to fill or push decision-making into defensive box-ticking. Enforcement will show the calibration.",
         "## Surrendering a licence becomes a formal act",
-        "A quieter change may prove just as telling: operators must submit a surrender of licence notice. Exiting a regulated market is not meant to be a disappearance. A formal notice gives the regulator a clear point at which obligations, records and player liabilities must be accounted for, rather than leaving questions to be reconstructed after a business has wound down.",
-        "Taken together, the three measures describe a regulator widening its grip at both ends of a licence's life: who may hold senior roles, who pays when standards slip, and how a business formally leaves. Expanded supervisory powers sit behind all of it, giving those duties practical reach.",
+        "A quieter change may prove just as telling: operators must submit a surrender of licence notice. Exiting a regulated market is not meant to be a disappearance. The notice must let the Gambling Supervision Commission assess the wind-down; firms can no longer hand back a licence and simply leave, and through formal directions the GSC can halt trading or force operational changes. A formal notice also gives the regulator a clear point at which obligations, records and player liabilities must be accounted for, rather than leaving questions to be reconstructed after a business has wound down.",
+        "Together, the three measures widen the regulator's grip at both ends of a licence's life: who may hold senior roles, who pays when standards slip, and how a business formally leaves.",
         "For operators, December's commencement turns preparation into exposure. Files on senior people need to withstand closer reading, compliance failures now carry a personal dimension, and even an orderly exit has a prescribed form. The Isle of Man is signalling that its licence should mean closer supervision, not lighter touch — and from today, that signal has legal force.",
         "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/igaming/2026/12/16/isle-of-man-change-gambling/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
       ],
@@ -3344,13 +3548,13 @@ window.ARTICLES_DATA = [
         "12 月 16 日，是曼島博弈業者在日曆上圈起來的日子。《2026 年博弈立法（修訂）法》的主要變革已全面生效，該法於 10 月獲得王室御准。對一個牌照影響力早已遠超本地的司法管轄區而言，這是一次刻意的收緊：誰有資格經營博弈業務，以及合規出事時，個人要付出什麼代價。",
         "這次修法的重點不是新稅項，也不是新的產品規則，而是問責。新框架強化個人對合規違規的責任，並擴大博弈監管機構的監督權力，把重心從抽象的「公司」，移向站在公司頂端、有名有姓的人。",
         "## 「適當人選」審查，重點在舉證",
-        "對企業領袖更嚴格的「適當人選」（fit and proper）審查，是整套變革的門面。適格測試在博弈監管中並不陌生，但它的力道取決於監管機構能看多深、能多頻繁地重問。加強審查，意味著掌控營運者的人要面對更高的舉證門檻：他們的背景、判斷力，以及是否適合身處一個牽涉玩家資金與市場誠信的位置。",
+        "對企業領袖更嚴格的「適當人選」（fit and proper）審查，是整套變革的門面。適格測試在博弈監管中並不陌生，但它的力道取決於監管機構能看多深、能多頻繁地重問。而且審查不再只看申請當下：牌照或任命存續期間，企業與個人都須持續符合標準。加強審查，意味著掌控營運者的人要面對更高的舉證門檻：他們的背景、判斷力，以及是否適合身處一個牽涉玩家資金與市場誠信的位置。",
         "這一點重要，是因為合規文化由領導層定調。把反洗錢控制或負責任博弈義務當成文書工作的董事會，會養出一家同樣心態的公司。檢驗「人」而不只是檢驗他們簽署的政策，是監管機構在失敗浮現之前，先觸及那種文化的方法。",
         "## 個人罰款，改寫失誤的成本計算",
-        "第二項變革，替問責標上了價格。合規失誤可招致個人罰款，意味著個人不能再假設違規只是公司成本，由公司吸收、再發一份聲明帶過。當罰則可能落到主持失誤的那個人身上，內部談風險的方式就會改變：向上匯報問題，既是良好實務，也是自保。",
+        "第二項變革，替問責標上了價格：董事、控制人、關鍵人員與高層管理者，若因同意、默許或疏忽導致企業違反反洗錢／反恐融資規定，可被處以最高 5 萬英鎊的個人民事罰款，罰款繳入曼島政府一般收入；新制只往前看，生效前的違規除非延續至今，否則不罰。合規失誤可招致個人罰款，意味著個人不能再假設違規只是公司成本，由公司吸收、再發一份聲明帶過。當罰則可能落到主持失誤的那個人身上，內部談風險的方式就會改變：向上匯報問題，既是良好實務，也是自保。",
         "用得好，個人責任能在真正做決策的會議室裡 集中注意力；用得粗糙，則可能令高層職位更難招人，或把決策推向防禦式的打勾文化。拿捏得如何，要看執法：罰款是跟隨清晰的個人責任，還是只跟隨「離問題比較近」。",
         "## 交回牌照，成為正式程序",
-        "一項較安靜的變革可能同樣關鍵：營運者必須提交交回牌照通知。退出受監管市場，不應是一場消失。正式通知給監管機構一個明確的時間點，要求在那一刻交代義務、紀錄與對玩家的負債，而不是等業務收尾後再拼湊問題。",
+        "一項較安靜的變革可能同樣關鍵：營運者必須提交交回牌照通知。退出受監管市場，不應是一場消失。通知須讓博弈監督委員會（GSC）評估受牌業務的收尾安排，企業不能再把牌照一交就走；GSC 還可透過正式指令要求停業（全部或部分）、改變營運方式或回答資訊要求，連退出都要在監督下完成。正式通知也給監管機構一個明確的時間點，要求在那一刻交代義務、紀錄與對玩家的負債，而不是等業務收尾後再拼湊問題。",
         "三項措施合看，描繪出監管機構在牌照生命週期兩端同時收緊：誰可以擔任高層、標準滑落時誰付代價、以及企業如何正式離場。擴大的監督權力在背後支撐，讓這些義務有實際的觸及範圍。",
         "對業者而言，12 月生效把「準備」變成了「暴露」：高層人員的檔案要經得起更仔細的閱讀，合規失誤如今帶有個人層面，連有序退出都有既定形式。曼島正在發出訊號：它的牌照應代表更密切的監督，而不是更輕的手——而從今天起，這個訊號有了法律效力。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/igaming/2026/12/16/isle-of-man-change-gambling/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
@@ -3359,13 +3563,13 @@ window.ARTICLES_DATA = [
         "12 月 16 日，是马恩岛博彩运营商在日历上圈起来的日子。《2026 年博彩立法（修订）法》的主要变革已全面生效，该法于 10 月获得王室御准。对一个牌照影响力早已远超本地的司法管辖区而言，这是一次刻意的收紧：谁有资格经营博彩业务，以及合规出事时，个人要付出什么代价。",
         "这次修法的重点不是新税项，也不是新的产品规则，而是问责。新框架强化个人对合规违规的责任，并扩大博彩监管机构的监督权力，把重心从抽象的“公司”，移向站在公司顶端、有名有姓的人。",
         "## “适格”审查，重点在举证",
-        "对企业领袖更严格的“适格”（fit and proper）审查，是整套变革的门面。适格测试在博彩监管中并不陌生，但它的力道取决于监管机构能看多深、能多频繁地重问。加强审查，意味着掌控运营商的人要面对更高的举证门槛：他们的背景、判断力，以及是否适合身处一个牵涉玩家资金与市场诚信的位置。",
+        "对企业领袖更严格的“适格”（fit and proper）审查，是整套变革的门面。适格测试在博彩监管中并不陌生，但它的力道取决于监管机构能看多深、能多频繁地重问。而且审查不再只看申请当下：牌照或任命存续期间，企业与个人都须持续符合标准。加强审查，意味着掌控运营商的人要面对更高的举证门槛：他们的背景、判断力，以及是否适合身处一个牵涉玩家资金与市场诚信的位置。",
         "这一点重要，是因为合规文化由领导层定调。把反洗钱控制或负责任博彩义务当成文书工作的董事会，会养出一家同样心态的公司。检验“人”而不只是检验他们签署的政策，是监管机构在失败浮现之前，先触及那种文化的方法。",
         "## 个人罚款，改写失误的成本计算",
-        "第二项变革，替问责标上了价格。合规失误可招致个人罚款，意味着个人不能再假设违规只是公司成本，由公司吸收、再发一份声明带过。当罚则可能落到主持失误的那个人身上，内部谈风险的方式就会改变：向上汇报问题，既是良好实务，也是自保。",
+        "第二项变革，替问责标上了价格：董事、控制人、关键人员与高层管理者，若因同意、默许或疏忽导致企业违反反洗钱／反恐融资规定，可被处以最高 5 万英镑的个人民事罚款，罚款缴入马恩岛政府一般收入；新制只往前看，生效前的违规除非延续至今，否则不罚。合规失误可招致个人罚款，意味着个人不能再假设违规只是公司成本，由公司吸收、再发一份声明带过。当罚则可能落到主持失误的那个人身上，内部谈风险的方式就会改变：向上汇报问题，既是良好实务，也是自保。",
         "用得好，个人责任能在真正做决策的会议室里 集中注意力；用得粗糙，则可能令高层职位更难招人，或把决策推向防御式的打勾文化。拿捏得如何，要看执法：罚款是跟随清晰的个人责任，还是只跟随“离问题比较近”。",
         "## 交回牌照，成为正式程序",
-        "一项较安静的变革可能同样关键：运营商必须提交交回牌照通知。退出受监管市场，不应是一场消失。正式通知给监管机构一个明确的时间点，要求在那一刻交代义务、记录与对玩家的负债，而不是等业务收尾后再拼凑问题。",
+        "一项较安静的变革可能同样关键：运营商必须提交交回牌照通知。退出受监管市场，不应是一场消失。通知须让博彩监督委员会（GSC）评估持牌业务的收尾安排，企业不能再把牌照一交就走；GSC 还可通过正式指令要求停业（全部或部分）、改变运营方式或回答信息要求，连退出都要在监督下完成。正式通知也给监管机构一个明确的时间点，要求在那一刻交代义务、记录与对玩家的负债，而不是等业务收尾后再拼凑问题。",
         "三项措施合看，描绘出监管机构在牌照生命周期两端同时收紧：谁可以担任高层、标准滑落时谁付代价、以及企业如何正式离场。扩大的监督权力在背后支撑，让这些义务有实际的触及范围。",
         "对运营商而言，12 月生效把“准备”变成了“暴露”：高层人员的档案要经得起更仔细的阅读，合规失误如今带有个人层面，连有序退出都有既定形式。马恩岛正在发出信号：它的牌照应代表更密切的监督，而不是更轻的手——而从今天起，这个信号有了法律效力。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/igaming/2026/12/16/isle-of-man-change-gambling/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
@@ -3373,7 +3577,8 @@ window.ARTICLES_DATA = [
     },
     "imageCredit": "https://www.pexels.com/photo/6077189/",
     "redirectFrom": [
-      "isle-of-man-gambling-reforms-introduce-fines-for-executives"
+      "isle-of-man-gambling-reforms-introduce-fines-for-executives",
+      "isle-of-man-executives-face-personal-50-000-aml-fines-as-licence-exi"
     ]
   },
   {
