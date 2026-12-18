@@ -780,6 +780,456 @@ window.ARTICLES_DATA = [
     "imageCredit": "https://www.pexels.com/photo/person-using-a-blue-calculator-5900186/"
   },
   {
+    "slug": "a-game-of-cat-and-mouse-the-growing-risks-ai-poses-for-gambling",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-18",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/17408748/pexels-photo-17408748.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/features/2026/12/18/gambling-ai-risks/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "‘A game of cat and mouse” – the growing risks AI poses for gambling",
+      "zh-TW": "‘A game of cat and mouse” – the growing risks AI poses for gambling",
+      "zh-CN": "‘A game of cat and mouse” – the growing risks AI poses for gambling"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Advancements in AI technology are seemingly cruising at the speed of light given just how complex they’ve become over the last three years. This is seen as both an opportunity and risk for many commercial sectors, with gambling certainly not an exception....",
+      "zh-TW": "Advancements in AI technology are seemingly cruising at the speed of light given just how complex they’ve become over the last three years. This is seen as both an opportunity and risk for many commercial sectors, with gambling certainly not an exception....",
+      "zh-CN": "Advancements in AI technology are seemingly cruising at the speed of light given just how complex they’ve become over the last three years. This is seen as both an opportunity and risk for many commercial sectors, with gambling certainly not an exception...."
+    },
+    "body": {
+      "en": [
+        "Advancements in AI technology are seemingly cruising at the speed of light given just how complex they’ve become over the last three years. This is seen as both an opportunity and risk for many commercial sectors, with gambling certainly not an exception. During this year’s SBC Summit Lisbon, the ‘Trust Test’ panel, moderated by Roberta […]",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/features/2026/12/18/gambling-ai-risks/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Advancements in AI technology are seemingly cruising at the speed of light given just how complex they’ve become over the last three years. This is seen as both an opportunity and risk for many commercial sectors, with gambling certainly not an exception. During this year’s SBC Summit Lisbon, the ‘Trust Test’ panel, moderated by Roberta […]",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/features/2026/12/18/gambling-ai-risks/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Advancements in AI technology are seemingly cruising at the speed of light given just how complex they’ve become over the last three years. This is seen as both an opportunity and risk for many commercial sectors, with gambling certainly not an exception. During this year’s SBC Summit Lisbon, the ‘Trust Test’ panel, moderated by Roberta […]",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/features/2026/12/18/gambling-ai-risks/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "dutch-regulator-plans-rapid-and-effective-strikes-against-illegal-ga",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-18",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/6507967/pexels-photo-6507967.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/igaming/2026/12/18/dutch-regulator-illegal-gambling/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Dutch regulator plans “rapid and effective” strikes against illegal gambling",
+      "zh-TW": "Dutch regulator plans “rapid and effective” strikes against illegal gambling",
+      "zh-CN": "Dutch regulator plans “rapid and effective” strikes against illegal gambling"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "The Dutch gambling regulator, the Kansspelautoriteit (KSA), has amassed a budget of over €37m (£31m) for 2027, and has made combatting illegal gambling a top priority for the new year. In its annual plan for 2027, the regulator detailed an objective of...",
+      "zh-TW": "The Dutch gambling regulator, the Kansspelautoriteit (KSA), has amassed a budget of over €37m (£31m) for 2027, and has made combatting illegal gambling a top priority for the new year. In its annual plan for 2027, the regulator detailed an objective of...",
+      "zh-CN": "The Dutch gambling regulator, the Kansspelautoriteit (KSA), has amassed a budget of over €37m (£31m) for 2027, and has made combatting illegal gambling a top priority for the new year. In its annual plan for 2027, the regulator detailed an objective of..."
+    },
+    "body": {
+      "en": [
+        "The Dutch gambling regulator, the Kansspelautoriteit (KSA), has amassed a budget of over €37m (£31m) for 2027, and has made combatting illegal gambling a top priority for the new year. In its annual plan for 2027, the regulator detailed an objective of ensuring “rapid and effective risk-driven interventions that demonstrably frustrate and reduce illegal online […]",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/igaming/2026/12/18/dutch-regulator-illegal-gambling/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "The Dutch gambling regulator, the Kansspelautoriteit (KSA), has amassed a budget of over €37m (£31m) for 2027, and has made combatting illegal gambling a top priority for the new year. In its annual plan for 2027, the regulator detailed an objective of ensuring “rapid and effective risk-driven interventions that demonstrably frustrate and reduce illegal online […]",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/igaming/2026/12/18/dutch-regulator-illegal-gambling/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "The Dutch gambling regulator, the Kansspelautoriteit (KSA), has amassed a budget of over €37m (£31m) for 2027, and has made combatting illegal gambling a top priority for the new year. In its annual plan for 2027, the regulator detailed an objective of ensuring “rapid and effective risk-driven interventions that demonstrably frustrate and reduce illegal online […]",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/igaming/2026/12/18/dutch-regulator-illegal-gambling/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "lithuania-backs-500-limit-for-gambling-affordability-checks",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-18",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/23391604/pexels-photo-23391604.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/europe/2026/12/18/lithuania-500-check/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Lithuania backs €500 limit for gambling affordability checks",
+      "zh-TW": "Lithuania backs €500 limit for gambling affordability checks",
+      "zh-CN": "Lithuania backs €500 limit for gambling affordability checks"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Lithuania has advanced plans to introduce affordability controls on gambling spend, to be applied as a safety mechanism of the government’s ongoing overhaul of the Republic’s Gambling Law of 2011. On Wednesday, the Seimas (Parliament) ministers approved a...",
+      "zh-TW": "Lithuania has advanced plans to introduce affordability controls on gambling spend, to be applied as a safety mechanism of the government’s ongoing overhaul of the Republic’s Gambling Law of 2011. On Wednesday, the Seimas (Parliament) ministers approved a...",
+      "zh-CN": "Lithuania has advanced plans to introduce affordability controls on gambling spend, to be applied as a safety mechanism of the government’s ongoing overhaul of the Republic’s Gambling Law of 2011. On Wednesday, the Seimas (Parliament) ministers approved a..."
+    },
+    "body": {
+      "en": [
+        "Lithuania has advanced plans to introduce affordability controls on gambling spend, to be applied as a safety mechanism of the government’s ongoing overhaul of the Republic’s Gambling Law of 2011. On Wednesday, the Seimas (Parliament) ministers approved a motion to introduce a €500 monthly spend gambling-check threshold, branded as an affordability control on gambling licences. […]",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/europe/2026/12/18/lithuania-500-check/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Lithuania has advanced plans to introduce affordability controls on gambling spend, to be applied as a safety mechanism of the government’s ongoing overhaul of the Republic’s Gambling Law of 2011. On Wednesday, the Seimas (Parliament) ministers approved a motion to introduce a €500 monthly spend gambling-check threshold, branded as an affordability control on gambling licences. […]",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/europe/2026/12/18/lithuania-500-check/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Lithuania has advanced plans to introduce affordability controls on gambling spend, to be applied as a safety mechanism of the government’s ongoing overhaul of the Republic’s Gambling Law of 2011. On Wednesday, the Seimas (Parliament) ministers approved a motion to introduce a €500 monthly spend gambling-check threshold, branded as an affordability control on gambling licences. […]",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/europe/2026/12/18/lithuania-500-check/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "pochettino-happy-with-rashford-talks-over-nightclub-appearance",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-18",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Pochettino happy with Rashford talks over nightclub appearance",
+      "zh-TW": "Pochettino happy with Rashford talks over nightclub appearance",
+      "zh-CN": "Pochettino happy with Rashford talks over nightclub appearance"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Manchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford.",
+      "zh-TW": "Manchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford.",
+      "zh-CN": "Manchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford."
+    },
+    "body": {
+      "en": [
+        "Manchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Manchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Manchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "ferrari-fire-head-of-track-engineering-togninalli",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-18",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/7821761/pexels-photo-7821761.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Ferrari fire head of track engineering Togninalli",
+      "zh-TW": "Ferrari fire head of track engineering Togninalli",
+      "zh-CN": "Ferrari fire head of track engineering Togninalli"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Ferrari fire Matteo Togninalli from his position as head of track engineering.",
+      "zh-TW": "Ferrari fire Matteo Togninalli from his position as head of track engineering.",
+      "zh-CN": "Ferrari fire Matteo Togninalli from his position as head of track engineering."
+    },
+    "body": {
+      "en": [
+        "Ferrari fire Matteo Togninalli from his position as head of track engineering.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Ferrari fire Matteo Togninalli from his position as head of track engineering.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Ferrari fire Matteo Togninalli from his position as head of track engineering.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "the-vulnerability-of-liverpool-s-new-cult-hero",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-18",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/36663499/pexels-photo-36663499.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1400&h=800",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "The vulnerability of Liverpool's new cult hero",
+      "zh-TW": "The vulnerability of Liverpool's new cult hero",
+      "zh-CN": "The vulnerability of Liverpool's new cult hero"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Ronald Araujo's parents would wrap cloth bandages around his ankles to stop him being kicked, now he's becoming a favourite at Liverpool.",
+      "zh-TW": "Ronald Araujo's parents would wrap cloth bandages around his ankles to stop him being kicked, now he's becoming a favourite at Liverpool.",
+      "zh-CN": "Ronald Araujo's parents would wrap cloth bandages around his ankles to stop him being kicked, now he's becoming a favourite at Liverpool."
+    },
+    "body": {
+      "en": [
+        "Ronald Araujo's parents would wrap cloth bandages around his ankles to stop him being kicked, now he's becoming a favourite at Liverpool.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Ronald Araujo's parents would wrap cloth bandages around his ankles to stop him being kicked, now he's becoming a favourite at Liverpool.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Ronald Araujo's parents would wrap cloth bandages around his ankles to stop him being kicked, now he's becoming a favourite at Liverpool.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "isle-of-man-executives-face-personal-50-000-aml-fines-as-licence-exi",
+    "category": "slots-games",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-18",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/14317218/pexels-photo-14317218.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://casinobeats.com/2026/12/18/isle-of-man-executives-face-personal-50000-aml-fines-as-licence-exits-need-gsc-approval/",
+    "sourceName": "CasinoBeats",
+    "tags": [
+      "slots-games"
+    ],
+    "title": {
+      "en": "Isle of Man executives face personal £50,000 AML fines as licence exits need GSC approval",
+      "zh-TW": "Isle of Man executives face personal £50,000 AML fines as licence exits need GSC approval",
+      "zh-CN": "Isle of Man executives face personal £50,000 AML fines as licence exits need GSC approval"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Since 16 December, Isle of Man gambling executives can be fined personally for their firm's anti-money-laundering failures, and online licensees can no longer leave without the regulator's sign-off. The changes put individual directors at risk in a key...",
+      "zh-TW": "Since 16 December, Isle of Man gambling executives can be fined personally for their firm's anti-money-laundering failures, and online licensees can no longer leave without the regulator's sign-off. The changes put individual directors at risk in a key...",
+      "zh-CN": "Since 16 December, Isle of Man gambling executives can be fined personally for their firm's anti-money-laundering failures, and online licensees can no longer leave without the regulator's sign-off. The changes put individual directors at risk in a key..."
+    },
+    "body": {
+      "en": [
+        "Since 16 December, Isle of Man gambling executives can be fined personally for their firm's anti-money-laundering failures, and online licensees can no longer leave without the regulator's sign-off. The changes put individual directors at risk in a key licensing base for UK-facing online casino and poker operators and B2B suppliers. The post Isle of Man executives face personal £50,000 AML fines as licence exits need GSC approval appeared first on CasinoBeats .",
+        "<div class=\"article-callout\">Reference: <a href=\"https://casinobeats.com/2026/12/18/isle-of-man-executives-face-personal-50000-aml-fines-as-licence-exits-need-gsc-approval/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Since 16 December, Isle of Man gambling executives can be fined personally for their firm's anti-money-laundering failures, and online licensees can no longer leave without the regulator's sign-off. The changes put individual directors at risk in a key licensing base for UK-facing online casino and poker operators and B2B suppliers. The post Isle of Man executives face personal £50,000 AML fines as licence exits need GSC approval appeared first on CasinoBeats .",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://casinobeats.com/2026/12/18/isle-of-man-executives-face-personal-50000-aml-fines-as-licence-exits-need-gsc-approval/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Since 16 December, Isle of Man gambling executives can be fined personally for their firm's anti-money-laundering failures, and online licensees can no longer leave without the regulator's sign-off. The changes put individual directors at risk in a key licensing base for UK-facing online casino and poker operators and B2B suppliers. The post Isle of Man executives face personal £50,000 AML fines as licence exits need GSC approval appeared first on CasinoBeats .",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://casinobeats.com/2026/12/18/isle-of-man-executives-face-personal-50000-aml-fines-as-licence-exits-need-gsc-approval/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "weekend-conversation-corner-december-18",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-18",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/12705128/pexels-photo-12705128.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://focusgn.com/weekend-conversation-corner-2026-12-18",
+    "sourceName": "Focus Gaming News",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Weekend Conversation Corner – December, 18",
+      "zh-TW": "Weekend Conversation Corner – December, 18",
+      "zh-CN": "Weekend Conversation Corner – December, 18"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Welcome to another edition of the Focus Gaming News Weekend Conversation Corner, your quick breakdown of the week’s biggest global headlines. As we distil this whirlwind of events into a sharp, focused summary, we’ll highlight the pivotal stories that have...",
+      "zh-TW": "Welcome to another edition of the Focus Gaming News Weekend Conversation Corner, your quick breakdown of the week’s biggest global headlines. As we distil this whirlwind of events into a sharp, focused summary, we’ll highlight the pivotal stories that have...",
+      "zh-CN": "Welcome to another edition of the Focus Gaming News Weekend Conversation Corner, your quick breakdown of the week’s biggest global headlines. As we distil this whirlwind of events into a sharp, focused summary, we’ll highlight the pivotal stories that have..."
+    },
+    "body": {
+      "en": [
+        "Welcome to another edition of the Focus Gaming News Weekend Conversation Corner, your quick breakdown of the week’s biggest global headlines. As we distil this whirlwind of events into a sharp, focused summary, we’ll highlight the pivotal stories that have shaped the narrative, influenced policies, and sparked conversations. Join us as we cut through the...",
+        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/weekend-conversation-corner-2026-12-18\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Welcome to another edition of the Focus Gaming News Weekend Conversation Corner, your quick breakdown of the week’s biggest global headlines. As we distil this whirlwind of events into a sharp, focused summary, we’ll highlight the pivotal stories that have shaped the narrative, influenced policies, and sparked conversations. Join us as we cut through the...",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/weekend-conversation-corner-2026-12-18\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Welcome to another edition of the Focus Gaming News Weekend Conversation Corner, your quick breakdown of the week’s biggest global headlines. As we distil this whirlwind of events into a sharp, focused summary, we’ll highlight the pivotal stories that have shaped the narrative, influenced policies, and sparked conversations. Join us as we cut through the...",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/weekend-conversation-corner-2026-12-18\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "betby-and-world-chess-sign-exclusive-partnership-to-bring-chess-even",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-18",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/10543158/pexels-photo-10543158.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://focusgn.com/betby-world-chess-betting-partnership",
+    "sourceName": "Focus Gaming News",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "BETBY and World Chess sign exclusive partnership to bring chess events to sportsbooks",
+      "zh-TW": "BETBY and World Chess sign exclusive partnership to bring chess events to sportsbooks",
+      "zh-CN": "BETBY and World Chess sign exclusive partnership to bring chess events to sportsbooks"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Partnership aims to expand chess betting through a regular calendar of over-the-board and online events. Key takeaways: BETBY has signed a memorandum of understanding with World Chess for a long-term, exclusive partnership to bring more chess events to...",
+      "zh-TW": "Partnership aims to expand chess betting through a regular calendar of over-the-board and online events. Key takeaways: BETBY has signed a memorandum of understanding with World Chess for a long-term, exclusive partnership to bring more chess events to...",
+      "zh-CN": "Partnership aims to expand chess betting through a regular calendar of over-the-board and online events. Key takeaways: BETBY has signed a memorandum of understanding with World Chess for a long-term, exclusive partnership to bring more chess events to..."
+    },
+    "body": {
+      "en": [
+        "Partnership aims to expand chess betting through a regular calendar of over-the-board and online events. Key takeaways: BETBY has signed a memorandum of understanding with World Chess for a long-term, exclusive partnership to bring more chess events to sportsbooks. The partnership would start with World Chess’s own tournaments and online events, with BETBY providing odds...",
+        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/betby-world-chess-betting-partnership\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Partnership aims to expand chess betting through a regular calendar of over-the-board and online events. Key takeaways: BETBY has signed a memorandum of understanding with World Chess for a long-term, exclusive partnership to bring more chess events to sportsbooks. The partnership would start with World Chess’s own tournaments and online events, with BETBY providing odds...",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/betby-world-chess-betting-partnership\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Partnership aims to expand chess betting through a regular calendar of over-the-board and online events. Key takeaways: BETBY has signed a memorandum of understanding with World Chess for a long-term, exclusive partnership to bring more chess events to sportsbooks. The partnership would start with World Chess’s own tournaments and online events, with BETBY providing odds...",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/betby-world-chess-betting-partnership\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "play-n-go-enters-uae-via-play971-the-only-licensed-operator",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-18",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/13179775/pexels-photo-13179775.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://focusgn.com/play-n-go-uae-play971",
+    "sourceName": "Focus Gaming News",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Play’n GO enters UAE via Play971, the only licensed operator",
+      "zh-TW": "Play’n GO enters UAE via Play971, the only licensed operator",
+      "zh-CN": "Play’n GO enters UAE via Play971, the only licensed operator"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "The Swedish supplier’s titles will reach players on a platform supervised by the federal GCGRA, as Play’n GO takes its regulated-market strategy into one of the industry’s newest jurisdictions. Key takeaways: Play’n GO has made its debut in the UAE by teaming...",
+      "zh-TW": "The Swedish supplier’s titles will reach players on a platform supervised by the federal GCGRA, as Play’n GO takes its regulated-market strategy into one of the industry’s newest jurisdictions. Key takeaways: Play’n GO has made its debut in the UAE by teaming...",
+      "zh-CN": "The Swedish supplier’s titles will reach players on a platform supervised by the federal GCGRA, as Play’n GO takes its regulated-market strategy into one of the industry’s newest jurisdictions. Key takeaways: Play’n GO has made its debut in the UAE by teaming..."
+    },
+    "body": {
+      "en": [
+        "The Swedish supplier’s titles will reach players on a platform supervised by the federal GCGRA, as Play’n GO takes its regulated-market strategy into one of the industry’s newest jurisdictions. Key takeaways: Play’n GO has made its debut in the UAE by teaming up with Play971, the only operator so far licensed to offer sports wagering...",
+        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/play-n-go-uae-play971\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "The Swedish supplier’s titles will reach players on a platform supervised by the federal GCGRA, as Play’n GO takes its regulated-market strategy into one of the industry’s newest jurisdictions. Key takeaways: Play’n GO has made its debut in the UAE by teaming up with Play971, the only operator so far licensed to offer sports wagering...",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/play-n-go-uae-play971\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "The Swedish supplier’s titles will reach players on a platform supervised by the federal GCGRA, as Play’n GO takes its regulated-market strategy into one of the industry’s newest jurisdictions. Key takeaways: Play’n GO has made its debut in the UAE by teaming up with Play971, the only operator so far licensed to offer sports wagering...",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/play-n-go-uae-play971\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
     "slug": "pennsylvania-regulator-fines-casino-70-000-after-seven-under-21s-gam",
     "category": "online-casino",
     "featured": false,
