@@ -780,6 +780,186 @@ window.ARTICLES_DATA = [
     "imageCredit": "https://www.pexels.com/photo/person-using-a-blue-calculator-5900186/"
   },
   {
+    "slug": "a-day-later-england-show-glimpses-of-new-era",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-18",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/12705128/pexels-photo-12705128.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/cricket/articles/c6r7g7nrxj5vo",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "A day later, England show glimpses of new era",
+      "zh-TW": "A day later, England show glimpses of new era",
+      "zh-CN": "A day later, England show glimpses of new era"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "While England's performance on day one of the first Test against South Africa was typically Bazball, day two hinted at the Joe Root-Stephen Fleming era, says Stephan Shemilt.",
+      "zh-TW": "While England's performance on day one of the first Test against South Africa was typically Bazball, day two hinted at the Joe Root-Stephen Fleming era, says Stephan Shemilt.",
+      "zh-CN": "While England's performance on day one of the first Test against South Africa was typically Bazball, day two hinted at the Joe Root-Stephen Fleming era, says Stephan Shemilt."
+    },
+    "body": {
+      "en": [
+        "While England's performance on day one of the first Test against South Africa was typically Bazball, day two hinted at the Joe Root-Stephen Fleming era, says Stephan Shemilt.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/cricket/articles/c6r7g7nrxj5vo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "While England's performance on day one of the first Test against South Africa was typically Bazball, day two hinted at the Joe Root-Stephen Fleming era, says Stephan Shemilt.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/c6r7g7nrxj5vo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "While England's performance on day one of the first Test against South Africa was typically Bazball, day two hinted at the Joe Root-Stephen Fleming era, says Stephan Shemilt.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/c6r7g7nrxj5vo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "russell-leads-bath-to-record-away-win-at-newcastle",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-18",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/13179775/pexels-photo-13179775.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/rugby-union/articles/cv36gly600e8o",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Russell leads Bath to record away win at Newcastle",
+      "zh-TW": "Russell leads Bath to record away win at Newcastle",
+      "zh-CN": "Russell leads Bath to record away win at Newcastle"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Finn Russell scores two tries and enjoys a 100% success rate with the boot as Bath overwhelm Newcastle Red Bulls.",
+      "zh-TW": "Finn Russell scores two tries and enjoys a 100% success rate with the boot as Bath overwhelm Newcastle Red Bulls.",
+      "zh-CN": "Finn Russell scores two tries and enjoys a 100% success rate with the boot as Bath overwhelm Newcastle Red Bulls."
+    },
+    "body": {
+      "en": [
+        "Finn Russell scores two tries and enjoys a 100% success rate with the boot as Bath overwhelm Newcastle Red Bulls.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/rugby-union/articles/cv36gly600e8o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Finn Russell scores two tries and enjoys a 100% success rate with the boot as Bath overwhelm Newcastle Red Bulls.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/rugby-union/articles/cv36gly600e8o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Finn Russell scores two tries and enjoys a 100% success rate with the boot as Bath overwhelm Newcastle Red Bulls.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/rugby-union/articles/cv36gly600e8o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "evolution-launches-ice-fishing-en-espa-ol",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-18",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/10543158/pexels-photo-10543158.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://focusgn.com/evolution-ice-fishing-en-espanol-launch",
+    "sourceName": "Focus Gaming News",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Evolution launches Ice Fishing en Español",
+      "zh-TW": "Evolution launches Ice Fishing en Español",
+      "zh-CN": "Evolution launches Ice Fishing en Español"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Localised live presenters bring the 34-million-player game show to Spanish-speaking markets. Key takeaways: Evolution has launched Ice Fishing en Español, a Spanish-language edition of its live game show streamed from Medellín, Colombia. Building on more than...",
+      "zh-TW": "Localised live presenters bring the 34-million-player game show to Spanish-speaking markets. Key takeaways: Evolution has launched Ice Fishing en Español, a Spanish-language edition of its live game show streamed from Medellín, Colombia. Building on more than...",
+      "zh-CN": "Localised live presenters bring the 34-million-player game show to Spanish-speaking markets. Key takeaways: Evolution has launched Ice Fishing en Español, a Spanish-language edition of its live game show streamed from Medellín, Colombia. Building on more than..."
+    },
+    "body": {
+      "en": [
+        "Localised live presenters bring the 34-million-player game show to Spanish-speaking markets. Key takeaways: Evolution has launched Ice Fishing en Español, a Spanish-language edition of its live game show streamed from Medellín, Colombia. Building on more than 34 million players since its August 2025 global debut, the release pairs local presenters with the title’s Arctic-themed format....",
+        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/evolution-ice-fishing-en-espanol-launch\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Localised live presenters bring the 34-million-player game show to Spanish-speaking markets. Key takeaways: Evolution has launched Ice Fishing en Español, a Spanish-language edition of its live game show streamed from Medellín, Colombia. Building on more than 34 million players since its August 2025 global debut, the release pairs local presenters with the title’s Arctic-themed format....",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/evolution-ice-fishing-en-espanol-launch\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Localised live presenters bring the 34-million-player game show to Spanish-speaking markets. Key takeaways: Evolution has launched Ice Fishing en Español, a Spanish-language edition of its live game show streamed from Medellín, Colombia. Building on more than 34 million players since its August 2025 global debut, the release pairs local presenters with the title’s Arctic-themed format....",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/evolution-ice-fishing-en-espanol-launch\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "massachusetts-gaming-commission-votes-not-to-renew-ncpg-membership",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-18",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/24643920/pexels-photo-24643920.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://focusgn.com/massachusetts-gaming-commission-ncpg-membership",
+    "sourceName": "Focus Gaming News",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Massachusetts Gaming Commission votes not to renew NCPG membership",
+      "zh-TW": "Massachusetts Gaming Commission votes not to renew NCPG membership",
+      "zh-CN": "Massachusetts Gaming Commission votes not to renew NCPG membership"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "The 3-2 vote reverses the commission’s September decision to stay in the council while reviewing its relationship with Kalshi. Key takeaways: US.- The Massachusetts Gaming Commission (MGC) has voted against renewing its membership with the National Council on...",
+      "zh-TW": "The 3-2 vote reverses the commission’s September decision to stay in the council while reviewing its relationship with Kalshi. Key takeaways: US.- The Massachusetts Gaming Commission (MGC) has voted against renewing its membership with the National Council on...",
+      "zh-CN": "The 3-2 vote reverses the commission’s September decision to stay in the council while reviewing its relationship with Kalshi. Key takeaways: US.- The Massachusetts Gaming Commission (MGC) has voted against renewing its membership with the National Council on..."
+    },
+    "body": {
+      "en": [
+        "The 3-2 vote reverses the commission’s September decision to stay in the council while reviewing its relationship with Kalshi. Key takeaways: US.- The Massachusetts Gaming Commission (MGC) has voted against renewing its membership with the National Council on Problem Gambling (NCPG) for 2027. The regulator cited the organisation’s partnership with prediction market operator Kalshi as...",
+        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/massachusetts-gaming-commission-ncpg-membership\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "The 3-2 vote reverses the commission’s September decision to stay in the council while reviewing its relationship with Kalshi. Key takeaways: US.- The Massachusetts Gaming Commission (MGC) has voted against renewing its membership with the National Council on Problem Gambling (NCPG) for 2027. The regulator cited the organisation’s partnership with prediction market operator Kalshi as...",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/massachusetts-gaming-commission-ncpg-membership\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "The 3-2 vote reverses the commission’s September decision to stay in the council while reviewing its relationship with Kalshi. Key takeaways: US.- The Massachusetts Gaming Commission (MGC) has voted against renewing its membership with the National Council on Problem Gambling (NCPG) for 2027. The regulator cited the organisation’s partnership with prediction market operator Kalshi as...",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/massachusetts-gaming-commission-ncpg-membership\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
     "slug": "o-hara-and-cundy-to-the-danish-king-five-of-the-strangest-festive-be",
     "category": "sports-betting",
     "featured": false,
