@@ -780,6 +780,141 @@ window.ARTICLES_DATA = [
     "imageCredit": "https://www.pexels.com/photo/person-using-a-blue-calculator-5900186/"
   },
   {
+    "slug": "emotional-root-leads-england-before-ackerman-ton",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-19",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/cricket/articles/cvy0e07rdr96o",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Emotional Root leads England before Ackerman ton",
+      "zh-TW": "Emotional Root leads England before Ackerman ton",
+      "zh-CN": "Emotional Root leads England before Ackerman ton"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Joe Root’s emotional century pushes his England team closer to a significant win in the first Test against South Africa, despite a scintillating ton in response from Marques Ackerman.",
+      "zh-TW": "Joe Root’s emotional century pushes his England team closer to a significant win in the first Test against South Africa, despite a scintillating ton in response from Marques Ackerman.",
+      "zh-CN": "Joe Root’s emotional century pushes his England team closer to a significant win in the first Test against South Africa, despite a scintillating ton in response from Marques Ackerman."
+    },
+    "body": {
+      "en": [
+        "Joe Root’s emotional century pushes his England team closer to a significant win in the first Test against South Africa, despite a scintillating ton in response from Marques Ackerman.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/cricket/articles/cvy0e07rdr96o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Joe Root’s emotional century pushes his England team closer to a significant win in the first Test against South Africa, despite a scintillating ton in response from Marques Ackerman.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/cvy0e07rdr96o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Joe Root’s emotional century pushes his England team closer to a significant win in the first Test against South Africa, despite a scintillating ton in response from Marques Ackerman.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/cvy0e07rdr96o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "greaves-last-woman-standing-as-chisnall-beats-ashton",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-19",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/7594190/pexels-photo-7594190.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Greaves last woman standing as Chisnall beats Ashton",
+      "zh-TW": "Greaves last woman standing as Chisnall beats Ashton",
+      "zh-CN": "Greaves last woman standing as Chisnall beats Ashton"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman left in the PDC World Darts Championship.",
+      "zh-TW": "Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman left in the PDC World Darts Championship.",
+      "zh-CN": "Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman left in the PDC World Darts Championship."
+    },
+    "body": {
+      "en": [
+        "Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman left in the PDC World Darts Championship.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman left in the PDC World Darts Championship.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman left in the PDC World Darts Championship.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "sir-alex-owned-25-1-shot-wade-out-wins-ascot-s-long-walk",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-19",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/9072321/pexels-photo-9072321.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/horse-racing/articles/cqy7r7jp6175o",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Sir Alex-owned 25-1 shot Wade Out wins Ascot's Long Walk",
+      "zh-TW": "Sir Alex-owned 25-1 shot Wade Out wins Ascot's Long Walk",
+      "zh-CN": "Sir Alex-owned 25-1 shot Wade Out wins Ascot's Long Walk"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Jockey Gavin Sheehan produces a superb ride on 25-1 chance Wade Out, which is part-owned by Sir Alex Ferguson, to win the Long Walk Hurdle at Ascot.",
+      "zh-TW": "Jockey Gavin Sheehan produces a superb ride on 25-1 chance Wade Out, which is part-owned by Sir Alex Ferguson, to win the Long Walk Hurdle at Ascot.",
+      "zh-CN": "Jockey Gavin Sheehan produces a superb ride on 25-1 chance Wade Out, which is part-owned by Sir Alex Ferguson, to win the Long Walk Hurdle at Ascot."
+    },
+    "body": {
+      "en": [
+        "Jockey Gavin Sheehan produces a superb ride on 25-1 chance Wade Out, which is part-owned by Sir Alex Ferguson, to win the Long Walk Hurdle at Ascot.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/horse-racing/articles/cqy7r7jp6175o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Jockey Gavin Sheehan produces a superb ride on 25-1 chance Wade Out, which is part-owned by Sir Alex Ferguson, to win the Long Walk Hurdle at Ascot.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/horse-racing/articles/cqy7r7jp6175o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Jockey Gavin Sheehan produces a superb ride on 25-1 chance Wade Out, which is part-owned by Sir Alex Ferguson, to win the Long Walk Hurdle at Ascot.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/horse-racing/articles/cqy7r7jp6175o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
     "slug": "door-even-more-closed-on-endrick-exit-mourinho",
     "category": "sports-betting",
     "featured": false,
