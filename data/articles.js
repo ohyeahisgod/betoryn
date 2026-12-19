@@ -780,6 +780,141 @@ window.ARTICLES_DATA = [
     "imageCredit": "https://www.pexels.com/photo/person-using-a-blue-calculator-5900186/"
   },
   {
+    "slug": "us-soldier-convicted-on-wire-fraud-but-acquitted-on-4-charges-in-fir",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-18",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/24643920/pexels-photo-24643920.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://igamingbusiness.com/prediction-markets/mixed-verdict-verdict-for-us-soldier-in-polymarket-maduro-case/",
+    "sourceName": "iGaming Business",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "US soldier convicted on wire fraud, but acquitted on 4 charges in first-ever prediction markets insider trading case",
+      "zh-TW": "US soldier convicted on wire fraud, but acquitted on 4 charges in first-ever prediction markets insider trading case",
+      "zh-CN": "US soldier convicted on wire fraud, but acquitted on 4 charges in first-ever prediction markets insider trading case"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "The mixed verdict raises additional questions on how juries will approach other insider trading-related cases on prediction markets, most notably one involving a Google engineer",
+      "zh-TW": "The mixed verdict raises additional questions on how juries will approach other insider trading-related cases on prediction markets, most notably one involving a Google engineer",
+      "zh-CN": "The mixed verdict raises additional questions on how juries will approach other insider trading-related cases on prediction markets, most notably one involving a Google engineer"
+    },
+    "body": {
+      "en": [
+        "The mixed verdict raises additional questions on how juries will approach other insider trading-related cases on prediction markets, most notably one involving a Google engineer",
+        "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/prediction-markets/mixed-verdict-verdict-for-us-soldier-in-polymarket-maduro-case/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
+      ],
+      "zh-TW": [
+        "The mixed verdict raises additional questions on how juries will approach other insider trading-related cases on prediction markets, most notably one involving a Google engineer",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/prediction-markets/mixed-verdict-verdict-for-us-soldier-in-polymarket-maduro-case/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "The mixed verdict raises additional questions on how juries will approach other insider trading-related cases on prediction markets, most notably one involving a Google engineer",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/prediction-markets/mixed-verdict-verdict-for-us-soldier-in-polymarket-maduro-case/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "betby-and-world-chess-agree-exclusive-deal-to-bring-chess-to-sportsb",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-18",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/24709179/pexels-photo-24709179.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://igamingbusiness.com/sports-betting/betby-and-world-chess-agree-exclusive-deal-to-bring-chess-to-sportsbooks/",
+    "sourceName": "iGaming Business",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "BETBY and World Chess agree exclusive deal to bring chess to sportsbooks",
+      "zh-TW": "BETBY and World Chess agree exclusive deal to bring chess to sportsbooks",
+      "zh-CN": "BETBY and World Chess agree exclusive deal to bring chess to sportsbooks"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "A year-round calendar of events and strict fair-play checks could give chess a real place in sports betting.",
+      "zh-TW": "A year-round calendar of events and strict fair-play checks could give chess a real place in sports betting.",
+      "zh-CN": "A year-round calendar of events and strict fair-play checks could give chess a real place in sports betting."
+    },
+    "body": {
+      "en": [
+        "A year-round calendar of events and strict fair-play checks could give chess a real place in sports betting.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/sports-betting/betby-and-world-chess-agree-exclusive-deal-to-bring-chess-to-sportsbooks/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
+      ],
+      "zh-TW": [
+        "A year-round calendar of events and strict fair-play checks could give chess a real place in sports betting.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/sports-betting/betby-and-world-chess-agree-exclusive-deal-to-bring-chess-to-sportsbooks/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "A year-round calendar of events and strict fair-play checks could give chess a real place in sports betting.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/sports-betting/betby-and-world-chess-agree-exclusive-deal-to-bring-chess-to-sportsbooks/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "list-of-approved-finnish-gambling-licences",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-18",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/9072321/pexels-photo-9072321.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/list-of-approved-finnish-gambling-licences/",
+    "sourceName": "iGaming Business",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "List of approved Finnish gambling licences",
+      "zh-TW": "List of approved Finnish gambling licences",
+      "zh-CN": "List of approved Finnish gambling licences"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Consult our manually verified list of companies that have received gambling licences for Finland's upcoming market launch.",
+      "zh-TW": "Consult our manually verified list of companies that have received gambling licences for Finland's upcoming market launch.",
+      "zh-CN": "Consult our manually verified list of companies that have received gambling licences for Finland's upcoming market launch."
+    },
+    "body": {
+      "en": [
+        "Consult our manually verified list of companies that have received gambling licences for Finland's upcoming market launch.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/legal-compliance/list-of-approved-finnish-gambling-licences/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Consult our manually verified list of companies that have received gambling licences for Finland's upcoming market launch.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/legal-compliance/list-of-approved-finnish-gambling-licences/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Consult our manually verified list of companies that have received gambling licences for Finland's upcoming market launch.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/legal-compliance/list-of-approved-finnish-gambling-licences/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
     "slug": "russell-leads-bath-to-record-away-win-at-newcastle",
     "category": "sports-betting",
     "featured": false,
