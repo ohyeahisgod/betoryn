@@ -785,9 +785,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-19",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/35330493/pexels-photo-35330493.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/cricket/articles/cvy0e07rdr96o",
     "sourceName": "BBC Sport",
@@ -796,8 +796,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Emotional Root leads England before Ackerman ton",
-      "zh-TW": "Emotional Root leads England before Ackerman ton",
-      "zh-CN": "Emotional Root leads England before Ackerman ton"
+      "zh-CN": "鲁特148分不败设下551分天险，阿克曼87球破百仍难改算术",
+      "zh-TW": "魯特148分不敗設下551分天險，阿克曼87球破百仍難改算術"
     },
     "kicker": {
       "en": "LATEST",
@@ -805,24 +805,55 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Joe Root’s emotional century pushes his England team closer to a significant win in the first Test against South Africa, despite a scintillating ton in response from Marques Ackerman.",
-      "zh-TW": "Joe Root’s emotional century pushes his England team closer to a significant win in the first Test against South Africa, despite a scintillating ton in response from Marques Ackerman.",
-      "zh-CN": "Joe Root’s emotional century pushes his England team closer to a significant win in the first Test against South Africa, despite a scintillating ton in response from Marques Ackerman."
+      "en": "Joe Root's unbeaten 148 set South Africa 551 to win in Johannesburg, before Colin Ackerman's 87-ball hundred carried the hosts to 160 for two and left them needing 391 more.",
+      "zh-CN": "鲁特以148分不败为英格兰设下551分的追分门槛，阿克曼随即以87球破百回应，南非收官160分失2门，仍差391分。",
+      "zh-TW": "魯特以148分不敗為英格蘭設下551分的追分門檻，阿克曼隨即以87球破百回應，南非收官160分失2門，仍差391分。"
     },
     "body": {
       "en": [
-        "Joe Root’s emotional century pushes his England team closer to a significant win in the first Test against South Africa, despite a scintillating ton in response from Marques Ackerman.",
+        "By the close of day three at the Wanderers, the scoreboard told two stories at once. England declared on 328 for eight, setting South Africa 551 to win the first Test in Johannesburg, and South Africa had replied with 160 for two. One side held a target beyond any Test chase. The other had a batter who made a rapid hundred look casual.",
+        "Joe Root finished 148 not out; Colin Ackerman was 108 not out. Root's innings built the declaration and carried the day's emotional weight. Ackerman's 87-ball hundred kept belief alive longer. Yet the arithmetic remained stark: 551 is 133 runs beyond the Test record chase of 418, and England, not South Africa, controlled the clock.",
+        "## Root turns 105 for four into a declaration",
+        "England's 372 against South Africa's 150 had put them in command, but their second innings wobbled at 105 for four. The lead was useful, not decisive, and South Africa still had a route back. Root closed it. He reached his hundred from 154 balls, then accelerated hard, adding 46 from his last 23 deliveries to end unbeaten on 148 from 177.",
+        "It was his 42nd Test century, taking him past Ponting's 41, with only Tendulkar on 51 and Kallis on 45 ahead of him. It was his first Test hundred in 11 months and first since retaking the captaincy in July. Root's grandfather Don died aged 91 less than a week earlier; on reaching three figures, he kissed his black armband and looked skyward. An unbroken 84-run ninth-wicket stand with Ollie Robinson, 20 not out, took England to tea, where Root declared with seven sessions left.",
+        "## Ackerman attacks the impossible number",
+        "South Africa's chase began predictably. Markram made 10; Hamza was bowled by Dan Lawrence for 25. Then Ackerman refused the script. His hundred came from 87 balls, the fastest by a South African against England and the fastest Test hundred at the Wanderers. By the close he had 108 not out from 96 balls, with 18 fours and one six, while Bavuma stood on 16 not out beside him.",
+        "The sharpest burst came in one Sonny Baker over, from which Ackerman took six fours. His third hundred in as many Tests changed the mood without yet changing the maths. The pitch showed variable bounce, Root briefly left after rolling an ankle before returning, and Nortje's career-best match figures of nine for 181 showed England's batters had also been tested.",
+        "## 391 needed, eight wickets standing",
+        "Analysis must separate tempo from probability. South Africa scored at 5.33 an over to reach 160 for two, making 391 look less abstract. Sustaining that pace, though, differs from one electric evening. Each wicket raises the practical pressure, as new batters restart on uneven bounce while England attack with time in hand.",
+        "England therefore remain strong favourites for a 1-0 lead in the three-match series. Ackerman has given day four a pulse and forced Root to reconsider fields, spells and patience. Still, South Africa need 391 with eight wickets left for a world-record chase. One hundred set the mountain; the other reached only its lower slopes.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/cricket/articles/cvy0e07rdr96o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Joe Root’s emotional century pushes his England team closer to a significant win in the first Test against South Africa, despite a scintillating ton in response from Marques Ackerman.",
+        "約翰尼斯堡流浪者球場第三天收官時，記分板同時寫著兩個故事。英格蘭第二局在328分失8門後宣布結束攻勢，為南非設下551分的獲勝門檻；南非則以160分失2門回應。一邊握著測試賽史上從未被追上的目標，另一邊卻有一名打者，把一場疾風般的破百打得近乎輕鬆。兩支百年的對照，正是這一天的主軸。",
+        "魯特以148分不敗收尾，阿克曼則是108分不敗。前者的局數撐起整次宣布結束，也承載全天最沉重的情感；後者只用87球便破百，讓主場的希望多延續了一個傍晚。然而基本算術依然冷酷：551分比測試賽紀錄追分418分還高出133分，時間與主動權都站在英格蘭那邊。",
+        "## 從105分失4門到茶歇宣布結束",
+        "英格蘭首局372分對南非150分，原本已佔據明顯優勢，但第二局一度跌至105分失4門。那時領先只是有用，還談不上決定性，南非仍有重新拉近比賽的通道。魯特親手關上那扇門。他用154球完成破百，隨後明顯加速，最後23球再添46分，以177球148分不敗結束個人局數。",
+        "這是魯特測試賽生涯第42支百年，超越龐廷的41支，前方只剩51支的坦杜卡與45支的卡利斯；也是他11個月來首支測試賽百年，更是7月重新接掌隊長後的第一支。個人情感在破百一刻表露無遺：他的祖父唐恩不到一週前以91歲辭世，魯特親吻黑臂章並抬頭望向天空。他與20分不敗的奧利・羅賓森組成不敗的84分第九門搭檔，把英格蘭帶到茶歇，隨即在尚餘七個時段時宣布結束攻勢。",
+        "## 阿克曼向不可能的數字開火",
+        "南非的追分起步，本來符合這類天文目標的常態。馬克拉姆只得10分，哈姆扎被丹・勞倫斯投殺出局、得25分。接著阿克曼拒絕照著預期劇本走。他的百年只用了87球，是南非打者對英格蘭最快的測試賽百年，也是流浪者球場史上最快的測試賽百年。收官時他96球108分不敗，已敲出18支四分與1支六分，身旁的巴武馬則是16分不敗。",
+        "最凌厲的一段攻勢，集中在桑尼・貝克的一個投球輪次，阿克曼單輪敲出六支四分。這也是他連續三場測試賽的第三支百年，足以改變現場氣氛，卻還不足以改變數學。球道已出現彈跳不一的跡象，魯特在南非局數早期扭傷腳踝、一度離場，之後才返回；諾特耶全場9門181分的個人最佳表現，也提醒外界英格蘭打者同樣受過考驗。",
+        "## 還差391分，手握8門",
+        "從分析角度看，必須把節奏與機率分開。南非以每輪5.33分的速度推進到160分失2門，讓剩下的391分看起來不再那麼抽象；但維持這種速度，與打出一個火熱傍晚完全是兩回事。往後每失一門，實際壓力都會上升，因為新打者必須在彈跳已不穩定的球道上重新適應，而英格蘭原本就為這次追分預留了七個時段，可以從容進攻。",
+        "因此英格蘭仍是強勢熱門，有望在三場系列賽先取得1比0領先。阿克曼為第四天注入了脈搏，也迫使魯特重新思考守備站位、投手輪換與耐心。但南非仍需在手握8門之下再拿391分，才能完成世界紀錄級追分。一支百年築起了高山，另一支百年，暫時只走到山腳。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/cvy0e07rdr96o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Joe Root’s emotional century pushes his England team closer to a significant win in the first Test against South Africa, despite a scintillating ton in response from Marques Ackerman.",
+        "约翰内斯堡流浪者球场第三天收官时，记分板同时写着两个故事。英格兰第二局在328分失8门后宣布结束攻势，为南非设下551分的获胜门槛；南非则以160分失2门回应。一边握着测试赛史上从未被追上的目标，另一边却有一名击球手，把一记疾风般的破百打得近乎轻松。两支百年的对照，正是这一天的主轴。",
+        "鲁特以148分不败收尾，阿克曼则是108分不败。前者的局数撑起整次宣布结束，也承载全天最沉重的情感；后者只用87球便破百，让主场的希望多延续了一个傍晚。然而基本算术依然冷酷：551分比测试赛纪录追分418分还高出133分，时间与主动权都站在英格兰那边。",
+        "## 从105分失4门到茶歇宣布结束",
+        "英格兰首局372分对南非150分，原本已占据明显优势，但第二局一度跌至105分失4门。那时领先只是有用，还谈不上决定性，南非仍有重新拉近比赛的通道。鲁特亲手关上那扇门。他用154球完成破百，随后明显加速，最后23球再添46分，以177球148分不败结束个人局数。",
+        "这是鲁特测试赛生涯第42支百年，超越庞廷的41支，前方只剩51支的坦杜卡与45支的卡利斯；也是他11个月来首支测试赛百年，更是7月重新接掌队长后的第一支。个人情感在破百一刻表露无遗：他的祖父唐恩不到一周前以91岁辞世，鲁特亲吻黑臂章并抬头望向天空。他与20分不败的奥利·罗宾森组成不败的84分第九门搭档，把英格兰带到茶歇，随即在尚余七个时段时宣布结束攻势。",
+        "## 阿克曼向不可能的数字开火",
+        "南非的追分起步，本来符合这类天文目标的常态。马克拉姆只得10分，哈姆扎被丹·劳伦斯投杀出局、得25分。接着阿克曼拒绝照着预期剧本走。他的百年只用了87球，是南非击球手对英格兰最快的测试赛百年，也是流浪者球场史上最快的测试赛百年。收官时他96球108分不败，已敲出18支四分与1支六分，身旁的巴武马则是16分不败。",
+        "最凌厉的一段攻势，集中在桑尼·贝克的一个投球轮次，阿克曼单轮敲出六支四分。这也是他连续三场测试赛的第三支百年，足以改变现场气氛，却还不足以改变数学。球道已出现弹跳不一的迹象，鲁特在南非局数早期扭伤脚踝、一度离场，之后才返回；诺特耶全场9门181分的个人最佳表现，也提醒外界英格兰击球手同样受过考验。",
+        "## 还差391分，手握8门",
+        "从分析角度看，必须把节奏与概率分开。南非以每轮5.33分的速度推进到160分失2门，让剩下的391分看起来不再那么抽象；但维持这种速度，与打出一个火热傍晚完全是两回事。往后每失一门，实际压力都会上升，因为新击球手必须在弹跳已不稳定的球道上重新适应，而英格兰原本就为这次追分预留了七个时段，可以从容进攻。",
+        "因此英格兰仍是强势热门，有望在三场系列赛先取得1比0领先。阿克曼为第四天注入了脉搏，也迫使鲁特重新思考守备站位、投手轮换与耐心。但南非仍需在手握8门之下再拿391分，才能完成世界纪录级追分。一支百年筑起了高山，另一支百年，暂时只走到山脚。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/cvy0e07rdr96o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/35330493/"
   },
   {
     "slug": "greaves-last-woman-standing-as-chisnall-beats-ashton",
@@ -830,9 +861,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-19",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/7594190/pexels-photo-7594190.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/33930761/pexels-photo-33930761.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o",
     "sourceName": "BBC Sport",
@@ -841,8 +872,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Greaves last woman standing as Chisnall beats Ashton",
-      "zh-TW": "Greaves last woman standing as Chisnall beats Ashton",
-      "zh-CN": "Greaves last woman standing as Chisnall beats Ashton"
+      "zh-TW": "阿什頓三記180仍0比3落敗，格里夫斯成世錦賽僅存女將",
+      "zh-CN": "阿什顿三记180仍0比3落败，格里夫斯成世锦赛仅存女将"
     },
     "kicker": {
       "en": "LATEST",
@@ -850,24 +881,52 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman left in the PDC World Darts Championship.",
-      "zh-TW": "Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman left in the PDC World Darts Championship.",
-      "zh-CN": "Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman left in the PDC World Darts Championship."
+      "en": "Lisa Ashton matched Dave Chisnall's three 180s at Alexandra Palace but hit only two of 12 doubles in a 3-0 defeat, leaving Beau Greaves as the only woman still in the PDC World Championship.",
+      "zh-TW": "麗莎·阿什頓在亞歷山德拉宮追平戴夫·奇斯諾的三記180，卻只命中12次雙倍中的2次，以0比3落敗；博·格里夫斯成為本屆PDC世界飛鏢錦標賽僅存的女將。",
+      "zh-CN": "丽莎·阿什顿在亚历山德拉宫追平戴夫·奇斯诺的三记180，却只命中12次双倍中的2次，以0比3落败；博·格里夫斯成为本届PDC世界飞镖锦标赛仅存的女将。"
     },
     "body": {
       "en": [
-        "Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman left in the PDC World Darts Championship.",
+        "For a few visits, the scoreboard told a story of equals. Lisa Ashton matched Dave Chisnall maximum for maximum, three 180s apiece, the kind of heavy scoring that can make a first-round tie at Alexandra Palace feel suddenly unstable. Then the legs reached the outer ring, and the match changed character. Ashton hit only two of her 12 attempts at a double, and that narrow band around the board became the distance between a contest and a 3-0 defeat.",
+        "## Three maximums, two doubles",
+        "Chisnall took the sets 3-1, 3-0 and 3-1 on Saturday, a scoreline that looks orderly until Ashton's scoring is placed beside it. She was not blown away in the middle of legs. Her average finished eight points below his, a real gap, yet the 180 count showed she could live with him in bursts. The problem was conversion. In short-format set play, a missed double does more than waste one dart: it hands the opponent another visit, often with the leg already shaped in their favour.",
+        "That is why finishing can outweigh spectacular visits. A 180 changes the arithmetic, but it does not close a leg. Twelve chances at doubles meant Ashton repeatedly reached the point where pressure could have been transferred back to Chisnall. Taking only two allowed him to keep control even when her scoring threatened him. Over three sets, those failures accumulated into a result harsher than many individual legs.",
+        "## Six attempts, still no breakthrough",
+        "Ashton, 56, was the fifth woman to play in this year's first round and has now lost all six of her PDC World Championship matches, still seeking a first win on this stage. Saturday showed how thin the margin can be between extending a match and watching it slip away. Had a few more doubles landed early, Chisnall would have faced different questions; instead, each set moved beyond her reach before her scoring became a sustained threat.",
+        "Her defeat also narrowed the wider story. Fallon Sherrock, Gemma Hayter and Vicky Pruim had already been eliminated, so Ashton was the last of that group who could join Beau Greaves in the next round. Greaves had already beaten James Wade, and now she is the only woman remaining. A storyline that began with five entrants now rests on one player, bringing attention but also distortion: every leg she plays on Sunday will be read as a verdict on more than her own form.",
+        "## Chisnall limps on, Greaves takes Sunday",
+        "Chisnall's win was not entirely comfortable. He tweaked his knee and now faces 22nd seed Damon Heta. This is his 16th consecutive World Championship, and the former top-five player, now ranked 33rd, hopes a flashy new shirt might change his luck as he tries to climb the rankings. The same afternoon, Man Lok Leung beat Veenstra 3-0, Ratajski beat Jim Long 3-0, and Noppert edged Brayden Hall 3-2.",
+        "By Sunday, though, the focus shifts to Greaves against Gabriel Clemens. Ashton showed that matching an opponent's biggest scores is not enough if the final dart will not land. Greaves has already cleared the hurdle that stopped the other four women; now she must do it again, with the last-woman-standing label following her to the oche.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman left in the PDC World Darts Championship.",
+        "有幾輪，計分板上的畫面幾乎是勢均力敵。麗莎·阿什頓與戴夫·奇斯諾各打出三記180，這種重火力得分足以讓亞歷山德拉宮的首輪比賽突然變得不穩定。可是每局走到最後、飛鏢要落進外圈雙倍區時，比賽的性質就改變了。阿什頓12次嘗試雙倍只命中2次，那一圈窄窄的區域，成了拉鋸戰與0比3落敗之間的距離。",
+        "## 三記180，兩次雙倍",
+        "奇斯諾在週六以3比1、3比0、3比1拿下三盤。單看盤數，結果似乎井然有序；把阿什頓的得分放在旁邊，故事就沒那麼簡單。她並不是在每局中段被完全壓制。她的平均分比奇斯諾低8分，整場差距確實存在，但180次數相同，證明她能在爆發的幾輪裡跟上對手。真正的問題是兌現機會。在短盤制比賽中，錯失雙倍不只是浪費一鏢，還會把下一輪交回對手，而且局面往往已經對對手有利；失手的一方只能在更大壓力下，重新建立同一個收尾機會。",
+        "這也是為什麼收尾能力有時比幾輪漂亮得分更重要。180能改變剩餘分數，卻不能直接結束一局。阿什頓有12次站上雙倍機會，代表她一再走到可以把壓力推回奇斯諾身上的位置。只把握其中2次，讓奇斯諾即使在得分受到威脅時，仍能控制盤面。三盤累積下來，這些看似細小的失誤，最終拼出一個比許多單局過程更殘酷的結果。",
+        "## 六度參賽，首勝仍未到來",
+        "56歲的阿什頓是今年第五位在首輪登場的女將，如今她在PDC世界飛鏢錦標賽的六場比賽全部落敗，仍在尋求這座舞台上的第一場勝利。這項紀錄不該只用一個下午來概括，但週六的比賽正好說明，延長戰局與眼看比賽溜走之間，差距可以有多薄。如果她早段多命中幾次雙倍，奇斯諾就會面對完全不同的問題；相反地，每一盤都在她的得分形成持續威脅之前，先一步脫離了她的掌握。",
+        "她的落敗也讓更大的故事線迅速收窄。法倫·謝羅克、傑瑪·海特與維姬·普魯伊姆先前已被淘汰，因此阿什頓是這批選手中，最後一位有機會與博·格里夫斯一起晉級的人。格里夫斯此前已擊敗詹姆斯·韋德，現在成為本屆賽事僅存的女將。原本由五名選手共同承載的敘事，如今集中到一個人身上，這會帶來關注，也會帶來扭曲：格里夫斯週日打出的每一局，都可能被解讀成超出她個人狀態的結論。",
+        "## 奇斯諾帶傷前進，週日看格里夫斯",
+        "奇斯諾的勝利並非毫無代價。他在比賽中扭傷膝蓋，下一輪將面對第22種子達蒙·赫塔。這是他連續第16次參加世界錦標賽，這位前世界前五選手目前排名第33，希望一件搶眼的新球衣能改變運氣，幫助自己重新往排名上游爬。同一個下午，梁文洛以3比0擊敗芬斯特拉，拉塔伊斯基以3比0擊敗吉姆·朗，諾珀特則以3比2險勝布雷登·霍爾。",
+        "到了週日，焦點將轉向格里夫斯對上加布里埃爾·克萊門斯。阿什頓證明了，即使追平對手最耀眼的得分，如果最後一鏢落不進去，仍然不夠。格里夫斯已經跨過其他四位女將未能跨過的門檻；現在她必須再做一次，而且「僅存女將」的標籤，將跟著她一起站上投擲線。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman left in the PDC World Darts Championship.",
+        "有几轮，计分板上的画面几乎是势均力敌。丽莎·阿什顿与戴夫·奇斯诺各打出三记180，这种重火力得分足以让亚历山德拉宫的首轮比赛突然变得不稳定。可是每局走到最后、飞镖要落进外圈双倍区时，比赛的性质就改变了。阿什顿12次尝试双倍只命中2次，那一圈窄窄的区域，成了拉锯战与0比3落败之间的距离。",
+        "## 三记180，两次双倍",
+        "奇斯诺在周六以3比1、3比0、3比1拿下三盘。单看盘数，结果似乎井然有序；把阿什顿的得分放在旁边，故事就没那么简单。她并不是在每局中段被完全压制。她的平均分比奇斯诺低8分，整场差距确实存在，但180次数相同，证明她能在爆发的几轮里跟上对手。真正的问题是兑现机会。在短盘制比赛中，错失双倍不只是浪费一镖，还会把下一轮交回对手，而且局面往往已经对对手有利；失手的一方只能在更大压力下，重新建立同一个收尾机会。",
+        "这也是为什么收尾能力有时比几轮漂亮得分更重要。180能改变剩余分数，却不能直接结束一局。阿什顿有12次站上双倍机会，代表她一再走到可以把压力推回奇斯诺身上的位置。只把握其中2次，让奇斯诺即使在得分受到威胁时，仍能控制盘面。三盘累积下来，这些看似细小的失误，最终拼出一个比许多单局过程更残酷的结果。",
+        "## 六度参赛，首胜仍未到来",
+        "56岁的阿什顿是今年第五位在首轮登场的女将，如今她在PDC世界飞镖锦标赛的六场比赛全部落败，仍在寻求这座舞台上的第一场胜利。这项纪录不该只用一个下午来概括，但周六的比赛正好说明，延长战局与眼看比赛溜走之间，差距可以有多薄。如果她早段多命中几次双倍，奇斯诺就会面对完全不同的问题；相反地，每一盘都在她的得分形成持续威胁之前，先一步脱离了她的掌握。",
+        "她的落败也让更大的故事线迅速收窄。法伦·谢罗克、杰玛·海特与维姬·普鲁伊姆先前已被淘汰，因此阿什顿是这批选手中，最后一位有机会与博·格里夫斯一起晋级的人。格里夫斯此前已击败詹姆斯·韦德，现在成为本届赛事仅存的女将。原本由五名选手共同承载的叙事，如今集中到一个人身上，这会带来关注，也会带来扭曲：格里夫斯周日打出的每一局，都可能被解读成超出她个人状态的结论。",
+        "## 奇斯诺带伤前进，周日看格里夫斯",
+        "奇斯诺的胜利并非毫无代价。他在比赛中扭伤膝盖，下一轮将面对第22号种子达蒙·赫塔。这是他连续第16次参加世界锦标赛，这位前世界前五选手目前排名第33，希望一件抢眼的新球衣能改变运气，帮助自己重新往排名上游爬。同一个下午，梁文洛以3比0击败芬斯特拉，拉塔伊斯基以3比0击败吉姆·朗，诺珀特则以3比2险胜布雷登·霍尔。",
+        "到了周日，焦点将转向格里夫斯对上加布里埃尔·克莱门斯。阿什顿证明了，即使追平对手最耀眼的得分，如果最后一镖落不进去，仍然不够。格里夫斯已经跨过其他四位女将未能跨过的门槛；现在她必须再做一次，而且“仅存女将”的标签，将跟着她一起站上投掷线。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/33930761/"
   },
   {
     "slug": "sir-alex-owned-25-1-shot-wade-out-wins-ascot-s-long-walk",
@@ -875,9 +934,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-19",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/9072321/pexels-photo-9072321.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/34942800/pexels-photo-34942800.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/horse-racing/articles/cqy7r7jp6175o",
     "sourceName": "BBC Sport",
@@ -886,8 +945,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Sir Alex-owned 25-1 shot Wade Out wins Ascot's Long Walk",
-      "zh-TW": "Sir Alex-owned 25-1 shot Wade Out wins Ascot's Long Walk",
-      "zh-CN": "Sir Alex-owned 25-1 shot Wade Out wins Ascot's Long Walk"
+      "zh-CN": "25倍大冷门爆出：弗格森有份的Wade Out攻下雅士谷长途栏王座",
+      "zh-TW": "25倍大冷門爆出：費格森有份的Wade Out攻下雅士谷長途欄王座"
     },
     "kicker": {
       "en": "LATEST",
@@ -895,24 +954,55 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Jockey Gavin Sheehan produces a superb ride on 25-1 chance Wade Out, which is part-owned by Sir Alex Ferguson, to win the Long Walk Hurdle at Ascot.",
-      "zh-TW": "Jockey Gavin Sheehan produces a superb ride on 25-1 chance Wade Out, which is part-owned by Sir Alex Ferguson, to win the Long Walk Hurdle at Ascot.",
-      "zh-CN": "Jockey Gavin Sheehan produces a superb ride on 25-1 chance Wade Out, which is part-owned by Sir Alex Ferguson, to win the Long Walk Hurdle at Ascot."
+      "en": "Wade Out, the longest price in a seven-runner field at 25-1, beat Ma Shantou by two and a quarter lengths in Ascot's Grade One Long Walk Hurdle, with favourite Impose Toi only third.",
+      "zh-CN": "全场赔率最高的25倍冷门Wade Out，在雅士谷一级赛长途跨栏赛以两个多马位击败Ma Shantou，大热门Impose Toi只得第三。",
+      "zh-TW": "全場賠率最高的25倍冷門Wade Out，在雅士谷一級賽長途跨欄賽以兩個多馬位擊敗Ma Shantou，大熱門Impose Toi只得第三。"
     },
     "body": {
       "en": [
-        "Jockey Gavin Sheehan produces a superb ride on 25-1 chance Wade Out, which is part-owned by Sir Alex Ferguson, to win the Long Walk Hurdle at Ascot.",
+        "The longest price in the field won, and not by clinging on. Wade Out started 25-1 for Saturday's Grade One Howden Long Walk Hurdle at Ascot, three weeks after finishing last at Newbury, yet the seven-year-old part-owned by Sir Alex Ferguson beat Ma Shantou by two and a quarter lengths, with favourite Impose Toi third.",
+        "The market order shows the scale of the upset. Impose Toi went off 9-4, Feet Of A Dancer was 3-1 and finished fourth, and Ma Shantou, at 17-2, chased the winner home under Ben Jones. Wade Out was stepping up from handicap company in a seven-runner field over three miles and 102 yards on good ground, and was the horse punters were happiest to leave alone.",
+        "## A price built on one bad afternoon",
+        "The case against him was easy to make, which is often how a price drifts too far. Wade Out finished last at Newbury in November, and the market treated that as the clearest guide to his level. Yet he was only 7-1 that day, not a forlorn hope. One poor run turned a plausible contender into the outsider.",
+        "Olly Murphy changed one important detail: the blinkers went back on, the same headgear Wade Out wore when winning at Aintree in April. That guaranteed nothing, and the market was entitled to ask for proof, but it gave Saturday a logic the bare Newbury result missed. Even with ante-post leader Soldier Reeves absent, Wade Out remained the longest shot.",
+        "## Halfway to the front, clear after the last",
+        "Once Gavin Sheehan committed, 25-1 backers had little to fear. Strong Leader made the early running and finished fifth, but Sheehan moved Wade Out in front at halfway and made it a stamina test. Impose Toi, under Harry Cobden, threatened approaching the final hurdle, yet Wade Out pulled clear over and after the last, winning in 6m 3.90s for a £71,188 first prize.",
+        "Another market signal pointed the wrong way. Murphy put lead jockey Sean Bowen on Strong Leader, leaving Sheehan on Wade Out, then called Sheehan a \"super-sub\". This was Sheehan's eighth Grade One win; five of the eight came at double-digit odds. A long price is only a probability estimate, and most 25-1 shots lose, but this one had more going for it than the figure allowed.",
+        "## What the market underpriced",
+        "In hindsight the market overweighted Newbury and underweighted the blinkers, the Aintree win in them, and a stamina test that let Sheehan press on from halfway instead of waiting for a sprint. That never made Wade Out the likeliest winner, but once he led and the favourite had to catch him, 25-1 looked generous.",
+        "Whether it works again is the question. Blinkers can sharpen a horse for a day without being a permanent answer, and Wade Out's plans are not yet confirmed. The division's obvious spring race is the Stayers' Hurdle at Cheltenham on 18 March 2027, but the calendar suggests that target; connections have not announced it. Next time the Ascot win will be priced in. The judgement then is whether the blinkers, the stamina test, or the horse finally putting it together made the difference.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/horse-racing/articles/cqy7r7jp6175o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Jockey Gavin Sheehan produces a superb ride on 25-1 chance Wade Out, which is part-owned by Sir Alex Ferguson, to win the Long Walk Hurdle at Ascot.",
+        "全場賠率最高的一匹馬贏了，而且贏得毫不僥倖。Wade Out週六在雅士谷出戰一級賽Howden長途跨欄賽，開跑賠率高達25倍；三星期前牠才在紐伯里跑包尾，但這匹由費格森爵士有份擁有的七歲閹馬，最終以兩個四分一馬位擊敗Ma Shantou，大熱門Impose Toi只得第三。",
+        "賠率次序正好說明這場冷門有多大。Impose Toi以9比4開跑，Feet Of A Dancer是3比1、跑第四，Ma Shantou則是17比2，在Ben Jones策騎下追入第二。Wade Out今次由讓賽升上來挑戰，在好地上跑三哩102碼、全場七匹馬，正是投注者最放心剔除的一匹。",
+        "## 一場失準，足以把賠率推到最長",
+        "看淡牠的理由不難找，而賠率往往就是這樣被推過頭。Wade Out十一月在紐伯里跑包尾，市場把那一仗當成牠實力的指標；但牠當日只是7比1，並非毫無機會。一場差勁表現，短短幾星期就把牠由有力競爭者變成全場最冷門。",
+        "練馬師Olly Murphy今次改了一個關鍵細節：重新為Wade Out戴上眼罩，正是牠四月在安樹贏馬時用過的裝備。眼罩重戴不保證翻身，市場要求證據也合理，但至少令這一仗有了紐伯里名次看不到的邏輯。加上賽前長線大熱Soldier Reeves沒有上陣，賽事早已少了一個參照，Wade Out卻仍是最長賠率。",
+        "## 半程搶前，跳完最後一欄拉開",
+        "Strong Leader早段領放，最後跑第五；Gavin Sheehan則在半程把Wade Out推到前面，把賽事變成耐力考驗。Harry Cobden策騎的Impose Toi接近最後一欄時一度構成威脅，但Wade Out跳欄後加速拉開，以6分03秒90完成，贏取71,188英鎊冠軍獎金。",
+        "另一個市場訊號也指錯方向。Murphy安排首席騎師Sean Bowen策騎Strong Leader，Wade Out就交給Sheehan；Murphy賽後稱Sheehan是「超級後備」，數字也支持這句話：這是Sheehan第八場一級賽勝利，當中五場都是騎雙位數賠率的馬贏出。冷門賠率只是機率估計，不是判決，多數25倍馬仍會輸；只是這一匹的勝算比賠率顯示的更高。",
+        "## 市場低估了甚麼",
+        "回頭看，市場過分看重紐伯里一仗，卻低估了其他因素：眼罩重戴、戴眼罩在安樹贏過的紀錄，以及一場容許Sheehan半程發力、毋須等最後衝刺的耐力賽。這些不足以令牠賽前成為最熱門，但當牠領先、大熱門要追趕時，25倍就太慷慨了。",
+        "同一招能否再奏效仍是疑問。眼罩可令馬匹某天特別集中，卻未必是長久答案，Wade Out的計劃亦未確認。這個組別春季最矚目的賽事，是2027年3月18日在車頓咸舉行的長途跨欄錦標賽，但那只是賽曆指向的目標，並非馬房已公布的計劃。下次上陣，市場必會把雅士谷一勝計入賠率；真正難判斷的是，今次究竟是眼罩、耐力考驗，還是這匹馬終於把所有條件拼在一起。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/horse-racing/articles/cqy7r7jp6175o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Jockey Gavin Sheehan produces a superb ride on 25-1 chance Wade Out, which is part-owned by Sir Alex Ferguson, to win the Long Walk Hurdle at Ascot.",
+        "全场赔率最高的一匹马赢了，而且赢得毫不侥幸。Wade Out周六在雅士谷出战一级赛Howden长途跨栏赛，开跑赔率高达25倍；三周前它才在纽伯里跑垫底，但这匹由弗格森爵士有份拥有的七岁骟马，最终以两个四分之一马位击败Ma Shantou，大热门Impose Toi只得第三。",
+        "赔率次序正好说明这场冷门有多大。Impose Toi以9比4开跑，Feet Of A Dancer是3比1、跑第四，Ma Shantou则是17比2，在Ben Jones策骑下追入第二。Wade Out这次由让赛升上来挑战，在好地上跑三英里102码、全场七匹马，正是投注者最放心排除的一匹。",
+        "## 一场失准，足以把赔率推到最长",
+        "看淡它的理由不难找，而赔率往往就是这样被推过头。Wade Out十一月在纽伯里跑垫底，市场把那一仗当成它实力的指标；但它当日只是7比1，并非毫无机会。一场糟糕表现，短短几周就把它由有力竞争者变成全场最冷门。",
+        "练马师Olly Murphy这次改了一个关键细节：重新为Wade Out戴上眼罩，正是它四月在安树赢马时用过的装备。眼罩重戴不保证翻身，市场要求证据也合理，但至少让这一仗有了纽伯里名次看不到的逻辑。加上赛前长线大热Soldier Reeves没有上阵，赛事早已少了一个参照，Wade Out却仍是最长赔率。",
+        "## 半程抢前，跳完最后一栏拉开",
+        "Strong Leader早段领放，最后跑第五；Gavin Sheehan则在半程把Wade Out推到前面，把赛事变成耐力考验。Harry Cobden策骑的Impose Toi接近最后一栏时一度构成威胁，但Wade Out跳栏后加速拉开，以6分03秒90完成，赢得71,188英镑冠军奖金。",
+        "另一个市场信号也指错方向。Murphy安排首席骑师Sean Bowen策骑Strong Leader，Wade Out就交给Sheehan；Murphy赛后称Sheehan是“超级替补”，数据也支持这句话：这是Sheehan第八场一级赛胜利，其中五场都是骑两位数赔率的马赢出。冷门赔率只是概率估计，不是判决，多数25倍马仍会输；只是这一匹的胜算比赔率显示的更高。",
+        "## 市场低估了什么",
+        "回头看，市场过分看重纽伯里一仗，却低估了其他因素：眼罩重戴、戴眼罩在安树赢过的纪录，以及一场容许Sheehan半程发力、无须等最后冲刺的耐力赛。这些不足以让它赛前成为最热门，但当它领先、大热门要追赶时，25倍就太慷慨了。",
+        "同一招能否再奏效仍是疑问。眼罩可让马匹某天特别集中，却未必是长久答案，Wade Out的计划也未确认。这个组别春季最受瞩目的赛事，是2027年3月18日在切尔滕汉姆举行的长途跨栏锦标赛，但那只是赛历指向的目标，并非马房已公布的计划。下次上阵，市场必会把雅士谷一胜计入赔率；真正难判断的是，这次究竟是眼罩、耐力考验，还是这匹马终于把所有条件拼在一起。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/horse-racing/articles/cqy7r7jp6175o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/34942800/"
   },
   {
     "slug": "door-even-more-closed-on-endrick-exit-mourinho",
