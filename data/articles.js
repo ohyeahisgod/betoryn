@@ -785,9 +785,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-18",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/24643920/pexels-photo-24643920.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/5668484/pexels-photo-5668484.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://igamingbusiness.com/prediction-markets/mixed-verdict-verdict-for-us-soldier-in-polymarket-maduro-case/",
     "sourceName": "iGaming Business",
@@ -796,8 +796,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "US soldier convicted on wire fraud, but acquitted on 4 charges in first-ever prediction markets insider trading case",
-      "zh-TW": "US soldier convicted on wire fraud, but acquitted on 4 charges in first-ever prediction markets insider trading case",
-      "zh-CN": "US soldier convicted on wire fraud, but acquitted on 4 charges in first-ever prediction markets insider trading case"
+      "zh-CN": "预测市场首宗内幕交易案宣判：美军士兵一罪成立、四罪脱身",
+      "zh-TW": "預測市場首宗內線交易案宣判：美軍士兵一罪成立、四罪脫身"
     },
     "kicker": {
       "en": "LATEST",
@@ -805,69 +805,49 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "The mixed verdict raises additional questions on how juries will approach other insider trading-related cases on prediction markets, most notably one involving a Google engineer",
-      "zh-TW": "The mixed verdict raises additional questions on how juries will approach other insider trading-related cases on prediction markets, most notably one involving a Google engineer",
-      "zh-CN": "The mixed verdict raises additional questions on how juries will approach other insider trading-related cases on prediction markets, most notably one involving a Google engineer"
+      "en": "A Manhattan jury convicted Gannon Van Dyke of wire fraud over his Maduro-related Polymarket trades, but acquitted him on four other charges — a split verdict that leaves the next prediction-market insider case harder to read.",
+      "zh-CN": "曼哈顿陪审团认定范戴克就马杜罗相关合约犯下电信欺诈，却在另外四项罪名判他无罪；这个分裂判决，让下一宗预测市场内幕案更难预测。",
+      "zh-TW": "曼哈頓陪審團認定范戴克就馬杜洛相關合約犯下電信詐欺，卻在另外四項罪名判他無罪；這個分裂判決，讓下一宗預測市場內線案更難預測。"
     },
     "body": {
       "en": [
-        "The mixed verdict raises additional questions on how juries will approach other insider trading-related cases on prediction markets, most notably one involving a Google engineer",
+        "Five charges, one conviction. A Manhattan jury on Friday evening found Gannon Van Dyke, a 38-year-old US special forces soldier, guilty of wire fraud over his prediction-market trades, and acquitted him on the other four counts. In the first criminal case over prediction-market insider trading, neither side got a clean answer.",
+        "## Roughly $33,000 in, about $409,000 out",
+        "At the centre of the case sits a set of event contracts tied to Venezuelan President Nicolas Maduro being removed from power. Shortly before the stealth operation in the early hours of 3 January, Van Dyke placed four wagers on Polymarket linked to military action in Venezuela, staking roughly $33,000 and making about $409,000 in profit, a return of around 1,200%. He was serving as a communications specialist aboard the USS Iwo Jima in the Caribbean, with more than 18 years in the military and nearly nine in an elite unit. During the two-week trial, members of his Special Forces squad testified under aliases, several wearing wigs or fake facial hair. That detail alone says this was never an ordinary financial-crime trial.",
+        "## The line the jury drew",
+        "Van Dyke told the jury he had access to material nonpublic information through classified briefings, but insisted two media reports from December 2025 were what informed his trades, and he maintained his innocence throughout. The jury's split is the revealing part. Unlawful use of confidential government information for personal gain, theft of nonpublic government information, commodities fraud and a monetary transaction in property derived from unlawful activity all failed; wire fraud alone stuck. In effect, the jury would not fit his conduct neatly into a frame of stealing state secrets to trade, yet still found fraud in it. The 12 jurors deliberated for more than 12 hours, and on Friday afternoon Judge Margaret Garnett dismissed one juror and seated an alternate, effectively restarting deliberations before the verdict arrived that evening. Defence attorney Mark Geragos said jurors afterwards told them Van Dyke had simply made a mistake, and expressed gratitude for his 18 years of service.",
+        "## Half of the level playing field prosecutors wanted",
+        "The government had sought convictions on all five charges, an outcome that would likely have meant a lengthy prison sentence. Deputy US Attorney Sean S. Buckley said afterwards that market integrity depends on a level playing field, and that government employees who misuse classified information for personal gain will be held criminally accountable. In our reading, that promise was only half delivered. The verdict does tell every public official that betting on what the job lets you know can end in prison. But four acquittals also tell the next defendant that prosecutors' heaviest tools are hard to land. On a prediction market the counterparty is an ordinary trader; when one side holds information nobody else could have, an efficient-looking price is an illusion. That is what makes these cases so awkward: the harm is real, but the charges do not always match it.",
+        "## Next up: the Google engineer",
+        "The split verdict will immediately be read against the next case. Michele Spagnuolo, a former Google software engineer, is scheduled to face trial in June over allegations he used confidential internal data on Google's 2025 Year in Search list to trade on Polymarket, making about $1.2 million; he is free on $2.25 million bond. Whether a jury draws the line elsewhere for corporate data than for military secrets will shape the legal boundary here. The first case offered no simple answer, and that is part of the answer.",
         "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/prediction-markets/mixed-verdict-verdict-for-us-soldier-in-polymarket-maduro-case/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
       ],
       "zh-TW": [
-        "The mixed verdict raises additional questions on how juries will approach other insider trading-related cases on prediction markets, most notably one involving a Google engineer",
+        "五項罪名，只成立一項。曼哈頓陪審團週五晚間宣判，38 歲的美國特種部隊士兵甘農・范戴克（Gannon Van Dyke）就預測市場交易犯下電信詐欺，但另外四項指控全部無罪。這是預測市場內線交易的第一宗刑事案件，結果卻不是任何一方想要的乾淨答案：檢方沒能把「用機密資訊下注」完整定罪，辯方也沒能讓當事人全身而退。",
+        "## 3.3 萬美元，換來約 40.9 萬美元獲利",
+        "案件的核心是一組與委內瑞拉總統馬杜洛下台有關的事件合約。范戴克在 1 月 3 日凌晨的秘密行動前不久，在 Polymarket 下了四注與委內瑞拉軍事行動有關的合約，投入約 3.3 萬美元，最終獲利約 40.9 萬美元，報酬率約 1,200%。他當時人在加勒比海的兩棲攻擊艦「硫磺島號」上，職務是通訊專員；從軍超過 18 年，其中近 9 年在精銳單位。兩週的審理中，他的特種部隊同袍以化名出庭作證，不少人戴假髮或貼假鬍鬚改變外貌——光是這個畫面，就說明這宗案件從一開始就不是普通的金融犯罪審判。",
+        "## 陪審團畫下的那條線",
+        "范戴克在庭上承認，他透過機密簡報接觸到重大非公開資訊，但堅稱真正影響他下注的是 2025 年 12 月的兩篇媒體報導，並全程主張無罪。陪審團最後的取捨很耐人尋味：非法使用政府機密資訊牟利、竊取非公開政府資訊、商品詐欺、以及處理非法所得的金錢交易，四項全部不成立；唯獨電信詐欺成立。換句話說，陪審團似乎不願把他的行為完整套進「竊取國家機密去交易」的框架，卻仍認定其中有欺詐成分。12 名陪審員審議超過 12 小時，週五下午還有一名陪審員被法官瑪格麗特・加內特免除、由候補陪審員遞補，審議等於重新開始，判決在當晚出爐。辯護律師馬克・格拉戈斯說，陪審員事後表示范戴克只是犯了錯，並感謝他 18 年的軍旅服務。",
+        "## 檢方要的「公平競賽場」，只拿到一半",
+        "檢方原本尋求五項全數定罪，那很可能意味著長刑期。副聯邦檢察官肖恩・巴克利在判決後強調，市場誠信取決於公平的競賽場，濫用機密資訊牟利的人會被追究刑責。從 BETORYN 的角度看，這句話只被兌現了一半：判決確實告訴所有政府人員，拿職務上得知的消息去預測市場下注，可能真的會坐牢；但四項無罪同時告訴下一位被告，檢方最重的幾把刀並不好使。預測市場的對手方是一般交易者，當一方握有別人不可能知道的資訊，價格再「有效率」也只是假象——這正是這類案件最難處理的地方：傷害真實存在，罪名卻未必對得上。",
+        "## 下一宗是 Google 工程師案",
+        "這份分裂判決馬上會被拿來對照下一宗案件：前 Google 軟體工程師米凱萊・斯帕紐奧洛（Michele Spagnuolo）預定 6 月受審，檢方指控他利用 Google 2025 年「年度搜尋榜」的內部機密資料在 Polymarket 交易，獲利約 120 萬美元，他目前以 225 萬美元保釋在外。兩案的資訊來源一為軍事機密、一為企業內部數據，陪審團會不會畫出不同的線，將決定預測市場內線交易的法律邊界到底在哪裡。首案沒有給出簡單答案，這本身就是答案的一部分。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/prediction-markets/mixed-verdict-verdict-for-us-soldier-in-polymarket-maduro-case/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "The mixed verdict raises additional questions on how juries will approach other insider trading-related cases on prediction markets, most notably one involving a Google engineer",
+        "五项罪名，只成立一项。曼哈顿陪审团周五晚间宣判，38 岁的美国特种部队士兵甘农・范戴克（Gannon Van Dyke）就预测市场交易犯下电信欺诈，但另外四项指控全部无罪。这是预测市场内幕交易的第一宗刑事案件，结果却不是任何一方想要的干净答案：检方没能把“用机密信息下注”完整定罪，辩方也没能让当事人全身而退。",
+        "## 3.3 万美元，换来约 40.9 万美元获利",
+        "案件的核心是一组与委内瑞拉总统马杜罗下台有关的事件合约。范戴克在 1 月 3 日凌晨的秘密行动前不久，在 Polymarket 下了四注与委内瑞拉军事行动有关的合约，投入约 3.3 万美元，最终获利约 40.9 万美元，回报率约 1,200%。他当时人在加勒比海的两栖攻击舰“硫磺岛号”上，职务是通讯专员；从军超过 18 年，其中近 9 年在精锐单位。两周的审理中，他的特种部队同袍以化名出庭作证，不少人戴假发或贴假胡须改变外貌——光是这个画面，就说明这宗案件从一开始就不是普通的金融犯罪审判。",
+        "## 陪审团画下的那条线",
+        "范戴克在庭上承认，他通过机密简报接触到重大非公开信息，但坚称真正影响他下注的是 2025 年 12 月的两篇媒体报道，并全程主张无罪。陪审团最后的取舍很耐人寻味：非法使用政府机密信息牟利、窃取非公开政府信息、商品欺诈、以及处理非法所得的金钱交易，四项全部不成立；唯独电信欺诈成立。换句话说，陪审团似乎不愿把他的行为完整套进“窃取国家机密去交易”的框架，却仍认定其中有欺诈成分。12 名陪审员审议超过 12 小时，周五下午还有一名陪审员被法官玛格丽特・加内特免除、由候补陪审员递补，审议等于重新开始，判决在当晚出炉。辩护律师马克・格拉戈斯说，陪审员事后表示范戴克只是犯了错，并感谢他 18 年的军旅服务。",
+        "## 检方要的“公平竞赛场”，只拿到一半",
+        "检方原本寻求五项全数定罪，那很可能意味着长刑期。副联邦检察官肖恩・巴克利在判决后强调，市场诚信取决于公平的竞赛场，滥用机密信息牟利的人会被追究刑责。从 BETORYN 的角度看，这句话只被兑现了一半：判决确实告诉所有政府人员，拿职务上得知的消息去预测市场下注，可能真的会坐牢；但四项无罪同时告诉下一位被告，检方最重的几把刀并不好使。预测市场的对手方是一般交易者，当一方握有别人不可能知道的信息，价格再“有效率”也只是假象——这正是这类案件最难处理的地方：伤害真实存在，罪名却未必对得上。",
+        "## 下一宗是 Google 工程师案",
+        "这份分裂判决马上会被拿来对照下一宗案件：前 Google 软件工程师米凯莱・斯帕纽奥洛（Michele Spagnuolo）预定 6 月受审，检方指控他利用 Google 2025 年“年度搜索榜”的内部机密资料在 Polymarket 交易，获利约 120 万美元，他目前以 225 万美元保释在外。两案的信息来源一为军事机密、一为企业内部数据，陪审团会不会画出不同的线，将决定预测市场内幕交易的法律边界到底在哪里。首案没有给出简单答案，这本身就是答案的一部分。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/prediction-markets/mixed-verdict-verdict-for-us-soldier-in-polymarket-maduro-case/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
       ]
-    }
-  },
-  {
-    "slug": "betby-and-world-chess-agree-exclusive-deal-to-bring-chess-to-sportsb",
-    "category": "online-casino",
-    "featured": false,
-    "breaking": false,
-    "date": "2026-12-18",
-    "readTime": 1,
-    "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/24709179/pexels-photo-24709179.jpeg?auto=compress&cs=tinysrgb&w=1400",
-    "affiliateId": "888casino",
-    "sourceUrl": "https://igamingbusiness.com/sports-betting/betby-and-world-chess-agree-exclusive-deal-to-bring-chess-to-sportsbooks/",
-    "sourceName": "iGaming Business",
-    "tags": [
-      "online-casino"
-    ],
-    "title": {
-      "en": "BETBY and World Chess agree exclusive deal to bring chess to sportsbooks",
-      "zh-TW": "BETBY and World Chess agree exclusive deal to bring chess to sportsbooks",
-      "zh-CN": "BETBY and World Chess agree exclusive deal to bring chess to sportsbooks"
     },
-    "kicker": {
-      "en": "LATEST",
-      "zh-TW": "即時快訊",
-      "zh-CN": "即时快讯"
-    },
-    "excerpt": {
-      "en": "A year-round calendar of events and strict fair-play checks could give chess a real place in sports betting.",
-      "zh-TW": "A year-round calendar of events and strict fair-play checks could give chess a real place in sports betting.",
-      "zh-CN": "A year-round calendar of events and strict fair-play checks could give chess a real place in sports betting."
-    },
-    "body": {
-      "en": [
-        "A year-round calendar of events and strict fair-play checks could give chess a real place in sports betting.",
-        "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/sports-betting/betby-and-world-chess-agree-exclusive-deal-to-bring-chess-to-sportsbooks/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
-      ],
-      "zh-TW": [
-        "A year-round calendar of events and strict fair-play checks could give chess a real place in sports betting.",
-        "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/sports-betting/betby-and-world-chess-agree-exclusive-deal-to-bring-chess-to-sportsbooks/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
-      ],
-      "zh-CN": [
-        "A year-round calendar of events and strict fair-play checks could give chess a real place in sports betting.",
-        "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/sports-betting/betby-and-world-chess-agree-exclusive-deal-to-bring-chess-to-sportsbooks/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
-      ]
-    }
+    "imageCredit": "https://www.pexels.com/photo/5668484/"
   },
   {
     "slug": "list-of-approved-finnish-gambling-licences",
@@ -875,9 +855,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-18",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/9072321/pexels-photo-9072321.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/11868487/pexels-photo-11868487.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://igamingbusiness.com/legal-compliance/list-of-approved-finnish-gambling-licences/",
     "sourceName": "iGaming Business",
@@ -886,8 +866,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "List of approved Finnish gambling licences",
-      "zh-TW": "List of approved Finnish gambling licences",
-      "zh-CN": "List of approved Finnish gambling licences"
+      "zh-CN": "芬兰线上博弈开放倒数：37 张牌照已核发，Veikkaus 独占 2027 年结束",
+      "zh-TW": "芬蘭線上博弈開放倒數：37 張牌照已核發，Veikkaus 獨佔 2027 年結束"
     },
     "kicker": {
       "en": "LATEST",
@@ -895,24 +875,49 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Consult our manually verified list of companies that have received gambling licences for Finland's upcoming market launch.",
-      "zh-TW": "Consult our manually verified list of companies that have received gambling licences for Finland's upcoming market launch.",
-      "zh-CN": "Consult our manually verified list of companies that have received gambling licences for Finland's upcoming market launch."
+      "en": "Finland has already granted 37 licences for its online gambling market opening on 1 July 2027, with at least 80 applications filed as the Veikkaus monopoly era draws to a close.",
+      "zh-CN": "芬兰已核发 37 张线上博弈牌照，至少 80 件申请在排队；2027 年 7 月 1 日市场开放，国营 Veikkaus 的独占时代进入倒数。",
+      "zh-TW": "芬蘭已核發 37 張線上博弈牌照，至少 80 件申請在排隊；2027 年 7 月 1 日市場開放，國營 Veikkaus 的獨佔時代進入倒數。"
     },
     "body": {
       "en": [
-        "Consult our manually verified list of companies that have received gambling licences for Finland's upcoming market launch.",
+        "Finland is one of Europe's last state-monopoly gambling markets, but the door is already ajar, and the queue outside is longer than expected. As of 18 December, 37 online gambling licences had been granted, from at least 80 applications, ahead of a market launch set for 1 July 2027, roughly six months away. For a small Nordic country, that density of licences is a story in itself.",
+        "## Online first, on 1 July 2027",
+        "Today every form of gambling in Finland sits with state-owned Veikkaus. The reform is a partial liberalisation: from July 2027 licensed private operators can offer online gambling, with Veikkaus competing against them online, while land-based gaming machines, lottery and scratchcards stay under its exclusive rights. Applications opened in March 2026, processed and announced by the National Police Board; once the market launches, oversight passes to a new Gambling Supervisory Unit within the Supervisory Agency, which is still being set up. Licences generally run for five years, while Veikkaus received two separate 10-year licences for the activities that remain exclusive. FDJ United, ComeOn Group and Blixx Gaming are among the European names that have confirmed licences, and the approved list also includes names such as Skill On Net and Hippos ATG.",
+        "## One licence, many brands",
+        "What makes the competitive picture hard to read is that Finland sets no hard limit on how many brands one licence can carry. Many operators plan to launch several brands under a single licence, while some large groups have taken multiple licences to spread risk. Wildz Group, for instance, plans to launch 11 brands and to apply for more licences after receiving its first in October. That has raised concerns about saturation at launch, though operators say they are not particularly worried, and the overall market likely will not grow. In other words, this opening looks more like re-slicing the pie than baking a bigger one. With 37 licences pointed at a market of limited size, who gets squeezed out after launch may matter more than who got in first.",
+        "## Why Finland is opening now",
+        "The answer sits in two numbers. Finland's gambling market is estimated at about €1.9 billion in gross gaming revenue in 2026, with one of the highest per-capita gambling rates in the world. Yet Veikkaus revenue has fallen from €1.8 billion in 2017 to €931 million in 2025, and channelisation into the legal offer is estimated at around 50%, down from as high as 90% a decade ago. The leak is the grey market: offshore operators can legally supply Finnish players as long as they do not specifically market to them, and players have drifted offshore in large numbers. Licensing private competition is, at heart, an attempt to pull them back into regulated channels. Against a European backdrop of tightening rules and tax hikes, Finland's stable political consensus and broadly welcomed regime help explain why applications have passed 80.",
+        "## Supplier licensing follows a year later",
+        "One timeline is easy to miss. At launch, operators may freely choose their game and technology suppliers, provided the operator itself meets its obligations under the updated Gambling Act. From 1 July 2028, however, suppliers will need a licence from the Supervisory Agency to serve licensed Finnish operators, with applications opening in July 2027. For players, the summer of 2027 should bring a crowded, promotion-heavy new market. For the industry, the real test is whether supervision and competition can both hold up after this many licences. Finland guarded its market with a monopoly for decades; now it has chosen a different way to guard it.",
         "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/legal-compliance/list-of-approved-finnish-gambling-licences/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
       ],
       "zh-TW": [
-        "Consult our manually verified list of companies that have received gambling licences for Finland's upcoming market launch.",
+        "芬蘭是歐洲少數還維持國營獨佔的博弈市場，但這扇門已經開了一條縫，而且門外排隊的人比預期多。截至 12 月 18 日，芬蘭已核發 37 張線上博弈牌照，申請總數至少 80 件；市場預定 2027 年 7 月 1 日正式開放，距離現在只剩約半年。對一個人口不多的北歐國家來說，這個牌照密度本身就是新聞。",
+        "## 2027 年 7 月 1 日，線上市場先鬆綁",
+        "目前芬蘭所有博弈都由國營業者 Veikkaus 獨佔。改革採「部分開放」路線：2027 年 7 月起，持牌民間業者可以經營線上博弈，Veikkaus 也會下場與民間業者競爭線上市場；但實體博弈機、彩券與刮刮卡仍由 Veikkaus 獨佔。牌照申請已於 2026 年 3 月開放，由國家警察局負責審核與公告核准名單；市場上路後，監管權將移交給正在籌設中的新單位——隸屬監督署的博弈監管組。一般牌照效期五年，Veikkaus 保留獨佔業務的兩張牌照則是十年期，另外核發。FDJ United、ComeOn Group、Blixx Gaming 等歐洲業者已確認拿到牌照，名單上也看得到 Skill On Net、Hippos ATG 等名字。",
+        "## 一張牌照可以掛很多品牌",
+        "讓競爭格局更難預測的是，芬蘭沒有硬性限制一張牌照能推出多少品牌。許多業者計畫在一張牌照下推出多個品牌，也有大型集團乾脆申請多張牌照分散風險；Wildz Group 就表示計畫推出 11 個品牌，今年 10 月拿到第一張牌照後還要再申請更多。業者因此擔心開市時市場過度擁擠，不過受訪業者普遍不算太焦慮，並認為整體市場未必會變大——換句話說，這場開放更像重新分餅，而不是把餅做大。37 張牌照對上一個規模有限的市場，開市後誰先被擠出去，可能比誰先進場更值得看。",
+        "## 為什麼芬蘭現在開放？",
+        "答案藏在兩個數字裡。芬蘭博弈市場 2026 年的總營收估計約 19 億歐元，人均博弈金額是全球最高之列；但 Veikkaus 的營收已從 2017 年的 18 億歐元掉到 2025 年的 9.31 億歐元，合法管道市佔率估計只剩約五成，十年前還曾高達九成。原因在於灰色市場：境外業者只要不專門向芬蘭玩家行銷，就能合法提供服務，玩家於是大量流向境外網站。開放持牌競爭，本質上是把這些玩家拉回受監管的管道。與歐洲多數國家正忙著收緊法規、調高稅率相比，芬蘭的政治共識異常穩定，業者與律師對新制度普遍評價正面，這也是申請件數衝上 80 件的原因之一。",
+        "## 供應商的牌照，晚一年跟上",
+        "還有一條時間線常被忽略：開市初期，業者可自由選擇遊戲與技術供應商，只要業者本身符合修訂後《博弈法》的義務即可；但從 2028 年 7 月 1 日起，供應商也必須持有監督署核發的牌照才能服務芬蘭持牌業者，申請窗口將於 2027 年 7 月開放。對玩家而言，2027 年夏天看到的將是一個品牌林立、促銷密集的新市場；對產業而言，真正的考驗是牌照發得這麼多之後，監管與競爭能不能同時站穩。芬蘭用獨佔守了幾十年，這次決定換一種守法。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/legal-compliance/list-of-approved-finnish-gambling-licences/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Consult our manually verified list of companies that have received gambling licences for Finland's upcoming market launch.",
+        "芬兰是欧洲少数还维持国营独占的博弈市场，但这扇门已经开了一条缝，而且门外排队的人比预期多。截至 12 月 18 日，芬兰已核发 37 张线上博弈牌照，申请总数至少 80 件；市场预定 2027 年 7 月 1 日正式开放，距离现在只剩约半年。对一个人口不多的北欧国家来说，这个牌照密度本身就是新闻。",
+        "## 2027 年 7 月 1 日，线上市场先松绑",
+        "目前芬兰所有博弈都由国营运营商 Veikkaus 独占。改革采“部分开放”路线：2027 年 7 月起，持牌民间运营商可以经营线上博弈，Veikkaus 也会下场与民间运营商竞争线上市场；但实体博弈机、彩票与刮刮卡仍由 Veikkaus 独占。牌照申请已于 2026 年 3 月开放，由国家警察局负责审核与公告核准名单；市场上线后，监管权将移交给正在筹设中的新单位——隶属监督署的博弈监管组。一般牌照有效期五年，Veikkaus 保留独占业务的两张牌照则是十年期，另外核发。FDJ United、ComeOn Group、Blixx Gaming 等欧洲运营商已确认拿到牌照，名单上也看得到 Skill On Net、Hippos ATG 等名字。",
+        "## 一张牌照可以挂很多品牌",
+        "让竞争格局更难预测的是，芬兰没有硬性限制一张牌照能推出多少品牌。许多运营商计划在一张牌照下推出多个品牌，也有大型集团干脆申请多张牌照分散风险；Wildz Group 就表示计划推出 11 个品牌，今年 10 月拿到第一张牌照后还要再申请更多。业者因此担心开市时市场过度拥挤，不过受访运营商普遍不算太焦虑，并认为整体市场未必会变大——换句话说，这场开放更像重新分饼，而不是把饼做大。37 张牌照对上一个规模有限的市场，开市后谁先被挤出去，可能比谁先入场更值得看。",
+        "## 为什么芬兰现在开放？",
+        "答案藏在两个数字里。芬兰博弈市场 2026 年的总营收估计约 19 亿欧元，人均博弈金额是全球最高之列；但 Veikkaus 的营收已从 2017 年的 18 亿欧元掉到 2025 年的 9.31 亿欧元，合法渠道市占率估计只剩约五成，十年前还曾高达九成。原因在于灰色市场：境外运营商只要不专门向芬兰玩家营销，就能合法提供服务，玩家于是大量流向境外网站。开放持牌竞争，本质上是把这些玩家拉回受监管的渠道。与欧洲多数国家正忙着收紧法规、调高税率相比，芬兰的政治共识异常稳定，业者与律师对新制度普遍评价正面，这也是申请件数冲上 80 件的原因之一。",
+        "## 供应商的牌照，晚一年跟上",
+        "还有一条时间线常被忽略：开市初期，运营商可自由选择游戏与技术供应商，只要运营商本身符合修订后《博弈法》的义务即可；但从 2028 年 7 月 1 日起，供应商也必须持有监督署核发的牌照才能服务芬兰持牌运营商，申请窗口将于 2027 年 7 月开放。对玩家而言，2027 年夏天看到的将是一个品牌林立、促销密集的新市场；对产业而言，真正的考验是牌照发得这么多之后，监管与竞争能不能同时站稳。芬兰用独占守了几十年，这次决定换一种守法。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/legal-compliance/list-of-approved-finnish-gambling-licences/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/11868487/"
   },
   {
     "slug": "russell-leads-bath-to-record-away-win-at-newcastle",
@@ -2295,7 +2300,8 @@ window.ARTICLES_DATA = [
     },
     "imageCredit": "https://www.pexels.com/photo/4114595/",
     "redirectFrom": [
-      "betby-signs-world-chess-deal-to-boost-the-sport-s-expansion"
+      "betby-signs-world-chess-deal-to-boost-the-sport-s-expansion",
+      "betby-and-world-chess-agree-exclusive-deal-to-bring-chess-to-sportsb"
     ]
   },
   {
