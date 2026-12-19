@@ -785,9 +785,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-19",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/32101381/pexels-photo-32101381.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no",
     "sourceName": "BBC Sport",
@@ -796,8 +796,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Door 'even more closed' on Endrick exit - Mourinho",
-      "zh-TW": "Door 'even more closed' on Endrick exit - Mourinho",
-      "zh-CN": "Door 'even more closed' on Endrick exit - Mourinho"
+      "zh-CN": "穆里尼奥把门关得更紧：恩德里克公开喊走，一月去留成僵局",
+      "zh-TW": "穆里尼奧把門關得更緊：恩德里克公開喊走，一月去留成僵局"
     },
     "kicker": {
       "en": "LATEST",
@@ -805,24 +805,46 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Real Madrid manager Jose Mourinho says Endrick's chances of leaving the club have only got worse after the striker's public request to depart.",
-      "zh-TW": "Real Madrid manager Jose Mourinho says Endrick's chances of leaving the club have only got worse after the striker's public request to depart.",
-      "zh-CN": "Real Madrid manager Jose Mourinho says Endrick's chances of leaving the club have only got worse after the striker's public request to depart."
+      "en": "Jose Mourinho says Endrick's public plea to leave Real Madrid has only hardened his stance, turning a young striker's frustration over minutes into a January standoff.",
+      "zh-CN": "恩德里克公开要求离开皇家马德里，穆里尼奥却说那扇门只会关得更紧。年轻前锋的出场时间之争，正变成一月转会窗的对峙。",
+      "zh-TW": "恩德里克公開要求離開皇家馬德里，穆里尼奧卻說那扇門只會關得更緊。年輕前鋒的上場時間之爭，正變成一月轉會窗的對峙。"
     },
     "body": {
       "en": [
-        "Real Madrid manager Jose Mourinho says Endrick's chances of leaving the club have only got worse after the striker's public request to depart.",
+        "If the door was closed before, it is even more closed now. That was Jose Mourinho's verdict on Endrick on Saturday,. The 63-year-old, in his second spell in charge of Real Madrid, said he has not spoken to the 20-year-old Brazilian forward and does not intend to. Endrick had gone public days earlier, saying he wants to leave and wants to play, ideally in January or by the end of December. Mourinho's answer told the whole dressing room that public pressure does not open doors under him; it locks them; a private question became a contest over who blinks first.",
+        "## Ten appearances, eight from the bench: where Endrick's patience ran out",
+        "Endrick's frustration is not baseless. He has played only 10 times this season, eight of them as a substitute. On Thursday, against semi-professional Real Avila in the Copa del Rey, he made just his second start, set up Carlos Espi's 63rd-minute goal and helped Madrid into the last 16 with a 3-1 win. Instead of building on it, he spoke out, calling Mourinho a great coach but insisting he wants to leave and play. That forced a public response: letting him go now would signal that complaining loudly can change the plan.",
+        "## The agent spoke first, and Mourinho answered with the size of Madrid",
+        "The confrontation began before Endrick said a word. His agent, Federico Pena, had posted on social media demanding more opportunities, and Mourinho replied before the cup tie that Endrick might play more if his agent kept him quiet, adding that Real Madrid are far bigger than any agent or player. At Madrid, where authority is part of the brand, such pressure triggers the opposite reaction. Mourinho has always placed dressing-room discipline ahead of raw talent; public talk from a player's camp becomes, for him, a challenge to his control, not a rotation debate.",
+        "## Mbappe owns the centre, and Espi has joined the same queue",
+        "There is also a structural problem. Endrick joined from Palmeiras in 2024 billed as a future superstar, spent the second half of last season on loan at Lyon, then went to the World Cup with Brazil, presumably expecting a larger role on his return. Instead his position is occupied by Kylian Mbappe, the team's top scorer, and he must compete with summer signing Espi for substitute minutes. Young forwards need consecutive starts; behind a superstar they get fragments that rarely convince a coach to offer more. Links with AC Milan and several Premier League clubs suggest the market is ready; what is missing is Madrid's permission. Mourinho's Friday Christmas-lunch photograph embracing Endrick, which he insisted was not staged, was meant to cool the story. But Madrid, second on 40 points and eight behind Barcelona before Sunday's trip to 11th-placed Deportivo La Coruna, have little use for a frozen-out reserve striker.",
+        "So when the January window opens, the question will not be whether anyone wants Endrick, but who concedes first. A loan would look sensible, yet could be read as surrender to public pressure. Refusing it obliges Mourinho to offer minutes substantial enough to defuse the row, or the argument will resurface all spring. Endrick is trapped too: having asked to leave, staying quietly is hard to explain. The door is more closed than ever, by Mourinho's own account. Both men behind it know the cost of leaving it shut; the only unknown is which of them reaches for the handle.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Real Madrid manager Jose Mourinho says Endrick's chances of leaving the club have only got worse after the striker's public request to depart.",
+        "「如果之前那扇門是關著的，現在關得更緊。」穆里尼奧週六談到恩德里克時，沒有留半點轉圜。這位63歲、第二度執教皇家馬德里的主帥說，他沒跟這名20歲的巴西前鋒談，也不打算談。恩德里克前幾天才公開表示想離隊、想上場比賽，希望一月或12月底就能走人；穆里尼奧的回應等於告訴所有人：公開施壓，在他的更衣室裡只會換來更硬的牆。原本可以私下協商的去留，就此變成誰先低頭的面子之爭。",
+        "## 十場比賽、八次替補，恩德里克的耐心先見底",
+        "恩德里克的焦躁並非無的放矢。本季他只出賽10場、8場替補；週四國王盃對半職業隊皇家阿維拉才第2次先發，皇馬3比1晉級16強，他在第63分鐘助攻卡洛斯・埃斯皮進球。難得先發還送出助攻，賽後他卻把話說開：「穆里尼奧是偉大的教練，但我想離開，我想上場比賽。」時機看似握有籌碼，實際上卻把教練逼到必須表態——穆里尼奧若鬆口放人，等於承認球員能靠公開喊話改變他的計畫，這正是他向來最不容許的事。",
+        "## 經紀人先開口，穆里尼奧回敬「皇馬比任何人都大」",
+        "對峙在恩德里克開口前已點火。經紀人費德里科・佩納先在社群發文要求更多機會，穆里尼奧盃賽前回敬：「如果他的經紀人讓他安靜一點，他可能踢得更多。皇家馬德里遠比任何經紀人或球員都大。」經紀人公開施壓對中型球會或許有效，對把權威視為招牌的皇馬卻容易觸發防衛；穆里尼奧一向把更衣室紀律放在天分之前，球員陣營越透過外界放話，他越會把問題定義成挑戰權威，而非單純的輪換討論。",
+        "## 姆巴佩佔住中鋒位，埃斯皮又擠進同一條隊列",
+        "困境也有結構性的一面。恩德里克2024年從帕爾梅拉斯加盟時被視為未來巨星，上季下半季租借法甲里昂、之後隨巴西踢了世界盃，本以為回來能爭更重要的角色；但他的位置被隊內頭號射手姆巴佩佔據，還要與今夏新援埃斯皮競爭替補時間。年輕前鋒需要連續先發累積節奏，在巨星身後卻只能靠零碎分鐘證明自己，踢得少就沒狀態、沒狀態更難說服教練。他與AC米蘭及數家英超球隊傳出連結，市場不缺下家，缺的是皇馬點頭。穆里尼奧週五貼出聖誕午餐擁抱他的照片，堅稱不是擺拍、此事不會影響下半季；但皇馬週日客場對聯賽第11的拉科魯尼亞是節前最後一戰，40分排第2、落後巴塞隆納8分，追分階段容不下一個被冷凍的替補前鋒。",
+        "所以一月轉會窗開啟時，問題不是有沒有球隊想要恩德里克，而是誰先讓步。穆里尼奧放行租借，看似成全球員，卻可能被解讀為向公開施壓低頭；堅持留人，就得給出足以安撫的上場時間，否則僵局會在下半季反覆發作。恩德里克陣營同樣進退兩難：話已說出口，留下來繼續坐板凳更難交代。那扇門現在關得更緊，但門後的兩個人都清楚拖下去的代價——差別只在誰願意先伸手轉開門把。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Real Madrid manager Jose Mourinho says Endrick's chances of leaving the club have only got worse after the striker's public request to depart.",
+        "“如果之前那扇门是关着的，现在关得更紧。”穆里尼奥周六谈到恩德里克时，没有留半点转圜。这位63岁、第二次执教皇家马德里的主帅说，他没跟这名20岁的巴西前锋谈，也不打算谈。恩德里克前几天才公开表示想离队、想上场比赛，希望一月或12月底就能走人；穆里尼奥的回应等于告诉所有人：公开施压，在他的更衣室里只会换来更硬的墙。原本可以私下协商的去留，就此变成谁先低头的面子之争。",
+        "## 十场比赛、八次替补，恩德里克的耐心先见底",
+        "恩德里克的焦躁并非无的放矢。本赛季他只出场10次、8次替补；周四国王杯对半职业队皇家阿维拉才第2次首发，皇马3比1晋级16强，他在第63分钟助攻卡洛斯·埃斯皮进球。难得首发还送出助攻，赛后他却把话说开：“穆里尼奥是伟大的教练，但我想离开，我想上场比赛。”时机看似握有筹码，实际上却把教练逼到必须表态——穆里尼奥若松口放人，等于承认球员能靠公开喊话改变他的计划，这正是他向来最不容许的事。",
+        "## 经纪人先开口，穆里尼奥回敬“皇马比任何人都大”",
+        "对峙在恩德里克开口前已点火。经纪人费德里科·佩纳先在社交媒体发文要求更多机会，穆里尼奥杯赛前回敬：“如果他的经纪人让他安静一点，他可能踢得更多。皇家马德里远比任何经纪人或球员都大。”经纪人公开施压对中型球队或许有效，对把权威视为招牌的皇马却容易触发防卫；穆里尼奥一向把更衣室纪律放在天赋之前，球员阵营越透过外界放话，他越会把问题定义成挑战权威，而非单纯的轮换讨论。",
+        "## 姆巴佩占住中锋位，埃斯皮又挤进同一条队列",
+        "困境也有结构性的一面。恩德里克2024年从帕尔梅拉斯加盟时被视为未来巨星，上赛季下半程租借法甲里昂、之后随巴西踢了世界杯，本以为回来能争更重要的角色；但他的位置被队内头号射手姆巴佩占据，还要与今夏新援埃斯皮竞争替补时间。年轻前锋需要连续首发积累节奏，在巨星身后却只能靠零碎分钟证明自己，踢得少就没状态、没状态更难说服教练。他与AC米兰及数家英超球队传出联系，市场不缺下家，缺的是皇马点头。穆里尼奥周五贴出圣诞午餐拥抱他的照片，坚称不是摆拍、此事不会影响下半赛季；但皇马周日客场对联赛第11的拉科鲁尼亚是节前最后一战，40分排第2、落后巴塞罗那8分，追分阶段容不下一个被冷冻的替补前锋。",
+        "所以一月转会窗开启时，问题不是有没有球队想要恩德里克，而是谁先让步。穆里尼奥放行租借，看似成全球员，却可能被解读为向公开施压低头；坚持留人，就得给出足以安抚的出场时间，否则僵局会在下半赛季反复发作。恩德里克阵营同样进退两难：话已说出口，留下来继续坐板凳更难交代。那扇门现在关得更紧，但门后的两个人都清楚拖下去的代价——差别只在谁愿意先伸手转开门把。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/32101381/"
   },
   {
     "slug": "new-zealand-lead-despite-another-head-century",
@@ -830,9 +852,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-19",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/3645005/pexels-photo-3645005.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/13509631/pexels-photo-13509631.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/cricket/articles/cwrkgkjkr12ko",
     "sourceName": "BBC Sport",
@@ -841,8 +863,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "New Zealand lead despite another Head century",
-      "zh-TW": "New Zealand lead despite another Head century",
-      "zh-CN": "New Zealand lead despite another Head century"
+      "zh-TW": "海德阿得雷德連五場破百，紐西蘭仍帶46分領先進第四天",
+      "zh-CN": "海德阿德莱德连五场破百，新西兰仍带46分领先进第四天"
     },
     "kicker": {
       "en": "LATEST",
@@ -850,24 +872,46 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Australia opener Travis Head hits another big hundred in Adelaide but New Zealand build a slender lead on day three of the second Test.",
-      "zh-TW": "Australia opener Travis Head hits another big hundred in Adelaide but New Zealand build a slender lead on day three of the second Test.",
-      "zh-CN": "Australia opener Travis Head hits another big hundred in Adelaide but New Zealand build a slender lead on day three of the second Test."
+      "en": "Travis Head's fifth straight Adelaide hundred made 151, yet Nathan Smith's five wickets kept New Zealand 46 ahead with both openers unbeaten.",
+      "zh-TW": "海德在阿得雷德連續第五場測試賽破百、打下151分，但納森・史密斯五個三柱門守住局面，紐西蘭帶著46分領先進入第四天。",
+      "zh-CN": "海德在阿德莱德连续第五场测试赛破百、打下151分，但纳森·史密斯五个三柱门守住局面，新西兰带着46分领先进入第四天。"
     },
     "body": {
       "en": [
-        "Australia opener Travis Head hits another big hundred in Adelaide but New Zealand build a slender lead on day three of the second Test.",
+        "The scoreboard has a sense of humour. Travis Head made 151 at Adelaide Oval, with 16 fours and two sixes from 227 balls, almost single-handedly holding Australia's reply together, yet at the close of day three New Zealand led. Their 384 was answered by 363 all out, a deficit of 21, and an unbroken 25 stretched the overall lead to 46. Head's hundred was a solo act; New Zealand's advantage was ground out collectively, and that contrast makes this Test so absorbing.",
+        "This was Head's fifth consecutive Test century at Adelaide, after 175, 119, 140 and 170. Only he and former New Zealand captain Kane Williamson, at Seddon Park in Hamilton from 2019 to 2024, have made hundreds in five straight Tests at one ground. Some batters simply belong to a venue, its bounce, boundaries and light seemingly tailored to their swing. Head's 14th Test hundred also took him past 5,000 career runs, with 12 of those hundreds made in Australia.",
+        "## Head's hour to a hundred, while Smith and Green stalled",
+        "Australia resumed at 108 for two with Head 65 not out, and within an hour he had his hundred, the crowd sensing a home surge. The problem was the other end. Stand-in captain Steve Smith, leading with Pat Cummins injured, made only 42 despite being dropped by Tom Latham in the slips, while Cameron Green managed 24. As partners kept leaving, the pressure loaded back onto Head, and New Zealand's seamers exploited it: Nathan Smith took five for 45, Michael Rae four for 64, Head chopped on and Alex Carey fell for a duck, cutting apart an innings that had threatened 400.",
+        "## Inglis and the 99 that fell one run short",
+        "At 300 for eight the match looked nearly settled, until Josh Inglis dragged Australia back with 99, sharing a ninth-wicket stand of 63 with Scott Boland. Inglis survived a chance on 78, then, one run from a hundred, cut Rae into Nathan Smith's hands at point. Beside Head's 151, the psychology is stark: one man treats Adelaide hundreds as routine, the other stopped on the threshold. New Zealand's 384 was likewise collective, Latham top-scoring with 82 and Jacob Duffy and Nathan Smith adding 83 for the eighth wicket late on day two, keeping Australia's bowlers out there and building the lead by attrition.",
+        "## Forty-six ahead with both openers in: the day-four equation",
+        "In the last 40 minutes Latham, 14 not out, and Devon Conway, 10 not out, survived nine overs against Mitchell Starc's pace attack. That quiet 25 was worth more than its face value: Australia missed their late window for chaos, while New Zealand take an intact opening pair and a 46-run lead into day four. Push that lead beyond 200 and a fourth-innings chase becomes a grind; strike repeatedly in the morning and everything tightens again. The series moves to Melbourne on 26 December and Sydney on 4 January, but Adelaide has already supplied the suspense. For now, though, the equation is simple enough: Head produced the innings of the match, and New Zealand still hold the lead he could not erase.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/cricket/articles/cwrkgkjkr12ko\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Australia opener Travis Head hits another big hundred in Adelaide but New Zealand build a slender lead on day three of the second Test.",
+        "記分板有時候會跟人開玩笑。崔維斯・海德在阿得雷德橢圓球場打了151分，用227球敲出16支四分與2支六分，幾乎憑一己之力撐起澳洲的回應；但第三天收尾時，領先的卻是紐西蘭。紐西蘭第一局384分，澳洲363分全出局，先落後21分，第二局再打到25分無人出局，總領先擴大到46分。海德的百是一場個人秀，紐西蘭的領先則是整隊磨出來的，兩種力量的對照，正是這場比賽最耐看的地方。",
+        "這是海德連續第五場在阿得雷德的測試賽破百，前四次是175、119、140與170分。測試賽歷史上，只有他和前紐西蘭隊長凱恩・威廉森做到在同一球場連五場破百，威廉森是在漢密爾頓的Seddon Park、於2019至2024年間完成。有些打者對特定球場就是有難以解釋的親近感：彈跳、邊界距離、光線角度，都像為他的揮棒量身訂做。海德第14支測試賽百同時讓生涯總分突破5,000分，14支百有12支在澳洲誕生，主場專屬的色彩再明顯不過。",
+        "## 海德一小時破百，史密斯與格林卻沒跟上",
+        "澳洲第三天從108分2人出局、海德65分未出局續打，他不到一小時就破百，看台一度像要看著主隊順勢超車，問題卻出在另一端。代理隊長史蒂夫・史密斯在隊長派特・康明斯受傷缺陣時扛起中段打線，只打42分出局，而且先前還被萊瑟姆在滑接區漏接，多一次機會仍沒兌現；卡梅隆・格林也只有24分。海德加速、身邊的人卻陸續離場，壓力最後全壓回主將身上。紐西蘭快投群正是抓住這點，納森・史密斯5個三柱門失45分、麥可・雷4個失64分，把澳洲打線拆成碎片，海德砍回自己三柱門、捕手亞歷克斯・凱里鴨子出局，看似要衝過400分的局就這樣被切斷。",
+        "## 英格利斯的99分，差一分也差一口氣",
+        "澳洲一度300分8人出局，局面幾乎定案，是喬許・英格利斯把比賽拉回來。他打99分，與史考特・博蘭第九柱門合打63分，把差距縮小到讓紐西蘭緊張；他在78分時逃過一次機會，彷彿拿到續命券，卻在只差1分破百時把雷的球切進納森・史密斯在point的手套。99分與151分同日對照，心理落差格外鮮明：一個人習慣在這座球場破百，另一個人在門檻前停住。紐西蘭的384分同樣不是靠單一英雄，隊長湯姆・萊瑟姆第一局82分最高，第二天尾段雅各・達菲與納森・史密斯第八柱門合打83分，硬把澳洲拖在場上；尾段多撐一個時段，對手快投就多耗一分，領先就是這樣累積的。",
+        "## 領先46分、開路兩人還在：第四天的算式",
+        "第三天最後約40分鐘，萊瑟姆14分未出局、德文・康威10分未出局，撐過九個over，面對米契爾・史塔克領軍的澳洲快投群全身而退。這25分價值遠高於數字：澳洲錯過收尾前製造混亂的窗口，紐西蘭帶著完整開路組合與46分領先進第四天。接下來誰先眨眼，誰就可能扭轉比賽——領先推過200分，澳洲第四局追趕將變得漫長；澳洲上午連拆幾個三柱門，局面又回到一球定生死的距離。系列賽共四場，第三場12月26日在墨爾本、最後一場1月4日在雪梨，阿得雷德已先把懸念拉滿。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/cwrkgkjkr12ko\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Australia opener Travis Head hits another big hundred in Adelaide but New Zealand build a slender lead on day three of the second Test.",
+        "记分板有时会跟人开玩笑。特拉维斯·海德在阿德莱德椭圆球场打了151分，用227球敲出16个四分球与2个六分球，几乎凭一己之力撑起澳大利亚的回应；但第三天结束时，领先的却是新西兰。新西兰第一局384分，澳大利亚363分全部出局，先落后21分，第二局再打到25分无人出局，总领先扩大到46分。海德的百分是一场个人秀，新西兰的领先则是全队磨出来的，两种力量的对照，正是这场比赛最耐看的地方。",
+        "这是海德连续第五场在阿德莱德的测试赛破百，前四次是175、119、140与170分。测试赛历史上，只有他和前新西兰队长凯恩·威廉森做到在同一球场连五场破百，威廉森是在汉密尔顿的Seddon Park、于2019至2024年间完成。有些击球手对特定球场就是有难以解释的亲近感：弹跳、边界距离、光线角度，都像为他的挥棒量身定做。海德第14个测试赛百分同时让生涯总分突破5000分，14个百分有12个在澳大利亚诞生，主场专属的色彩再明显不过。",
+        "## 海德一小时破百，史密斯与格林却没跟上",
+        "澳大利亚第三天从108分2人出局、海德65分未出局继续打，他不到一小时就破百，看台一度像要看着主队顺势反超，问题却出在另一端。代理队长史蒂夫·史密斯在队长帕特·康明斯受伤缺阵时扛起中段打线，只打42分出局，而且此前还被莱瑟姆在滑接区漏接，多一次机会仍没兑现；卡梅伦·格林也只有24分。海德加速、身边的人却陆续离场，压力最后全压回主将身上。新西兰快投群正是抓住这点，纳森·史密斯5个三柱门失45分、迈克尔·雷4个失64分，把澳大利亚打线拆成碎片，海德砍回自己三柱门、捕手亚历克斯·凯里零分出局，看似要冲过400分的局就这样被切断。",
+        "## 英格利斯的99分，差一分也差一口气",
+        "澳大利亚一度300分8人出局，局面几乎定案，是乔什·英格利斯把比赛拉回来。他打99分，与斯科特·博兰第九柱门合打63分，把差距缩小到让新西兰紧张；他在78分时逃过一次机会，仿佛拿到续命券，却在只差1分破百时把雷的球切进纳森·史密斯在point的手套。99分与151分同日对照，心理落差格外鲜明：一个人习惯在这座球场破百，另一个人在门槛前停住。新西兰的384分同样不是靠单一英雄，队长汤姆·莱瑟姆第一局82分最高，第二天尾段雅各布·达菲与纳森·史密斯第八柱门合打83分，硬把澳大利亚拖在场上；尾段多撑一个时段，对手快投就多耗一分，领先就是这样积累的。",
+        "## 领先46分、开路两人还在：第四天的算式",
+        "第三天最后约40分钟，莱瑟姆14分未出局、德文·康威10分未出局，撑过九个over，面对米切尔·斯塔克领军的澳大利亚快投群全身而退。这25分价值远高于数字：澳大利亚错过收尾前制造混乱的窗口，新西兰带着完整开路组合与46分领先进第四天。接下来谁先眨眼，谁就可能扭转比赛——领先推过200分，澳大利亚第四局追赶将变得漫长；澳大利亚上午连拆几个三柱门，局面又回到一球定生死的距离。系列赛共四场，第三场12月26日在墨尔本、最后一场1月4日在悉尼，阿德莱德已先把悬念拉满。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/cwrkgkjkr12ko\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/13509631/"
   },
   {
     "slug": "estonia-scraps-planned-online-gambling-tax-cuts-and-sets-a-5-5-rate-",
@@ -875,9 +919,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-19",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/17408748/pexels-photo-17408748.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/23227692/pexels-photo-23227692.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://casinobeats.com/2026/12/19/estonia-scraps-planned-online-gambling-tax-cuts-and-sets-a-5-5-rate-from-july-2027/",
     "sourceName": "CasinoBeats",
@@ -886,8 +930,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Estonia scraps planned online gambling tax cuts and sets a 5.5% rate from July 2027",
-      "zh-TW": "Estonia scraps planned online gambling tax cuts and sets a 5.5% rate from July 2027",
-      "zh-CN": "Estonia scraps planned online gambling tax cuts and sets a 5.5% rate from July 2027"
+      "zh-CN": "原定降税变加税：爱沙尼亚线上博弈税率2027年7月定为5.5%",
+      "zh-TW": "原定降稅變加稅：愛沙尼亞線上博弈稅率2027年7月定為5.5%"
     },
     "kicker": {
       "en": "LATEST",
@@ -895,24 +939,52 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Estonia's parliament has cancelled the planned cuts to its remote gambling tax and voted for a higher rate instead. Operators licensed in Estonia lose the falling rates they had expected, and the change takes effect on the day Finland opens its licensed...",
-      "zh-TW": "Estonia's parliament has cancelled the planned cuts to its remote gambling tax and voted for a higher rate instead. Operators licensed in Estonia lose the falling rates they had expected, and the change takes effect on the day Finland opens its licensed...",
-      "zh-CN": "Estonia's parliament has cancelled the planned cuts to its remote gambling tax and voted for a higher rate instead. Operators licensed in Estonia lose the falling rates they had expected, and the change takes effect on the day Finland opens its licensed..."
+      "en": "Estonia has cancelled planned cuts to its remote gambling tax and will instead set the rate at 5.5% from July 2027, the same day Finland opens its licensed market.",
+      "zh-CN": "爱沙尼亚取消原定的线上博弈降税，改为自2027年7月起把远程博弈税率定为5.5%，生效日正好与芬兰开放持牌市场同一天。",
+      "zh-TW": "愛沙尼亞取消原定的線上博弈降稅，改為自2027年7月起把遠距博弈稅率定為5.5%，生效日正好與芬蘭開放持牌市場同一天。"
     },
     "body": {
       "en": [
-        "Estonia's parliament has cancelled the planned cuts to its remote gambling tax and voted for a higher rate instead. Operators licensed in Estonia lose the falling rates they had expected, and the change takes effect on the day Finland opens its licensed market. The post Estonia scraps planned online gambling tax cuts and sets a 5.5% rate from July 2027 appeared first on CasinoBeats .",
+        "The cuts were already written into law. What parliament passed instead was a rise. At its autumn session's last regular sitting, Estonia's parliament scrapped the planned two-step reduction in online gambling tax and replaced it with an increase: the remote gambling rate will be set at 5.5% from July 2027. The finance committee bill covers remote gambling, toto sports pools, games-of-chance tournaments and poker ring games; tax changes normally take effect six months after adoption, so July 2027 is the earliest it can bite. The swing is modest, but the signal is clear: once receipts fall, attracting operators loses to protecting revenue.",
+        "## Down 3.36 million euros in seven months, with online casinos hit hardest",
+        "Gambling tax receipts in the first seven months of 2026 were 3.36 million euros lower than a year earlier, down 9.7%, with online casinos suffering most. Finance committee chair Annely Akkermann cited tax and customs board figures at first reading, naming the decline as the reason to act. Cutting is meant to widen the base, but cutting into a shrinking one deepens the short-term hole; raising plugs the gap while risking flight to lighter-tax jurisdictions. Parliament chose immediate revenue, betting that 5.5% will not trigger an exodus before Finland opens.",
+        "## 5.5% sits between the old trajectory and the opposition's 7%",
+        "The rate is a compromise. The opposition Isamaa party tabled a separate bill, 984 SE, arguing for 7%; the committee version lands between the old downward path and that figure, answering the revenue slide without forcing every operator to rethink its base. Projected extra revenue tells the real story: 1.1 million euros in 2027, 3.7 million in 2028, 5.9 million in 2029 and 6.2 million in 2030. The jump from 2028 matches when the cancelled cuts were due to apply, so much of the extra is not new money taken from operators but money the state had promised to stop collecting. Firms that built the cuts into investment plans will feel that differently.",
+        "## Finland opens on 1 July 2027, and Estonia's base is marked down in advance",
+        "The forecasts contain a telling assumption: once Finland opens its licensed market on 1 July 2027, some revenue from Finnish players will leave Estonia's tax base. Estonia has long served as a back-office base for Baltic and Nordic firms; once Finland licenses operators directly, revenue routed through Estonia will be drawn back. Writing that into the projections admits some base is going regardless, leaving the rate to defend the rest. Other European governments are raising gambling taxes too, and British operators face higher rates, but most tax their own market; Estonia is raising its rate as a neighbour opens a competing one.",
+        "## A 2028 compliance deadline adds a second line to the location sums",
+        "The same bill requires operators to meet certain anti-money-laundering and counter-terrorist-financing requirements by 1 January 2028. Staying now means a heavier tax bill and compliance spending brought forward; leaving means new licences and set-up costs. Firms already rooted in Estonia are unlikely to move over 5.5% alone, but those still watching, drawn by promised cuts, now have a weaker offer. Cancelling a legislated cut saves forgone revenue but spends reputation for predictability, which in location decisions often matters as much as the rate.",
+        "The timing gives it an edge: the rate applies from July 2027 and Finland opens on 1 July 2027, so Estonia raises the price of staying just as part of its base walks next door. Whether 5.5% holds depends on whether operators see Estonia as an irreplaceable hub or a perch until Finland opened. Parliament's arithmetic is on the record: protect revenue first. Whether the industry accepts the sum will be clear by summer 2027.",
         "<div class=\"article-callout\">Reference: <a href=\"https://casinobeats.com/2026/12/19/estonia-scraps-planned-online-gambling-tax-cuts-and-sets-a-5-5-rate-from-july-2027/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats original report →</a></div>"
       ],
       "zh-TW": [
-        "Estonia's parliament has cancelled the planned cuts to its remote gambling tax and voted for a higher rate instead. Operators licensed in Estonia lose the falling rates they had expected, and the change takes effect on the day Finland opens its licensed market. The post Estonia scraps planned online gambling tax cuts and sets a 5.5% rate from July 2027 appeared first on CasinoBeats .",
+        "原本寫進法律的是降稅，國會最後通過的卻是加稅。愛沙尼亞國會在秋季會期最後一次例行會議上，取消原定兩段式的線上博弈稅調降，改為調升：遠距博弈稅率自2027年7月起定為5.5%。法案由財政委員會提出，新稅率涵蓋遠距博弈、toto體育彩池、機會遊戲錦標賽與撲克現金桌；愛沙尼亞稅制變更通常須在通過後六個月才生效，最快也要2027年7月。逆轉幅度不大，訊號卻清楚：稅收開始下滑時，吸引業者落腳的算盤立刻輸給財政壓力。",
+        "## 前七個月少收336萬歐元，線上賭場跌得最重",
+        "背景是一組難看的數字：2026年前七個月博弈稅收比去年同期少336萬歐元、跌9.7%，線上賭場受創最重。財政委員會主席安內莉・阿克曼在一讀時引用稅務海關局數字，點名稅收下滑正是修法理由。兩難在於，降稅的邏輯是擴大稅基、把業者與營收留在國內，但稅基縮水時繼續降稅只會讓短期收入掉得更快；加稅能立刻補洞，卻可能加速業者搬往稅負更輕的地方。國會選擇先顧眼前收入，等於賭業者不會因5.5%大舉撤離——至少不會在芬蘭市場開門之前。",
+        "## 5.5%卡在原定軌跡與反對黨7%之間",
+        "5.5%本身是政治折衷：反對黨Isamaa另提984 SE法案主張7%，委員會版本介於原定調降軌跡與7%之間，既回應稅收下滑，又不把稅率推到讓業者全面重估據點的程度。法案說明預估額外收入2027年110萬歐元、2028年370萬、2029年590萬、2030年620萬；2028年起金額變大，正對應原定調降本應生效的年份。換句話說，這筆「額外收入」多半不是向業者多收，而是把承諾少收的部分收回來——但對把降稅算進投資規劃的業者，感受完全不同：承諾被一筆勾銷。",
+        "## 芬蘭2027年7月1日開市，愛沙尼亞稅基先被預扣",
+        "預估還埋了關鍵假設：芬蘭2027年7月1日開放持牌市場後，部分芬蘭玩家的收入將離開愛沙尼亞稅基。愛沙尼亞長年是波羅的海與北歐博弈企業的常見據點，某種程度上是北歐市場的後台；芬蘭讓業者直接在當地持牌經營後，原本繞道愛沙尼亞的營收自然被吸走。把這點寫進預估，等於承認流失無可避免，只能靠稅率守住剩下的部分。歐洲多國同樣調高博弈稅，英國業者也面對上調；差別在於多數國家稅的是自家市場，愛沙尼亞卻要在鄰國開市帶走客源的同時加稅。",
+        "## 2028年合規期限，業者選址要重算兩筆帳",
+        "同一法案另設期限：業者須在2028年1月1日前符合部分反洗錢與反恐融資要求。稅率與合規成本同時墊高，留下來要付比預期重的稅、提前投入合規；搬走則要負擔新市場的牌照與建置成本。已深耕當地的企業未必因5.5%離開，但原本被降稅吸引、還在觀望的業者，興趣確實打折。這是取消降稅承諾的隱性代價：政府省下未來幾年的讓利，付出政策可預測性的信譽，而後者在選址時往往與稅率同樣重要。",
+        "時間點讓修法格外耐人尋味：新稅率2027年7月生效，芬蘭持牌市場2027年7月1日開市，落在同一個月。愛沙尼亞一邊調高留下來的人要付的稅率，一邊看著部分營收被鄰國新市場吸走。5.5%能否守住稅基，取決於業者把愛沙尼亞當成不可替代的據點，還是芬蘭開門前的暫時落腳處。國會的算術已寫明——先守收入；業者買不買帳，2027年夏天見分曉。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://casinobeats.com/2026/12/19/estonia-scraps-planned-online-gambling-tax-cuts-and-sets-a-5-5-rate-from-july-2027/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Estonia's parliament has cancelled the planned cuts to its remote gambling tax and voted for a higher rate instead. Operators licensed in Estonia lose the falling rates they had expected, and the change takes effect on the day Finland opens its licensed market. The post Estonia scraps planned online gambling tax cuts and sets a 5.5% rate from July 2027 appeared first on CasinoBeats .",
+        "原本写进法律的是降税，国会最后通过的却是加税。爱沙尼亚国会在秋季会期最后一次例行会议上，取消原定两段式的线上博弈税调降，改为调升：远程博弈税率自2027年7月起定为5.5%。法案由财政委员会提出，新税率涵盖远程博弈、toto体育彩池、机会游戏锦标赛与扑克现金桌；爱沙尼亚税制变更通常须在通过后六个月才生效，最快也要2027年7月。逆转幅度不大，信号却清楚：税收开始下滑时，吸引运营商落脚的算盘立刻输给财政压力。",
+        "## 前七个月少收336万欧元，线上赌场跌得最重",
+        "背景是一组难看的数字：2026年前七个月博弈税收比去年同期少336万欧元、跌9.7%，线上赌场受创最重。财政委员会主席安内莉·阿克曼在一读时引用税务海关局数字，点名税收下滑正是修法理由。两难在于，降税的逻辑是扩大税基、把运营商与营收留在国内，但税基缩水时继续降税只会让短期收入掉得更快；加税能立刻补洞，却可能加速运营商搬往税负更轻的地方。国会选择先顾眼前收入，等于赌运营商不会因5.5%大举撤离——至少不会在芬兰市场开门之前。",
+        "## 5.5%卡在原定轨迹与反对党7%之间",
+        "5.5%本身是政治折衷：反对党Isamaa另提984 SE法案主张7%，委员会版本介于原定调降轨迹与7%之间，既回应税收下滑，又不把税率推到让运营商全面重估据点的程度。法案说明预估额外收入2027年110万欧元、2028年370万、2029年590万、2030年620万；2028年起金额变大，正对应原定调降本应生效的年份。换句话说，这笔“额外收入”多半不是向运营商多收，而是把承诺少收的部分收回来——但对把降税算进投资规划的运营商，感受完全不同：承诺被一笔勾销。",
+        "## 芬兰2027年7月1日开市，爱沙尼亚税基先被预扣",
+        "预估还埋了关键假设：芬兰2027年7月1日开放持牌市场后，部分芬兰玩家的收入将离开爱沙尼亚税基。爱沙尼亚长年是波罗的海与北欧博弈企业的常见据点，某种程度上是北欧市场的后台；芬兰让运营商直接在当地持牌经营后，原本绕道爱沙尼亚的营收自然被吸走。把这点写进预估，等于承认流失无可避免，只能靠税率守住剩下的部分。欧洲多国同样调高博弈税，英国运营商也面对上调；差别在于多数国家税的是自家市场，爱沙尼亚却要在邻国开市带走客源的同时加税。",
+        "## 2028年合规期限，运营商选址要重算两笔账",
+        "同一法案另设期限：运营商须在2028年1月1日前符合部分反洗钱与反恐融资要求。税率与合规成本同时垫高，留下来要付比预期重的税、提前投入合规；搬走则要负担新市场的牌照与建设成本。已深耕当地的企业未必因5.5%离开，但原本被降税吸引、还在观望的运营商，兴趣确实打折。这是取消降税承诺的隐性代价：政府省下未来几年的让利，付出政策可预测性的信誉，而后者在选址时往往与税率同样重要。",
+        "时间点让修法格外耐人寻味：新税率2027年7月生效，芬兰持牌市场2027年7月1日开市，落在同一个月。爱沙尼亚一边调高留下来的人要付的税率，一边看着部分营收被邻国新市场吸走。5.5%能否守住税基，取决于运营商把爱沙尼亚当成不可替代的据点，还是芬兰开门前的暂时落脚处。国会的算术已写明——先守收入；运营商买不买账，2027年夏天见分晓。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://casinobeats.com/2026/12/19/estonia-scraps-planned-online-gambling-tax-cuts-and-sets-a-5-5-rate-from-july-2027/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/23227692/"
   },
   {
     "slug": "van-gerwen-through-and-coates-beats-wright",
@@ -920,9 +992,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-18",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/14317218/pexels-photo-14317218.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/8762589/pexels-photo-8762589.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/darts/articles/crz6q6xyge6yo",
     "sourceName": "BBC Sport",
@@ -931,8 +1003,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Van Gerwen through and Coates beats Wright",
-      "zh-TW": "Van Gerwen through and Coates beats Wright",
-      "zh-CN": "Van Gerwen through and Coates beats Wright"
+      "zh-TW": "週三做1,000個漢堡、週五淘汰萊特：20歲科茨震撼亞歷山大宮",
+      "zh-CN": "周三做1000个汉堡、周五淘汰莱特：20岁科茨震撼亚历山大宫"
     },
     "kicker": {
       "en": "LATEST",
@@ -940,24 +1012,46 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Three-time winner Michael van Gerwen progresses at the PDC World Championship after 20-year-old Henry Coates knocks out two-time champion Peter Wright.",
-      "zh-TW": "Three-time winner Michael van Gerwen progresses at the PDC World Championship after 20-year-old Henry Coates knocks out two-time champion Peter Wright.",
-      "zh-CN": "Three-time winner Michael van Gerwen progresses at the PDC World Championship after 20-year-old Henry Coates knocks out two-time champion Peter Wright."
+      "en": "Part-time butcher Henry Coates stunned Peter Wright 3-1 on his World Championship debut, while Michael van Gerwen survived scares to beat Jose Marques 3-0.",
+      "zh-TW": "兼職肉販科茨世界錦標賽首秀3比1爆冷淘汰兩屆冠軍萊特，范格文則有驚無險3比0過關。",
+      "zh-CN": "兼职肉贩科茨世界锦标赛首秀3比1爆冷淘汰两届冠军莱特，范格文则有惊无险3比0过关。"
     },
     "body": {
       "en": [
-        "Three-time winner Michael van Gerwen progresses at the PDC World Championship after 20-year-old Henry Coates knocks out two-time champion Peter Wright.",
+        "On Wednesday he made 1,000 burger patties in his father's shop in Derby; on Friday he stood at Alexandra Palace and sent a two-time world champion home. Henry Coates, a 20-year-old part-time butcher playing his first PDC World Darts Championship, beat Peter Wright, champion in 2020 and 2022, 3-1. Only darts writes this story: a young man helping in the family shop can, two days later, decide a legend's fate with the steadiness of his finishing, and Coates was plainly not overawed.",
+        "The turn came early. Wright missed an 84 checkout and Coates broke to take the first set, handing the pressure back to the experienced man; in the second he broke again with a stunning 160 checkout that drew a nod from Wright, averaging 105. Averages measure steady scoring, checkouts test nerve on the last dart, and Coates had both working. His touch dipped in the third, averaging 86 as Wright pulled a set back despite fluffing a dart himself, but just as experience threatened to take over, Coates averaged 115.62 in the fourth and swept it 3-0.",
+        "## From 86 to 115.62: Coates's fourth-set surge",
+        "Coates finished with an average close to 100 and checkouts of 160 and 110; Wright hit three ton-plus finishes and still lost 3-1. The cruel reading is that Wright did not play badly — Coates produced champion-level darts when it mattered. A part-timer beating a full-time champion is darts culture at its most honest: no vast entourage is needed, just a player, darts and a board at home to build a threatening throw. Yet Alexandra Palace changes the test, its lights, noise and famous opponent magnifying every finishing dart. The draw lists seeds; the stage recognises only the hand on the night.",
+        "## Why Van Gerwen's 3-0 was anything but comfortable",
+        "The other storyline was a veteran's survival act. Three-time champion and sixth seed Michael van Gerwen beat Portugal's Jose Marques 3-0, a tidy scoreline hiding real danger: both opening sets went to deciding legs, Marques missed a set dart in the second as Van Gerwen escaped with a 149 checkout, and a 160 checkout sealed the third. Van Gerwen hit 60 per cent of his doubles in his 20th World Championship, arriving with his lowest ranking in 14 years and hunting a fourth title. Across both matches finishing decided everything, missed chances punishing Wright and Marques while ton-plus checkouts rescued the winners. Elsewhere on Friday, Brendan Dolan lost 3-2 to Ryuta Arihara, Ryan Joyce came through 3-2, Martin Schindler won 3-1 and Mickey Mansell went out 3-0.",
+        "## Round two: Van Veen awaits Coates, Barry awaits Van Gerwen",
+        "Both storylines now face harder examinations. Coates meets Dutch second seed Gian van Veen, where the task after an upset is proving it was no flash in the pan. Van Gerwen faces Ireland's Keane Barry, who beat Fallon Sherrock 3-1 after taking the first two sets, Sherrock missing five set darts in her fightback. A 20-year-old part-time butcher against the second seed, and a three-time champion carrying his lowest ranking in 14 years: round two already holds two entirely different kinds of tension.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/darts/articles/crz6q6xyge6yo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Three-time winner Michael van Gerwen progresses at the PDC World Championship after 20-year-old Henry Coates knocks out two-time champion Peter Wright.",
+        "週三，他在爸爸位於德比的店裡做了1,000個漢堡肉餅；週五，他站上倫敦亞歷山大宮，把兩屆世界冠軍送回家。20歲的亨利・科茨平日是兼職肉販，生涯首度參加PDC世界飛鏢錦標賽，就以3比1淘汰2020與2022年冠軍彼得・萊特。這種故事只有飛鏢寫得出來：一個還在店裡幫忙的人，隔兩天就能在全場注視下，用結鏢的冷靜決定傳奇的去留，而他顯然沒有被舞台嚇住。",
+        "轉折來得很早。萊特錯失84分結鏢，科茨破發拿下第一盤，把壓力丟回給經驗老到的一方；第二盤科茨再以驚人的160分結鏢破發，連萊特都點頭致意，該盤平均分105。平均分看的是每鏢穩定輸出，結鏢考驗最後一鏢的膽量，科茨兩樣同時在線，等於宣告這不是運氣好的一盤。第三盤他手感下滑、平均分掉到86，萊特扳回一盤，儘管萊特自己也有一鏢失手；就在經驗彷彿要接管比賽時，科茨第四盤平均分飆到115.62，3比0橫掃收尾。",
+        "## 86到115.62：科茨第四盤的平均分跳躍",
+        "全場科茨平均分接近100，有160與110兩次破百結鏢；萊特也有三次破百結鏢，仍只能看著比分定格1比3。這組數字最殘酷之處，是萊特並非打得差，而是科茨在關鍵盤打出了冠軍級內容。兼職選手打敗全職冠軍，正是飛鏢文化最迷人也最真實的一部分：這項運動不需要龐大團隊，一個人、一副鏢、一塊鏢盤就能在家練出威脅世界冠軍的手感；但站上亞歷山大宮，燈光、噪音與對手名號都會放大結鏢那一鏢的重量。科茨週三做肉餅、週五面對160分結鏢不眨眼，籤表寫的是種子，舞台只認當晚的手。",
+        "## 范格文的3比0，為什麼一點都不輕鬆",
+        "同一晚另一條線，是老將的生存戰。三屆冠軍、第六種子麥可・范格文3比0擊敗葡萄牙的荷西・馬奎斯，聽來乾淨，過程卻驚險：前兩盤都被逼到決勝局，第二盤馬奎斯錯失盤點鏢，范格文以149分結鏢破發脫險；第三盤再以160分結鏢破發收尾。他雙倍區命中率60%，第20次參加世界錦標賽，卻帶著14年來最低的世界排名來到亞歷山大宮，目標是第四座獎盃。排名下滑、經驗猶在，兩股力量在同一場比賽裡拉扯。把兩場並看，結鏢決定一切：萊特錯失84分、馬奎斯錯失盤點鏢，科茨與范格文則用破百結鏢把壓力砸回去。當天布倫丹・多蘭2比3輸有原涼太、瑞安・喬伊斯3比2韋伯、馬丁・申德勒3比1范登博加德、米奇・曼塞爾0比3克萊布特里，第一輪從不缺劇本。",
+        "## 第二輪對位：范費恩等科茨，巴里等范格文",
+        "接下來兩條故事線都走向更硬的考驗。科茨第二輪對荷蘭第二種子吉安・范費恩，爆冷後最難的是證明第一場不是曇花一現；范格文對愛爾蘭的基恩・巴里，巴里稍早3比1擊敗法倫・謝洛克，先連拿兩盤，謝洛克反撲時錯失五支盤點鏢。一個是20歲兼職肉販挑戰第二種子，一個是三屆冠軍帶著14年最低排名闖關，亞歷山大宮的第二輪，還沒開打就有兩種完全不同的緊張感。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/darts/articles/crz6q6xyge6yo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Three-time winner Michael van Gerwen progresses at the PDC World Championship after 20-year-old Henry Coates knocks out two-time champion Peter Wright.",
+        "周三，他在爸爸位于德比的店里做了1000个汉堡肉饼；周五，他站上伦敦亚历山大宫，把两届世界冠军送回家。20岁的亨利·科茨平日是兼职肉贩，生涯首度参加PDC世界飞镖锦标赛，就以3比1淘汰2020与2022年冠军彼得·莱特。这种故事只有飞镖写得出来：一个还在店里帮忙的人，隔两天就能在全场注视下，用结镖的冷静决定传奇的去留，而他显然没有被舞台吓住。",
+        "转折来得很早。莱特错失84分结镖，科茨破发拿下第一盘，把压力丢回给经验老到的一方；第二盘科茨再以惊人的160分结镖破发，连莱特都点头致意，该盘平均分105。平均分看的是每镖稳定输出，结镖考验最后一镖的胆量，科茨两样同时在线，等于宣告这不是运气好的一盘。第三盘他手感下滑、平均分掉到86，莱特扳回一盘，尽管莱特自己也有一镖失手；就在经验仿佛要接管比赛时，科茨第四盘平均分飙到115.62，3比0横扫收尾。",
+        "## 86到115.62：科茨第四盘的平均分跳跃",
+        "全场科茨平均分接近100，有160与110两次破百结镖；莱特也有三次破百结镖，仍只能看着比分定格1比3。这组数字最残酷之处，是莱特并非打得差，而是科茨在关键盘打出了冠军级内容。兼职选手打败全职冠军，正是飞镖文化最迷人也最真实的一部分：这项运动不需要庞大团队，一个人、一副镖、一块镖盘就能在家练出威胁世界冠军的手感；但站上亚历山大宫，灯光、噪音与对手名号都会放大结镖那一镖的重量。科茨周三做肉饼、周五面对160分结镖不眨眼，签表写的是种子，舞台只认当晚的手。",
+        "## 范格文的3比0，为什么一点都不轻松",
+        "同一晚另一条线，是老将的生存战。三届冠军、第六种子迈克尔·范格文3比0击败葡萄牙的荷西·马奎斯，听来干净，过程却惊险：前两盘都被逼到决胜局，第二盘马奎斯错失盘点镖，范格文以149分结镖破发脱险；第三盘再以160分结镖破发收尾。他双倍区命中率60%，第20次参加世界锦标赛，却带着14年来最低的世界排名来到亚历山大宫，目标是第四座奖杯。排名下滑、经验犹在，两股力量在同一场比赛里拉扯。把两场并看，结镖决定一切：莱特错失84分、马奎斯错失盘点镖，科茨与范格文则用破百结镖把压力砸回去。当天布伦丹·多兰2比3输有原凉太、瑞安·乔伊斯3比2韦伯、马丁·申德勒3比1范登博加德、米奇·曼塞尔0比3克莱布特里，第一轮从不缺剧本。",
+        "## 第二轮对位：范费恩等科茨，巴里等范格文",
+        "接下来两条故事线都走向更硬的考验。科茨第二轮对荷兰第二种子吉安·范费恩，爆冷后最难的是证明第一场不是昙花一现；范格文对爱尔兰的基恩·巴里，巴里稍早3比1击败法伦·谢洛克，先连拿两盘，谢洛克反扑时错失五支盘点镖。一个是20岁兼职肉贩挑战第二种子，一个是三届冠军带着14年最低排名闯关，亚历山大宫的第二轮，还没开打就有两种完全不同的紧张感。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/darts/articles/crz6q6xyge6yo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/8762589/"
   },
   {
     "slug": "us-soldier-convicted-on-wire-fraud-but-acquitted-on-4-charges-in-fir",
