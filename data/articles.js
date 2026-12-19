@@ -780,59 +780,14 @@ window.ARTICLES_DATA = [
     "imageCredit": "https://www.pexels.com/photo/person-using-a-blue-calculator-5900186/"
   },
   {
-    "slug": "a-day-later-england-show-glimpses-of-new-era",
-    "category": "sports-betting",
-    "featured": false,
-    "breaking": false,
-    "date": "2026-12-18",
-    "readTime": 1,
-    "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/12705128/pexels-photo-12705128.jpeg?auto=compress&cs=tinysrgb&w=1400",
-    "affiliateId": "bet365",
-    "sourceUrl": "https://www.bbc.co.uk/sport/cricket/articles/c6r7g7nrxj5vo",
-    "sourceName": "BBC Sport",
-    "tags": [
-      "sports-betting"
-    ],
-    "title": {
-      "en": "A day later, England show glimpses of new era",
-      "zh-TW": "A day later, England show glimpses of new era",
-      "zh-CN": "A day later, England show glimpses of new era"
-    },
-    "kicker": {
-      "en": "LATEST",
-      "zh-TW": "即時快訊",
-      "zh-CN": "即时快讯"
-    },
-    "excerpt": {
-      "en": "While England's performance on day one of the first Test against South Africa was typically Bazball, day two hinted at the Joe Root-Stephen Fleming era, says Stephan Shemilt.",
-      "zh-TW": "While England's performance on day one of the first Test against South Africa was typically Bazball, day two hinted at the Joe Root-Stephen Fleming era, says Stephan Shemilt.",
-      "zh-CN": "While England's performance on day one of the first Test against South Africa was typically Bazball, day two hinted at the Joe Root-Stephen Fleming era, says Stephan Shemilt."
-    },
-    "body": {
-      "en": [
-        "While England's performance on day one of the first Test against South Africa was typically Bazball, day two hinted at the Joe Root-Stephen Fleming era, says Stephan Shemilt.",
-        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/cricket/articles/c6r7g7nrxj5vo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
-      ],
-      "zh-TW": [
-        "While England's performance on day one of the first Test against South Africa was typically Bazball, day two hinted at the Joe Root-Stephen Fleming era, says Stephan Shemilt.",
-        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/c6r7g7nrxj5vo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
-      ],
-      "zh-CN": [
-        "While England's performance on day one of the first Test against South Africa was typically Bazball, day two hinted at the Joe Root-Stephen Fleming era, says Stephan Shemilt.",
-        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/c6r7g7nrxj5vo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
-      ]
-    }
-  },
-  {
     "slug": "russell-leads-bath-to-record-away-win-at-newcastle",
     "category": "sports-betting",
     "featured": false,
     "breaking": false,
     "date": "2026-12-18",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/13179775/pexels-photo-13179775.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/28849615/pexels-photo-28849615.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/rugby-union/articles/cv36gly600e8o",
     "sourceName": "BBC Sport",
@@ -840,9 +795,9 @@ window.ARTICLES_DATA = [
       "sports-betting"
     ],
     "title": {
-      "en": "Russell leads Bath to record away win at Newcastle",
-      "zh-TW": "Russell leads Bath to record away win at Newcastle",
-      "zh-CN": "Russell leads Bath to record away win at Newcastle"
+      "en": "Finn Russell scores 32 points as Bath rout Newcastle 77-17 in a Premiership away record",
+      "zh-CN": "拉塞尔一人拿32分：巴斯客场77比17血洗纽卡斯尔，写下联赛纪录",
+      "zh-TW": "羅素一人拿32分：巴斯客場77比17血洗紐卡索，寫下聯賽紀錄"
     },
     "kicker": {
       "en": "LATEST",
@@ -850,24 +805,52 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Finn Russell scores two tries and enjoys a 100% success rate with the boot as Bath overwhelm Newcastle Red Bulls.",
-      "zh-TW": "Finn Russell scores two tries and enjoys a 100% success rate with the boot as Bath overwhelm Newcastle Red Bulls.",
-      "zh-CN": "Finn Russell scores two tries and enjoys a 100% success rate with the boot as Bath overwhelm Newcastle Red Bulls."
+      "en": "Two tries, eleven conversions from eleven attempts and a personal haul no Bath player had managed before in the Premiership: Finn Russell turned a tight first half at Kingston Park into a rout.",
+      "zh-CN": "两次达阵、十一次加踢全中，个人32分是巴斯球员在英超橄榄球联赛从未有过的纪录。芬·拉塞尔把金斯顿公园球场原本胶着的上半场，踢成了一场屠杀。",
+      "zh-TW": "兩次達陣、十一次加踢全中，個人32分是巴斯球員在英超橄欖球聯賽從未有過的紀錄。芬・羅素把金斯頓公園球場原本膠著的上半場，踢成了一場屠殺。"
     },
     "body": {
       "en": [
-        "Finn Russell scores two tries and enjoys a 100% success rate with the boot as Bath overwhelm Newcastle Red Bulls.",
+        "There is a particular calm Finn Russell brings to a kicking tee when everything is going his way. Eleven conversions, eleven successes, each struck as if the previous ones had settled the argument. By the end of Bath's 77-17 win at Newcastle, the Scotland fly-half had scored 32 points — two tries plus that flawless kicking — more than any Bath player had managed in a Premiership match, and one short of Andy Goode's single-game record of 33 for Wasps against London Irish in December 2014.",
+        "## A first half that gave no warning",
+        "Nothing in the opening forty minutes promised a record. Ene scored first for Newcastle, Russell levelled with an individual try, Green put Bath back in front, and McGuigan replied. At half-time Bath led only 14-12 at Kingston Park, and a side that had lost three of its previous four league games looked capable of making hard work of an afternoon against the bottom team.",
+        "That context matters, because Russell's opening try also carried him past 500 Premiership points, a milestone that usually arrives with ceremony. Here it was merely the first line of a larger entry. At 34, Russell has long been filed under mercurial — the chip, the delayed pass, seeing a picture half a second before everyone else. This performance added something more prosaic and, for Bath, more valuable: relentless accumulation. Every try became seven points; every scoreboard update widened the psychological gap.",
+        "## Nine tries, and a fly-half conducting",
+        "The second half was a collapse and an exhibition at once. Bath scored nine tries and 63 points after the break, finishing with eleven tries, the biggest Premiership win this season and a league-record away total of 77. Carr-Smith, Pepper, Arundell, Muir, Opoku-Gyamfi and Bayliss crossed, Tuipulotu scored twice, and Russell added his second. Newcastle managed one second-half try through Rigg, to go with Ene's and McGuigan's scores and Henry's conversion. The contest had ended long before the arithmetic became historic.",
+        "It would be easy, and wrong, to call this a great player padding numbers against weak opposition. Newcastle are bottom, four points adrift, with six defeats in seven, so the caveat is real. But such records still require a team to hold its shape for eighty minutes and a kicker to refuse the one sloppy strike that usually creeps in. Eleven from eleven is the detail that elevates the afternoon: not just flair, but repetition performed perfectly when perfection was not required.",
+        "## What Bath take home besides the record",
+        "Bath, the 2025 Premiership winners, climb to second, and needed the manner of this win as much as the points. Three defeats in four had made their title defence look fragile; a 60-point away win does not erase that, but restores a sense of what this squad does once its attack finds width and tempo. Christian Wade, meanwhile, still waits to become the Premiership's all-time record try-scorer — the one Bath storyline that refused to resolve on an afternoon when almost everything else did.",
+        "Russell will have bigger matches this season, against stronger defences in worse weather. This one's measure is different. For forty minutes Bath were in a fight; then their fly-half turned every score into seven points and every Newcastle hope into arithmetic. Thirty-two points, a club record, a league away record — and a reminder that control, in Russell's hands, can look a lot like entertainment.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/rugby-union/articles/cv36gly600e8o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Finn Russell scores two tries and enjoys a 100% success rate with the boot as Bath overwhelm Newcastle Red Bulls.",
+        "當一切都順著芬・羅素走的時候，他站在踢球座前有一種特別的安靜。十一次加踢，十一次命中，每一腳都像前九腳已經把爭論結束了一樣篤定。巴斯在紐卡索以77比17大勝收場時，這位蘇格蘭飛鋒個人拿下32分——兩次達陣加上完美無瑕的踢球——比任何巴斯球員在英超橄欖球聯賽單場拿過的都多，只差1分就追平安迪・古德2014年12月代表黃蜂對倫敦愛爾蘭人創下的33分聯賽紀錄。",
+        "## 上半場完全看不出要出事",
+        "前四十分鐘沒有任何跡象預告紀錄即將誕生。奧比・埃內先為紐卡索達陣，羅素以一次個人突破扳平，亞瑟・格林讓巴斯再度領先，喬治・麥圭根隨即為地主還以顏色。半場結束，巴斯在金斯頓公園球場只以14比12領先；一支此前四場聯賽輸掉三場的球隊，看起來完全可能把對上墊底球隊的下午踢得異常辛苦。",
+        "這個背景很重要，因為羅素的第一個達陣同時讓他跨過聯賽500分大關——這種里程碑通常值得一點儀式感，在這裡卻只是更大一筆紀錄的開頭。34歲的羅素長年被歸類為「難以預測」那一型：挑踢、延遲傳球、總比所有人早半秒看見畫面。這場比賽補上的，卻是更平實、對巴斯也更值錢的東西：無情的累積。巴斯每一次達陣都變成7分，記分板每更新一次，心理上的差距就再拉開一點。",
+        "## 下半場九次達陣，飛鋒在台上指揮",
+        "下半場同時是一場崩盤與一場表演。巴斯在中場休息後攻下九次達陣、63分，全場十一次達陣，是本季聯賽最大勝仗，77分更是聯賽客場得分紀錄。卡爾-史密斯、佩珀、阿倫德爾、繆爾、奧波庫-吉亞姆菲與貝利斯先後達陣，圖伊普洛圖梅開二度，羅素再添一個。紐卡索下半場只有里格一次達陣，加上埃內與麥圭根上半場的得分和亨利的一次加踢。在算術變成歷史之前，比賽早已不再是比賽。",
+        "把這場演出簡化成「巨星對弱隊刷數據」很容易，但不公平。紐卡索確實墊底、落後4分，這也是他們七場裡的第六敗，保留意見是應該的。然而這種紀錄仍要求全隊八十分鐘維持隊形，也要求踢球員拒絕那一腳通常會偷偷出現的鬆懈。羅素十一踢全中，正是讓這個下午升格的細節：不只是視野、不只是才華，而是在沒有非完美不可的壓力下，依然把重複動作做到完美。",
+        "## 巴斯帶回家的不只是紀錄",
+        "2025年聯賽冠軍巴斯靠這場勝利升上第二名，他們需要的正是這種贏法，而不只是積分。此前四戰三敗，衛冕之路已顯得脆弱；一場60分差的客場大勝抹不掉那些問題，卻讓人想起這支球隊一旦把進攻拉開寬度與節奏，會對對手做什麼。至於克里斯蒂安・韋德，他成為聯賽史上達陣王的等待還要繼續——在這個幾乎所有故事都圓滿的下午，唯獨這一條線沒有收尾。",
+        "這個球季羅素還會踢更大的比賽，對更強的防守、在不配合的天氣裡。這一場的量尺不同：四十分鐘裡巴斯還在纏鬥，然後他們的飛鋒安靜地把之後每一次得分都變成7分，把紐卡索每一次希望都變成算術。32分、俱樂部紀錄、聯賽客場紀錄——而在數字底下，是一個提醒：在羅素手裡，掌控比賽可以看起來非常像娛樂。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/rugby-union/articles/cv36gly600e8o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Finn Russell scores two tries and enjoys a 100% success rate with the boot as Bath overwhelm Newcastle Red Bulls.",
+        "当一切都顺着芬·拉塞尔走的时候，他站在踢球座前有一种特别的安静。十一次加踢，十一次命中，每一脚都像前九脚已经把争论结束了一样笃定。巴斯在纽卡斯尔以77比17大胜收场时，这位苏格兰飞锋个人拿下32分——两次达阵加上完美无瑕的踢球——比任何巴斯球员在英超橄榄球联赛单场拿过的都多，只差1分就追平安迪·古德2014年12月代表黄蜂对伦敦爱尔兰人创下的33分联赛纪录。",
+        "## 上半场完全看不出要出事",
+        "前四十分钟没有任何迹象预告纪录即将诞生。奥比·埃内先为纽卡斯尔达阵，拉塞尔以一次个人突破扳平，亚瑟·格林让巴斯再度领先，乔治·麦圭根随即为主队还以颜色。半场结束，巴斯在金斯顿公园球场只以14比12领先；一支此前四场联赛输掉三场的球队，看起来完全可能把对上垫底球队的下午踢得异常辛苦。",
+        "这个背景很重要，因为拉塞尔的第一个达阵同时让他跨过联赛500分大关——这种里程碑通常值得一点仪式感，在这里却只是更大一笔纪录的开头。34岁的拉塞尔长年被归类为“难以预测”那一型：挑踢、延迟传球、总比所有人早半秒看见画面。这场比赛补上的，却是更平实、对巴斯也更值钱的东西：无情的累积。巴斯每一次达阵都变成7分，记分牌每更新一次，心理上的差距就再拉开一点。",
+        "## 下半场九次达阵，飞锋在台上指挥",
+        "下半场同时是一场崩盘与一场表演。巴斯在中场休息后攻下九次达阵、63分，全场十一次达阵，是本赛季联赛最大胜仗，77分更是联赛客场得分纪录。卡尔-史密斯、佩珀、阿伦德尔、缪尔、奥波库-吉亚姆菲与贝利斯先后达阵，图伊普洛图梅开二度，拉塞尔再添一个。纽卡斯尔下半场只有里格一次达阵，加上埃内与麦圭根上半场的得分和亨利的一次加踢。在算术变成历史之前，比赛早已不再是比赛。",
+        "把这场演出简化成“巨星对弱队刷数据”很容易，但不公平。纽卡斯尔确实垫底、落后4分，这也是他们七场里的第六败，保留意见是应该的。然而这种纪录仍要求全队八十分钟维持队形，也要求踢球员拒绝那一脚通常会偷偷出现的松懈。拉塞尔十一踢全中，正是让这个下午升格的细节：不只是视野、不只是才华，而是在没有非完美不可的压力下，依然把重复动作做到完美。",
+        "## 巴斯带回家的不只是纪录",
+        "2025年联赛冠军巴斯靠这场胜利升上第二名，他们需要的正是这种赢法，而不只是积分。此前四战三败，卫冕之路已显得脆弱；一场60分差的客场大胜抹不掉那些问题，却让人想起这支球队一旦把进攻拉开宽度与节奏，会对对手做什么。至于克里斯蒂安·韦德，他成为联赛史上达阵王的等待还要继续——在这个几乎所有故事都圆满的下午，唯独这一条线没有收尾。",
+        "这个赛季拉塞尔还会踢更大的比赛，对更强的防守、在不配合的天气里。这一场的量尺不同：四十分钟里巴斯还在缠斗，然后他们的飞锋安静地把之后每一次得分都变成7分，把纽卡斯尔每一次希望都变成算术。32分、俱乐部纪录、联赛客场纪录——而在数字底下，是一个提醒：在拉塞尔手里，掌控比赛可以看起来非常像娱乐。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/rugby-union/articles/cv36gly600e8o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/28849615/"
   },
   {
     "slug": "evolution-launches-ice-fishing-en-espa-ol",
@@ -875,9 +858,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-18",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/10543158/pexels-photo-10543158.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/6831177/pexels-photo-6831177.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://focusgn.com/evolution-ice-fishing-en-espanol-launch",
     "sourceName": "Focus Gaming News",
@@ -885,9 +868,9 @@ window.ARTICLES_DATA = [
       "online-casino"
     ],
     "title": {
-      "en": "Evolution launches Ice Fishing en Español",
-      "zh-TW": "Evolution launches Ice Fishing en Español",
-      "zh-CN": "Evolution launches Ice Fishing en Español"
+      "en": "After 34 million players, Ice Fishing gets Spanish-speaking hosts in Medellín",
+      "zh-TW": "3,400萬玩家之後，Ice Fishing 換上西班牙語主持人從麥德林開播",
+      "zh-CN": "3,400万玩家之后，Ice Fishing 换上西班牙语主持人从麦德林开播"
     },
     "kicker": {
       "en": "LATEST",
@@ -895,24 +878,49 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Localised live presenters bring the 34-million-player game show to Spanish-speaking markets. Key takeaways: Evolution has launched Ice Fishing en Español, a Spanish-language edition of its live game show streamed from Medellín, Colombia. Building on more than...",
-      "zh-TW": "Localised live presenters bring the 34-million-player game show to Spanish-speaking markets. Key takeaways: Evolution has launched Ice Fishing en Español, a Spanish-language edition of its live game show streamed from Medellín, Colombia. Building on more than...",
-      "zh-CN": "Localised live presenters bring the 34-million-player game show to Spanish-speaking markets. Key takeaways: Evolution has launched Ice Fishing en Español, a Spanish-language edition of its live game show streamed from Medellín, Colombia. Building on more than..."
+      "en": "Evolution's live game show keeps its wheel and bonus maths, but the presentation now speaks Spanish from Colombia — a sign of where live casino growth is being chased.",
+      "zh-TW": "Evolution 的真人遊戲節目保留轉盤與獎勵玩法，主持與語言卻換成西班牙語、從哥倫比亞播出，顯示真人娛樂場的成長正往哪裡追。",
+      "zh-CN": "Evolution 的真人游戏节目保留转盘与奖励玩法，主持与语言却换成西班牙语、从哥伦比亚播出，显示真人娱乐场的增长正往哪里追。"
     },
     "body": {
       "en": [
-        "Localised live presenters bring the 34-million-player game show to Spanish-speaking markets. Key takeaways: Evolution has launched Ice Fishing en Español, a Spanish-language edition of its live game show streamed from Medellín, Colombia. Building on more than 34 million players since its August 2025 global debut, the release pairs local presenters with the title’s Arctic-themed format....",
+        "Evolution has launched Ice Fishing en Español, a Spanish-language edition of its live game show streamed from the company's Live Casino studio in Medellín, Colombia, with Spanish-speaking presenters fronting the action. When the format is already proven, the next unit of growth often comes not from inventing a new wheel, but from making the existing one feel native to another audience.",
+        "The original Ice Fishing made its global debut in August 2025 and has drawn more than 34 million players since, becoming one of the strongest additions to Evolution's live game show portfolio. That scale matters. A supplier does not build a dedicated language edition, staff it with local presenters and anchor it in a regional studio for a marginal title. It does so when the underlying game has already shown it can hold attention, and when the remaining friction is cultural rather than mechanical.",
+        "## The presenter is the product surface",
+        "Live casino is presenter-led entertainment, which makes language more than a subtitle setting. The host sets the pace, sells the near-miss, explains the bonus and fills the dead seconds between spins. If that voice sounds imported, the whole product feels imported, however polished the graphics are. A Spanish-language edition from Medellín attacks that problem directly: the jokes, timing and reassurance arrive in the player's own language, from presenters who sound like the audience they are entertaining.",
+        "Monica Umaña, Evolution's LatAm CEO, framed the launch in exactly those terms, calling it a natural next step to bring the game to Spanish-speaking players and arguing that the Colombia studio combines a proven format with local presentation and language so the experience feels closer and more relevant. She described localisation as a key part of the company's Latin America strategy, with content reflecting language, culture and preferences treated as essential for operators and players alike. In this segment, relevance is retention.",
+        "## Same wheel, local wrapper",
+        "The game itself is unchanged in structure. Against an Arctic backdrop, a virtual 53-segment money wheel awards instant cash prizes or triggers one of three bonus games — Lil' Blues, Big Oranges and Huge Reds — with multipliers of up to 100x, 200x and 500x respectively. Multiplier boosts earned in the main game carry into the bonus, and the maximum win is 5,000x. That cap also tells its own story: with the biggest outcomes concentrated in rare bonus sequences, most sessions will be decided by smaller hits and by how entertaining the wait feels, which again puts weight on the host.",
+        "This is also not a one-off experiment. The Spanish edition follows a dedicated Italian version and a recent debut in the United States, suggesting a repeatable playbook: prove the format globally, then re-skin the presentation market by market. The maths, wheel segments and bonus ladder travel intact; the wrapper — language, presenters, studio identity — is what gets localised. For operators, the performance evidence already exists; for players, it removes the reminder that the show was made for somebody else.",
+        "Latin America's Spanish-speaking market is large enough that this kind of investment reads as infrastructure rather than marketing garnish. Evolution is effectively saying the region deserves its own stage, not a dubbed feed. If Ice Fishing en Español holds its audience the way the original has, expect the same treatment for the next hit format: first the global numbers, then the local voice. In live casino, that voice may be the most valuable localisation of all.",
         "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/evolution-ice-fishing-en-espanol-launch\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
       ],
       "zh-TW": [
-        "Localised live presenters bring the 34-million-player game show to Spanish-speaking markets. Key takeaways: Evolution has launched Ice Fishing en Español, a Spanish-language edition of its live game show streamed from Medellín, Colombia. Building on more than 34 million players since its August 2025 global debut, the release pairs local presenters with the title’s Arctic-themed format....",
+        "Evolution 推出 Ice Fishing en Español，這款真人遊戲節目的西班牙語版本由哥倫比亞麥德林的 Live Casino 攝影棚播出，主持人全程以西班牙語帶動節目。表面上這是一則在地化消息，實際上卻把真人娛樂場的生意邏輯說得很清楚：當玩法已經證明有效，下一步成長往往不是再發明一個轉盤，而是讓既有轉盤對另一群玩家來說像本地產品一樣自然。",
+        "原版 Ice Fishing 於2025年8月全球首播，至今吸引超過3,400萬名玩家，成為 Evolution 真人遊戲節目陣容中最強勢的新成員之一。這個規模很關鍵。供應商不會為一款邊緣遊戲專門做語言版本、配置本地主持人，還把它放進區域攝影棚。會這樣投入，代表底層玩法已經證明能留住注意力，剩下的摩擦主要來自文化與語言，而不是遊戲機制本身。",
+        "## 主持人就是產品介面",
+        "真人娛樂場是主持人主導的娛樂，語言因此不只是字幕選項。主持人決定節奏、渲染差一點就中的瞬間、解釋獎勵玩法，也填滿每次旋轉之間的空白秒數。如果那個聲音聽起來像外來貨，整個產品就會顯得外來，畫面再精緻也補不回來。從麥德林播出的西班牙語版本直接處理這個問題：笑點、停頓與安撫都用玩家自己的語言說出，主持人的語感也更接近他們正在娛樂的觀眾。",
+        "Evolution 拉丁美洲執行長 Monica Umaña 的說法正是沿著這個方向：把遊戲帶給西班牙語玩家是自然的下一步，哥倫比亞攝影棚把已驗證的玩法與本地主持、語言結合，讓體驗感覺更親近、更相關。她也把在地化稱為公司拉丁美洲策略的關鍵一環，認為內容反映語言、文化與偏好，對營運商與玩家都不可或缺。這不是裝飾性的說法；在這個市場，相關感就是留存率。",
+        "## 轉盤沒變，包裝換了語言",
+        "遊戲結構本身維持原樣。北極場景前，虛擬的53格金錢轉盤會送出即時現金獎，或觸發三種獎勵遊戲之一：Lil' Blues、Big Oranges 與 Huge Reds，倍數上限分別為100倍、200倍與500倍。主遊戲累積的倍數加成會帶進獎勵回合，最高獎金為5,000倍。這個上限也透露了節奏：最大的結果集中在少見的獎勵序列裡，多數場次由較小的命中與等待過程是否好看決定，這又把重量壓回主持人身上。",
+        "這也不是單次試驗。西班牙語版本之前已有專屬義大利語版本，近期也在美國登場，顯示這是一套可複製的打法：先在全球證明玩法，再逐一市場重做呈現方式。數學模型、轉盤格數與獎勵階梯原封不動地旅行，真正被在地化的是外包裝——語言、主持人與攝影棚身分。對營運商來說，這降低了引進新遊戲的風險，因為表現證據已經存在；對玩家來說，則少了那種每天提醒你「這節目是做給別人看的」距離感。",
+        "拉丁美洲的西班牙語市場夠大，讓這種投入看起來像基礎建設，而不是行銷點綴。Evolution 等於在說，這個地區值得擁有自己的舞台，而不是一條配音過的訊號。如果 Ice Fishing en Español 能像原版一樣留住觀眾，下一款熱門玩法很可能走同樣路徑：先拿全球數字，再換上本地聲音。在真人娛樂場裡，那個聲音或許是最有價值的在地化。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/evolution-ice-fishing-en-espanol-launch\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Localised live presenters bring the 34-million-player game show to Spanish-speaking markets. Key takeaways: Evolution has launched Ice Fishing en Español, a Spanish-language edition of its live game show streamed from Medellín, Colombia. Building on more than 34 million players since its August 2025 global debut, the release pairs local presenters with the title’s Arctic-themed format....",
+        "Evolution 推出 Ice Fishing en Español，这款真人游戏节目的西班牙语版本由哥伦比亚麦德林的 Live Casino 演播室播出，主持人全程以西班牙语带动节目。表面上这是一则本地化消息，实际上却把真人娱乐场的生意逻辑说得很清楚：当玩法已经证明有效，下一步增长往往不是再发明一个转盘，而是让既有转盘对另一群玩家来说像本地产品一样自然。",
+        "原版 Ice Fishing 于2025年8月全球首播，至今吸引超过3,400万名玩家，成为 Evolution 真人游戏节目阵容中最强势的新成员之一。这个规模很关键。供应商不会为一款边缘游戏专门做语言版本、配置本地主持人，还把它放进区域演播室。会这样投入，代表底层玩法已经证明能留住注意力，剩下的摩擦主要来自文化与语言，而不是游戏机制本身。",
+        "## 主持人就是产品界面",
+        "真人娱乐场是主持人主导的娱乐，语言因此不只是字幕选项。主持人决定节奏、渲染差一点就中的瞬间、解释奖励玩法，也填满每次旋转之间的空白秒数。如果那个声音听起来像外来货，整个产品就会显得外来，画面再精致也补不回来。从麦德林播出的西班牙语版本直接处理这个问题：笑点、停顿与安抚都用玩家自己的语言说出，主持人的语感也更接近他们正在娱乐的观众。",
+        "Evolution 拉丁美洲首席执行官 Monica Umaña 的说法正是沿着这个方向：把游戏带给西班牙语玩家是自然的下一步，哥伦比亚演播室把已验证的玩法与本地主持、语言结合，让体验感觉更亲近、更相关。她也把本地化称为公司拉丁美洲战略的关键一环，认为内容反映语言、文化与偏好，对运营商与玩家都不可或缺。这不是装饰性的说法；在这个市场，相关感就是留存率。",
+        "## 转盘没变，包装换了语言",
+        "游戏结构本身维持原样。北极场景前，虚拟的53格金钱转盘会送出即时现金奖，或触发三种奖励游戏之一：Lil' Blues、Big Oranges 与 Huge Reds，倍数上限分别为100倍、200倍与500倍。主游戏累积的倍数加成会带进奖励回合，最高奖金为5,000倍。这个上限也透露了节奏：最大的结果集中在少见的奖励序列里，多数场次由较小的命中与等待过程是否好看决定，这又把重量压回主持人身上。",
+        "这也不是单次试验。西班牙语版本之前已有专属意大利语版本，近期也在美国登场，显示这是一套可复制的打法：先在全球证明玩法，再逐一市场重做呈现方式。数学模型、转盘格数与奖励阶梯原封不动地旅行，真正被本地化的是外包装——语言、主持人与演播室身份。对运营商来说，这降低了引进新游戏的风险，因为表现证据已经存在；对玩家来说，则少了那种每天提醒你“这节目是做给别人看的”距离感。",
+        "拉丁美洲的西班牙语市场够大，让这种投入看起来像基础设施，而不是营销点缀。Evolution 等于在说，这个地区值得拥有自己的舞台，而不是一条配音过的信号。如果 Ice Fishing en Español 能像原版一样留住观众，下一款热门玩法很可能走同样路径：先拿全球数字，再换上本地声音。在真人娱乐场里，那个声音或许是最有价值的本地化。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/evolution-ice-fishing-en-espanol-launch\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/6831177/"
   },
   {
     "slug": "massachusetts-gaming-commission-votes-not-to-renew-ncpg-membership",
@@ -920,9 +928,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-18",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/24643920/pexels-photo-24643920.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/1980936/pexels-photo-1980936.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://focusgn.com/massachusetts-gaming-commission-ncpg-membership",
     "sourceName": "Focus Gaming News",
@@ -930,9 +938,9 @@ window.ARTICLES_DATA = [
       "online-casino"
     ],
     "title": {
-      "en": "Massachusetts Gaming Commission votes not to renew NCPG membership",
-      "zh-TW": "Massachusetts Gaming Commission votes not to renew NCPG membership",
-      "zh-CN": "Massachusetts Gaming Commission votes not to renew NCPG membership"
+      "en": "3-2: Massachusetts quits the problem gambling council over Kalshi's $2m backing",
+      "zh-TW": "3比2，麻州退出問題博弈委員會：Kalshi 的200萬美元贊助成了導火線",
+      "zh-CN": "3比2，马萨诸塞州退出问题博彩委员会：Kalshi 的200万美元赞助成了导火线"
     },
     "kicker": {
       "en": "LATEST",
@@ -940,24 +948,49 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "The 3-2 vote reverses the commission’s September decision to stay in the council while reviewing its relationship with Kalshi. Key takeaways: US.- The Massachusetts Gaming Commission (MGC) has voted against renewing its membership with the National Council on...",
-      "zh-TW": "The 3-2 vote reverses the commission’s September decision to stay in the council while reviewing its relationship with Kalshi. Key takeaways: US.- The Massachusetts Gaming Commission (MGC) has voted against renewing its membership with the National Council on...",
-      "zh-CN": "The 3-2 vote reverses the commission’s September decision to stay in the council while reviewing its relationship with Kalshi. Key takeaways: US.- The Massachusetts Gaming Commission (MGC) has voted against renewing its membership with the National Council on..."
+      "en": "Massachusetts regulators voted to leave the National Council on Problem Gambling for 2027, reversing a September decision after the council kept prediction market operator Kalshi as a platinum member.",
+      "zh-TW": "麻州監管機關投票決定2027年退出全國問題博弈委員會，推翻9月的決定；導火線是委員會保留預測市場業者 Kalshi 的白金會員身分。",
+      "zh-CN": "马萨诸塞州监管机构投票决定2027年退出全国问题博彩委员会，推翻9月的决定；导火线是委员会保留预测市场运营商 Kalshi 的白金会员身份。"
     },
     "body": {
       "en": [
-        "The 3-2 vote reverses the commission’s September decision to stay in the council while reviewing its relationship with Kalshi. Key takeaways: US.- The Massachusetts Gaming Commission (MGC) has voted against renewing its membership with the National Council on Problem Gambling (NCPG) for 2027. The regulator cited the organisation’s partnership with prediction market operator Kalshi as...",
+        "The Massachusetts Gaming Commission has voted 3-2 against renewing its membership in the National Council on Problem Gambling for 2027, citing the council's partnership with prediction market operator Kalshi. Chair Jordan Maynard, Eileen O'Brien and Brad Hill voted to end the membership; Nakisha Skinner and Paul Brodeur voted to renew. The narrow margin is part of the story: this was not a regulator speaking with one voice.",
+        "The decision reverses the commission's September position, when it chose to stay in the council while reviewing the Kalshi relationship. Maynard said the commission had given the council a six-week runway — additional time to reconsider — and saw no change. He also pointed to the company Massachusetts now keeps: Michigan, Nevada, Ohio and Washington have already withdrawn. The door is not welded shut, either. Maynard indicated Massachusetts could reconsider if the council changes its position, which turns the vote into leverage as much as departure.",
+        "## Six weeks of runway, then a reversal",
+        "At the centre of the dispute is money and status. Kalshi became a platinum member of the council in May 2026, committing US$2m over two years, and the council created a new Financial Services & Trading subcategory for it. For critics, that sequence is the problem: a body whose authority rests on credibility around gambling harm accepted major funding from an operator in a contested space between trading and betting, then built a category to accommodate it.",
+        "Pressure had been building beyond Massachusetts. In August, Minnesota Senator John Marty wrote to the council's executive director, Heather Maurer, asking for Kalshi's membership to be revoked. That unresolved boundary fight — whether prediction markets belong inside state gambling frameworks — is now spilling into the institutions meant to deal with harm. When the definition of gambling itself is disputed, even a responsible-gambling membership list becomes a regulatory statement.",
+        "## The dissent: an inconsistency argument",
+        "Skinner's dissent cut in the opposite direction. Leaving, she argued, is inconsistent when Fanatics, DraftKings and FanDuel offer sports-related trading products in jurisdictions where courts have ruled against Kalshi's offerings. \"I will not be hypocritical,\" she said, adding that the conduct of Massachusetts licensees elsewhere is directly relevant. That is a pointed challenge: if the principle is distance from prediction-market style products, why does it apply to a council membership but not, with the same force, to licensed operators selling adjacent products in other states?",
+        "Both sides are really arguing about consistency, just from different ends. The majority treats membership as endorsement and refuses to lend the commission's name to a council funded by Kalshi. The dissent treats selective distance as its own kind of endorsement — of licensees whose behaviour elsewhere escapes the same scrutiny. Neither position resolves the underlying question of whether these trading products are gambling, which is precisely why symbolic votes like this one carry weight: they are where regulators can act while courts and legislatures argue.",
+        "For the council, the cost is cumulative. Each state withdrawal narrows its claim to speak for the regulated industry, and each one tied to Kalshi raises the price of that US$2m commitment. Massachusetts has now joined the list of states willing to walk away, while leaving a path back if the council moves. Whether that pressure produces a change, or simply a smaller council, will say a lot about who gets to define responsible gambling in the prediction market era.",
         "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/massachusetts-gaming-commission-ncpg-membership\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
       ],
       "zh-TW": [
-        "The 3-2 vote reverses the commission’s September decision to stay in the council while reviewing its relationship with Kalshi. Key takeaways: US.- The Massachusetts Gaming Commission (MGC) has voted against renewing its membership with the National Council on Problem Gambling (NCPG) for 2027. The regulator cited the organisation’s partnership with prediction market operator Kalshi as...",
+        "麻薩諸塞州博弈委員會以3比2投票，決定2027年不續任全國問題博弈委員會的會員，理由指向該委員會與預測市場業者 Kalshi 的合作關係。主席 Jordan Maynard、Eileen O'Brien 與 Brad Hill 主張退出，Nakisha Skinner 與 Paul Brodeur 主張續任。只差一票，顯示監管機關並非口徑一致。",
+        "這項決定推翻了委員會9月的立場，當時它選擇先留在全國委員會內，同時檢視 Kalshi 的關係。Maynard 表示，委員會給了對方六週的緩衝期——額外時間重新考慮——卻看不到任何改變。他也點出麻州如今加入的陣營：密西根、內華達、俄亥俄與華盛頓都已退出。門也沒有完全關死。Maynard 暗示，若全國委員會改變立場，麻州可以重新考慮，這讓這次投票既是離開，也是一種施壓槓桿。",
+        "## 六週緩衝之後的轉向",
+        "爭議核心是金錢與身分。Kalshi 於2026年5月成為全國委員會的白金會員，承諾兩年投入200萬美元，委員會還為它新設「金融服務與交易」子類別。對批評者來說，這正是問題縮影：權威建立在博弈傷害公信力上的組織，接受身分備受爭議的業者大額資助，還專門開類別容納它。",
+        "壓力不只來自麻州。今年8月，明尼蘇達州參議員 John Marty 致函全國委員會執行主任 Heather Maurer，要求撤銷 Kalshi 的會員資格。預測市場該不該納入州博弈框架，這場未解的界線之爭，如今蔓延到負責處理博弈傷害的機構。當「什麼算博弈」本身都還在爭，連一份負責任博弈組織的會員名單，都會變成監管表態。",
+        "## 反對票的矛盾論點",
+        "Skinner 的異議從反方向切入。她認為退出並不一致，因為 Fanatics、DraftKings 與 FanDuel 在法院已裁定不利於 Kalshi 產品的司法管轄區，仍提供與體育相關的交易產品。「我不會虛偽，」她說，並補充麻州持牌業者在其他地方的行為與此直接相關。這是尖銳的挑戰：如果原則是與預測市場式產品保持距離，為什麼它適用於一個委員會會員身分，卻沒有以同等力道適用於在其他州販售相鄰產品的持牌業者？",
+        "其實雙方都在談一致性，只是從不同端點出發。多數派把會員身分視為背書，拒絕把委員會的名字借給一個接受 Kalshi 資助的組織。反對派則認為選擇性保持距離本身也是一種背書——背書那些在其他地方的行為未受同等檢視的持牌業者。兩種立場都沒有解決根本問題：這些交易產品到底算不算博弈。也正因如此，這類象徵性投票才有重量：在法院與議會爭論期間，它是監管者能實際出手的地方。",
+        "對全國委員會而言，代價是累積的。每一個州退出，都削弱它代表受監管產業發聲的主張；每一次退出若與 Kalshi 有關，都抬高那200萬美元承諾的代價。麻州如今加入願意離開的名單，同時留了一條對方改變立場就能回來的路。這股壓力最終會帶來改變，還是只換來一個更小的委員會，將說明在預測市場時代，誰有資格定義負責任博弈。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/massachusetts-gaming-commission-ncpg-membership\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "The 3-2 vote reverses the commission’s September decision to stay in the council while reviewing its relationship with Kalshi. Key takeaways: US.- The Massachusetts Gaming Commission (MGC) has voted against renewing its membership with the National Council on Problem Gambling (NCPG) for 2027. The regulator cited the organisation’s partnership with prediction market operator Kalshi as...",
+        "马萨诸塞州博彩委员会以3比2投票，决定2027年不续任全国问题博彩委员会的会员，理由指向该委员会与预测市场运营商 Kalshi 的合作关系。主席 Jordan Maynard、Eileen O'Brien 与 Brad Hill 主张退出，Nakisha Skinner 与 Paul Brodeur 主张续任。只差一票，显示监管机构并非口径一致。",
+        "这项决定推翻了委员会9月的立场，当时它选择先留在全国委员会内，同时检视 Kalshi 的关系。Maynard 表示，委员会给了对方六周的缓冲期——额外时间重新考虑——却看不到任何改变。他也点出马萨诸塞州如今加入的阵营：密歇根、内华达、俄亥俄与华盛顿都已退出。门也没有完全关死。Maynard 暗示，若全国委员会改变立场，该州可以重新考虑，这让这次投票既是离开，也是一种施压杠杆。",
+        "## 六周缓冲之后的转向",
+        "争议核心是金钱与身份。Kalshi 于2026年5月成为全国委员会的白金会员，承诺两年投入200万美元，委员会还为它新设“金融服务与交易”子类别。对批评者来说，这正是问题缩影：权威建立在博彩伤害公信力上的组织，接受身份备受争议的运营商大额资助，还专门开类别容纳它。",
+        "压力不只来自马萨诸塞州。今年8月，明尼苏达州参议员 John Marty 致函全国委员会执行主任 Heather Maurer，要求撤销 Kalshi 的会员资格。预测市场该不该纳入州博彩框架，这场未解的界线之争，如今蔓延到负责处理博彩伤害的机构。当“什么算博彩”本身都还在争，连一份负责任博彩组织的会员名单，都会变成监管表态。",
+        "## 反对票的矛盾论点",
+        "Skinner 的异议从反方向切入。她认为退出并不一致，因为 Fanatics、DraftKings 与 FanDuel 在法院已裁定不利于 Kalshi 产品的司法管辖区，仍提供与体育相关的交易产品。“我不会虚伪，”她说，并补充该州持牌运营商在其他地方的行为与此直接相关。这是尖锐的挑战：如果原则是与预测市场式产品保持距离，为什么它适用于一个委员会会员身份，却没有以同等力度适用于在其他州销售相邻产品的持牌运营商？",
+        "其实双方都在谈一致性，只是从不同端点出发。多数派把会员身份视为背书，拒绝把委员会的名字借给一个接受 Kalshi 资助的组织。反对派则认为选择性保持距离本身也是一种背书——背书那些在其他地方的行为未受同等审视的持牌运营商。两种立场都没有解决根本问题：这些交易产品到底算不算博彩。也正因如此，这类象征性投票才有重量：在法院与议会争论期间，它是监管者能实际出手的地方。",
+        "对全国委员会而言，代价是累积的。每一个州退出，都削弱它代表受监管行业发声的主张；每一次退出若与 Kalshi 有关，都抬高那200万美元承诺的代价。马萨诸塞州如今加入愿意离开的名单，同时留了一条对方改变立场就能回来的路。这股压力最终会带来改变，还是只换来一个更小的委员会，将说明在预测市场时代，谁有资格定义负责任博彩。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/massachusetts-gaming-commission-ncpg-membership\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/1980936/"
   },
   {
     "slug": "o-hara-and-cundy-to-the-danish-king-five-of-the-strangest-festive-be",
@@ -965,9 +998,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-18",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/36663499/pexels-photo-36663499.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1400&h=800",
+    "image": "https://images.pexels.com/photos/10712834/pexels-photo-10712834.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://sbcnews.co.uk/features/2026/12/18/cundy-ohara-christmas-no-1/",
     "sourceName": "SBC News",
@@ -975,9 +1008,9 @@ window.ARTICLES_DATA = [
       "sports-betting"
     ],
     "title": {
-      "en": "O’Hara and Cundy to the Danish King: Five of the strangest festive betting markets",
-      "zh-TW": "O’Hara and Cundy to the Danish King: Five of the strangest festive betting markets",
-      "zh-CN": "O’Hara and Cundy to the Danish King: Five of the strangest festive betting markets"
+      "en": "From a Danish king saying 'GTA VI' to a White Christmas: five of the strangest festive markets",
+      "zh-CN": "从丹麦国王会不会说出“GTA VI”到白色圣诞：今年最离奇的五个节日盘口",
+      "zh-TW": "從丹麥國王會不會說出「GTA VI」到白色聖誕：今年最離奇的五個節日盤口"
     },
     "kicker": {
       "en": "LATEST",
@@ -985,24 +1018,55 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "It’s the most wonderful time of the year, and with that comes some of the most bizarre betting markets of the year. The excitement of the classic festive football and horse racing schedule or the world class arrowsmiths at the PDC World Darts Championship are...",
-      "zh-TW": "It’s the most wonderful time of the year, and with that comes some of the most bizarre betting markets of the year. The excitement of the classic festive football and horse racing schedule or the world class arrowsmiths at the PDC World Darts Championship are...",
-      "zh-CN": "It’s the most wonderful time of the year, and with that comes some of the most bizarre betting markets of the year. The excitement of the classic festive football and horse racing schedule or the world class arrowsmiths at the PDC World Darts Championship are..."
+      "en": "A novelty Christmas song at 8/1, snow over Edinburgh, 38 degrees in Perth and a royal speech bingo card: the festive specials say as much about December habits as any title race.",
+      "zh-CN": "一首 8/1 的搞笑圣诞歌、爱丁堡的雪、珀斯的 38 度高温，还有一张国王演讲宾果卡——节日特别盘口透露的十二月日常，不输任何冠军争夺战。",
+      "zh-TW": "一首 8/1 的搞笑聖誕歌、愛丁堡的雪、伯斯的 38 度高溫，還有一張國王演講賓果卡——節日特別盤口透露的十二月日常，不輸任何冠軍爭奪戰。"
     },
     "body": {
       "en": [
-        "It’s the most wonderful time of the year, and with that comes some of the most bizarre betting markets of the year. The excitement of the classic festive football and horse racing schedule or the world class arrowsmiths at the PDC World Darts Championship are well-known events which entice the punters. However, some operators are […]",
+        "Every December, bookmakers dust off markets that have almost nothing to do with sport. Snowfall, television ratings, royal speeches and novelty singles all get priced up — a small census of what people expect the holidays to look like. This year: five markets, five different Christmases.",
+        "## A radio duo against Wham!",
+        "Wham!'s \"Last Christmas\" is the overwhelming 1/3 favourite for Christmas Number One, for a third time. The plausible challenger is the Elton John and CMAT remix of \"Step Into Christmas\" at 5/2. Then the outsider with a story: former Premier League players turned radio hosts Jamie O'Hara and Jason Cundy have released \"Merry Guffmas\", priced at 8/1. Their radio show's popularity boom reached the point where Hull City players celebrated a win over Tottenham last week wearing O'Hara masks. An 8/1 shot implies roughly a one-in-nine chance — far too short for a joke record, which is the point: the market prices their audience, not the song.",
+        "## Snow over which airport?",
+        "The White Christmas market is more meteorological than festive. bet365 prices Christmas Day snowfall at UK and Ireland airports: Edinburgh 9/4, Belfast 5/2, Dublin 7/2, Cardiff and London 9/2 — a geography lesson in odds form. The Royal Meteorological Society notes at least one snowflake has fallen somewhere in the UK on Christmas Day 54 times in 67 years, which sounds promising until you remember the market needs snow at one specific airport. That gap is where the bookmaker lives.",
+        "## Christmas at 38 degrees",
+        "Flip the hemisphere and the question becomes heat. Perth is odds-on at 11/20 to be the hottest Australian state capital on Christmas Day, forecast at 38°C by the Bureau of Meteorology. Darwin is 2/1 at around 34°C, Melbourne 66/1, Hobart 300/1. An odds-on weather price is really forecast confidence: the models agree, so the price shrinks.",
+        "## The king's speech, as a bingo card",
+        "The strangest market comes from Denmark: which words will King Frederik X say in his New Year's Eve speech? \"Ukraine\", \"Europa\" and \"2026\" are odds-on — what a European head of state is expected to discuss. The longshots entertain: \"fake news\" 24/1, \"doomscrolling\" 39/1, \"GTA VI\" 49/1, \"six seven\" 66/1, and internet slang — \"aurafarming\", \"rage bait\", \"NPC\", \"locked in\" — all 124/1. Nobody believes the king will mention a video game; 124/1 is what a near-zero probability looks like dressed up for sale.",
+        "Finally, the most-watched UK programme on Christmas Day: the Amandaland special \"The Ghost of Christmas Past\" is even-money favourite, ahead of King Charles III's speech at 6/4 and Call the Midwife at 5/1, with The 1% Club (40/1) and Bullseye (125/1) as longshots. A comedy special favoured over the king's speech is a quiet verdict on Christmas viewing: tradition is no longer the favourite.",
+        "None of these markets will make anyone rich; that is not their purpose. They are priced entertainment, putting numbers on December rituals — the streamed song, the hoped-for snow, the half-heard speech. Together, the five prices sketch an honest portrait of the season.",
         "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/features/2026/12/18/cundy-ohara-christmas-no-1/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
       ],
       "zh-TW": [
-        "It’s the most wonderful time of the year, and with that comes some of the most bizarre betting markets of the year. The excitement of the classic festive football and horse racing schedule or the world class arrowsmiths at the PDC World Darts Championship are well-known events which entice the punters. However, some operators are […]",
+        "每年十二月，博彩公司都會把一整排與運動幾乎無關的盤口搬上檯面：下雪、電視收視、國王演講、搞笑單曲，樣樣都能開賠率。這些數字量的是大家預期中的聖誕節長什麼樣子。今年五個盤口，五種完全不同的聖誕。",
+        "## 電台雙人組挑戰 Wham!",
+        "英國聖誕冠軍單曲之爭，通常是串流長青樹對上能在一週內動員粉絲的人。Wham! 的〈Last Christmas〉以 1/3 壓倒性領跑，有望第三度登頂。挑戰者是 Elton John 與 CMAT 合作的〈Step Into Christmas〉混音版，賠率 5/2。黑馬則是前英超球員轉任電台主持人的 Jamie O'Hara 與 Jason Cundy 推出了聖誕歌〈Merry Guffmas〉，開出 8/1。兩人的電台節目人氣正旺，旺到上週赫爾城球員擊敗熱刺後，戴著 O'Hara 的面具慶祝。8/1 約等於九分之一的機會，對玩笑歌短得驚人：市場定價的是聽眾規模，不是歌曲品質。",
+        "## 雪會下在哪座機場？",
+        "白色聖誕盤口更像氣象學。bet365 為英國與愛爾蘭多座機場在聖誕當天的降雪開盤：愛丁堡 9/4 最被看好，貝爾法斯特 5/2、都柏林 7/2，卡地夫與倫敦同為 9/2。排序就是地理課：越往北機會越大。英國皇家氣象學會指出，過去 67 年裡有 54 次，聖誕當天英國某處至少飄下一片雪花；但盤口要的是特定機場下雪，不是全國任何地方——這道落差正是莊家安身之處。",
+        "## 38 度的聖誕節",
+        "換到南半球，問題就變成高溫。伯斯以 11/20 的熱門賠率領跑「聖誕當天最熱的澳洲州首府」，氣象局預測最高溫達 38°C；達爾文以約 34°C、賠率 2/1 居次，墨爾本是 66/1 的冷門，荷巴特更只有 300/1。熱門賠率說穿了是預報信心的表態：模式一致，價格就縮水。",
+        "## 把國王演講做成賓果卡",
+        "最離奇的來自丹麥：下注國王腓特烈十世除夕演講會說出哪些詞。「Ukraine」、「Europa」、「2026」全是熱門——這正是歐洲元首被預期要談的。冷門選項才是娛樂所在：「fake news」24/1、「doomscrolling」39/1、「GTA VI」49/1、「six seven」66/1，還有一整排網路流行語——「aurafarming」、「rage bait」、「NPC」、「locked in」——全是 124/1。沒人真相信國王會提電玩；124/1 就是「機率近乎零」被包裝上架的模樣。",
+        "最後是聖誕當天英國收視最高的節目：《Amandaland》聖誕特輯〈The Ghost of Christmas Past〉以平盤（EVS）領先，查爾斯三世演說 6/4、《呼叫助產士》5/1，益智節目《The 1% Club》40/1、《Bullseye》125/1 都是冷門。喜劇特輯壓過國王演說，是收視習慣變遷的無聲判決：傳統已不再是熱門一方。",
+        "這些盤口不會讓人致富，那也不是目的。它們是被定價的娛樂，把十二月的儀式換算成數字：都在串流的那首歌、都盼著的那場雪、半聽半不聽的那場演講。五個價格放在一起，是一幅相當誠實的季節肖像。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/features/2026/12/18/cundy-ohara-christmas-no-1/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "It’s the most wonderful time of the year, and with that comes some of the most bizarre betting markets of the year. The excitement of the classic festive football and horse racing schedule or the world class arrowsmiths at the PDC World Darts Championship are well-known events which entice the punters. However, some operators are […]",
+        "每年十二月，博彩公司都会把一整排与运动几乎无关的盘口搬上台面：下雪、电视收视、国王演讲、搞笑单曲，样样都能开赔率。这些数字量的是大家预期中的圣诞节长什么样子。今年五个盘口，五种完全不同的圣诞。",
+        "## 电台双人组挑战 Wham!",
+        "英国圣诞冠军单曲之争，通常是流媒体长青树对上能在一周内动员粉丝的人。Wham! 的《Last Christmas》以 1/3 压倒性领跑，有望第三度登顶。挑战者是 Elton John 与 CMAT 合作的《Step Into Christmas》混音版，赔率 5/2。黑马则是前英超球员转任电台主持人的 Jamie O'Hara 与 Jason Cundy 推出了圣诞歌《Merry Guffmas》，开出 8/1。两人的电台节目人气正旺，旺到上周赫尔城球员击败热刺后，戴着 O'Hara 的面具庆祝。8/1 约等于九分之一的机会，对玩笑歌短得惊人：市场定价的是听众规模，不是歌曲品质。",
+        "## 雪会下在哪座机场？",
+        "白色圣诞盘口更像气象学。bet365 为英国与爱尔兰多座机场在圣诞当天的降雪开盘：爱丁堡 9/4 最被看好，贝尔法斯特 5/2、都柏林 7/2，加的夫与伦敦同为 9/2。排序就是地理课：越往北机会越大。英国皇家气象学会指出，过去 67 年里有 54 次，圣诞当天英国某处至少飘下一片雪花；但盘口要的是特定机场下雪，不是全国任何地方——这道落差正是庄家安身之处。",
+        "## 38 度的圣诞节",
+        "换到南半球，问题就变成高温。珀斯以 11/20 的热门赔率领跑“圣诞当天最热的澳大利亚州首府”，气象局预测最高温达 38°C；达尔文以约 34°C、赔率 2/1 居次，墨尔本是 66/1 的冷门，霍巴特更只有 300/1。热门赔率说穿了是预报信心的表态：模式一致，价格就缩水。",
+        "## 把国王演讲做成宾果卡",
+        "最离奇的来自丹麦：下注国王弗雷德里克十世除夕演讲会说出哪些词。“Ukraine”、“Europa”、“2026”全是热门——这正是欧洲元首被预期要谈的。冷门选项才是娱乐所在：“fake news”24/1、“doomscrolling”39/1、“GTA VI”49/1、“six seven”66/1，还有一整排网络流行语——“aurafarming”、“rage bait”、“NPC”、“locked in”——全是 124/1。没人真相信国王会提电子游戏；124/1 就是“概率近乎零”被包装上架的模样。",
+        "最后是圣诞当天英国收视最高的节目：《Amandaland》圣诞特辑《The Ghost of Christmas Past》以平盘（EVS）领先，查尔斯三世演讲 6/4、《呼叫助产士》5/1，益智节目《The 1% Club》40/1、《Bullseye》125/1 都是冷门。喜剧特辑压过国王演讲，是收视习惯变迁的无声判决：传统已不再是热门一方。",
+        "这些盘口不会让人致富，那也不是目的。它们是被定价的娱乐，把十二月的仪式换算成数字：都在听的那首歌、都盼着的那场雪、半听半不听的那场演讲。五个价格放在一起，是一幅相当诚实的季节肖像。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/features/2026/12/18/cundy-ohara-christmas-no-1/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/10712834/"
   },
   {
     "slug": "world-tote-association-names-new-leadership-duo",
@@ -1010,9 +1074,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-18",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/5833747/pexels-photo-5833747.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/12904834/pexels-photo-12904834.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://sbcnews.co.uk/sport-business/horseracing/2026/12/18/world-tote-association-chair/",
     "sourceName": "SBC News",
@@ -1020,9 +1084,9 @@ window.ARTICLES_DATA = [
       "sports-betting"
     ],
     "title": {
-      "en": "World Tote Association names new leadership duo",
-      "zh-TW": "World Tote Association names new leadership duo",
-      "zh-CN": "World Tote Association names new leadership duo"
+      "en": "A Hong Kong Jockey Club man takes over the World Tote Association: pool betting bets on global liquidity",
+      "zh-CN": "香港赛马会的人接掌世界彩池协会：彩池投注想靠全球流动性翻身",
+      "zh-TW": "香港賽馬會的人接掌世界彩池協會：彩池投注想靠全球流動性翻身"
     },
     "kicker": {
       "en": "LATEST",
@@ -1030,69 +1094,49 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Stephen Kennelly, currently Director of Wagering Products at The Hong Kong Jockey Club (HKJC), has been appointed new Chairman of the World Tote Association (WoTA). Kennelly will be joined by WoTA Co-Chairman Alex Frost, who served in the position between...",
-      "zh-TW": "Stephen Kennelly, currently Director of Wagering Products at The Hong Kong Jockey Club (HKJC), has been appointed new Chairman of the World Tote Association (WoTA). Kennelly will be joined by WoTA Co-Chairman Alex Frost, who served in the position between...",
-      "zh-CN": "Stephen Kennelly, currently Director of Wagering Products at The Hong Kong Jockey Club (HKJC), has been appointed new Chairman of the World Tote Association (WoTA). Kennelly will be joined by WoTA Co-Chairman Alex Frost, who served in the position between..."
+      "en": "Stephen Kennelly and Alex Frost will lead the World Tote Association for the next two years, with a brief built around bigger pools, shared liquidity and a fightback against illegal betting.",
+      "zh-CN": "Stephen Kennelly 与 Alex Frost 将在未来两年领导世界彩池协会，任务清单围绕更大的彩池、共享流动性，以及对非法投注的反击。",
+      "zh-TW": "Stephen Kennelly 與 Alex Frost 將在未來兩年領導世界彩池協會，任務清單圍繞更大的彩池、共享流動性，以及對非法投注的反擊。"
     },
     "body": {
       "en": [
-        "Stephen Kennelly, currently Director of Wagering Products at The Hong Kong Jockey Club (HKJC), has been appointed new Chairman of the World Tote Association (WoTA). Kennelly will be joined by WoTA Co-Chairman Alex Frost, who served in the position between 2022-2024, and is currently the Chief Executive Officer of the UK Tote Group. The duo […]",
+        "Pool betting's image problem and mathematics problem are the same: a pool is only as attractive as the money inside it. Big pools produce life-changing payouts and draw punters in; small pools produce forgettable dividends and confirm the format belongs to another era. The World Tote Association's new leadership was chosen with that equation in mind.",
+        "## Who is taking over",
+        "Stephen Kennelly, Director of Wagering Products at the Hong Kong Jockey Club, becomes Chairman of the World Tote Association (WoTA), with UK Tote Group chief executive Alex Frost as Co-Chairman — Frost held the role from 2022 to 2024, so this is a returning hand. Both serve two-year terms. Kennelly spent nearly two decades at Flutter Entertainment brands, finishing as VP Product for FanDuel's Flywheel & New Ventures before leaving in April 2025. Hong Kong's pools are among the deepest anywhere — exactly the depth smaller racing nations want access to — and the Jockey Club's presence at the top underlines its commitment to a resilient international tote community.",
+        "## The liquidity argument",
+        "The priorities read like a diagnosis: innovate the pool formula, including jackpots and exotic global pools, to attract customers and scale faster; cooperate with international partners against illegal betting; represent the sector better with governments and regulators on regulation, taxation and integrity; and advance technology and betting protocols aligned with compliance. Kennelly framed it plainly: strong foundations, and a strategic opportunity to reposition tote betting as a growth engine for racing, transformed through technology, innovation and greater international liquidity.",
+        "Liquidity is the operative word. In fixed-odds betting the bookmaker sets a price and carries the risk; in pool betting punters bet against each other and the operator takes a deduction, so pool size is everything. Cross-border pools merging several countries' money can offer jackpots no domestic market could sustain, and exotic multi-leg bets only work when the top dividend is worth chasing. The obstacle is plumbing: jurisdictions tax, regulate and run pools differently, so merging liquidity means aligning protocols and compliance across borders. The technology and regulation agenda items are not boilerplate.",
+        "## The generational fight",
+        "The harder contest is attention. Fixed-odds operators spent a decade making betting social and entertainment-led; tote betting still carries the whiff of the racecourse window. Engaging the next generation is the core challenge, and Frost's UK Tote Group has invested in entertainment and engagement since 2023, drawing on WoTA members' product ideas. The stakes exceed the operators: in many nations pool revenue directly funds racing, so a shrinking tote means a poorer sport, a revived one underwrites prize money and integrity alike.",
+        "Two years is short for structural problems; nobody should expect the tote to outgrow fixed-odds in that window. But the appointments show where the industry thinks the answer lies: not defending national pools, but connecting them. If global liquidity becomes actual merged pools with actual jackpots, the format's mathematics work for it again.",
         "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/sport-business/horseracing/2026/12/18/world-tote-association-chair/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
       ],
       "zh-TW": [
-        "Stephen Kennelly, currently Director of Wagering Products at The Hong Kong Jockey Club (HKJC), has been appointed new Chairman of the World Tote Association (WoTA). Kennelly will be joined by WoTA Co-Chairman Alex Frost, who served in the position between 2022-2024, and is currently the Chief Executive Officer of the UK Tote Group. The duo […]",
+        "彩池投注的形象問題與數學問題其實是同一個：吸引力取決於池裡有多少錢。大池能開出改變人生的派彩、吸引更多人；小池只派無感的彩金，坐實「上一個時代玩法」的成見。世界彩池協會的新領導層，正是衝著這條方程式而來。",
+        "## 接棒的是誰",
+        "現任香港賽馬會投注產品總監 Stephen Kennelly 出任世界彩池協會（WoTA）主席，英國 Tote Group 行政總裁 Alex Frost 任聯席主席——Frost 2022 至 2024 年已做過同一職務，是回鍋而非新人。兩人任期兩年。Kennelly 在 Flutter Entertainment 旗下品牌待了近二十年，最後是 FanDuel 的 Flywheel & New Ventures 產品副總裁，2025 年 4 月離開，如今在全球最成功的賽馬機構之一掌管投注產品。香港的彩池深度全球名列前茅，正是較小型賽馬國家渴望接入的資源；馬會的人站上領導位置，也凸顯其對國際彩池社群的投入。",
+        "## 流動性這筆帳",
+        "優先事項讀起來像診斷書：創新彩池公式，包括累積獎池與跨國 exotic 彩池，吸引新客戶、加快擴張；與國際夥伴合作打擊非法投注；向政府與監管機構爭取更完善的法規、稅制與誠信標準；推動技術與新投注協議，讓產品與合規接軌。Kennelly 說得直白：協會根基穩固，正迎來把彩池重新定位為賽馬增長引擎的機會，靠技術、創新與更大的國際流動性轉型，壯大彩池支持全球賽馬的角色。",
+        "關鍵詞是流動性。固定賠率裡莊家定價承擔風險；彩池裡投注者彼此對賭，營運方抽佣，池的規模決定一切。跨境合併多國資金，能提供單一市場撐不起的累積獎金；製造頭條派彩的 exotic 玩法——多關、多場次組合——也只有池裡錢夠多、頭獎值得追才成立。障礙不在概念而在管道：各國稅制、監管、技術系統都不同，合併流動性須跨國對齊協議與合規。議程上的技術與法規項目不是場面話，是真正的工程。",
+        "## 世代之爭",
+        "更難打的是注意力之戰。固定賠率營運商花了十年把投注做成社交化、娛樂導向的產品，彩池卻仍帶著馬場投注窗口的舊氣息。吸引下一代觀眾與投注者是兩人接手的核心挑戰；Frost 的英國 Tote Group 自 2023 年起已投入娛樂與互動體驗，借鑑協會成員的產品想法。利害也不只屬於營運商：許多國家彩池收入是賽馬的直接資金來源，彩池萎縮賽馬就變窮，復興則同時支撐獎金與誠信體系。",
+        "兩年對結構性問題很短，沒人該期待彩池反超固定賠率。但人事安排顯示業界認為答案在哪：不在防守各國小池，而在把它們連起來。若 Kennelly 的香港經驗與 Frost 的第二任期能把「全球流動性」從口號變成真正合併、有累積獎金的彩池，這種玩法的數學就會重新站在它這邊。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/sport-business/horseracing/2026/12/18/world-tote-association-chair/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Stephen Kennelly, currently Director of Wagering Products at The Hong Kong Jockey Club (HKJC), has been appointed new Chairman of the World Tote Association (WoTA). Kennelly will be joined by WoTA Co-Chairman Alex Frost, who served in the position between 2022-2024, and is currently the Chief Executive Officer of the UK Tote Group. The duo […]",
+        "彩池投注的形象问题与数学问题其实是同一个：吸引力取决于池里有多少钱。大池能开出改变人生的派彩、吸引更多人；小池只派无感的彩金，坐实“上一个时代玩法”的成见。世界彩池协会的新领导层，正是冲着这条方程式而来。",
+        "## 接棒的是谁",
+        "现任香港赛马会投注产品总监 Stephen Kennelly 出任世界彩池协会（WoTA）主席，英国 Tote Group 首席执行官 Alex Frost 任联席主席——Frost 2022 至 2024 年已做过同一职务，是回锅而非新人。两人任期两年。Kennelly 在 Flutter Entertainment 旗下品牌待了近二十年，最后是 FanDuel 的 Flywheel & New Ventures 产品副总裁，2025 年 4 月离开，如今在全球最成功的赛马机构之一掌管投注产品。香港的彩池深度全球名列前茅，正是较小型赛马国家渴望接入的资源；马会的人站上领导位置，也凸显其对国际彩池社群的投入。",
+        "## 流动性这笔账",
+        "优先事项读起来像诊断书：创新彩池公式，包括累积奖池与跨国 exotic 彩池，吸引新客户、加快扩张；与国际伙伴合作打击非法投注；向政府与监管机构争取更完善的法规、税制与诚信标准；推动技术与新投注协议，让产品与合规接轨。Kennelly 说得直白：协会根基稳固，正迎来把彩池重新定位为赛马增长引擎的机会，靠技术、创新与更大的国际流动性转型，壮大彩池支持全球赛马的角色。",
+        "关键词是流动性。固定赔率里庄家定价承担风险；彩池里投注者彼此对赌，运营方抽佣，池的规模决定一切。跨境合并多国资金，能提供单一市场撑不起的累积奖金；制造头条派彩的 exotic 玩法——多关、多场次组合——也只有池里钱够多、头奖值得追才成立。障碍不在概念而在管道：各国税制、监管、技术系统都不同，合并流动性须跨国对齐协议与合规。议程上的技术与法规项目不是场面话，是真正的工程。",
+        "## 世代之争",
+        "更难打的是注意力之战。固定赔率运营商花了十年把投注做成社交化、娱乐导向的产品，彩池却仍带着马场投注窗口的旧气息。吸引下一代观众与投注者是两人接手的核心挑战；Frost 的英国 Tote Group 自 2023 年起已投入娱乐与互动体验，借鉴协会成员的产品想法。利害也不只属于运营商：许多国家彩池收入是赛马的直接资金来源，彩池萎缩赛马就变穷，复兴则同时支撑奖金与诚信体系。",
+        "两年对结构性问题很短，没人该期待彩池反超固定赔率。但人事安排显示行业认为答案在哪：不在防守各国小池，而在把它们连起来。若 Kennelly 的香港经验与 Frost 的第二任期能把“全球流动性”从口号变成真正合并、有累积奖金的彩池，这种玩法的数学就会重新站在它这边。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/sport-business/horseracing/2026/12/18/world-tote-association-chair/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
       ]
-    }
-  },
-  {
-    "slug": "betby-signs-world-chess-deal-to-boost-the-sport-s-expansion",
-    "category": "sports-betting",
-    "featured": false,
-    "breaking": false,
-    "date": "2026-12-18",
-    "readTime": 1,
-    "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/7594177/pexels-photo-7594177.jpeg?auto=compress&cs=tinysrgb&w=1400",
-    "affiliateId": "bet365",
-    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/12/18/betby-world-chess-deal/",
-    "sourceName": "SBC News",
-    "tags": [
-      "sports-betting"
-    ],
-    "title": {
-      "en": "BETBY signs World Chess deal to boost the sport’s expansion",
-      "zh-TW": "BETBY signs World Chess deal to boost the sport’s expansion",
-      "zh-CN": "BETBY signs World Chess deal to boost the sport’s expansion"
     },
-    "kicker": {
-      "en": "LATEST",
-      "zh-TW": "即時快訊",
-      "zh-CN": "即时快讯"
-    },
-    "excerpt": {
-      "en": "BETBY has signed a memorandum of understanding (MoU) with World Chess with a long-term end goal of offering betting on more chess events. The deal follows a variety of moves made by the sportsbook provider in the sport, the latest of which came when it...",
-      "zh-TW": "BETBY has signed a memorandum of understanding (MoU) with World Chess with a long-term end goal of offering betting on more chess events. The deal follows a variety of moves made by the sportsbook provider in the sport, the latest of which came when it...",
-      "zh-CN": "BETBY has signed a memorandum of understanding (MoU) with World Chess with a long-term end goal of offering betting on more chess events. The deal follows a variety of moves made by the sportsbook provider in the sport, the latest of which came when it..."
-    },
-    "body": {
-      "en": [
-        "BETBY has signed a memorandum of understanding (MoU) with World Chess with a long-term end goal of offering betting on more chess events. The deal follows a variety of moves made by the sportsbook provider in the sport, the latest of which came when it launched its “Keep Changing the Game” initiative – the most […]",
-        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/sportsbook/2026/12/18/betby-world-chess-deal/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
-      ],
-      "zh-TW": [
-        "BETBY has signed a memorandum of understanding (MoU) with World Chess with a long-term end goal of offering betting on more chess events. The deal follows a variety of moves made by the sportsbook provider in the sport, the latest of which came when it launched its “Keep Changing the Game” initiative – the most […]",
-        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/sportsbook/2026/12/18/betby-world-chess-deal/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
-      ],
-      "zh-CN": [
-        "BETBY has signed a memorandum of understanding (MoU) with World Chess with a long-term end goal of offering betting on more chess events. The deal follows a variety of moves made by the sportsbook provider in the sport, the latest of which came when it launched its “Keep Changing the Game” initiative – the most […]",
-        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/sportsbook/2026/12/18/betby-world-chess-deal/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
-      ]
-    }
+    "imageCredit": "https://www.pexels.com/photo/12904834/"
   },
   {
     "slug": "superb-england-take-charge-of-first-test-in-sa",
@@ -1100,9 +1144,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-18",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/20652472/pexels-photo-20652472.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o",
     "sourceName": "BBC Sport",
@@ -1110,9 +1154,9 @@ window.ARTICLES_DATA = [
       "sports-betting"
     ],
     "title": {
-      "en": "Superb England take charge of first Test in SA",
-      "zh-TW": "Superb England take charge of first Test in SA",
-      "zh-CN": "Superb England take charge of first Test in SA"
+      "en": "England bowl South Africa out for 150 and lead by 310 — the first evidence of a new era",
+      "zh-CN": "英格兰把南非打到只剩150分、领先310分：新时代的第一个证据",
+      "zh-TW": "英格蘭把南非打到只剩150分、領先310分：新時代的第一個證據"
     },
     "kicker": {
       "en": "LATEST",
@@ -1120,24 +1164,55 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "England’s new era is given lift-off by a sensational bowling display that hands the tourists complete control of the first Test against South Africa.",
-      "zh-TW": "England’s new era is given lift-off by a sensational bowling display that hands the tourists complete control of the first Test against South Africa.",
-      "zh-CN": "England’s new era is given lift-off by a sensational bowling display that hands the tourists complete control of the first Test against South Africa."
+      "en": "South Africa, the world Test champions, were dismissed for 150 at the Wanderers as England's seamers bowled fuller, tighter and with a discipline that felt deliberately different under Stephen Fleming and Joe Root.",
+      "zh-CN": "世界测试赛冠军南非在约翰内斯堡只打出150分；英格兰投手群投得更满、更准、更自律，斯蒂芬·弗莱明与乔·鲁特带领的这支球队，看起来真的换了一种气质。",
+      "zh-TW": "世界測試賽冠軍南非在約翰尼斯堡只打出150分；英格蘭投手群投得更滿、更準、更自律，史蒂芬・弗萊明與喬・魯特帶領的這支球隊，看起來真的換了一種氣質。"
     },
     "body": {
       "en": [
-        "England’s new era is given lift-off by a sensational bowling display that hands the tourists complete control of the first Test against South Africa.",
+        "The most telling sound at the Wanderers on day two was not a boundary. It was the thud of the ball into the wicketkeeper's gloves after another South African batter had been drawn forward and another edge had carried through. By stumps England were 88 for two in their second innings, 310 ahead with eight wickets in hand and three days to play. Against the world Test champions on their own ground, that is as commanding a position as a visiting side can ask for.",
+        "## Fuller, straighter, and far less noisy",
+        "England's first innings closed at 372 in the morning, extended from 342 for nine, with Nortje finishing with six for 96. What followed was the real statement. South Africa were bowled out for 150 in 50.5 overs, Rickelton top-scoring with 40 while Bavuma made 19 and Markram 17. The hosts were 40 for four early and never recovered, repeatedly losing wickets to full length that invited the drive and punished it.",
+        "The numbers explain the eye test. In the first ten overs England's seamers bowled on average more than a metre fuller than South Africa had, 6.3 metres from the stumps against 7.5. They delivered 17 maidens in 50.5 overs, against South Africa's seven in 93.2, and conceded no no-balls, wides or byes. Three direct-hit run-out attempts, the last removing Nortje, completed a display built on pressure rather than theatre. Baker led with three for 18, removing Rickelton, Bavuma and Jansen for nought, supported by Robinson (2-33), Atkinson (2-47), Archer (1-33) and Lawrence (1-13).",
+        "## The batting still carries old habits, good and bad",
+        "Day one had been recognisably England: Duckett's 94 and Gay's 84 in an opening stand of 173, a composed 56 on debut from Tribe, then a wobble including Root's 19 and Brook's first-ball duck while Nortje kept charging in. Thrilling and slightly careless in the same session — the familiar mixture. Day two was controlled almost to the point of severity, and that contrast is why this feels like more than one good day with the ball.",
+        "England's second innings was not flawless — Gay went for six, Duckett for 21 — but Tribe (35 not out) and Root (20 not out) saw the evening through without panic. On a pitch offering bounce and sideways movement, likely to become trickier under the Highveld sun, a lead beyond 300 already asks South Africa for something exceptional. England need only bat long enough to make the target forbidding, then repeat the lengths that broke the first innings open.",
+        "## Root in charge, Fleming easing the load",
+        "This is the first Test of the Fleming–Root arrangement, Root's 69th as captain, and the division of labour already looks healthy. Fleming appears to ease the leadership burden around the squad, yet Root is clearly running the match: sharp bowling changes, Archer in short hostile bursts, Lawrence's off-spin introduced at the right moment. Doing it without Bethell, Tongue and Jamie Smith strengthens the performance further.",
+        "One day does not remake a team, and England have promised new eras before. But discipline is harder to fake than intent: fuller lengths, maidens stacked together, no free runs, chances taken behind the wicket. That is a method, not a mood. If England go 1-0 up, the scorecard will matter most — but the manner of day two may matter for longer.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "England’s new era is given lift-off by a sensational bowling display that hands the tourists complete control of the first Test against South Africa.",
+        "約翰尼斯堡流浪者球場的第二天，最有說服力的聲音不是邊界球，而是南非打者一次次被引得向前探身、球棒邊緣擦過之後，球重重落進守門員手套的悶響。收工時英格蘭第二局88分只掉兩人，領先310分、手握八個三柱門、還剩三天可打。在三場制的系列賽裡，作客挑戰世界測試賽冠軍，還能把局面推到這個位置，已經是客隊能要求的最強勢開局。",
+        "## 投得更滿、更直，也安靜得多",
+        "英格蘭第一局在上午由342分九人出局推進到372分全出，南非王牌快投諾特耶以6個三柱門、失96分收尾。真正的聲明在之後：南非在50.5局裡只打出150分，瑞克爾頓的40分已是全隊最高，隊長巴武馬19分、馬克拉姆17分。地主早早跌到40分四人出局，從此再也站不回來；英格蘭投手把球一次次塞到打者必須出棒的長度，誘人前壓，再用側向移動收割邊緣球。",
+        "數據把肉眼所見講得更清楚。開局十局，英格蘭快速投手的平均落點距離三柱門6.3公尺，南非是7.5公尺，整整滿了一公尺以上。整局英格蘭在50.5局裡投出17局無失分，南非用了93.2局才投出7局；而且英格蘭沒有任何無效球、寬球或漏接失分。外野三次直接命中三柱門的跑殺嘗試，最後一次真的送走諾特耶，讓這場壓制不只靠投球，也靠全隊不給喘息的紀律。貝克以失18分拿下三個三柱門，依序解決瑞克爾頓、巴武馬與零分的詹森；羅賓森二比33、阿特金森二比47、阿徹一比33、勞倫斯一比13，人人都在同一個計畫裡。",
+        "## 打擊仍有舊習慣，好的壞的都在",
+        "第一天其實很「英格蘭」：達克特94分、蓋伊84分，開局搭檔173分未失一門；初登場的特賴布沉穩打出56分；接著局面晃了一下，魯特只得19分，布魯克第一球就出局，諾特耶則不斷衝進來製造麻煩。刺激與粗心在同一個時段並存，是球迷熟悉的配方。到了第二天，英格蘭卻冷靜得近乎嚴厲。這種反差，正是這場比賽不只是一次投球爆發的原因——他們證明自己能用另一種節奏贏球。",
+        "第二局並非毫無瑕疵，蓋伊6分、達克特21分先後離場，但特賴布35分未出局、魯特20分未出局，兩人沒有慌亂地把傍晚守完。這面球場有彈跳、也有側向移動，在高原烈日下只會愈來愈難打；超過300分的領先，已經逼南非必須打出非凡的一局。英格蘭接下來不必追趕比賽，只要把打擊時間拉長，讓目標變得令人卻步，再複製第一局那種長度與耐心即可。",
+        "## 魯特掌舵，弗萊明替他卸壓",
+        "這是弗萊明與魯特搭檔的第一場測試賽，也是魯特第69場擔任隊長，分工看起來已經很健康。弗萊明似乎在替球隊分擔領導上的雜務與壓力，但場上誰在做決定毫無疑問：魯特的換投時機俐落，阿徹被切成短而兇的衝刺段落，而不是拖成長局消耗，勞倫斯的右臂旋球也在對的時刻被叫上來，而不是聊備一格。更難得的是，英格蘭還少了貝塞爾、唐格與傑米・史密斯，陣容並不完整。",
+        "一天改變不了一支球隊，英格蘭過去也宣告過不只一次新時代。但紀律比口號難假裝：更滿的落點、一局接一局的無失分、不送免費分數、門後機會穩穩接住，這是一套方法，不是一時情緒。若他們順利收尾、系列賽1比0領先，比分當然最重要；但第二天贏球的方式，可能會被記得更久。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "England’s new era is given lift-off by a sensational bowling display that hands the tourists complete control of the first Test against South Africa.",
+        "约翰内斯堡流浪者球场的第二天，最有说服力的声音不是边界球，而是南非打者一次次被引得向前探身、球棒边缘擦过之后，球重重落进守门员手套的闷响。收工时英格兰第二局88分只掉两人，领先310分、手握八个三柱门、还剩三天可打。在三场制的系列赛里，客场挑战世界测试赛冠军，还能把局面推到这个位置，已经是客队能要求的最强势开局。",
+        "## 投得更满、更直，也安静得多",
+        "英格兰第一局在上午由342分九人出局推进到372分全出，南非王牌快投诺特耶以6个三柱门、失96分收尾。真正的声明在之后：南非在50.5局里只打出150分，里克尔顿的40分已是全队最高，队长巴武马19分、马克拉姆17分。主队早早跌到40分四人出局，从此再也站不回来；英格兰投手把球一次次塞到打者必须出棒的长度，诱人前压，再用侧向移动收割边缘球。",
+        "数据把肉眼所见讲得更清楚。开局十局，英格兰快速投手的平均落点距离三柱门6.3米，南非是7.5米，整整满了一米以上。整局英格兰在50.5局里投出17局无失分，南非用了93.2局才投出7局；而且英格兰没有任何无效球、宽球或漏接失分。外野三次直接命中三柱门的跑杀尝试，最后一次真的送走诺特耶，让这场压制不只靠投球，也靠全队不给喘息的纪律。贝克以失18分拿下三个三柱门，依次解决里克尔顿、巴武马与零分的詹森；罗宾森二比33、阿特金森二比47、阿彻一比33、劳伦斯一比13，人人都在同一个计划里。",
+        "## 打击仍有旧习惯，好的坏的都在",
+        "第一天其实很“英格兰”：达克特94分、盖伊84分，开局搭档173分未失一门；初登场的特赖布沉稳打出56分；接着局面晃了一下，鲁特只得19分，布鲁克第一球就出局，诺特耶则不断冲进来制造麻烦。刺激与粗心在同一时段并存，是球迷熟悉的配方。到了第二天，英格兰却冷静得近乎严厉。这种反差，正是这场比赛不只是一次投球爆发的原因——他们证明自己能用另一种节奏赢球。",
+        "第二局并非毫无瑕疵，盖伊6分、达克特21分先后离场，但特赖布35分未出局、鲁特20分未出局，两人没有慌乱地把傍晚守完。这面球场有弹跳、也有侧向移动，在高原烈日下只会越来越难打；超过300分的领先，已经逼南非必须打出非凡的一局。英格兰接下来不必追赶比赛，只要把打击时间拉长，让目标变得令人却步，再复制第一局那种长度与耐心即可。",
+        "## 鲁特掌舵，弗莱明替他卸压",
+        "这是弗莱明与鲁特搭档的第一场测试赛，也是鲁特第69场担任队长，分工看起来已经很健康。弗莱明似乎在替球队分担领导上的杂务与压力，但场上谁在做决定毫无疑问：鲁特的换投时机利落，阿彻被切成短而凶的冲刺段落，而不是拖成长局消耗，劳伦斯的右臂旋球也在对的时刻被叫上来，而不是聊备一格。更难得的是，英格兰还少了贝塞尔、唐格与杰米·史密斯，阵容并不完整。",
+        "一天改变不了一支球队，英格兰过去也宣告过不只一次新时代。但纪律比口号难假装：更满的落点、一局接一局的无失分、不送免费分数、门后机会稳稳接住，这是一套方法，不是一时情绪。若他们顺利收尾、系列赛1比0领先，比分当然最重要；但第二天赢球的方式，可能会被记得更久。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/20652472/",
+    "redirectFrom": [
+      "a-day-later-england-show-glimpses-of-new-era"
+    ]
   },
   {
     "slug": "why-arsenal-spent-850k-to-make-cushing-head-coach",
@@ -1145,9 +1220,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-18",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/7821937/pexels-photo-7821937.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/18026364/pexels-photo-18026364.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o",
     "sourceName": "BBC Sport",
@@ -1155,9 +1230,9 @@ window.ARTICLES_DATA = [
       "sports-betting"
     ],
     "title": {
-      "en": "Why Arsenal spent £850k to make Cushing head coach",
-      "zh-TW": "Why Arsenal spent £850k to make Cushing head coach",
-      "zh-CN": "Why Arsenal spent £850k to make Cushing head coach"
+      "en": "Why Arsenal paid £850,000 to buy Nick Cushing out of his Denver contract",
+      "zh-CN": "为一位教练付85万英镑买断费：阿森纳女足为什么认定卡辛",
+      "zh-TW": "為一位教練付85萬英鎊買斷費：阿森納女足為什麼認定卡辛"
     },
     "kicker": {
       "en": "LATEST",
@@ -1165,24 +1240,52 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Arsenal Women appoint Nick Cushing as their new head coach after buying out his contract at Denver Summit for £850,000.",
-      "zh-TW": "Arsenal Women appoint Nick Cushing as their new head coach after buying out his contract at Denver Summit for £850,000.",
-      "zh-CN": "Arsenal Women appoint Nick Cushing as their new head coach after buying out his contract at Denver Summit for £850,000."
+      "en": "Arsenal have paid an £850,000 release fee to take Nick Cushing from Denver Summit, with the former Manchester City coach signing until 2029. The size of the cheque says as much about Arsenal's urgency as about Cushing.",
+      "zh-CN": "阿森纳女足支付85万英镑买断费，把尼克·卡辛从丹佛峰会队挖来，合同签到2029年。这张支票的大小，说明的既是卡辛的身价，也是阿森纳的急迫。",
+      "zh-TW": "阿森納女足支付85萬英鎊買斷費，把尼克・卡辛從丹佛峰會隊挖來，合約簽到2029年。這張支票的大小，說明的既是卡辛的身價，也是阿森納的急迫。"
     },
     "body": {
       "en": [
-        "Arsenal Women appoint Nick Cushing as their new head coach after buying out his contract at Denver Summit for £850,000.",
+        "Clubs pay release fees for players every week. Paying £850,000 to release a head coach from a contract running to 2028 is a different statement, and Arsenal Women have just made it. Nick Cushing, 42, will leave Denver Summit for north London on a deal to the end of 2028-29, replacing Renée Slegers, who departed last month after a start that leaves Arsenal sixth in the Women's Super League, 12 points behind leaders Chelsea.",
+        "## What the fee actually buys",
+        "Start with what Arsenal are not buying: novelty. Cushing is a known quantity, the former Manchester City Women manager who won six major trophies there, briefly returned as interim in 2025 after Gareth Taylor was dismissed, then became Denver Summit's first head coach in August 2025. In Denver he built an expansion club from scratch and took it to tenth in its inaugural NWSL season. That is institution-building as much as tactics — the profile a club buys when it believes its problem is direction, not one bad month.",
+        "The fee needs context. Women's football lacks transparency around coaching compensation, so whether £850,000 is abnormally large or merely the visible end of a hidden market is genuinely unclear. The signal, though, is clear: Arsenal paid record-type money, in public, for a coach under contract on another continent, rather than wait for a cheaper window or promote from within. Assistant Melissa Clarke-Reed, who oversaw a 4-1 win over Everton as interim and remains in charge for Sunday's trip to bottom side Charlton, was a respectable holding option. Arsenal chose not to hold.",
+        "## The candidate they passed on once already",
+        "History cuts both ways. Arsenal considered Cushing in October 2024 after Jonas Eidevall left, then chose Slegers permanently. Returning for the same man fourteen months later, at a substantial fee, is either admirable conviction or an admission that the previous decision cost them a season and a half. Director of women's football Clare Wheatley led the recruitment with technical director Jodie Taylor, and her reputation is now attached to this appointment — making the fee look like insurance, not extravagance.",
+        "Cushing's reputation helps. Regarded as a player's coach whom squads trust quickly, he has spoken of pride at the job and wanting more league titles. For a dressing room sixth in the table and twelve points off Chelsea, the first task is not a new formation but belief: the sense that the club has a plan and has paid real money to execute it.",
+        "## Sixth place does not allow a slow start",
+        "The timetable is unforgiving. Cushing meets the squad on January 2 after the winter break; his first match is Brighton at the Emirates on January 10. No pre-season to hide in, and a table that already demands near-perfection to matter at the top. That is the risk inside the fee: Arsenal have paid for certainty and will be judged immediately, in a league where Chelsea's pace punishes any bedding-in period.",
+        "Coldly judged, £850,000 is a lot for a coach and a modest sum for a club protecting a flagship women's programme. The real question is whether Cushing is the coach Arsenal should have appointed in 2024, now returning with the extra experience of building a club in Denver. If so, the fee looks shrewd within a season. If not, it will be remembered as the price of changing their minds — and that, more than the number, is what Arsenal have bought.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Arsenal Women appoint Nick Cushing as their new head coach after buying out his contract at Denver Summit for £850,000.",
+        "俱樂部每週都在為球員付買斷費，但付85萬英鎊把一位合約到2028年的主教練從另一支球隊買出來，是另一種表態，阿森納女足剛剛做了這個表態。42歲的尼克・卡辛將離開丹佛峰會隊，前往倫敦北部執教，合約到2028-29球季結束，接替上個月離任的勒妮・斯萊格斯。阿森納開季令人失望，目前在女子超級聯賽只排第六，落後榜首切爾西12分。",
+        "## 這筆錢實際買到的是什麼",
+        "先說阿森納沒有買什麼：新鮮感。卡辛在英格蘭足壇是已知數——前曼城女足主帥，在那裡拿過六座重要獎盃；2025年加雷斯・泰勒被解僱後，他曾短暫回鍋代理；同年8月，他成為丹佛峰會隊史上第一任主教練。在丹佛，他從零打造一支擴編新軍，帶隊在國家女子足球聯賽首季拿到第十名。這份履歷一半是戰術，一半是建制能力，而當一家俱樂部相信自己的問題是方向、不是一個壞月份時，它買的正是這種人。",
+        "費用本身需要脈絡。女足對教練薪酬向來缺乏透明度，所以85萬英鎊究竟異常地高，還是只是平常藏在水面下的市場露出了冰山一角，老實說沒人能確定。能確定的是訊號：阿森納願意公開付出一筆紀錄級的錢，去挖一位在另一塊大陸還有合約的教練，而不是等更便宜的時機、或從內部提拔。助理教練梅麗莎・克拉克-里德代理期間帶隊4比1擊敗埃弗頓，本週日作客墊底的查爾頓也將由她指揮，她完全是個體面的過渡選項。但阿森納選擇不等。",
+        "## 一年前錯過的那個人",
+        "這裡還有前緣，而且是雙面的。2024年10月約納斯・埃德瓦爾離任後，阿森納曾考慮卡辛，最後選擇讓斯萊格斯正式接任。十四個月後回頭找同一個人，還付上一大筆買斷費，要嘛是令人欽佩的堅持，要嘛是承認上一個決定賠掉了一個半球季。女足總監克萊爾・惠特利與技術總監喬迪・泰勒主導了這次招聘，惠特利的聲譽如今與這項任命綁在一起——從這個角度看，買斷費不像揮霍，更像保險：當你把自己的信譽押在一位教練身上，你不會讓一條買斷條款把你勸退。",
+        "卡辛的口碑也幫了忙。他被視為「球員型教練」，更衣室通常很快信任他；他談到接下這份工作時的自豪，也直言想要更多聯賽冠軍。對一支滑落到第六、落後切爾西12分的球隊來說，第一項任務不是新陣型，而是信念——讓球員感覺俱樂部有計畫，而且願意付真金白銀去執行。弔詭的是，醒目的費用本身可以是執教的一部分：它告訴球員，這次任命不是臨時的。",
+        "## 第六名沒有慢慢來的本錢",
+        "時間表毫不留情。卡辛1月2日冬歇後與球隊見面，第一場比賽是1月10日在酋長球場對布萊頓。沒有季前訓練可以躲，也沒有保證輕鬆的賽程，而積分榜的形勢已經要求他們近乎完美才有機會摸到榜首。這正是費用裡內含的風險：阿森納買的是確定性，也將立刻被檢驗——在一個切爾西把步調拉得不容任何磨合期的聯賽裡。",
+        "冷靜地看，85萬英鎊對一位教練是很多，對一家要守護旗艦女足計畫的阿森納來說卻不算多。真正的問題是：卡辛是不是他們2024年就該任命的那個人，如今還多帶了一段在丹佛建隊的經驗回來？如果是，這筆錢一個球季內就會顯得精明；如果不是，它會被記成「改變主意的代價」——而那正是阿森納這次真正買下的東西，比數字本身更值得記住。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Arsenal Women appoint Nick Cushing as their new head coach after buying out his contract at Denver Summit for £850,000.",
+        "俱乐部每周都在为球员付买断费，但付85万英镑把一位合同到2028年的主教练从另一支球队买出来，是另一种表态，阿森纳女足刚刚做了这个表态。42岁的尼克·卡辛将离开丹佛峰会队，前往伦敦北部执教，合同到2028-29赛季结束，接替上个月离任的勒妮·斯莱格斯。阿森纳开局令人失望，目前在女子超级联赛只排第六，落后榜首切尔西12分。",
+        "## 这笔钱实际买到的是什么",
+        "先说阿森纳没有买什么：新鲜感。卡辛在英格兰足坛是已知数——前曼城女足主帅，在那里拿过六座重要奖杯；2025年加雷斯·泰勒被解雇后，他曾短暂回锅代理；同年8月，他成为丹佛峰会队史上第一任主教练。在丹佛，他从零打造一支扩编新军，带队在国家女子足球联赛首季拿到第十名。这份履历一半是战术，一半是建制能力，而当一家俱乐部相信自己的问题是方向、不是一个坏月份时，它买的正是这种人。",
+        "费用本身需要脉络。女足对教练薪酬向来缺乏透明度，所以85万英镑究竟异常地高，还是只是平常藏在水面下的市场露出了冰山一角，老实说没人能确定。能确定的是信号：阿森纳愿意公开付出一笔纪录级的钱，去挖一位在另一块大陆还有合同的教练，而不是等更便宜的时机、或从内部提拔。助理教练梅丽莎·克拉克-里德代理期间带队4比1击败埃弗顿，本周日客场对垫底的查尔顿也将由她指挥，她完全是个体面的过渡选项。但阿森纳选择不等。",
+        "## 一年前错过的那个人",
+        "这里还有前缘，而且是双面的。2024年10月约纳斯·埃德瓦尔离任后，阿森纳曾考虑卡辛，最后选择让斯莱格斯正式接任。十四个月后回头找同一个人，还付上一大笔买断费，要么是令人钦佩的坚持，要么是承认上一个决定赔掉了一个半赛季。女足总监克莱尔·惠特利与技术总监乔迪·泰勒主导了这次招聘，惠特利的声誉如今与这项任命绑在一起——从这个角度看，买断费不像挥霍，更像保险：当你把自己的信誉押在一位教练身上，你不会让一条买断条款把你劝退。",
+        "卡辛的口碑也帮了忙。他被视为“球员型教练”，更衣室通常很快信任他；他谈到接下这份工作时的自豪，也直言想要更多联赛冠军。对一支滑落到第六、落后切尔西12分的球队来说，第一项任务不是新阵型，而是信念——让球员感觉俱乐部有计划，而且愿意付真金白银去执行。吊诡的是，醒目的费用本身可以是执教的一部分：它告诉球员，这次任命不是临时的。",
+        "## 第六名没有慢慢来的本钱",
+        "时间表毫不留情。卡辛1月2日冬歇后与球队见面，第一场比赛是1月10日在酋长球场对布莱顿。没有季前训练可以躲，也没有保证轻松的赛程，而积分榜的形势已经要求他们近乎完美才有机会摸到榜首。这正是费用里内含的风险：阿森纳买的是确定性，也将立刻被检验——在一个切尔西把步调拉得不容任何磨合期的联赛里。",
+        "冷静地看，85万英镑对一位教练是很多，对一家要守护旗舰女足计划的阿森纳来说却不算多。真正的问题是：卡辛是不是他们2024年就该任命的那个人，如今还多带了一段在丹佛建队的经验回来？如果是，这笔钱一个赛季内就会显得精明；如果不是，它会被记成“改变主意的代价”——而那正是阿森纳这次真正买下的东西，比数字本身更值得记住。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/18026364/"
   },
   {
     "slug": "nyoni-the-teenage-midfielder-who-saved-liverpool-a-fortune",
@@ -1190,9 +1293,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-18",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/7821761/pexels-photo-7821761.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/31393701/pexels-photo-31393701.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo",
     "sourceName": "BBC Sport",
@@ -1200,9 +1303,9 @@ window.ARTICLES_DATA = [
       "sports-betting"
     ],
     "title": {
-      "en": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
-      "zh-TW": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
-      "zh-CN": "Nyoni - the teenage midfielder who saved Liverpool a fortune"
+      "en": "'The perfect goal' and a fee under £1m: how Nyoni saved Liverpool a fortune",
+      "zh-TW": "「完美的進球」與不到100萬英鎊的身價：尼奧尼替利物浦省下一筆大錢",
+      "zh-CN": "“完美的进球”与不到100万英镑的身价：尼奥尼替利物浦省下一大笔钱"
     },
     "kicker": {
       "en": "LATEST",
@@ -1210,24 +1313,49 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the \"perfect goal\" and working under Andoni Iraola.",
-      "zh-TW": "Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the \"perfect goal\" and working under Andoni Iraola.",
-      "zh-CN": "Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the \"perfect goal\" and working under Andoni Iraola."
+      "en": "Trey Nyoni's first Anfield goal was a slalom through three Bournemouth players. At 19, playing as a No 6, he is already giving Liverpool the balance money usually buys.",
+      "zh-TW": "19歲的尼奧尼在安菲爾德攻入首球，連過三人後冷靜推射。改踢六號位後，他給了利物浦通常要花大錢才買得到的平衡。",
+      "zh-CN": "19岁的尼奥尼在安菲尔德打进首球，连过三人后冷静推射。改踢六号位后，他给了利物浦通常要花大钱才买得到的平衡。"
     },
     "body": {
       "en": [
-        "Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the \"perfect goal\" and working under Andoni Iraola.",
+        "The run started in traffic and ended with the kind of calm finish strikers rehearse for years. On Wednesday night at Anfield, Trey Nyoni took the ball, slalomed past three Bournemouth players and placed his shot beyond reach, scoring his first goal at the ground in a 4-2 Carabao Cup quarter-final win. He called it \"the perfect goal\", and it looked like a player who knows exactly how much time he has.",
+        "Afterwards he was shown footage of Marcel Desailly scoring a strikingly similar goal for AC Milan against Barcelona in the 1994 Champions League final. Nyoni admitted the name meant nothing to him; he is simply too young for that reference to land. The comparisons belong to other people's memories; his reference points are current: a new role, a coach who trusts him, and a season already beyond his own expectations.",
+        "## A No 6 who makes the team look balanced",
+        "Under Andoni Iraola, Nyoni is playing as a No 6, a new challenge he has taken in his stride rather than treated as a detour. The position exposes everything: positioning, courage to receive under pressure, and discipline when the game stretches. Iraola's dilemma is now a pleasant one with a sharp edge. The schedule demands rotation, yet Liverpool look better and more balanced with Nyoni in the team. At 19, in basically his first professional season, he also cannot be overplayed.",
+        "The numbers explain why the temptation exists. Among Premier League midfielders with at least 450 minutes, Nyoni leads per 90 minutes for successful passes in the opposing half, at 41.4, and for forward passes, at 23.5. Within Liverpool's squad he leads his teammates in successful passes, touches, tackles, interceptions and possession won. That is not a prospect being protected by the system; it is the player the system increasingly runs through.",
+        "## Under £1m in, and a summer bill avoided",
+        "The financial side is just as striking. Liverpool paid just under £1m in compensation to Leicester for Nyoni in 2023. This summer, plenty of Premier League midfielders moved for £50m or more, yet Liverpool chose not to replace Curtis Jones, who is bound for Inter, and trusted the options already in the building. Central midfield remains a priority, with Monaco's Lamine Camara a key target, but Nyoni has made one expensive problem far less urgent.",
+        "His rise has been quick without being sudden. He debuted under Jürgen Klopp in 2024 at 16, made his first Premier League appearance under Arne Slot in 2025, and has now passed 1,000 first-team minutes this season, compared with 273 under Slot. Earlier this month he signed a new long-term contract running to 2032, a clear statement about how Liverpool see his trajectory. His idol is Thiago Alcântara, though his tackling numbers suggest a more complete version of the role.",
+        "Still uncapped, Nyoni has been asked about England ambitions with Euro 2028 on the horizon. That question would have sounded premature not long ago. Now it follows from a season in which a 19-year-old has become central to Liverpool's balance. The perfect goal was the headline moment. The saving behind it may matter just as much.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the \"perfect goal\" and working under Andoni Iraola.",
+        "那次推進一開始擠在人群裡，結尾卻冷靜得像前鋒練了多年的推射。週三晚間在安菲爾德，尼奧尼帶球連繞三名伯恩茅斯球員，隨後把球送進網內，攻入自己在這座球場的第一球，也幫助利物浦在英格蘭聯賽盃八強以4比2勝出。他形容這是「完美的進球」，而這句話聽起來一點也不像年輕球員一時興奮。更像是他早就清楚，自己在那一刻究竟有多少時間、該用什麼節奏完成最後一腳。",
+        "賽後有人給他看1994年歐冠決賽的畫面：德塞利代表AC米蘭對巴塞隆納攻入一球，過程與他這球頗為相似。尼奧尼坦承，這個名字對他毫無意義，原因很簡單，他太年輕了。這段對話其實很能說明他的階段。那些歷史對照屬於別人的記憶，他的參照點都在眼前：一個新位置、一位願意信任他的主教練，以及一個已經超出自己預期的賽季。他不需要先認識傳奇，才開始踢出自己的樣子。",
+        "## 六號位踢出的平衡感",
+        "在主教練伊拉奧拉麾下，尼奧尼改踢六號位。對一名19歲球員來說，這不是可以躲起來的安排：無球時站位要準，受壓時要敢接球，比賽被拉開時還得守住球隊的緊湊度。他卻把這項新挑戰接得很穩，也因此讓伊拉奧拉面臨一個甜蜜而尖銳的難題。賽程密集，輪換勢在必行；但有尼奧尼在場，利物浦看起來就是更好、更平衡。偏偏他基本上才踢第一個職業賽季，絕不能被操過頭。",
+        "數據說明了教練為何難以割捨。在至少出賽450分鐘的英超中場裡，尼奧尼每90分鐘在對方半場成功傳球41.4次、向前傳球23.5次，兩項都是聯盟中場第一。放回利物浦隊內，他在成功傳球、觸球、搶斷、攔截與奪回球權上也都領先隊友。這不是被體系保護著成長的新秀數據，而是球隊攻守愈來愈繞著他運轉的證據：向前推進時找他，丟球後要把球搶回來，也找他。",
+        "## 不到100萬英鎊，省下一個夏天的帳單",
+        "金錢面同樣驚人。2023年，利物浦只付了不到100萬英鎊的補償金，就從萊斯特城帶走尼奧尼。今年夏天，英超多名中場身價動輒5,000萬英鎊起跳，利物浦卻選擇不補進人手接替將前往國際米蘭的柯蒂斯·瓊斯，而是信任隊內現有選擇。中場中路仍是接下來幾個轉會窗的優先事項，摩納哥的拉明·卡馬拉是重要目標，沒人假裝這個位置已經補完。但尼奧尼確實替球會省下大筆開支，讓一個原本昂貴的問題變得不那麼迫切。",
+        "他的上升很快，卻不是橫空出世。2024年，他16歲就在克洛普麾下完成首秀；2025年在斯洛特手下踢了第一場英超；本季一線隊出賽已超過1,000分鐘，遠多於斯洛特時期的273分鐘。本月稍早，他簽下到2032年的新長約，利物浦對他的定位不言而喻。他的偶像是蒂亞戈·阿爾坎塔拉，這份優雅感確實相符，只是搶斷與攔截數據顯示，他正在把這個位置踢得更完整。",
+        "尼奧尼尚未入選國家隊，但已被問到對2028年歐洲國家盃的英格蘭隊企圖心。不久前，這問題還顯得太早；如今卻順理成章。一名19歲球員成了利物浦平衡感的核心，攻入一球足以被重播多年，而他當初的到來成本，放在今天的市場幾乎不值一提。「完美的進球」是頭條畫面，背後省下的那筆錢，可能同樣重要。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the \"perfect goal\" and working under Andoni Iraola.",
+        "那次推进一开始挤在人群里，结尾却冷静得像前锋练了多年的推射。周三晚间在安菲尔德，尼奥尼带球连过三名伯恩茅斯球员，随后把球送进网内，打进自己在这座球场的第一球，也帮助利物浦在英格兰联赛杯四分之一决赛以4比2胜出。他形容这是“完美的进球”，而这句话听起来一点也不像年轻球员一时兴奋。更像是他早就清楚，自己在那一刻究竟有多少时间、该用什么节奏完成最后一脚。",
+        "赛后有人给他看1994年欧冠决赛的画面：德塞利代表AC米兰对巴塞罗那打进一球，过程与他这球颇为相似。尼奥尼坦承，这个名字对他毫无意义，原因很简单，他太年轻了。这段对话其实很能说明他的阶段。那些历史对照属于别人的记忆，他的参照点都在眼前：一个新位置、一位愿意信任他的主教练，以及一个已经超出自己预期的赛季。他不需要先认识传奇，才开始踢出自己的样子。",
+        "## 六号位踢出的平衡感",
+        "在主教练伊拉奥拉麾下，尼奥尼改踢六号位。对一名19岁球员来说，这不是可以躲起来的安排：无球时站位要准，受压时要敢接球，比赛被拉开时还得守住球队的紧凑度。他却把这项新挑战接得很稳，也因此让伊拉奥拉面临一个甜蜜而尖锐的难题。赛程密集，轮换势在必行；但有尼奥尼在场，利物浦看起来就是更好、更平衡。偏偏他基本上才踢第一个职业赛季，绝不能被用过头。",
+        "数据说明了教练为何难以割舍。在至少出场450分钟的英超中场里，尼奥尼每90分钟在对方半场成功传球41.4次、向前传球23.5次，两项都是联赛中场第一。放回利物浦队内，他在成功传球、触球、抢断、拦截与夺回球权上也都领先队友。这不是被体系保护着成长的新秀数据，而是球队攻守越来越绕着他运转的证据：向前推进时找他，丢球后要把球抢回来，也找他。",
+        "## 不到100万英镑，省下一个夏天的账单",
+        "金钱面同样惊人。2023年，利物浦只付了不到100万英镑的补偿金，就从莱斯特城带走尼奥尼。今年夏天，英超多名中场身价动辄5,000万英镑起步，利物浦却选择不引进人手接替将前往国际米兰的柯蒂斯·琼斯，而是信任队内现有选择。中场中路仍是接下来几个转会窗的优先事项，摩纳哥的拉明·卡马拉是重要目标，没人假装这个位置已经补完。但尼奥尼确实替俱乐部省下大笔开支，让一个原本昂贵的问题变得不那么迫切。",
+        "他的上升很快，却不是横空出世。2024年，他16岁就在克洛普麾下完成首秀；2025年在斯洛特手下踢了第一场英超；本赛季一线队出场已超过1,000分钟，远多于斯洛特时期的273分钟。本月早些时候，他签下到2032年的新长约，利物浦对他的定位不言而喻。他的偶像是蒂亚戈·阿尔坎塔拉，这份优雅感确实相符，只是抢断与拦截数据表明，他正在把这个位置踢得更完整。",
+        "尼奥尼尚未入选国家队，但已被问到对2028年欧洲杯的英格兰队雄心。不久前，这问题还显得太早；如今却顺理成章。一名19岁球员成了利物浦平衡感的核心，打进一球足以被重播多年，而他当初的到来成本，放在今天的市场几乎不值一提。“完美的进球”是头条画面，背后省下的那笔钱，可能同样重要。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/31393701/"
   },
   {
     "slug": "iosif-garstea-pay-partners-managers-often-underestimate-how-much-of-",
@@ -1235,9 +1363,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-18",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/11742808/pexels-photo-11742808.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/6928871/pexels-photo-6928871.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://focusgn.com/igaming-ad-spend-management",
     "sourceName": "Focus Gaming News",
@@ -1245,9 +1373,9 @@ window.ARTICLES_DATA = [
       "online-casino"
     ],
     "title": {
-      "en": "Iosif Garstea, Pay.Partners: “Managers often underestimate how much of their own time goes into checking balances, handling top-ups and reconciling payments”",
-      "zh-TW": "Iosif Garstea, Pay.Partners: “Managers often underestimate how much of their own time goes into checking balances, handling top-ups and reconciling payments”",
-      "zh-CN": "Iosif Garstea, Pay.Partners: “Managers often underestimate how much of their own time goes into checking balances, handling top-ups and reconciling payments”"
+      "en": "When the Team Grows, the Ad Budget Slips: Pay.Partners on Controlling Acquisition Spend",
+      "zh-CN": "团队一变大，广告预算就失控？Pay.Partners 谈获客团队的钱该怎么管",
+      "zh-TW": "團隊一變大，廣告預算就失控？Pay.Partners 談獲客團隊的錢該怎麼管"
     },
     "kicker": {
       "en": "LATEST",
@@ -1255,24 +1383,52 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Iosif Garstea of Pay.Partners explains how acquisition teams can allocate budgets, delegate spending authority and track payments across multiple units. Key takeaways: Exclusive interview.- With a handful of media buyers, the head of acquisition can approve...",
-      "zh-TW": "Iosif Garstea of Pay.Partners explains how acquisition teams can allocate budgets, delegate spending authority and track payments across multiple units. Key takeaways: Exclusive interview.- With a handful of media buyers, the head of acquisition can approve...",
-      "zh-CN": "Iosif Garstea of Pay.Partners explains how acquisition teams can allocate budgets, delegate spending authority and track payments across multiple units. Key takeaways: Exclusive interview.- With a handful of media buyers, the head of acquisition can approve..."
+      "en": "Iosif Garstea of Pay.Partners explains why ad spend that worked for three media buyers breaks down across units, markets and cards — and how roles, limits and daily data keep it under control.",
+      "zh-CN": "Pay.Partners 的 Iosif Garstea 谈广告支出为何在团队扩大后开始失控：角色分工、额度权限与每日对账，决定预算能不能真正被管住。",
+      "zh-TW": "Pay.Partners 的 Iosif Garstea 談廣告支出為何在團隊擴大後開始失控：角色分工、額度權限與每日對帳，決定預算能不能真正被管住。"
     },
     "body": {
       "en": [
-        "Iosif Garstea of Pay.Partners explains how acquisition teams can allocate budgets, delegate spending authority and track payments across multiple units. Key takeaways: Exclusive interview.- With a handful of media buyers, the head of acquisition can approve card top-ups in chat and reconcile spending in a single spreadsheet. Once a second unit launches, urgent requests start...",
+        "For a small acquisition team, money looks deceptively simple. Three to five media buyers message the head of acquisition, a card gets topped up, and one spreadsheet closes the month. Iosif Garstea, partnership manager at Pay.Partners, argues that this informality breaks first as teams grow — not the advertising itself, but knowing who spent what, where, and whether it was worth it.",
+        "## Why does the money stop adding up once a second unit launches?",
+        "A second unit multiplies everything: more ad accounts, currencies, time zones and platform restrictions. Urgent top-up requests get buried in chat, and when buyers share one card or account, nobody can say which spend belongs to whom. Reconciliation that took half an hour stretches into days. Managers also underestimate their own time checking balances, approving top-ups and untangling statements — it quietly becomes a second job. Without spend broken down by buyer, unit and traffic source, there is no reliable return-on-investment figure, and no sound basis for deciding who deserves a bigger budget.",
+        "## Who should approve top-ups, and who should never raise their own limit?",
+        "The fix starts with separating roles. The head of acquisition allocates budget to each unit, sets approval rules, decides on new markets and signs off spending above the limit. Team leads divide their unit's budget among buyers, adjust individual limits, approve top-ups within their threshold, and issue or close unit cards. Buyers spend within limits, request top-ups and report spend. Access follows least privilege: each buyer gets their own company card and limit, revoked the same day someone leaves. The single-person trap matters too — if only one person knows where money and logins are, a holiday or resignation halts the process, and accounts in an employee's personal profile can trap company funds.",
+        "## What goes wrong with a shared card and full access for everyone?",
+        "The common mistakes are variations on one theme. A shared card destroys accountability. Full access for everyone lets buyers raise their own limits or spend someone else's budget. Routing every top-up through the head creates a bottleneck at the worst moment. Teams confuse allocated money with money actually spent, forgetting cash idle on cards and accounts, and let units draw on one balance until nobody knows whose budget remains. Multiple payment providers add friction — separate logins, export formats, permissions, rules and processing times — and one outage can stop a unit. The countermeasures are plain: each unit holds its own balance, transfers are approved first, a reserve covers fast moves, and card templates make onboarding routine.",
+        "## Which numbers should be checked daily, weekly and monthly?",
+        "Garstea's framework tracks a short list per buyer and unit, every day: allocation, top-ups and actual spend. From those come two balances — what remains on cards (topped-up minus spent) and what remains of the budget (allocation minus spent) — plus a pace projection, breakdowns by market and source, and flags for failed payments and spikes. Team leads check balances and limits daily, backed by alerts. Weekly, they compare top-ups against spend with the head and adjust limits. Monthly comes full reconciliation, an access review and the next budget. A new market, buyer, departure or suspension triggers an immediate check. Virtual cards per buyer, source or campaign, individual limits, role-based permissions and agency ad accounts make that discipline practical.",
+        "Before a new unit or market, agree the payments setup first, pilot with a capped budget, and decide in advance what the test must show. Growth is not the problem; growing on chat approvals and a shared spreadsheet is.",
         "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/igaming-ad-spend-management\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
       ],
       "zh-TW": [
-        "Iosif Garstea of Pay.Partners explains how acquisition teams can allocate budgets, delegate spending authority and track payments across multiple units. Key takeaways: Exclusive interview.- With a handful of media buyers, the head of acquisition can approve card top-ups in chat and reconcile spending in a single spreadsheet. Once a second unit launches, urgent requests start...",
+        "團隊還小的時候，管錢看起來一點都不難。三到五名投放人員在聊天室裡喊一聲，主管就幫卡片加值，月底用一張試算表對帳收尾。Pay.Partners 合作夥伴經理 Iosif Garstea 認為，團隊一擴大，最先出問題的往往不是廣告本身，而是沒人說得清誰花了多少、花在哪裡、值不值得。",
+        "## 第二個單位一成立，帳為什麼就開始對不起來？",
+        "新單位帶來的是全面倍增：更多廣告帳戶、更多幣別、更多時區，還有各平台不同的限制。緊急的加值請求埋在訊息串裡，幾個人共用同一張卡或同一個帳戶時，支出根本分不清歸屬，原本半小時能對完的帳拖成好幾天。Garstea 提醒，主管最容易低估的是自己花在查餘額、批加值、整理明細上的時間，這些瑣事會悄悄變成第二份工作。更關鍵的是，支出若不能依投放人員、單位與流量來源拆開，就算不出可信的投資回報，也無從判斷誰值得拿到更大的預算。",
+        "## 誰該批准加值，誰又不該自己調高額度？",
+        "解法先從分工開始。獲客主管負責把預算分配到各單位、訂批准規則、決定是否進新市場，並核准超出上限的支出；各單位組長把單位預算分給投放人員、調整個人額度、在門檻內批准加值，也負責發卡與停卡；投放人員則在額度內花錢、提出加值申請並回報支出。權限同樣講究最小化：每人一張公司卡、各自的額度，人一離職當天就收回權限。還要避開「只有一個人知道錢和帳號在哪」的陷阱——那個人休假或離職，整個流程就停擺；若帳戶開在員工個人名下，公司資金甚至可能被卡住拿不回來。",
+        "## 共用一張卡、所有人權限全開，問題出在哪裡？",
+        "常見錯誤其實是同一件事的不同版本。共用卡片或帳戶，責任就無從追究；所有人都有最高權限，等於可以自己調高額度、甚至花掉別人的預算；所有加值都經主管一人批准，活動最需要錢的時候反而卡關。團隊也常把「已分配」誤認成「已花掉」，忘了還有錢閒置在卡片與帳戶裡；幾個單位共用一個餘額，最後誰還剩多少預算沒人知道。同時使用多家付款服務還會再添麻煩：各自的登入、匯出格式、權限設定、規則與處理時間都不同，其中一家出狀況，整個單位就停擺。對策並不複雜：每個單位有自己的餘額，轉帳先批准再執行，保留一筆應急儲備，新人入職用既定的卡片範本快速開通。",
+        "## 每天、每週、每月，分別該看哪些數字？",
+        "Garstea 的做法建立在一組不長的數字上，依投放人員與單位逐日記錄：分配了多少、加值了多少、實際花了多少。由此算出兩個關鍵餘額——卡上還剩多少（加值減支出），以及預算還剩多少（分配減支出）——再加上花費速度的推估，看得出預算會提前用完還是花不完，並依市場與來源拆分，付款失敗與異常暴增也要被標示出來。節奏同樣具體：組長每天檢查餘額與額度，搭配警示通知；每週與主管對照加值與實際支出，調整額度；每月做完整對帳、檢視權限並訂下一個月預算。遇到新市場、新人加入、有人離職或帳戶被停用，立刻檢查，不等排程。依投放人員、來源或活動分別發行的虛擬卡、個人額度、依角色劃分的權限與代理廣告帳戶，都是為了讓這套紀律變得可執行，而不是靠人硬撐。",
+        "在成立新單位或進入新市場之前，他的建議是先把付款安排談定，用有上限的預算試跑，並事先決定這次測試要證明什麼。換句話說，成長本身不是問題，靠聊天室批准與共用試算表硬撐成長才是。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/igaming-ad-spend-management\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Iosif Garstea of Pay.Partners explains how acquisition teams can allocate budgets, delegate spending authority and track payments across multiple units. Key takeaways: Exclusive interview.- With a handful of media buyers, the head of acquisition can approve card top-ups in chat and reconcile spending in a single spreadsheet. Once a second unit launches, urgent requests start...",
+        "团队还小的时候，管钱看起来一点都不难。三到五名投放人员在聊天群里喊一声，主管就给卡片充值，月底用一张电子表格对账收尾。Pay.Partners 合作伙伴经理 Iosif Garstea 认为，团队一扩大，最先出问题的往往不是广告本身，而是没人说得清谁花了多少、花在哪里、值不值得。",
+        "## 第二个单位一成立，账为什么就开始对不起来？",
+        "新单位带来的是全面倍增：更多广告账户、更多币种、更多时区，还有各平台不同的限制。紧急的充值请求埋在消息串里，几个人共用同一张卡或同一个账户时，支出根本分不清归属，原本半小时能对完的账拖成好几天。Garstea 提醒，主管最容易低估的是自己花在查余额、批充值、整理明细上的时间，这些琐事会悄悄变成第二份工作。更关键的是，支出若不能按投放人员、单位与流量来源拆开，就算不出可信的投资回报，也无从判断谁值得拿到更大的预算。",
+        "## 谁该批准充值，谁又不该自己调高额度？",
+        "解法先从分工开始。获客主管负责把预算分配到各单位、定批准规则、决定是否进新市场，并核准超出上限的支出；各单位组长把单位预算分给投放人员、调整个人额度、在门槛内批准充值，也负责发卡与停卡；投放人员则在额度内花钱、提出充值申请并汇报支出。权限同样讲究最小化：每人一张公司卡、各自的额度，人一离职当天就收回权限。还要避开“只有一个人知道钱和账号在哪”的陷阱——那个人休假或离职，整个流程就停摆；若账户开在员工个人名下，公司资金甚至可能被卡住拿不回来。",
+        "## 共用一张卡、所有人权限全开，问题出在哪里？",
+        "常见错误其实是同一件事的不同版本。共用卡片或账户，责任就无从追究；所有人都有最高权限，等于可以自己调高额度、甚至花掉别人的预算；所有充值都经主管一人批准，活动最需要钱的时候反而卡关。团队也常把“已分配”误认成“已花掉”，忘了还有钱闲置在卡片与账户里；几个单位共用一个余额，最后谁还剩多少预算没人知道。同时使用多家付款服务还会再添麻烦：各自的登录、导出格式、权限设置、规则与处理时间都不同，其中一家出状况，整个单位就停摆。对策并不复杂：每个单位有自己的余额，转账先批准再执行，保留一笔应急储备，新人入职用既定的卡片模板快速开通。",
+        "## 每天、每周、每月，分别该看哪些数字？",
+        "Garstea 的做法建立在一组不长的数字上，按投放人员与单位逐日记录：分配了多少、充值了多少、实际花了多少。由此算出两个关键余额——卡上还剩多少（充值减支出），以及预算还剩多少（分配减支出）——再加上花费速度的推估，看得出预算会提前用完还是花不完，并按市场与来源拆分，付款失败与异常暴增也要被标示出来。节奏同样具体：组长每天检查余额与额度，搭配警示通知；每周与主管对照充值与实际支出，调整额度；每月做完整对账、检视权限并定下个月预算。遇到新市场、新人加入、有人离职或账户被停用，立刻检查，不等排期。按投放人员、来源或活动分别发行的虚拟卡、个人额度、按角色划分的权限与代理广告账户，都是为了让这套纪律变得可执行，而不是靠人硬撑。",
+        "在成立新单位或进入新市场之前，他的建议是先把付款安排谈定，用有上限的预算试跑，并事先决定这次测试要证明什么。换句话说，成长本身不是问题，靠聊天群批准与共用电子表格硬撑成长才是。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/igaming-ad-spend-management\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/6928871/"
   },
   {
     "slug": "1xbet-takes-home-top-honours-at-affiliate-space-awards-in-bangkok",
@@ -1280,9 +1436,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-18",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/3645005/pexels-photo-3645005.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/6532601/pexels-photo-6532601.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://focusgn.com/1xbet-takes-home-top-honours-at-affiliate-space-awards-in-bangkok",
     "sourceName": "Focus Gaming News",
@@ -1290,9 +1446,9 @@ window.ARTICLES_DATA = [
       "online-casino"
     ],
     "title": {
-      "en": "1xBet takes home top honours at Affiliate Space Awards in Bangkok",
-      "zh-TW": "1xBet takes home top honours at Affiliate Space Awards in Bangkok",
-      "zh-CN": "1xBet takes home top honours at Affiliate Space Awards in Bangkok"
+      "en": "Two awards on Bangkok's awards night: 1xBet is betting on retention and the affiliate business",
+      "zh-CN": "曼谷颁奖夜拿下两奖：1xBet 赌的是留存与联盟伙伴的生意",
+      "zh-TW": "曼谷頒獎夜拿下兩獎：1xBet 賭的是留存與聯盟夥伴的生意"
     },
     "kicker": {
       "en": "LATEST",
@@ -1300,24 +1456,49 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Press release.- The international Affiliate Space Awards, organised under the Conversion Conf brand, concluded in Bangkok. The awards bring together leading players in affiliate marketing and iGaming: affiliate programs, direct advertisers, operators, media...",
-      "zh-TW": "Press release.- The international Affiliate Space Awards, organised under the Conversion Conf brand, concluded in Bangkok. The awards bring together leading players in affiliate marketing and iGaming: affiliate programs, direct advertisers, operators, media...",
-      "zh-CN": "Press release.- The international Affiliate Space Awards, organised under the Conversion Conf brand, concluded in Bangkok. The awards bring together leading players in affiliate marketing and iGaming: affiliate programs, direct advertisers, operators, media..."
+      "en": "Best Online Casino Operator and Best Event at the Affiliate Space Awards in Bangkok point to where the affiliate economy now rewards operators: keeping players, and keeping partners close.",
+      "zh-CN": "在曼谷的 Affiliate Space Awards 拿下最佳在线赌场运营商与最佳活动两奖，指向联盟经济如今奖励运营商的两个方向：留住玩家，以及留住伙伴。",
+      "zh-TW": "在曼谷的 Affiliate Space Awards 拿下最佳線上賭場營運商與最佳活動兩獎，指向聯盟經濟如今獎勵營運商的兩個方向：留住玩家，以及留住夥伴。"
     },
     "body": {
       "en": [
-        "Press release.- The international Affiliate Space Awards, organised under the Conversion Conf brand, concluded in Bangkok. The awards bring together leading players in affiliate marketing and iGaming: affiliate programs, direct advertisers, operators, media buying teams, and industry media. Winners are selected based on votes from the community and industry experts, so 1xBet’s victory in two...",
+        "Industry awards are easy to dismiss as a gala-dinner excuse, but the categories honoured reveal what an industry values. At Bangkok's Affiliate Space Awards, under the Conversion Conf brand, 1xBet's two prizes — Best Online Casino Operator of the Year and Best Event of the Year — map onto the affiliate economy's two sides: players who generate revenue, and partners who deliver them.",
+        "## Retention is the product",
+        "The casino award was judged from player and partner perspectives, centred on audience retention and lifetime value, alongside game selection, software stability, localisation and ease of payment. That list is itself a signal: a decade ago the pitch to affiliates was acquisition — bonuses, conversion, how fast a click became a deposit. Retention measures whether players stay, which decides whether affiliate traffic keeps earning months after the first deposit. 1xBet's case, as it presents it, is scale and localisation: thousands of slots, live casino and exclusive titles, dozens of languages, local currencies and regional payments including crypto, plus bonuses and gamification aimed at retention and stable affiliate income. Those are company claims, not audited figures — but that they form the winning argument says what partners now ask for.",
+        "## A retro train as a business tool",
+        "Best Event went to Platform 1X in Yerevan, alongside the MAC conference: a cinematic 1990s express-train world, full-size retro cars as VIP negotiation lounges, entry for top affiliates and decision-makers via personalised QR codes, celebrity hosts and an exclusive Bi-2 concert. It doubled as the finale of a month-long affiliate contest — €35,000 prize pool, 647 participants, more than 14,150 users attracted, a Rolex Datejust 41 and USDT prizes drawn on stage.",
+        "Read the numbers as economics: 647 affiliates bringing 14,150-plus users is an acquisition channel with measurable cost; €35,000 and a luxury watch are what it costs at the top end. The train, QR guest list and concert apply the same logic to relationships — operators compete for the same high-volume affiliates, so hospitality retains partners as gamification retains players. The symmetry is the business model.",
+        "## What the Bangkok room looked like",
+        "The Bangkok room — affiliate programs, direct advertisers, operators, media buying teams, industry media — snapshots where online gambling's growth engine sits: not television ads or sponsorship boards, but performance networks switchable market by market. For readers, bonuses are increasingly shaped by this partner economy, designed to keep players active because traffic-senders are paid for exactly that. 1xBet thanked jury and partners and promised new projects; winners are chosen by community and expert votes, so trophies measure industry reputation as much as performance.",
+        "An awards night guarantees nothing for the next player who registers. But as a signal of where money and attention flow — retention mechanics, localisation, lavish partner relations — Bangkok's two trophies are an honest data point about what the industry currently rewards and where its next contests will be fought. That is the contest the next awards night will quietly be measuring, long after the Bangkok lights go down.",
         "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/1xbet-takes-home-top-honours-at-affiliate-space-awards-in-bangkok\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
       ],
       "zh-TW": [
-        "Press release.- The international Affiliate Space Awards, organised under the Conversion Conf brand, concluded in Bangkok. The awards bring together leading players in affiliate marketing and iGaming: affiliate programs, direct advertisers, operators, media buying teams, and industry media. Winners are selected based on votes from the community and industry experts, so 1xBet’s victory in two...",
+        "產業頒獎很容易被當成晚宴的藉口，但表彰哪些獎項，通常透露一個產業當下最看重什麼。在曼谷舉行、隸屬 Conversion Conf 的 Affiliate Space Awards，1xBet 拿下年度最佳線上賭場營運商與年度最佳活動兩獎，恰好對應聯盟經濟的兩面：帶來收入的玩家，與把玩家帶進來的夥伴。",
+        "## 留存就是產品本身",
+        "賭場獎項從玩家與夥伴角度評審，核心是受眾留存與終身價值，兼看遊戲選擇、軟體穩定性、在地化與付款便利性。清單本身就是訊號：十年前營運商對夥伴的賣點圍繞獲客——獎金、轉換率、點擊多快變存款；留存與終身價值是長線指標，衡量玩家是否留下來，而這決定夥伴流量在首存後幾個月還能否賺錢。依 1xBet 自己的說法，優勢在規模與在地化：數千款老虎機、真人賭場與獨家遊戲，數十種語言、本地貨幣與含加密貨幣的區域付款，再加上瞄準留存與穩定聯盟收入的獎金與遊戲化機制。這些是公司主張、非獨立稽核數字；但能構成得獎理由，已說明夥伴如今要求什麼。",
+        "## 一列復古火車的商業用途",
+        "第二個獎更能說明問題。年度最佳活動頒給了 Platform 1X——一場在葉里溫、配合 MAC 會議舉行的私人活動：電影感十足的 1990 年代特快列車世界，全尺寸復古車廂被改造成 VIP 談判包廂，入場僅限頂級聯盟夥伴與決策者，憑個人化 QR code 進場，還有名人主持與 Bi-2 樂團的專屬演唱會。當晚同時是一場為期一個月的聯盟夥伴競賽的決賽：獎金池 35,000 歐元，647 名參賽者共帶來超過 14,150 名用戶，現場抽出 Rolex Datejust 41 與 USDT 獎品。",
+        "把數字當經濟學看：動員 647 名夥伴、帶來逾 14,150 名用戶的競賽，是成本可量化的獲客渠道；35,000 歐元與一支名錶是它在高端的運作成本。復古火車、QR code 名單與私人演唱會是同一邏輯用在關係上：營運商爭奪同一批高流量夥伴，款待是留住夥伴的工具，正如遊戲化留住玩家。兩獎的對稱不是巧合，是商業模式本身。",
+        "## 曼谷那個房間裡坐著誰",
+        "活動匯聚聯盟計畫、直接廣告主、營運商、媒體採購團隊與產業媒體，是線上博弈成長引擎的縮影：不在電視廣告或贊助看板，而在能逐一市場開關的績效行銷網絡。對讀者的實際影響是：看到的獎金優惠越來越由夥伴經濟塑造，目標是讓玩家長期活躍，因為帶來流量的人正是為此獲酬。1xBet 感謝評審與夥伴、預告新項目；得主由社群與專家投票選出，獎盃衡量的是產業聲譽與實際表現。",
+        "頒獎夜不為下一位註冊玩家保證什麼。但作為訊號——資金與注意力正流向留存機制、在地化與豪華的夥伴經營——曼谷兩座獎盃是相當誠實的數據點。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/1xbet-takes-home-top-honours-at-affiliate-space-awards-in-bangkok\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Press release.- The international Affiliate Space Awards, organised under the Conversion Conf brand, concluded in Bangkok. The awards bring together leading players in affiliate marketing and iGaming: affiliate programs, direct advertisers, operators, media buying teams, and industry media. Winners are selected based on votes from the community and industry experts, so 1xBet’s victory in two...",
+        "行业颁奖很容易被当成晚宴的借口，但表彰哪些奖项，通常透露一个行业当下最看重什么。在曼谷举行、隶属 Conversion Conf 的 Affiliate Space Awards，1xBet 拿下年度最佳在线赌场运营商与年度最佳活动两奖，恰好对应联盟经济的两面：带来收入的玩家，与把玩家带进来的伙伴。",
+        "## 留存就是产品本身",
+        "赌场奖项从玩家与伙伴角度评审，核心是受众留存与终身价值，兼看游戏选择、软件稳定性、本地化与付款便利性。清单本身就是信号：十年前运营商对伙伴的卖点围绕获客——奖金、转化率、点击多快变存款；留存与终身价值是长线指标，衡量玩家是否留下来，而这决定伙伴流量在首存后几个月还能否赚钱。按 1xBet 自己的说法，优势在规模与本地化：数千款老虎机、真人赌场与独家游戏，数十种语言、本地货币与含加密货币的区域付款，再加上瞄准留存与稳定联盟收入的奖金与游戏化机制。这些是公司主张、非独立审计数字；但能构成获奖理由，已说明伙伴如今要求什么。",
+        "## 一列复古火车的商业用途",
+        "第二个奖更能说明问题。年度最佳活动颁给了 Platform 1X——一场在埃里温、配合 MAC 会议举行的私人活动：电影感十足的 1990 年代特快列车世界，全尺寸复古车厢被改造成 VIP 谈判包厢，入场仅限顶级联盟伙伴与决策者，凭个人化二维码进场，还有名人主持与 Bi-2 乐团的专属演唱会。当晚同时是一场为期一个月的联盟伙伴竞赛的决赛：奖金池 35,000 欧元，647 名参赛者共带来超过 14,150 名用户，现场抽出 Rolex Datejust 41 与 USDT 奖品。",
+        "把数字当经济学看：动员 647 名伙伴、带来逾 14,150 名用户的竞赛，是成本可量化的获客渠道；35,000 欧元与一块名表是它在高端的运作成本。复古火车、二维码名单与私人演唱会是同一逻辑用在关系上：运营商争夺同一批高流量伙伴，款待是留住伙伴的工具，正如游戏化留住玩家。两奖的对称不是巧合，是商业模式本身。",
+        "## 曼谷那个房间里坐着谁",
+        "活动汇聚联盟计划、直接广告主、运营商、媒体采购团队与行业媒体，是在线博彩增长引擎的缩影：不在电视广告或赞助看板，而在能逐一市场开关的效果营销网络。对读者的实际影响是：看到的奖金优惠越来越由伙伴经济塑造，目标是让玩家长期活跃，因为带来流量的人正是为此获酬。1xBet 感谢评委与伙伴、预告新项目；得主由社群与专家投票选出，奖杯衡量的是行业声誉与实际表现。",
+        "颁奖夜不为下一位注册玩家保证什么。但作为信号——资金与注意力正流向留存机制、本地化与豪华的伙伴经营——曼谷两座奖杯是相当诚实的数据点。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/1xbet-takes-home-top-honours-at-affiliate-space-awards-in-bangkok\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/6532601/"
   },
   {
     "slug": "traffic-calendar-key-sporting-events-in-january-for-melbet-partners-",
@@ -1325,9 +1506,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-18",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/7594190/pexels-photo-7594190.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/38851244/pexels-photo-38851244.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://focusgn.com/melbet-partners-affiliates-sporting-events-january",
     "sourceName": "Focus Gaming News",
@@ -1335,9 +1516,9 @@ window.ARTICLES_DATA = [
       "online-casino"
     ],
     "title": {
-      "en": "Traffic calendar: Key sporting events in January for MelBet Partners & Affiliates",
-      "zh-TW": "Traffic calendar: Key sporting events in January for MelBet Partners & Affiliates",
-      "zh-CN": "Traffic calendar: Key sporting events in January for MelBet Partners & Affiliates"
+      "en": "January Is Stacked: Champions League Finale, Australian Open and Two CS2 Majors in One Month",
+      "zh-CN": "一月赛历塞到爆：欧冠联赛阶段收官、澳网与两站 CS2 大赛同月登场",
+      "zh-TW": "一月賽曆塞到爆：歐冠聯賽階段收官、澳網與兩站 CS2 大賽同月登場"
     },
     "kicker": {
       "en": "LATEST",
@@ -1345,24 +1526,49 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "MelBet Partners & Affiliates has shared a list of key events to consider when planning advertising campaigns, engaging with audiences, and preparing content. Key takeaways: MelBet Partners & Affiliates has shared key January 2027 sports and esports...",
-      "zh-TW": "MelBet Partners & Affiliates has shared a list of key events to consider when planning advertising campaigns, engaging with audiences, and preparing content. Key takeaways: MelBet Partners & Affiliates has shared key January 2027 sports and esports...",
-      "zh-CN": "MelBet Partners & Affiliates has shared a list of key events to consider when planning advertising campaigns, engaging with audiences, and preparing content. Key takeaways: MelBet Partners & Affiliates has shared key January 2027 sports and esports..."
+      "en": "From Dakar's return to Africa to a simultaneous 18-match Champions League night on January 27, the first month of 2027 stacks football, tennis, cricket, rally and elite CS2 into four relentless weeks.",
+      "zh-CN": "从达喀尔拉力赛重返非洲，到一月二十七日欧冠十八场同时开打，二〇二七年第一个月把足球、网球、板球、拉力赛与顶级 CS2 挤进四个几乎不喘息的星期。",
+      "zh-TW": "從達卡拉力賽重返非洲，到一月二十七日歐冠十八場同時開打，二〇二七年第一個月把足球、網球、板球、拉力賽與頂級 CS2 擠進四個幾乎不喘息的星期。"
     },
     "body": {
       "en": [
-        "MelBet Partners & Affiliates has shared a list of key events to consider when planning advertising campaigns, engaging with audiences, and preparing content. Key takeaways: MelBet Partners & Affiliates has shared key January 2027 sports and esports tournaments to help affiliates plan campaigns and prepare content. While some advertisers are only easing back from the...",
+        "January usually eases sport back in after the holidays. January 2027 does the opposite. The calendar compiled by MelBet Partners reads less like a schedule than a pile-up: a rally returning to Africa after twenty years, two elite Counter-Strike 2 events back to back, a Grand Slam in Melbourne, two major cricket leagues, Brazilian football restarting, and a Champions League league phase ending with eighteen matches at once. The month arrives in waves, each landing before the previous one finishes.",
+        "## Early January belongs to Africa and the long road to Marrakech",
+        "The first wave is African and endurance-based. The CAF Champions League and Confederation Cup play their final group rounds on January 8–10, 15–17 and 22–24, with quarter-final places decided over three weekends, where one away result can reshape a group. Alongside them, the Dakar Rally runs January 9–23, back in Africa for the first time in twenty years for its 49th edition, travelling from Portugal to Morocco and finishing in Marrakech over more than 7,800 kilometres, with a rest day on January 17 and the final twelfth stage on January 23.",
+        "## Mid-month, CS2, tennis and cricket all collide",
+        "From January 14 the calendar stops taking turns. India's Women's Premier League begins its fifth season that day, running to February 7: five teams, 22 matches, Vadodara hosting January 14–24 before Mumbai from January 26, the Eliminator on February 5 and final on February 7, starting 7:30pm IST. Australia's Big Bash League, 44 matches in its 16th season from December 12, reaches playoffs from January 19 and a final on January 26, Australia Day, having opened outside Australia for the first time, in Chennai. The Australian Open begins January 17 at Melbourne Park after qualifying on January 11–14, with finals January 30–31. That same day PGL Bucharest 2027 opens the CS2 season: sixteen teams, $1 million, the first major test after the offseason roster shuffle, through January 24.",
+        "## January 27: eighteen Champions League matches at once, and Brazil restarts",
+        "The sharpest night is January 27. The Champions League league phase closes with matchdays seven and eight on January 19–20 and January 27: the top eight go straight to the round of 16, ninth to 24th enter the knockout play-offs, and 25th to 36th are out. On the last night all eighteen matches kick off simultaneously, so standings swing live with every goal. Brazil restarts in the same stretch: the Supercopa Rei on January 24 pits Flamengo, 2026 Brasileirão champions, against Palmeiras, 2026 Copa do Brasil winners, and Brasileirão Série A begins January 27, running to December 1.",
+        "## No gap before Kraków: top-level CS2 runs into February",
+        "IEM Kraków 2027 starts January 27, three days after PGL Bucharest ends: 24 teams, $1.25 million, running to February 7 with playoffs at the TAURON Arena on February 4–7. Elite CS2 therefore runs uninterrupted from mid-January into early February, overlapping the Australian Open finals and the Women's Premier League finish. January 2027 is no warm-up month; it is a full season's density compressed into four weeks, and on several nights everything happens at once.",
         "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/melbet-partners-affiliates-sporting-events-january\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
       ],
       "zh-TW": [
-        "MelBet Partners & Affiliates has shared a list of key events to consider when planning advertising campaigns, engaging with audiences, and preparing content. Key takeaways: MelBet Partners & Affiliates has shared key January 2027 sports and esports tournaments to help affiliates plan campaigns and prepare content. While some advertisers are only easing back from the...",
+        "一月通常是假期後慢慢熱身的月份，二〇二七年的一月卻完全相反。MelBet Partners 整理的這份賽曆看起來不像行程表，倒像一場連環堆疊：拉力賽時隔二十年重返非洲、兩站頂級 CS2 賽事背靠背、墨爾本的大滿貫、兩大板球聯賽、巴西足球重新開踢，還有歐冠聯賽階段以十八場同時開打收尾。這個月是一波接一波來的，而且每一波都還沒結束，下一波就已經到了。",
+        "## 月初先熱起來的是非洲賽場與通往馬拉喀什的長路",
+        "第一波屬於非洲與耐力賽。非洲冠軍聯賽與非洲聯盟盃在 一月八至十日、十五至十七日、二十二至二十四日進行小組賽最後幾輪，八強席位在連續三個週末決定——這種壓縮的收官方式，一場客場結果就能改寫整個小組的命運。與此同時，達卡拉力賽從一月九日跑到二十三日，第四十九屆賽事時隔二十年重返非洲，路線由葡萄牙一路前往摩洛哥、在馬拉喀什收尾，全程超過七千八百公里，一月十七日休息一天，二十三日進行第十二個、也是最後一個賽段。兩個星期裡，拉力賽每天上演消耗戰，非洲俱樂部賽事則提供淘汰邊緣的張力。",
+        "## 中旬開始擠：CS2、澳網與兩大板球聯賽疊在一起",
+        "從一月十四日起，賽曆不再輪流登場。印度女子超級板球聯賽第五季當天開打，賽程至二月七日，五支球隊共二十二場比賽，先在一月十四至二十四日於瓦多達拉進行，二十六日起移師孟買，淘汰賽在二月五日、決賽在二月七日，比賽於印度時間晚間七點半開始。澳洲 Big Bash 聯賽第十六季自十二月十二日起共四十四場，一月十九日起進入季後賽，二十六日澳洲國慶日進行決賽；這一季的揭幕戰首度移師澳洲境外，在清奈舉行。網球在一月十七日加入：澳洲公開賽資格賽於十一至十四日進行，會內賽十七日在墨爾本公園開打，決賽落在三十至三十一日。同一天，PGL 布加勒斯特站揭開 CS2 新賽季，十六支隊伍爭奪一百萬美元獎金池，這是休賽期陣容大洗牌後的第一場大賽，賽程至一月二十四日。",
+        "## 一月二十七日那一晚：歐冠十八場同時開打，巴西也重新開踢",
+        "全月最尖銳的一個晚上是一月二十七日。歐冠聯賽階段在十九至二十日與二十七日進行第七、八輪，賽制讓收官夜格外動盪：前八名直接晉級十六強，第九至二十四名進入淘汰附加賽，二十五至三十六名直接出局。最後一晚十八場比賽同時開打，排名隨著每一顆進球即時翻動，一支球隊可能在幾分鐘內於直接晉級、附加賽與出局之間來回擺盪。巴西足球也在同一段時間重新啟動：一月二十四日的巴西超級盃由二〇二六年巴西甲級聯賽冠軍弗拉門戈對上二〇二六年巴西盃冠軍帕梅拉斯，而新一季巴西甲級聯賽在一月二十七日開踢，一直打到十二月一日。",
+        "## 布加勒斯特之後沒有空檔，頂級 CS2 直接打進二月",
+        "連月底都不肯安靜下來。IEM 克拉科夫站一月二十七日開打，距離 PGL 布加勒斯特站結束只隔三天，二十四支隊伍爭奪一百二十五萬美元，賽程至二月七日，季後賽二月四至七日在 TAURON 競技場進行。這意味著頂級 CS2 從一月中旬到二月初幾乎不間斷，還與澳網決賽、女子超級板球聯賽的收尾階段重疊。換句話說，觀眾的注意力整個一月都沒有重置的機會：二〇二七年的一月不是熱身月，而是把一整個賽季的密度壓進四個星期，想跟上的人得仔細挑晚上——因為有好幾個晚上，所有事情同時發生。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/melbet-partners-affiliates-sporting-events-january\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "MelBet Partners & Affiliates has shared a list of key events to consider when planning advertising campaigns, engaging with audiences, and preparing content. Key takeaways: MelBet Partners & Affiliates has shared key January 2027 sports and esports tournaments to help affiliates plan campaigns and prepare content. While some advertisers are only easing back from the...",
+        "一月通常是假期后慢慢热身的月份，二〇二七年的一月却完全相反。MelBet Partners 整理的这份赛历看起来不像行程表，倒像一场连环堆叠：拉力赛时隔二十年重返非洲、两站顶级 CS2 赛事背靠背、墨尔本的大满贯、两大板球联赛、巴西足球重新开踢，还有欧冠联赛阶段以十八场同时开打收尾。这个月是一波接一波来的，而且每一波都还没结束，下一波就已经到了。",
+        "## 月初先热起来的是非洲赛场与通往马拉喀什的长路",
+        "第一波属于非洲与耐力赛。非洲冠军联赛与非洲联盟杯在一月八至十日、十五至十七日、二十二至二十四日进行小组赛最后几轮，八强席位在连续三个周末决定——这种压缩的收官方式，一场客场结果就能改写整个小组的命运。与此同时，达喀尔拉力赛从一月九日跑到二十三日，第四十九届赛事时隔二十年重返非洲，路线由葡萄牙一路前往摩洛哥、在马拉喀什收尾，全程超过七千八百公里，一月十七日休息一天，二十三日进行第十二个、也是最后一个赛段。两个星期里，拉力赛每天上演消耗战，非洲俱乐部赛事则提供淘汰边缘的张力。",
+        "## 中旬开始挤：CS2、澳网与两大板球联赛叠在一起",
+        "从一月十四日起，赛历不再轮流登场。印度女子超级板球联赛第五季当天开打，赛程至二月七日，五支球队共二十二场比赛，先在一月十四至二十四日于瓦多达拉进行，二十六日起移师孟买，淘汰赛在二月五日、决赛在二月七日，比赛于印度时间晚间七点半开始。澳大利亚 Big Bash 联赛第十六季自十二月十二日起共四十四场，一月十九日起进入季后赛，二十六日澳大利亚国庆日进行决赛；这一季的揭幕战首度移师澳大利亚境外，在金奈举行。网球在一月十七日加入：澳大利亚公开赛资格赛于十一至十四日进行，正赛十七日在墨尔本公园开打，决赛落在三十至三十一日。同一天，PGL 布加勒斯特站揭开 CS2 新赛季，十六支队伍争夺一百万美元奖金池，这是休赛期阵容大洗牌后的第一场大赛，赛程至一月二十四日。",
+        "## 一月二十七日那一晚：欧冠十八场同时开打，巴西也重新开踢",
+        "全月最尖锐的一个晚上是一月二十七日。欧冠联赛阶段在十九至二十日与二十七日进行第七、八轮，赛制让收官夜格外动荡：前八名直接晋级十六强，第九至二十四名进入淘汰附加赛，二十五至三十六名直接出局。最后一晚十八场比赛同时开打，排名随着每一粒进球实时翻动，一支球队可能在几分钟内于直接晋级、附加赛与出局之间来回摆荡。巴西足球也在同一段时间重新启动：一月二十四日的巴西超级杯由二〇二六年巴西甲级联赛冠军弗拉门戈对上二〇二六年巴西杯冠军帕尔梅拉斯，而新一季巴西甲级联赛在一月二十七日开踢，一直打到十二月一日。",
+        "## 布加勒斯特之后没有空档，顶级 CS2 直接打进二月",
+        "连月底都不肯安静下来。IEM 克拉科夫站一月二十七日开打，距离 PGL 布加勒斯特站结束只隔三天，二十四支队伍争夺一百二十五万美元，赛程至二月七日，季后赛二月四至七日在 TAURON 竞技场进行。这意味着顶级 CS2 从一月中旬到二月初几乎不间断，还与澳网决赛、女子超级板球联赛的收尾阶段重叠。换句话说，观众的注意力整个一月都没有重置的机会：二〇二七年的一月不是热身月，而是把一整个赛季的密度压进四个星期，想跟上的人得仔细挑晚上——因为有好几个晚上，所有事情同时发生。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/melbet-partners-affiliates-sporting-events-january\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/38851244/"
   },
   {
     "slug": "a-game-of-cat-and-mouse-the-growing-risks-ai-poses-for-gambling",
@@ -1932,7 +2138,7 @@ window.ARTICLES_DATA = [
         "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/betby-world-chess-betting-partnership\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
       ],
       "zh-TW": [
-        "西洋棋在投注市場長期只有精英賽事。少數頂級錦標賽偶爾會出現在運動博彩平台上，但這項運動一直缺少常規賽曆、穩定盤口，以及足以讓業者信任的賽事來源；沒有這些條件，短暫關注很難變成長期產品。BETBY 與 World Chess 如今簽署合作備忘錄，計畫以長期獨家合作，把更多西洋棋賽事帶進投注市場，試圖補上這塊缺口。",
+        "西洋棋在投注市場長期只有精英賽事。少數頂級錦標賽偶爾會出現在運動博彩平台上，但這項運動一直缺少常規賽曆、穩定盤口，以及足以讓業者信任的賽事來源；沒有這些條件，短暫關注很難變成長期產品。BETBY 與 World Chess 如今簽署合作備忘錄，計畫以長期獨家合作，把更多西洋棋賽事帶進投注市場，試圖補上這塊缺口。這是總部設於馬爾他的 BETBY 近期在西洋棋領域的又一步；它先前與棋王卡爾森合作推出「Keep Changing the Game」計畫，如今要把賽事供應給旗下數百家合作夥伴。BETBY 執行長佩爾佐夫斯基說，西洋棋在投注市場潛力龐大，但前提是技術、穩定的賽曆，以及對賽事誠信的信任。",
         "## 從少數精英賽，走向全年常規日曆",
         "合作初期將以 World Chess 自辦的實體錦標賽與特別線上賽事為主，BETBY 負責提供賠率，並把賽事上架給旗下運動博彩合作夥伴。之後若能擴大，符合 World Chess 公平競賽標準的西洋棋聯盟與其他主辦方賽事，也有機會納入。這個順序很重要：運動博彩平台無法只靠幾場相隔甚遠的明星賽事，建立一個可靠品類；它需要反覆出現的賽程、投注者能逐漸熟悉的賽制，以及讓交易團隊有信心定價的連續性。因此，雙方目標不是辦一場大型展示，而是建立全年常規賽事日曆，讓平台能持續上架。BETBY 執行長 Leonid Pertsovskiy 認為，西洋棋投注潛力巨大，但必須具備正確技術、穩定日曆，以及對賽事誠信的信任。",
         "## 誠信不是附加品，而是產品本身",
@@ -1942,7 +2148,7 @@ window.ARTICLES_DATA = [
         "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/betby-world-chess-betting-partnership\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "国际象棋在投注市场长期只有精英赛事。少数顶级锦标赛偶尔会出现在体育博彩平台上，但这项运动一直缺少常规赛历、稳定盘口，以及足以让运营商信任的赛事来源；没有这些条件，短暂关注很难变成长期产品。BETBY 与 World Chess 如今签署合作备忘录，计划以长期独家合作，把更多国际象棋赛事带进投注市场，试图补上这块缺口。",
+        "国际象棋在投注市场长期只有精英赛事。少数顶级锦标赛偶尔会出现在体育博彩平台上，但这项运动一直缺少常规赛历、稳定盘口，以及足以让运营商信任的赛事来源；没有这些条件，短暂关注很难变成长期产品。BETBY 与 World Chess 如今签署合作备忘录，计划以长期独家合作，把更多国际象棋赛事带进投注市场，试图补上这块缺口。这是总部设于马耳他的 BETBY 近期在国际象棋领域的又一步；它此前与棋王卡尔森合作推出“Keep Changing the Game”计划，如今要把赛事供应给旗下数百家合作伙伴。BETBY 首席执行官佩尔佐夫斯基说，国际象棋在投注市场潜力庞大，但前提是技术、稳定的赛历，以及对赛事诚信的信任。",
         "## 从少数精英赛，走向全年常规日历",
         "合作初期将以 World Chess 自办的线下锦标赛与特别线上赛事为主，BETBY 负责提供赔率，并把赛事上架给旗下体育博彩合作伙伴。之后若能扩大，符合 World Chess 公平竞赛标准的国际象棋联盟与其他主办方赛事，也有机会纳入。这个顺序很重要：体育博彩平台无法只靠几场相隔甚远的明星赛事，建立一个可靠品类；它需要反复出现的赛程、投注者能逐渐熟悉的赛制，以及让交易团队有信心定价的连续性。因此，双方目标不是办一场大型展示，而是建立全年常规赛事日历，让平台能持续上架。BETBY 首席执行官 Leonid Pertsovskiy 认为，国际象棋投注潜力巨大，但必须具备正确技术、稳定日历，以及对赛事诚信的信任。",
         "## 诚信不是附加品，而是产品本身",
@@ -1952,7 +2158,10 @@ window.ARTICLES_DATA = [
         "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/betby-world-chess-betting-partnership\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
       ]
     },
-    "imageCredit": "https://www.pexels.com/photo/4114595/"
+    "imageCredit": "https://www.pexels.com/photo/4114595/",
+    "redirectFrom": [
+      "betby-signs-world-chess-deal-to-boost-the-sport-s-expansion"
+    ]
   },
   {
     "slug": "play-n-go-enters-uae-via-play971-the-only-licensed-operator",
