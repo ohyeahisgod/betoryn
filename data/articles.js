@@ -780,6 +780,186 @@ window.ARTICLES_DATA = [
     "imageCredit": "https://www.pexels.com/photo/person-using-a-blue-calculator-5900186/"
   },
   {
+    "slug": "man-utd-s-january-signings-need-mentality-for-a-relegation-battle",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-20",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Man Utd's January signings need 'mentality for a relegation battle'",
+      "zh-TW": "Man Utd's January signings need 'mentality for a relegation battle'",
+      "zh-CN": "Man Utd's January signings need 'mentality for a relegation battle'"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.",
+      "zh-TW": "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.",
+      "zh-CN": "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too."
+    },
+    "body": {
+      "en": [
+        "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "new-zealand-declare-to-set-up-thrilling-finish-v-australia",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-20",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/12705128/pexels-photo-12705128.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "New Zealand declare to set up thrilling finish v Australia",
+      "zh-TW": "New Zealand declare to set up thrilling finish v Australia",
+      "zh-CN": "New Zealand declare to set up thrilling finish v Australia"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "New Zealand are eyeing a famous win against Australia in Adelaide after setting the hosts a target of 351 on the final day of the second Test.",
+      "zh-TW": "New Zealand are eyeing a famous win against Australia in Adelaide after setting the hosts a target of 351 on the final day of the second Test.",
+      "zh-CN": "New Zealand are eyeing a famous win against Australia in Adelaide after setting the hosts a target of 351 on the final day of the second Test."
+    },
+    "body": {
+      "en": [
+        "New Zealand are eyeing a famous win against Australia in Adelaide after setting the hosts a target of 351 on the final day of the second Test.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "New Zealand are eyeing a famous win against Australia in Adelaide after setting the hosts a target of 351 on the final day of the second Test.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "New Zealand are eyeing a famous win against Australia in Adelaide after setting the hosts a target of 351 on the final day of the second Test.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "ksa-faces-7-93m-deficit-in-2027-and-needs-6-6m-a-year-more-from-2028",
+    "category": "slots-games",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-20",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/8412720/pexels-photo-8412720.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://casinobeats.com/2026/12/20/ksa-faces-e7-93m-deficit-in-2027-and-plans-higher-operator-fees-from-2028/",
+    "sourceName": "CasinoBeats",
+    "tags": [
+      "slots-games"
+    ],
+    "title": {
+      "en": "Ksa faces €7.93m deficit in 2027 and needs €6.6m a year more from 2028",
+      "zh-TW": "Ksa faces €7.93m deficit in 2027 and needs €6.6m a year more from 2028",
+      "zh-CN": "Ksa faces €7.93m deficit in 2027 and needs €6.6m a year more from 2028"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "The Dutch regulator's first fully published budget shows its levy income falling as deposit limits and tax rises shrink the licensed market. Operators face higher fees from 2028 and closer checks on money laundering, minors and game design in 2027. The post...",
+      "zh-TW": "The Dutch regulator's first fully published budget shows its levy income falling as deposit limits and tax rises shrink the licensed market. Operators face higher fees from 2028 and closer checks on money laundering, minors and game design in 2027. The post...",
+      "zh-CN": "The Dutch regulator's first fully published budget shows its levy income falling as deposit limits and tax rises shrink the licensed market. Operators face higher fees from 2028 and closer checks on money laundering, minors and game design in 2027. The post..."
+    },
+    "body": {
+      "en": [
+        "The Dutch regulator's first fully published budget shows its levy income falling as deposit limits and tax rises shrink the licensed market. Operators face higher fees from 2028 and closer checks on money laundering, minors and game design in 2027. The post Ksa faces €7.93m deficit in 2027 and needs €6.6m a year more from 2028 appeared first on CasinoBeats .",
+        "<div class=\"article-callout\">Reference: <a href=\"https://casinobeats.com/2026/12/20/ksa-faces-e7-93m-deficit-in-2027-and-plans-higher-operator-fees-from-2028/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats original report →</a></div>"
+      ],
+      "zh-TW": [
+        "The Dutch regulator's first fully published budget shows its levy income falling as deposit limits and tax rises shrink the licensed market. Operators face higher fees from 2028 and closer checks on money laundering, minors and game design in 2027. The post Ksa faces €7.93m deficit in 2027 and needs €6.6m a year more from 2028 appeared first on CasinoBeats .",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://casinobeats.com/2026/12/20/ksa-faces-e7-93m-deficit-in-2027-and-plans-higher-operator-fees-from-2028/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "The Dutch regulator's first fully published budget shows its levy income falling as deposit limits and tax rises shrink the licensed market. Operators face higher fees from 2028 and closer checks on money laundering, minors and game design in 2027. The post Ksa faces €7.93m deficit in 2027 and needs €6.6m a year more from 2028 appeared first on CasinoBeats .",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://casinobeats.com/2026/12/20/ksa-faces-e7-93m-deficit-in-2027-and-plans-higher-operator-fees-from-2028/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "pochettino-was-once-his-protection-now-arteta-is-the-benchmark",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-19",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Pochettino was once his 'protection', now Arteta is the benchmark",
+      "zh-TW": "Pochettino was once his 'protection', now Arteta is the benchmark",
+      "zh-CN": "Pochettino was once his 'protection', now Arteta is the benchmark"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Mikel Arteta has overseen a big transformation at Arsenal since taking charge in his first managerial role seven years ago, but what lies ahead for the Spaniard?",
+      "zh-TW": "Mikel Arteta has overseen a big transformation at Arsenal since taking charge in his first managerial role seven years ago, but what lies ahead for the Spaniard?",
+      "zh-CN": "Mikel Arteta has overseen a big transformation at Arsenal since taking charge in his first managerial role seven years ago, but what lies ahead for the Spaniard?"
+    },
+    "body": {
+      "en": [
+        "Mikel Arteta has overseen a big transformation at Arsenal since taking charge in his first managerial role seven years ago, but what lies ahead for the Spaniard?",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Mikel Arteta has overseen a big transformation at Arsenal since taking charge in his first managerial role seven years ago, but what lies ahead for the Spaniard?",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Mikel Arteta has overseen a big transformation at Arsenal since taking charge in his first managerial role seven years ago, but what lies ahead for the Spaniard?",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
     "slug": "atlantic-city-pilot-extension-bill-heads-to-governor-after-quick-tri",
     "category": "online-casino",
     "featured": false,
