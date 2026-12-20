@@ -785,9 +785,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-20",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/4747325/pexels-photo-4747325.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o",
     "sourceName": "BBC Sport",
@@ -796,8 +796,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "England begin Fleming era with statement win in South Africa",
-      "zh-TW": "England begin Fleming era with statement win in South Africa",
-      "zh-CN": "England begin Fleming era with statement win in South Africa"
+      "zh-CN": "弗莱明时代首战赢218分，英格兰在约翰内斯堡先声夺人",
+      "zh-TW": "佛萊明時代首戰就贏218分，英格蘭在約翰尼斯堡先聲奪人"
     },
     "kicker": {
       "en": "LATEST",
@@ -805,24 +805,49 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a statement win in the first Test against South Africa.",
-      "zh-TW": "England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a statement win in the first Test against South Africa.",
-      "zh-CN": "England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a statement win in the first Test against South Africa."
+      "en": "England beat South Africa by 218 runs at The Wanderers to lead the series 1-0, surviving Temba Bavuma's 81 and a Johannesburg storm in Stephen Fleming's first Test as head coach.",
+      "zh-CN": "英格兰在流浪者球场以218分击败南非，三场系列赛先以1比0领先；斯蒂芬·弗莱明执教首场测试赛，既熬过巴武马的81分，也躲过约翰内斯堡的雷雨。",
+      "zh-TW": "英格蘭在流浪者球場以218分擊敗南非，三場系列賽先以1比0領先；史蒂芬・佛萊明執教首場測試賽，既熬過巴武馬的81分，也躲過約翰尼斯堡的雷雨。"
     },
     "body": {
       "en": [
-        "England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a statement win in the first Test against South Africa.",
+        "When the storm arrived, England still needed four wickets. By deep into the final session on day four, the margin was settled at 218 runs. In Stephen Fleming's first Test as head coach, England went to The Wanderers in Johannesburg and outplayed the world champions, South Africa, on one of the most intimidating grounds in the game. Captain Joe Root had labelled his side underdogs beforehand; they now lead the three-match series 1-0 and can seal it in Pretoria, starting on Boxing Day.",
+        "## 372 against 150: the gap opened on day one",
+        "The shape of the match was set early. England made 372, Ben Duckett's 94 holding the top half together even while Anrich Nortje kept dragging them back with 6 for 75. South Africa replied with only 150, Sonny Baker taking 3 for 18, and the hosts were left owing a debt on their own ground. A first-innings collapse does not stay in one day: it narrows every choice that follows, forcing the side chasing the game to take risks while the side in front can pick its moments.",
+        "England declared at 328 for 8, Root's unbeaten 148 acting as the anchor. Nortje added three more wickets, but he could not stop the target climbing to a notional 551. What kept England honest on the fourth morning was the overnight score: South Africa 160 for 2, Ackerman unbeaten on 108. Survive one more session and 551 stops meaning impossible and starts meaning a calculation about time — and weather is always Johannesburg's least reasonable variable.",
+        "## A yorker for Ackerman, and Bavuma's 81",
+        "Ackerman announced himself with a six apiece off Gus Atkinson and Ollie Robinson, and Robinson answered immediately with a yorker that pinned the left-hander stone dead on 124. A Baker lifter accounted for Wiaan Mulder, and South Africa's resistance gathered around captain Temba Bavuma. He dug in with Ryan Rickelton and Lhuan-dre Pretorius, who batted with a broken thumb in a modified glove and is out of the rest of the series. Bavuma fell to Atkinson for 81 on the stroke of tea, at which point rain and lightning arrived with England still needing four wickets.",
+        "That dismissal deserves its own line. South Africa tried to waste time, Bavuma fended at Atkinson, and England only got the decision because wicketkeeper Jordan Cox called for the review. The first win of a new era rarely turns on one moment of genius; it turns on a whole side staying awake for details like that. After the rain, Atkinson held a sharp caught-and-bowled off Kagiso Rabada, Robinson found the edges of Marco Jansen and Simon Harmer, and South Africa's last five wickets fell for 30 runs. They were bowled out for 332, Atkinson finishing with 4 for 51 and Robinson 3 for 69.",
+        "## Three first-choice players missing, and a more complete win",
+        "Set in context, the result weighs even more. England were without Jacob Bethell, Josh Tongue and Jamie Smith, and are still finding their way under Fleming and Root; even so, they now have seven wins in their past 12 Tests in South Africa. Runs for Harry Brook would still be welcome, but patience, tactical discipline and durability through bad weather are exactly what a new coach wants to establish first. For Bavuma, this was only a third defeat in 17 matches as captain, and he was let down by his bowlers on the first morning. Jansen and Rabada will surely be better in Pretoria — so on Boxing Day England must prove this way of winning can be repeated.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a statement win in the first Test against South Africa.",
+        "雷雨來臨時，英格蘭還差四個三柱門；等到第四天最後一個時段深處，比分板終於定格在218分。這不是一場靠最後一波衝刺偷來的勝利，而是史蒂芬・佛萊明接掌英格蘭後的第一場測試賽，就在約翰尼斯堡流浪者球場把世界冠軍南非壓在身下。隊長喬・魯特賽前把自己的球隊稱為弱勢一方，結果三場系列賽先以1比0領先，節禮日在普利托利亞的第二場就有機會直接封王。",
+        "## 372分與150分，第一天就拉開的距離",
+        "這場球的骨架其實很早就搭好。英格蘭第一局372分，本・達克特94分撐起上半段，儘管安里希・諾特耶以6個三柱門只失75分不斷把人拉回來，總分仍然夠厚。南非回敬的卻只有150分，桑尼・貝克3個三柱門失18分，讓主隊在自己的主場先欠下一大筆債。測試賽最殘酷的地方就在這裡：第一局的崩盤不會只影響一天，它會把後面每一局的選擇都變窄，追分的人必須冒險，領先的人卻可以慢慢挑時機。",
+        "英格蘭第二局328分8人出局宣告結束，魯特148分不敗是那一局的錨。諾特耶再拿3個三柱門，卻擋不住目標被推高到551分。數字看起來像天險，但真正讓英格蘭第四天一早不敢鬆懈的，是南非隔夜160分2人出局，阿克曼108分不敗還站在場上。只要再撐過一個時段，551分就會從「不可能」慢慢變成「要算還剩多少時間」，而天氣永遠是約翰尼斯堡最不講理的變數。",
+        "## 阿克曼的約克球，與巴武馬的81分",
+        "阿克曼先用兩記六分球向格斯・阿特金森與奧利・羅賓遜示威，羅賓遜隨即以一記約克球回敬，把這位左打者釘在原地，124分就此停住。貝克的短球再解決維安・穆爾德，南非的抵抗於是集中到隊長坦巴・巴武馬身上。他與瑞安・里克爾頓、拇指骨折還戴著改裝手套上場的盧安-德雷・普雷托里烏斯一起拖時間；普雷托里烏斯確定缺席系列賽餘下比賽，卻在這一局把身體先借給了球隊。巴武馬81分出局於阿特金森，時間正好卡在茶歇前，雷雨與閃電隨即抵達，英格蘭還需要四個三柱門。",
+        "那個出局本身也值得記一筆：南非試圖消耗時間，巴武馬對阿特金森的球做出閃躲式的碰觸，英格蘭是靠守門員喬丹・考克斯喊出複審才拿到判定。新時代的第一場勝利，往往不是靠某個天才瞬間，而是靠這種全隊都還醒著的細節。雨停之後，阿特金森接殺自己投出的球解決卡吉索・拉巴達，羅賓遜再讓馬可・揚森與西蒙・哈默留下邊緣，南非最後五個三柱門只換來30分，332分全隊出局，阿特金森4個三柱門失51分、羅賓遜3個失69分。",
+        "## 少了三名主力，贏法反而更完整",
+        "把這場勝利放回脈絡，份量還會再重一點。英格蘭在約翰尼斯堡少了雅各布・貝瑟爾、喬許・湯格與傑米・史密斯三名第一選擇，球隊同時還在適應佛萊明與魯特的新組合；即便如此，他們在南非近12場測試賽已經贏下7場。哈里・布魯克的得分仍然是待補的一課，說明這支球隊離完成品還遠，但第一場就展現出耐心、戰術紀律與熬過壞天氣的耐力，正是新教練最想先建立的東西。對巴武馬而言，這只是他17場隊長任期內的第三場敗仗，問題更多出在第一天早上投手群沒有把局面壓住；揚森與拉巴達在普利托利亞幾乎肯定會投得更好，所以節禮日那一場，英格蘭要證明的不是自己能贏一次，而是這套贏法能不能再複製一次。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a statement win in the first Test against South Africa.",
+        "雷雨来临时，英格兰还差四个三柱门；等到第四天最后一个时段深处，比分牌终于定格在218分。这不是一场靠最后一波冲刺偷来的胜利，而是斯蒂芬·弗莱明接掌英格兰后的第一场测试赛，就在约翰内斯堡流浪者球场把世界冠军南非压在身下。队长乔·鲁特赛前把自己的球队称为弱势一方，结果三场系列赛先以1比0领先，节礼日在比勒陀利亚的第二场就有机会直接封王。",
+        "## 372分与150分，第一天就拉开的距离",
+        "这场球的骨架其实很早就搭好。英格兰第一局372分，本·达克特94分撑起上半段，尽管安里希·诺特耶以6个三柱门只失75分不断把人拉回来，总分仍然够厚。南非回敬的却只有150分，桑尼·贝克3个三柱门失18分，让主队在自己的主场先欠下一大笔债。测试赛最残酷的地方就在这里：第一局的崩盘不会只影响一天，它会把后面每一局的选择都变窄，追分的人必须冒险，领先的人却可以慢慢挑时机。",
+        "英格兰第二局328分8人出局宣告结束，鲁特148分不败是那一局的锚。诺特耶再拿3个三柱门，却挡不住目标被推高到551分。数字看起来像天险，但真正让英格兰第四天一早不敢松懈的，是南非隔夜160分2人出局，阿克曼108分不败还站在场上。只要再撑过一个时段，551分就会从“不可能”慢慢变成“要算还剩多少时间”，而天气永远是约翰内斯堡最不讲理的变数。",
+        "## 阿克曼的约克球，与巴武马的81分",
+        "阿克曼先用两记六分球向格斯·阿特金森与奥利·罗宾逊示威，罗宾逊随即以一记约克球回敬，把这位左打者钉在原地，124分就此停住。贝克的短球再解决维安·穆尔德，南非的抵抗于是集中到队长坦巴·巴武马身上。他与瑞安·里克尔顿、拇指骨折还戴着改装手套上场的卢安-德雷·普雷托里乌斯一起拖时间；普雷托里乌斯确定缺席系列赛余下比赛，却在这一局把身体先借给了球队。巴武马81分出局于阿特金森，时间正好卡在茶歇前，雷雨与闪电随即抵达，英格兰还需要四个三柱门。",
+        "那个出局本身也值得记一笔：南非试图消耗时间，巴武马对阿特金森的球做出闪躲式的碰触，英格兰是靠守门员乔丹·考克斯喊出复审才拿到判定。新时代的第一场胜利，往往不是靠某个天才瞬间，而是靠这种全队都还醒着的细节。雨停之后，阿特金森接杀自己投出的球解决卡吉索·拉巴达，罗宾逊再让马可·扬森与西蒙·哈默留下边缘，南非最后五个三柱门只换来30分，332分全队出局，阿特金森4个三柱门失51分、罗宾逊3个失69分。",
+        "## 少了三名主力，赢法反而更完整",
+        "把这场胜利放回脉络，份量还会再重一点。英格兰在约翰内斯堡少了雅各布·贝瑟尔、乔什·汤格与杰米·史密斯三名第一选择，球队同时还在适应弗莱明与鲁特的新组合；即便如此，他们在南非近12场测试赛已经赢下7场。哈里·布鲁克的得分仍然是待补的一课，说明这支球队离完成品还远，但第一场就展现出耐心、战术纪律与熬过坏天气的耐力，正是新教练最想先建立的东西。对巴武马而言，这只是他17场队长任期内的第三场败仗，问题更多出在第一天早上投手群没有把局面压住；扬森与拉巴达在比勒陀利亚几乎肯定会投得更好，所以节礼日那一场，英格兰要证明的不是自己能赢一次，而是这套赢法能不能再复制一次。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/4747325/"
   },
   {
     "slug": "scratch-golfer-drayton-reaches-third-round-on-debut",
@@ -830,9 +855,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-20",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/36663499/pexels-photo-36663499.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1400&h=800",
+    "image": "https://images.pexels.com/photos/2423222/pexels-photo-2423222.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/darts/articles/cwx22yn6jdzeo",
     "sourceName": "BBC Sport",
@@ -841,8 +866,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Scratch golfer Drayton reaches third round on debut",
-      "zh-TW": "Scratch golfer Drayton reaches third round on debut",
-      "zh-CN": "Scratch golfer Drayton reaches third round on debut"
+      "zh-CN": "放下高尔夫球杆的20岁德雷顿，连赢六局闯进世锦赛第三轮",
+      "zh-TW": "放下高爾夫球桿的20歲德雷頓，連贏六局闖進世錦賽第三輪"
     },
     "kicker": {
       "en": "LATEST",
@@ -850,24 +875,49 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Jack Drayton's decision to pursue a career in darts over golf continues to be vindicated with a stunning win over Jeffrey de Graaf to reach the third round of the PDC World Championship.",
-      "zh-TW": "Jack Drayton's decision to pursue a career in darts over golf continues to be vindicated with a stunning win over Jeffrey de Graaf to reach the third round of the PDC World Championship.",
-      "zh-CN": "Jack Drayton's decision to pursue a career in darts over golf continues to be vindicated with a stunning win over Jeffrey de Graaf to reach the third round of the PDC World Championship."
+      "en": "Jack Drayton, the 20-year-old scratch golfer and part-time greenkeeper, reeled off six straight legs to beat Jeffrey de Graaf 3-2 and reach the PDC World Championship third round on debut.",
+      "zh-CN": "20岁的杰克·德雷顿是零差点高尔夫球手、兼职球场草皮管理员；他在亚历山大宫连赢六局，以3比2击败世界排名40的德格拉夫，首次参赛就打进PDC世锦赛第三轮。",
+      "zh-TW": "20歲的傑克・德雷頓是零差點高爾夫球手、兼職球場草皮管理員；他在亞歷山大宮連贏六局，以3比2擊敗世界排名40的德格拉夫，首度參賽就打進PDC世錦賽第三輪。"
     },
     "body": {
       "en": [
-        "Jack Drayton's decision to pursue a career in darts over golf continues to be vindicated with a stunning win over Jeffrey de Graaf to reach the third round of the PDC World Championship.",
+        "Some choices take years to judge. Jack Drayton's took two matches to start answering back. The 20-year-old from Lancashire was set to travel to the United States to pursue a golf career; instead he put down his clubs and picked up a set of arrows. On Sunday afternoon at Alexandra Palace he beat Sweden's Jeffrey de Graaf 3-2, making it two wins from two on his PDC World Championship debut and reaching the third round. Behind for most of the match, he then reeled off six legs in a row to turn the contest on its head.",
+        "## From the Fleetwood fairways to the Ally Pally stage",
+        "Drayton's story lands because it is not the usual production line. He works part-time as a greenkeeper at Fleetwood Golf Club and plays golf off scratch, which means the golf road was a genuine option he walked away from, not a dead end. The crossover is less strange than it sounds: aiming, breathing, repeating one motion under pressure — both sports train the same skill. The difference is time. Golf gives you minutes to think about the next shot; darts gives you seconds, and an Alexandra Palace crowd does not wait.",
+        "His ranking says this is no pure fairytale either. Drayton is sixth on the PDC Development Tour, and he had already dumped 25th seed Cameron Menzies out in the first round. In round two, experience and ranking were on the other side: de Graaf is the world number 40. The classic debutant's mistake is to treat the first-round upset as the job done, then doubt everything when the second match turns. Drayton did the opposite, saying afterwards that after the second set he told himself the match was still in his hands.",
+        "## Behind for most of it, then six legs that rewrote the script",
+        "For long stretches the rhythm belonged to de Graaf. Drayton trailed for the majority of the match, down in sets, in what looked like a textbook lesson for a newcomer: the man in front holds his throw, takes no risks, and lets the clock do the work. The cruelty of darts is that the player behind must first hold, then wait for a crack that may never come. When Drayton's moment arrived, it arrived suddenly — six consecutive legs, from chaser to closer, and the 3-2 scoreline was settled. Six straight legs means breaking your opponent's throw again and again; in this short early format, that dismantles a psychological defence piece by piece.",
+        "## What a 99.12 average tells you",
+        "Judged on story alone, Drayton is a likeable newcomer. Judged on numbers, he is a serious opponent. A three-dart average of 99.12 belongs in any round of this tournament, and scoring that heavily keeps his finishing distances short. For a world number 40 like de Graaf there is no shame in losing to a near-hundred average; for Drayton, the point is that the level was not a first-round flash but something he produced twice in a row. The label every debutant fears is one good match. He has already torn that label half off.",
+        "His third-round opponent will be the winner of Beau Greaves against Gabriel Clemens, and neither road is kind: Greaves is the last woman standing here and in form, Clemens a seasoned German campaigner. But for a 20-year-old who not long ago was planning a golf career in America, reaching the point where every next opponent is a hard draw is itself evidence the choice was right. Darts never lacks talent. What it lacks is players who trail for most of a match and still believe it is in their hands. On Sunday, Drayton showed everyone exactly that.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/darts/articles/cwx22yn6jdzeo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Jack Drayton's decision to pursue a career in darts over golf continues to be vindicated with a stunning win over Jeffrey de Graaf to reach the third round of the PDC World Championship.",
+        "有些選擇要過很多年才知道對不對，傑克・德雷頓的選擇只用了兩場比賽就開始給答案。原本要去美國追逐高爾夫生涯的他，放下球桿、拿起飛鏢；週日下午在亞歷山大宮，這位20歲的蘭開夏年輕人以3比2擊敗瑞典選手傑弗里・德格拉夫，首度登上PDC世界錦標賽舞台就連贏兩場，闖進第三輪。更醒目的不是晉級本身，而是他贏球的方式：大部分時間落後，然後連下六局，把整場比賽翻了過來。",
+        "## 從弗利特伍德的草皮，到亞歷山大宮的舞台",
+        "德雷頓的故事之所以好聽，是因為它不是那種從小被體系一路推上來的路線。他是弗利特伍德高爾夫俱樂部的兼職草皮管理員，本身是零差點的高爾夫球手——也就是說，高爾夫那條路並不是走不通才放棄，而是真的有機會，他卻選擇了飛鏢。這種跨界在飛鏢場上其實不罕見：瞄準、呼吸、在壓力下重複同一個動作，兩種運動練的都是把心跳壓回可控範圍的本事。差別只在於，高爾夫給你幾分鐘想下一桿，飛鏢只給你幾秒鐘，而亞歷山大宮的觀眾不會等你。",
+        "他的排名也說明這不是純粹的灰姑娘故事。德雷頓在PDC發展巡迴賽排第六，首輪就把25號種子卡梅倫・門齊斯淘汰出局；到了第二輪，對手換成世界排名40的德格拉夫，經驗與排名都站在對面。首秀選手最容易在這種比賽裡犯的錯，是把首輪的爆冷當成已經完成任務，第二場一落後就開始懷疑自己。德雷頓恰好相反：他賽後談到，第二盤結束後他告訴自己，這場球還在自己手裡。",
+        "## 落後大半場，六局連下改寫劇本",
+        "比賽前段的節奏確實屬於德格拉夫。德雷頓大部分時間在追趕比分，盤數一度落後，場面看起來像典型的「新人學費」：對手穩穩守住自己的發球局，領先的人不需要做任何冒險的事。飛鏢比賽的殘酷在於，落後方每一局都得先守住、再等對方露出破綻，而破綻可能整晚都不出現。德雷頓等到的那一刻來得很突然——他連贏六局，從追趕者直接變成收尾的人，3比2的盤數就這樣定格。連下六局意味著不只是自己守住，還連續破掉對手的局，這在短盤制的世錦賽前段幾乎等於把對手的心理防線整段拆掉。",
+        "## 99.12的平均分，說明了什麼",
+        "如果只看故事，德雷頓是個討喜的新人；看數字，他是個真材實料的對手。全場三鏢平均99.12分，這個水準放在世錦賽任何一輪都不會是陪襯。平均分高代表他的得分鏢穩定壓在高分區，留給自己結鏢的距離就短，壓力自然小一截。對德格拉夫這種排名40的選手來說，輸給平均近百分的對手並不丟人；對德雷頓而言，重要的是這種水準不是首輪曇花一現，而是連續兩場都拿得出來。首秀選手最怕的標籤是「一場好球」，他現在至少已經把標籤撕掉一半。",
+        "第三輪的對手將是博・格里夫斯與加布里埃爾・克萊門斯之間的勝者，兩條路都不好走：格里夫斯是本屆僅存的女將、狀態正熱，克萊門斯則是經驗老到的德國好手。但對一個幾年前還在想著去美國打高爾夫、平日在球場修草皮的20歲年輕人來說，能走到「下一關對誰都難打」這一步，本身就已經是選擇被驗證的證據。飛鏢場上從來不缺天賦，缺的是落後大半場還相信比賽在自己手裡的人；週日下午，德雷頓把這件事做給了所有人看。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/darts/articles/cwx22yn6jdzeo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Jack Drayton's decision to pursue a career in darts over golf continues to be vindicated with a stunning win over Jeffrey de Graaf to reach the third round of the PDC World Championship.",
+        "有些选择要过很多年才知道对不对，杰克·德雷顿的选择只用了两场比赛就开始给答案。原本要去美国追逐高尔夫生涯的他，放下球杆、拿起飞镖；周日下午在亚历山大宫，这位20岁的兰开夏年轻人以3比2击败瑞典选手杰弗里·德格拉夫，首次登上PDC世界锦标赛舞台就连赢两场，闯进第三轮。更醒目的不是晋级本身，而是他赢球的方式：大部分时间落后，然后连下六局，把整场比赛翻了过来。",
+        "## 从弗利特伍德的草皮，到亚历山大宫的舞台",
+        "德雷顿的故事之所以好听，是因为它不是那种从小被体系一路推上来的路线。他是弗利特伍德高尔夫俱乐部的兼职草皮管理员，本身是零差点的高尔夫球手——也就是说，高尔夫那条路并不是走不通才放弃，而是真的有机会，他却选择了飞镖。这种跨界在飞镖场上其实不罕见：瞄准、呼吸、在压力下重复同一个动作，两种运动练的都是把心跳压回可控范围的本事。差别只在于，高尔夫给你几分钟想下一杆，飞镖只给你几秒钟，而亚历山大宫的观众不会等你。",
+        "他的排名也说明这不是纯粹的灰姑娘故事。德雷顿在PDC发展巡回赛排第六，首轮就把25号种子卡梅伦·门齐斯淘汰出局；到了第二轮，对手换成世界排名40的德格拉夫，经验与排名都站在对面。首秀选手最容易在这种比赛里犯的错，是把首轮的爆冷当成已经完成任务，第二场一落后就开始怀疑自己。德雷顿恰好相反：他赛后谈到，第二盘结束后他告诉自己，这场球还在自己手里。",
+        "## 落后大半场，六局连下改写剧本",
+        "比赛前段的节奏确实属于德格拉夫。德雷顿大部分时间在追赶比分，盘数一度落后，场面看起来像典型的“新人学费”：对手稳稳守住自己的发球局，领先的人不需要做任何冒险的事。飞镖比赛的残酷在于，落后方每一局都得先守住、再等对方露出破绽，而破绽可能整晚都不出现。德雷顿等到的那一刻来得很突然——他连赢六局，从追赶者直接变成收尾的人，3比2的盘数就这样定格。连下六局意味着不只是自己守住，还连续破掉对手的局，这在短盘制的世锦赛前段几乎等于把对手的心理防线整段拆掉。",
+        "## 99.12的平均分，说明了什么",
+        "如果只看故事，德雷顿是个讨喜的新人；看数字，他是个真材实料的对手。全场三镖平均99.12分，这个水准放在世锦赛任何一轮都不会是陪衬。平均分高代表他的得分镖稳定压在高分区，留给自己结镖的距离就短，压力自然小一截。对德格拉夫这种排名40的选手来说，输给平均近百分的对手并不丢人；对德雷顿而言，重要的是这种水准不是首轮昙花一现，而是连续两场都拿得出来。首秀选手最怕的标签是“一场好球”，他现在至少已经把标签撕掉一半。",
+        "第三轮的对手将是博·格里夫斯与加布里埃尔·克莱门斯之间的胜者，两条路都不好走：格里夫斯是本届仅存的女将、状态正热，克莱门斯则是经验老到的德国好手。但对一个几年前还在想着去美国打高尔夫、平日在球场修草皮的20岁年轻人来说，能走到“下一关对谁都难打”这一步，本身就已经是选择被验证的证据。飞镖场上从来不缺天赋，缺的是落后大半场还相信比赛在自己手里的人；周日下午，德雷顿把这件事做给了所有人看。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/darts/articles/cwx22yn6jdzeo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/2423222/"
   },
   {
     "slug": "man-utd-s-january-signings-need-mentality-for-a-relegation-battle",
