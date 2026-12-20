@@ -785,9 +785,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-19",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/7594177/pexels-photo-7594177.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/20263434/pexels-photo-20263434.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://igamingbusiness.com/finance/ac-pilot-extension-2/",
     "sourceName": "iGaming Business",
@@ -796,8 +796,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Atlantic City PILOT extension bill heads to governor after quick trip through legislature",
-      "zh-TW": "Atlantic City PILOT extension bill heads to governor after quick trip through legislature",
-      "zh-CN": "Atlantic City PILOT extension bill heads to governor after quick trip through legislature"
+      "zh-CN": "大西洋城赌场税制延期过关，九家赌场集体税单只差州长签字",
+      "zh-TW": "大西洋城賭場稅制延期過關，九家賭場集體稅單只差州長簽字"
     },
     "kicker": {
       "en": "LATEST",
@@ -805,24 +805,58 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "The framework governing property tax totals for Atlantic City casinos is a signature away from a five-year extension.",
-      "zh-TW": "The framework governing property tax totals for Atlantic City casinos is a signature away from a five-year extension.",
-      "zh-CN": "The framework governing property tax totals for Atlantic City casinos is a signature away from a five-year extension."
+      "en": "New Jersey lawmakers have passed a five-year extension of Atlantic City's casino PILOT programme, raising the revenue thresholds so the nine casinos' collective bill lands at $110 million rather than $120 million.",
+      "zh-CN": "新泽西州议会两院通过大西洋城赌场 PILOT 税制五年延期，并抬高营收门槛，让九家赌场的集体税单落在 1.1 亿美元，而非旧制的 1.2 亿美元。",
+      "zh-TW": "新澤西州議會兩院通過大西洋城賭場 PILOT 稅制五年延期，並抬高營收門檻，讓九家賭場的集體稅單落在 1.1 億美元，而非舊制的 1.2 億美元。"
     },
     "body": {
       "en": [
-        "The framework governing property tax totals for Atlantic City casinos is a signature away from a five-year extension.",
+        "Atlantic City's nine casinos are one signature away from knowing their property tax bill for the next five years. Both chambers of the New Jersey legislature voted on Thursday to pass A5916, extending the payment-in-lieu-of-taxes (PILOT) programme for five more years, and the bill now sits with Governor Mikie Sherrill. With the current programme set to expire on 31 December, the vote removed the biggest uncertainty two weeks before the deadline.",
+        "PILOT replaces nine property-tax assessments with one collective bill tiered by prior-year gross gaming revenue. Enacted in 2016 and amended in 2021 to exclude iGaming and online sports betting, it still prices tax off bricks-and-mortar business, not phones.",
+        "## 72-2 and 37-1: a ten-day trip through Trenton",
+        "Introduced on 7 December, A5916 cleared both chambers ten days later, 72-2 in the Assembly and 37-1 in the Senate. That speed is the message: lawmakers chose PILOT over a lapse, not over a perfect tax code. Expiry would restore traditional assessments and the appeal-and-delay cycle that nearly bankrupted Atlantic City in the mid-2010s.",
+        "Senate sponsor John Burzichelli pointed to reliable revenue, protection against steep resident property-tax rises, and continued investment. Mayor Marty Small argued it stabilises city finances, keeps casinos out of assessment appeals, and ensures city debt keeps being paid. For a fiscally stressed resort city, predictability is the product being bought.",
+        "## Higher thresholds, and a $10 million difference",
+        "The extension is not a straight renewal. Under the old tiers, the collective bill was $100 million for GGR under $2.3 billion, $110 million between $2.3 billion and $2.9 billion, and $120 million above $2.9 billion. The new law lifts those bands to $2.5 billion, $2.5 billion to $3.5 billion, and above $3.5 billion. The effect is immediate: with GGR projected to eclipse $2.9 billion, the old framework would have triggered the $120 million top tier, while the new one lands in the middle, putting the 2027 collective bill at $110 million.",
+        "That $10 million gap is the negotiation's price tag. Supporters say a lower bill buys certainty and investment; critics ask whether raising land-based thresholds gives away too much when online revenue is already excluded. Both can be true: PILOT buys an end to refighting the valuation war yearly, not the lowest possible tax.",
+        "## A revitalization fund ties part of the money to the city",
+        "The bill also creates the Atlantic City Revitalization Fund, directing part of casino tax revenue to infrastructure and economic development, managed by the city's Department of Community Affairs, the state Economic Development Authority and the Casino Reinvestment Development Authority. Beyond plugging the budget, does casino money visibly return to streets, facilities and jobs? The fund's results will be the deal's most concrete test.",
+        "Opposition has shrunk, not vanished. County Executive Dennis Levinson has long argued PILOT shifted an outsized burden to Atlantic County, which sued the state in 2017. The state settled for $15 million in April 2025; Levinson says county taxpayers gained close to $59 million from the challenge. A collective bill looks simple until city, county and schools divide it.",
+        "The pen is now the governor's. A signature gives Atlantic City five years of certainty and casinos a predictable, cheaper bill; no signature revives the assessment-appeal battlefield on 31 December. The votes have written the political conclusion. What remains is proving stable revenue buys revitalization.",
         "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/finance/ac-pilot-extension-2/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
       ],
       "zh-TW": [
-        "The framework governing property tax totals for Atlantic City casinos is a signature away from a five-year extension.",
+        "大西洋城九家賭場未來五年的稅單，現在只剩一個簽名。新澤西州議會兩院週四通過 A5916 號法案，將賭場的「代替稅款繳納」（PILOT）制度再延長五年，法案已送交州長 Mikie Sherrill 簽署。現行制度原定 12 月 31 日到期，這次表決等於在截止日前兩週，先把最關鍵的不確定性從桌面上拿走。",
+        "PILOT 把九家賭場地產稅合併成一張集體稅單，依前一年博彩總收入（GGR）分級，而非逐家估值課稅。制度 2016 年實施，2021 年修訂排除線上博彩與線上運彩收入；決定稅單的，仍是實體賭場生意，不是手機裡的生意。",
+        "## 72比2、37比1：十天走完的立法路",
+        "A5916 在 12 月 7 日提出，十天後完成兩院表決：眾議院 72 比 2、參議院 37 比 1。這種速度本身就是訊息——議員選的不是完美稅制，而是不要讓舊制 12 月 31 日失效。一旦失效，賭場回到傳統估值，年年上訴、拖延付款的舊循環，正是 2010 年代中期把大西洋城逼近破產的局面。",
+        "參議院提案人 John Burzichelli 的理由很直白：穩定稅收、避免居民地產稅陡升、鼓勵投資。市長 Marty Small 也支持，認為制度能穩定市府五年財政、避免賭場回到估值上訴，並確保市政債務持續償付。對財政長期吃緊的賭城來說，「可預測」本身就是價值。",
+        "## 門檻抬高之後，1.1億與1.2億的差距",
+        "延期不是原封不動地續約，門檻被整體抬高。舊制下，GGR 低於 23 億美元時集體稅單為 1 億美元，23 億至 29 億美元之間為 1.1 億，超過 29 億則跳到 1.2 億；新法把三個級距改為 25 億美元以下、25 億至 35 億美元、以及 35 億美元以上。級距一拉寬，效果立刻顯現：GGR 預計將突破 29 億美元，依舊制會觸發 1.2 億美元的最高級距，依新制則落在中間級，2027 年的集體稅單為 1.1 億美元。",
+        "這 1,000 萬美元差距是談判的價格標籤：支持者說較低稅單換來確定性與投資意願，質疑者則問，線上收入已排除計算，門檻再抬高是否讓得太多。兩說都成立——PILOT 買的不是最低稅額，而是不必年年重打估值官司。",
+        "## 復興基金：把一部分稅款綁回城市",
+        "新法也設立「大西洋城復興基金」，把一部分賭場稅收指定用於基礎建設與經濟發展，由市府社區事務部門、州經濟發展局與賭場再投資發展局共同管理。它試圖回答老問題：賭場繳的錢，除了填補預算，有沒有回到街道、設施與就業上？基金的成果，將是檢驗這筆交易最具體的標準。",
+        "反對聲浪只是被壓到最小。大西洋郡郡長 Dennis Levinson 自始批評 PILOT 把不成比例稅負轉嫁郡政府，郡政府 2017 年更提告州政府；多年訴訟後，州政府 2025 年 4 月以 1,500 萬美元和解，Levinson 稱郡納稅人因此多拿回接近 5,900 萬美元。集體稅單看似簡單，錢在市、郡與學校間怎麼分，從來不簡單。",
+        "現在球在州長桌上。簽字，大西洋城得到五年確定性，賭場得到算得出來、也更便宜的稅單；不簽，12 月 31 日就會把所有人推回估值上訴戰場。兩院票數已寫好政治結論，剩下的是證明：穩定稅收真的能換來復興。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/finance/ac-pilot-extension-2/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "The framework governing property tax totals for Atlantic City casinos is a signature away from a five-year extension.",
+        "大西洋城九家赌场未来五年的税单，现在只剩一个签名。新泽西州议会两院周四通过 A5916 号法案，将赌场的“代替税款缴纳”（PILOT）制度再延长五年，法案已送交州长 Mikie Sherrill 签署。现行制度原定 12 月 31 日到期，这次表决等于在截止日前两周，先把最关键的不确定性从桌面上拿走。",
+        "PILOT 把九家赌场房产税合并成一张集体税单，按上一年博彩总收入（GGR）分级，而非逐家估值征税。制度 2016 年实施，2021 年修订排除线上博彩与线上体育博彩收入；决定税单的，仍是实体赌场生意，不是手机里的生意。",
+        "## 72比2、37比1：十天走完的立法路",
+        "A5916 在 12 月 7 日提出，十天后完成两院表决：众议院 72 比 2、参议院 37 比 1。这种速度本身就是信息——议员选的不是完美税制，而是不要让旧制 12 月 31 日失效。一旦失效，赌场回到传统估值，年年上诉、拖延付款的旧循环，正是 2010 年代中期把大西洋城逼近破产的局面。",
+        "参议院提案人 John Burzichelli 的理由很直白：稳定税收、避免居民房产税陡升、鼓励投资。市长 Marty Small 也支持，认为制度能稳定市政府五年财政、避免赌场回到估值上诉，并确保市政债务持续偿付。对财政长期吃紧的赌城来说，“可预测”本身就是价值。",
+        "## 门槛抬高之后，1.1亿与1.2亿的差距",
+        "延期不是原封不动地续约，门槛被整体抬高。旧制下，GGR 低于 23 亿美元时集体税单为 1 亿美元，23 亿至 29 亿美元之间为 1.1 亿，超过 29 亿则跳到 1.2 亿；新法把三个级距改为 25 亿美元以下、25 亿至 35 亿美元、以及 35 亿美元以上。级距一拉宽，效果立刻显现：GGR 预计将突破 29 亿美元，按旧制会触发 1.2 亿美元的最高级距，按新制则落在中间级，2027 年的集体税单为 1.1 亿美元。",
+        "这 1,000 万美元差距是谈判的价格标签：支持者说较低税单换来确定性与投资意愿，质疑者则问，线上收入已排除计算，门槛再抬高是否让得太多。两说都成立——PILOT 买的不是最低税额，而是不必年年重打估值官司。",
+        "## 复兴基金：把一部分税款绑回城市",
+        "新法也设立“大西洋城复兴基金”，把一部分赌场税收指定用于基础设施与经济发展，由市政府社区事务部门、州经济发展局与赌场再投资发展局共同管理。它试图回答老问题：赌场缴的钱，除了填补预算，有没有回到街道、设施与就业上？基金的成果，将是检验这笔交易最具体的标准。",
+        "反对声浪只是被压到最小。大西洋县县长 Dennis Levinson 自始批评 PILOT 把不成比例税负转嫁县政府，县政府 2017 年更起诉州政府；多年诉讼后，州政府 2025 年 4 月以 1,500 万美元和解，Levinson 称县纳税人因此多拿回接近 5,900 万美元。集体税单看似简单，钱在市、县与学校间怎么分，从来不简单。",
+        "现在球在州长桌上。签字，大西洋城得到五年确定性，赌场得到算得出来、也更便宜的税单；不签，12 月 31 日就会把所有人推回估值上诉战场。两院票数已写好政治结论，剩下的是证明：稳定税收真的能换来复兴。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/finance/ac-pilot-extension-2/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/20263434/"
   },
   {
     "slug": "gakpo-nets-twice-as-liverpool-beat-spurs-to-keep-pressure-on-top-two",
