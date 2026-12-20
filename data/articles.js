@@ -780,6 +780,51 @@ window.ARTICLES_DATA = [
     "imageCredit": "https://www.pexels.com/photo/person-using-a-blue-calculator-5900186/"
   },
   {
+    "slug": "atlantic-city-pilot-extension-bill-heads-to-governor-after-quick-tri",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-19",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/7594177/pexels-photo-7594177.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://igamingbusiness.com/finance/ac-pilot-extension-2/",
+    "sourceName": "iGaming Business",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Atlantic City PILOT extension bill heads to governor after quick trip through legislature",
+      "zh-TW": "Atlantic City PILOT extension bill heads to governor after quick trip through legislature",
+      "zh-CN": "Atlantic City PILOT extension bill heads to governor after quick trip through legislature"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "The framework governing property tax totals for Atlantic City casinos is a signature away from a five-year extension.",
+      "zh-TW": "The framework governing property tax totals for Atlantic City casinos is a signature away from a five-year extension.",
+      "zh-CN": "The framework governing property tax totals for Atlantic City casinos is a signature away from a five-year extension."
+    },
+    "body": {
+      "en": [
+        "The framework governing property tax totals for Atlantic City casinos is a signature away from a five-year extension.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/finance/ac-pilot-extension-2/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
+      ],
+      "zh-TW": [
+        "The framework governing property tax totals for Atlantic City casinos is a signature away from a five-year extension.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/finance/ac-pilot-extension-2/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "The framework governing property tax totals for Atlantic City casinos is a signature away from a five-year extension.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/finance/ac-pilot-extension-2/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
     "slug": "gakpo-nets-twice-as-liverpool-beat-spurs-to-keep-pressure-on-top-two",
     "category": "sports-betting",
     "featured": false,
