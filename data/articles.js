@@ -785,9 +785,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-19",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/35898730/pexels-photo-35898730.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo",
     "sourceName": "BBC Sport",
@@ -796,8 +796,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
-      "zh-TW": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
-      "zh-CN": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two"
+      "zh-CN": "夏天追不到的人梅开二度，加克波让热刺在安菲尔德吃尽苦头",
+      "zh-TW": "夏天追不到的人連進兩球，加克波讓熱刺在安菲爾德嚐到苦果"
     },
     "kicker": {
       "en": "LATEST",
@@ -805,24 +805,55 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly contested fixture, to move third in the Premier League.",
-      "zh-TW": "Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly contested fixture, to move third in the Premier League.",
-      "zh-CN": "Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly contested fixture, to move third in the Premier League."
+      "en": "Cody Gakpo, chased by Tottenham in the summer and then squeezed by Barcola's arrival, scored twice in Liverpool's 2-1 win at Anfield to lift them third.",
+      "zh-CN": "夏天被热刺追逐、又因巴尔科拉加盟被挤下顺位的加克波，在安菲尔德梅开二度，帮助利物浦2比1击败热刺升至第三。",
+      "zh-TW": "夏天被熱刺追逐、又因巴爾科拉到來被擠下順位的加克波，在安菲爾德梅開二度，助利物浦2比1擊敗熱刺升上第三。"
     },
     "body": {
       "en": [
-        "Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly contested fixture, to move third in the Premier League.",
+        "There is a particular cruelty in losing to the player you tried to buy. Tottenham chased Cody Gakpo in the summer, did not get him, and then watched the forward pushed down Liverpool's pecking order by Barcola's arrival decide this match almost on his own. His two goals gave Liverpool a 2-1 win at Anfield on Saturday and lifted them to third.",
+        "## The summer target who keeps punishing Spurs",
+        "Gakpo now has seven goals in 11 appearances against Tottenham in all competitions, the joint-most he has scored against a single opponent, level with West Ham. The timing made it sting more. These were his first league goals since the opening weekend, after injury setbacks and Barcola's presence had complicated his route into the side. Yet with six shots, four dribbles and a crucial clearance, he was involved at both ends.",
+        "His opener in the 37th minute showed why Spurs wanted him. Taking Wirtz's pass, he drove past Tonali and Van Hecke and finished low past Kinsky. It was not a tap-in created for him, but a forward manufacturing separation, then choosing the far corner before the goalkeeper could set himself.",
+        "## Wirtz opens the door, Barcola shuts it",
+        "Tottenham refused to fold. James Maddison equalised in the 55th minute from Kudus's assist, helped by a kind bounce off Jacquet before dinking the ball over Alisson. Tel then saw a deflected effort force a stunning save from Alisson, Frimpong hit the bar at the other end, and Spurs had a penalty appeal when Udogie went down under minimal contact from Barcola. It was not given.",
+        "The numbers underlined how little separated them. Spurs had 53 per cent possession to Liverpool's 47, Liverpool led 21-18 on shots and 7-6 on target, and corners finished 7-5 to the hosts. This was not control; it was exchange, with both sides creating enough to believe the next goal belonged to them.",
+        "It belonged, again, to Gakpo. In the 83rd minute Barcola crossed to the back post and Gakpo headed in, even though Kinsky got a hand to it. The irony layered itself neatly: the arrival who had pushed Gakpo down the order supplied the winner for the player Spurs had chased, against Spurs themselves. De Zerbi's side were left with a third straight defeat in all competitions, sitting 12th and nine points behind Liverpool.",
+        "## Maddison's spark, Anfield's scrutiny",
+        "For Liverpool, the relief carried context. Their home form under Iraola had drawn scrutiny after winning only three of their first eight home league games, so a late winner at Anfield mattered beyond the points. Yet Maddison's equaliser and Tel's near-miss were reminders that the margin remains thin. Liverpool are third, two points behind second-placed Manchester City and five behind leaders Arsenal, who still have a game in hand against Manchester United on Sunday. Pressure, in other words, is real but provisional.",
+        "That is why Boxing Day at Hull feels larger than a routine trip. Win there and Liverpool keep the top two looking over their shoulders into the new year; slip, and this Gakpo night becomes a stirring footnote rather than a turning point. For now, the forward Tottenham could not sign has given his own club the loudest possible reason to keep him central, even with Barcola competing for the same attacking space.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly contested fixture, to move third in the Premier League.",
+        "輸給自己夏天想買卻買不到的人，滋味總是特別難受。熱刺今夏追逐加克波未果，週六在安菲爾德，眼睜睜看著這名因巴爾科拉到來而被擠下利物浦順位的前鋒，幾乎以一己之力決定比賽。加克波梅開二度，助利物浦2比1獲勝升上第三，也讓熱刺只能對著最熟悉的對手吞下苦果。",
+        "## 熱刺最怕遇見的那個加克波",
+        "加克波對熱刺各項賽事11次出賽已攻入7球，與對西漢姆聯並列他對單一對手最多的進球紀錄。光是這項數據已夠刺眼，時機更讓人難堪。這是他自開季首週以來首度在聯賽進球，其間傷勢反覆打斷節奏，巴爾科拉的加入又讓他的出場順位更不穩定。狀態本該還在調整的人，卻踢得如此果斷：全場6次射門、4次盤帶，還有一次關鍵解圍，攻守兩端都留下身影。",
+        "第37分鐘的首開紀錄，正說明熱刺為何想要他。加克波接應維爾茨傳球，強行突破托納利與范赫克，低射越過金斯基破網。這不是隊友餵到嘴邊的機會，而是前鋒靠力量與變向自己撕開空間，在門將站穩之前就把球送進遠角。射門選擇乾脆，整段推進也沒有多餘動作。",
+        "## 維爾茨開門，巴爾科拉關門",
+        "熱刺並未就此倒下。第55分鐘，庫杜斯助攻，麥迪遜得球後球在雅凱身上出現友善彈跳，他順勢挑射越過阿利松扳平。之後特爾的折射迫使阿利松做出驚人撲救，另一端弗林蓬則擊中橫樑；烏多吉在與巴爾科拉輕微接觸後倒地索要點球，未獲判罰。比賽始終懸在細線之上，誰都沒有真正把主動權握牢。這樣的拉鋸也讓最後十分鐘的每一次傳中都帶著重量，任何一次盯人鬆動，都足以改寫整晚的走向。",
+        "數據也印證差距之小。熱刺控球率53%對47%佔優，利物浦射門21比18、射正7比6領先，角球7比5。這不是一方掌控全場，而是你來我往的交換，雙方都創造了足以相信下一球屬於自己的機會。",
+        "而下一球，又屬於加克波。第83分鐘，巴爾科拉傳中至後柱，加克波頭槌破門，金斯基雖碰到球仍無法阻止。諷刺在此層層疊加：把加克波擠下順位的新援，助攻夏天追逐他的球隊對手完成絕殺。德澤爾比的熱刺吞下各項賽事三連敗，排名第12，落後利物浦9分。",
+        "## 麥迪遜的火花，與安菲爾德的檢視",
+        "對利物浦而言，這場勝利的意義不止三分。伊拉奧拉帶隊下，他們前8場主場聯賽只贏3場，主場表現備受檢視，安菲爾德的絕殺因此格外解壓。但麥迪遜的扳平與特爾的險些破門也提醒眾人，差距依然薄如紙。利物浦升上第三，落後第二名曼城2分、榜首阿森納5分，而阿森納週日對曼聯還少賽一場。所謂施壓，成立，卻仍帶著但書。",
+        "正因如此，節禮日作客赫爾城不只是例行行程。贏下來，利物浦能讓前兩名帶著壓力跨年；一旦失手，這個屬於加克波的夜晚就只會成為動人的註腳，而非轉捩點。至少此刻，這名熱刺簽不下的人，已用最響亮的方式提醒自家球隊：他仍該站在舞台中央。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly contested fixture, to move third in the Premier League.",
+        "输给自己夏天想买却买不到的人，滋味总是格外难受。热刺今夏追逐加克波未果，周六在安菲尔德，眼睁睁看着这名因巴尔科拉加盟而被挤下利物浦顺位的前锋，几乎凭一己之力决定比赛。加克波梅开二度，帮助利物浦2比1获胜升至第三，也让热刺只能对着最熟悉的对手吞下苦果。",
+        "## 热刺最怕碰到的那个加克波",
+        "加克波对阵热刺各项赛事11次出场已打进7球，与对阵西汉姆联并列他面对单一对手最多的进球纪录。光是这项数据已经够刺眼，时机更让人难堪。这是他自开季首轮以来首次在联赛进球，其间伤病反复打断节奏，巴尔科拉的到来又让他的出场顺位更不稳定。本该还在找状态的人，却踢得如此果断：全场6次射门、4次过人，还有一次关键解围，攻防两端都留下身影。",
+        "第37分钟的首开纪录，正说明热刺为何想要他。加克波接应维尔茨的传球，强行突破托纳利与范赫克，低射越过金斯基破门。这不是队友送到嘴边的机会，而是前锋靠力量与变向自己撕开空间，在门将站稳之前就把球送进远角。射门选择干脆，整段推进也没有多余动作。",
+        "## 维尔茨开门，巴尔科拉关门",
+        "热刺并没有就此倒下。第55分钟，库杜斯送出助攻，麦迪逊得球后皮球在雅凯身上出现友善折射，他顺势挑射越过阿利松扳平。此后特尔的折射迫使阿利松做出惊人扑救，另一端弗林蓬则击中横梁；乌多吉在与巴尔科拉轻微接触后倒地索要点球，未获判罚。比赛始终悬在一线之间，谁都没有真正把主动权握牢。这样的拉锯也让最后阶段的每一次传中都带着分量，任何一次盯人松动，都足以改写整晚的走势。",
+        "数据也印证了差距之小。热刺控球率53%对47%占优，利物浦射门21比18、射正7比6领先，角球7比5。这不是一方掌控全场，而是你来我往的对攻，双方都创造了足以相信下一球属于自己的机会。",
+        "而下一球，又属于加克波。第83分钟，巴尔科拉传中至后点，加克波头球破门，金斯基虽然碰到球仍无法阻止。讽刺在此层层叠加：把加克波挤下顺位的新援，助攻夏天追逐他的球队对手完成绝杀。德泽尔比的热刺吞下各项赛事三连败，排名第12，落后利物浦9分。",
+        "## 麦迪逊的火花，与安菲尔德的审视",
+        "对利物浦而言，这场胜利的意义不止三分。伊拉奥拉带队下，他们前8个联赛主场只赢了3场，主场表现备受审视，安菲尔德的绝杀因此格外解压。但麦迪逊的扳平与特尔的险些破门也提醒众人，差距依然薄如纸。利物浦升至第三，落后第二名曼城2分、榜首阿森纳5分，而阿森纳周日对阵曼联还少赛一场。所谓施压，成立，却仍带着但书。",
+        "正因如此，节礼日客场挑战赫尔城不只是例行行程。赢下来，利物浦能让前两名带着压力跨年；一旦失手，这个属于加克波的夜晚就只会成为动人的注脚，而非转折点。至少此刻，这名热刺签不下的人，已经用最响亮的方式提醒自家球队：他仍该站在舞台中央。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/35898730/"
   },
   {
     "slug": "haaland-scores-twice-as-man-city-beat-hull-to-keep-pressure-on-arsen",
@@ -830,9 +861,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-19",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/11742808/pexels-photo-11742808.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/8497486/pexels-photo-8497486.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no",
     "sourceName": "BBC Sport",
@@ -841,8 +872,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal",
-      "zh-TW": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal",
-      "zh-CN": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal"
+      "zh-CN": "哈兰德两球本已锁定胜局，多纳鲁马86分钟送礼让曼城惊险守住2比1",
+      "zh-TW": "哈蘭德兩球本已鎖定勝局，唐納魯馬86分鐘送禮讓曼城驚險守住2比1"
     },
     "kicker": {
       "en": "LATEST",
@@ -850,24 +881,55 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Erling Haaland scores either side of half-time to give Manchester City just their second win in the Premier League in two months, with a 2-1 victory over Hull City at the Etihad to move to within three points of champions Arsenal at the top of the table.",
-      "zh-TW": "Erling Haaland scores either side of half-time to give Manchester City just their second win in the Premier League in two months, with a 2-1 victory over Hull City at the Etihad to move to within three points of champions Arsenal at the top of the table.",
-      "zh-CN": "Erling Haaland scores either side of half-time to give Manchester City just their second win in the Premier League in two months, with a 2-1 victory over Hull City at the Etihad to move to within three points of champions Arsenal at the top of the table."
+      "en": "Erling Haaland scored in each half as Manchester City beat Hull City 2-1 at the Etihad, but a late Gianluigi Donnarumma error turned a controlled afternoon into a frantic finish.",
+      "zh-CN": "哈兰德上下半场各进一球，曼城在主场2比1击败赫尔城；但多纳鲁马第86分钟送礼，让原本受控的比赛在最后阶段险象环生。",
+      "zh-TW": "哈蘭德上下半場各進一球，曼城在主場2比1擊敗赫爾城；但唐納魯馬第86分鐘送禮，讓原本受控的比賽在最後階段險象環生。"
     },
     "body": {
       "en": [
-        "Erling Haaland scores either side of half-time to give Manchester City just their second win in the Premier League in two months, with a 2-1 victory over Hull City at the Etihad to move to within three points of champions Arsenal at the top of the table.",
+        "For 85 minutes, Manchester City looked in control. Then Gianluigi Donnarumma dawdled on the ball, passed it straight to substitute Ilyas Ansah, and the Etihad spent the closing minutes watching a comfortable win turn frantic. City still beat Hull City 2-1 on Saturday, yet Erling Haaland's authority contrasted with one careless touch that nearly undid the afternoon. That split personality defined the match: authority for most of it, anxiety once the margin narrowed.",
+        "This was only City's second league win in their last nine games, across two months. Enzo Maresca's team moved to 31 points from 16 matches and stayed second, within three points of leaders Arsenal, who play Manchester United on Sunday. The finish warned that control without a third goal remains fragile. For a team trying to rebuild momentum, the points carried weight beyond the single afternoon.",
+        "## The 42nd-minute header that needed the goal line",
+        "Haaland's opener arrived in the 42nd minute. He met Joško Gvardiol's cross with a header, Konstantinos Tzolakis clawed at the ball, and Enzo Fernández put in the rebound, but goal-line technology confirmed Haaland's header had already crossed. It was his 14th league goal of the season, his 150th Premier League goal contribution, and he has now scored against every Premier League side he has faced. The milestone underlined how central Haaland remains to City's attacking identity and their title pursuit.",
+        "Gvardiol saw an effort cleared off the line by Matt Crooks, while Iliman Ndiaye fluffed his finish after Haaland nodded the ball down. A penalty check in the 53rd minute, for Crooks holding Haaland, was overturned because Haaland had pulled Crooks's shirt first, so that route to 2-0 disappeared. It was a small episode, but it kept Hull alive longer than City would have wanted.",
+        "## Ndiaye, Fernández and the back-post finish on 76 minutes",
+        "In the 76th minute, Ndiaye picked out Fernández, whose low cross travelled to the back post, where Haaland slid in to finish. It was his 15th league goal, making him the first player to reach that mark this season. After the overturned penalty and earlier misses, City finally had a deserved cushion. The finish rewarded patience rather than forcing the issue through crowded central areas.",
+        "Hull could clear one effort off the line, survive Ndiaye's miss and benefit from the VAR decision, yet Haaland still decided the key moments. Two precise involvements were enough to build a winning lead. Hull's resistance was real, but resistance alone could not answer that level of penalty-box timing.",
+        "## Donnarumma's 86th-minute gift and a three-point gap",
+        "Donnarumma's error in the 86th minute handed Ansah a goal and revived Hull. Benjamin Mendy came within inches of turning in Paddy McNair's cross, and Ayyoub Bouaddi then had a stoppage-time goal ruled out because Antoine Semenyo was offside. City survived, but a two-goal lead had become a test of nerve. The Etihad relief at full time was therefore mixed with an unmistakable sense of warning.",
+        "City did the essential work: Haaland delivered twice, the points kept them second, and Arsenal now carry the next move on Sunday. Yet Maresca saw how close dropped points had been. With Newcastle visiting on Boxing Day, December 26, before a trip to Everton on December 29, City need that early authority to last. The next two fixtures will test whether this was a turning point or merely a narrow escape.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Erling Haaland scores either side of half-time to give Manchester City just their second win in the Premier League in two months, with a 2-1 victory over Hull City at the Etihad to move to within three points of champions Arsenal at the top of the table.",
+        "前85分鐘，曼城踢得像一支重新找回控制力的球隊；到了第86分鐘，唐納魯馬在門前處理球過於拖沓，直接把球傳給替補上場的安薩，伊蒂哈德球場的氣氛瞬間從安心變成緊繃。曼城最終仍在週六以2比1擊敗赫爾城，但這場比賽的兩種面貌非常鮮明：哈蘭德用兩次關鍵觸球建立優勢，一次漫不經心的失誤卻差點讓整場努力付諸流水。",
+        "這份緊張感並非小題大作，因為這只是曼城近9場聯賽、近兩個月以來的第2場勝利。馬雷斯卡的球隊16戰累積31分，守住第2名，與榜首兵工廠只差3分；兵工廠將在週日迎戰曼聯。積分榜給了曼城應有的回報，最後幾分鐘卻提醒他們，沒有第3球的控制，始終脆弱得經不起一次失誤。",
+        "## 第42分鐘頭球越線　科技確認哈蘭德破門",
+        "哈蘭德的第1球出現在第42分鐘，也展現他即使射門不算乾淨，仍能決定比賽的價值。他接應格瓦迪奧爾的傳中頭球攻門，措拉基斯奮力把球撥出，恩佐・費爾南德斯隨即補射入網，但門線科技確認哈蘭德的頭球早已整體越線。這是他本季第14個聯賽進球，也是他在英超的第150次直接參與進球；更特別的是，他面對過的每一支英超球隊，都曾被他攻破球門。",
+        "在打破僵局之前，曼城其實已多次接近得分。格瓦迪奧爾的射門被克魯克斯在門線上解圍，恩迪亞耶接到哈蘭德頭球擺渡後也未能把握機會。下半場第53分鐘，場上又出現一段插曲：克魯克斯拉住哈蘭德，裁判原本檢查是否判罰12碼，最後因哈蘭德先拉扯克魯克斯球衣而推翻判罰，曼城擴大比分的捷徑就此消失。",
+        "## 第76分鐘低傳後點　哈蘭德滑射完成梅開二度",
+        "曼城最後靠一次更俐落的配合拿到第2球。第76分鐘，恩迪亞耶找到恩佐・費爾南德斯，後者低傳送往後點，哈蘭德及時滑射破門。這是他本季第15個聯賽進球，也讓他成為本季第一位達到15球的球員。這次進攻並不複雜，時機卻十分重要：在12碼被推翻、多次機會落空之後，曼城終於取得與場面控制相稱的保險分。",
+        "哈蘭德的兩球，也劃出了施壓與兌現之間的差距。赫爾城可以門線解圍、躲過恩迪亞耶的失手，並從影像判決中受益，但只要哈蘭德出現在真正決定勝負的位置，防線仍必須承受最沉重的考驗。曼城不需要源源不絕的機會；一次攻擊格瓦迪奧爾的傳中、一次準時抵達後點，兩次精準參與便足以建立領先。",
+        "## 第86分鐘送禮之後　3分差距差點守不住",
+        "比賽尾聲完全改變了氣氛。唐納魯馬第86分鐘的失誤讓安薩輕鬆追回一球，也讓赫爾城重新相信奇蹟。門迪接應麥克奈爾的傳中，差幾吋就能把球送進門內；補時階段布阿迪的進球，則因塞梅尼奧越位在先被判無效。曼城驚險守住勝果，但這連串險情證明，兩球領先只要出現第一個錯誤，就可能迅速變成意志力的考驗。",
+        "因此，這場勝利應該分兩部分來看。曼城完成了最重要的工作：哈蘭德梅開二度，球隊守住第2名，並把壓力交給週日出賽的兵工廠。然而馬雷斯卡也看見，一場受控的主場勝利與失分之間，距離其實非常接近。曼城12月26日節禮日將在主場迎戰紐卡索，12月29日再作客艾佛頓；他們需要把前85分鐘的權威，延續到終場哨響為止。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Erling Haaland scores either side of half-time to give Manchester City just their second win in the Premier League in two months, with a 2-1 victory over Hull City at the Etihad to move to within three points of champions Arsenal at the top of the table.",
+        "前85分钟，曼城踢得像一支重新找回控制力的球队；到了第86分钟，多纳鲁马在门前处理球过于拖沓，直接把球传给替补上场的安萨，伊蒂哈德球场的气氛瞬间从安心变成紧绷。曼城最终仍在周六以2比1击败赫尔城，但这场比赛的两种面貌非常鲜明：哈兰德用两次关键触球建立优势，一次漫不经心的失误却差点让整场努力付诸流水。",
+        "这份紧张感并非小题大作，因为这只是曼城近9场联赛、近两个月以来的第2场胜利。马雷斯卡的球队16战累积31分，守住第2名，与榜首阿森纳只差3分；阿森纳将在周日迎战曼联。积分榜给了曼城应有的回报，最后几分钟却提醒他们，没有第3球的控制，始终脆弱得经不起一次失误。",
+        "## 第42分钟头球越线　科技确认哈兰德破门",
+        "哈兰德的第1球出现在第42分钟，也展现他即使射门不算干净，仍能决定比赛的价值。他接应格瓦迪奥尔的传中头球攻门，措拉基斯奋力把球拨出，恩佐·费尔南德斯随即补射入网，但门线科技确认哈兰德的头球早已整体越线。这是他本季第14个联赛进球，也是他在英超的第150次直接参与进球；更特别的是，他面对过的每一支英超球队，都曾被他攻破球门。",
+        "在打破僵局之前，曼城其实已多次接近得分。格瓦迪奥尔的射门被克鲁克斯在门线上解围，恩迪亚耶接到哈兰德头球摆渡后也未能把握机会。下半场第53分钟，场上又出现一段插曲：克鲁克斯拉住哈兰德，裁判原本检查是否判罚点球，最后因哈兰德先拉扯克鲁克斯球衣而推翻判罚，曼城扩大比分的捷径就此消失。",
+        "## 第76分钟低传后点　哈兰德滑射完成梅开二度",
+        "曼城最后靠一次更利落的配合拿到第2球。第76分钟，恩迪亚耶找到恩佐·费尔南德斯，后者低传送往后点，哈兰德及时滑射破门。这是他本季第15个联赛进球，也让他成为本季第一位达到15球的球员。这次进攻并不复杂，时机却十分重要：在点球被推翻、多次机会落空之后，曼城终于取得与场面控制相称的保险分。",
+        "哈兰德的两球，也划出了施压与兑现之间的差距。赫尔城可以门线解围、躲过恩迪亚耶的失手，并从视频判决中受益，但只要哈兰德出现在真正决定胜负的位置，防线仍必须承受最沉重的考验。曼城不需要源源不绝的机会；一次攻击格瓦迪奥尔的传中、一次准时抵达后点，两次精准参与便足以建立领先。",
+        "## 第86分钟送礼之后　3分差距差点守不住",
+        "比赛尾声完全改变了气氛。多纳鲁马第86分钟的失误让安萨轻松追回一球，也让赫尔城重新相信奇迹。门迪接应麦克奈尔的传中，差几英寸就能把球送进门内；补时阶段布阿迪的进球，则因塞梅尼奥越位在先被判无效。曼城惊险守住胜果，但这连串险情证明，两球领先只要出现第一个错误，就可能迅速变成意志力的考验。",
+        "因此，这场胜利应该分两部分来看。曼城完成了最重要的工作：哈兰德梅开二度，球队守住第2名，并把压力交给周日出赛的阿森纳。然而马雷斯卡也看见，一场受控的主场胜利与失分之间，距离其实非常接近。曼城12月26日节礼日将在主场迎战纽卡斯尔，12月29日再客场对阵埃弗顿；他们需要把前85分钟的权威，延续到终场哨响为止。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/8497486/"
   },
   {
     "slug": "barnes-scores-twice-as-newcastle-come-back-to-thrash-brentford",
@@ -875,9 +937,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-19",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/7821761/pexels-photo-7821761.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/32285250/pexels-photo-32285250.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/football/videos/cw7v2vjddpv5o",
     "sourceName": "BBC Sport",
@@ -886,8 +948,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Barnes scores twice as Newcastle come back to thrash Brentford",
-      "zh-TW": "Barnes scores twice as Newcastle come back to thrash Brentford",
-      "zh-CN": "Barnes scores twice as Newcastle come back to thrash Brentford"
+      "zh-TW": "凱萊赫31分鐘被罰下，巴恩斯兩球一助攻帶紐卡索4比1逆轉布倫特福德",
+      "zh-CN": "凯莱赫31分钟被罚下，巴恩斯两球一助攻带纽卡斯尔4比1逆转布伦特福德"
     },
     "kicker": {
       "en": "LATEST",
@@ -895,24 +957,55 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Harvey Barnes scores twice as Newcastle United come from behind to beat 10-man Brentford 4-1 at the Gtech Community Stadium in the Premier League.",
-      "zh-TW": "Harvey Barnes scores twice as Newcastle United come from behind to beat 10-man Brentford 4-1 at the Gtech Community Stadium in the Premier League.",
-      "zh-CN": "Harvey Barnes scores twice as Newcastle United come from behind to beat 10-man Brentford 4-1 at the Gtech Community Stadium in the Premier League."
+      "en": "Ouattara scored after four minutes and Brentford had second place in sight, but Kelleher's red card turned the afternoon and Harvey Barnes led Newcastle to a 4-1 win.",
+      "zh-TW": "烏阿塔拉開賽4分鐘先進球，布倫特福德一度看見第二名；凱萊赫被罰下後走勢翻轉，巴恩斯兩球一助攻帶紐卡索4比1逆轉。",
+      "zh-CN": "乌阿塔拉开赛4分钟先进球，布伦特福德一度看见第二名；凯莱赫被罚下后走势翻转，巴恩斯两球一助攻带纽卡斯尔4比1逆转。"
     },
     "body": {
       "en": [
-        "Harvey Barnes scores twice as Newcastle United come from behind to beat 10-man Brentford 4-1 at the Gtech Community Stadium in the Premier League.",
+        "Four minutes in, the afternoon at the Gtech Community Stadium was following Brentford's script almost exactly. Igor Thiago worked the ball into a dangerous area, Ouattara finished the move, and the hosts led Newcastle United 1-0. For a side that would have climbed to second in the Premier League with a win, it was more than an early goal: Newcastle had to chase, and Brentford could wait.",
+        "## Ouattara's fourth-minute goal put second place in reach",
+        "Brentford had no need to hurry after that. They had the lead, the home crowd and second place right in front of them. Newcastle were forced to push higher, move the ball faster and commit more men down the flanks, yet for the first half-hour they had not truly pinned the hosts back. The match still looked manageable for Brentford.",
+        "The turn came not from a goal but from a goalkeeper's rush. In the 31st minute Joelinton broke into space and Kelleher raced out, tripping him outside the box. The red card was immediate: Brentford would play almost an hour with ten men, without their starting goalkeeper. A team counting the points to second suddenly had to think only about protecting 1-0.",
+        "## Kelleher's red card, then Barnes three minutes later",
+        "Substitute goalkeeper Valdimarsson came on in a hurry, and his first test was the free-kick from that foul. In the 34th minute Hall ran over the ball as a dummy and Barnes bent his effort into the top corner for 1-1. Three minutes separated the dismissal from the equaliser. Brentford had no time to reorganise, and their lead and their extra man vanished in the same passage of play.",
+        "Half-time gave the hosts a breather but changed nothing about the numbers. Newcastle attacked the box straight after the restart, and in the 47th minute Barnes crossed for Joelinton to head in the goal that made it 2-1. The man Kelleher had tripped completed the turnaround himself, and the mood swung fully towards the visitors: Brentford now had to step out, and the space behind their defence would only grow.",
+        "## Three goals from the 47th to the 57th minute settled it",
+        "Four minutes later Ramsey played Barnes in, and he drove a low shot through Valdimarsson's legs for 3-1, his second goal. With his earlier assist, Barnes had been directly involved in Newcastle's first three goals. In the 57th minute Murphy set up Fernandez-Pardo, whose high finish made it 4-1, his third goal for the club after scoring twice against Ipswich Town last week.",
+        "Count from the red card and Newcastle scored four times in 26 minutes; count only from the restart and the three goals between the 47th and 57th minutes left Brentford no chance to steady themselves. Wissa later put the ball in the net against his former club, only for the effort to be ruled offside. Barnes now has eight Premier League goals this season, more than any other Newcastle player, and two goals plus an assist here underlined his weight in this attack.",
+        "On 26 December the two sides set off again in very different moods. Brentford travel to Ipswich Town with Kelleher suspended and Valdimarsson expected to start, this time with proper time to prepare. Newcastle host Manchester City, with Barnes's form their surest weapon, though the rhythm they found against ten men will need proving again.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/videos/cw7v2vjddpv5o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Harvey Barnes scores twice as Newcastle United come from behind to beat 10-man Brentford 4-1 at the Gtech Community Stadium in the Premier League.",
+        "第4分鐘，Gtech社區球場的下午幾乎是照主隊想要的劇本開始。伊戈爾·蒂亞戈把球送進危險地帶，烏阿塔拉跟進完成攻門，布倫特福德1比0領先紐卡索。對一支只要贏球就能升上英超第二名的球隊來說，這不只是早早領先，而是把壓力全部丟給客隊：紐卡索必須追，布倫特福德可以等。",
+        "## 第4分鐘的進球，差點把主隊送上第二",
+        "領先之後的布倫特福德並不急著把節奏拉快。主隊有比分、有主場氣氛，也知道三分的價值遠不止一場勝仗，積分榜第二的位置就在眼前。紐卡索則被迫把陣型往前推，傳球要更快，邊路要更敢壓上；只是上半場前半段，客隊的推進還沒有真正把主隊逼到牆角，比賽看起來仍在布倫特福德的掌控範圍內。",
+        "真正的轉折不在進球，而在一次出擊。第31分鐘，喬林頓獲得往前突破的空間，門將凱萊赫衝出禁區攔截，卻在禁區外絆倒對手。裁判直接出示紅牌，布倫特福德要在將近一小時裡少打一人，而且立刻失去先發門將。剛才還在盤算第二名的球隊，突然只能先想著如何守住1比0。",
+        "## 第31分鐘紅牌後，巴恩斯三分鐘就扳平",
+        "替補門將瓦爾迪馬爾松匆忙上場，第一個考驗就是那次犯規留下的自由球。第34分鐘，霍爾做了一個佯攻動作，巴恩斯隨後起腳，球繞過人牆直奔上角，瓦爾迪馬爾松只能看著比分變成1比1。從紅牌到扳平只隔三分鐘，布倫特福德連重新組織防線的時間都沒有，領先與人數優勢在同一個片段裡一起消失。",
+        "半場休息給了主隊喘息，卻沒有改變人數上的現實。紐卡索下半場一開局就把球送進禁區，第47分鐘巴恩斯從邊路傳中，喬林頓頭球破門，2比1。被凱萊赫絆倒的人親手完成反超，這一球也把比賽的氣氛徹底推向客隊：布倫特福德必須往外壓，防線身後的空檔只會愈來愈大。",
+        "## 47到57分鐘，三球把比賽帶走",
+        "四分鐘後，拉姆齊送出傳球，巴恩斯在禁區內低射，球從瓦爾迪馬爾松兩腿之間穿過入網，3比1。這是巴恩斯本場第二球，加上先前的助攻，他已經直接參與紐卡索前三個進球。第57分鐘，墨菲再把機會送到費爾南德斯-帕爾多腳下，後者高角度射門得手，比分擴大為4比1；這是他加盟後第三球，上週對伊普斯維奇才剛梅開二度。",
+        "從第31分鐘的紅牌算起，26分鐘內紐卡索連進四球；若只看下半場開局，47到57分鐘的三球幾乎沒有給布倫特福德任何重新站穩的機會。之後維薩面對老東家也曾把球送進網內，卻因越位被判無效，否則比分還會更難看。巴恩斯本季英超進球來到8球，是紐卡索隊內最多，這場兩球一助攻正好說明他現在在進攻端的份量。",
+        "12月26日的下一輪，兩隊要帶著完全不同的心情出發。布倫特福德作客伊普斯維奇，凱萊赫因停賽缺席，瓦爾迪馬爾松預計要頂上先發，這次他有完整的準備時間，卻也背著這場被連進四球的記憶。紐卡索則回到主場迎戰曼城，巴恩斯的狀態是他們最有把握的武器；只是面對少打一人的對手能踢出的節奏，到了那一天還得重新證明。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/videos/cw7v2vjddpv5o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Harvey Barnes scores twice as Newcastle United come from behind to beat 10-man Brentford 4-1 at the Gtech Community Stadium in the Premier League.",
+        "第4分钟，Gtech社区球场的下午几乎是照主队想要的剧本开始。伊戈尔·蒂亚戈把球送进危险地带，乌阿塔拉跟进完成攻门，布伦特福德1比0领先纽卡斯尔。对一支只要赢球就能升上英超第二名的球队来说，这不只是早早领先，而是把压力全部丢给客队：纽卡斯尔必须追，布伦特福德可以等。",
+        "## 第4分钟的进球，差点把主队送上第二",
+        "领先之后的布伦特福德并不急着把节奏拉快。主队有比分、有主场气氛，也知道三分的价值远不止一场胜仗，积分榜第二的位置就在眼前。纽卡斯尔则被迫把阵型往前推，传球要更快，边路要更敢压上；只是上半场前半段，客队的推进还没有真正把主队逼到墙角，比赛看起来仍在布伦特福德的掌控范围内。",
+        "真正的转折不在进球，而在一次出击。第31分钟，乔林顿获得往前突破的空间，门将凯莱赫冲出禁区拦截，却在禁区外绊倒对手。裁判直接出示红牌，布伦特福德要在将近一小时里少打一人，而且立刻失去先发门将。刚才还在盘算第二名的球队，突然只能先想着如何守住1比0。",
+        "## 第31分钟红牌后，巴恩斯三分钟就扳平",
+        "替补门将瓦尔迪马尔松匆忙上场，第一个考验就是那次犯规留下的任意球。第34分钟，霍尔做了一个佯攻动作，巴恩斯随后起脚，球绕过人墙直奔上角，瓦尔迪马尔松只能看着比分变成1比1。从红牌到扳平只隔三分钟，布伦特福德连重新组织防线的时间都没有，领先与人数优势在同一个片段里一起消失。",
+        "半场休息给了主队喘息，却没有改变人数上的现实。纽卡斯尔下半场一开局就把球送进禁区，第47分钟巴恩斯从边路传中，乔林顿头球破门，2比1。被凯莱赫绊倒的人亲手完成反超，这一球也把比赛的气氛彻底推向客队：布伦特福德必须往外压，防线身后的空档只会越来越大。",
+        "## 47到57分钟，三球把比赛带走",
+        "四分钟后，拉姆齐送出传球，巴恩斯在禁区内低射，球从瓦尔迪马尔松两腿之间穿过入网，3比1。这是巴恩斯本场第二球，加上先前的助攻，他已经直接参与纽卡斯尔前三个进球。第57分钟，墨菲再把机会送到费尔南德斯-帕尔多脚下，后者高角度射门得手，比分扩大为4比1；这是他加盟后第三球，上周对伊普斯维奇才刚梅开二度。",
+        "从第31分钟的红牌算起，26分钟内纽卡斯尔连进四球；若只看下半场开局，47到57分钟的三球几乎没有给布伦特福德任何重新站稳的机会。之后维萨面对老东家也曾把球送进网内，却因越位被判无效，否则比分还会更难看。巴恩斯本季英超进球来到8球，是纽卡斯尔队内最多，这场两球一助攻正好说明他现在在进攻端的分量。",
+        "12月26日的下一轮，两队要带着完全不同的心情出发。布伦特福德客场挑战伊普斯维奇，凯莱赫因停赛缺席，瓦尔迪马尔松预计要顶上先发，这次他有完整的准备时间，却也背着这场被连进四球的记忆。纽卡斯尔则回到主场迎战曼城，巴恩斯的状态是他们最有把握的武器；只是面对少打一人的对手能踢出的节奏，到了那一天还得重新证明。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/videos/cw7v2vjddpv5o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/32285250/"
   },
   {
     "slug": "emotional-root-leads-england-before-ackerman-ton",
