@@ -785,9 +785,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-20",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/12239377/pexels-photo-12239377.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do",
     "sourceName": "BBC Sport",
@@ -796,8 +796,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Man Utd's January signings need 'mentality for a relegation battle'",
-      "zh-TW": "Man Utd's January signings need 'mentality for a relegation battle'",
-      "zh-CN": "Man Utd's January signings need 'mentality for a relegation battle'"
+      "zh-CN": "普利斯：曼联一月引援需要保级战的心态",
+      "zh-TW": "普利斯：曼聯一月引援需要保級戰的心態"
     },
     "kicker": {
       "en": "LATEST",
@@ -805,24 +805,49 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.",
-      "zh-TW": "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.",
-      "zh-CN": "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too."
+      "en": "Tony Pulis says Manchester United's January signings must bring relegation-battle character, compactness and immediate bravery if Mauricio Pochettino's side are to climb out of the bottom three.",
+      "zh-CN": "托尼・普利斯认为，曼联一月引援必须带来保级战所需的心态、紧凑防守与即战力，波切蒂诺的球队才有机会脱离降级区。",
+      "zh-TW": "托尼・普利斯認為，曼聯一月引援必須帶來保級戰所需的心態、緊湊防守與即戰力，波切蒂諾的球隊才有機會脫離降級區。"
     },
     "body": {
       "en": [
-        "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.",
+        "\"Character, character, character.\" Tony Pulis did not dress it up, and Manchester United do not have the luxury of dressing anything up now. If January brings new faces to Old Trafford, Pulis argues, they need the mentality for a relegation battle, and players who bring that mentality will be worth their weight in gold. It is a blunt prescription, but bluntness is rather the point when a club sits in the bottom three.",
+        "## Gold is not a transfer fee",
+        "The table gives that warning its edge. United went into Sunday's match against Arsenal 19th, with 11 points from 15 games and level on points with bottom side Crystal Palace. Mauricio Pochettino replaced Michael Carrick in November, yet his first five Premier League matches brought one win, four defeats, 13 goals conceded, no clean sheet and three points. The only league win came against newly promoted Coventry. Draws with Sporting and RB Leipzig in the Champions League show this group can still raise itself for a European night, but survival is decided on ordinary weekends, when one loose pass becomes a goal and the next ten minutes become panic.",
+        "## Too open to survive",
+        "Pulis's second point is tactical, but it is really about honesty. An open, possession-based style, he says, will not work with this squad. The numbers support the discomfort: by the start of the weekend United had conceded 46 goals in all competitions, more than any side in Europe's top-five leagues. Under Pochettino, 10 of the 13 league goals conceded have come from open play, with those attacks averaging only 3.4 passes. That detail matters. These are not long sieges slowly breaking a defence down. They are turnovers punished before United can reset, spaces opening because the team is stretched when possession changes hands.",
+        "Compactness is therefore not cowardice; it is triage. Pulis wants United hard to score against, compact behind their attacks and serious about set-plays. That means shorter distances between units, fewer players stranded ahead of the ball, and protection that expects the mistake before it happens. It also means January recruitment cannot be judged only by flair. A winger who will not track back, a midfielder who hides from second balls or a defender who needs perfect protection would deepen the very problem United are trying to solve.",
+        "## Pulis has seen this film at Palace",
+        "Pulis speaks from a recognisable place. When he took over Crystal Palace in 2013, they had seven points from 12 games; United had eight from 10 when Pochettino arrived. In Pulis's next five matches, Palace kept three clean sheets, took nine points and eventually finished 11th. The comparison does not guarantee a repeat, and January funds may be limited. It does show how quickly a season can change when the first job becomes stopping the bleeding rather than proving a philosophy.",
+        "The pace cannot continue. Pochettino's 0.6 points per game would end on 25 points, a total that has never been enough to stay up in Premier League history. He knows January arrivals must perform quickly, show bravery and quality, and integrate very fast. That is why this window is less a shopping list than a character test: United do not merely need better players, they need players whose first instinct, when the match turns ugly, is to stand closer, run harder and refuse to fold.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.",
+        "「心態、心態、心態。」托尼・普利斯沒有拐彎抹角，曼聯現在也沒有拐彎抹角的本錢。普利斯認為，如果一月有新面孔來到老特拉福德，他們必須具備打保級戰的心態，而帶來這種心態的球員，將比黃金還珍貴。這話說得直白，但當一支球隊身處降級區時，直白正是重點：先承認處境，才談得上自救。",
+        "## 黃金不在轉會費裡",
+        "積分榜讓這句警告更有分量。曼聯在週日對阿森納之前排第19位，15場只有11分，與榜末的水晶宮同分。毛里西奧・波切蒂諾在11月接替邁克爾・卡里克，但他執教的首5場英超只贏1場、輸4場，失13球，沒有一場零封，只拿到3分，唯一勝仗來自對升班馬考文垂。歐冠賽場逼和士砵亭與RB萊比錫，說明這批球員仍能在歐洲之夜提振自己；可是保級不是靠偶爾的抵抗決定，而是靠平凡的週末——一次傳球失誤變成失球，接下來10分鐘變成慌亂。",
+        "## 太開放，活不下去",
+        "普利斯的第二個觀點看似戰術，其實是誠實。他說，開放、強調控球的踢法，用在這套陣容上行不通。數字也支持這種不安：到這個週末開始前，曼聯各項賽事已失46球，是歐洲五大聯賽失球最多的球隊。波切蒂諾上任後失掉的13個聯賽入球中，有10個來自運動戰，而那些進攻平均只用了3.4次傳球。這個細節很關鍵：對手不是長時間圍攻慢慢拆解防線，而是曼聯一丟球就被懲罰，球隊還來不及重整，空檔已經打開。",
+        "因此，緊湊不是怯懦，而是分診急救。普利斯希望曼聯變得難以被攻破，進攻身後保持緊湊，並認真對待定位球。這意味著各條線之間距離要縮短，少些球員被留在球的前方，身後的保護要預先假設失誤會發生。也意味著一月引援不能只看花巧：不回追的邊鋒、躲開第二落點的中場、需要完美保護的中堅，都只會加深曼聯正想解決的問題。保級隊買的不是表演者，而是能把比賽拖回秩序裡的人。",
+        "## 普利斯在水晶宮看過這齣戲",
+        "普利斯說這番話，是有親身座標的。2013年他接手水晶宮時，球隊12場只有7分；波切蒂諾來到曼聯時，球隊10場有8分，處境相近。普利斯接手後的5場，水晶宮有3場零封，拿到9分，最終以第11名完成賽季。這種對照不保證歷史重演，何況曼聯一月可動用的資金可能有限。但它說明，當第一要務從證明理念變成先止血，一個賽季可以多快轉向。",
+        "現在的節奏不能延續。波切蒂諾場均0.6分，換算下去全季只有25分，而這個分數在英超歷史上從來不足以保級。他自己也說，一月來的新球員必須很快交出表現，展現勇氣與質素，並極快融入球隊。所以這個轉會窗與其說是購物清單，不如說是一場心態考試：曼聯需要的，不只是更好的球員，而是當比賽變得難看時，第一反應是站得更近、跑得更狠、拒絕崩塌的人。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.",
+        "“心态、心态、心态。”托尼・普利斯没有拐弯抹角，曼联现在也没有拐弯抹角的本钱。普利斯认为，如果一月有新面孔来到老特拉福德，他们必须具备打保级战的心态，而带来这种心态的球员，将比黄金还珍贵。这话说得直白，但当一支球队身处降级区时，直白正是重点：先承认处境，才谈得上自救。",
+        "## 黄金不在转会费里",
+        "积分榜让这句警告更有分量。曼联在周日对阿森纳之前排第19位，15场只有11分，与榜末的水晶宫同分。毛里西奥・波切蒂诺在11月接替迈克尔・卡里克，但他执教的首5场英超只赢1场、输4场，失13球，没有一场零封，只拿到3分，唯一胜仗来自对升班马考文垂。欧冠赛场逼平葡萄牙体育与RB莱比锡，说明这批球员仍能在欧洲之夜提振自己；可是保级不是靠偶尔的抵抗决定，而是靠平凡的周末——一次传球失误变成失球，接下来10分钟变成慌乱。",
+        "## 太开放，活不下去",
+        "普利斯的第二个观点看似战术，其实是诚实。他说，开放、强调控球的踢法，用在这套阵容上行不通。数字也支持这种不安：到这个周末开始前，曼联各项赛事已失46球，是欧洲五大联赛失球最多的球队。波切蒂诺上任后失掉的13个联赛入球中，有10个来自运动战，而那些进攻平均只用了3.4次传球。这个细节很关键：对手不是长时间围攻慢慢拆解防线，而是曼联一丢球就被惩罚，球队还来不及重整，空档已经打开。",
+        "因此，紧凑不是怯懦，而是分诊急救。普利斯希望曼联变得难以被攻破，进攻身后保持紧凑，并认真对待定位球。这意味着各条线之间距离要缩短，少些球员被留在球的前方，身后的保护要预先假设失误会发生。也意味着一月引援不能只看花巧：不回追的边锋、躲开第二落点的中场、需要完美保护的中卫，都只会加深曼联正想解决的问题。保级队买的不是表演者，而是能把比赛拖回秩序里的人。",
+        "## 普利斯在水晶宫看过这出戏",
+        "普利斯说这番话，是有亲身坐标的。2013年他接手水晶宫时，球队12场只有7分；波切蒂诺来到曼联时，球队10场有8分，处境相近。普利斯接手后的5场，水晶宫有3场零封，拿到9分，最终以第11名完成赛季。这种对照不保证历史重演，何况曼联一月可动用的资金可能有限。但它说明，当第一要务从证明理念变成先止血，一个赛季可以多快转向。",
+        "现在的节奏不能延续。波切蒂诺场均0.6分，换算下去全季只有25分，而这个分数在英超历史上从来不足以保级。他自己也说，一月来的新球员必须很快交出表现，展现勇气与质素，并极快融入球队。所以这个转会窗与其说是购物清单，不如说是一场心态考试：曼联需要的，不只是更好的球员，而是当比赛变得难看时，第一反应是站得更近、跑得更狠、拒绝崩塌的人。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/12239377/"
   },
   {
     "slug": "new-zealand-declare-to-set-up-thrilling-finish-v-australia",
@@ -830,9 +855,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-20",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/12705128/pexels-photo-12705128.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/33851049/pexels-photo-33851049.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o",
     "sourceName": "BBC Sport",
@@ -841,8 +866,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "New Zealand declare to set up thrilling finish v Australia",
-      "zh-TW": "New Zealand declare to set up thrilling finish v Australia",
-      "zh-CN": "New Zealand declare to set up thrilling finish v Australia"
+      "zh-CN": "新西兰宣告局设下351分目标，阿德莱德决战日只剩342分与10个三柱门",
+      "zh-TW": "紐西蘭宣告局設下351分目標，阿得雷德決戰日只剩342分與10個三柱門"
     },
     "kicker": {
       "en": "LATEST",
@@ -850,24 +875,52 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "New Zealand are eyeing a famous win against Australia in Adelaide after setting the hosts a target of 351 on the final day of the second Test.",
-      "zh-TW": "New Zealand are eyeing a famous win against Australia in Adelaide after setting the hosts a target of 351 on the final day of the second Test.",
-      "zh-CN": "New Zealand are eyeing a famous win against Australia in Adelaide after setting the hosts a target of 351 on the final day of the second Test."
+      "en": "Australia need 342 more on the final day in Adelaide after New Zealand declared on 329 for eight, with Travis Head's wicket and 40-degree heat shaping a chase beyond the ground record.",
+      "zh-CN": "新西兰第二局329比8宣告局，澳大利亚决战日还需342分且十柱未失；特拉维斯・海德这一柱与40度高温，将决定这场超越球场纪录的追分。",
+      "zh-TW": "紐西蘭第二局329比8宣告局，澳洲決戰日還需342分且十柱未失；特拉維斯・海德這一柱與40度高溫，將決定這場超越球場紀錄的追分。"
     },
     "body": {
       "en": [
-        "New Zealand are eyeing a famous win against Australia in Adelaide after setting the hosts a target of 351 on the final day of the second Test.",
+        "The equation at stumps in Adelaide is clean: Australia were set 351, closed day four on nine without loss, and now need 342 more runs against ten New Zealand wickets. Every run shortens the chase, every wicket stretches it, and the draw sits inside the same arithmetic because time will decide how much risk either side can afford. Neither side can simply wait for the other to blink, because the target is high enough to punish caution and close enough to reward one strong partnership.",
+        "## Latham bought runs with the clock",
+        "Tom Latham waited until the lead reached 350 before declaring New Zealand's second innings at 329 for eight, with roughly 25 minutes left in the day. That traded extra overs at tired openers for a target beyond anything successfully chased at Adelaide Oval. A successful 351 would beat the ground record of 315 against England in 1902, so this was not timid; it made Australia chase history while still giving New Zealand a short burst before stumps.",
+        "The innings behind that number justified patience. New Zealand's 384 against Australia's 363 gave only a 21-run first-innings edge, then Devon Conway made 86 and Glenn Phillips 65 while Scott Boland took three for 54 and Michael Neser three for 60. Jacob Duffy's late 28 off 22 balls pushed the lead from awkward to imposing, forcing Australia to attack in phases rather than seize the game in one session. That balance is the declaration in miniature: enough runs to protect against one explosive hour, enough time to believe ten wickets remain a realistic route rather than a hope.",
+        "## Head is the hinge wicket",
+        "Australia's nine without loss from three overs, Travis Head two not out and Matt Renshaw six not out, says little beyond survival of the first examination. Head, though, is the wicket around which the chase turns. His first-innings 151 was his fifth hundred in his last seven innings at Adelaide, and that record changes fields, bowling rotations and how quickly 342 can look ordinary.",
+        "New Zealand's first hour therefore matters more than the raw run rate. If Head settles, Australia can score in bursts and force defensive fields early. If he falls, new batters must repeatedly rebuild momentum while the required total barely moves. Renshaw is the counterweight: survive, blunt the new ball, and let the innings breathe. The first session will not settle the match by itself, but it will reveal which version of the chase Australia are actually playing.",
+        "## Injuries, heat and a first since 2011",
+        "Australia also carry a medical ledger. Alex Carey has a finger injury and Josh Inglis kept wicket, Mitchell Starc bowled only ten overs in New Zealand's second innings with a right hamstring problem and was sent for a scan, and Pat Cummins and Josh Hazlewood were already missing. Steve Smith's 38 helped keep the first innings close, but a patched-up side must now produce the ground's greatest chase.",
+        "For New Zealand, the prize exceeds one match: a first Test win over Australia since 2011 and a first at Adelaide Oval, with the series level after the Perth draw. Yet forecast heat up to 40 degrees adds another opponent, draining bowlers and shortening spells. By stumps the scoreboard will answer the equation in full, but all day the contest is between runs, wickets and a clock shrinking under the Adelaide sun.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "New Zealand are eyeing a famous win against Australia in Adelaide after setting the hosts a target of 351 on the final day of the second Test.",
+        "阿得雷德第四天收盤時，算式乾淨得幾乎不需要修飾：澳洲被設下351分的目標，三個回合後以9分未失柱結束，決戰日便只剩下342分，對上紐西蘭要拿的10個三柱門。每一分都讓追分變短，每一柱都讓它重新拉長；和局也靜靜藏在同一道算式裡，因為決定雙方能冒多少險的，不只是得分速度，還有時間。",
+        "## 萊瑟姆用時間換取分數",
+        "湯姆・萊瑟姆等到領先來到350分，才在當天剩下約25分鐘時宣告紐西蘭第二局329比8結束。這個決定，是拿多投幾個回合攻擊疲憊開局者的機會，換一個已經超越阿得雷德橢圓球場歷來成功追分紀錄的目標。若澳洲完成351分，將打破1902年對英格蘭315分的球場紀錄，所以這不是保守宣告，而是精算後要對手追逐歷史，同時仍替自己留下收盤前短暫施壓的空間。",
+        "撐起這個數字的第二局，本身也夠扎實。紐西蘭首局384分、澳洲363分，領先只有21分；之後德文・康威攻下86分、格倫・菲利普斯65分，澳洲的史考特・博蘭拿下54分失3柱、麥可・內瑟60分失3柱。尾段得分在這種局面格外重要：雅各布・達菲22球28分，把領先從尷尬推向壓迫，讓澳洲必須分段進攻，而不是靠一個時段就把比賽奪走。",
+        "## 海德這一柱是整場的鉸鏈",
+        "澳洲三個回合9分未失，特拉維斯・海德2分未出局、馬特・倫肖6分未出局，資訊其實不多，只證明開局組合熬過第一輪檢驗。但海德正是整場追分圍繞轉動的那一柱。他首局151分，是他在阿得雷德最近七局的第五個百分；一個在這座球場有這種紀錄的打者，會改變隊長的守備站位、投手的輪替方式，也會讓342分更快看起來不再遙遠。",
+        "因此，紐西蘭的第一個小時，重要性遠高於表面上的得分率。若海德站穩，澳洲能一波波加速，在目標真正接近之前就迫使對手退守；若他早早出局，追分便變成一名名新打者在壓力下重新起步，每段搭檔都要重建動能，所需分數卻幾乎不動。倫肖的角色是另一端的砝碼：活下來、磨鈍新球，讓整局能在他身邊喘氣。",
+        "## 傷兵、高溫與2011年以來首勝",
+        "澳洲帶進決戰日的，還有一本傷兵帳。亞歷克斯・凱里手指受傷，由喬許・英格利斯擔任捕手；米契爾・史塔克右大腿後側有狀況，紐西蘭第二局只投了10個回合並被送去掃描；派特・康明斯與喬許・哈澤伍德原本就已缺陣。史蒂夫・史密斯的38分曾幫助澳洲首局咬住差距，但最後一天，這支拼湊的隊伍要完成的，是這座球場史上最大的追分。",
+        "對紐西蘭而言，獎品不只是一場勝利。他們尋求2011年以來對澳洲的首場測試賽勝利，也是隊史在阿得雷德橢圓球場的首勝；伯斯首戰和局後，系列賽目前仍是平手。然而預報最高40度，又添了一個對手：高溫耗損投手、縮短投球輪次，讓守備的每個回合都顯得更長。收盤時記分板會給出答案，但在那之前，真正的較量一直在分數、三柱門，以及阿得雷德烈日下不斷縮短的時鐘之間進行。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "New Zealand are eyeing a famous win against Australia in Adelaide after setting the hosts a target of 351 on the final day of the second Test.",
+        "阿德莱德第四天收盘时，算式干净得几乎不需要修饰：澳大利亚被设下351分的目标，三个回合后以9分未失柱结束，决战日便只剩下342分，对上新西兰要拿的10个三柱门。每一分都让追分变短，每一柱都让它重新拉长；和局也静静藏在同一道算式里，因为决定双方能冒多少险的，不只是得分速度，还有时间。",
+        "## 莱瑟姆用时间换取分数",
+        "汤姆・莱瑟姆等到领先来到350分，才在当天剩下约25分钟时宣告新西兰第二局329比8结束。这个决定，是拿多投几个回合攻击疲惫开局者的机会，换一个已经超越阿德莱德椭圆球场历来成功追分纪录的目标。若澳大利亚完成351分，将打破1902年对英格兰315分的球场纪录，所以这不是保守宣告，而是精算后要对手追逐历史，同时仍替自己留下收盘前短暂施压的空间。",
+        "撑起这个数字的第二局，本身也够扎实。新西兰首局384分、澳大利亚363分，领先只有21分；之后德文・康威攻下86分、格伦・菲利普斯65分，澳大利亚的斯科特・博兰拿下54分失3柱、迈克尔・内瑟60分失3柱。尾段得分在这种局面格外重要：雅各布・达菲22球28分，把领先从尴尬推向压迫，让澳大利亚必须分段进攻，而不是靠一个时段就把比赛夺走。",
+        "## 海德这一柱是整场的铰链",
+        "澳大利亚三个回合9分未失，特拉维斯・海德2分未出局、马特・伦肖6分未出局，信息其实不多，只证明开局组合熬过第一轮检验。但海德正是整场追分围绕转动的那一柱。他首局151分，是他在阿德莱德最近七局的第五个百分；一个在这座球场有这种纪录的打者，会改变队长的守备站位、投手的轮替方式，也会让342分更快看起来不再遥远。",
+        "因此，新西兰的第一个小时，重要性远高于表面上的得分率。若海德站稳，澳大利亚能一波波加速，在目标真正接近之前就迫使对手退守；若他早早出局，追分便变成一名名新打者在压力下重新起步，每段搭档都要重建动能，所需分数却几乎不动。伦肖的角色是另一端的砝码：活下来、磨钝新球，让整局能在他身边喘气。",
+        "## 伤兵、高温与2011年以来首胜",
+        "澳大利亚带进决战日的，还有一本伤兵账。亚历克斯・凯里手指受伤，由乔什・英格利斯担任捕手；米切尔・斯塔克右大腿后侧有状况，新西兰第二局只投了10个回合并被送去扫描；帕特・康明斯与乔什・哈泽伍德原本就已缺阵。史蒂夫・史密斯的38分曾帮助澳大利亚首局咬住差距，但最后一天，这支拼凑的队伍要完成的，是这座球场史上最大的追分。",
+        "对新西兰而言，奖品不只是一场胜利。他们寻求2011年以来对澳大利亚的首场测试赛胜利，也是队史在阿德莱德椭圆球场的首胜；珀斯首战和局后，系列赛目前仍是平手。然而预报最高40度，又添了一个对手：高温耗损投手、缩短投球轮次，让守备的每个回合都显得更长。收盘时记分板会给出答案，但在那之前，真正的较量一直在分数、三柱门，以及阿德莱德烈日下不断缩短的时钟之间进行。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/33851049/"
   },
   {
     "slug": "ksa-faces-7-93m-deficit-in-2027-and-needs-6-6m-a-year-more-from-2028",
@@ -875,9 +928,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-20",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/8412720/pexels-photo-8412720.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/30201041/pexels-photo-30201041.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://casinobeats.com/2026/12/20/ksa-faces-e7-93m-deficit-in-2027-and-plans-higher-operator-fees-from-2028/",
     "sourceName": "CasinoBeats",
@@ -886,8 +939,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Ksa faces €7.93m deficit in 2027 and needs €6.6m a year more from 2028",
-      "zh-TW": "Ksa faces €7.93m deficit in 2027 and needs €6.6m a year more from 2028",
-      "zh-CN": "Ksa faces €7.93m deficit in 2027 and needs €6.6m a year more from 2028"
+      "zh-CN": "荷兰监管机构 Ksa 2027 年赤字 793 万欧元，2028 年起每年需多 660 万",
+      "zh-TW": "荷蘭監管機關 Ksa 2027 年赤字 793 萬歐元，2028 年起每年需多 660 萬"
     },
     "kicker": {
       "en": "LATEST",
@@ -895,24 +948,52 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "The Dutch regulator's first fully published budget shows its levy income falling as deposit limits and tax rises shrink the licensed market. Operators face higher fees from 2028 and closer checks on money laundering, minors and game design in 2027. The post...",
-      "zh-TW": "The Dutch regulator's first fully published budget shows its levy income falling as deposit limits and tax rises shrink the licensed market. Operators face higher fees from 2028 and closer checks on money laundering, minors and game design in 2027. The post...",
-      "zh-CN": "The Dutch regulator's first fully published budget shows its levy income falling as deposit limits and tax rises shrink the licensed market. Operators face higher fees from 2028 and closer checks on money laundering, minors and game design in 2027. The post..."
+      "en": "The Dutch gambling regulator's levy income is falling as deposit limits and higher taxes shrink the licensed market, leaving a €7.93m hole in 2027 and a €6.6m annual gap from 2028.",
+      "zh-CN": "存款限额与税率上调压缩了荷兰持牌市场，监管机构 Ksa 的征费收入随之下滑，2027 年出现 793 万欧元赤字，2028 年起每年还需多 660 万欧元。",
+      "zh-TW": "存款限額與稅率調升壓縮了荷蘭持牌市場，監管機關 Ksa 的徵費收入隨之下滑，2027 年出現 793 萬歐元赤字，2028 年起每年還需多 660 萬歐元。"
     },
     "body": {
       "en": [
-        "The Dutch regulator's first fully published budget shows its levy income falling as deposit limits and tax rises shrink the licensed market. Operators face higher fees from 2028 and closer checks on money laundering, minors and game design in 2027. The post Ksa faces €7.93m deficit in 2027 and needs €6.6m a year more from 2028 appeared first on CasinoBeats .",
+        "There is an awkward arithmetic in Dutch gambling regulation: the tighter the Kansspelautoriteit (Ksa) squeezes the licensed market to protect players, the less money that market returns to fund the squeezing. The regulator's own budget is shrinking partly because protection has worked on market size itself. On 17 December, the Ksa published its budget, 2027 Annual Plan and Supervisory Agenda in full for the first time.",
+        "## How the €7.93m shortfall breaks down",
+        "For 2027, the Ksa expects a €7.93m deficit: €5.7m at the regulator itself and €2.2m at the Addiction Prevention Fund (Vpf), which finances prevention work. The gambling levy remains the main income source, forecast at €35.91m in 2027, including €5.43m for the Vpf. That is down from a €37.3m total levy in 2026, and from 2028 the Ksa says it needs €6.6m a year more than it expects to receive.",
+        "How to close the gap is undecided. A higher operator levy is one option under study, but nothing has been settled. Costs are rising, equity is shrinking, and no new licence applications are expected to bring in fees. Part of the equity erosion reflects falling gross gaming revenue (GGR) among licensed operators — the very base the levy is charged on.",
+        "## A levy shrinking with the market it polices",
+        "Online gambling shows the mechanism clearly. Its levy income fell after deposit-limit rules took effect in October 2024 and gambling tax rose in 2025; a World Cup only temporarily reversed the decline. Gaming machines and land-based casinos are also yielding less levy, leaving no healthy corner of the licensed market to offset the rest.",
+        "Tax policy compounded the effect. The gambling tax rate rose from 30.5% to 34.2% in January 2025 and to 37.8% in January 2026. A joint Ksa and Ministry of Finance monitor published on 23 June 2026 found the rise brought in less than expected, because protection measures had cut GGR and the tax base with it. The state raised the rate on a base its own rules were deliberately shrinking. It also means every future protection measure now carries a visible price tag for the supervisor, not only for the operators whose revenue it reduces, which changes how such measures will be argued over.",
+        "That is the funding model's structural tension. A regulator financed by a levy on the market it restrains feels its own success as a budget problem: each euro of GGR removed by deposit limits or tax pressure also leaves the base that pays for supervision. Whatever the remedy, the €6.6m annual figure from 2028 says the current formula no longer balances.",
+        "## Minors, dark patterns and money laundering top the 2027 list",
+        "The work does not pause for the budget. In 2027 the Ksa focuses on minors — age verification and shared accounts — even though an earlier probe found minors can hardly gamble at licensed sites, with rare bank-account linking mostly involving the same initials. Dark patterns and nudges in game and site design, illegal operators and the technology platforms hosting them, and anti-money-laundering under the incoming EU regime, plus financial sanctions and the cash payment limit, complete the list, with guidance, a round table and news updates planned to carry it to the sector.",
         "<div class=\"article-callout\">Reference: <a href=\"https://casinobeats.com/2026/12/20/ksa-faces-e7-93m-deficit-in-2027-and-plans-higher-operator-fees-from-2028/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats original report →</a></div>"
       ],
       "zh-TW": [
-        "The Dutch regulator's first fully published budget shows its levy income falling as deposit limits and tax rises shrink the licensed market. Operators face higher fees from 2028 and closer checks on money laundering, minors and game design in 2027. The post Ksa faces €7.93m deficit in 2027 and needs €6.6m a year more from 2028 appeared first on CasinoBeats .",
+        "荷蘭博弈監管有一道尷尬的算術：監管機關 Kansspelautoriteit（Ksa）為了保護玩家把持牌市場勒得越緊，這個市場回流給監管本身的錢就越少。如今 Ksa 自己的預算正在縮水，部分原因正是保護措施確實壓小了市場規模。12 月 17 日，Ksa 首次完整公開預算、2027 年年度計畫與監管議程，把數字攤在檯面上。",
+        "## 793 萬歐元赤字怎麼拆",
+        "2027 年 Ksa 預估赤字 793 萬歐元，其中 570 萬屬於監管機關本身，220 萬屬於支應預防工作的成癮預防基金（Vpf）。博弈徵費仍是主要收入，2027 年預估 3,591 萬歐元，內含撥給 Vpf 的 543 萬，已低於 2026 年徵費總額 3,730 萬。Ksa 並表示，自 2028 年起每年需要比預期多 660 萬歐元。",
+        "缺口如何補上尚無定案，調高業者徵費是研議選項之一，但未做決定。壓力也不只在收入端：成本上升、自有資本縮減，且預期不會有新牌照申請帶來費用。自有資本流失，部分源自持牌業者博弈總收入（GGR）下滑，而徵費正是課在這個基礎上。",
+        "## 徵費跟著受監管的市場一起縮小",
+        "線上博弈最能看清機制。2024 年 10 月存款限額上路、2025 年博弈稅調升後，線上徵費一路下滑，世界盃只帶來短暫回升。吃角子老虎機與實體賭場的徵費同樣減少，持牌市場已沒有哪個角落健康到足以抵銷其他部分的下滑。",
+        "稅制進一步放大效應：博弈稅率 2025 年 1 月由 30.5% 升至 34.2%，2026 年 1 月再升至 37.8%。Ksa 與財政部 2026 年 6 月 23 日的聯合監測顯示，調稅收入不如預期，因為保護措施壓低了 GGR 與稅基。政府一邊刻意縮小市場，一邊對縮小後的基礎提高稅率，國庫與監管機關都感受到落差。換句話說，保護做得越徹底，監管機關就越要為自己的經費來源重新找答案，這也是這份預算最值得業界盯住的地方。",
+        "這是經費模式的結構性矛盾：監管機關靠它所約束的市場徵費運作，成功便以預算問題回到自己身上。存款限額或稅負每移除一歐元 GGR，也移除了支應監管的基礎。無論答案是調高徵費或其他安排，2028 年起每年 660 萬歐元已說明現行公式算不平。",
+        "## 2027 年先查未成年人、暗黑模式與洗錢",
+        "預算吃緊未讓工作停下。2027 年 Ksa 先聚焦未成年人，查年齡驗證與共用帳戶，儘管先前調查發現未成年人在持牌網站幾乎無法博弈，少數銀行帳戶綁定多涉及相同姓名縮寫。遊戲與網站設計的暗黑模式與誘導、非法業者及託管其業者的科技平台也在名單上；防制洗錢在即將上路的歐盟制度下居首，連同金融制裁與現金支付上限處理，並規劃指引、圓桌會議與消息更新向業界傳達。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://casinobeats.com/2026/12/20/ksa-faces-e7-93m-deficit-in-2027-and-plans-higher-operator-fees-from-2028/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "The Dutch regulator's first fully published budget shows its levy income falling as deposit limits and tax rises shrink the licensed market. Operators face higher fees from 2028 and closer checks on money laundering, minors and game design in 2027. The post Ksa faces €7.93m deficit in 2027 and needs €6.6m a year more from 2028 appeared first on CasinoBeats .",
+        "荷兰博彩监管有一道尴尬的算术：监管机构 Kansspelautoriteit（Ksa）为了保护玩家把持牌市场勒得越紧，这个市场回流给监管本身的钱就越少。如今 Ksa 自己的预算正在缩水，部分原因正是保护措施确实压小了市场规模。12 月 17 日，Ksa 首次完整公开预算、2027 年年度计划与监管议程，把数字摊在台面上。",
+        "## 793 万欧元赤字怎么拆",
+        "2027 年 Ksa 预估赤字 793 万欧元，其中 570 万属于监管机构本身，220 万属于支应预防工作的成瘾预防基金（Vpf）。博彩征费仍是主要收入，2027 年预估 3,591 万欧元，内含拨给 Vpf 的 543 万，已低于 2026 年征费总额 3,730 万。Ksa 并表示，自 2028 年起每年需要比预期多 660 万欧元。",
+        "缺口如何补上尚无定案，调高运营商征费是研议选项之一，但未做决定。压力也不只在收入端：成本上升、自有资本缩减，且预期不会有新牌照申请带来费用。自有资本流失，部分源自持牌运营商博彩总收入（GGR）下滑，而征费正是课在这个基础上。",
+        "## 征费跟着受监管的市场一起缩小",
+        "线上博彩最能看清机制。2024 年 10 月存款限额上路、2025 年博彩税上调后，线上征费一路下滑，世界杯只带来短暂回升。老虎机与实体赌场的征费同样减少，持牌市场已没有哪个角落健康到足以抵消其他部分的下滑。",
+        "税制进一步放大效应：博彩税率 2025 年 1 月由 30.5% 升至 34.2%，2026 年 1 月再升至 37.8%。Ksa 与财政部 2026 年 6 月 23 日的联合监测显示，调税收入不如预期，因为保护措施压低了 GGR 与税基。政府一边刻意缩小市场，一边对缩小后的基础提高税率，国库与监管机构都感受到落差。换句话说，保护做得越彻底，监管机构就越要为自己的经费来源重新找答案，这也是这份预算最值得业界盯住的地方。",
+        "这是经费模式的结构性矛盾：监管机构靠它所约束的市场征费运作，成功便以预算问题回到自己身上。存款限额或税负每移除一欧元 GGR，也移除了支应监管的基础。无论答案是调高征费或其他安排，2028 年起每年 660 万欧元已说明现行公式算不平。",
+        "## 2027 年先查未成年人、暗黑模式与洗钱",
+        "预算吃紧未让工作停下。2027 年 Ksa 先聚焦未成年人，查年龄验证与共用账户，尽管先前调查发现未成年人在持牌网站几乎无法博彩，少数银行账户绑定多涉及相同姓名缩写。游戏与网站设计的暗黑模式与诱导、非法运营商及托管其运营商的科技平台也在名单上；防制洗钱在即将上路的欧盟制度下居首，连同金融制裁与现金支付上限处理，并规划指引、圆桌会议与消息更新向业界传达。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://casinobeats.com/2026/12/20/ksa-faces-e7-93m-deficit-in-2027-and-plans-higher-operator-fees-from-2028/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/30201041/"
   },
   {
     "slug": "pochettino-was-once-his-protection-now-arteta-is-the-benchmark",
@@ -920,9 +1001,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-19",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/15552899/pexels-photo-15552899.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo",
     "sourceName": "BBC Sport",
@@ -931,8 +1012,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Pochettino was once his 'protection', now Arteta is the benchmark",
-      "zh-TW": "Pochettino was once his 'protection', now Arteta is the benchmark",
-      "zh-CN": "Pochettino was once his 'protection', now Arteta is the benchmark"
+      "zh-CN": "波切蒂诺曾是他的“保护伞”，如今阿尔特塔成了标杆",
+      "zh-TW": "波切蒂諾曾是他的「保護傘」，如今阿爾特塔成了標竿"
     },
     "kicker": {
       "en": "LATEST",
@@ -940,24 +1021,49 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Mikel Arteta has overseen a big transformation at Arsenal since taking charge in his first managerial role seven years ago, but what lies ahead for the Spaniard?",
-      "zh-TW": "Mikel Arteta has overseen a big transformation at Arsenal since taking charge in his first managerial role seven years ago, but what lies ahead for the Spaniard?",
-      "zh-CN": "Mikel Arteta has overseen a big transformation at Arsenal since taking charge in his first managerial role seven years ago, but what lies ahead for the Spaniard?"
+      "en": "Room-mates in Paris in 2001, Mauricio Pochettino once protected a young Mikel Arteta. On Sunday, seven years into his Arsenal reign, Arteta is the standard his old friend must chase.",
+      "zh-CN": "2001年在巴黎当室友时，波切蒂诺曾保护年轻的阿尔特塔。这个星期天，在执掌阿森纳七周年之际，阿尔特塔成了这位老朋友必须追赶的标杆。",
+      "zh-TW": "2001年在巴黎當室友時，波切蒂諾曾保護年輕的阿爾特塔。這個星期天，在執掌阿森納七週年之際，阿爾特塔成了這位老朋友必須追趕的標竿。"
     },
     "body": {
       "en": [
-        "Mikel Arteta has overseen a big transformation at Arsenal since taking charge in his first managerial role seven years ago, but what lies ahead for the Spaniard?",
+        "Paris, winter 2001. A teenage Mikel Arteta had just arrived at Paris Saint-Germain on loan from Barcelona, far from home and still learning what senior football demanded. Waiting to greet him was Mauricio Pochettino, ten years older and signed in the same winter window. For the first three and a half months they saw each other every day in the hotel, then became room-mates during eighteen months together in the French capital. It was, by Arteta's own recollection, the beginning of a relationship built to last.",
+        "## The older room-mate who became a shield",
+        "Arteta has since described that period in unusually personal terms: he felt protected, guided and inspired by the older Argentine. That word, protection, matters. A young loanee can easily drift in a dressing room full of established names, yet Pochettino gave him a reference point, someone who explained the rhythms of the place and made the unfamiliar feel manageable. The bond did not end when their Paris chapter closed. It survived separate careers, separate countries and the long road that eventually turned both men into managers.",
+        "## Seven years that changed the starting point",
+        "On Sunday that private history walks back into public view. Pochettino now manages Manchester United, and his team face an Arsenal side led by Arteta, the defending champions, who can re-establish a six-point lead at the top and could leave United bottom at Christmas. The date carries another layer: it coincides with seven years of Arteta in charge of Arsenal, his first managerial role. The protected youngster is no longer asking for shelter. He is the standard the older friend must now measure himself against.",
+        "That reversal is earned rather than sentimental. When Arteta arrived in 2019 Arsenal were tenth, with twenty-two points from seventeen matches, a club drifting between eras. Since then he has delivered a Premier League title last season after three consecutive second places, reached a Champions League final and won the FA Cup, and his team are favourites to lift the title again. Only five managers have had longer spells at one Premier League club: Arsène Wenger, Alex Ferguson, David Moyes at Everton, Pep Guardiola and Jürgen Klopp.",
+        "## Continuity as a daily discipline",
+        "Continuity at Arsenal is not an accident of patience. Arteta, now forty-four, journals, begins at half past five with ginger and lemon tea, reaches the training ground by seven and often stays until around half past six. Assistant Albert Stuivenberg and goalkeeping coach Iñaki Caña have also been there for seven years, a stability that stands against football's hire-and-fire cycle. With a deal reported to run to 2030, Arteta still talks about having to earn the right to be there the next morning, while insisting he is committed for a long time.",
+        "So Sunday is more than a heavyweight fixture dressed up with nostalgia. It is an anniversary staged against the man who once made Paris feel safe, with first place, Christmas pride and two very different projects on the line. Pochettino once offered Arteta protection when he had everything to prove. Seven years into the job that defined him, Arteta now offers something colder and more valuable to his old room-mate: a benchmark, set in plain sight, of how far continuity can take a club that decides to stay the course.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Mikel Arteta has overseen a big transformation at Arsenal since taking charge in his first managerial role seven years ago, but what lies ahead for the Spaniard?",
+        "巴黎，2001年冬天。年輕的阿爾特塔剛從巴塞隆納租借加盟巴黎聖日耳曼，離開熟悉的環境，也還在摸索成年隊足球的要求。迎接他的人，是大他十歲、同一個冬季轉會窗加盟的波切蒂諾。最初三個半月，兩人每天都在飯店見面；之後在巴黎共同生活的十八個月裡，他們成了室友。照阿爾特塔自己的回憶，那正是這段關係的起點，一段注定走得很長的關係。",
+        "## 曾經的室友，曾經的保護傘",
+        "阿爾特塔後來談起那段日子，用詞格外私人：他感到被保護、被引導，也受到這位阿根廷前輩的啟發。「保護」兩個字很關鍵。年輕的租借球員很容易在一間滿是成名球星的更衣室裡被邊緣化，波切蒂諾卻給了他一個參照點，有人向他解釋這個地方的節奏，讓陌生的一切變得可以應付。當兩人的巴黎篇章結束，這份情誼並沒有跟著結束。它跨過各自的職業生涯、不同的國家，以及那條最終把兩人都推上教練席的漫長道路。",
+        "## 七年，改寫了出發點",
+        "這個星期天，那段私人歷史將重新走進公眾視線。波切蒂諾如今執掌曼聯，他的球隊要面對阿爾特塔帶領的阿森納——衛冕冠軍有機會重新拉開榜首六分的領先優勢，甚至可能讓曼聯在聖誕節時墊底。這個日期還有另一層意義：它正好落在阿爾特塔執掌阿森納七週年的節點上，而這是他教練生涯的第一份工作。當年那個被保護的年輕人，已經不再需要尋求庇護；他成了這位老朋友如今必須拿來衡量自己的標竿。",
+        "這種角色反轉不是靠情懷，而是掙來的。2019年阿爾特塔上任時，阿森納排名第十，十七場比賽只拿到二十二分，是一家在兩個時代之間漂流的球會。此後，他在連續三季屈居亞軍之後，於上季拿下英超冠軍，打進歐冠決賽，也贏過足總盃，如今球隊仍是再次捧盃的熱門。在英超歷史上，只有五位教練在同一家球會的任期比他更長：溫格、弗格森、在埃弗頓的莫耶斯、瓜迪奧拉與克洛普。",
+        "## 把延續變成日常紀律",
+        "阿森納的延續性並非耐心之下的偶然。四十四歲的阿爾特塔習慣寫日記，清晨五點半以薑檸檬茶開始一天，七點抵達訓練基地，常常待到傍晚六點半左右。助理教練斯圖伊文貝格與門將教練卡尼亞同樣在這裡待了七年，這種穩定與足球世界動輒換帥的循環形成鮮明對比。據報他的合約將持續到2030年，但他仍說自己每天都必須贏得隔天繼續站在這裡的資格，同時強調自己會長期投入。",
+        "因此，這個星期天不只是一場披著懷舊外衣的重量級對決。它是一場週年紀念，對手正是當年讓巴黎變得安穩的那個人，賭注則是榜首位置、聖誕節的顏面，以及兩個截然不同的建隊計畫。波切蒂諾曾在阿爾特塔還需要證明一切的時候給他保護；如今，在這份定義了他的人生工作的第七年，阿爾特塔回給老室友的，是一種更冷、也更有價值的東西：一個就擺在眼前的標竿，展示一家決定堅持到底的球會，延續性究竟能走多遠。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Mikel Arteta has overseen a big transformation at Arsenal since taking charge in his first managerial role seven years ago, but what lies ahead for the Spaniard?",
+        "巴黎，2001年冬天。年轻的阿尔特塔刚从巴塞罗那租借加盟巴黎圣日耳曼，离开熟悉的环境，也还在摸索成年队足球的要求。迎接他的人，是大他十岁、同一个冬季转会窗加盟的波切蒂诺。最初三个半月，两人每天都在酒店见面；之后在巴黎共同生活的十八个月里，他们成了室友。照阿尔特塔自己的回忆，那正是这段关系的起点，一段注定走得很长的关系。",
+        "## 曾经的室友，曾经的保护伞",
+        "阿尔特塔后来谈起那段日子，用词格外私人：他感到被保护、被引导，也受到这位阿根廷前辈的启发。“保护”两个字很关键。年轻的租借球员很容易在一间满是成名球星的更衣室里被边缘化，波切蒂诺却给了他一个参照点，有人向他解释这个地方的节奏，让陌生的一切变得可以应付。当两人的巴黎篇章结束，这份情谊并没有跟着结束。它跨过各自的职业生涯、不同的国家，以及那条最终把两人都推上教练席的漫长道路。",
+        "## 七年，改写了出发点",
+        "这个星期天，那段私人历史将重新走进公众视线。波切蒂诺如今执掌曼联，他的球队要面对阿尔特塔带领的阿森纳——卫冕冠军有机会重新拉开榜首六分的领先优势，甚至可能让曼联在圣诞节时垫底。这个日期还有另一层意义：它正好落在阿尔特塔执掌阿森纳七周年的节点上，而这是他教练生涯的第一份工作。当年那个被保护的年轻人，已经不再需要寻求庇护；他成了这位老朋友如今必须拿来衡量自己的标杆。",
+        "这种角色反转不是靠情怀，而是挣来的。2019年阿尔特塔上任时，阿森纳排名第十，十七场比赛只拿到二十二分，是一家在两个时代之间漂流的球会。此后，他在连续三季屈居亚军之后，于上季拿下英超冠军，打进欧冠决赛，也赢过足总杯，如今球队仍是再次捧杯的热门。在英超历史上，只有五位教练在同一家球会的任期比他更长：温格、弗格森、在埃弗顿的莫耶斯、瓜迪奥拉与克洛普。",
+        "## 把延续变成日常纪律",
+        "阿森纳的延续性并非耐心之下的偶然。四十四岁的阿尔特塔习惯写日记，清晨五点半以姜柠檬茶开始一天，七点抵达训练基地，常常待到傍晚六点半左右。助理教练斯图伊文贝格与门将教练卡尼亚同样在这里待了七年，这种稳定与足球世界动辄换帅的循环形成鲜明对比。据报他的合约将持续到2030年，但他仍说自己每天都必须赢得隔天继续站在这里的资格，同时强调自己会长期投入。",
+        "因此，这个星期天不只是一场披着怀旧外衣的重量级对决。它是一场周年纪念，对手正是当年让巴黎变得安稳的那个人，赌注则是榜首位置、圣诞节的颜面，以及两个截然不同的建队计划。波切蒂诺曾在阿尔特塔还需要证明一切的时候给他保护；如今，在这份定义了他的人生工作的第七年，阿尔特塔回给老室友的，是一种更冷、也更有价值的东西：一个就摆在眼前的标杆，展示一家决定坚持到底的球会，延续性究竟能走多远。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/15552899/"
   },
   {
     "slug": "atlantic-city-pilot-extension-bill-heads-to-governor-after-quick-tri",
