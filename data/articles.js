@@ -780,6 +780,366 @@ window.ARTICLES_DATA = [
     "imageCredit": "https://www.pexels.com/photo/person-using-a-blue-calculator-5900186/"
   },
   {
+    "slug": "will-streamers-dictate-the-future-of-esports",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-21",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/6507967/pexels-photo-6507967.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/esports-fantasy/2026/12/21/esports-streamers-gambling/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Will streamers dictate the future of esports?",
+      "zh-TW": "Will streamers dictate the future of esports?",
+      "zh-CN": "Will streamers dictate the future of esports?"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Esports has “certainly become something which you just can’t ignore anymore”. That is the belief of Thomas Donson, Head of Trading at DATA.BET, when dissecting the future direction of the industry. In the latest SBC Webinar, titled ‘The Next Level of Esports...",
+      "zh-TW": "Esports has “certainly become something which you just can’t ignore anymore”. That is the belief of Thomas Donson, Head of Trading at DATA.BET, when dissecting the future direction of the industry. In the latest SBC Webinar, titled ‘The Next Level of Esports...",
+      "zh-CN": "Esports has “certainly become something which you just can’t ignore anymore”. That is the belief of Thomas Donson, Head of Trading at DATA.BET, when dissecting the future direction of the industry. In the latest SBC Webinar, titled ‘The Next Level of Esports..."
+    },
+    "body": {
+      "en": [
+        "Esports has “certainly become something which you just can’t ignore anymore”. That is the belief of Thomas Donson, Head of Trading at DATA.BET, when dissecting the future direction of the industry. In the latest SBC Webinar, titled ‘The Next Level of Esports Betting: Data, Personalisation and the Changing Player Experience,’ it was the role of […]",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/esports-fantasy/2026/12/21/esports-streamers-gambling/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Esports has “certainly become something which you just can’t ignore anymore”. That is the belief of Thomas Donson, Head of Trading at DATA.BET, when dissecting the future direction of the industry. In the latest SBC Webinar, titled ‘The Next Level of Esports Betting: Data, Personalisation and the Changing Player Experience,’ it was the role of […]",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/esports-fantasy/2026/12/21/esports-streamers-gambling/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Esports has “certainly become something which you just can’t ignore anymore”. That is the belief of Thomas Donson, Head of Trading at DATA.BET, when dissecting the future direction of the industry. In the latest SBC Webinar, titled ‘The Next Level of Esports Betting: Data, Personalisation and the Changing Player Experience,’ it was the role of […]",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/esports-fantasy/2026/12/21/esports-streamers-gambling/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "spain-in-need-of-rebalance-to-fix-igaming-competition-flaws",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-21",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/24709179/pexels-photo-24709179.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/featurednews/2026/12/21/spain-loyra-fix-2027/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Spain in need of rebalance to fix iGaming competition flaws",
+      "zh-TW": "Spain in need of rebalance to fix iGaming competition flaws",
+      "zh-CN": "Spain in need of rebalance to fix iGaming competition flaws"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Spain’s incoming government has been urged to fix the outgoing coalition government’s freeze on new online gambling licences. Outgoing Prime Minister Pedro Sánchez’s regulatory agenda has been condemned as rupturing Spanish gambling competition and legal...",
+      "zh-TW": "Spain’s incoming government has been urged to fix the outgoing coalition government’s freeze on new online gambling licences. Outgoing Prime Minister Pedro Sánchez’s regulatory agenda has been condemned as rupturing Spanish gambling competition and legal...",
+      "zh-CN": "Spain’s incoming government has been urged to fix the outgoing coalition government’s freeze on new online gambling licences. Outgoing Prime Minister Pedro Sánchez’s regulatory agenda has been condemned as rupturing Spanish gambling competition and legal..."
+    },
+    "body": {
+      "en": [
+        "Spain’s incoming government has been urged to fix the outgoing coalition government’s freeze on new online gambling licences. Outgoing Prime Minister Pedro Sánchez’s regulatory agenda has been condemned as rupturing Spanish gambling competition and legal foundations. Madrid law firm Loyra Abogados has underscored the need for a new licensing round as a key concern as […]",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/featurednews/2026/12/21/spain-loyra-fix-2027/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Spain’s incoming government has been urged to fix the outgoing coalition government’s freeze on new online gambling licences. Outgoing Prime Minister Pedro Sánchez’s regulatory agenda has been condemned as rupturing Spanish gambling competition and legal foundations. Madrid law firm Loyra Abogados has underscored the need for a new licensing round as a key concern as […]",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/featurednews/2026/12/21/spain-loyra-fix-2027/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Spain’s incoming government has been urged to fix the outgoing coalition government’s freeze on new online gambling licences. Outgoing Prime Minister Pedro Sánchez’s regulatory agenda has been condemned as rupturing Spanish gambling competition and legal foundations. Madrid law firm Loyra Abogados has underscored the need for a new licensing round as a key concern as […]",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/featurednews/2026/12/21/spain-loyra-fix-2027/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "industry-urges-chile-to-handle-betting-reforms-with-care",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-21",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/7594177/pexels-photo-7594177.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/southamerica/2026/12/21/chile-gambling-apal/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Industry urges Chile to handle betting reforms with care",
+      "zh-TW": "Industry urges Chile to handle betting reforms with care",
+      "zh-CN": "Industry urges Chile to handle betting reforms with care"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "A legislative drive to push grey market betting operators away from Chilean sports has been met with a stern response from the country’s online betting sector. Amendments to the Public Sector Salary Adjustment Bill passed the second reading on Friday 18...",
+      "zh-TW": "A legislative drive to push grey market betting operators away from Chilean sports has been met with a stern response from the country’s online betting sector. Amendments to the Public Sector Salary Adjustment Bill passed the second reading on Friday 18...",
+      "zh-CN": "A legislative drive to push grey market betting operators away from Chilean sports has been met with a stern response from the country’s online betting sector. Amendments to the Public Sector Salary Adjustment Bill passed the second reading on Friday 18..."
+    },
+    "body": {
+      "en": [
+        "A legislative drive to push grey market betting operators away from Chilean sports has been met with a stern response from the country’s online betting sector. Amendments to the Public Sector Salary Adjustment Bill passed the second reading on Friday 18 December. In response, the Chilean Association of Online Betting Platforms (aPAL) has condemned the decision […]",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/southamerica/2026/12/21/chile-gambling-apal/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "A legislative drive to push grey market betting operators away from Chilean sports has been met with a stern response from the country’s online betting sector. Amendments to the Public Sector Salary Adjustment Bill passed the second reading on Friday 18 December. In response, the Chilean Association of Online Betting Platforms (aPAL) has condemned the decision […]",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/southamerica/2026/12/21/chile-gambling-apal/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "A legislative drive to push grey market betting operators away from Chilean sports has been met with a stern response from the country’s online betting sector. Amendments to the Public Sector Salary Adjustment Bill passed the second reading on Friday 18 December. In response, the Chilean Association of Online Betting Platforms (aPAL) has condemned the decision […]",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/southamerica/2026/12/21/chile-gambling-apal/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "people-expected-us-to-get-smashed-atkinson-on-huge-win",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-21",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/cricket/articles/c39wwjej42jjo",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "'People expected us to get smashed' - Atkinson on 'huge' win",
+      "zh-TW": "'People expected us to get smashed' - Atkinson on 'huge' win",
+      "zh-CN": "'People expected us to get smashed' - Atkinson on 'huge' win"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Gus Atkinson says England's win in the first Test against South Africa is \"huge\" after some had expected the tourists to get \"smashed\" in Johannesburg.",
+      "zh-TW": "Gus Atkinson says England's win in the first Test against South Africa is \"huge\" after some had expected the tourists to get \"smashed\" in Johannesburg.",
+      "zh-CN": "Gus Atkinson says England's win in the first Test against South Africa is \"huge\" after some had expected the tourists to get \"smashed\" in Johannesburg."
+    },
+    "body": {
+      "en": [
+        "Gus Atkinson says England's win in the first Test against South Africa is \"huge\" after some had expected the tourists to get \"smashed\" in Johannesburg.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/cricket/articles/c39wwjej42jjo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Gus Atkinson says England's win in the first Test against South Africa is \"huge\" after some had expected the tourists to get \"smashed\" in Johannesburg.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/c39wwjej42jjo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Gus Atkinson says England's win in the first Test against South Africa is \"huge\" after some had expected the tourists to get \"smashed\" in Johannesburg.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/c39wwjej42jjo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "new-zealand-pull-off-last-gasp-win-over-australia",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-21",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/23391604/pexels-photo-23391604.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/cricket/articles/cmpqqjwe7918o",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "New Zealand pull off last-gasp win over Australia",
+      "zh-TW": "New Zealand pull off last-gasp win over Australia",
+      "zh-CN": "New Zealand pull off last-gasp win over Australia"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "A depleted New Zealand earn a first Test victory over Australia in 15 years by breaking the hosts' resistance in a classic final-hour finale in Adelaide.",
+      "zh-TW": "A depleted New Zealand earn a first Test victory over Australia in 15 years by breaking the hosts' resistance in a classic final-hour finale in Adelaide.",
+      "zh-CN": "A depleted New Zealand earn a first Test victory over Australia in 15 years by breaking the hosts' resistance in a classic final-hour finale in Adelaide."
+    },
+    "body": {
+      "en": [
+        "A depleted New Zealand earn a first Test victory over Australia in 15 years by breaking the hosts' resistance in a classic final-hour finale in Adelaide.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/cricket/articles/cmpqqjwe7918o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "A depleted New Zealand earn a first Test victory over Australia in 15 years by breaking the hosts' resistance in a classic final-hour finale in Adelaide.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/cmpqqjwe7918o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "A depleted New Zealand earn a first Test victory over Australia in 15 years by breaking the hosts' resistance in a classic final-hour finale in Adelaide.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/cmpqqjwe7918o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "tottenham-agree-to-sell-richarlison-to-trabzonspor",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-21",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/36663499/pexels-photo-36663499.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1400&h=800",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Tottenham agree to sell Richarlison to Trabzonspor",
+      "zh-TW": "Tottenham agree to sell Richarlison to Trabzonspor",
+      "zh-CN": "Tottenham agree to sell Richarlison to Trabzonspor"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Tottenham agree to sell Brazil forward Richarlison to Trabzonspor in a deal worth about £10m.",
+      "zh-TW": "Tottenham agree to sell Brazil forward Richarlison to Trabzonspor in a deal worth about £10m.",
+      "zh-CN": "Tottenham agree to sell Brazil forward Richarlison to Trabzonspor in a deal worth about £10m."
+    },
+    "body": {
+      "en": [
+        "Tottenham agree to sell Brazil forward Richarlison to Trabzonspor in a deal worth about £10m.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Tottenham agree to sell Brazil forward Richarlison to Trabzonspor in a deal worth about £10m.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Tottenham agree to sell Brazil forward Richarlison to Trabzonspor in a deal worth about £10m.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "fdj-united-wins-five-finnish-licences-days-after-zebet-and-zeturf-du",
+    "category": "slots-games",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-21",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/7821761/pexels-photo-7821761.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://casinobeats.com/2026/12/21/fdj-united-wins-five-finnish-licences-days-after-zebet-and-zeturf-dutch-exit/",
+    "sourceName": "CasinoBeats",
+    "tags": [
+      "slots-games"
+    ],
+    "title": {
+      "en": "FDJ United wins five Finnish licences days after ZEbet and ZEturf Dutch exit",
+      "zh-TW": "FDJ United wins five Finnish licences days after ZEbet and ZEturf Dutch exit",
+      "zh-CN": "FDJ United wins five Finnish licences days after ZEbet and ZEturf Dutch exit"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Finland's National Police Board has licensed five FDJ United brands, including Unibet and 32Red, for the market that opens to competition on 1 July 2027. The approvals came less than a week after the group said it was leaving the Netherlands with ZEbet and...",
+      "zh-TW": "Finland's National Police Board has licensed five FDJ United brands, including Unibet and 32Red, for the market that opens to competition on 1 July 2027. The approvals came less than a week after the group said it was leaving the Netherlands with ZEbet and...",
+      "zh-CN": "Finland's National Police Board has licensed five FDJ United brands, including Unibet and 32Red, for the market that opens to competition on 1 July 2027. The approvals came less than a week after the group said it was leaving the Netherlands with ZEbet and..."
+    },
+    "body": {
+      "en": [
+        "Finland's National Police Board has licensed five FDJ United brands, including Unibet and 32Red, for the market that opens to competition on 1 July 2027. The approvals came less than a week after the group said it was leaving the Netherlands with ZEbet and ZEturf, a sign of where it is putting its money. The post FDJ United wins five Finnish licences days after ZEbet and ZEturf Dutch exit appeared first on CasinoBeats .",
+        "<div class=\"article-callout\">Reference: <a href=\"https://casinobeats.com/2026/12/21/fdj-united-wins-five-finnish-licences-days-after-zebet-and-zeturf-dutch-exit/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Finland's National Police Board has licensed five FDJ United brands, including Unibet and 32Red, for the market that opens to competition on 1 July 2027. The approvals came less than a week after the group said it was leaving the Netherlands with ZEbet and ZEturf, a sign of where it is putting its money. The post FDJ United wins five Finnish licences days after ZEbet and ZEturf Dutch exit appeared first on CasinoBeats .",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://casinobeats.com/2026/12/21/fdj-united-wins-five-finnish-licences-days-after-zebet-and-zeturf-dutch-exit/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Finland's National Police Board has licensed five FDJ United brands, including Unibet and 32Red, for the market that opens to competition on 1 July 2027. The approvals came less than a week after the group said it was leaving the Netherlands with ZEbet and ZEturf, a sign of where it is putting its money. The post FDJ United wins five Finnish licences days after ZEbet and ZEturf Dutch exit appeared first on CasinoBeats .",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://casinobeats.com/2026/12/21/fdj-united-wins-five-finnish-licences-days-after-zebet-and-zeturf-dutch-exit/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "peter-knutsson-spelinspektionen-player-protection-responsible-operat",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-21",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/7821937/pexels-photo-7821937.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://focusgn.com/spelinspektionen-interview-2027-regulatory-priorities",
+    "sourceName": "Focus Gaming News",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Peter Knutsson, Spelinspektionen: “Player protection, responsible operators and effective regulation must go hand in hand”",
+      "zh-TW": "Peter Knutsson, Spelinspektionen: “Player protection, responsible operators and effective regulation must go hand in hand”",
+      "zh-CN": "Peter Knutsson, Spelinspektionen: “Player protection, responsible operators and effective regulation must go hand in hand”"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "The director general of the Swedish Gambling Authority outlines how the regulator is adapting to new technologies, tackling unlicensed operators and preparing for the EU’s new anti-money laundering framework in 2027. Key takeaways: Exclusive interview.- As...",
+      "zh-TW": "The director general of the Swedish Gambling Authority outlines how the regulator is adapting to new technologies, tackling unlicensed operators and preparing for the EU’s new anti-money laundering framework in 2027. Key takeaways: Exclusive interview.- As...",
+      "zh-CN": "The director general of the Swedish Gambling Authority outlines how the regulator is adapting to new technologies, tackling unlicensed operators and preparing for the EU’s new anti-money laundering framework in 2027. Key takeaways: Exclusive interview.- As..."
+    },
+    "body": {
+      "en": [
+        "The director general of the Swedish Gambling Authority outlines how the regulator is adapting to new technologies, tackling unlicensed operators and preparing for the EU’s new anti-money laundering framework in 2027. Key takeaways: Exclusive interview.- As Sweden’s gambling market continues to evolve, the Swedish Gambling Authority faces the challenge of keeping its regulatory framework aligned...",
+        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/spelinspektionen-interview-2027-regulatory-priorities\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "The director general of the Swedish Gambling Authority outlines how the regulator is adapting to new technologies, tackling unlicensed operators and preparing for the EU’s new anti-money laundering framework in 2027. Key takeaways: Exclusive interview.- As Sweden’s gambling market continues to evolve, the Swedish Gambling Authority faces the challenge of keeping its regulatory framework aligned...",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/spelinspektionen-interview-2027-regulatory-priorities\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "The director general of the Swedish Gambling Authority outlines how the regulator is adapting to new technologies, tackling unlicensed operators and preparing for the EU’s new anti-money laundering framework in 2027. Key takeaways: Exclusive interview.- As Sweden’s gambling market continues to evolve, the Swedish Gambling Authority faces the challenge of keeping its regulatory framework aligned...",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/spelinspektionen-interview-2027-regulatory-priorities\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
     "slug": "kaizen-gaming-s-philippines-bet-can-asia-s-regulated-gateway-deliver",
     "category": "online-casino",
     "featured": false,
