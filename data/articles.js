@@ -785,9 +785,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-21",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/6507967/pexels-photo-6507967.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/7862506/pexels-photo-7862506.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://sbcnews.co.uk/esports-fantasy/2026/12/21/esports-streamers-gambling/",
     "sourceName": "SBC News",
@@ -796,8 +796,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Will streamers dictate the future of esports?",
-      "zh-TW": "Will streamers dictate the future of esports?",
-      "zh-CN": "Will streamers dictate the future of esports?"
+      "zh-TW": "選手自己就是頻道，實況主正在決定電競的下一張版圖",
+      "zh-CN": "选手自己就是频道，主播正在决定电竞的下一张版图"
     },
     "kicker": {
       "en": "LATEST",
@@ -805,24 +805,58 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Esports has “certainly become something which you just can’t ignore anymore”. That is the belief of Thomas Donson, Head of Trading at DATA.BET, when dissecting the future direction of the industry. In the latest SBC Webinar, titled ‘The Next Level of Esports...",
-      "zh-TW": "Esports has “certainly become something which you just can’t ignore anymore”. That is the belief of Thomas Donson, Head of Trading at DATA.BET, when dissecting the future direction of the industry. In the latest SBC Webinar, titled ‘The Next Level of Esports...",
-      "zh-CN": "Esports has “certainly become something which you just can’t ignore anymore”. That is the belief of Thomas Donson, Head of Trading at DATA.BET, when dissecting the future direction of the industry. In the latest SBC Webinar, titled ‘The Next Level of Esports..."
+      "en": "Esports players stream, build personal brands and carry audiences with them. Industry traders now argue that streamers, simple mobile formats and always-on content will decide which titles become betting products.",
+      "zh-TW": "電競選手自己直播、經營個人品牌，粉絲跟著人走而非跟著賽事走。產業人士認為，實況主、簡單的手機項目與全天候內容，將決定哪些遊戲能成為投注產品。",
+      "zh-CN": "电竞选手自己直播、经营个人品牌，粉丝跟着人走而非跟着赛事走。业内人士认为，主播、简单的手机项目与全天候内容，将决定哪些游戏能成为投注产品。"
     },
     "body": {
       "en": [
-        "Esports has “certainly become something which you just can’t ignore anymore”. That is the belief of Thomas Donson, Head of Trading at DATA.BET, when dissecting the future direction of the industry. In the latest SBC Webinar, titled ‘The Next Level of Esports Betting: Data, Personalisation and the Changing Player Experience,’ it was the role of […]",
+        "A footballer leaves the pitch and, for most supporters, disappears until the next match. An esports player often does the opposite: the match ends, the stream begins, and the audience stays in the same chat, watching the same person build a following that owes little to any league or club. That contrast sat at the centre of a webinar on the next phase of esports betting, framed around data, personalisation and changing player experiences.",
+        "## The audience the pandemic left behind",
+        "Thomas Donson, Head of Trading at DATA.BET, called esports something that can no longer be ignored. The surge, he argued, is tied directly to COVID: during the pandemic, esports was almost the only sport still being played, so it gained a foothold and grew explosively. When normal sport returned, the industry realised it was not going away, and moved to capitalise on an audience with new habits.",
+        "That explains why esports betting did not shrink back to a niche once stadiums reopened. Viewers who discovered competitive gaming when there was little else to watch did not all leave; some became regular followers of titles, teams and, crucially, individual personalities. For operators, the question is no longer whether esports deserves shelf space, but which corners can hold attention week after week.",
+        "## Players who are their own channels",
+        "Donson drew the line between traditional athletes and esports players sharply. Unlike footballers, esports players are highly active on social media, stream themselves and manage personal brands. They are the brand themselves, he said, and their following is correspondingly loyal. A supporter may follow a player across teams and games, giving that player distribution power no fixture list can match.",
+        "Sandis Rainskis, Senior Esports Trader at Entain NCE, extended the point to new titles. Whether an emerging discipline lives, he argued, will depend on how far it is shaped by streamers and the people creating content around it. Younger bettors are entering esports because they already understand the discipline. Betting firms will bring in more titles that draw daily traffic on Twitch and Kick, because streamer engagement converts into future betting interest.",
+        "Together, those views describe a reversal of the old order. In traditional sport, a competition becomes popular first and betting follows. In esports, visibility may come first through a streamer, and only then do operators decide a title is worth pricing. The gatekeeper is no longer only a federation or broadcaster; it is whoever can hold a live audience on an ordinary evening.",
+        "## Simple, mobile and always on",
+        "If streamers decide what gets seen, format decides what can be sold. Simos Bairlis, Head of Sports Monitoring at Altenar, argued the next popular discipline will hinge on simplicity: the simpler a mobile esport, the more interest it can attract, and the easier it is for data companies and everyone else to work with. A mobile fighting game running around the clock, he suggested, might become a strong future product.",
+        "That is practical as much as creative. Short, legible contests are easier to explain, price and schedule across time zones than long, complex matches. Around them, artificial intelligence, live data and betting technology continue to shape how quickly markets are offered and how personalised the experience feels.",
+        "None of this guarantees every streamer-led title will become a durable betting product. Attention is fickle, and a following built on personality can move on fast. But the direction is clear: esports betting's future will be negotiated as much in stream chats as in trading rooms, and the titles that win will be ones people were already watching before anyone offered them odds.",
         "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/esports-fantasy/2026/12/21/esports-streamers-gambling/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
       ],
       "zh-TW": [
-        "Esports has “certainly become something which you just can’t ignore anymore”. That is the belief of Thomas Donson, Head of Trading at DATA.BET, when dissecting the future direction of the industry. In the latest SBC Webinar, titled ‘The Next Level of Esports Betting: Data, Personalisation and the Changing Player Experience,’ it was the role of […]",
+        "足球員走下球場後，對多數球迷來說就消失了，要等到下一場比賽才會再出現。電競選手往往相反：比賽結束，直播開始，觀眾留在同一個聊天室，看同一個人練習、聊天、累積追隨者，而這份追隨與任何聯賽或俱樂部關係不大。一場以「電競投注的下一階段：數據、個人化與玩家體驗變化」為題的線上研討會，談的核心正是這個對照。",
+        "## 疫情結束後，沒有離開的觀眾",
+        "DATA.BET 交易主管 Thomas Donson 把電競形容為已經不能再忽視的東西。在他的敘述裡，這波熱潮與 COVID 疫情直接相關：疫情期間，電競幾乎是唯一還在進行的「運動」，因此站穩腳跟、爆發成長。等到傳統體育回歸，業界發現電競不會消失，於是把握機會，把已經養成新習慣的觀眾資本化。",
+        "這段歷史之所以重要，是因為它解釋了電競投注為何沒有在球場重開後縮回小眾。那些在幾乎無賽可看時認識競技遊戲的人，並沒有全部離開；一部分人成了特定項目、隊伍，以及更關鍵的——特定個人的固定追隨者。對營運商來說，問題早已不是電競值不值得上架，而是它的哪個角落能週復一週留住注意力。",
+        "## 選手即頻道，粉絲跟著人走",
+        "Donson 把傳統運動員與電競選手的差別劃得很清楚。電競選手不像足球員，他們在社群媒體上非常活躍，自己直播、經營個人品牌。用他的話說，他們本身就是品牌，粉絲跟隨度也因此更高。支持者可能跟著一名選手換隊、甚至換遊戲，這讓選手擁有任何賽程表都比不上的傳播能力。",
+        "Entain NCE 資深電競交易員 Sandis Rainskis 把這個邏輯推到新興項目的存活問題上。他認為，未來新項目能否活下來，取決於它受實況主影響的程度，以及圍繞它創作內容的人。越來越多年輕投注者進入電競，正因為他們本來就懂這個項目；投注產業也會把更多在 Twitch、Kick 等直播平台有日常流量的項目納入，因為實況主帶來的參與度，會轉化為未來的投注興趣。",
+        "把兩種看法放在一起，看到的是一種順序的倒轉。傳統體育是賽事先紅、投注市場跟上；電競卻可能先靠實況主被看見，營運商才決定這個項目值得開盤。把關者不再只是協會或轉播單位，而是誰能在平凡的夜晚留住一群即時觀眾。",
+        "## 簡單、手機、全天候",
+        "如果實況主決定什麼被看見，形式就決定什麼賣得出去。Altenar 體育監測主管 Simos Bairlis 認為，下一個熱門項目的關鍵在簡單：越簡單的手機電競越能吸引興趣，也讓數據公司與所有人更容易操作。若有一款能二十四小時運作的手機格鬥遊戲，他說，可能成為很好的未來產品。",
+        "這不只是創意判斷，也是實務判斷。短而易懂的對局，比較容易向新投注者解釋、比較容易定價，也比較容易跨時區排程，勝過冗長複雜的比賽。在這些形式周圍，人工智慧、即時數據與投注技術持續塑造開盤的速度，以及體驗能個人化到什麼程度。",
+        "這一切當然不保證每個靠實況主帶起來的項目，都能變成長久的投注產品。注意力善變，建立在個人魅力上的追隨，轉身離開的速度也一樣快。但方向已經夠清楚：電競投注的未來，將有很大一部分在直播聊天室裡談定，而勝出的項目，會是那些在還沒人開出賠率之前，人們就已經在看的項目。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/esports-fantasy/2026/12/21/esports-streamers-gambling/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Esports has “certainly become something which you just can’t ignore anymore”. That is the belief of Thomas Donson, Head of Trading at DATA.BET, when dissecting the future direction of the industry. In the latest SBC Webinar, titled ‘The Next Level of Esports Betting: Data, Personalisation and the Changing Player Experience,’ it was the role of […]",
+        "足球运动员走下球场后，对多数球迷来说就消失了，要等到下一场比赛才会再出现。电竞选手往往相反：比赛结束，直播开始，观众留在同一个聊天室，看同一个人练习、聊天、积累关注者，而这份关注与任何联赛或俱乐部关系不大。一场以“电竞投注的下一阶段：数据、个性化与玩家体验变化”为题的线上研讨会，谈的核心正是这个对照。",
+        "## 疫情结束后，没有离开的观众",
+        "DATA.BET 交易主管 Thomas Donson 把电竞形容为已经不能再忽视的东西。在他的叙述里，这波热潮与新冠疫情直接相关：疫情期间，电竞几乎是唯一还在进行的“运动”，因此站稳脚跟、爆发增长。等到传统体育回归，业界发现电竞不会消失，于是把握机会，把已经养成新习惯的观众资本化。",
+        "这段历史之所以重要，是因为它解释了电竞投注为何没有在球场重开后缩回小众。那些在几乎无赛可看时认识竞技游戏的人，并没有全部离开；一部分人成了特定项目、队伍，以及更关键的——特定个人的固定关注者。对运营商来说，问题早已不是电竞值不值得上架，而是它的哪个角落能周复一周留住注意力。",
+        "## 选手即频道，粉丝跟着人走",
+        "Donson 把传统运动员与电竞选手的差别划得很清楚。电竞选手不像足球运动员，他们在社交媒体上非常活跃，自己直播、经营个人品牌。用他的话说，他们本身就是品牌，粉丝跟随度也因此更高。支持者可能跟着一名选手换队、甚至换游戏，这让选手拥有任何赛程表都比不上的传播能力。",
+        "Entain NCE 资深电竞交易员 Sandis Rainskis 把这个逻辑推到新兴项目的存活问题上。他认为，未来新项目能否活下来，取决于它受主播影响的程度，以及围绕它创作内容的人。越来越多年青投注者进入电竞，正因为他们本来就懂这个项目；投注产业也会把更多在 Twitch、Kick 等直播平台有日常流量的项目纳入，因为主播带来的参与度，会转化为未来的投注兴趣。",
+        "把两种看法放在一起，看到的是一种顺序的倒转。传统体育是赛事先红、投注市场跟上；电竞却可能先靠主播被看见，运营商才决定这个项目值得开盘。把关者不再只是协会或转播单位，而是谁能在平凡的夜晚留住一群实时观众。",
+        "## 简单、手机、全天候",
+        "如果主播决定什么被看见，形式就决定什么卖得出去。Altenar 体育监测主管 Simos Bairlis 认为，下一个热门项目的关键在简单：越简单的手机电竞越能吸引兴趣，也让数据公司与所有人更容易操作。若有一款能二十四小时运作的手机格斗游戏，他说，可能成为很好的未来产品。",
+        "这不只是创意判断，也是实务判断。短而易懂的对局，比较容易向新投注者解释、比较容易定价，也比较容易跨时区排程，胜过冗长复杂的比赛。在这些形式周围，人工智能、实时数据与投注技术持续塑造开盘的速度，以及体验能个性化到什么程度。",
+        "这一切当然不保证每个靠主播带起来的项目，都能变成长久的投注产品。注意力善变，建立在个人魅力上的关注，转身离开的速度也一样快。但方向已经够清楚：电竞投注的未来，将有很大一部分在直播聊天室里谈定，而胜出的项目，会是那些在还没人开出赔率之前，人们就已经在看的项目。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/esports-fantasy/2026/12/21/esports-streamers-gambling/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/7862506/"
   },
   {
     "slug": "spain-in-need-of-rebalance-to-fix-igaming-competition-flaws",
@@ -830,9 +864,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-21",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/24709179/pexels-photo-24709179.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/6743965/pexels-photo-6743965.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://sbcnews.co.uk/featurednews/2026/12/21/spain-loyra-fix-2027/",
     "sourceName": "SBC News",
@@ -841,8 +875,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Spain in need of rebalance to fix iGaming competition flaws",
-      "zh-TW": "Spain in need of rebalance to fix iGaming competition flaws",
-      "zh-CN": "Spain in need of rebalance to fix iGaming competition flaws"
+      "zh-TW": "八年沒有新牌照輪次，西班牙線上博弈被要求重新平衡",
+      "zh-CN": "八年没有新牌照轮次，西班牙线上博弈被要求重新平衡"
     },
     "kicker": {
       "en": "LATEST",
@@ -850,24 +884,58 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Spain’s incoming government has been urged to fix the outgoing coalition government’s freeze on new online gambling licences. Outgoing Prime Minister Pedro Sánchez’s regulatory agenda has been condemned as rupturing Spanish gambling competition and legal...",
-      "zh-TW": "Spain’s incoming government has been urged to fix the outgoing coalition government’s freeze on new online gambling licences. Outgoing Prime Minister Pedro Sánchez’s regulatory agenda has been condemned as rupturing Spanish gambling competition and legal...",
-      "zh-CN": "Spain’s incoming government has been urged to fix the outgoing coalition government’s freeze on new online gambling licences. Outgoing Prime Minister Pedro Sánchez’s regulatory agenda has been condemned as rupturing Spanish gambling competition and legal..."
+      "en": "Spain has not completed a general iGaming licensing round since 2019. A Madrid law firm argues the incoming government must rebalance competition, advertising rules and a heavy 2027 compliance calendar.",
+      "zh-TW": "西班牙自 2019 年後未再完成一般發牌輪次。馬德里律所主張，新政府必須重新平衡競爭、廣告規則與繁重的 2027 年合規時程。",
+      "zh-CN": "西班牙自 2019 年后未再完成一般发牌轮次。马德里律所主张，新政府必须重新平衡竞争、广告规则与繁重的 2027 年合规日程。"
     },
     "body": {
       "en": [
-        "Spain’s incoming government has been urged to fix the outgoing coalition government’s freeze on new online gambling licences. Outgoing Prime Minister Pedro Sánchez’s regulatory agenda has been condemned as rupturing Spanish gambling competition and legal foundations. Madrid law firm Loyra Abogados has underscored the need for a new licensing round as a key concern as […]",
+        "Eight years is a long time for a licensed market to go without a new general licensing round. Spain last completed one in 2019, and as 2027 approaches, the incoming government is being urged to repair what critics call a freeze on new online licences under the outgoing coalition. Outgoing prime minister Pedro Sánchez's regulatory agenda is accused of damaging competition and the legal foundations of Spanish gambling.",
+        "## The blank years after 2019",
+        "The call comes from Madrid law firm Loyra Abogados, which says a new round is needed. Its comments form part of a preliminary analysis of regulator DGOJ's evaluation of the Royal Decree on Gambling Advertising and Commercial Communications, issued in 2020 and reformed several times since. Patricia Lalanda Ordóñez, senior partner in Loyra's gambling practice, led the review of a 162-page DGOJ study of the market from 2020 to 2025.",
+        "Loyra's legal point concerns conditions without deadlines. If a new round is made conditional on safer-gambling measures the evaluation itself cannot yet assess, the firm argues, that condition has no time limit. Article 10 of the Gambling Act 13/2011 gives the ministry discretion over licensing, but Loyra says discretion must be justified and cannot be exercised indefinitely. A pause that never has to say when it ends is, in effect, a policy rather than a procedure.",
+        "The regulator's counterpoint is that the market has not been closed in practice. DGOJ says 19 new operators entered Spain in the 2020s, including Betfred, DAZN, Casumo and TonyBet, and that the 2019 round reduced concentration and built a more competitive market. The dispute is therefore not only about entrant numbers, but whether entry should depend on a general round open to all, or narrower routes leaving the structure untouched.",
+        "## A 58% figure meets the Supreme Court",
+        "Advertising is where the argument sharpens. In April 2024, the Supreme Court annulled provisions of Royal Decree 958/2020 on acquisition promotions, celebrity endorsements and digital-media advertising, finding the Gambling Act provided insufficient statutory basis. Loyra argues DGOJ's findings cannot override the court's legal requirements, and questions the claim that advertising restrictions cut acquisition by 58%, noting the figure refers to gambling accounts, not individuals. Its conclusion is blunt: effectiveness cannot replace legal basis, proportionality, or coordination with the rest of the system.",
+        "## 25 March 2027 and the deposit limits",
+        "Whatever the new government decides, the 2027 compliance calendar is already heavy. A cross-operator deposit limit system, the CLD, takes effect on 25 March 2027, with defaults of €700 per day, €1,750 per week and €3,300 per four weeks, managed centrally by DGOJ. Industry association Jdigital says it will challenge it before the Supreme Court on legality and proportionality. Other requirements include payment ownership verification, introduced on 28 October, new gambling-harm warning specifications on 5 December, and a common mechanism to detect risky behaviour under the 2023 safer-gambling decree.",
+        "## An early test for the new government",
+        "Politics now frames those dates. After the 29 November election, Alberto Núñez Feijóo's People's Party became the largest party with 132 seats, and with Vox's 52 seats forms a governing majority. The change could end the consumer-affairs-led regulation pursued by left-wing governments since 2020, with DGOJ possibly returning to the finance ministry, which oversaw it from 2011 to 2020. Neither party has presented a general gambling reform programme, though both favour regulatory simplification.",
+        "Loyra's advice is caution: for compliance planning, the safest assumption is continuity. That makes licensing the clearest early signal. A fresh general round would suggest deliberate rebalancing of competition, law and consumer protection; if the blank years continue, the charge that discretion has hardened into a freeze will only get louder.",
         "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/featurednews/2026/12/21/spain-loyra-fix-2027/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
       ],
       "zh-TW": [
-        "Spain’s incoming government has been urged to fix the outgoing coalition government’s freeze on new online gambling licences. Outgoing Prime Minister Pedro Sánchez’s regulatory agenda has been condemned as rupturing Spanish gambling competition and legal foundations. Madrid law firm Loyra Abogados has underscored the need for a new licensing round as a key concern as […]",
+        "對持牌市場來說，八年沒有新的一般發牌輪次，是一段很長的時間。西班牙上次完成發牌是 2019 年；進入 2027 年之際，即將上任的新政府被敦促修復外界所指的凍結——卸任聯合政府凍結了新線上博弈牌照，卸任總理 Pedro Sánchez 的監管議程也被批評破壞了競爭與法律基礎。",
+        "## 2019 年之後的八年空白",
+        "提出主張的是馬德里律所 Loyra Abogados，它認為西班牙需要新一輪發牌。這些意見來自對監管機關 DGOJ 評估《博弈廣告與商業傳播皇家法令》的初步法律分析；該法令 2020 年頒布，十年間多次以皇家法令改革。Loyra 博弈法部門資深合夥人 Patricia Lalanda Ordóñez 主導檢視 DGOJ 一份 162 頁、涵蓋 2020 至 2025 年市場的研究。",
+        "Loyra 的論點落在「沒有期限的條件」上。它質疑：若新發牌輪次以評估尚無法評估的更安全博弈措施為條件，該條件就沒有期限。《博弈法》（13/2011）第 10 條給予部會發牌裁量權，但裁量須有正當理由、不能無限期行使。一個永遠不必說明何時結束的暫停，實際上已不是程序，而是一項政策。",
+        "監管機關的反駁是，市場在實務上並未關閉。DGOJ 主張，2020 年代已有 19 家新營運商進入西班牙，包括 Betfred、DAZN、Casumo 與 TonyBet；2019 年輪次也降低了集中度、建立更競爭的市場。爭點因此不只是進場者數量，而是進場應否取決於向所有人開放的一般輪次，還是走較窄通道、讓結構原封不動。",
+        "## 58% 這個數字，遇上最高法院",
+        "廣告是爭論最尖銳之處。最高法院 2024 年 4 月廢止皇家法令 958/2020 中獲客促銷、名人代言與數位媒體廣告的若干條文，認為《博弈法》法定依據不足。Loyra 主張 DGOJ 的發現不能凌駕最高法院的法律要求，並質疑「廣告限制使獲客減少 58%」的數字，指出它指的是博弈帳戶而非個人。結論很直接：措施的有效性不能取代法律依據、比例原則或與體系其他部分的協調。",
+        "## 2027 年 3 月 25 日的存款限額",
+        "無論新政府對發牌作何決定，2027 年合規時程已排得很滿。跨營運商存款限額系統（CLD）2027 年 3 月 25 日生效，預設每日 700 歐元、每週 1,750 歐元、每四週 3,300 歐元，由 DGOJ 集中管理。行業協會 Jdigital 表示將以合法性與比例原則向最高法院挑戰。其他要求包括 10 月 28 日引入的支付方式所有權驗證、12 月 5 日的危害警告新技術規格，以及偵測風險行為的共同機制——2023 年更安全博弈環境皇家法令的義務。",
+        "## 新政府的早期指標",
+        "政治如今框住了這些日期。11 月 29 日大選後，Alberto Núñez Feijóo 的人民黨（PP）以 132 席成為最大黨，加上 Vox 的 52 席組成執政多數。變化可能結束 2020 年以來左翼政府以消費者事務主導監管的路線，DGOJ 可能回到 2011 至 2020 年主管它的財政部。兩黨都未提出一般性博弈改革綱領，但都主張監管簡化。",
+        "Loyra 的實務建議是謹慎：合規規劃最安全的假設是延續現狀。這讓發牌成為最清楚的早期訊號。若新政府走向新一輪一般發牌，代表有意在競爭、法律與消費者保護之間重新平衡；若空白年份只是繼續，「裁量已硬化成凍結」的批評只會更響。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/featurednews/2026/12/21/spain-loyra-fix-2027/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Spain’s incoming government has been urged to fix the outgoing coalition government’s freeze on new online gambling licences. Outgoing Prime Minister Pedro Sánchez’s regulatory agenda has been condemned as rupturing Spanish gambling competition and legal foundations. Madrid law firm Loyra Abogados has underscored the need for a new licensing round as a key concern as […]",
+        "对持牌市场来说，八年没有新的一般发牌轮次，是一段很长的时间。西班牙上次完成发牌是 2019 年；进入 2027 年之际，即将上任的新政府被敦促修复外界所指的冻结——卸任联合政府冻结了新线上博弈牌照，卸任首相 Pedro Sánchez 的监管议程也被批评破坏了竞争与法律基础。",
+        "## 2019 年之后的八年空白",
+        "提出主张的是马德里律所 Loyra Abogados，它认为西班牙需要新一轮发牌。这些意见来自对监管机构 DGOJ 评估《博弈广告与商业传播皇家法令》的初步法律分析；该法令 2020 年颁布，十年间多次以皇家法令改革。Loyra 博弈法部门资深合伙人 Patricia Lalanda Ordóñez 主导检视 DGOJ 一份 162 页、涵盖 2020 至 2025 年市场的研究。",
+        "Loyra 的论点落在“没有期限的条件”上。它质疑：若新发牌轮次以评估尚无法评估的更安全博弈措施为条件，该条件就没有期限。《博弈法》（13/2011）第 10 条给予部会发牌裁量权，但裁量须有正当理由、不能无限期行使。一个永远不必说明何时结束的暂停，实际上已不是程序，而是一项政策。",
+        "监管机构的反驳是，市场在实务上并未关闭。DGOJ 主张，2020 年代已有 19 家新运营商进入西班牙，包括 Betfred、DAZN、Casumo 与 TonyBet；2019 年轮次也降低了集中度、建立更竞争的市场。争点因此不只是进场者数量，而是进场应否取决于向所有人开放的一般轮次，还是走较窄通道、让结构原封不动。",
+        "## 58% 这个数字，遇上最高法院",
+        "广告是争论最尖锐之处。最高法院 2024 年 4 月废止皇家法令 958/2020 中获客促销、名人代言与数字媒体广告的若干条文，认为《博弈法》法定依据不足。Loyra 主张 DGOJ 的发现不能凌驾最高法院的法律要求，并质疑“广告限制使获客减少 58%”的数字，指出它指的是博弈账户而非个人。结论很直接：措施的有效性不能取代法律依据、比例原则或与体系其他部分的协调。",
+        "## 2027 年 3 月 25 日的存款限额",
+        "无论新政府对发牌作何决定，2027 年合规日程已排得很满。跨运营商存款限额系统（CLD）2027 年 3 月 25 日生效，默认每日 700 欧元、每周 1,750 欧元、每四周 3,300 欧元，由 DGOJ 集中管理。行业协会 Jdigital 表示将以合法性与比例原则向最高法院挑战。其他要求包括 10 月 28 日引入的支付方式所有权验证、12 月 5 日的危害警告新技术规格，以及检测风险行为的共同机制——2023 年更安全博弈环境皇家法令的义务。",
+        "## 新政府的早期指标",
+        "政治如今框住了这些日期。11 月 29 日大选后，Alberto Núñez Feijóo 的人民党（PP）以 132 席成为最大党，加上 Vox 的 52 席组成执政多数。变化可能结束 2020 年以来左翼政府以消费者事务主导监管的路线，DGOJ 可能回到 2011 至 2020 年主管它的财政部。两党都未提出一般性博弈改革纲领，但都主张监管简化。",
+        "Loyra 的实务建议是谨慎：合规规划最安全的假设是延续现状。这让发牌成为最清楚的早期信号。若新政府走向新一轮一般发牌，代表有意在竞争、法律与消费者保护之间重新平衡；若空白年份只是继续，“裁量已硬化成冻结”的批评只会更响。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/featurednews/2026/12/21/spain-loyra-fix-2027/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/6743965/"
   },
   {
     "slug": "industry-urges-chile-to-handle-betting-reforms-with-care",
@@ -875,9 +943,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-21",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/7594177/pexels-photo-7594177.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/36555073/pexels-photo-36555073.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://sbcnews.co.uk/southamerica/2026/12/21/chile-gambling-apal/",
     "sourceName": "SBC News",
@@ -886,8 +954,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Industry urges Chile to handle betting reforms with care",
-      "zh-TW": "Industry urges Chile to handle betting reforms with care",
-      "zh-CN": "Industry urges Chile to handle betting reforms with care"
+      "zh-CN": "智利把投注运营商逐出体育，业界警告只会养出少数特权赢家",
+      "zh-TW": "智利把投注業者逐出體育，業界警告只會養出少數特權贏家"
     },
     "kicker": {
       "en": "LATEST",
@@ -895,24 +963,55 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "A legislative drive to push grey market betting operators away from Chilean sports has been met with a stern response from the country’s online betting sector. Amendments to the Public Sector Salary Adjustment Bill passed the second reading on Friday 18...",
-      "zh-TW": "A legislative drive to push grey market betting operators away from Chilean sports has been met with a stern response from the country’s online betting sector. Amendments to the Public Sector Salary Adjustment Bill passed the second reading on Friday 18...",
-      "zh-CN": "A legislative drive to push grey market betting operators away from Chilean sports has been met with a stern response from the country’s online betting sector. Amendments to the Public Sector Salary Adjustment Bill passed the second reading on Friday 18..."
+      "en": "Chile's online betting industry says amendments tucked into a public-sector pay bill would reserve the market for a privileged few instead of building a licensed system that pays tax and protects players.",
+      "zh-CN": "智利在线投注业界指出，塞进公共部门薪资法案的修正案不会建立缴税又保护玩家的发牌制度，只会把市场保留给少数受特权的运营商。",
+      "zh-TW": "智利線上投注業界指出，塞進公共部門薪資法案的修正案不會建立繳稅又保護玩家的發牌制度，只會把市場保留給少數受特權的營運商。"
     },
     "body": {
       "en": [
-        "A legislative drive to push grey market betting operators away from Chilean sports has been met with a stern response from the country’s online betting sector. Amendments to the Public Sector Salary Adjustment Bill passed the second reading on Friday 18 December. In response, the Chilean Association of Online Betting Platforms (aPAL) has condemned the decision […]",
+        "Who gets to take a Chilean punter's money, and who is pushed out of the stadium? That, not whether betting should exist, is the real question in a fight drawing a furious industry response. Driving grey-market operators out of Chilean sport is presented as protection. Operators who have spent years asking to be licensed see a market being narrowed by law before it has ever properly opened.",
+        "## Two amendments riding on a pay bill",
+        "The amendments to the Public Sector Salary Adjustment Bill passed their second reading on Friday 18 December. The Chilean Association of Online Betting Platforms, aPAL, condemned the decision as a stumbling block on the road to a regulated market. If the two amendments pass a third and final reading, it warns, players will consciously be restricted to a handful of betting options, while operators that have advocated licensing for years are ignored. Licensing, it argues, brings operators into the tax net with proven player-protection standards.",
+        "The method matters too. aPAL wrote that the way the decision was adopted showed a worrying lack of political leadership and an absolute lack of legislative consistency. The procedural point is hard to dismiss: who may offer betting in Chile, under what safeguards and paying what to the treasury, is being settled through a salary bill. Such a market design deserves its own debate, not a ride on unrelated legislation.",
+        "## The Xperto contradiction at the heart of the argument",
+        "The association's sharpest point is its simplest. Betting is not being banned; the market is being reserved for a few state-privileged operators. If the concern is addiction, aPAL asks, why can Chileans still bet on Xperto, from state operator Polla Chilena? Since when does gambling risk depend on who receives the revenue? Harm does not change character because the counterparty is public. Protection applying to only some operators is not a protection policy. It is a selection policy.",
+        "A government fearing harm would tighten rules for everyone taking bets, state brands included. One fearing unlicensed competition for favoured operators would do what is now proposed. The industry's self-interest is obvious and its claims should be weighed accordingly, but self-interest does not make an argument wrong when the alternative is neither prohibition nor licensing, but privilege.",
+        "## Delhi at 82 percent, Ontario at 91 percent",
+        "aPAL pointed elsewhere, and the numbers describe a pattern. After India banned real-money gaming in 2025, Delhi players using illegal sites rose from 68 percent to 82 percent within a year. Finland is moving to a licensed market in 2027 largely because many players currently use the black market. Ontario launched licensed online gambling in 2022 and channelisation, the share captured by regulated operators, climbed from 70 percent to 91 percent.",
+        "None is Chile; each has its own complexities, and acting on those differences is every country's responsibility. That warns against copying Ontario wholesale, and against assuming Chileans will accept a handful of approved options. Demand denied a legal, competitive outlet rarely disappears. It migrates, usually where no tax is paid and no protection applies, and Delhi shows how quickly.",
+        "Chile thus chooses licensing, with operators taxed, audited and bound by enforceable rules, or restriction dressed as protection. aPAL concluded Chile cannot sacrifice innovation, free competition and citizens' freedom to decide how to use their money to create a monopoly in a few hands through a law approved in days. If the amendments pass, Chile will not have solved its grey market. It will only have decided who profits from what stays visible, while pushing the rest further from view.",
         "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/southamerica/2026/12/21/chile-gambling-apal/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
       ],
       "zh-TW": [
-        "A legislative drive to push grey market betting operators away from Chilean sports has been met with a stern response from the country’s online betting sector. Amendments to the Public Sector Salary Adjustment Bill passed the second reading on Friday 18 December. In response, the Chilean Association of Online Betting Platforms (aPAL) has condemned the decision […]",
+        "智利玩家的錢該由誰來收，誰又該被逐出球場？這場立法爭議的核心不是投注應否存在，而是這個問題。把灰色市場營運商逐出智利體育，被包裝成保護措施；多年來要求政府發牌的業者看到的，卻是一個市場還沒真正開放，就先被法律收窄。",
+        "## 塞進薪資法案的兩項修正案",
+        "《公共部門薪資調整法案》的修正案已於12月18日星期五通過二讀。智利線上投注平台協會（aPAL）譴責這項決定，稱它是邁向受監管投注市場的絆腳石。協會警告，若兩項修正案通過三讀的最終讀，玩家將被有意識地限制在少數幾個投注選項，多年倡導發牌制度的其他業者則被置之不理。發牌能讓營運商向國庫繳費，也帶來長期且經證明的最佳玩家保護標準。",
+        "決定的方式同樣重要。aPAL寫道，採納方式顯示政府令人擔憂的缺乏政治領導，以及絕對缺乏立法一致性。程序質疑很難反駁：誰能在智利經營投注、遵守什麼保障、向國庫繳多少，如今靠薪資法案的修正案定案。這種規模的市場設計，值得自己的辯論與表決，而不是搭別部法案的便車。",
+        "## Xperto仍可投注留下的矛盾",
+        "協會最鋒利的一點也很簡單：博弈並沒有被禁止，市場只是被保留給少數受國家特權的營運商。aPAL質問，若擔心博弈成癮，為什麼智利人還能在國營營運商Polla Chilena旗下的Xperto投注？博弈的風險，從何時起取決於誰接收收入？傷害不會因對手方是公營就改變性質；只適用於部分營運商的保護，不是保護政策，而是挑選政策。",
+        "這提供了判斷框架。真正擔心博弈傷害的政府，會對所有收受投注者收緊規則，國營品牌也不例外；擔心無牌競爭威脅受眷顧業者的政府，才會做現在的事。業界的自利顯而易見，說法該打折衡量，但自利不代表論點錯誤，尤其替代方案既不是禁止、也不是發牌，而是特權。",
+        "## 德里升至82%，安大略升至91%",
+        "aPAL引述的數字描述的是一種規律。印度2025年禁止真錢遊戲後，德里使用非法博弈網站的玩家比例一年內從68%升到82%。芬蘭走向2027年發牌市場，很大程度是因為大批玩家目前在黑市博弈。加拿大安大略省2022年推出發牌線上博弈市場後，引流率，即受監管營運商承接的投注佔比，從70%升到91%。",
+        "這些市場都不是智利；每個市場都有獨特的複雜性與玩家行為，辨識差別並相應行動是各國的責任。這既警告不要照抄安大略，也警告不要假設智利玩家會接受少數核准選項。被拒於合法且具競爭力管道的需求很少消失，只會遷移到不繳稅、沒有保護的地方，德里顯示遷移可以多快。",
+        "智利面對的是兩種控制的選擇：發牌，讓多家營運商繳稅、受稽核並受可執行的保護規則約束；或把限制包裝成保護，讓特權小圈子留在圍欄內。aPAL結論稱，智利不能為了用幾天內批准的法律在少數人手中創造壟斷，犧牲創新、自由競爭與公民決定如何運用自己金錢的自由。修正案若通過，智利並未解決灰色市場，只是決定誰從看得見的部分獲利，把其餘推得更遠離視線。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/southamerica/2026/12/21/chile-gambling-apal/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "A legislative drive to push grey market betting operators away from Chilean sports has been met with a stern response from the country’s online betting sector. Amendments to the Public Sector Salary Adjustment Bill passed the second reading on Friday 18 December. In response, the Chilean Association of Online Betting Platforms (aPAL) has condemned the decision […]",
+        "智利玩家的钱该由谁来收，谁又该被逐出球场？这场立法争议的核心不是投注应否存在，而是这个问题。把灰色市场运营商逐出智利体育，被包装成保护措施；多年来要求政府发牌的运营商看到的，却是一个市场还没真正开放，就先被法律收窄。",
+        "## 塞进薪资法案的两项修正案",
+        "《公共部门薪资调整法案》的修正案已于12月18日星期五通过二读。智利在线投注平台协会（aPAL）谴责这项决定，称它是迈向受监管投注市场的绊脚石。协会警告，若两项修正案通过三读的最终读，玩家将被有意识地限制在少数几个投注选项，多年倡导发牌制度的其他运营商则被置之不理。发牌能让运营商向国库缴税，也带来长期且经证明的最佳玩家保护标准。",
+        "决定的方式同样重要。aPAL写道，采纳方式显示政府令人担忧的缺乏政治领导，以及绝对缺乏立法一致性。程序质疑很难反驳：谁能在智利经营投注、遵守什么保障、向国库缴多少，如今靠薪资法案的修正案定案。这种规模的市场设计，值得自己的辩论与表决，而不是搭别部法案的便车。",
+        "## Xperto仍可投注留下的矛盾",
+        "协会最锋利的一点也很简单：博彩并没有被禁止，市场只是被保留给少数受国家特权的运营商。aPAL质问，若担心博彩成瘾，为什么智利人还能在国营运营商Polla Chilena旗下的Xperto投注？博彩的风险，从何时起取决于谁接收收入？伤害不会因对手方是公营就改变性质；只适用于部分运营商的保护，不是保护政策，而是挑选政策。",
+        "这提供了判断框架。真正担心博彩伤害的政府，会对所有收受投注者收紧规则，国营品牌也不例外；担心无牌竞争威胁受眷顾运营商的政府，才会做现在的事。业界的自利显而易见，说法该打折衡量，但自利不代表论点错误，尤其替代方案既不是禁止、也不是发牌，而是特权。",
+        "## 德里升至82%，安大略升至91%",
+        "aPAL引述的数字描述的是一种规律。印度2025年禁止真钱游戏后，德里使用非法博彩网站的玩家比例一年内从68%升到82%。芬兰走向2027年发牌市场，很大程度是因为大批玩家目前在黑市博彩。加拿大安大略省2022年推出发牌在线博彩市场后，引流率，即受监管运营商承接的投注占比，从70%升到91%。",
+        "这些市场都不是智利；每个市场都有独特的复杂性与玩家行为，辨识差别并相应行动是各国的责任。这既警告不要照抄安大略，也警告不要假设智利玩家会接受少数核准选项。被拒于合法且具竞争力渠道的需求很少消失，只会迁移到不缴税、没有保护的地方，德里显示迁移可以多快。",
+        "智利面对的是两种控制的选择：发牌，让多家运营商缴税、受审计并受可执行的保护规则约束；或把限制包装成保护，让特权小圈子留在围栏内。aPAL结论称，智利不能为了用几天内批准的法律在少数人手中创造垄断，牺牲创新、自由竞争与公民决定如何运用自己金钱的自由。修正案若通过，智利并未解决灰色市场，只是决定谁从看得见的部分获利，把其余推得更远离视线。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/southamerica/2026/12/21/chile-gambling-apal/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/36555073/"
   },
   {
     "slug": "people-expected-us-to-get-smashed-atkinson-on-huge-win",
@@ -920,9 +1019,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-21",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/32897236/pexels-photo-32897236.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/cricket/articles/c39wwjej42jjo",
     "sourceName": "BBC Sport",
@@ -931,8 +1030,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "'People expected us to get smashed' - Atkinson on 'huge' win",
-      "zh-TW": "'People expected us to get smashed' - Atkinson on 'huge' win",
-      "zh-CN": "'People expected us to get smashed' - Atkinson on 'huge' win"
+      "zh-CN": "“大家以为我们会被打爆”阿特金森谈英格兰的巨大胜利",
+      "zh-TW": "「大家以為我們會被打爆」阿特金森談英格蘭的巨大勝利"
     },
     "kicker": {
       "en": "LATEST",
@@ -940,24 +1039,55 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Gus Atkinson says England's win in the first Test against South Africa is \"huge\" after some had expected the tourists to get \"smashed\" in Johannesburg.",
-      "zh-TW": "Gus Atkinson says England's win in the first Test against South Africa is \"huge\" after some had expected the tourists to get \"smashed\" in Johannesburg.",
-      "zh-CN": "Gus Atkinson says England's win in the first Test against South Africa is \"huge\" after some had expected the tourists to get \"smashed\" in Johannesburg."
+      "en": "Gus Atkinson called England's 218-run win over South Africa in Johannesburg huge, saying some had expected the tourists to get smashed.",
+      "zh-CN": "阿特金森把英格兰在约翰内斯堡以 218 分击败南非称为“巨大的”胜利，因为有些人原本预期客队会被打爆。",
+      "zh-TW": "阿特金森把英格蘭在約翰尼斯堡以 218 分擊敗南非稱為「巨大的」勝利，因為有些人原本預期客隊會被打爆。"
     },
     "body": {
       "en": [
-        "Gus Atkinson says England's win in the first Test against South Africa is \"huge\" after some had expected the tourists to get \"smashed\" in Johannesburg.",
+        "\"People expected us to get smashed.\" Gus Atkinson did not dress it up after the match, and that was precisely why the line landed. England had beaten South Africa by 218 runs at the Wanderers to lead the three-match series 1-0, and the margin on the scoreboard told only part of the story. The rest was about a touring side overturning an expectation that had followed them into Johannesburg.",
+        "Atkinson called the win \"huge\", a simple word that fitted the occasion. This was Stephen Fleming's first Test in charge of England, and captain Joe Root had described his own team as underdogs before a ball was bowled. When neither the coach nor the captain is reaching for big statements, a performance this controlled carries its own weight, especially away from home against the reigning world champions.",
+        "## Where the \"smashed\" expectation came from",
+        "The pessimism was not invented out of nothing. South Africa were at home, familiar with the bounce and rhythm of the Wanderers, and carrying the authority of world champions. England, meanwhile, were missing three first-choice players in Jacob Bethell, Josh Tongue and Jamie Smith. A depleted touring side, on a ground that rewards the home attack, is the sort of combination that invites predictions of a heavy defeat.",
+        "What changed the match was the contrast between the two first innings. England made 372 and handed the pressure straight back to South Africa, who replied with only 150. That gap did more than build a lead; it quietened the home crowd and forced South Africa to spend the rest of the Test chasing a game that had already slipped away from them. In five-day cricket, one lopsided innings often becomes a debt that takes days to repay, and here it never was.",
+        "## Four wickets, either side of tea",
+        "The bowler who closed the game out was Atkinson himself. He finished the second innings with four wickets for 51 runs, figures that look tidy on paper but mattered more for their timing. Before tea he removed South Africa captain Temba Bavuma for 81, a dismissal that stood only after wicketkeeper Jordan Cox called for a review. Losing your captain, set on 81, just before an interval is the kind of blow that follows a team into the dressing room.",
+        "Rain then interrupted play, the moment when rhythm most easily dissolves. When the game resumed, Atkinson caught Kagiso Rabada off his own bowling, completing the dismissal himself. It was a neat symbol of England's whole performance: rather than waiting for South Africa to make mistakes, they seized the moments when the match might have loosened. A 218-run victory is rarely built in one spell; it is accumulated, session by session, exactly like this.",
+        "## Boxing Day in Pretoria is a different test",
+        "None of that settles the series. The second Test begins on Boxing Day in Pretoria, where England can wrap up the series with another win, but a change of venue can change the terms of the contest. Marco Jansen and Rabada are almost certain to bowl better in Pretoria than they did in Johannesburg, and England's batters should expect a sterner examination than the one they passed comfortably this week.",
+        "That is what makes Atkinson's remark worth lingering on. England have proved they should not have been written off, but they have not yet proved they can subdue the world champions twice in their own backyard. From being tipped to get smashed to leading 1-0 took one Test. Turning a huge win into a series triumph will take another, and Pretoria will provide the answer.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/cricket/articles/c39wwjej42jjo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Gus Atkinson says England's win in the first Test against South Africa is \"huge\" after some had expected the tourists to get \"smashed\" in Johannesburg.",
+        "「有些人原本以為我們會被打爆。」格斯・阿特金森賽後這句話沒有任何包裝，反而正因為直白，才說中了英格蘭這一週的心情。流浪者球場的記分板最後停在 218 分的勝差，三場系列賽 1 比 0 領先，但對這支客隊而言，數字之外更重要的是，他們推翻了外界幾乎一面倒的預期。",
+        "阿特金森把這場勝利稱為「巨大的」，用字簡單，卻很準確。這是史蒂芬・佛萊明執教英格蘭的首場測試賽，隊長喬・魯特賽前甚至主動把球隊放在弱勢一方的位置。當領隊與隊長都不急著喊口號，球員卻打出一場從第一局就掌握節奏的比賽，這場勝利的分量自然不需要多加修飾，尤其對手還是主場作戰的衛冕世界冠軍。",
+        "## 「會被打爆」的預期從何而來",
+        "外界的悲觀並非毫無根據。南非是衛冕世界冠軍，又在主場作戰，熟悉流浪者球場的彈跳與節奏；英格蘭則少了雅各布・貝瑟爾、喬許・湯格與傑米・史密斯三名第一選擇，陣容先天就缺了一塊。客隊若在第一局先被壓制，整場比賽很容易被主場氣勢一路推著走，這正是「會被打爆」這種預測最常見的劇本。",
+        "轉折出在兩隊第一局的強烈對比。英格蘭先打出 372 分，把壓力完整丟回給南非；南非的回應只有 150 分，差距一下拉開到讓主場觀眾安靜下來的程度。測試賽最殘酷的地方就在這裡：一局的失衡，往往會變成後面兩天都追不回來的債，而南非這一場從頭到尾都沒能把債還清。",
+        "## 茶歇前後，阿特金森收下四門",
+        "第二局負責收尾的關鍵人物，正是阿特金森。他拿下 4 個三柱門、只失 51 分，數字漂亮，但更重要的是出局的時機。茶歇前，他讓南非隊長坦巴・巴武馬在 81 分停下腳步，那次判定還靠守門員喬丹・考克斯喊出複審才成立。隊長打到 81 分卻在休息時間之前倒下，對休息室的打擊，往往比多失幾十分更直接。",
+        "雨勢隨後打斷比賽，那正是節奏最容易散掉的時刻；復賽之後，阿特金森接殺自己投出的球，解決卡吉索・拉巴達。那是一個由投手自己完成的一球，也像整場比賽的縮影：英格蘭沒有坐等南非犯錯，而是把每個可能鬆動的時刻都親手按住。218 分的勝差不是靠某一波攻勢堆出來的，而是這樣一節一節累積而成的。",
+        "## 普利托利亞，節禮日的新考題",
+        "不過，系列賽不會因為一場大勝就提前結束。第二場在節禮日於普利托利亞開打，英格蘭只要再贏一場，就能直接拿下系列賽；但換了球場，較量的條件也可能完全不同。馬可・揚森與拉巴達在普利托利亞幾乎肯定會投得比約翰尼斯堡更好，英格蘭打線將面對一場明顯更嚴苛的考驗，不能指望同樣的劇本重演一次。",
+        "這也是阿特金森那句話值得玩味的原因。英格蘭已經證明自己不該被看扁，卻還沒有證明能在南非主場連續兩場壓制衛冕冠軍。從「會被打爆」到系列賽 1 比 0 領先，他們只用了一場比賽；要把這場「巨大的」勝利變成系列賽冠軍，普利托利亞的那五天，才是真正的答案。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/c39wwjej42jjo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Gus Atkinson says England's win in the first Test against South Africa is \"huge\" after some had expected the tourists to get \"smashed\" in Johannesburg.",
+        "“有些人原本以为我们会被打爆。”格斯·阿特金森赛后这句话没有任何包装，反而正因为直白，才说中了英格兰这一周的心情。流浪者球场的记分牌最后停在 218 分的胜差，三场系列赛 1 比 0 领先，但对这支客队而言，数字之外更重要的是，他们推翻了外界几乎一边倒的预期。",
+        "阿特金森把这场胜利称为“巨大的”，用词简单，却很准确。这是史蒂芬·弗莱明执教英格兰的首场测试赛，队长乔·鲁特赛前甚至主动把球队放在弱势一方的位置。当主教练与队长都不急着喊口号，球员却打出一场从第一局就掌握节奏的比赛，这场胜利的分量自然不需要多加修饰，尤其对手还是主场作战的卫冕世界冠军。",
+        "## “会被打爆”的预期从何而来",
+        "外界的悲观并非毫无根据。南非是卫冕世界冠军，又在主场作战，熟悉流浪者球场的弹跳与节奏；英格兰则少了雅各布·贝瑟尔、乔希·汤格与杰米·史密斯三名第一选择，阵容先天就缺了一块。客队若在第一局先被压制，整场比赛很容易被主场气势一路推着走，这正是“会被打爆”这种预测最常见的剧本。",
+        "转折出在两队第一局的强烈对比。英格兰先打出 372 分，把压力完整丢回给南非；南非的回应只有 150 分，差距一下拉开到让主场观众安静下来的程度。测试赛最残酷的地方就在这里：一局的失衡，往往会变成后面两天都追不回来的债，而南非这一场从头到尾都没能把债还清。",
+        "## 茶歇前后，阿特金森收下四门",
+        "第二局负责收尾的关键人物，正是阿特金森。他拿下 4 个三柱门、只失 51 分，数字漂亮，但更重要的是出局的时机。茶歇前，他让南非队长坦巴·巴武马在 81 分停下脚步，那次判定还靠守门员乔丹·考克斯喊出复审才成立。队长打到 81 分却在休息时间之前倒下，对休息室的打击，往往比多失几十分更直接。",
+        "雨势随后打断比赛，那正是节奏最容易散掉的时刻；复赛之后，阿特金森接杀自己投出的球，解决卡吉索·拉巴达。那是一个由投手自己完成的一球，也像整场比赛的缩影：英格兰没有坐等南非犯错，而是把每个可能松动的时刻都亲手按住。218 分的胜差不是靠某一波攻势堆出来的，而是这样一节一节累积而成的。",
+        "## 比勒陀利亚，节礼日的新考题",
+        "不过，系列赛不会因为一场大胜就提前结束。第二场在节礼日于比勒陀利亚开打，英格兰只要再赢一场，就能直接拿下系列赛；但换了球场，较量的条件也可能完全不同。马可·扬森与拉巴达在比勒陀利亚几乎肯定会投得比约翰内斯堡更好，英格兰打线将面对一场明显更严苛的考验，不能指望同样的剧本重演一次。",
+        "这也是阿特金森那句话值得玩味的原因。英格兰已经证明自己不该被看扁，却还没有证明能在南非主场连续两场压制卫冕冠军。从“会被打爆”到系列赛 1 比 0 领先，他们只用了一场比赛；要把这场“巨大的”胜利变成系列赛冠军，比勒陀利亚的那五天，才是真正的答案。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/c39wwjej42jjo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/32897236/"
   },
   {
     "slug": "new-zealand-pull-off-last-gasp-win-over-australia",
@@ -965,9 +1095,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-21",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/23391604/pexels-photo-23391604.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/31096662/pexels-photo-31096662.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/cricket/articles/cmpqqjwe7918o",
     "sourceName": "BBC Sport",
@@ -976,8 +1106,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "New Zealand pull off last-gasp win over Australia",
-      "zh-TW": "New Zealand pull off last-gasp win over Australia",
-      "zh-CN": "New Zealand pull off last-gasp win over Australia"
+      "zh-CN": "最后一小时定胜负，新西兰 15 年来首度击败澳大利亚",
+      "zh-TW": "最後一小時定勝負，紐西蘭 15 年來首度擊敗澳洲"
     },
     "kicker": {
       "en": "LATEST",
@@ -985,24 +1115,55 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "A depleted New Zealand earn a first Test victory over Australia in 15 years by breaking the hosts' resistance in a classic final-hour finale in Adelaide.",
-      "zh-TW": "A depleted New Zealand earn a first Test victory over Australia in 15 years by breaking the hosts' resistance in a classic final-hour finale in Adelaide.",
-      "zh-CN": "A depleted New Zealand earn a first Test victory over Australia in 15 years by breaking the hosts' resistance in a classic final-hour finale in Adelaide."
+      "en": "A depleted New Zealand side broke Australia's resistance in a classic last-hour finish in Adelaide for their first Test win over Australia in 15 years.",
+      "zh-CN": "阵容不整的新西兰在阿德莱德以经典的最后一小时结局击溃澳大利亚的抵抗，拿下 15 年来对澳大利亚的首场测试赛胜利。",
+      "zh-TW": "陣容不整的紐西蘭在阿得雷德以經典的最後一小時結局擊潰澳洲抵抗，拿下 15 年來對澳洲的首場測試賽勝利。"
     },
     "body": {
       "en": [
-        "A depleted New Zealand earn a first Test victory over Australia in 15 years by breaking the hosts' resistance in a classic final-hour finale in Adelaide.",
+        "Some Test matches are decided long before the final session. This one was decided inside the last hour. A depleted New Zealand side finally broke Australia's resistance in Adelaide, sealing a victory that had been 15 years in the making and completing a classic finish at a ground where they had never won before.",
+        "That last hour carried the weight of the whole match. Australia had begun the final day needing 342 more runs with all ten wickets in hand, a target that looked distant on paper yet kept the contest alive as long as wickets survived. New Zealand, short of full strength themselves, had to keep believing the breakthrough would come before time ran out. When it did, it ended a wait stretching back a decade and a half.",
+        "## A 351 target and a last-hour finish",
+        "The shape of the match was set by two first innings that refused to separate the sides. New Zealand made 384, Australia answered with 363, built around Travis Head's 151, his fifth consecutive century in Adelaide, and 99 from Josh Inglis. A lead of just 21 meant the second innings would decide everything, and neither side could afford a careless hour.",
+        "New Zealand used that second innings boldly, declaring at 329 for eight to set Australia 351 to win. The number was chosen with history in mind: no side had successfully chased more than 315 at the Adelaide Oval, a mark set against England back in 1902. By asking Australia to go beyond anything achieved at the ground in more than a century, New Zealand turned the final day into a test of nerve as much as technique.",
+        "## Fifteen years, and a first win in Adelaide",
+        "Australia's task was made harder by the state of their squad. Alex Carey had a finger injury, so Inglis took the gloves, while Mitchell Starc was managing an issue with his right hamstring and Pat Cummins and Josh Hazlewood were already absent. Add a forecast top of 40 degrees on the final day, and the home side were fighting the conditions and their own bodies as well as the target.",
+        "New Zealand were depleted too, which is what gives the result its edge. This was not a full-strength side overwhelming a weakened opponent; it was one patched-up team outlasting another in the final hour. In doing so they claimed their first ever Test victory at the Adelaide Oval, a ground that had resisted them throughout their history, and their first win over Australia in 15 years.",
+        "## Taking a 1-0 lead to Melbourne",
+        "The series context sharpens the achievement further. The first Test in Perth was drawn, so Adelaide, the second of four matches, was where the series would take its first real shape. New Zealand now lead 1-0, and Australia, the hosts, are the side who must chase the series from here, with their injury list still hanging over selection.",
+        "The third Test starts in Melbourne on 26 December, before the final match in Sydney on 4 January. Australia will regroup, and a side of their quality rarely stays quiet for long, but the pressure has shifted in a way few would have predicted a week ago. New Zealand travel to Melbourne not hoping to compete, but protecting a lead earned in the last hour in Adelaide.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/cricket/articles/cmpqqjwe7918o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "A depleted New Zealand earn a first Test victory over Australia in 15 years by breaking the hosts' resistance in a classic final-hour finale in Adelaide.",
+        "有些測試賽在最後一個時段開始前就已經分出勝負，這一場卻拖到最後一小時才見分曉。陣容不整的紐西蘭在阿得雷德終於擊潰主隊澳洲的抵抗，用一個經典結局，拿下等待了 15 年的勝利，也在一座他們從未贏過的球場寫下隊史首勝。",
+        "最後一小時承載了整場比賽的重量。決戰日開始時，澳洲還需要 342 分、10 個三柱門全數未失，目標看似遙遠，但只要三柱門還在，比賽就還活著。同樣陣容不完整的紐西蘭只能不斷相信，突破會在時間耗盡之前到來；而當那一刻真的來臨，結束的不只是這場比賽，還有長達 15 年的等待。",
+        "## 351 分目標，與最後一小時",
+        "這場比賽的形狀，是由兩個難分高下的第一局定下的。紐西蘭先打出 384 分，澳洲回以 363 分，核心是特拉維斯・海德的 151 分——他連續第五場在阿得雷德破百——加上約書亞・英格利斯的 99 分。21 分的微小領先意味著第二局將決定一切，兩隊誰都承受不起任何一個鬆懈的小時。",
+        "紐西蘭在第二局打得果斷，打到 329 比 8 便宣告局，為澳洲設下 351 分的追分目標。這個數字背後有歷史作證：阿得雷德橢圓球場歷來最高的成功追分紀錄，是 1902 年對英格蘭的 315 分。要求澳洲跨越一座球場超過一個世紀無人能及的門檻，等於把決戰日變成一場同時考驗技術與神經的較量。",
+        "## 15 年的等待，阿得雷德的首勝",
+        "澳洲的任務還被傷兵名單進一步加重。亞歷克斯・凱里手指受傷，捕手位置改由英格利斯擔任；米契爾・史塔克的右大腿後側有狀況，派特・康明斯與喬許・哈澤伍德更是原本就缺陣。再加上決戰日預報最高 40 度的高溫，主隊要對抗的不只是 351 分的目標，還有天氣與自己的身體。",
+        "但紐西蘭同樣陣容不整，這正是這場勝利最有份量的地方。這不是一支全盛之師輾壓殘陣對手，而是一支拼湊出來的球隊，在最後一小時熬贏了另一支拼湊出來的球隊。他們就此拿下隊史在阿得雷德橢圓球場的首勝，也終結了對澳洲長達 15 年的不勝紀錄。",
+        "## 帶著 1 比 0 前往墨爾本",
+        "放回系列賽的脈絡，這場勝利的意義更加鮮明。伯斯首戰以和局收場，阿得雷德是四場系列賽的第二場，也是系列賽真正成形的一戰。如今紐西蘭以 1 比 0 領先，換成主場作戰的澳洲必須追趕，而他們的傷兵問題仍懸在選人桌上，沒有消失。",
+        "第三場將於 12 月 26 日在墨爾本開打，最後一場則是 1 月 4 日的雪梨。澳洲勢必會重整旗鼓，這樣水準的球隊很少長時間沉默；但壓力已經實實在在地換了邊，這是一週前很少有人預料到的局面。紐西蘭前往墨爾本時，帶著的不是「希望能競爭」的期待，而是要守住那個在阿得雷德最後一小時掙來的領先。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/cmpqqjwe7918o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "A depleted New Zealand earn a first Test victory over Australia in 15 years by breaking the hosts' resistance in a classic final-hour finale in Adelaide.",
+        "有些测试赛在最后一个时段开始前就已经分出胜负，这一场比赛却拖到最后一小时才见分晓。阵容不整的新西兰在阿德莱德终于击溃主队澳大利亚的抵抗，用一个经典结局，拿下等待了 15 年的胜利，也在一座他们从未赢过的球场写下队史首胜。",
+        "最后一小时承载了整场比赛的重量。决战日开始时，澳大利亚还需要 342 分、10 个三柱门全数未失，目标看似遥远，但只要三柱门还在，比赛就还活着。同样阵容不完整的新西兰只能不断相信，突破会在时间耗尽之前到来；而当那一刻真的来临，结束的不只是这场比赛，还有长达 15 年的等待。",
+        "## 351 分目标，与最后一小时",
+        "这场比赛的形状，是由两个难分高下的第一局定下的。新西兰先打出 384 分，澳大利亚回以 363 分，核心是特拉维斯·海德的 151 分——他连续第五场在阿德莱德破百——加上约书亚·英格利斯的 99 分。21 分的微小领先意味着第二局将决定一切，两队谁都承受不起任何一个松懈的小时。",
+        "新西兰在第二局打得果断，打到 329 比 8 便宣告局，为澳大利亚设下 351 分的追分目标。这个数字背后有历史作证：阿德莱德椭圆球场历来最高的成功追分纪录，是 1902 年对英格兰的 315 分。要求澳大利亚跨越一座球场超过一个世纪无人能及的门槛，等于把决战日变成一场同时考验技术与神经的较量。",
+        "## 15 年的等待，阿德莱德的首胜",
+        "澳大利亚的任务还被伤兵名单进一步加重。亚历克斯·凯里手指受伤，捕手位置改由英格利斯担任；米切尔·斯塔克的右大腿后侧有状况，帕特·康明斯与乔希·哈泽伍德更是原本就缺阵。再加上决战日预报最高 40 度的高温，主队要对抗的不只是 351 分的目标，还有天气与自己的身体。",
+        "但新西兰同样阵容不整，这正是这场胜利最有分量的地方。这不是一支全盛之师碾压残阵对手，而是一支拼凑出来的球队，在最后一小时熬赢了另一支拼凑出来的球队。他们就此拿下队史在阿德莱德椭圆球场的首胜，也终结了对澳大利亚长达 15 年的不胜纪录。",
+        "## 带着 1 比 0 前往墨尔本",
+        "放回系列赛的脉络，这场胜利的意义更加鲜明。珀斯首战以和局收场，阿德莱德是四场系列赛的第二场，也是系列赛真正成形的一战。如今新西兰以 1 比 0 领先，换成主场作战的澳大利亚必须追赶，而他们的伤兵问题仍悬在选人桌上，没有消失。",
+        "第三场将于 12 月 26 日在墨尔本开打，最后一场则是 1 月 4 日的悉尼。澳大利亚势必会重整旗鼓，这样水准的球队很少长时间沉默；但压力已经实实在在地换了边，这是一周前很少有人预料到的局面。新西兰前往墨尔本时，带着的不是“希望能竞争”的期待，而是要守住那个在阿德莱德最后一小时挣来的领先。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/cmpqqjwe7918o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/31096662/"
   },
   {
     "slug": "tottenham-agree-to-sell-richarlison-to-trabzonspor",
@@ -1010,9 +1171,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-21",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/36663499/pexels-photo-36663499.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1400&h=800",
+    "image": "https://images.pexels.com/photos/5246963/pexels-photo-5246963.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o",
     "sourceName": "BBC Sport",
@@ -1021,8 +1182,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Tottenham agree to sell Richarlison to Trabzonspor",
-      "zh-TW": "Tottenham agree to sell Richarlison to Trabzonspor",
-      "zh-CN": "Tottenham agree to sell Richarlison to Trabzonspor"
+      "zh-CN": "约一千万英镑放人：热刺同意把里查利森卖到特拉布宗",
+      "zh-TW": "約一千萬英鎊放人：熱刺同意把里查利森賣到特拉布宗"
     },
     "kicker": {
       "en": "LATEST",
@@ -1030,24 +1191,52 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Tottenham agree to sell Brazil forward Richarlison to Trabzonspor in a deal worth about £10m.",
-      "zh-TW": "Tottenham agree to sell Brazil forward Richarlison to Trabzonspor in a deal worth about £10m.",
-      "zh-CN": "Tottenham agree to sell Brazil forward Richarlison to Trabzonspor in a deal worth about £10m."
+      "en": "Tottenham have agreed to sell Brazilian forward Richarlison to Turkish side Trabzonspor for around £10 million, a price that says more about squad restructuring than about recovering a fee.",
+      "zh-CN": "热刺已同意以约一千万英镑把巴西前锋里查利森卖给土耳其球队特拉布宗体育。这个价位透露的，与其说是回收转会费，不如说是锋线重组的优先顺序。",
+      "zh-TW": "熱刺已同意以約一千萬英鎊把巴西前鋒里查利森賣給土耳其球隊特拉布宗體育。這個價位透露的，與其說是回收轉會費，不如說是鋒線重組的優先順序。"
     },
     "body": {
       "en": [
-        "Tottenham agree to sell Brazil forward Richarlison to Trabzonspor in a deal worth about £10m.",
+        "Around £10 million. That is the figure attached to Tottenham's agreement to sell Brazilian forward Richarlison to Turkish side Trabzonspor, and the number itself is the most revealing part of the deal. In the Premier League market, a senior forward leaving for a fee in that range is rarely a story about maximising value. It is usually a story about a club deciding that clarity in the squad matters more than holding out for a better price.",
+        "## What a fee of around £10 million signals",
+        "A price like this tends to mean the selling club is prioritising structure over recovery. Moving a forward on can free a place in the attacking rotation, simplify wage planning and remove uncertainty about a player's role before the next round of recruitment begins. None of that requires the fee to be large to be useful. What matters is that the decision is made early and cleanly, rather than dragging an unresolved situation into the heart of a transfer window.",
+        "For the buyer, the logic runs the other way. Trabzonspor are not paying for potential or for resale upside; at this level, a Turkish club signing a Brazilian forward of Richarlison's profile is buying immediate presence. A recognisable name at the front of the team carries sporting weight, but it also carries market weight: it signals ambition to supporters, to sponsors and to the rest of the dressing room. The fee is modest by Premier League standards, yet the statement value in Trabzon can be considerably larger.",
+        "## Selling a forward before the January window",
+        "The timing sharpens the question for Tottenham. Their attacking problems have been laid bare in recent days, coach De Zerbi faces a difficult January window, and the team have just lost at Anfield to Liverpool, where Cody Gakpo scored twice. Selling a forward in that context can be read two ways. It may be the first move in a rebuild: clear a slot, clear budget room, then recruit with a defined plan. Or it may thin the depth of a squad that is already struggling to score, leaving the January work looking less like reinforcement and more like repair.",
+        "Which reading proves correct will depend on what follows, not on this deal alone. A sale before the window only becomes good business if the space it creates is used well. If Tottenham have a replacement profile identified and the money and minutes are redirected quickly, the £10 million will look like the cost of starting again. If January passes without a convincing answer up front, the same fee will be remembered as the moment an already blunt attack became thinner still.",
+        "## What Trabzonspor are buying",
+        "From Trabzonspor's side, the appeal is easier to frame. They are acquiring a Brazilian forward whose name travels well beyond Turkey, at a price that would be unremarkable for a rotation player inside England. That asymmetry is precisely why such deals happen: what counts as a squad-clearing fee for a Premier League club can still buy headline quality elsewhere. The risk, as ever, sits in adaptation rather than reputation, but the market logic is plain enough.",
+        "So the deal should not be judged only by whether £10 million sounds low. It should be judged by the two different jobs the same money is doing: for Tottenham, buying room to rebuild an attack that needs it; for Trabzonspor, buying a focal point. One club's housekeeping is another club's headline signing, and January will show whether Tottenham spent the room they have just created as wisely as they cleared it.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Tottenham agree to sell Brazil forward Richarlison to Trabzonspor in a deal worth about £10m.",
+        "約一千萬英鎊。這是熱刺同意把巴西前鋒里查利森賣給土耳其球隊特拉布宗體育的交易價值，而這個數字本身，就是整筆交易最值得讀的地方。在英超的市場裡，一名資深前鋒以這個價位離隊，通常不是在講如何把價值榨到最高，而是在講一家球會決定了：陣容的清晰，比守住一個更好的價格更重要。",
+        "## 約一千萬英鎊的定價訊號",
+        "這樣的價格往往意味著賣方優先處理的是結構，而不是回收。送走一名前鋒，可以騰出鋒線輪換的一個位置、簡化薪資規劃，也能在下一輪引援開始之前，先把一名球員角色未定的不確定性拿掉。這些好處都不需要轉會費很高才成立，關鍵在於決定做得早、做得乾淨，而不是把一個懸而未決的局面拖進轉會窗口的核心時段，讓每一步補強都被它綁住。",
+        "買方的邏輯正好相反。特拉布宗體育付的不是潛力，也不是轉售增值的空間；以這個層級來看，土耳其球隊簽下一名里查利森這種份量的巴西前鋒，買的是即戰力與存在感。鋒線上一個辨識度高的名字有競技價值，也有市場價值：它向球迷、贊助商與更衣室其他球員傳達野心。這筆費用以英超標準看不算高，但在特拉布宗能產生的宣示效果，可能大得多。",
+        "## 一月窗口前先賣鋒線",
+        "時機讓熱刺這一邊的問題更尖銳。球隊的鋒線問題近日被攤在陽光下，教練 De Zerbi 面臨一月轉會難題，球隊也剛在安菲爾德輸給利物浦，加克波連進兩球。在這個背景下賣掉一名前鋒，可以有兩種讀法：一是重組的第一步，先騰出位置與預算空間，再按明確計畫引援；二是讓本來就進球乏力的陣容深度更薄，使一月的工作看起來不像補強，反而像搶修。",
+        "哪一種讀法成立，取決於後續動作，而不是這一筆交易本身。窗口前先賣人，只有在騰出的空間被用好時才算好生意。如果熱刺已經鎖定替代人選的類型，資金與上場時間能迅速轉移到新援身上，這一千萬英鎊就會像是重新開始的成本；反之，若一月過去了鋒線仍沒有令人信服的答案，同一個價格就會被記成：本來就鈍的進攻，又再薄了一層的那一刻。",
+        "## 特拉布宗買的是什麼",
+        "從特拉布宗體育的角度，吸引力更容易說清楚。他們得到的是一名名字能走出土耳其的巴西前鋒，價格卻只是英格蘭境內一名輪換球員的尋常水準。這種不對稱正是這類交易成立的原因：對英超球會而言是清理陣容的價位，放到別的市場仍能買到頭條級的品質。風險一如既往不在名氣，而在適應，但市場邏輯本身相當直白，買賣雙方各取所需。",
+        "因此這筆交易不該只用「一千萬英鎊聽起來低不低」來評斷，而要看同一筆錢在做兩件不同的事：對熱刺，是買下重建一條亟需重建的鋒線的空間；對特拉布宗，是買下一個進攻焦點。一家球會的整理門面，是另一家球會的頭條引援。至於熱刺能不能把剛騰出的空間用得和騰出它時一樣果斷，一月就會給出答案。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Tottenham agree to sell Brazil forward Richarlison to Trabzonspor in a deal worth about £10m.",
+        "约一千万英镑。这是热刺同意把巴西前锋里查利森卖给土耳其球队特拉布宗体育的交易价值，而这个数字本身，就是整笔交易最值得读的地方。在英超的市场里，一名资深前锋以这个价位离队，通常不是在讲如何把价值榨到最高，而是在讲一家俱乐部决定了：阵容的清晰，比守住一个更好的价格更重要。",
+        "## 约一千万英镑的定价信号",
+        "这样的价格往往意味着卖方优先处理的是结构，而不是回收。送走一名前锋，可以腾出锋线轮换的一个位置、简化薪资规划，也能在下一轮引援开始之前，先把一名球员角色未定的不确定性拿掉。这些好处都不需要转会费很高才成立，关键在于决定做得早、做得干净，而不是把一个悬而未决的局面拖进转会窗口的核心时段，让每一步补强都被它绑住。",
+        "买方的逻辑正好相反。特拉布宗体育付的不是潜力，也不是转售增值的空间；以这个层级来看，土耳其球队签下一名里查利森这种分量的巴西前锋，买的是即战力与存在感。锋线上一个辨识度高的名字有竞技价值，也有市场价值：它向球迷、赞助商与更衣室其他球员传达野心。这笔费用以英超标准看不算高，但在特拉布宗能产生的宣示效果，可能大得多。",
+        "## 一月窗口前先卖锋线",
+        "时机让热刺这一边的问题更尖锐。球队的锋线问题近日被摊在阳光下，主教练 De Zerbi 面临一月转会难题，球队也刚在安菲尔德输给利物浦，加克波连进两球。在这个背景下卖掉一名前锋，可以有两种读法：一是重组的第一步，先腾出位置与预算空间，再按明确计划引援；二是让本来就进球乏力的阵容深度更薄，使一月的工作看起来不像补强，反而像抢修。",
+        "哪一种读法成立，取决于后续动作，而不是这一笔交易本身。窗口前先卖人，只有在腾出的空间被用好时才算好生意。如果热刺已经锁定替代人选的类型，资金与出场时间能迅速转移到新援身上，这一千万英镑就会像是重新开始的成本；反之，若一月过去了锋线仍没有令人信服的答案，同一个价格就会被记成：本来就钝的进攻，又再薄了一层的那一刻。",
+        "## 特拉布宗买的是什么",
+        "从特拉布宗体育的角度，吸引力更容易说清楚。他们得到的是一名名字能走出土耳其的巴西前锋，价格却只是英格兰境内一名轮换球员的寻常水准。这种不对称正是这类交易成立的原因：对英超俱乐部而言是清理阵容的价位，放到别的市场仍能买到头条级的品质。风险一如既往不在名气，而在适应，但市场逻辑本身相当直白，买卖双方各取所需。",
+        "因此这笔交易不该只用“一千万英镑听起来低不低”来评断，而要看同一笔钱在做两件不同的事：对热刺，是买下重建一条亟需重建的锋线的空间；对特拉布宗，是买下一个进攻焦点。一家俱乐部的整理门面，是另一家俱乐部的头条引援。至于热刺能不能把刚腾出的空间用得和腾出它时一样果断，一月就会给出答案。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/5246963/"
   },
   {
     "slug": "fdj-united-wins-five-finnish-licences-days-after-zebet-and-zeturf-du",
@@ -1055,9 +1244,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-21",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/7821761/pexels-photo-7821761.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/5364933/pexels-photo-5364933.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://casinobeats.com/2026/12/21/fdj-united-wins-five-finnish-licences-days-after-zebet-and-zeturf-dutch-exit/",
     "sourceName": "CasinoBeats",
@@ -1065,9 +1254,9 @@ window.ARTICLES_DATA = [
       "slots-games"
     ],
     "title": {
-      "en": "FDJ United wins five Finnish licences days after ZEbet and ZEturf Dutch exit",
-      "zh-TW": "FDJ United wins five Finnish licences days after ZEbet and ZEturf Dutch exit",
-      "zh-CN": "FDJ United wins five Finnish licences days after ZEbet and ZEturf Dutch exit"
+      "en": "FDJ United wins five Finnish licences days after ZEbet and ZETurf Dutch exit",
+      "zh-CN": "FDJ United一周内撤荷兰、拿芬兰五张牌照，资金往正在开放的市场走",
+      "zh-TW": "FDJ United一週內撤荷蘭、拿芬蘭五張牌照，資金往正在開放的市場走"
     },
     "kicker": {
       "en": "LATEST",
@@ -1075,24 +1264,55 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Finland's National Police Board has licensed five FDJ United brands, including Unibet and 32Red, for the market that opens to competition on 1 July 2027. The approvals came less than a week after the group said it was leaving the Netherlands with ZEbet and...",
-      "zh-TW": "Finland's National Police Board has licensed five FDJ United brands, including Unibet and 32Red, for the market that opens to competition on 1 July 2027. The approvals came less than a week after the group said it was leaving the Netherlands with ZEbet and...",
-      "zh-CN": "Finland's National Police Board has licensed five FDJ United brands, including Unibet and 32Red, for the market that opens to competition on 1 July 2027. The approvals came less than a week after the group said it was leaving the Netherlands with ZEbet and..."
+      "en": "FDJ United has licences for five brands in Finland, where competition opens in July 2027, less than a week after announcing its ZEbet and ZEturf exit from the Netherlands.",
+      "zh-CN": "FDJ United已取得芬兰五个品牌的牌照，市场将于2027年7月开放竞争；不到一周前，它才宣布以ZEbet与ZEturf退出荷兰。",
+      "zh-TW": "FDJ United已取得芬蘭五個品牌的牌照，市場將於2027年7月開放競爭；不到一週前，它才宣布以ZEbet與ZEturf退出荷蘭。"
     },
     "body": {
       "en": [
-        "Finland's National Police Board has licensed five FDJ United brands, including Unibet and 32Red, for the market that opens to competition on 1 July 2027. The approvals came less than a week after the group said it was leaving the Netherlands with ZEbet and ZEturf, a sign of where it is putting its money. The post FDJ United wins five Finnish licences days after ZEbet and ZEturf Dutch exit appeared first on CasinoBeats .",
+        "One week, two directions. In the Netherlands, FDJ United is closing two brands it bought only a few years ago. In Finland, it is collecting licences for five brands in a market that opens to competition on 1 July 2027. Together, they show money moving to opening markets and away from hostile regulation and tax.",
+        "## Five brands, split between international and local",
+        "Finland's National Police Board has licensed five FDJ United brands, including Unibet and 32Red. The group announced the approval in Finnish on 16 December, the day after the licences were granted. The line-up is deliberate: 32Red is its second-largest brand globally and biggest in the United Kingdom, while Casinohuone, Kolikkopelit and Otto Kasino are strong local brands with an existing Finnish customer base. International scale meets local recognition.",
+        "The group stressed its broad portfolio, local partnerships and licensed-market experience as assets for reaching the first tier. Finland will not be won by one flagship name: punters already know local brands, and the former monopolist waits with its own licences. Five doors give FDJ United several ways to be recognised on opening day, and several personalities to test.",
+        "## Unibet stays in the Netherlands, ZEbet and ZEturf go",
+        "The Dutch side explains the discipline behind the Finnish bet. FDJ acquired ZEturf Group, owner of ZEbet and ZEturf, in 2023 in a deal valued at 175 million euros. Paul Klomp, managing director of ZEbetting and Gaming, blamed the Dutch withdrawal on regulatory volatility and rising tax rates. It is not a full retreat: the group stays in the Netherlands through Unibet, keeping a presence while shedding brands whose economics no longer work.",
+        "Tax and regulation keep shifting by country, and multi-brand groups can choose where each brand earns its keep. Finland is a newly opening market with a prize worth chasing: in January 2026 FDJ United estimated Finns spend over one billion euros a year on online gambling and betting. Entering early with local brands in hand beats defending ground where the tax rate keeps moving.",
+        "## On the sidelines until the end of June 2027",
+        "Early does not mean immediate. State-owned former monopolist Veikkaus will meet newcomers with its own licences: Veikkaus Vedonlyönti ja Nettikasino Oy has betting and online casino licences, and Veikkaus Onnenpelit Oy holds two for games with retained exclusive rights. Until the end of June 2027 Veikkaus keeps the exclusive right to offer and market gambling in mainland Finland. Before then, targeting Finland breaches criminal law, so entrants can only wait on the sidelines.",
+        "Licensing is phased. Applications opened in March 2026; on 29 October 2026 the Police Board announced the first 18 licences under the new Gambling Act, with 63 applications then under review, and the register updates as licences are granted. A licence alone does not permit trading. Licensees must connect to the Police Board's monitoring system and pass an audit before offering or advertising gambling, building two direct links, one to the self-exclusion register and one to the official control signing service, plus a data vault. The regulator then sends integration documents and opens a test environment.",
+        "That technical work now stands between the five brands and Finnish customers, and opening-day advantage will quietly be won or lost there. Experience should help, but every integration has traps and the calendar is fixed. The Dutch exit and Finnish entry are halves of one judgement: spend where rules are being written in your favour, stop where they keep changing against you. July 2027 will show whether five licences turn that judgement into share.",
         "<div class=\"article-callout\">Reference: <a href=\"https://casinobeats.com/2026/12/21/fdj-united-wins-five-finnish-licences-days-after-zebet-and-zeturf-dutch-exit/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats original report →</a></div>"
       ],
       "zh-TW": [
-        "Finland's National Police Board has licensed five FDJ United brands, including Unibet and 32Red, for the market that opens to competition on 1 July 2027. The approvals came less than a week after the group said it was leaving the Netherlands with ZEbet and ZEturf, a sign of where it is putting its money. The post FDJ United wins five Finnish licences days after ZEbet and ZEturf Dutch exit appeared first on CasinoBeats .",
+        "同一週，兩個方向。在荷蘭，FDJ United正關上兩個幾年前才買下的品牌；在芬蘭，它為五個品牌拿下牌照，而市場要到2027年7月1日才開放競爭。分開看互相矛盾，放在一起看，則是一個集團把資金投向正在開放的市場，並從監管與稅制轉趨不利之處抽身。",
+        "## 五個品牌，國際與本地各半",
+        "芬蘭國家警察委員會已向FDJ United五個品牌發牌，包括Unibet與32Red。集團12月16日以芬蘭文發布批准消息，就在發牌隔天。陣容經過盤算：32Red是集團全球第二大品牌、英國最大品牌；Casinohuone、Kolikkopelit與Otto Kasino是在芬蘭已有既有客群的強勢本地品牌。一邊國際規模，一邊本地認知度。",
+        "這種平衡正是賣點。集團強調品牌陣容廣、本地合作夥伴關係強、在發牌市場經驗長，是打進第一梯隊的資產。芬蘭靠單一旗艦品牌拿不下：玩家熟悉本地品牌，前壟斷者也帶著自己的牌照迎戰。五扇門讓它在開幕日有多種被認出的方式，也有多種品牌個性可測試。",
+        "## 荷蘭留Unibet，撤ZEbet與ZEturf",
+        "荷蘭那邊解釋了芬蘭押注背後的紀律。FDJ於2023年收購擁有ZEbet與ZEturf的ZEturf Group，交易估值1.75億歐元。ZEbetting & Gaming董事總經理Paul Klomp把撤出歸因於監管波動與稅率提高。這不是全面撤退：集團透過Unibet留在荷蘭，保留據點，放掉經濟帳算不過來的品牌。",
+        "這是歐洲的模式：稅制與監管因國而異、持續變化，多品牌集團可選擇每個品牌在哪裡發揮價值。芬蘭是剛要開放且獎品可觀的市場，2026年1月FDJ United估計芬蘭人每年線上博弈與投注花費超過10億歐元。帶著本地品牌提早進場，勝過在稅率不斷變動處守地盤。",
+        "## 2027年6月底前的場邊等待",
+        "提早進場不代表立刻開業。國營前壟斷者Veikkaus以自己的牌照迎戰：子公司Veikkaus Vedonlyönti ja Nettikasino Oy獲投注與線上賭場牌照，Veikkaus Onnenpelit Oy獲兩張保留專屬權遊戲的牌照。2027年6月底前，Veikkaus保留芬蘭本土提供與行銷博弈的專屬權；此前以芬蘭為目標違反刑法，新進者只能場邊等待。",
+        "發牌分階段進行：申請2026年3月開放，警察委員會2026年10月29日宣布新《博弈法》首批18張牌照，當時另有63份申請審核中，登記冊隨新牌照核發更新。光有牌照不能營業，持牌者須連接監測系統並通過稽核，才能提供或廣告博弈；還要建立兩條直連連結，一條連自我排除登記冊、一條連官方控制簽署服務，並設立數據保險庫。監管機關其後寄送整合文件、開放測試環境。",
+        "這項技術工作橫在五個品牌與芬蘭客戶之間，開幕優勢將在此悄悄分出高下。其他發牌市場的經驗應有幫助，但每次整合都有陷阱，日曆又是固定的。撤荷蘭與進芬蘭是同一判斷的兩半：錢花在規則正朝有利方向寫的地方，停在規則不斷變不利的地方。2027年7月將見五張牌照能否換成市場佔有率。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://casinobeats.com/2026/12/21/fdj-united-wins-five-finnish-licences-days-after-zebet-and-zeturf-dutch-exit/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Finland's National Police Board has licensed five FDJ United brands, including Unibet and 32Red, for the market that opens to competition on 1 July 2027. The approvals came less than a week after the group said it was leaving the Netherlands with ZEbet and ZEturf, a sign of where it is putting its money. The post FDJ United wins five Finnish licences days after ZEbet and ZEturf Dutch exit appeared first on CasinoBeats .",
+        "同一周，两个方向。在荷兰，FDJ United正关上两个几年前才买下的品牌；在芬兰，它为五个品牌拿下牌照，而市场要到2027年7月1日才开放竞争。分开看互相矛盾，放在一起看，则是一个集团把资金投向正在开放的市场，并从监管与税制转趋不利之处抽身。",
+        "## 五个品牌，国际与本地各半",
+        "芬兰国家警察委员会已向FDJ United五个品牌发牌，包括Unibet与32Red。集团12月16日以芬兰文发布批准消息，就在发牌隔天。阵容经过盘算：32Red是集团全球第二大品牌、英国最大品牌；Casinohuone、Kolikkopelit与Otto Kasino是在芬兰已有既有客群的强势本地品牌。一边国际规模，一边本地认知度。",
+        "这种平衡正是卖点。集团强调品牌阵容广、本地合作伙伴关系强、在发牌市场经验长，是打进第一梯队的资产。芬兰靠单一旗舰品牌拿不下：玩家熟悉本地品牌，前垄断者也带着自己的牌照迎战。五扇门让它在开幕日有多种被认出的方式，也有多种品牌个性可测试。",
+        "## 荷兰留Unibet，撤ZEbet与ZEturf",
+        "荷兰那边解释了芬兰押注背后的纪律。FDJ于2023年收购拥有ZEbet与ZEturf的ZEturf Group，交易估值1.75亿欧元。ZEbetting & Gaming董事总经理Paul Klomp把撤出归因于监管波动与税率提高。这不是全面撤退：集团通过Unibet留在荷兰，保留据点，放掉经济账算不过来的品牌。",
+        "这是欧洲的模式：税制与监管因国而异、持续变化，多品牌集团可选择每个品牌在哪里发挥价值。芬兰是刚要开放且奖品可观的市场，2026年1月FDJ United估计芬兰人每年在线博彩与投注花费超过10亿欧元。带着本地品牌提早进场，胜过在税率不断变动处守地盘。",
+        "## 2027年6月底前的场边等待",
+        "提早进场不代表立刻开业。国营前垄断者Veikkaus以自己的牌照迎战：子公司Veikkaus Vedonlyönti ja Nettikasino Oy获投注与在线赌场牌照，Veikkaus Onnenpelit Oy获两张保留专属权游戏的牌照。2027年6月底前，Veikkaus保留芬兰本土提供与营销博彩的专属权；此前以芬兰为目标违反刑法，新进者只能场边等待。",
+        "发牌分阶段进行：申请2026年3月开放，警察委员会2026年10月29日宣布新《博彩法》首批18张牌照，当时另有63份申请审核中，登记册随新牌照核发更新。光有牌照不能营业，持牌者须连接监测系统并通过审计，才能提供或广告博彩；还要建立两条直连链接，一条连自我排除登记册、一条连官方控制签署服务，并设立数据保险库。监管机关其后寄送整合文件、开放测试环境。",
+        "这项技术工作横在五个品牌与芬兰客户之间，开幕优势将在此悄悄分出高下。其他发牌市场的经验应有帮助，但每次整合都有陷阱，日历又是固定的。撤荷兰与进芬兰是同一判断的两半：钱花在规则正朝有利方向写的地方，停在规则不断变不利的地方。2027年7月将见五张牌照能否换成市场占有率。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://casinobeats.com/2026/12/21/fdj-united-wins-five-finnish-licences-days-after-zebet-and-zeturf-dutch-exit/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/5364933/"
   },
   {
     "slug": "peter-knutsson-spelinspektionen-player-protection-responsible-operat",
@@ -1100,9 +1320,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-21",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/7821937/pexels-photo-7821937.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/33246467/pexels-photo-33246467.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://focusgn.com/spelinspektionen-interview-2027-regulatory-priorities",
     "sourceName": "Focus Gaming News",
@@ -1110,9 +1330,9 @@ window.ARTICLES_DATA = [
       "online-casino"
     ],
     "title": {
-      "en": "Peter Knutsson, Spelinspektionen: “Player protection, responsible operators and effective regulation must go hand in hand”",
-      "zh-TW": "Peter Knutsson, Spelinspektionen: “Player protection, responsible operators and effective regulation must go hand in hand”",
-      "zh-CN": "Peter Knutsson, Spelinspektionen: “Player protection, responsible operators and effective regulation must go hand in hand”"
+      "en": "Peter Knutsson, Spelinspektionen: \"Player protection, responsible operators and effective regulation must go hand in hand\"",
+      "zh-CN": "玩家保护、负责任运营商与有效监管必须并行：瑞典管理局局长的2027年议程",
+      "zh-TW": "玩家保護、負責任營運商與有效監管必須並行：瑞典管理局局長的 2027 年議程"
     },
     "kicker": {
       "en": "LATEST",
@@ -1120,24 +1340,58 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "The director general of the Swedish Gambling Authority outlines how the regulator is adapting to new technologies, tackling unlicensed operators and preparing for the EU’s new anti-money laundering framework in 2027. Key takeaways: Exclusive interview.- As...",
-      "zh-TW": "The director general of the Swedish Gambling Authority outlines how the regulator is adapting to new technologies, tackling unlicensed operators and preparing for the EU’s new anti-money laundering framework in 2027. Key takeaways: Exclusive interview.- As...",
-      "zh-CN": "The director general of the Swedish Gambling Authority outlines how the regulator is adapting to new technologies, tackling unlicensed operators and preparing for the EU’s new anti-money laundering framework in 2027. Key takeaways: Exclusive interview.- As..."
+      "en": "Sweden's gambling regulator chief Peter Knutsson sets out a 2027 agenda built on stronger supervision, action against illegal gambling and implementing the EU's new anti-money-laundering framework.",
+      "zh-CN": "瑞典博彩管理局局长 Peter Knutsson 阐述2027年议程：更强监督、打击非法博彩、落实欧盟新反洗钱框架，并强调市场正当性取决于玩家保护与监管能否并行。",
+      "zh-TW": "瑞典博弈管理局局長 Peter Knutsson 闡述 2027 年議程：更強監督、打擊非法博弈、落實歐盟新反洗錢框架，並強調市場正當性取決於玩家保護與監管能否並行。"
     },
     "body": {
       "en": [
-        "The director general of the Swedish Gambling Authority outlines how the regulator is adapting to new technologies, tackling unlicensed operators and preparing for the EU’s new anti-money laundering framework in 2027. Key takeaways: Exclusive interview.- As Sweden’s gambling market continues to evolve, the Swedish Gambling Authority faces the challenge of keeping its regulatory framework aligned...",
+        "\"Player protection, responsible operators and effective regulation must go hand in hand.\" That is the principle Peter Knutsson, director general of Sweden's gambling authority Spelinspektionen, puts at the centre of his account of where regulation goes next. In his framing, the legitimacy of the market depends on how well those elements are combined, not on any one of them being pursued at the expense of the others.",
+        "Knutsson describes 2026 as a year marked by change and a stronger focus on responsibility. New technology, new products and new payment solutions bring opportunities, he notes, but they also create new risks and fresh challenges for regulatory supervision. A sustainable gambling market, in his view, is not simply a matter of obtaining a licence: operators must meet the requirements throughout their operations, and the regulator must ensure those requirements are actually complied with.",
+        "## The credit ban that took effect in May 2026",
+        "One concrete step already in place is Sweden's expanded ban on gambling on credit, which took effect in May 2026 to strengthen player protection. It sits within a wider 2027 agenda whose core priorities Knutsson lists as stronger supervision, combating illegal gambling and implementing the European Union's new anti-money-laundering framework. The sequence matters: player-facing protections, enforcement against the unlicensed market and financial-crime controls are presented as parts of the same programme rather than separate projects.",
+        "## The 2027 anti-money-laundering build-out",
+        "Preparing for the EU framework will demand substantial resources from both the regulator and licensed operators, who must update systems and processes. Knutsson's reasoning is direct: the gambling sector can be exploited for money laundering, and preventing criminals from using gambling activity is essential to maintaining market integrity and fighting financial crime. For operators, that means the compliance burden grows in areas far from the betting product itself; for the authority, it means supervision has to follow the money as closely as it follows the games.",
+        "## A dual mandate: market and harm prevention",
+        "Spelinspektionen carries a dual task, Knutsson explains: promoting a well-functioning licensed market while also helping to prevent gambling-related harm, with the two closely linked. The authority does not hold overall responsibility for the public-health consequences of gambling, but those issues sit at the core of its mandate and supervisory work, requiring continuous dialogue and cooperation with civil society, relevant authorities, researchers and other stakeholders.",
+        "That balance shapes how he judges success. Player welfare is especially important, he argues, because gambling brings commercial and personal opportunities alongside risks that can have negative consequences for players and their families. A sustainable market must therefore be measured by how well it protects players, promotes responsible gambling and prevents gambling-related harm, not by licensing volume alone.",
+        "## The net closing around unlicensed operators",
+        "On illegal gambling, Knutsson stresses cooperation: tackling the unlicensed market relies on Spelinspektionen working with law-enforcement agencies, licensed operators and other authorities. The stakes, as he presents them, are twofold, since illegal gambling threatens both player protection and fair competitive conditions for the licensed market. Every krona that flows to an unlicensed operator is, in that logic, both a protection failure and a distortion of the market the regulator is charged with keeping sound.",
+        "Looking ahead, Knutsson calls 2027 an important year for implementation, effective supervision and continued adaptation to a changing market. His stated ambition is to contribute to a well-functioning, sustainable gambling market built on responsible operators, effective licensing and supervision, fair competition and, above all, strong player protection in a safe and responsible gambling environment. The test of that ambition will be visible in the unglamorous work: systems updated, supervision enforced and unlicensed operators squeezed, all at the same time.",
         "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/spelinspektionen-interview-2027-regulatory-priorities\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
       ],
       "zh-TW": [
-        "The director general of the Swedish Gambling Authority outlines how the regulator is adapting to new technologies, tackling unlicensed operators and preparing for the EU’s new anti-money laundering framework in 2027. Key takeaways: Exclusive interview.- As Sweden’s gambling market continues to evolve, the Swedish Gambling Authority faces the challenge of keeping its regulatory framework aligned...",
+        "「玩家保護、負責任的營運商與有效的監管必須並行。」這是瑞典博弈管理局（Spelinspektionen）局長 Peter Knutsson 在闡述監管下一步時，放在最核心的基本原則。在他的框架裡，市場的正當性取決於這些元素結合得多好，而不是把其中任何一項推到極致、犧牲其他項目。",
+        "Knutsson 把 2026 年形容為變化的一年，伴隨著「對責任的更強關注」。新技術、新產品與新支付方案帶來機會，他同時提醒，這些也帶來新風險與監管監督上的新挑戰。永續的博弈市場在他看來不只是取得牌照而已：營運商必須在整個營運過程中持續符合要求，監管機關則必須確保這些要求真的被遵守，而不是停留在申請文件上。",
+        "## 2026 年 5 月生效的信貸禁令",
+        "已經落地的一步，是瑞典擴大的「禁止以信貸博弈」，已於 2026 年 5 月生效，目的是加強玩家保護。這項措施被放進一個更大的 2027 年議程裡，Knutsson 列出的核心優先事項包括更強的監督、打擊非法博弈，以及落實歐盟新的反洗錢框架。順序本身就有訊息：面向玩家的保護、對無牌市場的執法、金融犯罪的防堵，在他的敘述中是同一個計畫的組成部分，而不是互不相干的三條線。",
+        "## 2027 年的反洗錢工程",
+        "為歐盟反洗錢框架做準備，需要監管機關與持牌營運商投入大量資源更新系統與流程。Knutsson 的理由很直接：博弈產業容易被洗錢利用，防止犯罪分子利用博弈活動，對維護市場誠信與打擊金融犯罪至關重要。對營運商而言，這意味著合規負擔擴大到投注產品以外的領域；對管理局而言，監督必須跟緊資金流向，就像跟緊遊戲本身一樣。",
+        "## 雙重任務：促市場與防危害",
+        "Spelinspektionen 負有雙重任務，Knutsson 解釋：一邊促進運作良好的持牌市場，一邊幫助預防博弈相關危害，兩者密切相關。管理局不負有處理博弈公共衛生後果的整體責任，但這些議題是其任務與監督工作的核心，需要與公民社會、相關主管機關、研究人員與其他利害關係人持續對話合作。",
+        "這個平衡也決定了他衡量成敗的方式。玩家福祉尤其重要，他認為博弈帶來商業與個人機會，同時也帶來風險，可能對玩家與家庭造成負面後果。因此，一個可持續的市場必須以它保護玩家、促進負責任博弈與預防博弈相關危害的程度來衡量，而不是只看發出了多少張牌照、市場長得多大。",
+        "## 無牌營運商的圍堵網",
+        "在非法博弈上，Knutsson 強調合作：打擊無牌博弈依靠 Spelinspektionen 與執法機關、持牌營運商及其他主管機關協同。利害關係在他口中是雙重的，因為非法博弈同時威脅玩家保護與持牌市場的公平競爭條件。按這個邏輯，流向無牌營運商的每一筆錢，既是一次保護上的失守，也扭曲了監管機關受託維護的那個市場。",
+        "展望 2027 年，Knutsson 稱這將是落實、有效監督與持續適應市場變化的重要一年。他的抱負是貢獻於一個運作良好、可持續的博弈市場：負責任的營運商、有效的發牌與監督、公平競爭，以及最重要的是強而有力的玩家保護與安全負責任的博弈環境。這份抱負的檢驗不會出現在口號裡，而在那些不光鮮的工作中：系統更新到位、監督落實到底、無牌營運商被逐步擠壓，三件事同時發生。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/spelinspektionen-interview-2027-regulatory-priorities\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "The director general of the Swedish Gambling Authority outlines how the regulator is adapting to new technologies, tackling unlicensed operators and preparing for the EU’s new anti-money laundering framework in 2027. Key takeaways: Exclusive interview.- As Sweden’s gambling market continues to evolve, the Swedish Gambling Authority faces the challenge of keeping its regulatory framework aligned...",
+        "“玩家保护、负责任的运营商与有效的监管必须并行。”这是瑞典博彩管理局（Spelinspektionen）局长 Peter Knutsson 在阐述监管下一步时，放在最核心的基本原则。在他的框架里，市场的正当性取决于这些元素结合得多好，而不是把其中任何一项推到极致、牺牲其他项目。",
+        "Knutsson 把2026年形容为变化的一年，伴随着“对责任的更强关注”。新技术、新产品与新支付方案带来机会，他同时提醒，这些也带来新风险与监管监督上的新挑战。可持续的博彩市场在他看来不只是取得牌照而已：运营商必须在整个运营过程中持续符合要求，监管机构则必须确保这些要求真的被遵守，而不是停留在申请文件上。",
+        "## 2026年5月生效的信贷禁令",
+        "已经落地的一步，是瑞典扩大的“禁止以信贷博彩”，已于2026年5月生效，目的是加强玩家保护。这项措施被放进一个更大的2027年议程里，Knutsson 列出的核心优先事项包括更强的监督、打击非法博彩，以及落实欧盟新的反洗钱框架。顺序本身就有信息：面向玩家的保护、对无牌市场的执法、金融犯罪的防堵，在他的叙述中是同一个计划的组成部分，而不是互不相干的三条线。",
+        "## 2027年的反洗钱工程",
+        "为欧盟反洗钱框架做准备，需要监管机构与持牌运营商投入大量资源更新系统与流程。Knutsson 的理由很直接：博彩产业容易被洗钱利用，防止犯罪分子利用博彩活动，对维护市场诚信与打击金融犯罪至关重要。对运营商而言，这意味着合规负担扩大到投注产品以外的领域；对管理局而言，监督必须跟紧资金流向，就像跟紧游戏本身一样。",
+        "## 双重任务：促市场与防危害",
+        "Spelinspektionen 负有双重任务，Knutsson 解释：一边促进运转良好的持牌市场，一边帮助预防博彩相关危害，两者密切相关。管理局不负有处理博彩公共卫生后果的整体责任，但这些议题是其任务与监督工作的核心，需要与公民社会、相关主管部门、研究人员与其他利益相关方持续对话合作。",
+        "这个平衡也决定了他衡量成败的方式。玩家福祉尤其重要，他认为博彩带来商业与个人机会，同时也带来风险，可能对玩家与家庭造成负面后果。因此，一个可持续的市场必须以它保护玩家、促进负责任博彩与预防博彩相关危害的程度来衡量，而不是只看发出了多少张牌照、市场长得多大。",
+        "## 无牌运营商的围堵网",
+        "在非法博彩上，Knutsson 强调合作：打击无牌博彩依靠 Spelinspektionen 与执法机构、持牌运营商及其他主管部门协同。利害关系在他口中是双重的，因为非法博彩同时威胁玩家保护与持牌市场的公平竞争条件。按这个逻辑，流向无牌运营商的每一笔钱，既是一次保护上的失守，也扭曲了监管机构受托维护的那个市场。",
+        "展望2027年，Knutsson 称这将是落实、有效监督与持续适应市场变化的重要一年。他的抱负是贡献于一个运转良好、可持续的博彩市场：负责任的运营商、有效的发牌与监督、公平竞争，以及最重要的是强有力的玩家保护与安全负责任的博彩环境。这份抱负的检验不会出现在口号里，而在那些不光鲜的工作中：系统更新到位、监督落实到底、无牌运营商被逐步挤压，三件事同时发生。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/spelinspektionen-interview-2027-regulatory-priorities\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/33246467/"
   },
   {
     "slug": "kaizen-gaming-s-philippines-bet-can-asia-s-regulated-gateway-deliver",
