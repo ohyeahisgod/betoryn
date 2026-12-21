@@ -785,9 +785,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-20",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/14317218/pexels-photo-14317218.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/12166217/pexels-photo-12166217.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://igamingbusiness.com/strategy/kaizen-gamings-philippines-bet-can-asias-regulated-gateway-geliver-gong-term-growth/",
     "sourceName": "iGaming Business",
@@ -796,8 +796,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Kaizen Gaming’s Philippines bet: Can Asia’s regulated gateway deliver long-term growth?",
-      "zh-TW": "Kaizen Gaming’s Philippines bet: Can Asia’s regulated gateway deliver long-term growth?",
-      "zh-CN": "Kaizen Gaming’s Philippines bet: Can Asia’s regulated gateway deliver long-term growth?"
+      "zh-CN": "Kaizen 把 Betano 带进菲律宾：亚洲唯一全国牌照市场，撑得起长期增长吗？",
+      "zh-TW": "Kaizen 把 Betano 帶進菲律賓：亞洲唯一全國牌照市場，撐得起長期成長嗎？"
     },
     "kicker": {
       "en": "LATEST",
@@ -806,23 +806,54 @@ window.ARTICLES_DATA = [
     },
     "excerpt": {
       "en": "Kaizen Gaming has taken Betano into the Philippines, its first market in Asia. Industry veterans explain why the country is the region's only regulated gateway, and what it will take to succeed there.",
-      "zh-TW": "Kaizen Gaming has taken Betano into the Philippines, its first market in Asia. Industry veterans explain why the country is the region's only regulated gateway, and what it will take to succeed there.",
-      "zh-CN": "Kaizen Gaming has taken Betano into the Philippines, its first market in Asia. Industry veterans explain why the country is the region's only regulated gateway, and what it will take to succeed there."
+      "zh-CN": "Kaizen Gaming 把旗下 Betano 带进菲律宾，这是集团在亚洲的第一个市场。这个被形容为全区唯一合规入口的国家，能否把一张牌照变成长期增长，考验才刚开始。",
+      "zh-TW": "Kaizen Gaming 把旗下 Betano 帶進菲律賓，這是集團在亞洲的第一個市場。這個被形容為全區唯一合規入口的國家，能否把一張牌照變成長期成長，考驗才剛開始。"
     },
     "body": {
       "en": [
-        "Kaizen Gaming has taken Betano into the Philippines, its first market in Asia. Industry veterans explain why the country is the region's only regulated gateway, and what it will take to succeed there.",
+        "Asia is the most contradictory patch on the online gambling map: plenty of players, very few markets where an operator can legally serve them directly. By choosing the Philippines as Betano's first Asian home, Kaizen Gaming is betting on the other side of that contradiction — secure a licence that holds up first, worry about scale second.",
+        "The group announced on 23 November that it had obtained a local licence from the Philippine Amusement and Gaming Corporation (PAGCOR), and will launch an online sportsbook and casino on its own platform, with no go-live date set yet. Kaizen calls itself the first multinational, fully regulated operator to enter the market; Betano now spans Europe, North and South America, Africa and Asia.",
+        "## The last piece of a five-continent map lands in Manila",
+        "For a Greece-based operator built on football marketing, the Philippines completes the global picture. Sponsorship, brand and platform costs can be spread across more markets — but only if the new one contributes revenue rather than lighting up a slide. Filipino fans' appetite for basketball, boxing and esports suits a sportsbook-led product; the harder homework is localisation: language, payment habits, support hours, and local brands players already know.",
+        "## What 'the only national licensing framework' really means",
+        "In player terms, that means no probing grey areas: an operator applies to a single regulator, accepts supervision and pays its fees. That reduces the tail risk of being shut down overnight and gives marketing and product investment a calculable payback. For players, accounts, balances and complaints have a regulator who can actually be found, instead of an offshore website and an unanswered email. That is why the licence is called a gateway: a multinational paying compliance costs for the right to operate in Asia long-term.",
+        "A licence is never a moat by itself. Local brands are entrenched, and habits around bonuses, deposits and withdrawals are already formed. International sponsorship gloss only raises the bar: if product speed, odds and cash-out experience do not keep up, the halo becomes the disappointment.",
+        "## Timing: entering while electronic gaming cools",
+        "PAGCOR's third-quarter 2026 figures put total Philippine gaming revenue at about PHP 83.7 billion, down 11.4% year on year, with electronic gaming down 22.9% to roughly PHP 35.3 billion. Since the central bank ordered e-wallets in August 2025 to remove in-app gambling links, deposit friction has risen and the market has come off a peak built on payment convenience. Kaizen is buying its ticket as the music gets quieter and the regulator's posture hardens.",
+        "A counter-cyclical entry can be read two ways. Bearish: falling revenue and tightening policy may not be finished, and a newcomer must fight a shrinking market and entrenched rivals at once. Bullish: when grey-market traffic is squeezed by payments and regulation, a compliant brand is easier to notice, and players care more about whether the company can be found. Betano's first quarters after launch will decide which read wins.",
+        "For players elsewhere in Asia, the point is not one more site to play on; a Philippine licence covers Philippine players. The signal is directional: when big operators treat a regulated gateway as an asset rather than a cost, competition becomes a contest of licences, payments and trust, not just bonus sizes. Betano's first lesson in Manila is proving that contest is worth entering.",
         "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/strategy/kaizen-gamings-philippines-bet-can-asias-regulated-gateway-geliver-gong-term-growth/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
       ],
       "zh-TW": [
-        "Kaizen Gaming has taken Betano into the Philippines, its first market in Asia. Industry veterans explain why the country is the region's only regulated gateway, and what it will take to succeed there.",
+        "亞洲是線上博弈業者地圖上最矛盾的一塊：玩家很多，能合法直接面對玩家經營的市場卻很少。Kaizen Gaming 選擇把 Betano 的亞洲首站放在菲律賓，押的正是另一面——先拿到一張站得住腳的牌照，再談規模。",
+        "集團在 11 月 23 日宣布取得菲律賓娛樂博彩公司（PAGCOR）的本地牌照，將以自家技術平台推出線上運彩與娛樂城，上線日期尚未公布。Kaizen 形容自己是第一家進入菲律賓市場、全面受監管的跨國業者；加上菲律賓之後，Betano 的版圖橫跨歐洲、北美、南美、非洲與亞洲五大洲。",
+        "## 五大洲的最後一塊拼圖，落在馬尼拉",
+        "對一家總部在希臘、靠足球行銷打天下的業者來說，菲律賓不是順手多開一個國家，而是補齊全球布局的最後一塊。贊助、品牌與平台的固定成本可以攤到更多市場，前提是新市場真的貢獻收入，而不只是簡報地圖上多一個亮點。菲律賓玩家對籃球、拳擊與電競的熱情，與 Betano 擅長的運彩產品並不陌生，真正的功課在在地化——語言、支付習慣、客服時區，以及當地玩家早已熟悉的本地品牌競爭。",
+        "## 「唯一有全國牌照框架」是什麼意思",
+        "Kaizen 反覆強調的一句話是：菲律賓是亞洲唯一擁有廣泛、全國授權線上博弈牌照框架的國家。翻成玩家聽得懂的話，就是業者不必在灰色地帶試探，而是向單一監管機關申請、接受監督、依法繳費經營。對業者，這降低了「明天被封站」的尾部風險，讓行銷與產品投資有回收期可算；對玩家，則意味著帳戶、餘額與申訴有一個找得到的監管對象，而不是只能寄信給一家海外網站。這也是為什麼這張牌照被稱為「入口」：它證明一家跨國業者願意用合規成本，換取在亞洲長期經營的資格。",
+        "不過牌照不是護城河。菲律賓不缺競爭者，本地品牌早已深耕多年，玩家取得優惠、入金與提款的習慣也已成形。外來品牌帶著國際贊助的光環進場，若產品速度、賠率競爭力與出金體驗跟不上，光環只會變成更高的期待落差。",
+        "## 進場時機：電子遊戲收入正在降溫",
+        "時機最值得玩味。PAGCOR 公布的 2026 年第三季數據顯示，菲律賓博弈業總收入約 837 億披索，年減 11.4%；其中電子遊戲類別收入約 353 億披索，年減 22.9%，是拖累整體的主因。2025 年 8 月央行要求電子錢包移除 App 內博弈連結之後，玩家入金的摩擦明顯上升，市場從支付便利堆出的高點回落。換句話說，Kaizen 不是在派對最熱鬧時進場，而是在音樂變小聲、監管姿態轉趨嚴格的時候買票。",
+        "逆勢進場有兩種讀法。悲觀的讀法是：收入下滑與政策收緊可能還沒結束，新業者要同時對抗市場萎縮與老牌對手。樂觀的讀法則是：當灰色流量被支付與監管雙重擠壓，合規品牌反而更容易被看見，玩家也會更在意「這家公司找不找得到」。哪一種讀法成立，取決於 Betano 上線後的前幾個季度：它能否把國際品牌的信任感，轉換成菲律賓玩家願意留下來的日常體驗。",
+        "對台灣與華語玩家來說，這件事的意義不在於多一家可以玩的網站——菲律賓牌照只涵蓋當地玩家。真正的訊號是產業方向：當亞洲最大的業者們開始把「合規入口」當成資產而不是成本，未來各市場的競爭，將愈來愈像一場牌照、支付與信任的比賽，而不只是優惠金額的比賽。Betano 在馬尼拉的第一課，就是證明這場比賽值得打。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/strategy/kaizen-gamings-philippines-bet-can-asias-regulated-gateway-geliver-gong-term-growth/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Kaizen Gaming has taken Betano into the Philippines, its first market in Asia. Industry veterans explain why the country is the region's only regulated gateway, and what it will take to succeed there.",
+        "亚洲是线上博弈业者地图上最矛盾的一块：玩家很多，能合法直接面对玩家经营的市场却很少。Kaizen Gaming 选择把 Betano 的亚洲首站放在菲律宾，押的正是另一面——先拿到一张站得住脚的牌照，再谈规模。",
+        "集团在 11 月 23 日宣布取得菲律宾娱乐博彩公司（PAGCOR）的本地牌照，将以自家技术平台推出线上体育博彩与娱乐城，上线日期尚未公布。Kaizen 形容自己是第一家进入菲律宾市场、全面受监管的跨国业者；加上菲律宾之后，Betano 的版图横跨欧洲、北美、南美、非洲与亚洲五大洲。",
+        "## 五大洲的最后一块拼图，落在马尼拉",
+        "对一家总部在希腊、靠足球营销打天下的业者来说，菲律宾不是顺手多开一个国家，而是补齐全球布局的最后一块。赞助、品牌与平台的固定成本可以摊到更多市场，前提是新市场真的贡献收入，而不只是简报地图上多一个亮点。菲律宾玩家对篮球、拳击与电竞的热情，与 Betano 擅长的体育博彩产品并不陌生，真正的功课在本地化——语言、支付习惯、客服时区，以及当地玩家早已熟悉的本地品牌竞争。",
+        "## “唯一有全国牌照框架”是什么意思",
+        "Kaizen 反复强调的一句话是：菲律宾是亚洲唯一拥有广泛、全国授权线上博弈牌照框架的国家。翻成玩家听得懂的话，就是业者不必在灰色地带试探，而是向单一监管机关申请、接受监督、依法缴费经营。对业者，这降低了“明天被封站”的尾部风险，让营销与产品投资有回收期可算；对玩家，则意味着账户、余额与申诉有一个找得到的监管对象，而不是只能寄信给一家海外网站。这也是为什么这张牌照被称为“入口”：它证明一家跨国业者愿意用合规成本，换取在亚洲长期经营的资格。",
+        "不过牌照不是护城河。菲律宾不缺竞争者，本地品牌早已深耕多年，玩家取得优惠、入金与提款的习惯也已成形。外来品牌带着国际赞助的光环进场，若产品速度、赔率竞争力与出金体验跟不上，光环只会变成更高的期待落差。",
+        "## 进场时机：电子游戏收入正在降温",
+        "时机最值得玩味。PAGCOR 公布的 2026 年第三季数据显示，菲律宾博弈业总收入约 837 亿比索，同比下降 11.4%；其中电子游戏类别收入约 353 亿比索，同比下降 22.9%，是拖累整体的主因。2025 年 8 月央行要求电子钱包移除 App 内博弈链接之后，玩家入金的摩擦明显上升，市场从支付便利堆出的高点回落。换句话说，Kaizen 不是在派对最热闹时进场，而是在音乐变小声、监管姿态转趋严格的时候买票。",
+        "逆势进场有两种读法。悲观的读法是：收入下滑与政策收紧可能还没结束，新业者要同时对抗市场萎缩与老牌对手。乐观的读法则是：当灰色流量被支付与监管双重挤压，合规品牌反而更容易被看见，玩家也会更在意“这家公司找不找得到”。哪一种读法成立，取决于 Betano 上线后的前几个季度：它能否把国际品牌的信任感，转换成菲律宾玩家愿意留下来的日常体验。",
+        "对华语玩家来说，这件事的意义不在于多一家可以玩的网站——菲律宾牌照只涵盖当地玩家。真正的信号是产业方向：当亚洲最大的业者们开始把“合规入口”当成资产而不是成本，未来各市场的竞争，将越来越像一场牌照、支付与信任的比赛，而不只是优惠金额的比赛。Betano 在马尼拉的第一课，就是证明这场比赛值得打。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/strategy/kaizen-gamings-philippines-bet-can-asias-regulated-gateway-geliver-gong-term-growth/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/12166217/"
   },
   {
     "slug": "man-utd-bottom-of-the-table-at-christmas-what-does-history-tell-us",
@@ -2209,51 +2240,6 @@ window.ARTICLES_DATA = [
     "imageCredit": "https://www.pexels.com/photo/23227692/"
   },
   {
-    "slug": "us-soldier-convicted-on-wire-fraud-but-acquitted-on-four-charges-in-",
-    "category": "online-casino",
-    "featured": false,
-    "breaking": false,
-    "date": "2026-12-18",
-    "readTime": 1,
-    "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/9072321/pexels-photo-9072321.jpeg?auto=compress&cs=tinysrgb&w=1400",
-    "affiliateId": "888casino",
-    "sourceUrl": "https://igamingbusiness.com/prediction-markets/mixed-verdict-for-us-soldier-in-polymarket-maduro-case/",
-    "sourceName": "iGaming Business",
-    "tags": [
-      "online-casino"
-    ],
-    "title": {
-      "en": "US soldier convicted on wire fraud, but acquitted on four charges in first-ever prediction markets insider trading case",
-      "zh-TW": "US soldier convicted on wire fraud, but acquitted on four charges in first-ever prediction markets insider trading case",
-      "zh-CN": "US soldier convicted on wire fraud, but acquitted on four charges in first-ever prediction markets insider trading case"
-    },
-    "kicker": {
-      "en": "LATEST",
-      "zh-TW": "即時快訊",
-      "zh-CN": "即时快讯"
-    },
-    "excerpt": {
-      "en": "The mixed verdict raises additional questions on how juries will approach other insider trading-related cases on prediction markets, most notably one involving a Google engineer",
-      "zh-TW": "The mixed verdict raises additional questions on how juries will approach other insider trading-related cases on prediction markets, most notably one involving a Google engineer",
-      "zh-CN": "The mixed verdict raises additional questions on how juries will approach other insider trading-related cases on prediction markets, most notably one involving a Google engineer"
-    },
-    "body": {
-      "en": [
-        "The mixed verdict raises additional questions on how juries will approach other insider trading-related cases on prediction markets, most notably one involving a Google engineer",
-        "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/prediction-markets/mixed-verdict-for-us-soldier-in-polymarket-maduro-case/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
-      ],
-      "zh-TW": [
-        "The mixed verdict raises additional questions on how juries will approach other insider trading-related cases on prediction markets, most notably one involving a Google engineer",
-        "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/prediction-markets/mixed-verdict-for-us-soldier-in-polymarket-maduro-case/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
-      ],
-      "zh-CN": [
-        "The mixed verdict raises additional questions on how juries will approach other insider trading-related cases on prediction markets, most notably one involving a Google engineer",
-        "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/prediction-markets/mixed-verdict-for-us-soldier-in-polymarket-maduro-case/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
-      ]
-    }
-  },
-  {
     "slug": "van-gerwen-through-and-coates-beats-wright",
     "category": "sports-betting",
     "featured": false,
@@ -2388,7 +2374,10 @@ window.ARTICLES_DATA = [
         "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/prediction-markets/mixed-verdict-verdict-for-us-soldier-in-polymarket-maduro-case/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
       ]
     },
-    "imageCredit": "https://www.pexels.com/photo/5668484/"
+    "imageCredit": "https://www.pexels.com/photo/5668484/",
+    "redirectFrom": [
+      "us-soldier-convicted-on-wire-fraud-but-acquitted-on-four-charges-in-"
+    ]
   },
   {
     "slug": "list-of-approved-finnish-gambling-licences",
