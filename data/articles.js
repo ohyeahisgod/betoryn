@@ -780,6 +780,51 @@ window.ARTICLES_DATA = [
     "imageCredit": "https://www.pexels.com/photo/person-using-a-blue-calculator-5900186/"
   },
   {
+    "slug": "kaizen-gaming-s-philippines-bet-can-asia-s-regulated-gateway-deliver",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-20",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/14317218/pexels-photo-14317218.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://igamingbusiness.com/strategy/kaizen-gamings-philippines-bet-can-asias-regulated-gateway-geliver-gong-term-growth/",
+    "sourceName": "iGaming Business",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Kaizen Gaming’s Philippines bet: Can Asia’s regulated gateway deliver long-term growth?",
+      "zh-TW": "Kaizen Gaming’s Philippines bet: Can Asia’s regulated gateway deliver long-term growth?",
+      "zh-CN": "Kaizen Gaming’s Philippines bet: Can Asia’s regulated gateway deliver long-term growth?"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Kaizen Gaming has taken Betano into the Philippines, its first market in Asia. Industry veterans explain why the country is the region's only regulated gateway, and what it will take to succeed there.",
+      "zh-TW": "Kaizen Gaming has taken Betano into the Philippines, its first market in Asia. Industry veterans explain why the country is the region's only regulated gateway, and what it will take to succeed there.",
+      "zh-CN": "Kaizen Gaming has taken Betano into the Philippines, its first market in Asia. Industry veterans explain why the country is the region's only regulated gateway, and what it will take to succeed there."
+    },
+    "body": {
+      "en": [
+        "Kaizen Gaming has taken Betano into the Philippines, its first market in Asia. Industry veterans explain why the country is the region's only regulated gateway, and what it will take to succeed there.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/strategy/kaizen-gamings-philippines-bet-can-asias-regulated-gateway-geliver-gong-term-growth/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Kaizen Gaming has taken Betano into the Philippines, its first market in Asia. Industry veterans explain why the country is the region's only regulated gateway, and what it will take to succeed there.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/strategy/kaizen-gamings-philippines-bet-can-asias-regulated-gateway-geliver-gong-term-growth/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Kaizen Gaming has taken Betano into the Philippines, its first market in Asia. Industry veterans explain why the country is the region's only regulated gateway, and what it will take to succeed there.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/strategy/kaizen-gamings-philippines-bet-can-asias-regulated-gateway-geliver-gong-term-growth/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
     "slug": "man-utd-bottom-of-the-table-at-christmas-what-does-history-tell-us",
     "category": "sports-betting",
     "featured": false,
@@ -2162,6 +2207,51 @@ window.ARTICLES_DATA = [
       ]
     },
     "imageCredit": "https://www.pexels.com/photo/23227692/"
+  },
+  {
+    "slug": "us-soldier-convicted-on-wire-fraud-but-acquitted-on-four-charges-in-",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-18",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/9072321/pexels-photo-9072321.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://igamingbusiness.com/prediction-markets/mixed-verdict-for-us-soldier-in-polymarket-maduro-case/",
+    "sourceName": "iGaming Business",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "US soldier convicted on wire fraud, but acquitted on four charges in first-ever prediction markets insider trading case",
+      "zh-TW": "US soldier convicted on wire fraud, but acquitted on four charges in first-ever prediction markets insider trading case",
+      "zh-CN": "US soldier convicted on wire fraud, but acquitted on four charges in first-ever prediction markets insider trading case"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "The mixed verdict raises additional questions on how juries will approach other insider trading-related cases on prediction markets, most notably one involving a Google engineer",
+      "zh-TW": "The mixed verdict raises additional questions on how juries will approach other insider trading-related cases on prediction markets, most notably one involving a Google engineer",
+      "zh-CN": "The mixed verdict raises additional questions on how juries will approach other insider trading-related cases on prediction markets, most notably one involving a Google engineer"
+    },
+    "body": {
+      "en": [
+        "The mixed verdict raises additional questions on how juries will approach other insider trading-related cases on prediction markets, most notably one involving a Google engineer",
+        "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/prediction-markets/mixed-verdict-for-us-soldier-in-polymarket-maduro-case/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
+      ],
+      "zh-TW": [
+        "The mixed verdict raises additional questions on how juries will approach other insider trading-related cases on prediction markets, most notably one involving a Google engineer",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/prediction-markets/mixed-verdict-for-us-soldier-in-polymarket-maduro-case/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "The mixed verdict raises additional questions on how juries will approach other insider trading-related cases on prediction markets, most notably one involving a Google engineer",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/prediction-markets/mixed-verdict-for-us-soldier-in-polymarket-maduro-case/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
+      ]
+    }
   },
   {
     "slug": "van-gerwen-through-and-coates-beats-wright",
