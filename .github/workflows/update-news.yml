@@ -1,9 +1,9 @@
 name: Scheduled RSS News Sync (BETORYN)
 
 on:
-  schedule:
-    # Runs automatically every 12 hours (00:23 and 12:23 UTC)
-    - cron: "23 */12 * * *"
+  # Triggered by the site's Cloudflare Worker (betoryn-news-trigger)
+  # on schedule at 08:23 / 20:23 Asia/Taipei. No GitHub schedule here:
+  # it fired hours late and landed a second uncleaned batch after cleanup.
   workflow_dispatch:
 
 permissions:
