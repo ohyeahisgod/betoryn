@@ -785,9 +785,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-20",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/5470372/pexels-photo-5470372.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o",
     "sourceName": "BBC Sport",
@@ -796,8 +796,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Man Utd bottom of the table at Christmas - what does history tell us?",
-      "zh-TW": "Man Utd bottom of the table at Christmas - what does history tell us?",
-      "zh-CN": "Man Utd bottom of the table at Christmas - what does history tell us?"
+      "zh-TW": "曼聯聖誕節墊底，90年歷史告訴我們什麼？",
+      "zh-CN": "曼联圣诞节垫底，90年历史告诉我们什么？"
     },
     "kicker": {
       "en": "LATEST",
@@ -805,24 +805,49 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?",
-      "zh-TW": "Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?",
-      "zh-CN": "Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?"
+      "en": "Manchester United are bottom of the Premier League at Christmas for the first time since 1936. History says 30 of 34 teams in that position were relegated, but United's 11 points and a two-point gap to safety offer a narrow way out.",
+      "zh-TW": "曼聯自1936年以來首次在聖誕節位居頂級聯賽榜尾。歷史上34支英超聖誕墊底球隊有30支降級，但曼聯握有11分、距離安全區只有2分，仍留有一條窄路。",
+      "zh-CN": "曼联自1936年以来首次在圣诞节位居顶级联赛榜尾。历史上34支英超圣诞垫底球队有30支降级，但曼联握有11分、距离安全区只有2分，仍留有一条窄路。"
     },
     "body": {
       "en": [
-        "Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?",
+        "When did Manchester United last spend Christmas at the foot of the top flight? The answer takes you back 90 years, to 1936. Sunday's 3-2 defeat at Arsenal left United bottom of the Premier League on 25 December, a position generations of supporters have never seen at this stage. The shock is not simply the ranking. It is how sharply it collides with what Christmas usually meant for this club, and how unforgiving the historical record is for teams who find themselves there.",
+        "## Why have only four of the previous 34 Christmas-bottom teams survived?",
+        "In the Premier League era, 34 teams before United have been bottom at Christmas and 30 of them were relegated. That is an 88% failure rate, the kind of statistic that turns a bad autumn into a season-defining emergency. The exceptions are famous precisely because they are so rare: West Bromwich Albion in 2004-05, Sunderland in 2013-14, Leicester City in 2014-15 and Wolverhampton Wanderers in 2022-23. Curiously, all four had exactly 10 points on 25 December. Survival was possible, but it required a second half of the season that looked nothing like the first.",
+        "United's own history offers little comfort. They were bottom at Christmas in 1936-37 and went down, just as they had in 1930-31. As Newton Heath, they were bottom at Christmas in 1892-93 and stayed up by winning a play-off, then finished bottom again at Christmas in 1893-94 and were relegated. Of the club's previous Christmas-bottom seasons, only the earliest ended in survival, through a format that no longer exists. There is no modern United precedent for escaping from here.",
+        "## Why do 11 points and a two-point gap make United's case different?",
+        "The numbers behind the ranking are bleak, yet the table around United is unusually tight. They have 11 points from 16 games, only two wins, both at home to promoted teams, a goal difference of minus 14 and have been in the relegation zone since 7 November. They are one point behind Ipswich Town and Crystal Palace and two points behind 17th-placed Fulham, with 22 league games still to play. That proximity is why a simulation model puts their relegation chance at around 41%, far below the 88% historical base rate. History measures the position; the model also measures how little ground United actually have to make up.",
+        "## How far is this from the Ferguson years, and what is the target now?",
+        "Before this season, United had never been lower than 13th at Christmas in the Premier League era, a low set in 2024-25. Under Alex Ferguson, they were never lower than fifth at Christmas. That context explains why captain Bruno Fernandes felt the need to insist United will not go down, and why manager Mauricio Pochettino has reduced the ambition to something starkly simple: finish outside the bottom three. For a club accustomed to measuring Christmas by title races, survival itself has become the stated aim, and every point between now and May will be judged against that line.",
+        "The festive schedule offers an immediate test of whether the tight table is a lifeline or merely a delay. Nottingham Forest visit on 27 December and Sunderland follow on 30 December, two home games in four days that could lift United out of the bottom three before the new year. Win neither, and the historical warning will grow louder. Win both, and the story changes from a 90-year low to a recovery that began at Christmas. With only two points separating United from safety, the next week may matter as much as the history behind them.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?",
+        "曼聯上一次在聖誕節望著頂級聯賽所有球隊的背影，是什麼時候？答案要回到90年前的1936年。週日在兵工廠以2比3落敗後，曼聯在12月25日位居英超榜尾，這是好幾代球迷從未在賽季這個階段見過的位置。震撼之處不只是排名本身，而是它與這家球會過去的聖誕節記憶形成多麼強烈的反差，以及歷史對落在這個位置的球隊有多麼不留情面。",
+        "## 34支聖誕墊底球隊，為什麼只有4支活下來？",
+        "英超時代在曼聯之前共有34支球隊於聖誕節墊底，其中30支最終降級，失敗率高達88%，足以把一個糟糕的秋天變成決定整個賽季的危機。例外之所以令人難忘，正因為它們如此罕見：2004-05賽季的西布朗、2013-14賽季的桑德蘭、2014-15賽季的萊斯特城，以及2022-23賽季的狼隊。更巧的是，這4支球隊在12月25日都正好只有10分。保級並非不可能，但前提是下半季踢出與上半季完全不同的表現，幾乎要把前幾個月累積的問題一次推翻。",
+        "曼聯自己的歷史同樣提供不了多少安慰。他們在1936-37賽季聖誕節墊底，最終降級；1930-31賽季也是相同結局。更早以牛頓希斯之名參賽時，球隊在1892-93賽季聖誕節墊底，靠贏下附加賽才留在頂級聯賽；1893-94賽季再度於聖誕節墊底，這一次則遭到降級。換句話說，球會過去幾次聖誕墊底的賽季中，只有最早一次成功保級，而且依靠的是如今已不存在的賽制。現代曼聯從來沒有從這個位置逃脫的先例可循。",
+        "## 11分和2分差距，為什麼讓曼聯的情況不一樣？",
+        "排名背後的數字相當難看，但曼聯周圍的積分榜卻異常緊密。他們16場只拿11分，僅有2場勝利，而且都是在主場擊敗升班馬，淨勝球為負14，自11月7日起便一直待在降級區。不過，他們只落後伊普斯威奇和水晶宮1分，落後排第17名的富勒姆2分，聯賽還剩22場。這正是模擬模型把曼聯降級機率估在約41%的原因，遠低於88%的歷史基準。歷史看的是墊底這個位置，模型同時計算的，則是曼聯實際需要追回的距離其實並不大。",
+        "## 從佛格森時代從未低於第5，到現在只剩什麼目標？",
+        "本賽季之前，曼聯在英超時代聖誕節的最低排名只是第13名，那是2024-25賽季寫下的低點；在佛格森執教期間，他們聖誕節從未低於第5名。這樣的背景，正好說明隊長費爾南德斯為何要公開堅稱曼聯不會降級，也說明主帥波切蒂諾為何把目標縮減到一句極其簡單的話：踢出降級區之外。對一家習慣在聖誕節談爭冠形勢的球會而言，保級本身已成為公開宣示的目標，從現在到明年5月的每一分，都將以那條界線來衡量價值。",
+        "節日期間的賽程，將立刻檢驗緊密的積分榜究竟是救生索，還是只是延緩危機。諾丁漢森林將於12月27日到訪，桑德蘭則在12月30日接踵而至，4天內兩場主場比賽，足以讓曼聯在新年前離開降級區。若兩場都贏不了，歷史的警告只會愈來愈響亮；若兩場全勝，故事便會從90年低點，轉向一場在聖誕節開始的復甦。曼聯距離安全區只有2分，接下來這一周的重要性，或許不亞於身後那段漫長的歷史。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?",
+        "曼联上一次在圣诞节望着顶级联赛所有球队的背影，是什么时候？答案要回到90年前的1936年。周日在阿森纳以2比3落败后，曼联在12月25日位居英超榜尾，这是好几代球迷从未在赛季这个阶段见过的位置。震撼之处不只是排名本身，而是它与这家球会过去的圣诞节记忆形成多么强烈的反差，以及历史对落在这个位置的球队有多么不留情面。",
+        "## 34支圣诞垫底球队，为什么只有4支活下来？",
+        "英超时代在曼联之前共有34支球队于圣诞节垫底，其中30支最终降级，失败率高达88%，足以把一个糟糕的秋天变成决定整个赛季的危机。例外之所以令人难忘，正因为它们如此罕见：2004-05赛季的西布罗姆维奇、2013-14赛季的桑德兰、2014-15赛季的莱斯特城，以及2022-23赛季的狼队。更巧的是，这4支球队在12月25日都正好只有10分。保级并非不可能，但前提是下半季踢出与上半季完全不同的表现，几乎要把前几个月累积的问题一次推翻。",
+        "曼联自己的历史同样提供不了多少安慰。他们在1936-37赛季圣诞节垫底，最终降级；1930-31赛季也是相同结局。更早以牛顿希斯之名参赛时，球队在1892-93赛季圣诞节垫底，靠赢下附加赛才留在顶级联赛；1893-94赛季再度于圣诞节垫底，这一次则遭到降级。换句话说，球会过去几次圣诞垫底的赛季中，只有最早一次成功保级，而且依靠的是如今已不存在的赛制。现代曼联从来没有从这个位置逃脱的先例可循。",
+        "## 11分和2分差距，为什么让曼联的情况不一样？",
+        "排名背后的数字相当难看，但曼联周围的积分榜却异常紧密。他们16场只拿11分，仅有2场胜利，而且都是在主场击败升班马，净胜球为负14，自11月7日起便一直待在降级区。不过，他们只落后伊普斯威奇和水晶宫1分，落后排第17名的富勒姆2分，联赛还剩22场。这正是模拟模型把曼联降级机率估在约41%的原因，远低于88%的历史基准。历史看的是垫底这个位置，模型同时计算的，则是曼联实际需要追回的距离其实并不大。",
+        "## 从弗格森时代从未低于第5，到现在只剩什么目标？",
+        "本赛季之前，曼联在英超时代圣诞节的最低排名只是第13名，那是2024-25赛季写下的低点；在弗格森执教期间，他们圣诞节从未低于第5名。这样的背景，正好说明队长费尔南德斯为何要公开坚称曼联不会降级，也说明主帅波切蒂诺为何把目标缩减到一句极其简单的话：踢出降级区之外。对一家习惯在圣诞节谈争冠形势的球会而言，保级本身已成为公开宣示的目标，从现在到明年5月的每一分，都将以那条界线来衡量价值。",
+        "节日期间的赛程，将立刻检验紧密的积分榜究竟是救生索，还是只是延缓危机。诺丁汉森林将于12月27日到访，桑德兰则在12月30日接踵而至，4天内两场主场比赛，足以让曼联在新年前离开降级区。若两场都赢不了，历史的警告只会愈来愈响亮；若两场全胜，故事便会从90年低点，转向一场在圣诞节开始的复苏。曼联距离安全区只有2分，接下来这一周的重要性，或许不亚于身后那段漫长的历史。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/5470372/"
   },
   {
     "slug": "arsenal-edge-five-goal-contest-to-leave-man-utd-bottom-at-christmas",
@@ -830,9 +855,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-20",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/5900186/pexels-photo-5900186.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/31160097/pexels-photo-31160097.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do",
     "sourceName": "BBC Sport",
@@ -841,8 +866,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Arsenal edge five-goal contest to leave Man Utd bottom at Christmas",
-      "zh-TW": "Arsenal edge five-goal contest to leave Man Utd bottom at Christmas",
-      "zh-CN": "Arsenal edge five-goal contest to leave Man Utd bottom at Christmas"
+      "zh-CN": "阿森纳五球大战险胜曼联 圣诞稳居榜首、红魔垫底",
+      "zh-TW": "兵工廠五球大戰險勝曼聯 聖誕穩居榜首、紅魔墊底"
     },
     "kicker": {
       "en": "LATEST",
@@ -850,24 +875,55 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas.",
-      "zh-TW": "Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas.",
-      "zh-CN": "Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas."
+      "en": "Arsenal beat Manchester United 3-2 at the Emirates to restore a six-point lead and top the table at Christmas, while United stayed bottom on 11 points.",
+      "zh-CN": "阿森纳在酋长球场以3比2击败曼联，重新拉开六分领先优势并以榜首姿态迎接圣诞节；曼联则以11分继续垫底。",
+      "zh-TW": "兵工廠在酋長球場以3比2擊敗曼聯，重新拉開六分領先優勢並以榜首姿態迎接聖誕節；曼聯則以11分繼續墊底。"
     },
     "body": {
       "en": [
-        "Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas.",
+        "Arsenal 3, Manchester United 2: the scoreline at the Emirates on Sunday read like a classic, but the table beneath it told a colder story. The reigning champions restored their six-point lead at the top and will spend Christmas in first place, while United, beaten for the fifth time in six league games under Mauricio Pochettino, will spend it in 20th.",
+        "It was the fourth time in five seasons that Arsenal have reached Christmas on top, and at 37 points from 16 matches their position looks both commanding and familiar. United, on 11 points from the same number of games and with only two wins all season, are now looking up at everybody else, one point behind Ipswich and Crystal Palace and two behind 17th-placed Fulham.",
+        "## Tzolis and Hincapie set the champions' tempo",
+        "Arsenal struck early and with the assurance of a side used to leading. Christos Tzolis cut inside in the seventh minute and fired into the top corner, a finish that settled the home crowd and forced United to chase a game they could ill afford to open up. When Piero Hincapie met Ben White's cross with a diving header after 32 minutes, the contest appeared to be moving away from the visitors at a familiar speed.",
+        "That two-goal cushion, though, was not quite the same as control. United stayed in the match long enough to win a penalty in first-half stoppage time, Gabriel Magalhaes penalised for holding Harry Maguire, and Bruno Fernandes converted to change the mood before the interval. A side bottom of the table does not need much encouragement, and Fernandes gave them a reason to believe the second half could become awkward for the leaders.",
+        "## Havertz restores the gap, Fernandes refuses to let go",
+        "Kai Havertz seemed to settle it four minutes after the restart. Bruno Guimaraes delivered, White headed the ball down, and Havertz volleyed in from close range for 3-1, the kind of layered, rehearsed pressure that has carried Arsenal clear of the pack. At that point the six-point lead looked secure and United's afternoon looked like another entry in a grim sequence.",
+        "Fernandes, again, had other ideas. His second goal in the 53rd minute made it 3-2 and turned the remaining half-hour into a nervy finale, with Arsenal protecting a lead rather than extending it. They held on, but the closing stages were a reminder that even a champion's margin can feel thin when the opponent has nothing left to protect and a captain determined to keep swinging.",
+        "## Bottom at Christmas, and the maths United cannot escape",
+        "For United the damage had begun before kick-off. Crystal Palace's 2-2 draw at Sunderland earlier on Sunday had already dropped them to 20th, and even a draw at the Emirates would have lifted them off the bottom. Instead they stayed there, with Fernandes insisting afterwards that United will not be relegated and will not be bottom later in the season. It was a defiant message, but defiance does not alter the arithmetic.",
+        "That arithmetic now follows them into the festive schedule. United host Nottingham Forest on 27 December knowing that anything less than a win deepens the hole, while Arsenal travel to Crystal Palace the same day with a six-point cushion and the calm of a side setting the pace. One club is playing to extend a lead; the other, barely a week after Christmas, is already playing to escape last place.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas.",
+        "兵工廠3比2曼聯，週日在酋長球場的比分看似一場經典對決，但積分榜的兩端卻寫著截然不同的故事。衛冕冠軍重新拉開六分領先優勢，將以榜首姿態迎接聖誕節；曼聯則吞下波切蒂諾上任後六場聯賽中的第五場敗仗，只能在第20名過節。",
+        "這是兵工廠近五個賽季第四次在聖誕節時位居榜首，16場累積37分，領先姿態既強勢又熟悉。曼聯同樣踢了16場卻只有11分，整個賽季僅贏下兩場，如今只能仰望所有對手，落後伊普斯威奇與水晶宮一分，也落後排名第17的富勒姆兩分。榜首與榜尾相隔二十六分，這場五球大戰把同一聯賽裡的兩種現實，壓縮在九十分鐘之內同時呈現：一邊計算的是領先優勢能維持多久，另一邊計算的卻是還要多久才能離開最後一名。",
+        "## 措利斯與因卡皮耶替冠軍定調",
+        "兵工廠開局便展現領頭羊的沉穩。第7分鐘，措利斯內切後起腳射入球門上角，這記進球安定了主場球迷的情緒，也迫使曼聯必須追趕一場他們根本耗不起的比賽。第32分鐘，因卡皮耶飛身頭槌接應本・懷特的傳中破門，比賽似乎正以熟悉的速度離客隊遠去，兩球差距讓酋長球場的氣氛愈發輕鬆。",
+        "不過，兩球領先並不等於完全掌控。曼聯撐到了上半場補時階段，贏得一次點球機會，加布里埃爾因拉扯馬奎爾被判犯規，布魯諾・費爾南德斯主罰命中，在中場休息前改變了比賽氛圍。一支墊底的球隊不需要太多鼓舞，費爾南德斯的進球已足以讓他們相信，下半場仍有機會讓領頭羊難堪。",
+        "## 哈弗茨拉開差距，費爾南德斯不肯放手",
+        "下半場開始僅四分鐘，哈弗茨一度看似殺死了比賽。吉馬良斯送出傳球，本・懷特頭槌擺渡，哈弗茨在近距離凌空抽射得手，比分來到3比1。這種層層推進、演練純熟的壓迫，正是兵工廠能甩開追兵的關鍵。當下六分領先看似穩固，曼聯的這個下午也像又一場注定的挫敗。",
+        "但費爾南德斯再次改寫劇本。第53分鐘他梅開二度，將比分追成3比2，讓最後半小時變成令人屏息的結尾，兵工廠只能守住領先而非擴大優勢。他們最終撐了下來，不過收官階段提醒所有人：當對手已無可輸、隊長又決心戰鬥到底時，即使是冠軍的優勢也會顯得單薄。",
+        "## 聖誕墊底，曼聯躲不開的算術",
+        "對曼聯而言，傷害在開球前就已造成。水晶宮週日稍早在桑德蘭以2比2戰平，已讓曼聯跌至第20名；即使他們在酋長球場逼平對手，也足以離開墊底位置。結果他們仍留在原地。費爾南德斯賽後堅稱曼聯不會降級，之後也不會繼續墊底。話說得強硬，但強硬改變不了積分表上的數字。",
+        "這道算術將跟著他們進入節日賽程。12月27日，曼聯主場迎戰諾丁漢森林，深知非勝不可，否則陷阱只會更深；同一天，兵工廠作客水晶宮，帶著六分優勢與領跑者的從容。一邊為擴大領先而戰，另一邊在聖誕節後短短幾天，已經在為逃離最後一名而戰。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas.",
+        "阿森纳3比2曼联，周日在酋长球场的比分看似一场经典对决，但积分榜的两端却写着截然不同的故事。卫冕冠军重新拉开六分领先优势，将以榜首姿态迎接圣诞节；曼联则吞下波切蒂诺上任后六场联赛中的第五场败仗，只能在第20名过节。",
+        "这是阿森纳近五个赛季第四次在圣诞节时位居榜首，16场累积37分，领先姿态既强势又熟悉。曼联同样踢了16场却只有11分，整个赛季仅赢下两场，如今只能仰望所有对手，落后伊普斯威奇与水晶宫一分，也落后排名第17的富勒姆两分。榜首与榜尾相隔二十六分，这场五球大战把同一联赛里的两种现实，压缩在九十分钟之内同时呈现：一边计算的是领先优势能维持多久，另一边计算的却是还要多久才能离开最后一名。",
+        "## 措利斯与因卡皮耶为冠军定调",
+        "阿森纳开局便展现领头羊的沉稳。第7分钟，措利斯内切后起脚射入球门上角，这记进球安定了主场球迷的情绪，也迫使曼联必须追赶一场他们根本耗不起的比赛。第32分钟，因卡皮耶飞身头球接应本·怀特的传中破门，比赛似乎正以熟悉的速度离客队远去，两球差距让酋长球场的气氛愈发轻松。",
+        "不过，两球领先并不等于完全掌控。曼联撑到了上半场补时阶段，赢得一次点球机会，加布里埃尔因拉扯马奎尔被判犯规，布鲁诺·费尔南德斯主罚命中，在中场休息前改变了比赛氛围。一支垫底的球队不需要太多鼓舞，费尔南德斯的进球已足以让他们相信，下半场仍有机会让领头羊难堪。",
+        "## 哈弗茨拉开差距，费尔南德斯不肯放手",
+        "下半场开始仅四分钟，哈弗茨一度看似杀死了比赛。吉马良斯送出传球，本·怀特头球摆渡，哈弗茨在近距离凌空抽射得手，比分来到3比1。这种层层推进、演练纯熟的压迫，正是阿森纳能甩开追兵的关键。当下六分领先看似稳固，曼联的这个下午也像又一场注定的挫败。",
+        "但费尔南德斯再次改写剧本。第53分钟他梅开二度，将比分追成3比2，让最后半小时变成令人屏息的结尾，阿森纳只能守住领先而非扩大优势。他们最终撑了下来，不过收官阶段提醒所有人：当对手已无可输、队长又决心战斗到底时，即使是冠军的优势也会显得单薄。",
+        "## 圣诞垫底，曼联躲不开的算术",
+        "对曼联而言，伤害在开球前就已造成。水晶宫周日稍早在桑德兰以2比2战平，已让曼联跌至第20名；即使他们在酋长球场逼平对手，也足以离开垫底位置。结果他们仍留在原地。费尔南德斯赛后坚称曼联不会降级，之后也不会继续垫底。话说得强硬，但强硬改变不了积分表上的数字。",
+        "这道算术将跟着他们进入节日赛程。12月27日，曼联主场迎战诺丁汉森林，深知非胜不可，否则陷阱只会更深；同一天，阿森纳客场挑战水晶宫，带着六分优势与领跑者的从容。一边为扩大领先而战，另一边在圣诞节后短短几天，已经在为逃离最后一名而战。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/31160097/"
   },
   {
     "slug": "ipswich-sack-manager-o-neil-after-just-six-months",
@@ -875,9 +931,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-20",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/8941565/pexels-photo-8941565.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo",
     "sourceName": "BBC Sport",
@@ -886,8 +942,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Ipswich sack manager O'Neil after just six months",
-      "zh-TW": "Ipswich sack manager O'Neil after just six months",
-      "zh-CN": "Ipswich sack manager O'Neil after just six months"
+      "zh-CN": "伊普斯威奇六个月就解雇奥尼尔，0比4惨败布莱顿成导火线",
+      "zh-TW": "伊普斯威奇六個月就解僱奧尼爾，0比4慘敗布萊頓成導火線"
     },
     "kicker": {
       "en": "LATEST",
@@ -895,24 +951,52 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.",
-      "zh-TW": "Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.",
-      "zh-CN": "Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League."
+      "en": "Ipswich Town have sacked Gary O'Neil after six months, with Sunday's 4-0 defeat at Brighton leaving them 19th and winless in 10 league matches.",
+      "zh-CN": "伊普斯威奇在周日0比4不敌布莱顿后解雇上任仅六个月的奥尼尔，球队排名第19，联赛已10场不胜。",
+      "zh-TW": "伊普斯威奇在週日0比4不敵布萊頓後解僱上任僅六個月的奧尼爾，球隊排名第19，聯賽已10場不勝。"
     },
     "body": {
       "en": [
-        "Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.",
+        "The announcement came on Sunday night, hours after the final whistle at Brighton, and it left little room for interpretation. Ipswich Town had lost 4-0, Diego Gomez scoring twice alongside Pascal Gross and Yankuba Minteh, and by the end of the evening Gary O'Neil was no longer their head coach. Six months after arriving on a three-year deal, he became the third Premier League manager sacked this season, with Ipswich 19th on 12 points from 16 matches.",
+        "## June: £4.3m to hire him, £169.3m to back him",
+        "When Ipswich appointed O'Neil in June, they were replacing the man who had taken them back to the Premier League. Kieran McKenna stepped down to spend more time with his family, and the club paid about £4.3m to bring O'Neil from Strasbourg before spending £169.3m in the summer window. The logic was clear: O'Neil had previously kept both Bournemouth and Wolves in the top flight, exactly the survival record a promoted side would want.",
+        "For a while, that logic held. Ipswich won their opening two fixtures, beating Sunderland in the league and Leicester City in the cup, and took three wins from their first six league games. It looked like a side capable of competing rather than merely surviving, and it bought O'Neil credit that would matter later. It also makes what followed harder to explain: after those first six league matches, Ipswich won only twice in their next 16 games in all competitions.",
+        "## Oct 10 to Dec 20: 10 league games without a win",
+        "The last league victory came on Oct 10, against Fulham at Portman Road. Since then the numbers have narrowed into a verdict: 10 league matches without a win, three points from those 10, one point from the last seven and four straight defeats. Ipswich sit one point above bottom club Manchester United, while fellow promoted sides Hull City and Coventry City stand eighth and 15th, a comparison that sharpens the question of why this squad, after that summer spend, is the one sinking.",
+        "The defensive record explains much of it. Ipswich have gone 35 successive top-flight matches without a clean sheet, a Premier League record run stretching back to Dec 2024, conceding 84 goals in that span. This season they have let in 35 in 16 games; only Crystal Palace, with 38, have conceded more. Yet this is not a side that cannot score: their 18 goals are more than Coventry, Nottingham Forest and Tottenham on 17, Fulham on 15 and Sunderland on 14.",
+        "## Dec 12 boos, Dec 20 decision",
+        "The pressure was audible before Brighton. After the 0-3 home defeat by Newcastle United on Dec 12, supporters called for O'Neil's dismissal, even as senior players still backed him before Sunday's trip. That split, a dressing room speaking for the coach while the crowd would no longer wait, often marks the final stage rather than a turning point. At Brighton, as the goals went in without reply, the board reached the same conclusion as the stands.",
+        "Former Wolves and Nottingham Forest manager Vitor Pereira is under consideration as a replacement, but Ipswich have little time to deliberate. Next they host Brentford on Boxing Day, Dec 26, six days after the decision, sitting 19th with a single point between them and last place. Whoever takes charge inherits a team that can score but cannot keep a clean sheet. For now the immediate picture is simpler: Brentford at Portman Road on Boxing Day, and an empty dugout where O'Neil stood on Sunday.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.",
+        "公告在週日晚間發出，距離布萊頓一戰終場哨聲只有幾個小時，幾乎沒有留下解讀空間。伊普斯威奇以0比4落敗，戈梅斯梅開二度，格羅斯與明特各進一球；到了當晚結束時，奧尼爾已不再是這支球隊的主帥。六個月前，他帶著一份三年合約上任，如今成為本季英超第三位被解僱的主帥，球隊16場只拿12分，排名第19。",
+        "## 六月：430萬英鎊挖角，1.693億英鎊補強",
+        "伊普斯威奇在六月任命奧尼爾時，要接替的是帶隊重返英超的那個人。麥肯納為了多陪伴家人而卸任，俱樂部付出約430萬英鎊，把奧尼爾從史特拉斯堡帶來，隨後又在夏季轉會窗投入1.693億英鎊。這個選擇的邏輯很清楚：奧尼爾過去曾帶領伯恩茅斯與狼隊留在頂級聯賽，正是升班馬最想要的那種保級履歷。",
+        "一開始，這套邏輯確實成立。伊普斯威奇贏下開季前兩場比賽，聯賽擊敗桑德蘭、盃賽淘汰萊斯特城，前6場聯賽拿下3勝。那樣的開局看起來不像一支只求生存的球隊，而像一支有能力競爭的隊伍，也為奧尼爾累積了日後會用上的信任。只是這也讓後來的崩落更難解釋：前6場聯賽之後，伊普斯威奇在各項賽事接下來的16場比賽裡，只贏了2場。",
+        "## 10月10日之後：聯賽10場不勝",
+        "上一次聯賽勝利要追溯到10月10日，在主場擊敗富勒姆。從那之後，數字逐漸收縮成一份判決：聯賽10場不勝，這10場只拿3分，最近7場只拿1分，並且已經四連敗。伊普斯威奇只比墊底的曼聯多1分；同為升班馬的赫爾城排第8、考文垂排第15，這樣的對照讓問題變得更尖銳——夏天花了那麼多錢，為什麼沉下去的是這一支球隊？",
+        "防守紀錄解釋了大部分原因。伊普斯威奇已經連續35場頂級聯賽沒有零封對手，這是英超紀錄，時間一路追溯到2024年12月，期間共失84球。本季16場就失了35球，只有失38球的水晶宮比他們更差。但這並不是一支不會進球的球隊：他們攻入18球，比同為17球的考文垂、諾丁漢森林與熱刺更多，也多於15球的富勒姆與14球的桑德蘭。",
+        "## 12月12日的噓聲，12月20日的決定",
+        "壓力在布萊頓之行前就已經聽得見。12月12日在主場0比3輸給紐卡索之後，球迷要求解僱奧尼爾；但在週日出征前，隊中資深球員仍然支持他。這種分裂——更衣室還在為主帥說話，看台卻不願再等——往往是最後階段的徵兆，而不是轉捩點。到了布萊頓，進球一個接一個，球隊卻沒有回應，管理層最終得出了與看台相同的結論。",
+        "曾執教狼隊與諾丁漢森林的佩雷拉被列入接任人選，但伊普斯威奇沒有太多時間慢慢考慮。下一場比賽是12月26日節禮日主場迎戰布倫特福德，距離作出決定只有六天，球隊排名第19，與墊底位置之間只剩1分差距。無論誰接手，都將接過一支能進球、卻守不住零封的球隊。眼下最直接的畫面其實更簡單：節禮日布倫特福德來到主場，而奧尼爾週日還站著的那個教練席，已經空了。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.",
+        "公告在周日晚间发出，距离布莱顿一战终场哨声只有几个小时，几乎没有留下解读空间。伊普斯威奇以0比4落败，戈梅斯梅开二度，格罗斯与明特各进一球；到了当晚结束时，奥尼尔已不再是这支球队的主帅。六个月前，他带着一份三年合约上任，如今成为本季英超第三位被解雇的主帅，球队16场只拿12分，排名第19。",
+        "## 六月：430万英镑挖角，1.693亿英镑补强",
+        "伊普斯威奇在六月任命奥尼尔时，要接替的是带队重返英超的那个人。麦肯纳为了多陪伴家人而卸任，俱乐部付出约430万英镑，把奥尼尔从斯特拉斯堡带来，随后又在夏季转会窗投入1.693亿英镑。这个选择的逻辑很清楚：奥尼尔过去曾带领伯恩茅斯与狼队留在顶级联赛，正是升班马最想要的那种保级履历。",
+        "一开始，这套逻辑确实成立。伊普斯威奇赢下开季前两场比赛，联赛击败桑德兰、杯赛淘汰莱斯特城，前6场联赛拿下3胜。那样的开局看起来不像一支只求生存的球队，而像一支有能力竞争的队伍，也为奥尼尔累积了日后会用上的信任。只是这也让后来的崩落更难解释：前6场联赛之后，伊普斯威奇在各项赛事接下来的16场比赛里，只赢了2场。",
+        "## 10月10日之后：联赛10场不胜",
+        "上一次联赛胜利要追溯到10月10日，在主场击败富勒姆。从那之后，数字逐渐收缩成一份判决：联赛10场不胜，这10场只拿3分，最近7场只拿1分，并且已经四连败。伊普斯威奇只比垫底的曼联多1分；同为升班马的赫尔城排第8、考文垂排第15，这样的对照让问题变得更尖锐——夏天花了那么多钱，为什么沉下去的是这一支球队？",
+        "防守纪录解释了大部分原因。伊普斯威奇已经连续35场顶级联赛没有零封对手，这是英超纪录，时间一路追溯到2024年12月，期间共失84球。本季16场就失了35球，只有失38球的水晶宫比他们更差。但这并不是一支不会进球的球队：他们攻入18球，比同为17球的考文垂、诺丁汉森林与热刺更多，也多于15球的富勒姆与14球的桑德兰。",
+        "## 12月12日的嘘声，12月20日的决定",
+        "压力在布莱顿之行前就已经听得见。12月12日在主场0比3输给纽卡斯尔之后，球迷要求解雇奥尼尔；但在周日出征前，队中资深球员仍然支持他。这种分裂——更衣室还在为主帅说话，看台却不愿再等——往往是最后阶段的征兆，而不是转折点。到了布莱顿，进球一个接一个，球队却没有回应，管理层最终得出了与看台相同的结论。",
+        "曾执教狼队与诺丁汉森林的佩雷拉被列入接任人选，但伊普斯威奇没有太多时间慢慢考虑。下一场比赛是12月26日节礼日主场迎战布伦特福德，距离作出决定只有六天，球队排名第19，与垫底位置之间只剩1分差距。无论谁接手，都将接过一支能进球、却守不住零封的球队。眼下最直接的画面其实更简单：节礼日布伦特福德来到主场，而奥尼尔周日还站着的那个教练席，已经空了。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/8941565/"
   },
   {
     "slug": "england-begin-fleming-era-with-statement-win-in-south-africa",
