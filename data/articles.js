@@ -780,6 +780,366 @@ window.ARTICLES_DATA = [
     "imageCredit": "https://www.pexels.com/photo/person-using-a-blue-calculator-5900186/"
   },
   {
+    "slug": "mass-gambling-ad-culling-enters-bulgaria-s-state-gazette",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-22",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/featurednews/2026/12/22/bulgaria-gambling-ad-rules/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Mass gambling ad culling enters Bulgaria’s State Gazette",
+      "zh-TW": "Mass gambling ad culling enters Bulgaria’s State Gazette",
+      "zh-CN": "Mass gambling ad culling enters Bulgaria’s State Gazette"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Bulgaria’s updated Gambling Act has entered the State Gazette, making it among the countries with most restrictive gambling advertising regulations in the European Union. Following months of deliberations and active attempts from the government to limit the...",
+      "zh-TW": "Bulgaria’s updated Gambling Act has entered the State Gazette, making it among the countries with most restrictive gambling advertising regulations in the European Union. Following months of deliberations and active attempts from the government to limit the...",
+      "zh-CN": "Bulgaria’s updated Gambling Act has entered the State Gazette, making it among the countries with most restrictive gambling advertising regulations in the European Union. Following months of deliberations and active attempts from the government to limit the..."
+    },
+    "body": {
+      "en": [
+        "Bulgaria’s updated Gambling Act has entered the State Gazette, making it among the countries with most restrictive gambling advertising regulations in the European Union. Following months of deliberations and active attempts from the government to limit the prominence of gambling marketing in Bulgaria, a ban on what policymakers have calculated to be “95% of all […]",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/featurednews/2026/12/22/bulgaria-gambling-ad-rules/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Bulgaria’s updated Gambling Act has entered the State Gazette, making it among the countries with most restrictive gambling advertising regulations in the European Union. Following months of deliberations and active attempts from the government to limit the prominence of gambling marketing in Bulgaria, a ban on what policymakers have calculated to be “95% of all […]",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/featurednews/2026/12/22/bulgaria-gambling-ad-rules/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Bulgaria’s updated Gambling Act has entered the State Gazette, making it among the countries with most restrictive gambling advertising regulations in the European Union. Following months of deliberations and active attempts from the government to limit the prominence of gambling marketing in Bulgaria, a ban on what policymakers have calculated to be “95% of all […]",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/featurednews/2026/12/22/bulgaria-gambling-ad-rules/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "ufc-ceo-dana-white-buys-goated-com-crypto-casino",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-22",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/7594190/pexels-photo-7594190.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/igaming/2026/12/22/ufc-dana-white-goated-crypto-casino/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "UFC CEO Dana White buys Goated.com crypto casino",
+      "zh-TW": "UFC CEO Dana White buys Goated.com crypto casino",
+      "zh-CN": "UFC CEO Dana White buys Goated.com crypto casino"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Dana White, President and Chief Executive Officer of the UFC, has bought an offshore online crypto sportsbook and casino. Just when you thought 2026 couldn’t get any weirder… White revealed via an X post on 21 December that he had bought Goated.com, a crypto...",
+      "zh-TW": "Dana White, President and Chief Executive Officer of the UFC, has bought an offshore online crypto sportsbook and casino. Just when you thought 2026 couldn’t get any weirder… White revealed via an X post on 21 December that he had bought Goated.com, a crypto...",
+      "zh-CN": "Dana White, President and Chief Executive Officer of the UFC, has bought an offshore online crypto sportsbook and casino. Just when you thought 2026 couldn’t get any weirder… White revealed via an X post on 21 December that he had bought Goated.com, a crypto..."
+    },
+    "body": {
+      "en": [
+        "Dana White, President and Chief Executive Officer of the UFC, has bought an offshore online crypto sportsbook and casino. Just when you thought 2026 couldn’t get any weirder… White revealed via an X post on 21 December that he had bought Goated.com, a crypto casino headquartered and licensed in Anjouan, one of the islands of […]",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/igaming/2026/12/22/ufc-dana-white-goated-crypto-casino/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Dana White, President and Chief Executive Officer of the UFC, has bought an offshore online crypto sportsbook and casino. Just when you thought 2026 couldn’t get any weirder… White revealed via an X post on 21 December that he had bought Goated.com, a crypto casino headquartered and licensed in Anjouan, one of the islands of […]",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/igaming/2026/12/22/ufc-dana-white-goated-crypto-casino/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Dana White, President and Chief Executive Officer of the UFC, has bought an offshore online crypto sportsbook and casino. Just when you thought 2026 couldn’t get any weirder… White revealed via an X post on 21 December that he had bought Goated.com, a crypto casino headquartered and licensed in Anjouan, one of the islands of […]",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/igaming/2026/12/22/ufc-dana-white-goated-crypto-casino/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "trafficstars-advertisers-almost-tripled-video-ad-spend-in-24-months",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-22",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/10543158/pexels-photo-10543158.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/affiliatenews/2026/12/22/trafficstars-advertisers/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "TrafficStars: advertisers almost tripled video ad spend in 24 months",
+      "zh-TW": "TrafficStars: advertisers almost tripled video ad spend in 24 months",
+      "zh-CN": "TrafficStars: advertisers almost tripled video ad spend in 24 months"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Orestis Leventis, Staff writer & Editor at TrafficStars, shares details on the ever increasing appeal of video in the eyes of advertisers. Video is one of the fastest-growing ad formats on ad networks, and TrafficStars is sharing how that shift played out on...",
+      "zh-TW": "Orestis Leventis, Staff writer & Editor at TrafficStars, shares details on the ever increasing appeal of video in the eyes of advertisers. Video is one of the fastest-growing ad formats on ad networks, and TrafficStars is sharing how that shift played out on...",
+      "zh-CN": "Orestis Leventis, Staff writer & Editor at TrafficStars, shares details on the ever increasing appeal of video in the eyes of advertisers. Video is one of the fastest-growing ad formats on ad networks, and TrafficStars is sharing how that shift played out on..."
+    },
+    "body": {
+      "en": [
+        "Orestis Leventis, Staff writer & Editor at TrafficStars, shares details on the ever increasing appeal of video in the eyes of advertisers. Video is one of the fastest-growing ad formats on ad networks, and TrafficStars is sharing how that shift played out on its own platform, based on its internal data. Between November 2024 and […]",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/affiliatenews/2026/12/22/trafficstars-advertisers/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Orestis Leventis, Staff writer & Editor at TrafficStars, shares details on the ever increasing appeal of video in the eyes of advertisers. Video is one of the fastest-growing ad formats on ad networks, and TrafficStars is sharing how that shift played out on its own platform, based on its internal data. Between November 2024 and […]",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/affiliatenews/2026/12/22/trafficstars-advertisers/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Orestis Leventis, Staff writer & Editor at TrafficStars, shares details on the ever increasing appeal of video in the eyes of advertisers. Video is one of the fastest-growing ad formats on ad networks, and TrafficStars is sharing how that shift played out on its own platform, based on its internal data. Between November 2024 and […]",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/affiliatenews/2026/12/22/trafficstars-advertisers/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "man-utd-target-watkins-has-no-interest-in-premier-league-return",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-22",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/31160152/pexels-photo-31160152/free-photo-of-vibrant-football-match-at-night-stadium.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Man Utd target Watkins has 'no interest' in Premier League return",
+      "zh-TW": "Man Utd target Watkins has 'no interest' in Premier League return",
+      "zh-CN": "Man Utd target Watkins has 'no interest' in Premier League return"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Former Aston Villa striker Ollie Watkins has \"no interest\" in a move back to the Premier League after being linked with Man Utd and Tottenham.",
+      "zh-TW": "Former Aston Villa striker Ollie Watkins has \"no interest\" in a move back to the Premier League after being linked with Man Utd and Tottenham.",
+      "zh-CN": "Former Aston Villa striker Ollie Watkins has \"no interest\" in a move back to the Premier League after being linked with Man Utd and Tottenham."
+    },
+    "body": {
+      "en": [
+        "Former Aston Villa striker Ollie Watkins has \"no interest\" in a move back to the Premier League after being linked with Man Utd and Tottenham.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Former Aston Villa striker Ollie Watkins has \"no interest\" in a move back to the Premier League after being linked with Man Utd and Tottenham.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Former Aston Villa striker Ollie Watkins has \"no interest\" in a move back to the Premier League after being linked with Man Utd and Tottenham.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "with-smith-set-to-return-what-are-england-s-options",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-22",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/5900186/pexels-photo-5900186.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/cricket/articles/c6wyy9n9ppveo",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "With Smith set to return, what are England's options?",
+      "zh-TW": "With Smith set to return, what are England's options?",
+      "zh-CN": "With Smith set to return, what are England's options?"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "With Jamie Smith set to return to training, England's options for the second Test against South Africa are analysed and you can vote for your XI.",
+      "zh-TW": "With Jamie Smith set to return to training, England's options for the second Test against South Africa are analysed and you can vote for your XI.",
+      "zh-CN": "With Jamie Smith set to return to training, England's options for the second Test against South Africa are analysed and you can vote for your XI."
+    },
+    "body": {
+      "en": [
+        "With Jamie Smith set to return to training, England's options for the second Test against South Africa are analysed and you can vote for your XI.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/cricket/articles/c6wyy9n9ppveo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "With Jamie Smith set to return to training, England's options for the second Test against South Africa are analysed and you can vote for your XI.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/c6wyy9n9ppveo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "With Jamie Smith set to return to training, England's options for the second Test against South Africa are analysed and you can vote for your XI.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/c6wyy9n9ppveo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "fraser-mcgurk-hits-fastest-big-bash-century-off-32-balls",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-22",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/12705128/pexels-photo-12705128.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/cricket/articles/cqr7752j4grjo",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Fraser-McGurk hits fastest Big Bash century off 32 balls",
+      "zh-TW": "Fraser-McGurk hits fastest Big Bash century off 32 balls",
+      "zh-CN": "Fraser-McGurk hits fastest Big Bash century off 32 balls"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Australia batter Jake Fraser-McGurk's record 136 off 50 balls leads Melbourne Renegades to victory over the Sydney Sixers in the Big Bash League.",
+      "zh-TW": "Australia batter Jake Fraser-McGurk's record 136 off 50 balls leads Melbourne Renegades to victory over the Sydney Sixers in the Big Bash League.",
+      "zh-CN": "Australia batter Jake Fraser-McGurk's record 136 off 50 balls leads Melbourne Renegades to victory over the Sydney Sixers in the Big Bash League."
+    },
+    "body": {
+      "en": [
+        "Australia batter Jake Fraser-McGurk's record 136 off 50 balls leads Melbourne Renegades to victory over the Sydney Sixers in the Big Bash League.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/cricket/articles/cqr7752j4grjo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Australia batter Jake Fraser-McGurk's record 136 off 50 balls leads Melbourne Renegades to victory over the Sydney Sixers in the Big Bash League.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/cqr7752j4grjo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Australia batter Jake Fraser-McGurk's record 136 off 50 balls leads Melbourne Renegades to victory over the Sydney Sixers in the Big Bash League.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/cqr7752j4grjo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "italy-s-supplier-register-nears-final-vote-as-chamber-s-own-analysts",
+    "category": "slots-games",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-22",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://casinobeats.com/2026/12/22/italys-supplier-register-nears-final-vote-as-chambers-own-analysts-query-e50m-forecast/",
+    "sourceName": "CasinoBeats",
+    "tags": [
+      "slots-games"
+    ],
+    "title": {
+      "en": "Italy’s supplier register nears final vote as Chamber’s own analysts query €50m forecast",
+      "zh-TW": "Italy’s supplier register nears final vote as Chamber’s own analysts query €50m forecast",
+      "zh-CN": "Italy’s supplier register nears final vote as Chamber’s own analysts query €50m forecast"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Italy is set to charge online gambling suppliers a one-off fee for every concession that uses their platform. The Chamber of Deputies' Budget Service is questioning both the revenue forecast and whether the customs and monopolies agency can run the register....",
+      "zh-TW": "Italy is set to charge online gambling suppliers a one-off fee for every concession that uses their platform. The Chamber of Deputies' Budget Service is questioning both the revenue forecast and whether the customs and monopolies agency can run the register....",
+      "zh-CN": "Italy is set to charge online gambling suppliers a one-off fee for every concession that uses their platform. The Chamber of Deputies' Budget Service is questioning both the revenue forecast and whether the customs and monopolies agency can run the register...."
+    },
+    "body": {
+      "en": [
+        "Italy is set to charge online gambling suppliers a one-off fee for every concession that uses their platform. The Chamber of Deputies' Budget Service is questioning both the revenue forecast and whether the customs and monopolies agency can run the register. The post Italy’s supplier register nears final vote as Chamber’s own analysts query €50m forecast appeared first on CasinoBeats .",
+        "<div class=\"article-callout\">Reference: <a href=\"https://casinobeats.com/2026/12/22/italys-supplier-register-nears-final-vote-as-chambers-own-analysts-query-e50m-forecast/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Italy is set to charge online gambling suppliers a one-off fee for every concession that uses their platform. The Chamber of Deputies' Budget Service is questioning both the revenue forecast and whether the customs and monopolies agency can run the register. The post Italy’s supplier register nears final vote as Chamber’s own analysts query €50m forecast appeared first on CasinoBeats .",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://casinobeats.com/2026/12/22/italys-supplier-register-nears-final-vote-as-chambers-own-analysts-query-e50m-forecast/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Italy is set to charge online gambling suppliers a one-off fee for every concession that uses their platform. The Chamber of Deputies' Budget Service is questioning both the revenue forecast and whether the customs and monopolies agency can run the register. The post Italy’s supplier register nears final vote as Chamber’s own analysts query €50m forecast appeared first on CasinoBeats .",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://casinobeats.com/2026/12/22/italys-supplier-register-nears-final-vote-as-chambers-own-analysts-query-e50m-forecast/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "dara-cohen-aga-gaming-continues-to-be-an-important-part-of-america-s",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-22",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/36663499/pexels-photo-36663499.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1400&h=800",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://focusgn.com/end-2026-dara-cohen-aga",
+    "sourceName": "Focus Gaming News",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Dara Cohen, AGA: “Gaming continues to be an important part of America’s entertainment landscape”",
+      "zh-TW": "Dara Cohen, AGA: “Gaming continues to be an important part of America’s entertainment landscape”",
+      "zh-CN": "Dara Cohen, AGA: “Gaming continues to be an important part of America’s entertainment landscape”"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Dara Cohen, Senior Director, Strategic Communications & Media Relations at the American Gaming Association (AGA), shared the sector’s main challenges in 2026 and the expectations for 2027. Key takeaways: Dara Cohen, senior director, strategic communications &...",
+      "zh-TW": "Dara Cohen, Senior Director, Strategic Communications & Media Relations at the American Gaming Association (AGA), shared the sector’s main challenges in 2026 and the expectations for 2027. Key takeaways: Dara Cohen, senior director, strategic communications &...",
+      "zh-CN": "Dara Cohen, Senior Director, Strategic Communications & Media Relations at the American Gaming Association (AGA), shared the sector’s main challenges in 2026 and the expectations for 2027. Key takeaways: Dara Cohen, senior director, strategic communications &..."
+    },
+    "body": {
+      "en": [
+        "Dara Cohen, Senior Director, Strategic Communications & Media Relations at the American Gaming Association (AGA), shared the sector’s main challenges in 2026 and the expectations for 2027. Key takeaways: Dara Cohen, senior director, strategic communications & media relations at the AGA, said prediction markets remained the biggest threat facing the gaming industry in 2026. She...",
+        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/end-2026-dara-cohen-aga\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Dara Cohen, Senior Director, Strategic Communications & Media Relations at the American Gaming Association (AGA), shared the sector’s main challenges in 2026 and the expectations for 2027. Key takeaways: Dara Cohen, senior director, strategic communications & media relations at the AGA, said prediction markets remained the biggest threat facing the gaming industry in 2026. She...",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/end-2026-dara-cohen-aga\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Dara Cohen, Senior Director, Strategic Communications & Media Relations at the American Gaming Association (AGA), shared the sector’s main challenges in 2026 and the expectations for 2027. Key takeaways: Dara Cohen, senior director, strategic communications & media relations at the AGA, said prediction markets remained the biggest threat facing the gaming industry in 2026. She...",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/end-2026-dara-cohen-aga\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
     "slug": "one-rushed-and-one-overturned-aston-villa-s-red-card-chaos",
     "category": "sports-betting",
     "featured": false,
@@ -848,6 +1208,141 @@ window.ARTICLES_DATA = [
       ]
     },
     "imageCredit": "https://www.pexels.com/photo/9407020/"
+  },
+  {
+    "slug": "why-supply-chain-assurance-belongs-in-the-boardroom",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-21",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/13179775/pexels-photo-13179775.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://igamingbusiness.com/strategy/why-supply-chain-assurance-belongs-in-the-boardroom/",
+    "sourceName": "iGaming Business",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Why supply chain assurance belongs in the boardroom",
+      "zh-TW": "Why supply chain assurance belongs in the boardroom",
+      "zh-CN": "Why supply chain assurance belongs in the boardroom"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Emma Shilling, Director at Isle of Man-based eGaming Integrity, on what boards need to know about critical supplier risks and how to assess the assurance they receive.",
+      "zh-TW": "Emma Shilling, Director at Isle of Man-based eGaming Integrity, on what boards need to know about critical supplier risks and how to assess the assurance they receive.",
+      "zh-CN": "Emma Shilling, Director at Isle of Man-based eGaming Integrity, on what boards need to know about critical supplier risks and how to assess the assurance they receive."
+    },
+    "body": {
+      "en": [
+        "Emma Shilling, Director at Isle of Man-based eGaming Integrity, on what boards need to know about critical supplier risks and how to assess the assurance they receive.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/strategy/why-supply-chain-assurance-belongs-in-the-boardroom/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Emma Shilling, Director at Isle of Man-based eGaming Integrity, on what boards need to know about critical supplier risks and how to assess the assurance they receive.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/strategy/why-supply-chain-assurance-belongs-in-the-boardroom/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Emma Shilling, Director at Isle of Man-based eGaming Integrity, on what boards need to know about critical supplier risks and how to assess the assurance they receive.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/strategy/why-supply-chain-assurance-belongs-in-the-boardroom/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "no-survival-without-regtech-why-compliance-technology-is-no-longer-o",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-21",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/17408748/pexels-photo-17408748.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://igamingbusiness.com/tech-innovation/no-survival-regtech/",
+    "sourceName": "iGaming Business",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "No survival without RegTech: why compliance technology is no longer optional for iGaming",
+      "zh-TW": "No survival without RegTech: why compliance technology is no longer optional for iGaming",
+      "zh-CN": "No survival without RegTech: why compliance technology is no longer optional for iGaming"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Regulators now expect software to spot risk while the player is still playing. Operators that cannot keep up face fines, market exits or both. Ahead of a new iGB/WorldGaming report, produced with RedCore as strategic partner, the business group explains why...",
+      "zh-TW": "Regulators now expect software to spot risk while the player is still playing. Operators that cannot keep up face fines, market exits or both. Ahead of a new iGB/WorldGaming report, produced with RedCore as strategic partner, the business group explains why...",
+      "zh-CN": "Regulators now expect software to spot risk while the player is still playing. Operators that cannot keep up face fines, market exits or both. Ahead of a new iGB/WorldGaming report, produced with RedCore as strategic partner, the business group explains why..."
+    },
+    "body": {
+      "en": [
+        "Regulators now expect software to spot risk while the player is still playing. Operators that cannot keep up face fines, market exits or both. Ahead of a new iGB/WorldGaming report, produced with RedCore as strategic partner, the business group explains why RegTech has become a strategic priority.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/tech-innovation/no-survival-regtech/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Regulators now expect software to spot risk while the player is still playing. Operators that cannot keep up face fines, market exits or both. Ahead of a new iGB/WorldGaming report, produced with RedCore as strategic partner, the business group explains why RegTech has become a strategic priority.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/tech-innovation/no-survival-regtech/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Regulators now expect software to spot risk while the player is still playing. Operators that cannot keep up face fines, market exits or both. Ahead of a new iGB/WorldGaming report, produced with RedCore as strategic partner, the business group explains why RegTech has become a strategic priority.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/tech-innovation/no-survival-regtech/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "italian-regulator-to-join-casa-italia-at-ice-barcelona-2027",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-21",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/24709179/pexels-photo-24709179.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://igamingbusiness.com/igb-ice/italian-regulator-to-join-casa-italia-at-ice-barcelona-2027/",
+    "sourceName": "iGaming Business",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Italian regulator to join Casa Italia at ICE Barcelona 2027",
+      "zh-TW": "Italian regulator to join Casa Italia at ICE Barcelona 2027",
+      "zh-CN": "Italian regulator to join Casa Italia at ICE Barcelona 2027"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Italy's gambling regulator ADM is set to join Casa Italia, a new project showcasing the country's regulated gaming model at ICE Barcelona 2027.",
+      "zh-TW": "Italy's gambling regulator ADM is set to join Casa Italia, a new project showcasing the country's regulated gaming model at ICE Barcelona 2027.",
+      "zh-CN": "Italy's gambling regulator ADM is set to join Casa Italia, a new project showcasing the country's regulated gaming model at ICE Barcelona 2027."
+    },
+    "body": {
+      "en": [
+        "Italy's gambling regulator ADM is set to join Casa Italia, a new project showcasing the country's regulated gaming model at ICE Barcelona 2027.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/igb-ice/italian-regulator-to-join-casa-italia-at-ice-barcelona-2027/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Italy's gambling regulator ADM is set to join Casa Italia, a new project showcasing the country's regulated gaming model at ICE Barcelona 2027.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/igb-ice/italian-regulator-to-join-casa-italia-at-ice-barcelona-2027/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Italy's gambling regulator ADM is set to join Casa Italia, a new project showcasing the country's regulated gaming model at ICE Barcelona 2027.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/igb-ice/italian-regulator-to-join-casa-italia-at-ice-barcelona-2027/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
+      ]
+    }
   },
   {
     "slug": "exclusive-matchbook-partner-gains-cftc-approval-for-us-predictions-l",
