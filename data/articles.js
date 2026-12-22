@@ -780,6 +780,411 @@ window.ARTICLES_DATA = [
     "imageCredit": "https://www.pexels.com/photo/person-using-a-blue-calculator-5900186/"
   },
   {
+    "slug": "one-rushed-and-one-overturned-aston-villa-s-red-card-chaos",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-22",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "One rushed and one overturned - Aston Villa's red card chaos",
+      "zh-TW": "One rushed and one overturned - Aston Villa's red card chaos",
+      "zh-CN": "One rushed and one overturned - Aston Villa's red card chaos"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?",
+      "zh-TW": "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?",
+      "zh-CN": "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?"
+    },
+    "body": {
+      "en": [
+        "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "exclusive-matchbook-partner-gains-cftc-approval-for-us-predictions-l",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-21",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/31160152/pexels-photo-31160152/free-photo-of-vibrant-football-match-at-night-stadium.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/technology/2026/12/21/matchbook-us-launch/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Exclusive: Matchbook partner gains CFTC approval for US predictions launch",
+      "zh-TW": "Exclusive: Matchbook partner gains CFTC approval for US predictions launch",
+      "zh-CN": "Exclusive: Matchbook partner gains CFTC approval for US predictions launch"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Matchbook has secured the key regulatory approval it needs to achieve its long-held goal of launching in the US prediction markets sector, SBC News can reveal. The company’s US partner, RSBIX, has been granted designation as a Designated Contract Market (DCM)...",
+      "zh-TW": "Matchbook has secured the key regulatory approval it needs to achieve its long-held goal of launching in the US prediction markets sector, SBC News can reveal. The company’s US partner, RSBIX, has been granted designation as a Designated Contract Market (DCM)...",
+      "zh-CN": "Matchbook has secured the key regulatory approval it needs to achieve its long-held goal of launching in the US prediction markets sector, SBC News can reveal. The company’s US partner, RSBIX, has been granted designation as a Designated Contract Market (DCM)..."
+    },
+    "body": {
+      "en": [
+        "Matchbook has secured the key regulatory approval it needs to achieve its long-held goal of launching in the US prediction markets sector, SBC News can reveal. The company’s US partner, RSBIX, has been granted designation as a Designated Contract Market (DCM) by the Commodity Futures Trading Commission (CFTC). Matchbook has been preparing for a launch […]",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/technology/2026/12/21/matchbook-us-launch/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Matchbook has secured the key regulatory approval it needs to achieve its long-held goal of launching in the US prediction markets sector, SBC News can reveal. The company’s US partner, RSBIX, has been granted designation as a Designated Contract Market (DCM) by the Commodity Futures Trading Commission (CFTC). Matchbook has been preparing for a launch […]",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/technology/2026/12/21/matchbook-us-launch/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Matchbook has secured the key regulatory approval it needs to achieve its long-held goal of launching in the US prediction markets sector, SBC News can reveal. The company’s US partner, RSBIX, has been granted designation as a Designated Contract Market (DCM) by the Commodity Futures Trading Commission (CFTC). Matchbook has been preparing for a launch […]",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/technology/2026/12/21/matchbook-us-launch/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "customising-fan-support-how-gg-bet-is-bridging-the-distance-between-",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-21",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/14317218/pexels-photo-14317218.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/esports-fantasy/2026/12/21/gg-bet-fan-support/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Customising fan support. how GG.BET is bridging the distance between fans and their favourite teams via GG.FAN",
+      "zh-TW": "Customising fan support. how GG.BET is bridging the distance between fans and their favourite teams via GG.FAN",
+      "zh-CN": "Customising fan support. how GG.BET is bridging the distance between fans and their favourite teams via GG.FAN"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Sergii Mishchenko, CEO of GGBET UA, shares his perspective on how brands can go beyond traditional sponsorship to build long-term relationships with sports communities. Every fan has their own way of showing their support for a team, whether it be attending...",
+      "zh-TW": "Sergii Mishchenko, CEO of GGBET UA, shares his perspective on how brands can go beyond traditional sponsorship to build long-term relationships with sports communities. Every fan has their own way of showing their support for a team, whether it be attending...",
+      "zh-CN": "Sergii Mishchenko, CEO of GGBET UA, shares his perspective on how brands can go beyond traditional sponsorship to build long-term relationships with sports communities. Every fan has their own way of showing their support for a team, whether it be attending..."
+    },
+    "body": {
+      "en": [
+        "Sergii Mishchenko, CEO of GGBET UA, shares his perspective on how brands can go beyond traditional sponsorship to build long-term relationships with sports communities. Every fan has their own way of showing their support for a team, whether it be attending their favorite team’s matches and traveling to different cities and countries to do so, […]",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/esports-fantasy/2026/12/21/gg-bet-fan-support/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Sergii Mishchenko, CEO of GGBET UA, shares his perspective on how brands can go beyond traditional sponsorship to build long-term relationships with sports communities. Every fan has their own way of showing their support for a team, whether it be attending their favorite team’s matches and traveling to different cities and countries to do so, […]",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/esports-fantasy/2026/12/21/gg-bet-fan-support/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Sergii Mishchenko, CEO of GGBET UA, shares his perspective on how brands can go beyond traditional sponsorship to build long-term relationships with sports communities. Every fan has their own way of showing their support for a team, whether it be attending their favorite team’s matches and traveling to different cities and countries to do so, […]",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/esports-fantasy/2026/12/21/gg-bet-fan-support/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "dutch-authorities-thwart-500-000-illegal-gambling-payment",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-21",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/24643920/pexels-photo-24643920.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/social-responsibility/2026/12/21/dutch-illegal-gambling/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Dutch authorities thwart €500,000 illegal gambling payment",
+      "zh-TW": "Dutch authorities thwart €500,000 illegal gambling payment",
+      "zh-CN": "Dutch authorities thwart €500,000 illegal gambling payment"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Dutch gambling regulator Kansspelautoriteit (KSA) has seized €500,000 (£419,000) in digital funds branded as a payment to an illegal gambling operator. According to the authority, the infringements were unveiled following a recent investigation into the...",
+      "zh-TW": "Dutch gambling regulator Kansspelautoriteit (KSA) has seized €500,000 (£419,000) in digital funds branded as a payment to an illegal gambling operator. According to the authority, the infringements were unveiled following a recent investigation into the...",
+      "zh-CN": "Dutch gambling regulator Kansspelautoriteit (KSA) has seized €500,000 (£419,000) in digital funds branded as a payment to an illegal gambling operator. According to the authority, the infringements were unveiled following a recent investigation into the..."
+    },
+    "body": {
+      "en": [
+        "Dutch gambling regulator Kansspelautoriteit (KSA) has seized €500,000 (£419,000) in digital funds branded as a payment to an illegal gambling operator. According to the authority, the infringements were unveiled following a recent investigation into the financial activity and transactions linked to gambling websites unlicensed in the Netherlands and owned by Costa Rica-based EOD Code SRL. […]",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/social-responsibility/2026/12/21/dutch-illegal-gambling/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Dutch gambling regulator Kansspelautoriteit (KSA) has seized €500,000 (£419,000) in digital funds branded as a payment to an illegal gambling operator. According to the authority, the infringements were unveiled following a recent investigation into the financial activity and transactions linked to gambling websites unlicensed in the Netherlands and owned by Costa Rica-based EOD Code SRL. […]",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/social-responsibility/2026/12/21/dutch-illegal-gambling/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Dutch gambling regulator Kansspelautoriteit (KSA) has seized €500,000 (£419,000) in digital funds branded as a payment to an illegal gambling operator. According to the authority, the infringements were unveiled following a recent investigation into the financial activity and transactions linked to gambling websites unlicensed in the Netherlands and owned by Costa Rica-based EOD Code SRL. […]",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/social-responsibility/2026/12/21/dutch-illegal-gambling/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "man-city-appeal-hearing-concludes-with-outcome-expected-in-january",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-21",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/3645005/pexels-photo-3645005.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Man City appeal hearing concludes with outcome expected in January",
+      "zh-TW": "Man City appeal hearing concludes with outcome expected in January",
+      "zh-CN": "Man City appeal hearing concludes with outcome expected in January"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.",
+      "zh-TW": "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.",
+      "zh-CN": "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January."
+    },
+    "body": {
+      "en": [
+        "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "self-17-wins-thriller-but-aspinall-out-of-worlds",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-21",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/7821937/pexels-photo-7821937.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/darts/articles/ck4ggl3r5209o",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Self, 17, wins thriller but Aspinall out of Worlds",
+      "zh-TW": "Self, 17, wins thriller but Aspinall out of Worlds",
+      "zh-CN": "Self, 17, wins thriller but Aspinall out of Worlds"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Archie Self got the better of Joe Hunt as the 17-year-old marched on to round three of the PDC World Championship, but there was disappointment for Nathan Aspinall.",
+      "zh-TW": "Archie Self got the better of Joe Hunt as the 17-year-old marched on to round three of the PDC World Championship, but there was disappointment for Nathan Aspinall.",
+      "zh-CN": "Archie Self got the better of Joe Hunt as the 17-year-old marched on to round three of the PDC World Championship, but there was disappointment for Nathan Aspinall."
+    },
+    "body": {
+      "en": [
+        "Archie Self got the better of Joe Hunt as the 17-year-old marched on to round three of the PDC World Championship, but there was disappointment for Nathan Aspinall.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/darts/articles/ck4ggl3r5209o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Archie Self got the better of Joe Hunt as the 17-year-old marched on to round three of the PDC World Championship, but there was disappointment for Nathan Aspinall.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/darts/articles/ck4ggl3r5209o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Archie Self got the better of Joe Hunt as the 17-year-old marched on to round three of the PDC World Championship, but there was disappointment for Nathan Aspinall.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/darts/articles/ck4ggl3r5209o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "collective-csr-efforts-make-a-far-bigger-difference-than-any-of-us-a",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-21",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/5900186/pexels-photo-5900186.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://focusgn.com/1spin4win-united-impact-charity-kenya",
+    "sourceName": "Focus Gaming News",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "“Collective CSR efforts make a far bigger difference than any of us alone” – United for Impact shows the value of igaming collaboration",
+      "zh-TW": "“Collective CSR efforts make a far bigger difference than any of us alone” – United for Impact shows the value of igaming collaboration",
+      "zh-CN": "“Collective CSR efforts make a far bigger difference than any of us alone” – United for Impact shows the value of igaming collaboration"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "The United for Impact initiative has brought together four igaming companies and Focus Gaming News to support specialist healthcare in Kenya, with further collaboration planned for 2027. Key takeaways: 1spin4win’s United for Impact initiative raised €70,000...",
+      "zh-TW": "The United for Impact initiative has brought together four igaming companies and Focus Gaming News to support specialist healthcare in Kenya, with further collaboration planned for 2027. Key takeaways: 1spin4win’s United for Impact initiative raised €70,000...",
+      "zh-CN": "The United for Impact initiative has brought together four igaming companies and Focus Gaming News to support specialist healthcare in Kenya, with further collaboration planned for 2027. Key takeaways: 1spin4win’s United for Impact initiative raised €70,000..."
+    },
+    "body": {
+      "en": [
+        "The United for Impact initiative has brought together four igaming companies and Focus Gaming News to support specialist healthcare in Kenya, with further collaboration planned for 2027. Key takeaways: 1spin4win’s United for Impact initiative raised €70,000 in 2026 to support specialist healthcare for children in Kenya. The total comprised €40,000 from 1spin4win and €30,000 from...",
+        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/1spin4win-united-impact-charity-kenya\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "The United for Impact initiative has brought together four igaming companies and Focus Gaming News to support specialist healthcare in Kenya, with further collaboration planned for 2027. Key takeaways: 1spin4win’s United for Impact initiative raised €70,000 in 2026 to support specialist healthcare for children in Kenya. The total comprised €40,000 from 1spin4win and €30,000 from...",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/1spin4win-united-impact-charity-kenya\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "The United for Impact initiative has brought together four igaming companies and Focus Gaming News to support specialist healthcare in Kenya, with further collaboration planned for 2027. Key takeaways: 1spin4win’s United for Impact initiative raised €70,000 in 2026 to support specialist healthcare for children in Kenya. The total comprised €40,000 from 1spin4win and €30,000 from...",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/1spin4win-united-impact-charity-kenya\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "the-future-belongs-to-organisations-that-learn-faster-than-they-hire",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-21",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/11742808/pexels-photo-11742808.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://focusgn.com/ai-igaming-jobs-hiring-trends-2027",
+    "sourceName": "Focus Gaming News",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "“The future belongs to organisations that learn faster than they hire” – SOFTSWISS and Pentasia on igaming talent in 2027",
+      "zh-TW": "“The future belongs to organisations that learn faster than they hire” – SOFTSWISS and Pentasia on igaming talent in 2027",
+      "zh-CN": "“The future belongs to organisations that learn faster than they hire” – SOFTSWISS and Pentasia on igaming talent in 2027"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "SOFTSWISS and Pentasia examine how AI, regulation and changing recruitment priorities are reshaping talent development across the igaming industry. Key takeaways AI is reducing demand for junior iGaming roles while increasing the need for senior specialists...",
+      "zh-TW": "SOFTSWISS and Pentasia examine how AI, regulation and changing recruitment priorities are reshaping talent development across the igaming industry. Key takeaways AI is reducing demand for junior iGaming roles while increasing the need for senior specialists...",
+      "zh-CN": "SOFTSWISS and Pentasia examine how AI, regulation and changing recruitment priorities are reshaping talent development across the igaming industry. Key takeaways AI is reducing demand for junior iGaming roles while increasing the need for senior specialists..."
+    },
+    "body": {
+      "en": [
+        "SOFTSWISS and Pentasia examine how AI, regulation and changing recruitment priorities are reshaping talent development across the igaming industry. Key takeaways AI is reducing demand for junior iGaming roles while increasing the need for senior specialists in technology, compliance and AI governance. SOFTSWISS reports that AI initiatives across 12 teams save approximately 4,000 working hours...",
+        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/ai-igaming-jobs-hiring-trends-2027\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "SOFTSWISS and Pentasia examine how AI, regulation and changing recruitment priorities are reshaping talent development across the igaming industry. Key takeaways AI is reducing demand for junior iGaming roles while increasing the need for senior specialists in technology, compliance and AI governance. SOFTSWISS reports that AI initiatives across 12 teams save approximately 4,000 working hours...",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/ai-igaming-jobs-hiring-trends-2027\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "SOFTSWISS and Pentasia examine how AI, regulation and changing recruitment priorities are reshaping talent development across the igaming industry. Key takeaways AI is reducing demand for junior iGaming roles while increasing the need for senior specialists in technology, compliance and AI governance. SOFTSWISS reports that AI initiatives across 12 teams save approximately 4,000 working hours...",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/ai-igaming-jobs-hiring-trends-2027\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "anders-dorph-prediction-markets-are-examples-of-how-the-gambling-mar",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-21",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/10543158/pexels-photo-10543158.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://focusgn.com/danish-regulator-prediction-markets",
+    "sourceName": "Focus Gaming News",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Anders Dorph, : “Prediction markets are examples of how the gambling market continuously develops new products”",
+      "zh-TW": "Anders Dorph, : “Prediction markets are examples of how the gambling market continuously develops new products”",
+      "zh-CN": "Anders Dorph, : “Prediction markets are examples of how the gambling market continuously develops new products”"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "The head of Spillemyndigheden and GREF chair says Denmark treats such products as betting if players stake money, and outlines the rules taking effect in 2027. Key takeaways: Anders Dorph, director of the Danish Gambling Authority (Spillemyndigheden) and...",
+      "zh-TW": "The head of Spillemyndigheden and GREF chair says Denmark treats such products as betting if players stake money, and outlines the rules taking effect in 2027. Key takeaways: Anders Dorph, director of the Danish Gambling Authority (Spillemyndigheden) and...",
+      "zh-CN": "The head of Spillemyndigheden and GREF chair says Denmark treats such products as betting if players stake money, and outlines the rules taking effect in 2027. Key takeaways: Anders Dorph, director of the Danish Gambling Authority (Spillemyndigheden) and..."
+    },
+    "body": {
+      "en": [
+        "The head of Spillemyndigheden and GREF chair says Denmark treats such products as betting if players stake money, and outlines the rules taking effect in 2027. Key takeaways: Anders Dorph, director of the Danish Gambling Authority (Spillemyndigheden) and chair of GREF, names the fight against illegal gambling as this year’s main challenge. GREF members are...",
+        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/danish-regulator-prediction-markets\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "The head of Spillemyndigheden and GREF chair says Denmark treats such products as betting if players stake money, and outlines the rules taking effect in 2027. Key takeaways: Anders Dorph, director of the Danish Gambling Authority (Spillemyndigheden) and chair of GREF, names the fight against illegal gambling as this year’s main challenge. GREF members are...",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/danish-regulator-prediction-markets\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "The head of Spillemyndigheden and GREF chair says Denmark treats such products as betting if players stake money, and outlines the rules taking effect in 2027. Key takeaways: Anders Dorph, director of the Danish Gambling Authority (Spillemyndigheden) and chair of GREF, names the fight against illegal gambling as this year’s main challenge. GREF members are...",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/danish-regulator-prediction-markets\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
     "slug": "will-streamers-dictate-the-future-of-esports",
     "category": "sports-betting",
     "featured": false,
