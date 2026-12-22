@@ -785,9 +785,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-22",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/9041218/pexels-photo-9041218.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://sbcnews.co.uk/featurednews/2026/12/22/bulgaria-gambling-ad-rules/",
     "sourceName": "SBC News",
@@ -795,9 +795,9 @@ window.ARTICLES_DATA = [
       "sports-betting"
     ],
     "title": {
-      "en": "Mass gambling ad culling enters Bulgaria’s State Gazette",
-      "zh-TW": "Mass gambling ad culling enters Bulgaria’s State Gazette",
-      "zh-CN": "Mass gambling ad culling enters Bulgaria’s State Gazette"
+      "en": "Bulgaria's Billboard Ban Is Now Law, and 95% of Gambling Ads Go With It",
+      "zh-CN": "保加利亚广告牌全面下架 博彩宣传禁令正式生效",
+      "zh-TW": "保加利亞廣告看板全面下架 博弈宣傳禁令正式生效"
     },
     "kicker": {
       "en": "LATEST",
@@ -805,24 +805,55 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Bulgaria’s updated Gambling Act has entered the State Gazette, making it among the countries with most restrictive gambling advertising regulations in the European Union. Following months of deliberations and active attempts from the government to limit the...",
-      "zh-TW": "Bulgaria’s updated Gambling Act has entered the State Gazette, making it among the countries with most restrictive gambling advertising regulations in the European Union. Following months of deliberations and active attempts from the government to limit the...",
-      "zh-CN": "Bulgaria’s updated Gambling Act has entered the State Gazette, making it among the countries with most restrictive gambling advertising regulations in the European Union. Following months of deliberations and active attempts from the government to limit the..."
+      "en": "Bulgaria's updated Gambling Act has entered the State Gazette, banning gambling ads across media and public transport, ordering billboards down nationwide and shutting influencers out of promotion.",
+      "zh-CN": "保加利亚《博彩法》修正案已刊登政府公报，媒体与公共交通广告全面禁止，全国广告牌须拆除，网红推广也被封死。",
+      "zh-TW": "保加利亞《博弈法》修正案已刊登政府公報，媒體與大眾運輸廣告全面禁止，全國看板須拆除，網紅推廣也被封死。"
     },
     "body": {
       "en": [
-        "Bulgaria’s updated Gambling Act has entered the State Gazette, making it among the countries with most restrictive gambling advertising regulations in the European Union. Following months of deliberations and active attempts from the government to limit the prominence of gambling marketing in Bulgaria, a ban on what policymakers have calculated to be “95% of all […]",
+        "Picture a Bulgarian high street a few months from now: the betting billboards that have stared down from rooftops and bus stops are gone, the tram rolling past carries no odds, and the television break between programmes holds no free-spin offer. That is not a campaigner's wish list. It is the practical effect of the updated Gambling Act, now published in the State Gazette after months of deliberation and already in force.",
+        "## A ban measured at 95 percent",
+        "Policymakers calculate that the new rules remove 95% of gambling advertising, placing Bulgaria among the most restrictive regimes in the European Union. The prohibition covers public transport and the media in full — television, radio, print and digital — while billboards must come down across the country. Advertising bonuses, free spins and other incentives is illegal, and operators may not use influencers with more than 5,000 followers, closing the social-media route that has absorbed so much marketing spend elsewhere.",
+        "Sport keeps a narrow corridor. Naming rights for competitions, events and venues are banned, so a stadium or a league cannot carry a bookmaker's name. Professional kit sponsorship and advertising around the pitch, however, remain permitted. The distinction is deliberate: the shirt and the hoarding inside the ground survive, while the branding that turns a whole competition into an advert does not.",
+        "## Affiliates survive, on a short leash",
+        "Affiliate marketing stays legal, but only just. Each company is limited to one website and up to five mobile apps or social profiles. Sole traders and individuals cannot hold an affiliate licence at all, and existing licences of that kind terminate on 1 January 2027. The economics are heavy: a one-off five-year licence costs €10,000, on top of a €30,000 annual contribution to a social responsibility fund, a €20,000 annual licence tax and a 10% variable duty on commission income. Any promotion that remains must carry an 18+ sign and harm messaging.",
+        "For a small affiliate, those fixed costs change the maths completely. A site that once lived on modest commission now needs to clear €50,000 a year in fund contributions and licence tax before duty, which favours larger, consolidated operators and squeezes out the long tail. That may be precisely the point: fewer voices, each easier to supervise.",
+        "## The 300-metre line around schools",
+        "Physical venues face the older, slower squeeze. The 2024 distancing rules remain in place, requiring premises to sit at least 300 metres from schools, playgrounds and places frequented by minors and vulnerable groups. The land-based sector fears more than 500 venues and over 20,000 jobs are affected, and the industry association AOGGA has previously warned of nationwide protests if the distancing rules are left unchanged.",
+        "Read together, the advertising ban and the distancing rules attack visibility and proximity at the same time: gambling becomes harder to see and, for many neighbourhoods, harder to reach. Operators who built their model on saturation marketing will have to compete on product rather than presence, while venues that cannot relocate face closure rather than rebranding.",
+        "The deadlines now define the story. Affiliate licences held by individuals end on 1 January 2027, and venues must meet the distancing requirement by 18 May 2027 — two dates on which Bulgaria's gambling map will visibly shrink.",
         "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/featurednews/2026/12/22/bulgaria-gambling-ad-rules/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
       ],
       "zh-TW": [
-        "Bulgaria’s updated Gambling Act has entered the State Gazette, making it among the countries with most restrictive gambling advertising regulations in the European Union. Following months of deliberations and active attempts from the government to limit the prominence of gambling marketing in Bulgaria, a ban on what policymakers have calculated to be “95% of all […]",
+        "想像幾個月後的保加利亞街頭：屋頂與公車站上盯著行人的投注看板不見了，駛過的電車沒有賠率廣告，電視節目之間的廣告時段也不再出現免費旋轉的招攬。這不是倡議團體的願望清單，而是新版《博弈法》的實際效果。法案經過數月討論，已刊登政府公報並正式生效，街景將是最先被改寫的地方。",
+        "## 禁令涵蓋九成五的廣告",
+        "政策制定者估算，新制將移除百分之九十五的博弈廣告，使保加利亞成為歐盟限制最嚴格的市場之一。禁令全面涵蓋大眾運輸與媒體，包括電視、廣播、平面與數位平台，全國戶外看板也必須拆除。宣傳獎金、免費旋轉與其他誘因屬違法行為，業者不得使用追蹤者超過五千人的網紅推廣，等於封死其他市場近年吸收大量行銷預算的社群管道，品牌曝光幾乎被壓到最低。",
+        "體育只保留一條狹窄通道。賽事、活動與場館的冠名權遭禁止，球場或聯賽不能掛上博弈公司名稱；不過職業球隊球衣贊助與球場周邊廣告仍然允許。這條界線劃得很刻意：球衣與場內圍板可以留下，把整個賽事變成廣告的做法則不行。贊助商仍能在比賽畫面中露臉，卻不能把賽事本身買下來當招牌。",
+        "## 聯盟行銷還在，但繩子很短",
+        "聯盟行銷維持合法，卻被綁得很緊。每家公司只能經營一個網站，以及最多五個行動應用程式或社群帳號；個體戶與個人不能持有聯盟執照，現有這類執照將於二○二七年一月一日終止。成本同樣沉重：五年期執照一次繳納一萬歐元，每年還要繳三萬歐元社會責任基金、兩萬歐元執照稅，並按佣金收入課徵百分之十的變動稅。所有保留下來的宣傳，都必須標示十八歲以上限制與危害提醒訊息。",
+        "對小型聯盟站而言，固定成本徹底改變了算盤。過去靠微薄佣金維生的網站，如今光是基金與執照稅每年就要先跨過五萬歐元門檻，還未計算佣金稅，優勢自然倒向規模較大、能攤提成本的業者，長尾小站將被擠出市場。這或許正是立法者想要的結果：聲音變少，每一個都更容易監管，違規也更容易被發現與處罰。",
+        "## 學校周邊三百公尺的紅線",
+        "實體場館面對的是較早開始、推進較慢的另一道擠壓。二○二四年的距離規定維持不變，場館必須距離學校、遊樂場，以及未成年人與弱勢族群常出入的場所至少三百公尺。陸上博弈業者擔心受影響的場館超過五百家、工作機會逾兩萬個，產業協會 AOGGA 先前也警告，若距離規定不改，可能引發全國性抗議。許多社區型投注站，恐怕根本找不到合規的新址。",
+        "把廣告禁令與距離規定放在一起看，攻擊的是能見度與接近性兩個面向：博弈變得更難被看見，在許多社區也變得更難抵達。靠飽和行銷建立生意的業者，今後只能用產品本身競爭；無法搬遷的場館面對的不是換招牌，而是直接關門。這場調整淘汰的不只是廣告版位，也包括一批經營模式。",
+        "接下來的故事由期限定義：個人持有的聯盟執照於二○二七年一月一日終止，實體場館須在二○二七年五月十八日前符合距離規定，保加利亞的博弈版圖將在這兩個日期明顯縮小。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/featurednews/2026/12/22/bulgaria-gambling-ad-rules/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Bulgaria’s updated Gambling Act has entered the State Gazette, making it among the countries with most restrictive gambling advertising regulations in the European Union. Following months of deliberations and active attempts from the government to limit the prominence of gambling marketing in Bulgaria, a ban on what policymakers have calculated to be “95% of all […]",
+        "想象几个月后的保加利亚街头：屋顶与公交站上盯着行人的投注广告牌不见了，驶过的电车没有赔率广告，电视节目之间的广告时段也不再出现免费旋转的招揽。这不是倡议团体的愿望清单，而是新版《博彩法》的实际效果。法案经过数月讨论，已刊登政府公报并正式生效，街景将是最先被改写的地方。",
+        "## 禁令涵盖九成五的广告",
+        "政策制定者估算，新规将移除百分之九十五的博彩广告，使保加利亚成为欧盟限制最严格的市场之一。禁令全面涵盖公共交通与媒体，包括电视、广播、平面与数字平台，全国户外广告牌也必须拆除。宣传奖金、免费旋转与其他激励属于违法行为，运营商不得使用粉丝超过五千人的网红推广，等于封死其他市场近年吸收大量营销预算的社交渠道，品牌曝光几乎被压到最低。",
+        "体育只保留一条狭窄通道。赛事、活动与场馆的冠名权被禁止，球场或联赛不能挂上博彩公司名称；不过职业球队球衣赞助与球场周边广告仍然允许。这条界线划得很刻意：球衣与场内围板可以留下，把整个赛事变成广告的做法则不行。赞助商仍能在比赛画面中露脸，却不能把赛事本身买下来当招牌。",
+        "## 联盟营销还在，但绳子很短",
+        "联盟营销维持合法，却被绑得很紧。每家公司只能经营一个网站，以及最多五个移动应用或社交账号；个体户与个人不能持有联盟牌照，现有这类牌照将于二○二七年一月一日终止。成本同样沉重：五年期牌照一次缴纳一万欧元，每年还要缴三万欧元社会责任基金、两万欧元牌照税，并按佣金收入征收百分之十的浮动税。所有保留下来的宣传，都必须标注十八岁以上限制与危害提醒信息。",
+        "对小型联盟站而言，固定成本彻底改变了算盘。过去靠微薄佣金维生的网站，如今光是基金与牌照税每年就要先跨过五万欧元门槛，还未计算佣金税，优势自然倒向规模较大、能摊薄成本的运营商，长尾小站将被挤出市场。这或许正是立法者想要的结果：声音变少，每一个都更容易监管，违规也更容易被发现与处罚。",
+        "## 学校周边三百米的红线",
+        "实体场馆面对的是较早开始、推进较慢的另一道挤压。二○二四年的距离规定维持不变，场馆必须距离学校、游乐场，以及未成年人与弱势群体常出入的场所至少三百米。陆上博彩运营商担心受影响的场馆超过五百家、工作岗位逾两万个，产业协会 AOGGA 先前也警告，若距离规定不改，可能引发全国性抗议。许多社区型投注站，恐怕根本找不到合规的新址。",
+        "把广告禁令与距离规定放在一起看，攻击的是能见度与接近性两个方面：博彩变得更难被看见，在许多社区也变得更难抵达。靠饱和营销建立生意的运营商，今后只能用产品本身竞争；无法搬迁的场馆面对的不是换招牌，而是直接关门。这场调整淘汰的不只是广告版位，也包括一批经营模式。",
+        "接下来的故事由期限定义：个人持有的联盟牌照于二○二七年一月一日终止，实体场馆须在二○二七年五月十八日前符合距离规定，保加利亚的博彩版图将在这两个日期明显缩小。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/featurednews/2026/12/22/bulgaria-gambling-ad-rules/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/9041218/"
   },
   {
     "slug": "ufc-ceo-dana-white-buys-goated-com-crypto-casino",
@@ -830,9 +861,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-22",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/7594190/pexels-photo-7594190.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/5616798/pexels-photo-5616798.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://sbcnews.co.uk/igaming/2026/12/22/ufc-dana-white-goated-crypto-casino/",
     "sourceName": "SBC News",
@@ -840,9 +871,9 @@ window.ARTICLES_DATA = [
       "sports-betting"
     ],
     "title": {
-      "en": "UFC CEO Dana White buys Goated.com crypto casino",
-      "zh-TW": "UFC CEO Dana White buys Goated.com crypto casino",
-      "zh-CN": "UFC CEO Dana White buys Goated.com crypto casino"
+      "en": "Dana White Now Owns a Crypto Casino. The UFC's Own Deals Make That Awkward",
+      "zh-CN": "白大拿买下加密赌场 UFC 自家合作先变尴尬",
+      "zh-TW": "白大拿買下加密賭場 UFC 自家合作先變尷尬"
     },
     "kicker": {
       "en": "LATEST",
@@ -850,24 +881,55 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Dana White, President and Chief Executive Officer of the UFC, has bought an offshore online crypto sportsbook and casino. Just when you thought 2026 couldn’t get any weirder… White revealed via an X post on 21 December that he had bought Goated.com, a crypto...",
-      "zh-TW": "Dana White, President and Chief Executive Officer of the UFC, has bought an offshore online crypto sportsbook and casino. Just when you thought 2026 couldn’t get any weirder… White revealed via an X post on 21 December that he had bought Goated.com, a crypto...",
-      "zh-CN": "Dana White, President and Chief Executive Officer of the UFC, has bought an offshore online crypto sportsbook and casino. Just when you thought 2026 couldn’t get any weirder… White revealed via an X post on 21 December that he had bought Goated.com, a crypto..."
+      "en": "The UFC chief announced on 21 December that he has bought Goated.com, an Anjouan-licensed crypto casino blocked in the US and UK, and launched it with a $1m leaderboard race.",
+      "zh-CN": "UFC 掌门人十二月二十一日宣布买下 Goated.com，这家持安朱安牌照的加密赌场在美国与英国都被封锁，并以百万美元排行榜活动开场。",
+      "zh-TW": "UFC 掌門人十二月二十一日宣布買下 Goated.com，這家持安朱安執照的加密賭場在美國與英國都被封鎖，並以百萬美元排行榜活動開場。"
     },
     "body": {
       "en": [
-        "Dana White, President and Chief Executive Officer of the UFC, has bought an offshore online crypto sportsbook and casino. Just when you thought 2026 couldn’t get any weirder… White revealed via an X post on 21 December that he had bought Goated.com, a crypto casino headquartered and licensed in Anjouan, one of the islands of […]",
+        "The announcement arrived the way Dana White announcements now do: a post on X, on 21 December, declaring that the UFC president and chief executive had bought Goated.com. No press conference, no regulatory filing tour — just the most powerful man in mixed martial arts attaching his name, and apparently his login-page likeness, to an offshore crypto casino.",
+        "## An island licence and a billion claimed",
+        "Goated is headquartered and licensed in Anjouan, the Comoros island off East Africa, and operated by the Anjouan-registered Mirai Kaze Ltd. It launched in June 2024, takes payments on the Solana blockchain and claims more than $1bn has been wagered since founding. Its casino blog claims games from Pragmatic and Hacksaw Gaming. None of that makes it unusual in the crypto-casino world; what makes it news is whose face is now on the door.",
+        "The launch promotion is pure White: a $1m leaderboard called the Dana Race, running 45 days, with the top 100 finishers invited to a gala dinner with him in Las Vegas, entry via the code DANA. It is a funnel built on proximity to celebrity, and it works precisely because the UFC has spent two decades teaching fans that access to its president is a prize.",
+        "## Blocked at home, blocked in Britain",
+        "The awkward geography is hard to ignore. The .com site is blocked in the United States and holds no US state licences; American users are directed to Goated.us, which offers digital pack rips and collectible cards rather than a casino or sportsbook, products that would need state licences. From a UK address the site is also inaccessible, returning a message that it cannot accept players from the UK, and its terms treat VPN use as a violation.",
+        "So the UFC's chief executive now owns a gambling product that his home market cannot legally use and that one of the UFC's biggest international markets cannot reach either. That is not illegal in itself — Anjouan licensing is a real, if lightly regarded, route — but it sits uneasily beside the sport's long campaign to present itself as a mainstream, regulated business in the United States.",
+        "## The partners already in the room",
+        "There is also the small matter of the UFC's existing commercial partners. The promotion has worked with Stake.com since 2021 across Latin America and Asia, adding Brazil in 2022, and counts NetBet and bet365 among its licensed partners, including a North America deal with the latter. Those companies pay for association with the UFC. They may reasonably wonder what it means when the boss owns a competing book, however offshore, and promotes it to the same fanbase.",
+        "The most sensitive line, for now, appears uncrossed: the Goated sportsbook does not appear to offer UFC or boxing bets. If it did, the integrity questions would be immediate and severe, because a promoter owning a book that prices his own fighters' contests is a conflict no compliance department could wave away.",
+        "That absence is doing a lot of work. How long does it hold, who polices it, and what happens the first time a UFC result moves a market on a site its president owns — even a market he does not offer? Until those answers are public, the purchase reads less like diversification and more like a test of how much conflict the sport is willing to normalise.",
         "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/igaming/2026/12/22/ufc-dana-white-goated-crypto-casino/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
       ],
       "zh-TW": [
-        "Dana White, President and Chief Executive Officer of the UFC, has bought an offshore online crypto sportsbook and casino. Just when you thought 2026 couldn’t get any weirder… White revealed via an X post on 21 December that he had bought Goated.com, a crypto casino headquartered and licensed in Anjouan, one of the islands of […]",
+        "宣布的方式很符合白大拿近年的風格：十二月二十一日在 X 上發文，宣告這位 UFC 總裁兼執行長買下了 Goated.com。沒有記者會，也沒有監管文件巡迴說明，只有綜合格鬥界最有權勢的人，把自己的名字，甚至登入頁面上的肖像，掛到一家離岸加密賭場門口。問題不在他買了什麼，而在他同時還坐在什麼位置上。",
+        "## 一張島嶼執照與十億美元說法",
+        "Goated 總部設於東非外海科摩羅的安朱安島，並在當地取得執照，由安朱安註冊的 Mirai Kaze Ltd 營運。平台二○二四年六月上線，透過 Solana 區塊鏈收款，宣稱創立以來投注總額已超過十億美元；其賭場部落格稱遊戲來自 Pragmatic 與 Hacksaw Gaming。這些條件放在加密賭場圈並不稀奇，真正成為新聞的，是門口換成了誰的臉。",
+        "開場促銷更是典型的白大拿手法：一場名為 Dana Race 的百萬美元排行榜活動，為期四十五天，前一百名可獲邀到拉斯維加斯與他共進晚宴，參加代碼就叫 DANA。這是一條靠名人親近感打造的漏斗，而且之所以有效，正因為 UFC 花了二十年教育粉絲：能接近這位總裁，本身就是一種獎勵。賭場借的不是流量，是格鬥迷的忠誠。",
+        "## 本國進不去，英國也進不去",
+        "尷尬的地理位置難以忽視。.com 站在美國被封鎖，也沒有任何美國州執照；美國使用者被導向 Goated.us，那裡提供的是數位卡包拆封與收藏卡，而非賭場或體育投注，因為後兩者需要各州執照。從英國位址連入同樣無法使用，頁面顯示不能接受英國玩家，條款並明定使用 VPN 屬違規行為。",
+        "換句話說，UFC 執行長如今擁有一項自家本土市場不能合法使用的博弈產品，連 UFC 最重要的國際市場之一也連不上。這本身未必違法，安朱安執照是真實存在、只是評價不高的管道；但它與這項運動多年來努力塑造的形象並不相稱——UFC 一直想證明自己是美國主流、受監管的正規生意，如今掌門人的副業卻繞道離岸。",
+        "## 房間裡早已有合作夥伴",
+        "還有一個小問題：UFC 現有的商業夥伴。該組織自二○二一年起與 Stake.com 合作，涵蓋拉丁美洲與亞洲，二○二二年再加入巴西；NetBet 與 bet365 也是其持牌合作夥伴，後者還包括北美協議。這些公司付錢購買與 UFC 的連結，如今難免要問：當老闆自己擁有一家競爭對手的投注站，哪怕是離岸的，還向同一批粉絲推廣，這筆贊助到底算什麼？",
+        "目前最敏感的一條線看似尚未跨越：Goated 的體育投注似乎不提供 UFC 或拳擊賽事盤口。若它提供，誠信質疑將立刻且嚴重地浮現，因為推廣者擁有的投注站若為自家選手的比賽開盤，是任何合規部門都無法輕輕帶過的利益衝突。選手的出場、傷病與對陣安排，全都掌握在同一個人手裡。",
+        "這份缺席正承擔著很大的重量。它能維持多久、由誰監督、當 UFC 賽果第一次牽動他名下網站的市場時又該如何處理？在答案公開之前，這筆收購看起來不像多角化經營，更像一場測試：這項運動究竟願意把多大的利益衝突，當成日常。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/igaming/2026/12/22/ufc-dana-white-goated-crypto-casino/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Dana White, President and Chief Executive Officer of the UFC, has bought an offshore online crypto sportsbook and casino. Just when you thought 2026 couldn’t get any weirder… White revealed via an X post on 21 December that he had bought Goated.com, a crypto casino headquartered and licensed in Anjouan, one of the islands of […]",
+        "宣布的方式很符合白大拿近年的风格：十二月二十一日在 X 上发文，宣告这位 UFC 总裁兼首席执行官买下了 Goated.com。没有记者会，也没有监管文件巡回说明，只有综合格斗界最有权势的人，把自己的名字，甚至登录页面上的肖像，挂到一家离岸加密赌场门口。问题不在他买了什么，而在他同时还坐在什么位置上。",
+        "## 一张岛屿牌照与十亿美元说法",
+        "Goated 总部设于东非外海科摩罗的安朱安岛，并在当地取得牌照，由安朱安注册的 Mirai Kaze Ltd 运营。平台二○二四年六月上线，通过 Solana 区块链收款，宣称创立以来投注总额已超过十亿美元；其赌场博客称游戏来自 Pragmatic 与 Hacksaw Gaming。这些条件放在加密赌场圈并不稀奇，真正成为新闻的，是门口换成了谁的脸。",
+        "开场促销更是典型的白大拿手法：一场名为 Dana Race 的百万美元排行榜活动，为期四十五天，前一百名可获邀到拉斯维加斯与他共进晚宴，参加代码就叫 DANA。这是一条靠名人亲近感打造的漏斗，而且之所以有效，正因为 UFC 花了二十年教育粉丝：能接近这位总裁，本身就是一种奖励。赌场借的不是流量，是格斗迷的忠诚。",
+        "## 本国进不去，英国也进不去",
+        "尴尬的地理位置难以忽视。.com 站在美国被封锁，也没有任何美国州牌照；美国用户被导向 Goated.us，那里提供的是数字卡包拆封与收藏卡，而非赌场或体育投注，因为后两者需要各州牌照。从英国地址连入同样无法使用，页面显示不能接受英国玩家，条款并明定使用 VPN 属违规行为。",
+        "换句话说，UFC 首席执行官如今拥有一项自家本土市场不能合法使用的博彩产品，连 UFC 最重要的国际市场之一也连不上。这本身未必违法，安朱安牌照是真实存在、只是评价不高的渠道；但它与这项运动多年来努力塑造的形象并不相称——UFC 一直想证明自己是美国主流、受监管的正规生意，如今掌门人的副业却绕道离岸。",
+        "## 房间里早已有合作伙伴",
+        "还有一个小问题：UFC 现有的商业伙伴。该组织自二○二一年起与 Stake.com 合作，涵盖拉丁美洲与亚洲，二○二二年再加入巴西；NetBet 与 bet365 也是其持牌合作伙伴，后者还包括北美协议。这些公司付钱购买与 UFC 的关联，如今难免要问：当老板自己拥有一家竞争对手的投注站，哪怕是离岸的，还向同一批粉丝推广，这笔赞助到底算什么？",
+        "目前最敏感的一条线看似尚未跨越：Goated 的体育投注似乎不提供 UFC 或拳击赛事盘口。若它提供，诚信质疑将立刻且严重地浮现，因为推广者拥有的投注站若为自家选手的比赛开盘，是任何合规部门都无法轻轻带过的利益冲突。选手的出场、伤病与对阵安排，全都掌握在同一个人手里。",
+        "这份缺席正承担着很大的分量。它能维持多久、由谁监督、当 UFC 赛果第一次牵动他名下网站的市场时又该如何处理？在答案公开之前，这笔收购看起来不像多元化经营，更像一场测试：这项运动究竟愿意把多大的利益冲突，当成日常。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/igaming/2026/12/22/ufc-dana-white-goated-crypto-casino/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/5616798/"
   },
   {
     "slug": "trafficstars-advertisers-almost-tripled-video-ad-spend-in-24-months",
@@ -875,9 +937,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-22",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/10543158/pexels-photo-10543158.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/5077421/pexels-photo-5077421.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://sbcnews.co.uk/affiliatenews/2026/12/22/trafficstars-advertisers/",
     "sourceName": "SBC News",
@@ -885,9 +947,9 @@ window.ARTICLES_DATA = [
       "sports-betting"
     ],
     "title": {
-      "en": "TrafficStars: advertisers almost tripled video ad spend in 24 months",
-      "zh-TW": "TrafficStars: advertisers almost tripled video ad spend in 24 months",
-      "zh-CN": "TrafficStars: advertisers almost tripled video ad spend in 24 months"
+      "en": "2.8 Times the Video Spend in Two Years: Reading TrafficStars' Own Numbers",
+      "zh-CN": "两年视频广告支出增至二点八倍 拆解 TrafficStars 自家数据",
+      "zh-TW": "兩年影片廣告支出增至二點八倍 拆解 TrafficStars 自家數據"
     },
     "kicker": {
       "en": "LATEST",
@@ -895,24 +957,52 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Orestis Leventis, Staff writer & Editor at TrafficStars, shares details on the ever increasing appeal of video in the eyes of advertisers. Video is one of the fastest-growing ad formats on ad networks, and TrafficStars is sharing how that shift played out on...",
-      "zh-TW": "Orestis Leventis, Staff writer & Editor at TrafficStars, shares details on the ever increasing appeal of video in the eyes of advertisers. Video is one of the fastest-growing ad formats on ad networks, and TrafficStars is sharing how that shift played out on...",
-      "zh-CN": "Orestis Leventis, Staff writer & Editor at TrafficStars, shares details on the ever increasing appeal of video in the eyes of advertisers. Video is one of the fastest-growing ad formats on ad networks, and TrafficStars is sharing how that shift played out on..."
+      "en": "Video spend on the TrafficStars network rose 2.8 times between November 2024 and October 2026, outpacing overall growth, while clicks and click-through rates climbed faster than impressions.",
+      "zh-CN": "TrafficStars 平台视频广告支出在二○二四年十一月至二○二六年十月间增至二点八倍，跑赢整体增长，点击与点击率升幅更胜曝光。",
+      "zh-TW": "TrafficStars 平台影片廣告支出在二○二四年十一月至二○二六年十月間增至二點八倍，跑贏整體成長，點擊與點擊率升幅更勝曝光。"
     },
     "body": {
       "en": [
-        "Orestis Leventis, Staff writer & Editor at TrafficStars, shares details on the ever increasing appeal of video in the eyes of advertisers. Video is one of the fastest-growing ad formats on ad networks, and TrafficStars is sharing how that shift played out on its own platform, based on its internal data. Between November 2024 and […]",
+        "2.8 times. That is how much video advertising spend grew on the TrafficStars network between November 2024 and October 2026, according to the company's internal data — nearly triple in twenty-four months, and faster than the network's overall growth of 2.2 times. The number of advertisers buying video each month roughly doubled, from about 300 to about 600, and video now accounts for 31.5% of all spend, up from 25%, making it the second-largest format after popunder.",
+        "## Clicks growing faster than eyeballs",
+        "Monthly video impressions rose from 13.0 billion to 24.3 billion, a gain of 88%, while clicks climbed from 407 million to 1.06 billion. The click-through rate moved from 3.1% to 4.4%. Spend, notably, grew faster than impressions, which means each view became more contested: more advertisers bidding into the same inventory, pushing up the price of attention even as supply expanded.",
+        "That combination — more supply, higher prices, better response rates — usually signals a format maturing rather than merely inflating. If impressions had grown while click-through rates fell, the story would be cheap reach. Instead, viewers are clicking more often, which is what keeps budgets following the format.",
+        "## Volume in one hemisphere, value in the other",
+        "The geography splits cleanly. India, Southeast Asia and Latin America deliver enormous volume at the lowest CPMs; India alone generates 8.9 billion impressions a month at a 4.8% click-through rate. Western Europe, North America and Korea cost more per impression but convert better, at roughly one lead per 4,000 to 8,000 impressions. Many advertisers, the data suggests, run both: cheap reach for scale, expensive markets for sign-ups. That two-speed buying also hedges regulatory risk, because a creative rejected or a market closed in one region does not end the campaign everywhere at once.",
+        "Price is the other headline. US video CPMs start from $0.65, or $1.13 for premium inventory, against $5 to $10 for YouTube in-stream and $8 to $14 on Meta — four to twenty times cheaper. Part of that gap is audience quality, but part is structural: mainstream platforms restrict or ban iGaming creatives, while TrafficStars accepts them, and buying runs across CPM, CPC and CPA models. For operators locked out of the big platforms, that price gap is not a discount so much as the cost of admission to video at all.",
+        "A necessary caution: these are the network's own figures, published by a company selling the inventory they describe. Treat them as a sales document as much as a dataset. The direction of travel is plausible and internally consistent, but no independent audit sits behind the percentages, and the baselines are chosen by the seller.",
+        "## Five formats, two different jobs",
+        "The format menu explains where the money lands. Pre-roll, shorts, outstream and a video IM slider can run inside one campaign, while native video sits separately. Pre-roll posts the best engagement, a 6.63% click-through rate in November 2026, but native video holds the largest inventory at 46.5 billion impressions a month. One format wins attention, the other wins scale — and the spend split between them is where the next two years of this story will be decided.",
         "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/affiliatenews/2026/12/22/trafficstars-advertisers/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
       ],
       "zh-TW": [
-        "Orestis Leventis, Staff writer & Editor at TrafficStars, shares details on the ever increasing appeal of video in the eyes of advertisers. Video is one of the fastest-growing ad formats on ad networks, and TrafficStars is sharing how that shift played out on its own platform, based on its internal data. Between November 2024 and […]",
+        "二點八倍。這是 TrafficStars 平台影片廣告支出在二○二四年十一月至二○二六年十月間的成長幅度，依該公司內部數據，二十四個月內近乎增至三倍，也跑贏平台整體二點二倍的成長。每月購買影片廣告的廣告主約從三百家翻倍至六百家，影片如今占總支出百分之三十一點五，高於先前的百分之二十五，成為僅次於 popunder 的第二大廣告格式。",
+        "## 點擊成長快過眼球",
+        "每月影片曝光從一百三十億次升至二百四十三億次，增幅百分之八十八；點擊則從四億零七百萬次攀升至十億六千萬次，點擊率由百分之三點一升至百分之四點四。值得注意的是，支出成長快過曝光，代表每一次觀看的競爭都變激烈了：更多廣告主競逐同一批版位，即使供給擴大，注意力的價格仍被推高。",
+        "供給增加、價格上升、反應率同時變好，這種組合通常代表格式正在成熟，而不只是灌水。若曝光成長而點擊率下跌，故事就只是便宜觸及；如今觀眾更常點擊，預算才會持續跟著格式走。對博弈廣告主而言，影片能把遊戲畫面與優惠在幾秒內講完，這種表達密度是靜態橫幅給不了的。",
+        "## 一邊是量，一邊是值",
+        "地理分布切得很乾淨。印度、東南亞與拉丁美洲提供龐大流量與最低的千次曝光成本，單是印度每月就有八十九億次曝光，點擊率百分之四點八。西歐、北美與韓國每次曝光較貴，但轉換較好，大約每四千至八千次曝光帶來一個名單。數據顯示，許多廣告主兩邊同時投放：用便宜市場衝規模，用昂貴市場抓註冊。",
+        "價格是另一個重點。美國影片千次曝光成本從零點六五美元起，優質版位一點一三美元，相較之下 YouTube 串流內廣告要五至十美元，Meta 要八至十四美元，便宜四到二十倍。差距一部分來自受眾品質，一部分是結構性的：主流平台限制甚至禁止 iGaming 廣告素材，TrafficStars 則接受，且提供 CPM、CPC 與 CPA 三種購買模式。",
+        "必須提醒的是，這些是平台自家的數字，由販售這些版位的公司發布。看待它時，應同時把它當銷售文件與數據集。成長方向合理、內部邏輯一致，但百分比背後沒有獨立稽核，比較基準也是賣方自己挑的。讀者可以相信趨勢，不必照單全收每個小數點。",
+        "## 五種格式，兩種工作",
+        "格式清單說明了錢落在哪裡。Pre-roll、shorts、outstream 與 video IM slider 可在同一活動中投放，native video 則獨立運作。Pre-roll 互動最佳，二○二六年十一月點擊率高達百分之六點六三；native video 庫存最大，每月曝光四百六十五億次。一個贏注意力，一個贏規模，兩者之間的支出分配，將決定這則故事未來兩年的走向。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/affiliatenews/2026/12/22/trafficstars-advertisers/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Orestis Leventis, Staff writer & Editor at TrafficStars, shares details on the ever increasing appeal of video in the eyes of advertisers. Video is one of the fastest-growing ad formats on ad networks, and TrafficStars is sharing how that shift played out on its own platform, based on its internal data. Between November 2024 and […]",
+        "二点八倍。这是 TrafficStars 平台视频广告支出在二○二四年十一月至二○二六年十月间的增长幅度，依该公司内部数据，二十四个月内近乎增至三倍，也跑赢平台整体二点二倍的增长。每月购买视频广告的广告主约从三百家翻倍至六百家，视频如今占总支出百分之三十一点五，高于先前的百分之二十五，成为仅次于 popunder 的第二大广告格式。",
+        "## 点击增长快过眼球",
+        "每月视频曝光从一百三十亿次升至二百四十三亿次，增幅百分之八十八；点击则从四亿零七百万次攀升至十亿六千万次，点击率由百分之三点一升至百分之四点四。值得注意的是，支出增长快过曝光，代表每一次观看的竞争都变激烈了：更多广告主竞逐同一批版位，即使供给扩大，注意力的价格仍被推高。",
+        "供给增加、价格上升、反应率同时变好，这种组合通常代表格式正在成熟，而不只是灌水。若曝光增长而点击率下跌，故事就只是便宜触达；如今观众更常点击，预算才会持续跟着格式走。对博彩广告主而言，视频能把游戏画面与优惠在几秒内讲完，这种表达密度是静态横幅给不了的。",
+        "## 一边是量，一边是值",
+        "地理分布切得很干净。印度、东南亚与拉丁美洲提供庞大流量与最低的千次曝光成本，单是印度每月就有八十九亿次曝光，点击率百分之四点八。西欧、北美与韩国每次曝光较贵，但转化较好，大约每四千至八千次曝光带来一个线索。数据显示，许多广告主两边同时投放：用便宜市场冲规模，用昂贵市场抓注册。",
+        "价格是另一个重点。美国视频千次曝光成本从零点六五美元起，优质版位一点一三美元，相比之下 YouTube 贴片广告要五至十美元，Meta 要八至十四美元，便宜四到二十倍。差距一部分来自受众质量，一部分是结构性的：主流平台限制甚至禁止 iGaming 广告素材，TrafficStars 则接受，且提供 CPM、CPC 与 CPA 三种购买模式。",
+        "必须提醒的是，这些是平台自家的数字，由销售这些版位的公司发布。看待它时，应同时把它当销售文件与数据集。增长方向合理、内部逻辑一致，但百分比背后没有独立审计，比较基准也是卖方自己挑的。读者可以相信趋势，不必照单全收每个小数点。",
+        "## 五种格式，两种工作",
+        "格式清单说明了钱落在哪里。Pre-roll、shorts、outstream 与 video IM slider 可在同一活动中投放，native video 则独立运作。Pre-roll 互动最佳，二○二六年十一月点击率高达百分之六点六三；native video 库存最大，每月曝光四百六十五亿次。一个赢注意力，一个赢规模，两者之间的支出分配，将决定这则故事未来两年的走向。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/affiliatenews/2026/12/22/trafficstars-advertisers/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/5077421/"
   },
   {
     "slug": "man-utd-target-watkins-has-no-interest-in-premier-league-return",
@@ -920,9 +1010,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-22",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/31160152/pexels-photo-31160152/free-photo-of-vibrant-football-match-at-night-stadium.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/32190735/pexels-photo-32190735.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o",
     "sourceName": "BBC Sport",
@@ -930,9 +1020,9 @@ window.ARTICLES_DATA = [
       "sports-betting"
     ],
     "title": {
-      "en": "Man Utd target Watkins has 'no interest' in Premier League return",
-      "zh-TW": "Man Utd target Watkins has 'no interest' in Premier League return",
-      "zh-CN": "Man Utd target Watkins has 'no interest' in Premier League return"
+      "en": "Man Utd target Watkins has no interest in Premier League return",
+      "zh-TW": "曼聯目標沃特金斯表態：無意重返英超",
+      "zh-CN": "曼联目标沃特金斯表态：无意重返英超"
     },
     "kicker": {
       "en": "LATEST",
@@ -940,24 +1030,46 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Former Aston Villa striker Ollie Watkins has \"no interest\" in a move back to the Premier League after being linked with Man Utd and Tottenham.",
-      "zh-TW": "Former Aston Villa striker Ollie Watkins has \"no interest\" in a move back to the Premier League after being linked with Man Utd and Tottenham.",
-      "zh-CN": "Former Aston Villa striker Ollie Watkins has \"no interest\" in a move back to the Premier League after being linked with Man Utd and Tottenham."
+      "en": "Ollie Watkins has confirmed Premier League interest in him but says he is happy at Al-Hilal, a blow to Manchester United and Tottenham before the January window.",
+      "zh-TW": "奧利・沃特金斯證實英超球會對他有興趣，卻明言在希拉爾過得開心，讓曼聯與熱刺的一月補強計劃先碰壁。",
+      "zh-CN": "奥利·沃特金斯证实英超俱乐部对他有兴趣，却明言在利雅得新月过得开心，让曼联与热刺的一月补强计划先碰壁。"
     },
     "body": {
       "en": [
-        "Former Aston Villa striker Ollie Watkins has \"no interest\" in a move back to the Premier League after being linked with Man Utd and Tottenham.",
+        "“I have no interest in going back to the Premier League. I made this step for a reason.” Ollie Watkins could hardly have been clearer. The 30-year-old confirmed that English clubs want him, then closed the door on them in the same breath: “I don't think it said I want to leave. I think it said the teams were interested in me, and they are. But I am happy here.” For Manchester United and Tottenham, the clubs most strongly linked with a January move, that is a refusal, not a negotiating posture.",
+        "Watkins joined Saudi side Al-Hilal in August for a reported £51 million on a three-year deal, leaving Aston Villa as their record Premier League scorer with 91 goals. His six years at Villa ended with Europa League triumph in May. He has 11 league goals in 13 appearances and 16 in all competitions, scored again in Monday's 4-0 win over Al-Riyadh, and Al-Hilal sit three points clear at the top. “I love the fans, the way they support me and my team-mates,” he said. “I have settled in very well. I am happy on and off the pitch, so I love it here.”",
+        "## Why United and Tottenham asked",
+        "The interest is easy to understand. United are bottom of the Premier League at Christmas for the first time since 1936, with 21 goals in 16 matches, and Benjamin Sesko faces a long-term injury absence. New boss Mauricio Pochettino wants January reinforcements who can perform immediately, and a proven scorer who turns 31 on 30 December fits that brief. Tottenham's 17 goals are the joint third-worst tally in the division; only Sunderland and Fulham have fewer. Arsenal, Watkins' boyhood club, had approaches rejected by Villa in January 2025, and Everton have also been mentioned.",
+        "Even before Watkins spoke, the economics were awkward. United may need to sell to fund a striker, with Joshua Zirkzee among those they would offload, and any deal would have to compensate Watkins for leaving a salary on which Saudi Arabia levies no income tax. To avoid a large UK tax bill he must stay away two tax years and break residency, pointing to remaining abroad until after April 2028. A January buyer would pay not only a fee but, in effect, part of that tax cost.",
+        "## The England calculation he is not making",
+        "There is a footballing argument for returning. Watkins has not been recalled by England under Thomas Tuchel and sits behind Dominic Calvert-Lewin; scoring regularly in the Premier League would strengthen his case. But he appears to have weighed that against life at Al-Hilal and chosen the latter — a choice not cost-free off the pitch, after his wife Ellie returned to the UK with their children in November over Middle East security concerns.",
+        "Still, the message is unambiguous, and usefully timed. The window opens on 1 January and closes on 1 February, so United and Tottenham can redirect their efforts rather than spend weeks chasing a striker who does not want to come. Both need goals urgently; neither can afford a January spent waiting. Their lists must move on to forwards who are actually available.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Former Aston Villa striker Ollie Watkins has \"no interest\" in a move back to the Premier League after being linked with Man Utd and Tottenham.",
+        "「我無意重返英超，我當初走這一步是有原因的。」奧利・沃特金斯的回答幾乎沒有留下解讀空間。這名30歲前鋒證實英格蘭球會確實對他有興趣，隨即親手把門關上：「報導不是說我想離開，而是說那些球隊對我有興趣，他們也確實有。但我在這裡很開心。」對最被看好在一月出手的曼聯與熱刺而言，這不是可以繞過去談判的姿態，而是一次明確拒絕。",
+        "沃特金斯今年8月以據報5,100萬英鎊轉會費加盟沙烏地阿拉伯的希拉爾，簽下三年合約；他離開阿斯頓維拉時，是隊史英超入球紀錄保持者，共攻入91球。在維拉的六年以5月贏得歐霸盃作結，而他在沙烏地阿拉伯的頭幾個月，完全看不出有急著離開的跡象。他聯賽13場攻入11球、各項賽事合共16球，週一對利雅德體育的4比0勝仗再有進帳，希拉爾亦以3分優勢領跑榜首。「我愛這裡的球迷，愛他們支持我和隊友的方式，」他說，「我適應得非常好，場內場外都開心，所以我愛這裡。」",
+        "## 曼聯與熱刺為何找上門",
+        "兩隊的興趣不難理解。曼聯自1936年以來首次在聖誕節時排英超榜尾，16場只攻入21球，班傑明・塞斯科又要長期養傷。新帥莫里西奧・波切蒂諾希望一月引進能立即交出表現的即戰力，而不是需要時間培養的新秀；一名即將在12月30日滿31歲、已在英超證明自己的射手，幾乎完全符合這份需求。熱刺的情況也好不了多少：全隊只入17球，是聯賽並列第三差的入球數字，只有桑德蘭與富勒姆更少。沃特金斯自小支持的阿森納長期欣賞他，2025年1月的求購曾被維拉拒絕；部分報導亦提到埃弗頓。",
+        "不過，即使在沃特金斯開口之前，這宗交易在財務上已經相當棘手。曼聯可能要先賣人籌集買前鋒的資金，約書亞・齊爾克澤是願意放走的人選之一；而任何球會想簽下沃特金斯，都得補償他放棄在沙烏地阿拉伯免個人所得稅的薪資待遇。若要避免回到英國後面對大額稅單，他需要留在海外兩個稅務年度並切斷稅務居民身分，即留到2028年4月之後。一月買他的英超球會，付出的就不只是轉會費，實際上還要承擔一部分稅務成本。",
+        "## 他沒有選擇的那條英格蘭之路",
+        "回英超在足球層面自有道理，沃特金斯也心知肚明。他至今未獲湯瑪斯・圖赫爾徵召重返英格蘭隊，順位排在多明尼克・卡爾弗特-勒溫之後；若能在英超穩定入球，無疑有助爭取位置。但從他的說法看來，他已把這一點與在希拉爾的生活放在天秤兩端，並選擇了後者。這份選擇在場外並非毫無代價：妻子艾莉11月因中東安全憂慮，帶著孩子返回英國，提醒外界他這次轉會的個人層面，遠比公開表達的滿足複雜。",
+        "即便如此，他傳給追求者的訊息毫不含糊，而且來得正是時候。轉會窗1月1日開啟、2月1日關閉，曼聯與熱刺提早得知答案，便能及早轉向其他目標，不必花上數週追逐一名根本不想來的射手。兩隊都急需入球，誰也耗不起一個等待沃特金斯的一月。他們的名單必須往真正買得到的前鋒推進，愈早認真展開搜尋，愈有機會解決這次拒絕留下的難題。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Former Aston Villa striker Ollie Watkins has \"no interest\" in a move back to the Premier League after being linked with Man Utd and Tottenham.",
+        "“我无意重返英超，我当初走这一步是有原因的。”奥利·沃特金斯的回答几乎没有留下解读空间。这名30岁前锋证实英格兰俱乐部确实对他有兴趣，随即亲手把门关上：“报道不是说我想离开，而是说那些球队对我有兴趣，他们也确实有。但我在这里很开心。”对最被看好在一月出手的曼联与热刺而言，这不是可以绕过去谈判的姿态，而是一次明确拒绝。",
+        "沃特金斯今年8月以据报5100万英镑转会费加盟沙特阿拉伯的利雅得新月，签下三年合同；他离开阿斯顿维拉时，是队史英超进球纪录保持者，共打入91球。在维拉的六年以5月赢得欧联杯作结，而他在沙特阿拉伯的头几个月，完全看不出有急着离开的迹象。他联赛13场打入11球、各项赛事合计16球，周一对利雅得体育的4比0胜仗再有进账，利雅得新月也以3分优势领跑榜首。“我爱这里的球迷，爱他们支持我和队友的方式，”他说，“我适应得非常好，场内场外都开心，所以我爱这里。”",
+        "## 曼联与热刺为何找上门",
+        "两队的兴趣不难理解。曼联自1936年以来首次在圣诞节时排英超榜尾，16场只打入21球，本杰明·塞斯科又要长期养伤。新帅毛里西奥·波切蒂诺希望一月引进能立即交出表现的即战力，而不是需要时间培养的新秀；一名即将在12月30日满31岁、已在英超证明自己的射手，几乎完全符合这份需求。热刺的情况也好不了多少：全队只进17球，是联赛并列第三差的进球数字，只有桑德兰与富勒姆更少。沃特金斯自小支持的阿森纳长期欣赏他，2025年1月的求购曾被维拉拒绝；部分报道也提到埃弗顿。",
+        "不过，即使在沃特金斯开口之前，这笔交易在财务上已经相当棘手。曼联可能要先卖人筹集买前锋的资金，约书亚·齐尔克泽是愿意放走的人选之一；而任何俱乐部想签下沃特金斯，都得补偿他放弃在沙特阿拉伯免个人所得税的薪资待遇。若要避免回到英国后面对大额税单，他需要留在海外两个税务年度并切断税务居民身份，即留到2028年4月之后。一月买他的英超俱乐部，付出的就不只是转会费，实际上还要承担一部分税务成本。",
+        "## 他没有选择的那条英格兰之路",
+        "回英超在足球层面自有道理，沃特金斯也心知肚明。他至今未获托马斯·图赫尔征召重返英格兰队，顺位排在多米尼克·卡尔弗特-勒温之后；若能在英超稳定进球，无疑有助争取位置。但从他的说法看来，他已把这一点与在利雅得新月的生活放在天平两端，并选择了后者。这份选择在场外并非毫无代价：妻子艾莉11月因中东安全忧虑，带着孩子返回英国，提醒外界他这次转会的个人层面，远比公开表达的满足复杂。",
+        "即便如此，他传给追求者的讯息毫不含糊，而且来得正是时候。转会窗1月1日开启、2月1日关闭，曼联与热刺提早得知答案，便能及早转向其他目标，不必花上数周追逐一名根本不想来的射手。两队都急需进球，谁也耗不起一个等待沃特金斯的一月。他们的名单必须往真正买得到的前锋推进，越早认真展开搜寻，越有机会解决这次拒绝留下的难题。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/32190735/"
   },
   {
     "slug": "with-smith-set-to-return-what-are-england-s-options",
@@ -965,9 +1077,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-22",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/5900186/pexels-photo-5900186.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/28759004/pexels-photo-28759004.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/cricket/articles/c6wyy9n9ppveo",
     "sourceName": "BBC Sport",
@@ -976,8 +1088,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "With Smith set to return, what are England's options?",
-      "zh-TW": "With Smith set to return, what are England's options?",
-      "zh-CN": "With Smith set to return, what are England's options?"
+      "zh-TW": "史密斯即將復出，英格蘭節禮日大戰如何排陣？",
+      "zh-CN": "史密斯即将复出，英格兰节礼日大战如何排阵？"
     },
     "kicker": {
       "en": "LATEST",
@@ -985,24 +1097,52 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "With Jamie Smith set to return to training, England's options for the second Test against South Africa are analysed and you can vote for your XI.",
-      "zh-TW": "With Jamie Smith set to return to training, England's options for the second Test against South Africa are analysed and you can vote for your XI.",
-      "zh-CN": "With Jamie Smith set to return to training, England's options for the second Test against South Africa are analysed and you can vote for your XI."
+      "en": "Jamie Smith's illness handed Asa Tribe and Jordan Cox a triumphant first Test in Johannesburg. Now England must decide whether to reward them or restore their first-choice wicketkeeper at Centurion.",
+      "zh-TW": "傑米・史密斯因病缺席，讓阿薩・特賴布與喬丹・考克斯在約翰尼斯堡打出漂亮一仗；如今英格蘭要決定，是獎勵兩人，還是讓頭號捕手在森圖里昂歸隊。",
+      "zh-CN": "杰米·史密斯因病缺席，让阿萨·特赖布与乔丹·考克斯在约翰内斯堡打出漂亮一仗；如今英格兰要决定，是奖励两人，还是让头号捕手在森图里昂归队。"
     },
     "body": {
       "en": [
-        "With Jamie Smith set to return to training, England's options for the second Test against South Africa are analysed and you can vote for your XI.",
+        "On the morning of the first Test at The Wanderers, England's plans were in pieces. Jamie Smith, first-choice wicketkeeper for more than two years, was ruled out through illness, and 22-year-old Asa Tribe — parachuted in less than 24 hours earlier to replace the injured Ben McKinney — made an emergency debut at No 3, with Jordan Cox moving to take the gloves. By Sunday, England had beaten world champions South Africa by 218 runs with a day to spare.",
+        "Tribe scored 92 in the match, including a composed 56 after being hit on the shoulder by an Anrich Nortje bouncer first ball; Cox held seven catches. Smith, 26, is due back in training on Wednesday at Centurion Park, and England are optimistic his flu-like virus has not spread. That leaves coach Stephen Fleming and captain Joe Root a selection problem of the best kind before Boxing Day.",
+        "## Option one: keep the winning XI",
+        "The simplest course is the same side: Duckett, Gay, Tribe, Root, Brook, Lawrence, Cox, Atkinson, Robinson, Archer and Baker. It rewards Tribe and Cox and preserves a winning balance. But leaving out Smith effectively punishes him for being ill and sidelines the gloveman England have backed for over two years — one with two Test hundreds, even if his batting form has dropped since last winter's Ashes in Australia.",
+        "## Option two: restore the original plan",
+        "Or England revert to the original plan: Smith keeps, Cox returns to No 3, Tribe drops out. That restores the established order and keeps Cox, a talented batter some pundits regard as the more natural keeper. But it is tough on Tribe, who did everything asked of him, and tells fringe players that even a near-perfect emergency performance earns no protection. With first-choice No 3 Jacob Bethell missing the tour through a knee problem, Tribe's claim is no short-term curiosity.",
+        "## Option three: Tribe and Smith, no Cox",
+        "The third route keeps Tribe at No 3, restores Smith and leaves Cox out. Harsh on a keeper who took seven catches, it looks unlikely for Centurion, though longer term it has logic if Smith's batting recovers and Tribe settles at No 3. Root is giving little away: Smith is monitored daily and getting better, and Tribe has earned his praise.",
+        "Elsewhere, seam-friendly Centurion may see an unchanged attack: Atkinson, Robinson, Archer and Baker are likely to recover, with Brydon Carse as cover. Atkinson and Robinson shared 11 wickets in Johannesburg; Archer took one for 88. Dan Lawrence, praised for three wickets, remains the primary spin option, and a Liam Patterson-White debut looks unlikely. No further call-ups are coming — Ollie Pope, Jack Leach and Olly Stone are among the Lions flying home Tuesday, leaving 15 men for the final two Tests.",
+        "South Africa lose Lhuan-dre Pretorius to a fractured thumb, with David Bedingham or Tony de Zorzi likeliest to replace him, though Rabada and Marco Jansen remain top-five ICC Test bowlers. England travel to Pretoria with momentum and a dilemma: whoever is left out on Boxing Day will have a legitimate grievance.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/cricket/articles/c6wyy9n9ppveo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "With Jamie Smith set to return to training, England's options for the second Test against South Africa are analysed and you can vote for your XI.",
+        "第一場測試賽在流浪者球場開打的早上，英格蘭的部署幾乎全盤打亂。過去兩年多的頭號捕手傑米・史密斯因病被剔出名單，22歲的阿薩・特賴布——不到24小時前才被緊急召入，頂替受傷的本・麥金尼——被推上三號打擊位置上演臨危受命的首秀；喬丹・考克斯則由三號位改任捕手。到了週日，英格蘭已提前一天以218分擊敗世界冠軍南非。",
+        "特賴布全場攻下92分，包括第一局沉穩的56分——他面對的第一球，就被安里奇・諾爾傑的彈跳球擊中肩膀。考克斯在三柱門後的表現俐落，接殺七次。26歲的薩里捕手史密斯預計週三在森圖里昂公園恢復訓練，英格蘭亦樂觀認為他的流感症狀病毒未有擴散，球隊自勝仗後亦已休假兩天，讓主力有時間恢復體力。於是，新教練史蒂芬・弗萊明與隊長喬・魯特在節禮日前，面對一個最幸福的選人難題。",
+        "## 選項一：原班人馬再戰",
+        "最簡單的做法，是派出同一套陣容：達克特、蓋伊、特賴布、魯特、布魯克、勞倫斯、考克斯、阿特金森、羅賓森、阿徹與貝克。這獎勵了特賴布與考克斯，也保留勝仗陣容的平衡。代價是：不用史密斯等於懲罰他生病，更把兩年多來的頭號捕手晾在一邊——他手握兩個測試賽百分局，即使自去年冬天澳洲灰燼盃以來狀態下滑。",
+        "## 選項二：回到原定計劃",
+        "英格蘭也可以回到史密斯病倒前的原定部署：由他守捕手位置，考克斯回到三號位，特賴布退下。這能恢復既定秩序，也留住考克斯——在部分評論員眼中，他甚至是更天生的捕手。但這對特賴布不公平：首秀他已做到一切；此舉也告訴邊緣球員，臨危受命的完美表現換不到保障。頭號三號打者雅各布・貝瑟爾因膝傷缺席巡迴，特賴布的資格絕非一時話題。",
+        "## 選項三：特賴布加史密斯，割愛考克斯",
+        "第三條路是特賴布續任三號位、史密斯回歸、考克斯落選。對接殺七次的捕手而言相當苛刻，森圖里昂一戰機會不大；但長遠若史密斯打擊回勇、特賴布站穩三號位，英格蘭終須取捨。魯特口風甚緊，只說史密斯每日受監察、正在好轉，並稱讚特賴布。",
+        "其餘位置相對明朗。森圖里昂有利快速投球，四名快投阿特金森、羅賓森、阿徹與貝克預計都能恢復，投球陣容可能不變，布萊登・卡斯作後備。阿特金森與羅賓森首戰合取11門，阿徹88分取1門；丹・勞倫斯續任主要旋球，利亞姆・帕特森-懷特首秀機會不大。奧利・波普、傑克・利奇與奧利・斯通等獅子隊球員週二返英，餘下15人應付最後兩場。",
+        "南非的盧安德雷・普雷托里烏斯拇指骨折無緣第二場，大衛・貝丁漢或東尼・德佐爾齊最可能替補；拉巴達與馬可・揚森仍是測試賽投手排名前五。英格蘭帶著氣勢與難題前往比勒陀利亞：節禮日無論割愛誰，落選者都有理由委屈。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/c6wyy9n9ppveo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "With Jamie Smith set to return to training, England's options for the second Test against South Africa are analysed and you can vote for your XI.",
+        "第一场测试赛在流浪者球场开打的早上，英格兰的部署几乎全盘打乱。过去两年多的头号捕手杰米·史密斯因病被剔出名单，22岁的阿萨·特赖布——不到24小时前才被紧急召入，顶替受伤的本·麦金尼——被推上三号击球位置上演临危受命的首秀；乔丹·考克斯则由三号位改任捕手。到了周日，英格兰已提前一天以218分击败世界冠军南非。",
+        "特赖布全场攻下92分，包括第一局沉稳的56分——他面对的第一球，就被安里奇·诺尔杰的弹跳球击中肩膀。考克斯在三柱门后的表现利落，接杀七次。26岁的萨里捕手史密斯预计周三在森图里昂公园恢复训练，英格兰也乐观认为他的流感症状病毒未扩散，球队自胜仗后也已休假两天，让主力有时间恢复体力。于是，新教练斯蒂芬·弗莱明与队长乔·鲁特在节礼日前，面对一个最幸福的选人难题。",
+        "## 选项一：原班人马再战",
+        "最简单的做法，是派出同一套阵容：达克特、盖伊、特赖布、鲁特、布鲁克、劳伦斯、考克斯、阿特金森、罗宾森、阿彻与贝克。这奖励了特赖布与考克斯，也保留胜仗阵容的平衡。代价是：不用史密斯等于惩罚他生病，更把两年多来的头号捕手晾在一边——他手握两个测试赛百分局，即使自去年冬天澳大利亚灰烬杯以来状态下滑。",
+        "## 选项二：回到原定计划",
+        "英格兰也可以回到史密斯病倒前的原定部署：由他守捕手位置，考克斯回到三号位，特赖布退下。这能恢复既定秩序，也留住考克斯——在部分评论员眼中，他甚至是更天生的捕手。但这对特赖布不公平：首秀他已做到一切；此举也告诉边缘球员，临危受命的完美表现换不到保障。头号三号击球手雅各布·贝瑟尔因膝伤缺席巡回，特赖布的资格绝非一时话题。",
+        "## 选项三：特赖布加史密斯，割爱考克斯",
+        "第三条路是特赖布续任三号位、史密斯回归、考克斯落选。对接杀七次的捕手而言相当苛刻，森图里昂一战机会不大；但长远若史密斯击球回勇、特赖布站稳三号位，英格兰终须取舍。鲁特口风甚紧，只说史密斯每日受监测、正在好转，并称赞特赖布。",
+        "其余位置相对明朗。森图里昂有利快速投球，四名快投阿特金森、罗宾森、阿彻与贝克预计都能恢复，投球阵容可能不变，布莱登·卡斯作后备。阿特金森与罗宾森首战合取11门，阿彻88分取1门；丹·劳伦斯续任主要旋转球，利亚姆·帕特森-怀特首秀机会不大。奥利·波普、杰克·利奇与奥利·斯通等狮子队球员周二返英，余下15人应付最后两场。",
+        "南非的卢安德雷·普雷托里乌斯拇指骨折无缘第二场，大卫·贝丁汉或东尼·德佐尔齐最可能替补；拉巴达与马可·扬森仍是测试赛投手排名前五。英格兰带着气势与难题前往比勒陀利亚：节礼日无论割爱谁，落选者都有理由委屈。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/c6wyy9n9ppveo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/28759004/"
   },
   {
     "slug": "fraser-mcgurk-hits-fastest-big-bash-century-off-32-balls",
@@ -1010,9 +1150,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-22",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/12705128/pexels-photo-12705128.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/31131697/pexels-photo-31131697.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/cricket/articles/cqr7752j4grjo",
     "sourceName": "BBC Sport",
@@ -1021,8 +1161,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Fraser-McGurk hits fastest Big Bash century off 32 balls",
-      "zh-TW": "Fraser-McGurk hits fastest Big Bash century off 32 balls",
-      "zh-CN": "Fraser-McGurk hits fastest Big Bash century off 32 balls"
+      "zh-TW": "弗雷澤-麥格克32球轟出 Big Bash 史上最快百分局",
+      "zh-CN": "弗雷泽-麦格克32球轰出 Big Bash 史上最快百分局"
     },
     "kicker": {
       "en": "LATEST",
@@ -1030,24 +1170,46 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Australia batter Jake Fraser-McGurk's record 136 off 50 balls leads Melbourne Renegades to victory over the Sydney Sixers in the Big Bash League.",
-      "zh-TW": "Australia batter Jake Fraser-McGurk's record 136 off 50 balls leads Melbourne Renegades to victory over the Sydney Sixers in the Big Bash League.",
-      "zh-CN": "Australia batter Jake Fraser-McGurk's record 136 off 50 balls leads Melbourne Renegades to victory over the Sydney Sixers in the Big Bash League."
+      "en": "Jake Fraser-McGurk smashed 136 off 50 balls for Melbourne Renegades against Sydney Sixers at the SCG, bringing up the fastest century in Big Bash history from just 32 deliveries.",
+      "zh-TW": "傑克・弗雷澤-麥格克在雪梨板球場為墨爾本叛軍對雪梨六人轟出50球136分，僅用32球便完成 Big Bash 史上最快百分局。",
+      "zh-CN": "杰克·弗雷泽-麦格克在悉尼板球场为墨尔本叛军对悉尼六人轰出50球136分，仅用32球便完成 Big Bash 史上最快百分局。"
     },
     "body": {
       "en": [
-        "Australia batter Jake Fraser-McGurk's record 136 off 50 balls leads Melbourne Renegades to victory over the Sydney Sixers in the Big Bash League.",
+        "Melbourne Renegades lost a wicket with the very first ball of the match. Josh Brown was out for a golden duck, Harry Dixon was only playing because Chris Lynn had injured a shoulder in the warm-up, and Sydney Sixers had every reason to think the evening at the SCG would go their way. Then Jake Fraser-McGurk started swinging, and within eight overs the record books had been rewritten.",
+        "Fraser-McGurk reached fifty from 18 balls and his century from 32, brought up with a single after nine fours and eight sixes. It is the fastest hundred in Big Bash League history, seven balls quicker than the previous mark of 39 shared by Craig Simmons in 2014 and Mitch Owen in 2025, and also the fastest T20 century by an Australian, beating the previous best of 34 balls. Remarkably, it was the 24-year-old's first T20 hundred, in his 104th match in the format.",
+        "## 136 off 50, and a chase that never quite threatened",
+        "He did not stop at a hundred. Fraser-McGurk finished with 136 from 50 balls, striking 12 fours and 11 sixes at a strike rate of 272, with 114 of his runs coming in boundaries. It is the fourth-highest individual score in Big Bash history, the highest by a Renegades batter — passing Aaron Finch's 111 — and his highest score in T20 cricket. His partnership with Dixon was worth 169, taking the Renegades to 134 for one after 10 overs, and for a while Glenn Maxwell's league record of 154 not out looked genuinely vulnerable.",
+        "The innings ended in the 13th over with the score on 169 for two, Fraser-McGurk skying Ben Dwarshuis while going for a third consecutive six and Sean Abbott holding the catch. Dwarshuis finished with four for 48, but the damage was long done. The Renegades closed on 228 for nine, and although the Sixers replied with 203 for eight, they fell 25 runs short. Will Sutherland took three for 32, and Fraser-McGurk rounded off his night with two catches.",
+        "## A record-breaker by habit",
+        "None of this should entirely surprise anyone who has followed Fraser-McGurk's career. He previously held the world record for the fastest century in List A one-day cricket, a 29-ball hundred for South Australia against Tasmania in the One-Day Cup in 2023. Tuesday's innings was the same skill translated to the shortest format: not slogging, but a sustained, almost metronomic assault in which boundaries arrived faster than the fielding side could reset.",
+        "His immediate future, meanwhile, will not include the IPL. Fraser-McGurk recently pulled out of the IPL 2027 auction, where his base price was INR 2 crore, having instead signed directly for the Pakistan Super League, with Multan Sultans reported to be paying $460,000. On this evidence, whichever league he plays in next is buying a batter at the peak of his destructive powers. The Renegades, now one win and one loss, and the Sixers, at one and two, will both move on quickly; the record, by contrast, may stand for some time. Simmons' mark survived more than a decade before Owen matched it. Fraser-McGurk has just taken seven balls off it in a single evening — the sort of margin that tends to keep a record safe.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/cricket/articles/cqr7752j4grjo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Australia batter Jake Fraser-McGurk's record 136 off 50 balls leads Melbourne Renegades to victory over the Sydney Sixers in the Big Bash League.",
+        "墨爾本叛軍在比賽第一球便失去一個三柱門。喬什・布朗以金鴨出局，哈里・迪克森只是因為克里斯・林恩熱身時肩膀受傷才獲得上陣機會；雪梨六人完全有理由相信，在雪梨板球場的這個晚上會屬於他們。然後傑克・弗雷澤-麥格克開始揮棒，短短八個回合之內，紀錄冊便被改寫。",
+        "弗雷澤-麥格克用18球攻下50分，再以一記單分完成32球的百分局，此前已轟出9記四分球與8記六分球。這是 Big Bash 聯賽史上最快的百分局，比克雷格・西蒙斯2014年與米奇・歐文2025年共同保持的39球舊紀錄快了7球，也是澳洲打者史上最快的 T20 百分局，打破此前34球的紀錄。更難得的是，這是這名24歲打者在第104場 T20 比賽中，首次攻下百分局。",
+        "## 50球136分，追分一方始終差一口氣",
+        "他並未在百分局停下腳步。弗雷澤-麥格克最終以50球攻下136分，轟出12記四分球與11記六分球，打擊率272，其中114分來自邊界球。這是 Big Bash 史上第四高個人得分，也是叛軍打者史上最高，超越艾倫・芬奇的111分，同時是他個人 T20 生涯最高分。他與迪克森的搭檔合共攻下169分，助叛軍10個回合後已達134分失1門；有一段時間，格倫・麥克斯韋154分不敗的聯賽紀錄看來真的岌岌可危。",
+        "這局在第13個回合、比分169分失2門時結束：弗雷澤-麥格克試圖連續第三球轟出六分球，卻把本・德沃休斯的投球打上半空，由肖恩・阿博特接殺。德沃休斯最終以48分取4門，但傷害早已造成。叛軍以228分失9門完成局數，六人回敬203分失8門，仍以25分之差落敗。威爾・薩瑟蘭以32分取3門，弗雷澤-麥格克亦以兩次接殺為這個晚上畫上句號。",
+        "## 破紀錄早已是他的習慣",
+        "熟悉弗雷澤-麥格克生涯的人，對此大概不會太意外。他此前保持一級一日賽史上最快百分局的世界紀錄——2023年一日盃為南澳對塔斯馬尼亞時，僅用29球便攻下百分局。週二這一局，是同一種能力搬到最短賽制的版本：不是胡亂揮棒，而是一場持續而近乎節拍器般精準的猛攻，邊界球來得比守方重新佈陣還要快。",
+        "至於他的短期未來，將不包括印度超級聯賽。弗雷澤-麥格克近日退出2027年印度超級聯賽拍賣——他的底價為2千萬盧比——改為直接簽約巴基斯坦超級聯賽，據報木爾坦蘇丹隊將支付46萬美元。以這一局的表現來看，無論他下一站去哪個聯賽，對方買到的都是一名處於破壞力巔峰的打者。叛軍目前1勝1負、六人1勝2負，兩隊很快便要向前看；這個紀錄卻可能屹立一段時間。西蒙斯的紀錄保持了十多年才被歐文追平，弗雷澤-麥格克一個晚上便把它推前7球——這種幅度，往往足以讓紀錄安穩一段日子。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/cqr7752j4grjo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Australia batter Jake Fraser-McGurk's record 136 off 50 balls leads Melbourne Renegades to victory over the Sydney Sixers in the Big Bash League.",
+        "墨尔本叛军在比赛第一球便失去一个三柱门。乔什·布朗以金鸭出局，哈里·迪克森只是因为克里斯·林恩热身时肩膀受伤才获得上阵机会；悉尼六人完全有理由相信，在悉尼板球场的这个晚上会属于他们。然后杰克·弗雷泽-麦格克开始挥棒，短短八个回合之内，纪录册便被改写。",
+        "弗雷泽-麦格克用18球攻下50分，再以一记单分完成32球的百分局，此前已轰出9记四分球与8记六分球。这是 Big Bash 联赛史上最快的百分局，比克雷格·西蒙斯2014年与米奇·欧文2025年共同保持的39球旧纪录快了7球，也是澳大利亚击球手史上最快的 T20 百分局，打破此前34球的纪录。更难得的是，这是这名24岁击球手在第104场 T20 比赛中，首次攻下百分局。",
+        "## 50球136分，追分一方始终差一口气",
+        "他并未在百分局停下脚步。弗雷泽-麦格克最终以50球攻下136分，轰出12记四分球与11记六分球，击球率272，其中114分来自边界球。这是 Big Bash 史上第四高个人得分，也是叛军击球手史上最高，超越艾伦·芬奇的111分，同时是他个人 T20 生涯最高分。他与迪克森的搭档合共攻下169分，助叛军10个回合后已达134分失1门；有一段时间，格伦·麦克斯韦154分不败的联赛纪录看来真的岌岌可危。",
+        "这局在第13个回合、比分169分失2门时结束：弗雷泽-麦格克试图连续第三球轰出六分球，却把本·德沃休斯的投球打上半空，由肖恩·阿博特接杀。德沃休斯最终以48分取4门，但伤害早已造成。叛军以228分失9门完成局数，六人回敬203分失8门，仍以25分之差落败。威尔·萨瑟兰以32分取3门，弗雷泽-麦格克也以两次接杀为这个晚上画上句号。",
+        "## 破纪录早已是他的习惯",
+        "熟悉弗雷泽-麦格克生涯的人，对此大概不会太意外。他此前保持一级一日赛史上最快百分局的世界纪录——2023年一日杯为南澳对塔斯马尼亚时，仅用29球便攻下百分局。周二这一局，是同一种能力搬到最短赛制的版本：不是胡乱挥棒，而是一场持续而近乎节拍器般精准的猛攻，边界球来得比守方重新布阵还要快。",
+        "至于他的短期未来，将不包括印度超级联赛。弗雷泽-麦格克近日退出2027年印度超级联赛拍卖——他的底价为2000万卢比——改为直接签约巴基斯坦超级联赛，据报木尔坦苏丹队将支付46万美元。以这一局的表现来看，无论他下一站去哪个联赛，对方买到的都是一名处于破坏力巅峰的击球手。叛军目前1胜1负、六人1胜2负，两队很快便要向前看；这个纪录却可能屹立一段时间。西蒙斯的纪录保持了十多年才被欧文追平，弗雷泽-麦格克一个晚上便把它推前7球——这种幅度，往往足以让纪录安稳一段日子。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/cqr7752j4grjo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/31131697/"
   },
   {
     "slug": "italy-s-supplier-register-nears-final-vote-as-chamber-s-own-analysts",
@@ -1055,9 +1217,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-22",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/2064827/pexels-photo-2064827.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://casinobeats.com/2026/12/22/italys-supplier-register-nears-final-vote-as-chambers-own-analysts-query-e50m-forecast/",
     "sourceName": "CasinoBeats",
@@ -1065,9 +1227,9 @@ window.ARTICLES_DATA = [
       "slots-games"
     ],
     "title": {
-      "en": "Italy’s supplier register nears final vote as Chamber’s own analysts query €50m forecast",
-      "zh-TW": "Italy’s supplier register nears final vote as Chamber’s own analysts query €50m forecast",
-      "zh-CN": "Italy’s supplier register nears final vote as Chamber’s own analysts query €50m forecast"
+      "en": "€20,000 Per Integration: Italy's Supplier Register Meets Its Own Analysts",
+      "zh-CN": "每接一家收两万欧元 意大利供应商登记费遭自家分析质疑",
+      "zh-TW": "每接一家收兩萬歐元 義大利供應商登記費遭自家分析質疑"
     },
     "kicker": {
       "en": "LATEST",
@@ -1075,24 +1237,55 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Italy is set to charge online gambling suppliers a one-off fee for every concession that uses their platform. The Chamber of Deputies' Budget Service is questioning both the revenue forecast and whether the customs and monopolies agency can run the register....",
-      "zh-TW": "Italy is set to charge online gambling suppliers a one-off fee for every concession that uses their platform. The Chamber of Deputies' Budget Service is questioning both the revenue forecast and whether the customs and monopolies agency can run the register....",
-      "zh-CN": "Italy is set to charge online gambling suppliers a one-off fee for every concession that uses their platform. The Chamber of Deputies' Budget Service is questioning both the revenue forecast and whether the customs and monopolies agency can run the register...."
+      "en": "Italy plans a compulsory register for online gambling suppliers, charged per concession using their platform, but the Chamber's Budget Service questions the €50m forecast behind it.",
+      "zh-CN": "意大利拟为线上博彩供应商设立强制登记，按使用其平台的特许家数收费，但众议院预算处质疑背后五千万欧元的收入预测。",
+      "zh-TW": "義大利擬為線上博弈供應商設立強制登記，按使用其平台的特許家數收費，但眾議院預算處質疑背後五千萬歐元的收入預測。"
     },
     "body": {
       "en": [
-        "Italy is set to charge online gambling suppliers a one-off fee for every concession that uses their platform. The Chamber of Deputies' Budget Service is questioning both the revenue forecast and whether the customs and monopolies agency can run the register. The post Italy’s supplier register nears final vote as Chamber’s own analysts query €50m forecast appeared first on CasinoBeats .",
+        "Start with the arithmetic. A supplier whose platform is used by ten Italian concessions pays €200,000; one used by every concession pays roughly €1.04m. Divide through and the unit price is €20,000 per integration — a one-off fee for each concession running on your technology. That is the engine of Italy's new compulsory register for online gambling suppliers, and it is also where the argument starts.",
+        "## What the register actually covers",
+        "Government amendment 34.03 creates the register at ADM, the customs and monopolies agency, covering developers, licensors and providers of platforms, systems, apps, random number generators and other components ADM names, where they supply remote gaming concessionaires. Concessionaires pay ADM first and can then recover the money from the supplier; in-group systems are exempt. For platforms already in use, payment falls due on 30 June 2027. A sub-amendment that would have made the fee supplier-only, with no pass-on, did not carry the design.",
+        "The penalties give the register teeth on both sides. Unregistered suppliers are barred for three years, while operators using them face fines of €50,000 to €300,000 for each affected component and licence. Registration is therefore not paperwork for its own sake: an unlisted component can become a six-figure liability for the operator running it.",
+        "## A €50m forecast built on an estimate",
+        "The revenue model assumes 52 concessions using an average of 50 third-party platforms each, minus 100 pairs — about 4% — as a precaution, giving roughly 2,500 supplier-concession pairs and a €50m forecast. Every 100 pairs above or below that count moves the yield by €2m. It is a tidy model, and the Chamber's Budget Service has noticed how much of it rests on assumption rather than counting.",
+        "The analysts want the real number, drawn from the technical projects already filed with ADM, and they question whether the agency can absorb the register, checks, inspections and sanctions with existing resources. No clause guarantees the reform comes at no extra public cost. In other words, parliament is being asked to approve a fee whose yield is estimated and whose administration cost is unpriced.",
+        "## Shrink the legal offer, lose the tax base?",
+        "The industry-side warning is sharper. Salvatore Vullo, chief executive of consultancy Kogem, argues the fee could shrink the legal offer and cost the state hundreds of millions — a striking comparison against the €364m the Treasury received from the concession tender that awarded licences to 46 operators. If suppliers pass costs through or withdraw marginal components, smaller concessionaires feel it first, and a thinner legal market is rarely good for tax receipts.",
+        "The legal drafting draws its own criticism. The register sits in paragraph 130 and inserts article 13-bis into Legislative Decree 41/2024; law firm Studio Ripamonti sees possible constitutional problems because primary law sets no minimum integrity criteria, such as which offences should bar registration. A register meant to police integrity, without legislated standards for who fails, invites challenge.",
+        "The timetable is now tight. The text goes through a confidence vote, the same session having cut the minimum VLT payout from 83% to 82%, with the final Chamber vote on the evening of Tuesday 22 December and the Senate expected to pass it unchanged before year end. ADM's director then has 120 days from effect to issue implementing rules, consulting the cybersecurity agency and the data protection authority; existing suppliers have 90 days from publication to apply, and the ban and penalties bite 180 days after publication.",
         "<div class=\"article-callout\">Reference: <a href=\"https://casinobeats.com/2026/12/22/italys-supplier-register-nears-final-vote-as-chambers-own-analysts-query-e50m-forecast/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats original report →</a></div>"
       ],
       "zh-TW": [
-        "Italy is set to charge online gambling suppliers a one-off fee for every concession that uses their platform. The Chamber of Deputies' Budget Service is questioning both the revenue forecast and whether the customs and monopolies agency can run the register. The post Italy’s supplier register nears final vote as Chamber’s own analysts query €50m forecast appeared first on CasinoBeats .",
+        "先看算術。一家供應商的平台若被十家義大利特許業者使用，要繳二十萬歐元；若被每一家使用，約繳一百零四萬歐元。拆開來算，單價就是每接一家特許業者兩萬歐元的一次性費用。這是義大利線上博弈供應商強制登記制度的核心引擎，爭議也正從這裡開始：費用按連結數計價，卻沒有人先數清楚連結到底有幾條。",
+        "## 登記到底涵蓋什麼",
+        "政府修正案 34.03 在海關與專賣局 ADM 設立登記制度，涵蓋為遠端博弈特許業者提供平台、系統、應用程式、隨機數產生器及 ADM 指定其他組件的開發商、授權方與供應者。費用由特許業者先繳給 ADM，再向供應商追回；集團內部系統免繳。已在使用中的平台，繳費期限為二○二七年六月三十日。一項主張費用只能由供應商承擔、不得轉嫁的子修正案，未能改變最終設計。",
+        "罰則讓登記制度兩邊都有牙齒。未登記的供應商將被禁三年；使用未登記供應商的業者，則按每個受影響組件與每張執照，面臨五萬至三十萬歐元罰款。因此登記不是為做而做的文書工作：一個未列名的組件，可能讓營運它的業者背上六位數歐元的責任，法務與技術團隊都得重新盤點整條供應鏈。",
+        "## 五千萬歐元預測，建立在估計上",
+        "收入模型假設五十二家特許業者平均各使用五十個第三方平台，再扣掉一百組、約百分之四作為預防性調整，得出約兩千五百組供應商與特許業者的配對，預測收入五千萬歐元。配對數每增減一百組，收入就變動兩百萬歐元。模型很整齊，而眾議院預算處注意到的，正是它有多少部分建立在假設而非實際清點之上。",
+        "分析人員要求拿出真實數字，來源是已向 ADM 提交的技術專案文件；他們也質疑該局能否以現有資源承擔登記、查核、檢查與制裁等新增工作。法案並無條款保證這項改革不增加公共成本。換句話說，國會被要求批准一筆收入靠估計、行政成本未定價的收費，連眾議院自己的分析單位都先打了問號。",
+        "## 合法供給縮水，稅基跟著縮？",
+        "產業一側的警告更尖銳。顧問公司 Kogem 執行長 Salvatore Vullo 認為，這筆費用可能縮小合法供給，讓國家損失數億歐元；對照財政部先前從特許招標收到三億六千四百萬歐元、向四十六家業者發出執照，這個數字格外刺眼。若供應商轉嫁成本或撤回邊際組件，小型特許業者會先感受到壓力，而合法市場變薄，很少對稅收是好事。",
+        "法律草擬本身也招來批評。登記制度置於第一百三十段，並在二○二四年第四十一號立法令中新增第十三條之一；律師事務所 Studio Ripamonti 認為可能存在憲法問題，因為母法未設定最低誠信標準，例如哪些罪行應導致不得登記。一套旨在把關誠信的登記制度，若沒有立法明定的不合格標準，幾乎注定招來挑戰。",
+        "時間表如今很緊。文本將經信任投票通過，同一會期還把 VLT 最低派彩率從百分之八十三降至百分之八十二；眾議院最終表決訂於十二月二十二日週二晚間，參議院預計年底前原案通過。ADM 局長須在生效後一百二十天內，諮詢資安機構與資料保護機關後發布施行細則；現有供應商須在公布後九十天內申請，禁令與罰則則在公布一百八十天後生效。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://casinobeats.com/2026/12/22/italys-supplier-register-nears-final-vote-as-chambers-own-analysts-query-e50m-forecast/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Italy is set to charge online gambling suppliers a one-off fee for every concession that uses their platform. The Chamber of Deputies' Budget Service is questioning both the revenue forecast and whether the customs and monopolies agency can run the register. The post Italy’s supplier register nears final vote as Chamber’s own analysts query €50m forecast appeared first on CasinoBeats .",
+        "先看算术。一家供应商的平台若被十家意大利特许运营商使用，要缴二十万欧元；若被每一家使用，约缴一百零四万欧元。拆开来算，单价就是每接一家特许运营商两万欧元的一次性费用。这是意大利线上博彩供应商强制登记制度的核心引擎，争议也正从这里开始：费用按连接数计价，却没有人先数清楚连接到底有几条。",
+        "## 登记到底涵盖什么",
+        "政府修正案 34.03 在海关与专卖局 ADM 设立登记制度，涵盖为远程博彩特许运营商提供平台、系统、应用程序、随机数生成器及 ADM 指定其他组件的开发商、授权方与供应者。费用由特许运营商先缴给 ADM，再向供应商追回；集团内部系统免缴。已在使用中的平台，缴费期限为二○二七年六月三十日。一项主张费用只能由供应商承担、不得转嫁的子修正案，未能改变最终设计。",
+        "罚则让登记制度两边都有牙齿。未登记的供应商将被禁三年；使用未登记供应商的运营商，则按每个受影响组件与每张牌照，面临五万至三十万欧元罚款。因此登记不是为做而做的文书工作：一个未列名的组件，可能让运营它的运营商背上六位数欧元的责任，法务与技术团队都得重新盘点整条供应链。",
+        "## 五千万欧元预测，建立在估计上",
+        "收入模型假设五十二家特许运营商平均各使用五十个第三方平台，再扣掉一百组、约百分之四作为预防性调整，得出约两千五百组供应商与特许运营商的配对，预测收入五千万欧元。配对数每增减一百组，收入就变动两百万欧元。模型很整齐，而众议院预算处注意到的，正是它有多少部分建立在假设而非实际清点之上。",
+        "分析人员要求拿出真实数字，来源是已向 ADM 提交的技术项目文件；他们也质疑该局能否以现有资源承担登记、核查、检查与制裁等新增工作。法案并无条款保证这项改革不增加公共成本。换句话说，国会被要求批准一笔收入靠估计、行政成本未定价的收费，连众议院自己的分析单位都先打了问号。",
+        "## 合法供给缩水，税基跟着缩？",
+        "产业一侧的警告更尖锐。咨询公司 Kogem 首席执行官 Salvatore Vullo 认为，这笔费用可能缩小合法供给，让国家损失数亿欧元；对照财政部先前从特许招标收到三亿六千四百万欧元、向四十六家运营商发出牌照，这个数字格外刺眼。若供应商转嫁成本或撤回边际组件，小型特许运营商会先感受到压力，而合法市场变薄，很少对税收是好事。",
+        "法律草拟本身也招来批评。登记制度置于第一百三十段，并在二○二四年第四十一号立法令中新增第十三条之一；律师事务所 Studio Ripamonti 认为可能存在宪法问题，因为母法未设定最低诚信标准，例如哪些罪行应导致不得登记。一套旨在把关诚信的登记制度，若没有立法明定的不合格标准，几乎注定招来挑战。",
+        "时间表如今很紧。文本将经信任投票通过，同一会期还把 VLT 最低派彩率从百分之八十三降至百分之八十二；众议院最终表决订于十二月二十二日周二晚间，参议院预计年底前原案通过。ADM 局长须在生效后一百二十天内，咨询网络安全机构与数据保护机关后发布实施细则；现有供应商须在公布后九十天内申请，禁令与罚则则在公布一百八十天后生效。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://casinobeats.com/2026/12/22/italys-supplier-register-nears-final-vote-as-chambers-own-analysts-query-e50m-forecast/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/2064827/"
   },
   {
     "slug": "dara-cohen-aga-gaming-continues-to-be-an-important-part-of-america-s",
@@ -1100,9 +1293,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-22",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/36663499/pexels-photo-36663499.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1400&h=800",
+    "image": "https://images.pexels.com/photos/35120576/pexels-photo-35120576.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://focusgn.com/end-2026-dara-cohen-aga",
     "sourceName": "Focus Gaming News",
@@ -1110,9 +1303,9 @@ window.ARTICLES_DATA = [
       "online-casino"
     ],
     "title": {
-      "en": "Dara Cohen, AGA: “Gaming continues to be an important part of America’s entertainment landscape”",
-      "zh-TW": "Dara Cohen, AGA: “Gaming continues to be an important part of America’s entertainment landscape”",
-      "zh-CN": "Dara Cohen, AGA: “Gaming continues to be an important part of America’s entertainment landscape”"
+      "en": "AGA Warns Prediction Markets Have Cost States $1.7 Billion in Tax Revenue",
+      "zh-CN": "AGA 警告预测市场令各州少收 17 亿美元税款",
+      "zh-TW": "AGA 警告預測市場讓各州少收 17 億美元稅款"
     },
     "kicker": {
       "en": "LATEST",
@@ -1120,24 +1313,64 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Dara Cohen, Senior Director, Strategic Communications & Media Relations at the American Gaming Association (AGA), shared the sector’s main challenges in 2026 and the expectations for 2027. Key takeaways: Dara Cohen, senior director, strategic communications &...",
-      "zh-TW": "Dara Cohen, Senior Director, Strategic Communications & Media Relations at the American Gaming Association (AGA), shared the sector’s main challenges in 2026 and the expectations for 2027. Key takeaways: Dara Cohen, senior director, strategic communications &...",
-      "zh-CN": "Dara Cohen, Senior Director, Strategic Communications & Media Relations at the American Gaming Association (AGA), shared the sector’s main challenges in 2026 and the expectations for 2027. Key takeaways: Dara Cohen, senior director, strategic communications &..."
+      "en": "In a year-end interview, the American Gaming Association's Dara Cohen calls prediction markets the industry's biggest threat in 2026 and puts the lost tax revenue at an estimated $1.7 billion.",
+      "zh-CN": "美国博彩协会的 Dara Cohen 在年终访谈中指出，预测市场是 2026 年行业最大威胁，估计已令各州少收约 17 亿美元税款。",
+      "zh-TW": "美國博彩協會的 Dara Cohen 在年終訪談中指出，預測市場是 2026 年產業最大威脅，估計已讓各州少收約 17 億美元稅款。"
     },
     "body": {
       "en": [
-        "Dara Cohen, Senior Director, Strategic Communications & Media Relations at the American Gaming Association (AGA), shared the sector’s main challenges in 2026 and the expectations for 2027. Key takeaways: Dara Cohen, senior director, strategic communications & media relations at the AGA, said prediction markets remained the biggest threat facing the gaming industry in 2026. She...",
+        "An estimated $1.7 billion in tax revenue has slipped past state and local governments since prediction market platforms began offering what the American Gaming Association calls backdoor sports betting. That figure, from Dara Cohen, the association's senior director of strategic communications and media relations, framed her year-end assessment of 2026.",
+        "Cohen was blunt about where the pressure sits. Prediction markets, she said, remained the biggest threat to the United States gaming industry through 2026, not because they compete openly for the same customers, but because they operate outside the state licensing systems and consumer protections licensed sportsbooks and casinos must follow.",
+        "## A tax argument aimed at statehouses",
+        "The $1.7 billion estimate is the centrepiece of the association's case, and should be read as such. It is the AGA's own calculation, presented in an interview rather than a court filing, and its force is political as much as economic: Cohen tied the missing money to infrastructure, education and responsible gaming, the uses legislators cite when defending legalisation.",
+        "That framing turns a jurisdictional dispute into a budget question. If a wager on a prediction platform is functionally a sports bet, the bettor's state should license it, tax it and set its safeguards. If it is a federally overseen financial contract, none of that follows, and the revenue and protections stay out of reach.",
+        "## The age question",
+        "Cohen's second line of attack concerns who is betting. Platforms such as Kalshi, she noted, target 18-to-20-year-olds, though the legal sports betting age is 21 in most states. That age group, she said, drove well over $16 billion in sports bets on Kalshi this year, a figure from the association's side of the argument that should be weighed accordingly.",
+        "Even allowing for advocacy, the contrast is hard to dismiss. A licensed sportsbook must turn away a 19-year-old at account opening. A prediction platform accepting the same person for a sports-related contract is, in the AGA's telling, exploiting a gap in the law, with the age group least protected by existing rules.",
+        "## Growth, enforcement and public acceptance",
+        "Away from the courtroom, Cohen described a legal industry that kept expanding despite economic headwinds and illegal operators. Increased enforcement against sweepstakes casinos and skill games counted among the year's clear wins, evidence that regulators willing to act against unlicensed offerings can still change the market.",
+        "Public opinion, on the association's reading, is not the obstacle. Its annual American Attitudes survey found 88 per cent of Americans view gambling as acceptable entertainment, with over half having participated in some gambling in the past year. Cohen linked that acceptance to casinos' role in tourism, jobs and state and local tax receipts.",
+        "## 2027: courts first, then the states",
+        "The legal scoreboard, as Cohen presented it, favours her side. States are winning nearly 90 per cent of federal court decisions aimed at reining in prediction markets. The association's priority for 2027 is defending the right of states and tribes to regulate gaming within their borders, alongside continued legal industry growth.",
+        "Whether that priority is met will be decided in courtrooms and statehouses, not interviews. Cohen predicted a consequential year in the fight, and on 2026's evidence that is the safest forecast in the conversation: tax and age arguments have given legislators reason to care, but judges and lawmakers will settle where prediction markets belong.",
         "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/end-2026-dara-cohen-aga\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
       ],
       "zh-TW": [
-        "Dara Cohen, Senior Director, Strategic Communications & Media Relations at the American Gaming Association (AGA), shared the sector’s main challenges in 2026 and the expectations for 2027. Key takeaways: Dara Cohen, senior director, strategic communications & media relations at the AGA, said prediction markets remained the biggest threat facing the gaming industry in 2026. She...",
+        "自預測市場平台開始提供美國博彩協會所稱的「後門體育博彩」以來，各州與地方政府估計已少收約 17 億美元稅款。協會策略傳播與媒體關係資深總監 Dara Cohen 在年終訪談中以這個數字開場，勾勒出一個 2026 年持續成長、同時在多條法律戰線作戰的產業。",
+        "Cohen 對壓力來源說得直接。她表示，預測市場在整個 2026 年仍是美國博彩產業最大的威脅，原因不在於它們公開爭奪同一批顧客，而在於它們繞開了持牌體育博彩與賭場必須遵守的州級發牌制度與消費者保護。",
+        "## 一套說給州議會聽的稅收論述",
+        "17 億美元的估計是協會論述的核心，讀的時候也該這樣看待它。這是 AGA 自行計算的數字，出現在訪談而非法院文件之中，它的力道一半在政治、一半在經濟：Cohen 把少收的錢直接連到基礎建設、教育與理性博弈計畫，正是立法者為合法化辯護時最常引用的用途。",
+        "這樣的框架把抽象的管轄權爭議變成預算問題。照這套說法，如果在預測平台上下的注實質上就是體育投注，那麼投注者所在的州就應該負責發牌、課稅並訂定消費者保障；反之，若它屬於聯邦監管的金融合約，這一切都不成立，稅收與保護也都落空。",
+        "## 年齡這道防線",
+        "Cohen 的第二條攻勢針對的是誰在投注。她指出，Kalshi 等平台鎖定 18 至 20 歲族群，儘管多數州的體育博彩合法年齡是 21 歲。她表示，這個年齡層今年在 Kalshi 上的體育投注金額遠超過 160 億美元；這個數字同樣來自協會一方，引用時應保留相應的份量判斷。",
+        "即使扣除倡議立場的成分，底層的對比仍難以迴避。持牌體育博彩在開戶階段就必須拒絕 19 歲的申請者；若預測平台接受同一個人進行與體育相關的合約交易，在 AGA 的敘事裡，那不是填補市場缺口，而是利用法律缺口，而且對象正是現行規則保護最少的一群人。",
+        "## 成長、執法與公眾接受度",
+        "離開法庭戰場，Cohen 描述的合法產業在經濟逆風與非法營運者的競爭下仍持續擴張。她把加強取締抽獎式賭場與技巧遊戲列為今年明確的勝果之一，認為這證明只要監管機關願意對無牌業者出手，市場仍會隨之改變。",
+        "至少在協會的解讀裡，民意不是障礙。其年度「美國態度」調查發現，88% 的美國人認為博彩是可以接受的娛樂，過去一年有超過半數人參與過某種形式的博彩。Cohen 把這種接受度連到賭場在觀光、就業與州及地方稅收上的角色，那是產業對外論述裡最熟悉的幾根支柱。",
+        "## 2027 年：先法庭，後各州",
+        "照 Cohen 的呈現，法律戰的比分站在她這一邊。各州在聯邦法院試圖約束預測市場的判決中贏下近九成，她預期這波走勢將塑造來年。協會明言 2027 年的優先事項，是捍衛各州與原住民族群在自己疆界內監管博彩的權利，同時讓合法產業繼續成長。",
+        "這個目標能否達成，決定的場域不會在訪談裡，而在法庭與州議會。Cohen 預言這場仗將迎來關鍵的一年，就 2026 年的證據來看，這是整場對話中最穩妥的預測：稅收與年齡兩套論述已給了立法者關心的理由，但預測市場最終歸誰管，拍板的會是法官與議員，不是產業協會。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/end-2026-dara-cohen-aga\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Dara Cohen, Senior Director, Strategic Communications & Media Relations at the American Gaming Association (AGA), shared the sector’s main challenges in 2026 and the expectations for 2027. Key takeaways: Dara Cohen, senior director, strategic communications & media relations at the AGA, said prediction markets remained the biggest threat facing the gaming industry in 2026. She...",
+        "自预测市场平台开始提供美国博彩协会所称的“后门体育博彩”以来，各州与地方政府估计已少收约 17 亿美元税款。协会战略传播与媒体关系高级总监 Dara Cohen 在年终访谈中以这个数字开场，勾勒出一个 2026 年持续增长、同时在多条法律战线作战的行业。",
+        "Cohen 对压力来源说得直接。她表示，预测市场在整个 2026 年仍是美国博彩行业最大的威胁，原因不在于它们公开争夺同一批客户，而在于它们绕开了持牌体育博彩与赌场必须遵守的州级发牌制度与消费者保护。",
+        "## 一套说给州议会听的税收论述",
+        "17 亿美元的估计是协会论述的核心，阅读时也应这样看待它。这是 AGA 自行计算的数字，出现在访谈而非法院文件之中，它的力道一半在政治、一半在经济：Cohen 把少收的钱直接联系到基础设施、教育与理性博弈项目，正是立法者为合法化辩护时最常引用的用途。",
+        "这样的框架把抽象的管辖权争议变成预算问题。按照这套说法，如果在预测平台上下注实质上就是体育投注，那么投注者所在的州就应负责发牌、征税并制定消费者保障；反之，若它属于联邦监管的金融合约，这一切都不成立，税收与保护也都落空。",
+        "## 年龄这道防线",
+        "Cohen 的第二条攻势针对的是谁在投注。她指出，Kalshi 等平台锁定 18 至 20 岁人群，尽管多数州的体育博彩合法年龄是 21 岁。她表示，这个年龄层今年在 Kalshi 上的体育投注金额远超 160 亿美元；这个数字同样来自协会一方，引用时应保留相应的分量判断。",
+        "即使扣除倡议立场的成分，底层的对比仍难以回避。持牌体育博彩在开户阶段就必须拒绝 19 岁的申请者；若预测平台接受同一个人进行与体育相关的合约交易，在 AGA 的叙事里，那不是填补市场缺口，而是利用法律缺口，而且对象正是现行规则保护最少的一群人。",
+        "## 增长、执法与公众接受度",
+        "离开法庭战场，Cohen 描述的合法行业在经济逆风与非法运营商的竞争下仍持续扩张。她把加强取缔抽奖式赌场与技巧游戏列为今年明确的胜果之一，认为这证明只要监管机构愿意对无牌运营商出手，市场仍会随之改变。",
+        "至少在协会的解读里，民意不是障碍。其年度“美国态度”调查发现，88% 的美国人认为博彩是可以接受的娱乐，过去一年有超过半数人参与过某种形式的博彩。Cohen 把这种接受度联系到赌场在旅游、就业与州及地方税收上的角色，那是行业对外论述里最熟悉的几根支柱。",
+        "## 2027 年：先法庭，后各州",
+        "按照 Cohen 的呈现，法律战的比分站在她这一边。各州在联邦法院试图约束预测市场的判决中赢下近九成，她预计这波走势将塑造来年。协会明言 2027 年的优先事项，是捍卫各州与原住民部落在自己疆界内监管博彩的权利，同时让合法行业继续增长。",
+        "这个目标能否达成，决定的场域不会在访谈里，而在法庭与州议会。Cohen 预言这场仗将迎来关键的一年，就 2026 年的证据来看，这是整场对话中最稳妥的预测：税收与年龄两套论述已给了立法者关心的理由，但预测市场最终归谁管，拍板的会是法官与议员，不是行业协会。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/end-2026-dara-cohen-aga\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/35120576/"
   },
   {
     "slug": "one-rushed-and-one-overturned-aston-villa-s-red-card-chaos",
@@ -1215,9 +1448,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-21",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/13179775/pexels-photo-13179775.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/6949525/pexels-photo-6949525.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://igamingbusiness.com/strategy/why-supply-chain-assurance-belongs-in-the-boardroom/",
     "sourceName": "iGaming Business",
@@ -1225,9 +1458,9 @@ window.ARTICLES_DATA = [
       "online-casino"
     ],
     "title": {
-      "en": "Why supply chain assurance belongs in the boardroom",
-      "zh-TW": "Why supply chain assurance belongs in the boardroom",
-      "zh-CN": "Why supply chain assurance belongs in the boardroom"
+      "en": "When a Supplier Fails, It Is the Board That Answers",
+      "zh-CN": "供应商出事时，要向外交代的是董事会",
+      "zh-TW": "供應商出事時，要向外交代的是董事會"
     },
     "kicker": {
       "en": "LATEST",
@@ -1235,24 +1468,67 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Emma Shilling, Director at Isle of Man-based eGaming Integrity, on what boards need to know about critical supplier risks and how to assess the assurance they receive.",
-      "zh-TW": "Emma Shilling, Director at Isle of Man-based eGaming Integrity, on what boards need to know about critical supplier risks and how to assess the assurance they receive.",
-      "zh-CN": "Emma Shilling, Director at Isle of Man-based eGaming Integrity, on what boards need to know about critical supplier risks and how to assess the assurance they receive."
+      "en": "Supplier oversight usually sits with compliance and procurement. Emma Shilling argues it belongs in the boardroom whenever the risk is material enough that the board, not the team, must decide what is acceptable.",
+      "zh-CN": "供应商监督平常多由合规与采购团队处理。Emma Shilling 主张，只要风险重大到需要董事会决定可接受程度，这件事就该进董事会。",
+      "zh-TW": "供應商監督平常多由合規與採購團隊處理。Emma Shilling 主張，只要風險重大到需要董事會決定可接受程度，這件事就該進董事會。"
     },
     "body": {
       "en": [
-        "Emma Shilling, Director at Isle of Man-based eGaming Integrity, on what boards need to know about critical supplier risks and how to assess the assurance they receive.",
+        "Imagine the phone call every operator dreads: a critical payment provider has had its authorisation suspended, or revoked altogether. Deposits stall, withdrawals queue up, and a problem in someone else's compliance file becomes your customer crisis within the hour. Emma Shilling's question is simple: did the board see it coming, and had it decided how much of that risk it would carry?",
+        "Shilling is a director at eGaming Integrity, an Isle of Man-based independent assurance provider covering compliance, internal audit and supply chain assurance. Her argument is not that directors should vet every vendor. It is that supplier risk stops being a departmental matter when its consequences become material, and too many boards discover that point only after the fact.",
+        "## The test is materiality, not paperwork",
+        "Day to day, supplier oversight belongs with compliance and procurement: due diligence, risk assessments, monitoring, and findings tracked within an agreed risk appetite. That machinery is necessary, but it answers a different question from the one a board must answer.",
+        "Board involvement is needed when supplier risk is material in regulatory, financial, operational or reputational terms. Her test: can the teams genuinely manage the risk, or is the impact serious enough that the board should decide what is acceptable? If the answer is the second, the item belongs on the board agenda, not in a quarterly appendix.",
+        "## Critical is not the same as high-risk",
+        "A board needs a clear picture of its dependencies: which suppliers are critical, what they provide, what risks they carry and how deep the dependency runs. Shilling distinguishes two ideas operators blur. A supplier can be critical because the business cannot function without it, yet carry little regulatory or financial-crime risk; another can be easily replaced but carry serious compliance exposure.",
+        "Concentration risk sits on the first axis. Relying on one provider or platform means a single failure, technical or regulatory, can stop the operation. Boards should ask what the backup plan is and whether it has been tested, rather than assuming a contract clause amounts to resilience.",
+        "## Risk moves between reviews",
+        "Supplier risk is not static. Ownership changes, shifts in regulatory status, weakening finances, new geographies or expanded services can change the profile of a supplier that passed due diligence two years ago. Reassessment should be triggered by change, not merely by the calendar.",
+        "The failure modes are concrete. A technology outage disrupts operations; weak supplier data security risks customer information; and where third parties provide verification, anti-money laundering monitoring or safer gambling controls, the operator remains responsible for its obligations. Delegating a task never delegates accountability.",
+        "## Assurance, escalation and the written record",
+        "What reaches the board should focus on material risk: critical and high-risk suppliers, rating changes, significant findings, outstanding actions and progress. Shilling warns against a common comfort blanket, the completed assessment. Finishing a review is not evidence controls work; that comes from independent audits, certifications and testing.",
+        "Escalation needs the same discipline. A serious supplier problem should not wait for the next scheduled board meeting. Directors need a clear summary of what happened, the impact, actions under way and decisions required, with monitoring through to resolution.",
+        "Finally, the record. Minutes should show what directors were told, what they questioned and why they were comfortable. If a board accepts a risk despite known weaknesses, the reasoning, mitigating controls, agreed actions and review date should be written down. That paper trail separates a board that governed its supply chain from one that merely heard about it.",
         "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/strategy/why-supply-chain-assurance-belongs-in-the-boardroom/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
       ],
       "zh-TW": [
-        "Emma Shilling, Director at Isle of Man-based eGaming Integrity, on what boards need to know about critical supplier risks and how to assess the assurance they receive.",
+        "想像每一家線上營運商都怕接到的那通電話：一家關鍵支付供應商的授權被暫停，甚至被直接撤銷。存款卡住、提款排起長隊，別人合規檔案裡的問題，一小時內就變成你的客服危機。Emma Shilling 問得很簡單：董事會事先看見了嗎？它決定過自己願意承擔多少這類風險嗎？",
+        "Shilling 是 eGaming Integrity 的董事，這家總部位於曼島的獨立保證機構，業務涵蓋線上博彩合規、內部稽核與供應鏈保證。她的論點不是要董事審核每一家供應商，而是供應商風險一旦後果重大，就不再是部門層級的事；太多董事會是在事後才發現那條界線。",
+        "## 判準是重大性，不是文件齊不齊",
+        "日常監督確實屬於合規與採購團隊：盡職調查、風險評估、持續監測，以及在既定風險胃納內追蹤發現事項。Shilling 認為這套機制不可或缺，但它回答的問題，和董事會必須回答的並不相同。",
+        "當供應商風險在監管、財務、營運或聲譽層面達到重大程度，就需要董事會介入。她提出的判準是：團隊是否真的能自行管理這項風險，還是衝擊已嚴重到董事會應親自決定可接受的水準？若答案是後者，這件事就該上董事會議程，而不是躺在季報附錄裡。",
+        "## 關鍵供應商不等於高風險供應商",
+        "董事會先要清楚看見自己的依賴：哪些供應商關鍵、提供什麼服務、帶著什麼風險、依賴有多深。Shilling 區分營運商常混為一談的兩件事：供應商可能因業務離不開它而屬關鍵，卻幾乎不帶來監管或金融犯罪風險；另一家可能容易取代，卻背著嚴重的合規曝險。",
+        "集中度風險就落在第一條軸上。只依賴單一供應商或平台，一次技術或監管故障就可能讓營運停擺。董事會該問備援方案是什麼、是否演練過，而不是假設合約條款就等於韌性。",
+        "## 風險會在兩次審查之間移動",
+        "供應商風險不是靜態的。股權變更、監管狀態改變、財務轉弱、進入新地區或擴大服務，都可能改變一家兩年前通過盡職調查的供應商的樣貌。重新評估應由變化觸發，而不只是由日曆觸發。",
+        "失效的樣子都很具體。技術故障中斷營運；供應商資料安全薄弱，顧客資訊便暴露在風險中；第三方負責身分驗證、洗錢防制監測或理性博弈控管時，營運商對自身義務的責任也不會跟著外包。委派任務，從來不等於委派責任。",
+        "## 保證、升級通報與白紙黑字",
+        "送到董事會面前的內容應聚焦重大風險：關鍵與高風險供應商、評級變化、重大發現、未結案事項與進度。Shilling 也提醒，把評估做完不等於控制有效；真正的證據來自獨立稽核、認證與測試。",
+        "升級通報需要同樣的紀律。嚴重的供應商問題不該等到下一次董事會。董事需要清楚的摘要：發生了什麼、衝擊多大、正在採取什麼行動、需要什麼決定，並持續追蹤到解決。",
+        "最後是紀錄。會議紀錄應顯示董事被告知了什麼、質疑了什麼、為什麼放心。若明知有弱點仍接受風險，理由、緩解控制、議定行動與複查日期都該寫下來。支付供應商半夜出事時，這份紀錄正是區分「治理過供應鏈」與「只是聽說過供應鏈」的分界。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/strategy/why-supply-chain-assurance-belongs-in-the-boardroom/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Emma Shilling, Director at Isle of Man-based eGaming Integrity, on what boards need to know about critical supplier risks and how to assess the assurance they receive.",
+        "想象每一家线上运营商都怕接到的那通电话：一家关键支付供应商的授权被暂停，甚至被直接撤销。存款卡住、提款排起长队，别人合规档案里的问题，一小时内就变成你的客服危机。Emma Shilling 问得很简单：董事会事先看见了吗？它决定过自己愿意承担多少这类风险吗？",
+        "Shilling 是 eGaming Integrity 的董事，这家总部位于马恩岛的独立鉴证机构，业务涵盖线上博彩合规、内部审计与供应链鉴证。她的论点不是要董事审核每一家供应商，而是供应商风险一旦后果重大，就不再是部门层面的事；太多董事会是在事后才发现那条界线。",
+        "## 判准是重大性，不是文件齐不齐",
+        "日常监督确实属于合规与采购团队：尽职调查、风险评估、持续监测，以及在既定风险偏好内跟踪发现事项。Shilling 认为这套机制不可或缺，但它回答的问题，和董事会必须回答的并不相同。",
+        "当供应商风险在监管、财务、运营或声誉层面达到重大程度，就需要董事会介入。她提出的判准是：团队是否真的能自行管理这项风险，还是冲击已严重到董事会应亲自决定可接受的水平？若答案是后者，这件事就该上董事会议程，而不是躺在季报附录里。",
+        "## 关键供应商不等于高风险供应商",
+        "董事会先要清楚看见自己的依赖：哪些供应商关键、提供什么服务、带着什么风险、依赖有多深。Shilling 区分运营商常混为一谈的两件事：供应商可能因业务离不开它而属关键，却几乎不带来监管或金融犯罪风险；另一家可能容易取代，却背着严重的合规风险敞口。",
+        "集中度风险就落在第一条轴上。只依赖单一供应商或平台，一次技术或监管故障就可能让运营停摆。董事会该问备份方案是什么、是否演练过，而不是假设合同条款就等于韧性。",
+        "## 风险会在两次审查之间移动",
+        "供应商风险不是静态的。股权变更、监管状态改变、财务转弱、进入新地区或扩大服务，都可能改变一家两年前通过尽职调查的供应商的面貌。重新评估应由变化触发，而不只是由日历触发。",
+        "失效的样子都很具体。技术故障中断运营；供应商数据安全薄弱，客户信息便暴露在风险中；第三方负责身份验证、反洗钱监测或理性博弈管控时，运营商对自身义务的责任也不会跟着外包。委派任务，从来不等于委派责任。",
+        "## 鉴证、升级上报与白纸黑字",
+        "送到董事会面前的内容应聚焦重大风险：关键与高风险供应商、评级变化、重大发现、未结案事项与进度。Shilling 也提醒，把评估做完不等于控制有效；真正的证据来自独立审计、认证与测试。",
+        "升级上报需要同样的纪律。严重的供应商问题不该等到下一次董事会。董事需要清楚的摘要：发生了什么、冲击多大、正在采取什么行动、需要什么决定，并持续跟踪到解决。",
+        "最后是记录。会议纪要应显示董事被告知了什么、质疑了什么、为什么放心。若明知有弱点仍接受风险，理由、缓解控制、议定行动与复查日期都该写下来。支付供应商半夜出事时，这份记录正是区分“治理过供应链”与“只是听说过供应链”的分界。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/strategy/why-supply-chain-assurance-belongs-in-the-boardroom/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/6949525/"
   },
   {
     "slug": "no-survival-without-regtech-why-compliance-technology-is-no-longer-o",
@@ -1260,9 +1536,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-21",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/17408748/pexels-photo-17408748.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/256219/pexels-photo-256219.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://igamingbusiness.com/tech-innovation/no-survival-regtech/",
     "sourceName": "iGaming Business",
@@ -1270,9 +1546,9 @@ window.ARTICLES_DATA = [
       "online-casino"
     ],
     "title": {
-      "en": "No survival without RegTech: why compliance technology is no longer optional for iGaming",
-      "zh-TW": "No survival without RegTech: why compliance technology is no longer optional for iGaming",
-      "zh-CN": "No survival without RegTech: why compliance technology is no longer optional for iGaming"
+      "en": "Compliance in Seconds: Why RegTech Is Now a Condition of Survival",
+      "zh-CN": "以秒计算的合规：监管科技为何成了生存条件",
+      "zh-TW": "以秒計算的合規：監管科技為何成了生存條件"
     },
     "kicker": {
       "en": "LATEST",
@@ -1280,24 +1556,67 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Regulators now expect software to spot risk while the player is still playing. Operators that cannot keep up face fines, market exits or both. Ahead of a new iGB/WorldGaming report, produced with RedCore as strategic partner, the business group explains why...",
-      "zh-TW": "Regulators now expect software to spot risk while the player is still playing. Operators that cannot keep up face fines, market exits or both. Ahead of a new iGB/WorldGaming report, produced with RedCore as strategic partner, the business group explains why...",
-      "zh-CN": "Regulators now expect software to spot risk while the player is still playing. Operators that cannot keep up face fines, market exits or both. Ahead of a new iGB/WorldGaming report, produced with RedCore as strategic partner, the business group explains why..."
+      "en": "Regulators now expect software to spot risk while a player is still playing. With fines climbing and licences shrinking, compliance technology has moved from back office to front line.",
+      "zh-CN": "监管机构如今要求软件在玩家还在游玩时就发现风险。罚款攀升、牌照缩减之下，合规科技已从后台走到第一线。",
+      "zh-TW": "監管機關如今要求軟體在玩家還在遊玩時就發現風險。罰款攀升、牌照縮減之下，合規科技已從後台走到第一線。"
     },
     "body": {
       "en": [
-        "Regulators now expect software to spot risk while the player is still playing. Operators that cannot keep up face fines, market exits or both. Ahead of a new iGB/WorldGaming report, produced with RedCore as strategic partner, the business group explains why RegTech has become a strategic priority.",
+        "A deposit lands, a wager is placed, a session stretches past the point where it should have paused. Regulators increasingly expect software to notice then, while the player is still playing, not weeks later. Traditional compliance, on monthly or annual cycles, was designed for a slower industry that no longer exists.",
+        "The UK Gambling Commission carried out over 9,700 compliance activities in 2024/25, more than double the prior year; its revised penalty framework, since October 2025, sets starting-point fines at 10 to 15 per cent of gross gambling yield during the breach. The Dutch KSA's largest fine to date, on an illegal operator in March 2026, was €24.8 million.",
+        "## Fewer licences, higher stakes",
+        "Italy shows the same tightening. Its November 2025 round cut over 400 operating domains to 52 licences, each €7 million, up from €200,000, and several established brands did not reapply. When staying legal costs that much more, the technology to stay legal is no longer optional.",
+        "Timelines have compressed too. The UK took roughly two decades to reach its current expectations; Ontario and Germany asked for equivalent standards within a few years of opening. Marina Ilina, chief executive and founder of RedCore, describes the squeeze: stricter regulation, tougher penalties, yet rules often absent or unready for the segment they govern.",
+        "## The economics of checking everything",
+        "Real-time expectations change the economics. Checks at every deposit and wager cannot be staffed at human speed, so the work has moved to software. But each market writes its own rules, so building once and scaling is largely unavailable; each market needs its own compliance product.",
+        "Investors have noticed. In 2025 Corsair Capital paid $295 million for a majority stake in verification provider IDnow, while Persona raised $200 million at a $2 billion valuation. That capital bets verification and monitoring are core infrastructure, not back-office utilities.",
+        "## Brazil as the cautionary tale",
+        "Brazil shows what happens when technology and politics fall out of step. Its central system, Sigap, checked every wager against a national register of barred bettors in real time. Yet on 25 September 2026 a provisional measure banned fixed-odds betting and online casinos outright, and Flutter recognised an $873 million non-cash impairment on Brazil.",
+        "A new report, RegTech: Beyond always-on compliance, ahead of ICE Barcelona 2027, covers 14 markets across five continents, interviewing regulators, operators, suppliers, bodies and lawyers. Its central finding: real-time monitoring is widely available, but the ability to act on it is not. Brazil's federal audit court found in December 2025 that its regulator lacked the staff, technology and budget to monitor Sigap.",
+        "Its nine findings return to that gap: the challenge is acting on data, not collecting it; automated player protection must be proven; third-party compliance needs oversight; transparency and human oversight remain essential. Its maturity framework runs from reactive and manual to outcome-driven; few markets sit at the far end.",
+        "## The problem nobody has closed",
+        "Ilina frames the choice as two paths: a local licence with taxes and protection, or a grey market with no rights and no tax. States need operators' expertise or stay a step behind; a system serving regulators, operators and users, with centralised rules and transparency over users, deposits and taxes, is her direction.",
+        "No market studied has closed the channelisation gap. Restrictions pushing players to unlicensed sites remove the protections the rules were written to provide. Banning a market, in Ilina's phrase, does not make it disappear; it moves it into the shadows, where no software watches.",
         "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/tech-innovation/no-survival-regtech/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
       ],
       "zh-TW": [
-        "Regulators now expect software to spot risk while the player is still playing. Operators that cannot keep up face fines, market exits or both. Ahead of a new iGB/WorldGaming report, produced with RedCore as strategic partner, the business group explains why RegTech has become a strategic priority.",
+        "一筆存款入帳、一注投注成立、一場遊玩拖過了本該暫停的時點。監管機關愈來愈要求軟體就在那一刻發現問題，在玩家還在遊玩時介入，而不是幾週後才回顧。以月或年為週期的傳統合規，是為較慢的產業設計的，而那個產業已不存在。",
+        "數字醒目。英國博彩委員會 2024/25 年度執行超過 9,700 項合規行動，是前一年兩倍多；2025 年 10 月生效的修訂罰則，把最嚴重案件的罰款起點定在違規期間博彩毛收益的 10% 至 15%。荷蘭 KSA 2026 年 3 月對非法營運商開出迄今最大罰單：2,480 萬歐元。",
+        "## 牌照變少，賭注變大",
+        "義大利從發牌端展現同樣的收緊。2025 年 11 月的輪次把 400 多個營運網域縮減為 52 張牌照，每張 700 萬歐元，遠高於先前的 20 萬歐元，幾個老牌品牌不再申請。留在合法市場的價格漲得這麼陡，合法所需的科技就不再可有可無。",
+        "時間表也被壓縮。英國花約二十年走到今天的期待；安大略與德國在開放後短短幾年就要求同等水準。RedCore 執行長暨創辦人 Marina Ilina 描述這場夾擊：法規更嚴、罰則更重，規則卻往往缺席，或還沒準備好面對它要治理的區塊。",
+        "## 檢查每一筆交易的經濟學",
+        "即時監管改變了合規的經濟學。每一筆存款與投注都要檢查，不可能靠人力完成，工作因此移交給軟體。但每個市場自訂規則，做一次到處複製的規模經濟大致不存在；營運商每個市場都需要專屬的合規產品。",
+        "投資人已注意到。2025 年 Corsair Capital 以 2.95 億美元取得驗證供應商 IDnow 多數股權，Persona 以 20 億美元估值募得 2 億美元。這筆資本押注驗證與監測已成核心基礎設施，不是後台工具。",
+        "## 巴西的警示",
+        "巴西示範科技與政治脫節的後果。其中央系統 Sigap 即時把每一注與全國禁賭者名冊比對。然而 2026 年 9 月 25 日，臨時措施全面禁止固定賠率投注與線上賭場，Flutter 也認列與巴西相關的 8.73 億美元非現金減損。",
+        "在 2027 年巴塞隆納 ICE 前發布的報告《RegTech: Beyond always-on compliance》涵蓋五大洲 14 個市場，訪談監管機關、營運商、供應商、產業組織與律師。核心發現即時監測普遍可得，據此行動的能力卻不普遍。巴西聯邦審計法院 2025 年 12 月發現，其監管機關缺乏監測 Sigap 資料量的人力、科技與預算。",
+        "報告九項發現反覆回到這道落差：挑戰在對資料行動，不在蒐集；自動化玩家保護須被證明；依賴第三方的合規需要監督；透明與人類監督不可或缺。成熟度框架從被動人工到以結果為導向，站在最前端的市場不多。",
+        "## 沒有人解開的那道題",
+        "Ilina 把選擇歸結為兩條路：有稅收與保護的本地牌照，或無權利、無稅收的灰色市場。政府需要與營運商同等的專業，否則永遠慢一步；一套服務監管機關、營運商與使用者，規則集中化且對使用者、存款、稅收透明的系統，是她指的方向。",
+        "受研究市場沒有一個縮小了合法管道的落差。把玩家推向無牌網站的限制，移除了規則原要提供的保護。用 Ilina 的話說，禁止市場不會讓它消失，只會把它推入陰影，那裡沒有任何軟體在看著。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/tech-innovation/no-survival-regtech/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Regulators now expect software to spot risk while the player is still playing. Operators that cannot keep up face fines, market exits or both. Ahead of a new iGB/WorldGaming report, produced with RedCore as strategic partner, the business group explains why RegTech has become a strategic priority.",
+        "一笔存款入账、一注投注成立、一场游玩拖过了本该暂停的时点。监管机构愈来愈要求软件就在那一刻发现问题，在玩家还在游玩时介入，而不是几周后才回顾。以月或年为周期的传统合规，是为较慢的行业设计的，而那个行业已不存在。",
+        "数字醒目。英国博彩委员会 2024/25 年度执行超过 9,700 项合规行动，是前一年两倍多；2025 年 10 月生效的修订罚则，把最严重案件的罚款起点定在违规期间博彩毛收益的 10% 至 15%。荷兰 KSA 2026 年 3 月对非法运营商开出迄今最大罚单：2,480 万欧元。",
+        "## 牌照变少，赌注变大",
+        "意大利从发牌端展现同样的收紧。2025 年 11 月的轮次把 400 多个运营域名缩减为 52 张牌照，每张 700 万欧元，远高于先前的 20 万欧元，几个老牌品牌不再申请。留在合法市场的价格涨得这么陡，合法所需的科技就不再可有可无。",
+        "时间表也被压缩。英国花约二十年走到今天的期待；安大略与德国在开放后短短几年就要求同等水平。RedCore 首席执行官暨创始人 Marina Ilina 描述这场夹击：法规更严、罚则更重，规则却往往缺席，或还没准备好面对它要治理的板块。",
+        "## 检查每一笔交易的经济学",
+        "实时监管改变了合规的经济学。每一笔存款与投注都要检查，不可能靠人力完成，工作因此移交给软件。但每个市场自订规则，做一次到处复制的规模经济大致不存在；运营商每个市场都需要专属的合规产品。",
+        "投资人已注意到。2025 年 Corsair Capital 以 2.95 亿美元取得验证供应商 IDnow 多数股权，Persona 以 20 亿美元估值募得 2 亿美元。这笔资本押注验证与监测已成核心基础设施，不是后台工具。",
+        "## 巴西的警示",
+        "巴西示范科技与政治脱节的后果。其中央系统 Sigap 实时把每一注与全国禁赌者名单比对。然而 2026 年 9 月 25 日，临时措施全面禁止固定赔率投注与线上赌场，Flutter 也确认与巴西相关的 8.73 亿美元非现金减值。",
+        "在 2027 年巴塞罗那 ICE 前发布的报告《RegTech: Beyond always-on compliance》涵盖五大洲 14 个市场，访谈监管机构、运营商、供应商、行业组织与律师。核心发现实时监测普遍可得，据此行动的能力却不普遍。巴西联邦审计法院 2025 年 12 月发现，其监管机构缺乏监测 Sigap 数据量的人力、科技与预算。",
+        "报告九项发现反复回到这道落差：挑战在对数据行动，不在收集；自动化玩家保护须被证明；依赖第三方的合规需要监督；透明与人工监督不可或缺。成熟度框架从被动人工到以结果为导向，站在最前端的市场不多。",
+        "## 没有人解开的那道题",
+        "Ilina 把选择归结为两条路：有税收与保护的本地牌照，或无权利、无税收的灰色市场。政府需要与运营商同等的专业，否则永远慢一步；一套服务监管机构、运营商与用户，规则集中化且对用户、存款、税收透明的系统，是她指的方向。",
+        "受研究市场没有一个缩小了合法渠道的落差。把玩家推向无牌网站的限制，移除了规则原要提供的保护。用 Ilina 的话说，禁止市场不会让它消失，只会把它推入阴影，那里没有任何软件在看着。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/tech-innovation/no-survival-regtech/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/256219/"
   },
   {
     "slug": "italian-regulator-to-join-casa-italia-at-ice-barcelona-2027",
@@ -1305,9 +1624,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-21",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/24709179/pexels-photo-24709179.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/9022621/pexels-photo-9022621.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://igamingbusiness.com/igb-ice/italian-regulator-to-join-casa-italia-at-ice-barcelona-2027/",
     "sourceName": "iGaming Business",
@@ -1315,9 +1634,9 @@ window.ARTICLES_DATA = [
       "online-casino"
     ],
     "title": {
-      "en": "Italian regulator to join Casa Italia at ICE Barcelona 2027",
-      "zh-TW": "Italian regulator to join Casa Italia at ICE Barcelona 2027",
-      "zh-CN": "Italian regulator to join Casa Italia at ICE Barcelona 2027"
+      "en": "Italy's Regulator Takes Its Model on the Road to ICE Barcelona",
+      "zh-CN": "意大利监管机构把自家模式带上巴塞罗那 ICE 展场",
+      "zh-TW": "義大利監管機關把自家模式帶上巴塞隆納 ICE 展場"
     },
     "kicker": {
       "en": "LATEST",
@@ -1325,24 +1644,58 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Italy's gambling regulator ADM is set to join Casa Italia, a new project showcasing the country's regulated gaming model at ICE Barcelona 2027.",
-      "zh-TW": "Italy's gambling regulator ADM is set to join Casa Italia, a new project showcasing the country's regulated gaming model at ICE Barcelona 2027.",
-      "zh-CN": "Italy's gambling regulator ADM is set to join Casa Italia, a new project showcasing the country's regulated gaming model at ICE Barcelona 2027."
+      "en": "Italy gambling regulator ADM will send an official delegation to ICE Barcelona next month as part of Casa Italia, a new project showcasing the country's regulated gaming model.",
+      "zh-CN": "意大利博彩监管机构 ADM 下个月将派出官方代表团参加巴塞罗那 ICE，作为展示该国受监管博彩模式的新项目 Casa Italia 的一部分。",
+      "zh-TW": "義大利博彩監管機關 ADM 下個月將派出官方代表團參加巴塞隆納 ICE，作為展示該國受監管博彩模式的新計畫 Casa Italia 的一部分。"
     },
     "body": {
       "en": [
-        "Italy's gambling regulator ADM is set to join Casa Italia, a new project showcasing the country's regulated gaming model at ICE Barcelona 2027.",
+        "Trade shows are where operators sell and suppliers pitch. Regulators usually attend to watch, to speak on a panel, and to leave. Italy is trying something different at ICE Barcelona next month: its gambling regulator, the Customs and Monopolies Agency, known as ADM, will send an official delegation as part of Casa Italia, a new project built to showcase the country's regulated gaming model.",
+        "The event runs from 18 to 20 January at Fira Barcelona Gran Via. ADM is expected to be joined by AGCOM, the communications authority, alongside politicians, law enforcement representatives and researchers, a guest list that signals the intent. This is not a stand selling software. It is a state presenting its regulatory architecture to peers.",
+        "## An institutional project, not a sales floor",
+        "Casa Italia is promoted by IGE, the Italian Gaming Expo and Conference, together with ICE organiser WorldGaming, and its character is primarily institutional rather than commercial. The stated focus is cooperation between authorities and sharing Italy's regulatory experience, the kind of exchange that usually happens in closed bilateral meetings rather than on an exhibition floor.",
+        "The founding partners underline the mix. ACMI, the machine manufacturers' association, represents its members collectively, while payments company OnShop brings the transactional side of the industry into the room. A regulator, an industry association and a payments firm under one banner is an unusual combination, and it appears to be the point: the model being exported includes the machinery of oversight as well as the market itself.",
+        "## Three days, three registers",
+        "Monday's sessions take on the structure of the Italian system itself: the concession model, illegal gambling, anti-money laundering, consumer protection and gambling communication after recent regulatory changes, including where the line falls between information and commercial promotion. Italian and Spanish researchers will also present a study on how effective responsible gambling messages are, and how players' behavioural characteristics shape their response to them.",
+        "Tuesday turns to technology, covering cybersecurity, digital identity, payments and the future of the retail network. Wednesday closes with artificial intelligence and data analysis as tools for identifying at-risk behaviour and preventing problem gambling. A business lounge will host meetings between Italian delegates and international visitors alongside the formal programme.",
+        "Stuart Hunter, managing director live at WorldGaming, described Casa Italia as introducing a model of participation that goes beyond the traditional exhibition dimension, valuable precisely because the challenges facing regulators now cross borders. Illegal operators, payment flows and advertising rules do not stop at national boundaries, and neither, the argument goes, should the regulators.",
+        "## Exporting a model still being written",
+        "There is a certain confidence in the timing. Italy has recently reshaped its licensing landscape, and presenting that experience abroad amounts to a form of regulatory soft power: an invitation for other jurisdictions to treat the Italian approach as a reference point while its own domestic rules are still being written and tested in practice.",
+        "Whether peers accept that invitation will depend on what the delegation actually puts on the table, and on how candid the sessions are about what has not worked. For now, the details remain open. The final programme, the speakers and the full delegation are to be announced in the coming weeks, and Casa Italia's real test will be whether a regulator can hold a trade show floor the way an operator does.",
         "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/igb-ice/italian-regulator-to-join-casa-italia-at-ice-barcelona-2027/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
       ],
       "zh-TW": [
-        "Italy's gambling regulator ADM is set to join Casa Italia, a new project showcasing the country's regulated gaming model at ICE Barcelona 2027.",
+        "商展是營運商賣產品、供應商推銷方案的地方。監管機關通常到場看看、參加一場座談，然後離開。義大利下個月在巴塞隆納 ICE 想試點不一樣的：其博彩監管機關海關與專賣局（ADM）將派出官方代表團，參與一個旨在展示該國受監管博彩模式的新計畫 Casa Italia。",
+        "活動於 1 月 18 日至 20 日在巴塞隆納 Fira Gran Via 展覽中心舉行。預計與 ADM 同行的還有通訊監管機關 AGCOM，以及政治人物、執法單位代表與研究人員；這份名單本身就說明了意圖。這不是一個賣軟體的攤位，而是一個國家把自己的監管架構攤開給同行看。",
+        "## 機構性計畫，不是銷售現場",
+        "Casa Italia 由義大利博彩博覽會暨會議 IGE 與 ICE 主辦單位 WorldGaming 共同推動，性質以機構交流為主，而非商業推廣。明言的焦點是機關之間的合作，以及分享義大利的監管經驗；這類交流過去通常發生在閉門的雙邊會議裡，而不是展場上。",
+        "創始夥伴的組合也凸顯了這種混合。機器製造商協會 ACMI 代表其會員整體參與，支付公司 OnShop 則把產業的交易端帶進場內。監管機關、產業協會與支付公司同掛一面旗幟並不常見，而這似乎正是用意所在：要輸出的模式不只包括市場本身，也包括監督這套市場的機制。",
+        "## 三天，三種調性",
+        "週一的場次直面義大利制度的結構本身：特許經營模式、非法博彩、洗錢防制、消費者保護，以及近期法規變動後的博彩傳播，包括資訊與商業推廣之間的界線該劃在哪裡。義大利與西班牙研究人員還將發表一項研究，探討理性博弈訊息的成效，以及玩家的行為特徵如何影響他們對訊息的反應。",
+        "週二轉向科技，涵蓋網路安全、數位身分、支付與零售網絡的未來。週三以人工智慧與資料分析收尾，討論如何運用這些工具辨識高風險行為、預防問題博彩。正式議程之外，現場還設有商務休息區，供義大利代表與國際訪客會面。",
+        "WorldGaming 現場活動董事總經理 Stuart Hunter 表示，Casa Italia 引入了一種超越傳統展覽維度的參與模式，其價值正來自監管機關如今面對的挑戰已跨越國界。非法營運商、資金流與廣告規則都不會停在邊境上，照這套說法，監管機關也不該如此。",
+        "## 輸出一套仍在書寫中的模式",
+        "這個時機點帶著某種自信。義大利近期才重塑其牌照版圖，此刻把這段經驗帶到國外展示，形同一種監管層面的軟實力：邀請其他司法管轄區把義大利的做法當作參照，即使其國內規則仍在書寫與實測之中。",
+        "同行是否接受這份邀請，取決於代表團實際端出什麼，也取決於各場次談到不如意之處時有多坦白。目前細節仍未定案：最終議程、講者名單與完整代表團將在未來幾週公布，而 Casa Italia 真正的考驗，是監管機關能不能像營運商一樣，鎮得住商展的場子。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/igb-ice/italian-regulator-to-join-casa-italia-at-ice-barcelona-2027/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Italy's gambling regulator ADM is set to join Casa Italia, a new project showcasing the country's regulated gaming model at ICE Barcelona 2027.",
+        "商展是运营商卖产品、供应商推销方案的地方。监管机构通常到场看看、参加一场座谈，然后离开。意大利下个月在巴塞罗那 ICE 想试点不一样的：其博彩监管机构海关与专卖局（ADM）将派出官方代表团，参与一个旨在展示该国受监管博彩模式的新项目 Casa Italia。",
+        "活动于 1 月 18 日至 20 日在巴塞罗那 Fira Gran Via 展览中心举行。预计与 ADM 同行的还有通信监管机构 AGCOM，以及政治人物、执法单位代表与研究人员；这份名单本身就说明了意图。这不是一个卖软件的展位，而是一个国家把自己的监管架构摊开给同行看。",
+        "## 机构性项目，不是销售现场",
+        "Casa Italia 由意大利博彩博览会暨会议 IGE 与 ICE 主办单位 WorldGaming 共同推动，性质以机构交流为主，而非商业推广。明言的焦点是机构之间的合作，以及分享意大利的监管经验；这类交流过去通常发生在闭门的双边会议里，而不是展场上。",
+        "创始伙伴的组合也凸显了这种混合。机器制造商协会 ACMI 代表其会员整体参与，支付公司 OnShop 则把行业的交易端带进场内。监管机构、行业协会与支付公司同挂一面旗帜并不常见，而这似乎正是用意所在：要输出的模式不只包括市场本身，也包括监督这套市场的机制。",
+        "## 三天，三种调性",
+        "周一的场次直面意大利制度的结构本身：特许经营模式、非法博彩、反洗钱、消费者保护，以及近期法规变动后的博彩传播，包括信息与商业推广之间的界线该划在哪里。意大利与西班牙研究人员还将发表一项研究，探讨理性博弈信息的成效，以及玩家的行为特征如何影响他们对信息的反应。",
+        "周二转向科技，涵盖网络安全、数字身份、支付与零售网络的未来。周三以人工智能与数据分析收尾，讨论如何运用这些工具识别高风险行为、预防问题博彩。正式议程之外，现场还设有商务休息区，供意大利代表与国际访客会面。",
+        "WorldGaming 现场活动董事总经理 Stuart Hunter 表示，Casa Italia 引入了一种超越传统展览维度的参与模式，其价值正来自监管机构如今面对的挑战已跨越国界。非法运营商、资金流与广告规则都不会停在边境上，按照这套说法，监管机构也不该如此。",
+        "## 输出一套仍在书写中的模式",
+        "这个时机点带着某种自信。意大利近期才重塑其牌照版图，此刻把这段经验带到国外展示，形同一种监管层面的软实力：邀请其他司法管辖区把意大利的做法当作参照，即使其国内规则仍在书写与实测之中。",
+        "同行是否接受这份邀请，取决于代表团实际端出什么，也取决于各场次谈到不如意之处时有多坦白。目前细节仍未定案：最终议程、讲者名单与完整代表团将在未来几周公布，而 Casa Italia 真正的考验，是监管机构能不能像运营商一样，镇得住商展的场子。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/igb-ice/italian-regulator-to-join-casa-italia-at-ice-barcelona-2027/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/9022621/"
   },
   {
     "slug": "exclusive-matchbook-partner-gains-cftc-approval-for-us-predictions-l",
