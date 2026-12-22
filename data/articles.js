@@ -785,9 +785,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-22",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/9407020/pexels-photo-9407020.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo",
     "sourceName": "BBC Sport",
@@ -795,9 +795,9 @@ window.ARTICLES_DATA = [
       "sports-betting"
     ],
     "title": {
-      "en": "One rushed and one overturned - Aston Villa's red card chaos",
-      "zh-TW": "One rushed and one overturned - Aston Villa's red card chaos",
-      "zh-CN": "One rushed and one overturned - Aston Villa's red card chaos"
+      "en": "One rushed, one overturned: Aston Villa's red-card chaos at Chelsea",
+      "zh-CN": "一张掏太快、一张被推翻：阿斯顿维拉客场赢球夜的红牌乱局",
+      "zh-TW": "一張掏太快、一張被推翻：維拉客場贏球夜的紅牌亂局"
     },
     "kicker": {
       "en": "LATEST",
@@ -805,24 +805,49 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?",
-      "zh-TW": "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?",
-      "zh-CN": "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?"
+      "en": "Alysson scored twice as Aston Villa won 2-0 at Chelsea and stretched their unbeaten league run to 12, but two red-card incidents in ten second-half minutes — one hurried, one reversed — stole the night.",
+      "zh-CN": "阿利松梅开二度，阿斯顿维拉客场 2 比 0 击败切尔西，联赛不败推进到 12 场；但下半场十分钟内两次红牌事件，一次太仓促、一次被推翻，抢走了整晚的话题。",
+      "zh-TW": "阿利松梅開二度，維拉客場 2 比 0 擊敗切爾西，聯賽不敗推進到 12 場；但下半場十分鐘內兩次紅牌事件，一次太倉促、一次被推翻，搶走了整晚的話題。"
     },
     "body": {
       "en": [
-        "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?",
+        "Ten minutes, two red cards shown, only one of them left standing. That was the strange arithmetic of Aston Villa's Monday night at Chelsea, a 2-0 away win that should have been remembered for Alysson's two first-half goals and a Premier League unbeaten run now stretched to 12 matches. Instead, the second half became a refereeing seminar, Villa finishing with 10 men and both benches feeling wronged.",
+        "## Gomes and the yellow card that came too fast",
+        "The first flashpoint arrived in the 55th minute. Joao Gomes, already booked late in the first half for pulling back Estevao, pushed Moises Caicedo and saw referee John Brooks reach for a second yellow almost instantly. No pause, no weighing of context. Captain John McGinn argued afterwards that the challenge did not merit a second booking and questioned the haste, and the television pundits were blunter still: Jamie Carragher suggested Brooks may have momentarily forgotten Gomes was already on a yellow, while Gary Neville called it very soft and not worthy of a second caution.",
+        "What made the haste sting is that there was almost no way back. Second yellow cards were historically beyond VAR's reach, and although the rule changed this summer, the bar for intervention is set deliberately, almost punitively, high: under Pierluigi Collina's guidance, officials should step in only when the incident was not even a foul. A push that is merely soft does not clear that bar. Unai Emery, initially furious with his own player, changed his tune after seeing the replay, saying the second yellow was not inevitable and calling it unfair",
+        "## Alysson, the straight red that became a trip",
+        "Barely ten minutes later the chaos swung the other way. Alysson, the two-goal hero, slid in on Pep Chavarria and Brooks produced a straight red for serious foul play. This time VAR could act, advised a pitchside review, and Brooks returned to explain to the crowd that it was a trip rather than serious foul play, downgrading the card to yellow. The league's match centre added that there were no studs into the leg, just a tripping action, and Carragher agreed the contact came from the knee, not the foot. Serious foul play means a challenge endangering an opponent or using excessive force; a clumsy trip sits in a different category.",
+        "Chelsea manager Xabi Alonso was left unhappy with the intervention, summing up his evening with the words \"It was not meant to be.\" His side had already seen two goals disallowed for offside after VAR checks, both of which looked correct — each a reminder that technology kept deciding Chelsea's fate in precise increments, while the call that might have helped them most was beyond its reach.",
+        "## Emery's Christmas, and a system still arguing with itself",
+        "Emery, in the end, could afford to smile, calling the victory \"my Christmas\" as his side protected a two-goal lead with 10 men and kept the unbeaten run alive. But the night leaves an awkward question hanging over the new second-yellow protocol. A system that can rescue a player from a wrong straight red, yet cannot rescue one from a soft second yellow unless it was not a foul at all, will keep producing evenings like this: one decision corrected in public, the other defended by a threshold. Villa took the points home. The argument about which red card was the real mistake will travel with everyone else.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?",
+        "十分鐘內，裁判兩度掏出紅牌，最後只剩一張站得住腳。這就是維拉週一客場之夜的奇特算術：他們 2 比 0 擊敗切爾西，阿利松上半場梅開二度，聯賽不敗推進到 12 場，本該是屬於進球者的一晚；結果下半場變成一場裁判判罰研討會，維拉以十人應戰踢完比賽，兩邊教練席還先後覺得自己被判罰虧待。",
+        "## 戈麥斯那張掏得太快的第二張黃牌",
+        "第一個爆點出現在第 55 分鐘。戈麥斯上半場尾段才因拉扯埃斯特旺吃了一張黃牌，下半場他推了凱塞多一把，主裁判約翰・布魯克斯幾乎毫不遲疑地亮出第二張黃牌。沒有停頓、沒有衡量情境，也看不出他意識到這張牌的代價是直接把人罰下場。隊長麥金賽後直言，那個動作根本不值得第二張黃牌，更質疑裁判出手的速度；球評的批評更不留情：卡拉格認為布魯克斯可能一瞬間忘了戈麥斯已經身背一張黃牌，內維爾則說那次判罰太軟，完全夠不上第二張黃牌的程度。",
+        "倉促之所以更刺人，是因為幾乎沒有挽回的路。過去第二張黃牌不在 VAR 的審查範圍內，今夏規則雖然改了，介入門檻卻被刻意設得極高：依照柯里納的指引，只有在那個動作連犯規都算不上時，VAR 才能出手。一次「只是偏軟」的推人，跨不過那道門檻。埃梅里起初對自家球員大發雷霆，看完重播後卻改了口，說第二張黃牌並非不可避免、判罰並不公平——一位主帥，替自己的中場向一個無人能覆核的決定喊冤。",
+        "## 阿利松的直紅，最後變成一次絆倒",
+        "不到十分鐘，混亂又倒向另一邊。梅開二度的阿利松滑鏟查瓦里亞，布魯克斯直接出示紅牌，理由是嚴重犯規。這一次 VAR 能介入，建議主裁判到場邊看重播；布魯克斯回來後向全場說明，那是一次絆倒、不是嚴重犯規，紅牌改判黃牌。聯賽的比賽中心補充，阿利松的鞋釘並未踢進對方腿部，只是絆倒動作；卡拉格也同意，接觸點是膝蓋而不是腳。這個區別很關鍵：規則對嚴重犯規的定義，是鏟球或爭搶危及對手安全，或使用過度力量與粗暴動作。一次笨拙的絆倒，就算全速看起來很嚇人，仍屬於完全不同的類別。",
+        "切爾西主帥哈維・阿隆索對這次介入相當不滿，用一句「今晚注定不是我們的」為整場比賽下了註腳。他的球隊先前已有兩顆進球在 VAR 檢查後因越位被取消，兩次判罰看起來都正確——判得沒錯，卻一再提醒所有人，科技整晚都在用精確的小刻度決定切爾西的命運，而最可能幫到他們的那一次判罰，偏偏是 VAR 對維拉無能為力的那一張。",
+        "## 埃梅里的聖誕禮物，和一套還在自我爭辯的制度",
+        "埃梅里最後笑得出來，把這場勝利稱為「我的聖誕節」：球隊十人應戰守住兩球領先，不敗紀錄繼續延續。但這一晚也給新的第二張黃牌覆核制度留下一個尷尬的問題：一套系統能把球員從一張錯誤的直紅中救回來，卻救不了吃下偏軟第二張黃牌的人，除非那連犯規都算不上——這樣的晚上還會重演，一個決定在眾目睽睽下被修正，另一個只能靠門檻來辯護。維拉帶著三分回家，至於哪張紅牌才是真正的錯誤，這場爭論會跟著其他所有人一起上路。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?",
+        "十分钟内，裁判两次掏出红牌，最后只有一张站得住脚。这就是阿斯顿维拉周一客场之夜的奇特算术：他们 2 比 0 击败切尔西，阿利松上半场梅开二度，联赛不败推进到 12 场，本该是属于进球者的一晚；结果下半场变成一场裁判判罚研讨会，维拉以十人应战踢完比赛，两边教练席还先后觉得自己被判罚亏待。",
+        "## 戈麦斯那张掏得太快的第二张黄牌",
+        "第一个爆点出现在第 55 分钟。戈麦斯上半场尾段才因拉扯埃斯特旺吃了一张黄牌，下半场他推了凯塞多一把，主裁判约翰・布鲁克斯几乎毫不迟疑地亮出第二张黄牌。没有停顿、没有衡量情境，也看不出他意识到这张牌的代价是直接把人罚下场。队长麦金赛后直言，那个动作根本不值得第二张黄牌，更质疑裁判出手的速度；评论员的批评更不留情：卡拉格认为布鲁克斯可能一瞬间忘了戈麦斯已经身背一张黄牌，内维尔则说那次判罚太软，完全够不上第二张黄牌的程度。",
+        "仓促之所以更刺人，是因为几乎没有挽回的路。过去第二张黄牌不在 VAR 的审查范围内，今夏规则虽然改了，介入门槛却被刻意设得极高：按照科里纳的指引，只有在那个动作连犯规都算不上时，VAR 才能出手。一次“只是偏软”的推人，跨不过那道门槛。埃梅里起初对自家球员大发雷霆，看完回放后却改了口，说第二张黄牌并非不可避免、判罚并不公平——一位主帅，替自己的中场向一个无人能复核的决定喊冤。",
+        "## 阿利松的直红，最后变成一次绊倒",
+        "不到十分钟，混乱又倒向另一边。梅开二度的阿利松滑铲查瓦里亚，布鲁克斯直接出示红牌，理由是严重犯规。这一次 VAR 能介入，建议主裁判到场边看回放；布鲁克斯回来后向全场说明，那是一次绊倒、不是严重犯规，红牌改判黄牌。联赛的比赛中心补充，阿利松的鞋钉并未踢进对方腿部，只是绊倒动作；卡拉格也同意，接触点是膝盖而不是脚。这个区别很关键：规则对严重犯规的定义，是铲球或争抢危及对手安全，或使用过度力量与粗暴动作。一次笨拙的绊倒，就算全速看起来很吓人，仍属于完全不同的类别。",
+        "切尔西主帅哈维・阿隆索对这次介入相当不满，用一句“今晚注定不是我们的”为整场比赛下了注脚。他的球队此前已有两粒进球在 VAR 检查后因越位被取消，两次判罚看起来都正确——判得没错，却一再提醒所有人，科技整晚都在用精确的小刻度决定切尔西的命运，而最可能帮到他们的那一次判罚，偏偏是 VAR 对维拉无能为力的那一张。",
+        "## 埃梅里的圣诞礼物，和一套还在自我争辩的制度",
+        "埃梅里最后笑得出来，把这场胜利称为“我的圣诞节”：球队十人应战守住两球领先，不败纪录继续延续。但这一晚也给新的第二张黄牌复核制度留下一个尴尬的问题：一套系统能把球员从一张错误的直红中救回来，却救不了吃下偏软第二张黄牌的人，除非那连犯规都算不上——这样的晚上还会重演，一个决定在众目睽睽下被修正，另一个只能靠门槛来辩护。维拉带着三分回家，至于哪张红牌才是真正的错误，这场争论会跟着其他所有人一起上路。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/9407020/"
   },
   {
     "slug": "exclusive-matchbook-partner-gains-cftc-approval-for-us-predictions-l",
@@ -830,9 +855,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-21",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/31160152/pexels-photo-31160152/free-photo-of-vibrant-football-match-at-night-stadium.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/34862859/pexels-photo-34862859.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://sbcnews.co.uk/technology/2026/12/21/matchbook-us-launch/",
     "sourceName": "SBC News",
@@ -840,9 +865,9 @@ window.ARTICLES_DATA = [
       "sports-betting"
     ],
     "title": {
-      "en": "Exclusive: Matchbook partner gains CFTC approval for US predictions launch",
-      "zh-TW": "Exclusive: Matchbook partner gains CFTC approval for US predictions launch",
-      "zh-CN": "Exclusive: Matchbook partner gains CFTC approval for US predictions launch"
+      "en": "Matchbook partner gains CFTC approval for US predictions launch",
+      "zh-CN": "Matchbook 合作伙伴拿下 CFTC 批准，美国预测市场大门打开",
+      "zh-TW": "Matchbook 夥伴拿下 CFTC 核准，美國預測市場大門打開"
     },
     "kicker": {
       "en": "LATEST",
@@ -850,24 +875,49 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Matchbook has secured the key regulatory approval it needs to achieve its long-held goal of launching in the US prediction markets sector, SBC News can reveal. The company’s US partner, RSBIX, has been granted designation as a Designated Contract Market (DCM)...",
-      "zh-TW": "Matchbook has secured the key regulatory approval it needs to achieve its long-held goal of launching in the US prediction markets sector, SBC News can reveal. The company’s US partner, RSBIX, has been granted designation as a Designated Contract Market (DCM)...",
-      "zh-CN": "Matchbook has secured the key regulatory approval it needs to achieve its long-held goal of launching in the US prediction markets sector, SBC News can reveal. The company’s US partner, RSBIX, has been granted designation as a Designated Contract Market (DCM)..."
+      "en": "Kalshi is valued at $40bn and Polymarket at $22bn. Now Matchbook, a betting-exchange operator since 2004, has the federal approval it needs to join them in US prediction markets through its partner RSBIX.",
+      "zh-CN": "Kalshi 估值 400 亿美元、Polymarket 220 亿美元。如今自 2004 年就经营投注交易所的 Matchbook，通过合作伙伴 RSBIX 拿下进军美国预测市场所需的联邦批准。",
+      "zh-TW": "Kalshi 估值 400 億美元、Polymarket 220 億美元。如今自 2004 年就經營投注交易所的 Matchbook，透過夥伴 RSBIX 拿下進軍美國預測市場所需的聯邦核准。"
     },
     "body": {
       "en": [
-        "Matchbook has secured the key regulatory approval it needs to achieve its long-held goal of launching in the US prediction markets sector, SBC News can reveal. The company’s US partner, RSBIX, has been granted designation as a Designated Contract Market (DCM) by the Commodity Futures Trading Commission (CFTC). Matchbook has been preparing for a launch […]",
+        "Kalshi carries a $40bn valuation built largely on its US operations. Polymarket, its great rival, is valued at $22bn and chasing more. This week the queue behind them moved. Matchbook, an Alderney firm that has run a betting exchange in the UK and Ireland since 2004, has secured the federal approval it needs to enter American prediction markets, after its US partner RSBIX was granted designation as a Designated Contract Market by the Commodity Futures Trading Commission.",
+        "## What the DCM designation actually unlocks",
+        "The designation is the key that fits the lock. It enables Matchbook and RSBIX to launch exchange technology for US prediction markets, a sector growing at speed precisely where gaming and financial trading blur into one another. For Matchbook this is not a speculative side project: the company began building a prediction-market platform inside its partner-facing division in December 2025, and making that ambition real has been its main driving force through 2026, alongside the acquisition of fellow legacy exchange Betdaq in October. Chief executive Ronan McDonagh called US entry the company's biggest focus in September, and described it at a summit in Lisbon as \"unquestionably the biggest thing for Matchbook for the next year to 18 months.\"",
+        "McDonagh is also candid about the spillover he expects at home. The American market, he said, is \"such a beast\" that Matchbook will have to attack it properly — but word travelling back to the UK that the firm is moving into the US should bring an incremental benefit there too. For an exchange brand, liquidity attracts liquidity, and a US launch signals as much to existing partners as it earns. RSBIX chief executive Richard Laughton, for his part, kept the detail under wraps, saying the duo will share their plans in due course.",
+        "## Exchange DNA in a market built by newcomers",
+        "Matchbook's pitch rests on pedigree. Prediction markets are, at their core, exchanges — buyers and sellers matched on the price of an outcome — and Matchbook has operated that machinery, with real-money punters on both sides of the book, for more than two decades. McDonagh's claim is that the firm has built an exchange engine that performs at scale, with the compliance and regulatory discipline to run it in highly regulated markets. The company has not been idle while waiting for the green light either: the approval follows a white-label deal with ADI Predicstreet, the official prediction-market partner of the 2026 World Cup, showcasing its technology on the sport's biggest stage.",
+        "## The courtroom hanging over every launch",
+        "None of this removes the sector's central uncertainty. Breaking the Kalshi–Polymarket duopoly would be hard enough on commercial terms alone; doing it while state regulators and prediction platforms fight through the courts is harder. Both sides have now asked the US Supreme Court to settle whether sports event contracts — products that let users trade, or bet, on sporting outcomes — amount to gambling or not. That question decides which rulebook governs the industry — state gaming law or federal derivatives oversight.",
+        "Matchbook, notably, chose to walk in anyway. The DCM designation converts years of preparation into a product that can actually be switched on, with Betdaq and the World Cup deal adding scale on other fronts. Whether exchange heritage counts for much against two rivals valued in the tens of billions is the commercial question; whether the courts let the category keep its current shape is the legal one. Matchbook has just bought itself a seat at both tables.",
         "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/technology/2026/12/21/matchbook-us-launch/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
       ],
       "zh-TW": [
-        "Matchbook has secured the key regulatory approval it needs to achieve its long-held goal of launching in the US prediction markets sector, SBC News can reveal. The company’s US partner, RSBIX, has been granted designation as a Designated Contract Market (DCM) by the Commodity Futures Trading Commission (CFTC). Matchbook has been preparing for a launch […]",
+        "Kalshi 靠著美國業務撐起 400 億美元估值，頭號對手 Polymarket 估值 220 億美元，還在往上追。這兩個數字，解釋了為何後面排著長隊——這週，隊伍往前動了一格。Matchbook 是設在奧爾德尼、從 2004 年就在英國與愛爾蘭經營投注交易所的老牌業者，如今它的美國夥伴 RSBIX 獲得商品期貨交易委員會（CFTC）授予的「指定合約市場」資格，進軍美國預測市場所需的聯邦核准正式到手。",
+        "## 指定合約市場資格，到底打開了什麼",
+        "這張資格就是開鎖的鑰匙。它讓 Matchbook 與 RSBIX 能把交易所技術帶進美國預測市場——一個成長飛快、卻正好卡在博弈與金融交易模糊地帶的產業。對 Matchbook 而言，這不是試水溫的副業：公司 2025 年 12 月就開始在企業服務部門內打造預測市場平台，讓這個計畫成真，是它 2026 年最主要的推進力，同年 10 月還收購了另一家老牌交易所 Betdaq。執行長羅南・麥克多納 9 月時便說，進入美國是公司最大的焦點；在里斯本的一場峰會上，他更形容這是「毫無疑問，未來一年到一年半內 Matchbook 最重要的一件事」。",
+        "麥克多納也不諱言他期待的外溢效應。他說美國市場是「一頭巨獸」，Matchbook 必須全力進攻；但消息傳回英國、讓人知道公司正在進軍美國，對本土業務也會有額外加分。對交易所品牌來說，這種光環邏輯很實際：流動性會吸引流動性，美國上線既是新的收入來源，也是給既有客戶與合作夥伴的一次表態。RSBIX 執行長理查・勞頓則把細節先收著，只說雙方會在適當時機公布計畫。",
+        "## 新玩家主導的市場，來了一個交易所老手",
+        "Matchbook 的賣點是血統。預測市場的本質就是交易所——買賣雙方就某個結果的價格撮合成交——而 Matchbook 運轉這套機制、讓真金白銀的玩家站在盤口兩邊，已經超過二十年。麥克多納的說法是，公司打造的交易所引擎能在大規模下穩定運作，並具備在高度監管市場營運所需的合規與監管紀律。等待綠燈期間公司也沒閒著：這次核准之前，Matchbook 已與 2026 年世界盃官方預測市場合作夥伴 ADI Predicstreet 簽下白牌合作，讓自家技術能在這項運動最大的舞台上亮相。",
+        "## 每一次上線頭上，都懸著一場官司",
+        "不過，這些都消除不了產業最核心的不確定性。光是商業上要打破 Kalshi 與 Polymarket 的雙頭壟斷就夠難了，還得在各州監管機關與預測平台對簿公堂的背景下進行，難度更高。雙方如今都已請求美國最高法院裁決：體育事件合約——讓使用者就比賽結果交易、或者說下注的產品——到底算不算博弈。這個分類問題決定了整個產業適用哪一套規則，是各州的博弈法規，還是聯邦的衍生品監管；每一家新進業者，實際上都是在法律地基還沒吵完的市場裡上線。",
+        "值得注意的是，Matchbook 還是選擇走了進去。指定合約市場資格把多年的準備變成一個真的能啟動的產品，而收購 Betdaq 加上世界盃白牌合作，顯示這家公司正同時在多條戰線累積規模。交易所的資歷，在兩家估值數百億美元的對手面前值多少，是商業問題；法院會不會讓這個品類維持現在的形狀，是法律問題。Matchbook 剛替自己在兩張桌子上都買了一個座位。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/technology/2026/12/21/matchbook-us-launch/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Matchbook has secured the key regulatory approval it needs to achieve its long-held goal of launching in the US prediction markets sector, SBC News can reveal. The company’s US partner, RSBIX, has been granted designation as a Designated Contract Market (DCM) by the Commodity Futures Trading Commission (CFTC). Matchbook has been preparing for a launch […]",
+        "Kalshi 靠着美国业务撑起 400 亿美元估值，头号对手 Polymarket 估值 220 亿美元，还在往上追。这两个数字，解释了为何后面排着长队——这周，队伍往前动了一格。Matchbook 是设在奥尔德尼、从 2004 年就在英国与爱尔兰经营投注交易所的老牌业者，如今它的美国合作伙伴 RSBIX 获得商品期货交易委员会（CFTC）授予的“指定合约市场”资格，进军美国预测市场所需的联邦批准正式到手。",
+        "## 指定合约市场资格，到底打开了什么",
+        "这张资格就是开锁的钥匙。它让 Matchbook 与 RSBIX 能把交易所技术带进美国预测市场——一个增长飞快、却正好卡在博弈与金融交易模糊地带的产业。对 Matchbook 而言，这不是试水温的副业：公司 2025 年 12 月就开始在企业服务部门内打造预测市场平台，让这个计划成真，是它 2026 年最主要的推进力，同年 10 月还收购了另一家老牌交易所 Betdaq。首席执行官罗南・麦克多纳 9 月时便说，进入美国是公司最大的焦点；在里斯本的一场峰会上，他更形容这是“毫无疑问，未来一年到一年半内 Matchbook 最重要的一件事”。",
+        "麦克多纳也不讳言他期待的外溢效应。他说美国市场是“一头巨兽”，Matchbook 必须全力进攻；但消息传回英国、让人知道公司正在进军美国，对本土业务也会有额外加分。对交易所品牌来说，这种光环逻辑很实际：流动性会吸引流动性，美国上线既是新的收入来源，也是给既有客户与合作伙伴的一次表态。RSBIX 首席执行官理查・劳顿则把细节先收着，只说双方会在适当时机公布计划。",
+        "## 新玩家主导的市场，来了一个交易所老手",
+        "Matchbook 的卖点是血统。预测市场的本质就是交易所——买卖双方就某个结果的价格撮合成交——而 Matchbook 运转这套机制、让真金白银的玩家站在盘口两边，已经超过二十年。麦克多纳的说法是，公司打造的交易所引擎能在大规模下稳定运作，并具备在高度监管市场运营所需的合规与监管纪律。等待绿灯期间公司也没闲着：这次批准之前，Matchbook 已与 2026 年世界杯官方预测市场合作伙伴 ADI Predicstreet 签下白标合作，让自家技术能在这项运动最大的舞台上亮相。",
+        "## 每一次上线头上，都悬着一场官司",
+        "不过，这些都消除不了产业最核心的不确定性。光是商业上要打破 Kalshi 与 Polymarket 的双头垄断就够难了，还得在各州监管机构与预测平台对簿公堂的背景下进行，难度更高。双方如今都已请求美国最高法院裁决：体育事件合约——让用户就比赛结果交易、或者说下注的产品——到底算不算博弈。这个分类问题决定了整个产业适用哪一套规则，是各州的博弈法规，还是联邦的衍生品监管；每一家新进业者，实际上都是在法律地基还没吵完的市场里上线。",
+        "值得注意的是，Matchbook 还是选择走了进去。指定合约市场资格把多年的准备变成一个真的能启动的产品，而收购 Betdaq 加上世界杯白标合作，显示其正多线积累规模。交易所的资历，在两家估值数百亿美元的对手面前值多少，是商业问题；法院会不会让这个品类维持现在的形状，是法律问题。Matchbook 刚替自己在两张桌子上都买了一个座位。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/technology/2026/12/21/matchbook-us-launch/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/34862859/"
   },
   {
     "slug": "customising-fan-support-how-gg-bet-is-bridging-the-distance-between-",
@@ -875,9 +925,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-21",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/14317218/pexels-photo-14317218.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/21939229/pexels-photo-21939229.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://sbcnews.co.uk/esports-fantasy/2026/12/21/gg-bet-fan-support/",
     "sourceName": "SBC News",
@@ -885,9 +935,9 @@ window.ARTICLES_DATA = [
       "sports-betting"
     ],
     "title": {
-      "en": "Customising fan support. how GG.BET is bridging the distance between fans and their favourite teams via GG.FAN",
-      "zh-TW": "Customising fan support. how GG.BET is bridging the distance between fans and their favourite teams via GG.FAN",
-      "zh-CN": "Customising fan support. how GG.BET is bridging the distance between fans and their favourite teams via GG.FAN"
+      "en": "Customising fan support: how GG.BET is bridging the distance between fans and their favourite teams",
+      "zh-CN": "球迷忠诚度靠投注次数换？GG.FAN 把赞助做成一场会员游戏",
+      "zh-TW": "球迷忠誠度用下注次數換？GG.FAN 把贊助做成一場會員遊戲"
     },
     "kicker": {
       "en": "LATEST",
@@ -895,24 +945,55 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Sergii Mishchenko, CEO of GGBET UA, shares his perspective on how brands can go beyond traditional sponsorship to build long-term relationships with sports communities. Every fan has their own way of showing their support for a team, whether it be attending...",
-      "zh-TW": "Sergii Mishchenko, CEO of GGBET UA, shares his perspective on how brands can go beyond traditional sponsorship to build long-term relationships with sports communities. Every fan has their own way of showing their support for a team, whether it be attending...",
-      "zh-CN": "Sergii Mishchenko, CEO of GGBET UA, shares his perspective on how brands can go beyond traditional sponsorship to build long-term relationships with sports communities. Every fan has their own way of showing their support for a team, whether it be attending..."
+      "en": "GG.BET's Ukrainian loyalty programme GG.FAN rewards bets on sponsored teams with coins, status levels and signed jerseys. The design is clever community marketing, but it also ties the idea of being a 'Gold Fan' directly to how often someone bets.",
+      "zh-CN": "GG.BET 在乌克兰推出的 GG.FAN，让球迷投注赞助球队的比赛积攒金币、升级并兑换签名球衣。这套社群运营设计确实聪明，但“金牌球迷”的身份，说到底是用投注次数换来的。",
+      "zh-TW": "GG.BET 在烏克蘭推出的 GG.FAN，讓球迷下注贊助球隊的比賽累積金幣、升等並兌換簽名球衣。這套社群經營設計確實聰明，但「金牌球迷」的身分，說到底是用下注次數換來的。"
     },
     "body": {
       "en": [
-        "Sergii Mishchenko, CEO of GGBET UA, shares his perspective on how brands can go beyond traditional sponsorship to build long-term relationships with sports communities. Every fan has their own way of showing their support for a team, whether it be attending their favorite team’s matches and traveling to different cities and countries to do so, […]",
+        "A jersey with a player's name on the back, a train ride to an away match, a drawer of old tickets kept long after the scores are forgotten — supporting a team is built out of small rituals. Clubs and sponsors increasingly want those rituals to continue on days when there is no match. That thinking sits behind GG.FAN, a loyalty programme launched in Ukraine by GG.BET and described by Sergii Mishchenko, chief executive of its Ukrainian arm, as going beyond traditional sponsorship.",
+        "The programme covers the teams GG.BET sponsors there: FC Polissya and FC Dynamo Kyiv, Ukraine's men's and women's national basketball teams, and the GGBET Basketball Super League. Fans dress their gaming profiles in team colours, collect virtual coins and climb status levels — a structure borrowing from NBA ID's badges and challenges and Manchester City's Cityzens membership. The difference is how progress is earned.",
+        "## Coins only for bets at odds of 1.75 or higher",
+        "Users earn coins by betting at odds of 1.75 or higher on matches involving those sponsored teams. Coins buy profile frames, avatars and fan badges in team themes, including digital avatars of real partner-team players made for the programme. At the physical end of the catalogue sit signed jerseys, match tickets and fan boxes.",
+        "As community design, that is neat: the reward marks you out as a supporter of a particular club, and the prizes fans most want sit at the top. But the entry ticket is unmistakable. Attending a match, joining a supporters' club or answering a quiz earns nothing. The only stated route in is a qualifying bet.",
+        "## Bronze at 25 bets, Gold at 100",
+        "Twenty-five bets on a favourite team's matches unlock Bronze Fan status and 10,000 extra coins; Silver follows at 50 bets, Gold at 100, each with its badge and more coins. Mishchenko presents the ladder as a way to track progress, compete and show belonging — and visible levels are exactly what loyalty programmes have trained audiences to chase.",
+        "Yet the ladder measures one thing only. A supporter who travels to every away game but never bets stays at the bottom; a customer who places a hundred small bets on Dynamo Kyiv becomes, in the programme's vocabulary, a Gold Fan. Loyalty here is not attendance or years of support. It is betting volume, counted — a familiar operator metric dressed in the language of fandom, offered to national-team supporters as well as club fans.",
+        "## Signing sessions, a CS2 showmatch and a fashion project",
+        "GG.FAN sits inside a wider strategy that is more inventive than a logo on a shirt: signing sessions with NAVI and Team Vitality players at esports tournaments, Community Watch events for watching NAVI together, and Match of LeGGends, a CS2 showmatch where NAVI and Dynamo Kyiv players were teammates rather than opponents. With Polissya, Code of the Pack had male and female players model looks built around the match jersey, alongside stories about their shirt numbers, rituals and superstitions.",
+        "For clubs, the attraction is a channel that keeps supporters engaged between matches; for the brand, loyalty that feels like belonging. Both readings of GG.FAN are true at once: a playful way to wear your allegiance inside a betting account, and a definition of the most loyal fan as the one who bets most often. Bridge or turnstile — it depends which side of the counter you stand on.",
         "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/esports-fantasy/2026/12/21/gg-bet-fan-support/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
       ],
       "zh-TW": [
-        "Sergii Mishchenko, CEO of GGBET UA, shares his perspective on how brands can go beyond traditional sponsorship to build long-term relationships with sports communities. Every fan has their own way of showing their support for a team, whether it be attending their favorite team’s matches and traveling to different cities and countries to do so, […]",
+        "背後印著球員名字的球衣、搭車去另一座城市看客場、抽屜裡捨不得丟的舊票根——支持一支球隊，就是由這些小儀式堆起來的。球會與贊助商越來越希望，沒有比賽的日子裡這些儀式也不要停。GG.BET 在烏克蘭推出的球迷忠誠計畫 GG.FAN 正是出於這種想法；其烏克蘭業務執行長 Sergii Mishchenko 把它形容為超越傳統贊助的做法。",
+        "計畫涵蓋 GG.BET 在當地贊助的隊伍：FC Polissya、FC Dynamo Kyiv、烏克蘭男籃與女籃國家隊，以及 GGBET 籃球超級聯賽。球迷能把遊戲個人檔案換上球隊主題、累積虛擬金幣、攀升球迷等級，架構借用了 NBA ID 的徽章挑戰與曼城 Cityzens 會員制。真正的差別，在於進度怎麼賺。",
+        "## 賠率 1.75 以上的下注才有金幣",
+        "用戶在這些贊助球隊的比賽下注、賠率達 1.75 或以上，就能獲得金幣。金幣可兌換球隊主題的個人檔案邊框、頭像與球迷徽章，包括專為計畫製作的合作球隊真人球員數位頭像；實體獎品則有簽名球衣、比賽門票與球迷禮盒。",
+        "作為社群設計，這很聰明：獎勵能標示你屬於哪支球隊，球迷最想要的獎品放在兌換清單高處。但入場券也寫得明明白白——去現場看球、加入球迷會、參加問答，都沒有金幣。公開說明的唯一路徑，是一注符合條件的投注。",
+        "## 25 注銅牌，100 注金牌",
+        "在支持球隊的比賽下注 25 次，解鎖「銅牌球迷」與額外 10,000 枚金幣；50 次銀牌、100 次金牌，各有徽章與更多金幣。Mishchenko 認為這座階梯能讓球迷追蹤進度、彼此競爭、展示歸屬感——而看得見的等級，正是忠誠計畫多年來訓練觀眾追逐的東西。",
+        "但這座階梯只量測一件事。場場客場都到、卻從不下注的球迷永遠在最底層；在 Dynamo Kyiv 的比賽下了 100 注小額投注的客戶，依計畫的詞彙就成了「金牌球迷」。這裡的忠誠不是出席，也不是支持的年資，而是被數出來的下注量——一個業者熟悉的指標，穿上了球迷身分的語言，還同時遞給俱樂部與國家隊的支持者。",
+        "## 簽名會、CS2 表演賽與時裝企劃",
+        "GG.FAN 屬於一套比把商標印上球衣更有想像力的策略：大型電競賽事的 NAVI 與 Team Vitality 球員簽名會、一起看 NAVI 比賽的 Community Watch，以及 Match of LeGGends CS2 表演賽——NAVI 與 Dynamo Kyiv 的球員在那裡是隊友，不是對手。它與 Polissya 合作的 Code of the Pack，則讓男女球員以比賽球衣為核心穿出個人造型，並分享背號故事、儀式與迷信。",
+        "對球會而言，吸引力是多了一個在比賽之間維持球迷熱度的管道；對品牌而言，是讓忠誠感覺像歸屬感。GG.FAN 的兩種解讀同時成立：它讓人在投注帳戶裡好玩地亮出立場，也把最忠誠的球迷定義為下注最頻繁的人。是橋還是收費閘門，取決於你站在櫃檯哪一邊。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/esports-fantasy/2026/12/21/gg-bet-fan-support/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Sergii Mishchenko, CEO of GGBET UA, shares his perspective on how brands can go beyond traditional sponsorship to build long-term relationships with sports communities. Every fan has their own way of showing their support for a team, whether it be attending their favorite team’s matches and traveling to different cities and countries to do so, […]",
+        "背后印着球员名字的球衣、坐车去另一座城市看客场、抽屉里舍不得扔的旧票根——支持一支球队，就是由这些小仪式堆起来的。俱乐部与赞助商越来越希望，没有比赛的日子里这些仪式也不要停。GG.BET 在乌克兰推出的球迷忠诚计划 GG.FAN 正是出于这种想法；其乌克兰业务首席执行官 Sergii Mishchenko 把它形容为超越传统赞助的做法。",
+        "计划涵盖 GG.BET 在当地赞助的队伍：FC Polissya、FC Dynamo Kyiv、乌克兰男篮与女篮国家队，以及 GGBET 篮球超级联赛。球迷能把游戏个人资料换上球队主题、积攒虚拟金币、攀升球迷等级，架构借用了 NBA ID 的徽章挑战与曼城 Cityzens 会员制。真正的差别，在于进度怎么赚。",
+        "## 赔率 1.75 以上的投注才有金币",
+        "用户在这些赞助球队的比赛投注、赔率达 1.75 或以上，就能获得金币。金币可兑换球队主题的个人资料边框、头像与球迷徽章，包括专为计划制作的合作球队真人球员数字头像；实物奖品则有签名球衣、比赛门票与球迷礼盒。",
+        "作为社群设计，这很聪明：奖励能标示你属于哪支球队，球迷最想要的奖品放在兑换清单高处。但入场券也写得明明白白——去现场看球、加入球迷会、参加问答，都没有金币。公开说明的唯一路径，是一注符合条件的投注。",
+        "## 25 注铜牌，100 注金牌",
+        "在支持球队的比赛投注 25 次，解锁“铜牌球迷”与额外 10,000 枚金币；50 次银牌、100 次金牌，各有徽章与更多金币。Mishchenko 认为这座阶梯能让球迷追踪进度、彼此竞争、展示归属感——而看得见的等级，正是忠诚计划多年来训练观众追逐的东西。",
+        "但这座阶梯只量测一件事。场场客场都到、却从不投注的球迷永远在最底层；在 Dynamo Kyiv 的比赛下了 100 注小额投注的客户，按计划的词汇就成了“金牌球迷”。这里的忠诚不是出席，也不是支持的年资，而是被数出来的投注量——一个运营商熟悉的指标，穿上了球迷身份的语言，还同时递给俱乐部与国家队的支持者。",
+        "## 签名会、CS2 表演赛与时装企划",
+        "GG.FAN 属于一套比把商标印上球衣更有想象力的策略：大型电竞赛事的 NAVI 与 Team Vitality 球员签名会、一起看 NAVI 比赛的 Community Watch，以及 Match of LeGGends CS2 表演赛——NAVI 与 Dynamo Kyiv 的球员在那里是队友，不是对手。它与 Polissya 合作的 Code of the Pack，则让男女球员以比赛球衣为核心穿出个人造型，并分享号码故事、仪式与迷信。",
+        "对俱乐部而言，吸引力是多了一个在比赛之间维持球迷热度的渠道；对品牌而言，是让忠诚感觉像归属感。GG.FAN 的两种解读同时成立：它让人在投注账户里好玩地亮出立场，也把最忠诚的球迷定义为投注最频繁的人。是桥还是收费闸门，取决于你站在柜台哪一边。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/esports-fantasy/2026/12/21/gg-bet-fan-support/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/21939229/"
   },
   {
     "slug": "dutch-authorities-thwart-500-000-illegal-gambling-payment",
@@ -920,9 +1001,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-21",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/24643920/pexels-photo-24643920.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/38340539/pexels-photo-38340539.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://sbcnews.co.uk/social-responsibility/2026/12/21/dutch-illegal-gambling/",
     "sourceName": "SBC News",
@@ -931,8 +1012,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Dutch authorities thwart €500,000 illegal gambling payment",
-      "zh-TW": "Dutch authorities thwart €500,000 illegal gambling payment",
-      "zh-CN": "Dutch authorities thwart €500,000 illegal gambling payment"
+      "zh-CN": "伪装成礼品卡生意：荷兰拦下 50 万欧元非法赌博款项",
+      "zh-TW": "偽裝成禮品卡生意：荷蘭攔下 50 萬歐元非法賭博款項"
     },
     "kicker": {
       "en": "LATEST",
@@ -940,24 +1021,49 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Dutch gambling regulator Kansspelautoriteit (KSA) has seized €500,000 (£419,000) in digital funds branded as a payment to an illegal gambling operator. According to the authority, the infringements were unveiled following a recent investigation into the...",
-      "zh-TW": "Dutch gambling regulator Kansspelautoriteit (KSA) has seized €500,000 (£419,000) in digital funds branded as a payment to an illegal gambling operator. According to the authority, the infringements were unveiled following a recent investigation into the...",
-      "zh-CN": "Dutch gambling regulator Kansspelautoriteit (KSA) has seized €500,000 (£419,000) in digital funds branded as a payment to an illegal gambling operator. According to the authority, the infringements were unveiled following a recent investigation into the..."
+      "en": "A €500,000 payment dressed up as a gift-card business was frozen and seized before it reached Latvia — a small sum next to a €37m penalty that remains uncollected, and a lesson in where enforcement actually bites.",
+      "zh-CN": "一笔伪装成礼品卡生意的 50 万欧元款项，在抵达拉脱维亚之前被冻结没收。相较于那笔至今收不到的 3,700 万欧元罚款，这笔钱不大，却点出了执法真正咬得住的地方。",
+      "zh-TW": "一筆偽裝成禮品卡生意的 50 萬歐元款項，在抵達拉脫維亞之前被凍結沒收。相較於那筆至今收不到的 3,700 萬歐元罰款，這筆錢不大，卻點出了執法真正咬得住的地方。"
     },
     "body": {
       "en": [
-        "Dutch gambling regulator Kansspelautoriteit (KSA) has seized €500,000 (£419,000) in digital funds branded as a payment to an illegal gambling operator. According to the authority, the infringements were unveiled following a recent investigation into the financial activity and transactions linked to gambling websites unlicensed in the Netherlands and owned by Costa Rica-based EOD Code SRL. […]",
+        "On paper it was a gift-card business. In reality, Dutch gambling regulator Kansspelautoriteit (KSA) concluded, the €500,000 moving out of a Dutch bank account towards a party in Latvia was a payment tied to illegal gambling — and this time, the money never arrived. The KSA froze the single transaction before it was fully processed, then seized the digital funds, worth about £419,000, with the full cooperation of the Dutch payments provider handling it.",
+        "## One payment, frozen mid-journey to Latvia",
+        "The seizure grew out of an investigation into the financial activity around gambling websites unlicensed in the Netherlands and owned by EOD Code SRL, a company based in Costa Rica. The structure is familiar: a Dutch account holder, a recipient in another jurisdiction, and a respectable front — a supposed gift-card company — wrapped around the transfer to slip past gambling-payment checks. What made the intervention possible was timing. Because the KSA moved before processing completed, and because the payments provider cooperated fully, the funds could be stopped as a transaction rather than chased afterwards as a debt.",
+        "## €500,000 seized, €37m still on paper",
+        "Set against EOD Code's history with the regulator, half a million euros is small change. In October the company was issued a €37m penalty for illegal gambling — a headline figure that, as of this seizure, remains uncollected. That contrast is the real story here. Financial penalties handed to offshore operators by gambling regulators are rarely, if ever, actually claimed. Companies ignore them, or declare bankruptcy and obtain a fresh licence under a different name, often in island jurisdictions not famous for the rigour of their licensing standards. The individuals behind such firms are harder still to reach, hidden behind networks of businesses, faceless by design. A €37m fine against such an entity is a press release with a number attached.",
+        "That is not a Dutch failure in particular; it is the structural limit of enforcement against operators who deliberately place themselves beyond the regulator's reach, even inside established markets such as the European Union's. Licences can be refused, websites blocked, penalties announced — but the money, the people and the corporate shells all sit somewhere else. Operators keep their contact with the regulated market minimal and deniable: a front company here, a payment route there.",
+        "## Why the payments chain is the lever that works",
+        "Which is why the payments chain keeps emerging as one of the few reliable options regulators have. An illegal operator can ignore a fine, but it cannot run a business without moving money — collecting deposits, paying suppliers, shifting profits out. Every one of those movements has to pass through banks and payment providers who do have something to lose in the regulated market, and who can be required, persuaded or obliged to look closer. The catch, as this case shows, is coordination: the lever only works when governments, regulators and the finance sector pull together, and when intelligence about a suspicious flow arrives before the transaction completes, not after.",
+        "The KSA's €500,000 will not dent EOD Code the way a collected €37m would. But money seized is money the black market actually loses, which is more than can be said for the penalty still sitting uncollected on the regulator's books. For enforcement agencies watching offshore operators shrug off ever-larger fines, the lesson of the gift-card payment is a practical one: stop chasing the company you cannot reach, and start intercepting the money you can.",
         "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/social-responsibility/2026/12/21/dutch-illegal-gambling/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
       ],
       "zh-TW": [
-        "Dutch gambling regulator Kansspelautoriteit (KSA) has seized €500,000 (£419,000) in digital funds branded as a payment to an illegal gambling operator. According to the authority, the infringements were unveiled following a recent investigation into the financial activity and transactions linked to gambling websites unlicensed in the Netherlands and owned by Costa Rica-based EOD Code SRL. […]",
+        "帳面上，那是一家禮品卡公司。荷蘭博弈監管機關 Kansspelautoriteit（KSA）調查後的結論卻是：那筆從荷蘭銀行帳戶流出、目的地是拉脫維亞某方的 50 萬歐元，是與非法賭博有關的款項——而這一次，錢沒有抵達。KSA 趕在交易完全處理完成之前將它凍結，隨後在經手這筆款項的荷蘭支付業者全力配合下，把這筆約合 41.9 萬英鎊的數位資金正式沒收。",
+        "## 一筆在前往拉脫維亞途中被凍結的款項",
+        "這次沒收源於一項調查，針對的是在荷蘭未獲牌照、由設在哥斯大黎加的 EOD Code SRL 擁有的賭博網站，其背後的金融活動與交易。監管機關描述的架構，在黑市執法裡並不陌生：一端是荷蘭的銀行帳戶持有人，另一端是歐洲另一司法管轄區的收款方，中間再包上一層看似正當的外衣——這次是一家偽裝成禮品卡公司的企業——好繞過賭博款項本應觸發的審查。讓這次攔截成為可能的，是時機。因為 KSA 在處理完成前就出手，加上支付業者全力配合，這筆錢能以「一筆交易」的身分被攔下，而不是事後變成一筆要追討的債。",
+        "## 沒收了 50 萬歐元，3,700 萬還停在紙上",
+        "對照 EOD Code 與監管機關的過往，50 萬歐元只是零頭。今年 10 月，這家公司因非法賭博被開出 3,700 萬歐元的罰款——一個醒目的數字，但直到這次沒收為止，依然一毛錢都沒收到。這個對比才是真正的重點。各國博弈監管機關對境外業者開出的罰款，很少真的收得到。公司要嘛置之不理，要嘛宣告破產、換個名字重新拿一張牌照，而且常選在以審核寬鬆聞名的島嶼司法管轄區。公司背後的人更難追，藏在一層層企業網絡之後，刻意不露臉。對這樣的實體開出 3,700 萬歐元罰單，與其說是懲罰，不如說是一份附上數字的聲明。",
+        "這不是荷蘭獨有的失敗，而是對刻意把自己放在監管觸角之外業者的結構性極限，就算在歐盟這樣成熟的市場也一樣。牌照可以拒發、網站可以封鎖、罰款可以公布——但錢、人和公司空殼全都位在別的地方。每項工具只能作用在與受監管市場接觸的那一部分，而業者早已學會把接觸面壓到最小、推得最乾淨：這裡放一家門面公司，那裡繞一條支付路徑。",
+        "## 為什麼支付鏈是少數真正有效的槓桿",
+        "也因此，支付鏈一再成為監管機關少數可靠的選項。非法業者可以無視罰單，卻不可能不搬錢就做生意——收存款、付供應商、把利潤移出去。每一次資金移動，都得經過在受監管市場裡有東西可失去的銀行與支付業者，而這些機構可以被要求、被說服或被義務驅使去看得更仔細。難處在於協調，這次案件正好說明了這一點：這根槓桿只有在政府、監管機關與金融業一起使力，而且可疑金流的情報在交易完成之前、而不是之後送達時，才推得動。",
+        "KSA 沒收的這 50 萬歐元，對 EOD Code 的打擊遠不及一筆真的收到的 3,700 萬。但被沒收的錢，是黑市實實在在失去的錢，這一點是那筆還躺在監管機關帳上、收不到的罰款比不上的。對看著境外業者對越來越大的罰單聳聳肩的執法單位來說，這筆禮品卡款項給的教訓很實際：別再追那家你碰不到的公司，開始攔截你攔得到的錢。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/social-responsibility/2026/12/21/dutch-illegal-gambling/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Dutch gambling regulator Kansspelautoriteit (KSA) has seized €500,000 (£419,000) in digital funds branded as a payment to an illegal gambling operator. According to the authority, the infringements were unveiled following a recent investigation into the financial activity and transactions linked to gambling websites unlicensed in the Netherlands and owned by Costa Rica-based EOD Code SRL. […]",
+        "账面上，那是一家礼品卡公司。荷兰博弈监管机构 Kansspelautoriteit（KSA）调查后的结论却是：那笔从荷兰银行账户流出、目的地是拉脱维亚某方的 50 万欧元，是与非法赌博有关的款项——而这一次，钱没有抵达。KSA 赶在交易完全处理完成之前将它冻结，随后在经手这笔款项的荷兰支付机构全力配合下，把这笔约合 41.9 万英镑的数字资金正式没收。",
+        "## 一笔在前往拉脱维亚途中被冻结的款项",
+        "这次没收源于一项调查，针对的是在荷兰未获牌照、由设在哥斯达黎加的 EOD Code SRL 拥有的赌博网站，其背后的金融活动与交易。监管机构描述的架构，在黑市执法里并不陌生：一端是荷兰的银行账户持有人，另一端是欧洲另一司法辖区的收款方，中间再包上一层看似正当的外衣——这次是一家伪装成礼品卡公司的企业——好绕过赌博款项本应触发的审查。让这次拦截成为可能的，是时机。因为 KSA 在处理完成前就出手，加上支付机构全力配合，这笔钱能以“一笔交易”的身份被拦下，而不是事后变成一笔要追讨的债。",
+        "## 没收了 50 万欧元，3,700 万还停在纸上",
+        "对照 EOD Code 与监管机构的过往，50 万欧元只是零头。今年 10 月，这家公司因非法赌博被开出 3,700 万欧元的罚款——一个醒目的数字，但直到这次没收为止，依然一分钱都没收到。这个对比才是真正的重点。各国博弈监管机构对境外业者开出的罚款，很少真的收得到。公司要么置之不理，要么宣告破产、换个名字重新拿一张牌照，而且常选在以审核宽松闻名的岛屿司法辖区。公司背后的人更难追，藏在一层层企业网络之后，刻意不露脸。对这样的实体开出 3,700 万欧元罚单，与其说是惩罚，不如说是一份附上数字的声明。",
+        "这不是荷兰独有的失败，而是对刻意把自己放在监管触角之外业者的结构性极限，就算在欧盟这样成熟的市场也一样。牌照可以拒发、网站可以封锁、罚款可以公布——但钱、人和公司空壳全都位在别的地方。每项工具只能作用在与受监管市场接触的那一部分，而业者早已学会把接触面压到最小、推得最干净：这里放一家门面公司，那里绕一条支付路径。",
+        "## 为什么支付链是少数真正有效的杠杆",
+        "也因此，支付链一再成为监管机构少数可靠的选项。非法业者可以无视罚单，却不可能不搬钱就做生意——收存款、付供应商、把利润移出去。每一次资金移动，都得经过在受监管市场里有东西可失去的银行与支付机构，而这些机构可以被要求、被说服或被义务驱使去看得更仔细。难处在于协调，这次案件正好说明了这一点：这根杠杆只有在政府、监管机构与金融业一起使力，而且可疑资金流的情报在交易完成之前、而不是之后送达时，才推得动。",
+        "KSA 没收的这 50 万欧元，对 EOD Code 的打击远不及一笔真的收到的 3,700 万。但被没收的钱，是黑市实实在在失去的钱，这一点是那笔还躺在监管机构账上、收不到的罚款比不上的。对看着境外业者对越来越大的罚单耸耸肩的执法单位来说，这笔礼品卡款项给的教训很实际：别再追那家你碰不到的公司，开始拦截你拦得到的钱。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/social-responsibility/2026/12/21/dutch-illegal-gambling/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/38340539/"
   },
   {
     "slug": "man-city-appeal-hearing-concludes-with-outcome-expected-in-january",
@@ -965,9 +1071,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-21",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/3645005/pexels-photo-3645005.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/30401457/pexels-photo-30401457.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo",
     "sourceName": "BBC Sport",
@@ -975,9 +1081,9 @@ window.ARTICLES_DATA = [
       "sports-betting"
     ],
     "title": {
-      "en": "Man City appeal hearing concludes with outcome expected in January",
-      "zh-TW": "Man City appeal hearing concludes with outcome expected in January",
-      "zh-CN": "Man City appeal hearing concludes with outcome expected in January"
+      "en": "Man City appeal hearing concludes, outcome expected by end of January",
+      "zh-CN": "曼城上诉听证落幕，一月底前宣判：115项指控走到最后一关",
+      "zh-TW": "曼城上訴聽證落幕，一月底前宣判：115項指控走到最後一關"
     },
     "kicker": {
       "en": "LATEST",
@@ -985,24 +1091,55 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.",
-      "zh-TW": "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.",
-      "zh-CN": "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January."
+      "en": "The six-day appeal hearing is over and the panel now has 30 days to rule. If City lose, the original commission reconvenes to decide a sanction.",
+      "zh-CN": "六天上诉听证结束，上诉小组有30天作出裁决。若曼城败诉，原独立委员会将重组，决定处分。",
+      "zh-TW": "六天上訴聽證結束，上訴小組有30天作出裁決。若曼城敗訴，原獨立委員會將重組，決定處分。"
     },
     "body": {
       "en": [
-        "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.",
+        "Thirty days. That is all that now stands between Manchester City and the judgment that could settle the longest financial-rules fight in Premier League history. The club's appeal hearing against an independent commission's verdict has concluded, and under league rules the appeal panel must deliver its decision within that window, with an outcome expected by the end of January. A hearing has ended; a clock has started.",
+        "For City, the wait is unusually binary. Win, and a verdict they call unsafe in law falls away. Lose, and the case moves to a second stage the club has kept at arm's length: the original commission reconvening to decide punishment. There is no middle outcome in which everyone quietly moves on.",
+        "## 115 charges, all but one proven, and £920m in “sham” contracts",
+        "The road to this room began in February 2023, when the Premier League charged City with 115 breaches of its financial rules. The independent commission that heard the case found all but one of those charges proven, covering both the financial breaches themselves and the club's cooperation with the investigation. Most damagingly, it found that some of the club's most powerful figures knew of and approved “sham” contracts that inflated the club's finances by £920 million.",
+        "City have denied wrongdoing throughout, insisting they hold “irrefutable evidence” of their innocence and that the commission's verdict is “unsafe in law”. That is the argument the appeal panel has now spent six days hearing in central London. The panel has three members, appointed by Sir Gary Hickinbottom, chair of the league's independent judicial panel, and its judgment is the next and, on liability, effectively the last word in the process.",
+        "## The £830m question: whose money topped up the sponsors?",
+        "At the heart of the appeal sits a dispute about where sponsorship money really came from. City deny systematically disguising equity funding as sponsorship income, and deny running a disguised funding scheme built on sham contracts. Their case is that the league and the commission got the source of the Abu Dhabi company sponsorship funds wrong: the deals, City say, were topped up by the Abu Dhabi Government, not by the club's owner, Abu Dhabi United Group.",
+        "That extra money amounted to £830 million over nine seasons, and in the commission's 958-page document the club's account of it is labelled the “CPC explanation”, because it involves Abu Dhabi's Crown Prince Court. The commission rejected it outright. The league argued the money came directly from the owner, and the panel described City's explanation as concocted after the fact and raised late in the investigation. Whether that rejection survives appeal is, in substance, what the next 30 days will decide.",
+        "## If the appeal fails, the original panel returns for sanction",
+        "Should the appeal fail and the verdict stand, the file goes back to the people who wrote it. The original commission — Raj Parker, Graeme McPherson KC and David Stern — would reconvene to decide the sanction. That separation matters for how January should be read: the appeal judgment settles whether the breaches stand, not what they cost. Any punishment would be argued and decided in a distinct stage afterwards, and nothing about its form has been decided.",
+        "That is why the case keeps hanging over the league's planning, with clubs, broadcasters and supporters asked to treat seasons as provisional while a process that began in 2023 runs into another January. The deadline at least gives the uncertainty a date: by month's end, City will know whether the verdict has fallen, or whether the three commissioners who wrote it are being called back into the room.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.",
+        "三十天。這是曼城與那份可能為英超史上最漫長財務規則爭議定案的裁決之間，剩下的全部距離。球會針對獨立委員會裁決提出的上訴聽證已經結束，依聯賽規則，上訴小組必須在這段期限內作出決定，結果預計一月底前出爐。一場聽證落幕了，一個倒數計時開始了。",
+        "對曼城而言，這一個月的等待結果異常分明。贏下上訴，那份被球會稱為「在法律上站不住腳」的裁決便隨之倒下；輸掉上訴，案件卻不會就此結束，而是進入球會至今一直設法擋在門外的第二階段——原獨立委員會重組，決定隨之而來的處分。這裡沒有一個讓所有人悄悄翻篇的中間結局。",
+        "## 115項指控僅一項不成立，9.2億英鎊「假合約」成核心",
+        "這條路始於2023年2月，英超當時指控曼城違反財務規則共115項。審理此案的獨立委員會裁定，除一項外其餘全部成立，涵蓋財務違規本身，以及球會對調查的配合程度。最具殺傷力的是，委員會認定球會部分最有權勢的人物知情並批准了「假合約」，藉此把球會財務灌水9.2億英鎊。",
+        "曼城自始至終否認有任何不當行為，堅稱握有證明清白的「無可辯駁證據」，並指委員會的裁決在法律上站不住腳。這正是上訴小組過去六天在倫敦市中心聽取的論點。該小組由三人組成，由聯賽獨立司法小組主席加里・希金博頓爵士委任；它即將作出的裁決，將是責任認定問題上的下一個、實質上也是最後一個定論。",
+        "## 8.3億英鎊之問：贊助金到底是誰補上的？",
+        "上訴的核心，是一場關於贊助資金真正來源的爭論。曼城否認有系統地把股權注資偽裝成贊助收入，也否認以假合約運作一套隱藏注資的安排。球會的主張是，聯賽與委員會弄錯了阿布達比企業贊助資金的來源：那些合約的差額，是由阿布達比政府補上，而不是球會老闆阿布達比聯合集團。",
+        "這筆額外資金在九個球季間累計達8.3億英鎊；在委員會長達958頁的文件中，球會對此的說法被稱為「CPC解釋」，因為它牽涉阿布達比王儲宮廷。委員會全盤駁回了這套說法。聯賽主張資金直接來自老闆，委員會則形容曼城的解釋是事後編造、且在調查後期才提出。這項駁回能否在上訴中站得住，實質上就是未來三十天要決定的事。",
+        "## 若上訴失敗，原委員會將回來決定處分",
+        "倘若上訴失敗、裁決維持，卷宗將回到寫下它的人手中。原獨立委員會——拉吉・帕克、格雷姆・麥克弗森御用大律師與大衛・斯特恩——將重新召集，決定處分。這種分工，決定了一月的裁決應該如何解讀：上訴判決要定的是違規是否成立，而不是代價有多大。任何處分都將在之後的獨立階段另行爭辯與裁定，其形式目前尚未有任何決定。",
+        "這也是此案持續籠罩聯賽競技規劃的原因。各球會、轉播商與球迷被要求把一個又一個球季當作暫定狀態，而這場始於2023年指控的程序，又將延續到另一個一月。上訴小組的期限，至少替這種不確定性訂了一個日期。月底之前，曼城將會知道：他們是推翻了裁決，還是那三位寫下裁決的委員即將被請回房間裡。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.",
+        "三十天。这是曼城与那份可能为英超史上最漫长财务规则争议定案的裁决之间，剩下的全部距离。俱乐部针对独立委员会裁决提出的上诉听证已经结束，依联赛规则，上诉小组必须在这段期限内作出决定，结果预计一月底前出炉。一场听证落幕了，一个倒计时开始了。",
+        "对曼城而言，这一个月的等待结果异常分明。赢下上诉，那份被俱乐部称为“在法律上站不住脚”的裁决便随之倒下；输掉上诉，案件却不会就此结束，而是进入俱乐部至今一直设法挡在门外的第二阶段——原独立委员会重组，决定随之而来的处分。这里没有一个让所有人悄悄翻篇的中间结局。",
+        "## 115项指控仅一项不成立，9.2亿英镑“假合同”成核心",
+        "这条路始于2023年2月，英超当时指控曼城违反财务规则共115项。审理此案的独立委员会裁定，除一项外其余全部成立，涵盖财务违规本身，以及俱乐部对调查的配合程度。最具杀伤力的是，委员会认定俱乐部部分最有权势的人物知情并批准了“假合同”，借此把俱乐部财务注水9.2亿英镑。",
+        "曼城自始至终否认有任何不当行为，坚称握有证明清白的“无可辩驳证据”，并指委员会的裁决在法律上站不住脚。这正是上诉小组过去六天在伦敦市中心听取的论点。该小组由三人组成，由联赛独立司法小组主席加里·希金博顿爵士委任；它即将作出的裁决，将是责任认定问题上的下一个、实质上也是最后一个定论。",
+        "## 8.3亿英镑之问：赞助金到底是谁补上的？",
+        "上诉的核心，是一场关于赞助资金真正来源的争论。曼城否认有系统地把股权注资伪装成赞助收入，也否认以假合同运作一套隐藏注资的安排。俱乐部的主张是，联赛与委员会弄错了阿布扎比企业赞助资金的来源：那些合同的差额，是由阿布扎比政府补上，而不是俱乐部老板阿布扎比联合集团。",
+        "这笔额外资金在九个赛季间累计达8.3亿英镑；在委员会长达958页的文件中，俱乐部对此的说法被称为“CPC解释”，因为它牵涉阿布扎比王储宫廷。委员会全盘驳回了这套说法。联赛主张资金直接来自老板，委员会则形容曼城的解释是事后编造、且在调查后期才提出。这项驳回能否在上诉中站得住，实质上就是未来三十天要决定的事。",
+        "## 若上诉失败，原委员会将回来决定处分",
+        "倘若上诉失败、裁决维持，卷宗将回到写下它的人手中。原独立委员会——拉吉·帕克、格雷姆·麦克弗森御用大律师与大卫·斯特恩——将重新召集，决定处分。这种分工，决定了一月的裁决应该如何解读：上诉判决要定的是违规是否成立，而不是代价有多大。任何处分都将在之后的独立阶段另行争辩与裁定，其形式目前尚未有任何决定。",
+        "这也是此案持续笼罩联赛竞技规划的原因。各俱乐部、转播商与球迷被要求把一个又一个赛季当作暂定状态，而这场始于2023年指控的程序，又将延续到另一个一月。上诉小组的期限，至少替这种不确定性订了一个日期。月底之前，曼城将会知道：他们是推翻了裁决，还是那三位写下裁决的委员即将被请回房间里。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/30401457/"
   },
   {
     "slug": "self-17-wins-thriller-but-aspinall-out-of-worlds",
@@ -1010,9 +1147,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-21",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/7821937/pexels-photo-7821937.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/8763241/pexels-photo-8763241.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/darts/articles/ck4ggl3r5209o",
     "sourceName": "BBC Sport",
@@ -1021,8 +1158,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Self, 17, wins thriller but Aspinall out of Worlds",
-      "zh-TW": "Self, 17, wins thriller but Aspinall out of Worlds",
-      "zh-CN": "Self, 17, wins thriller but Aspinall out of Worlds"
+      "zh-TW": "17歲塞爾夫決勝盤0比2落後逆轉，九號種子阿斯皮納爾卻倒在雙5",
+      "zh-CN": "17岁塞尔夫决胜盘0比2落后逆转，九号种子阿斯皮纳尔却倒在双5"
     },
     "kicker": {
       "en": "LATEST",
@@ -1030,24 +1167,55 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Archie Self got the better of Joe Hunt as the 17-year-old marched on to round three of the PDC World Championship, but there was disappointment for Nathan Aspinall.",
-      "zh-TW": "Archie Self got the better of Joe Hunt as the 17-year-old marched on to round three of the PDC World Championship, but there was disappointment for Nathan Aspinall.",
-      "zh-CN": "Archie Self got the better of Joe Hunt as the 17-year-old marched on to round three of the PDC World Championship, but there was disappointment for Nathan Aspinall."
+      "en": "Archie Self came from 0-2 down in a deciding set to beat Joe Hunt 3-2 at Alexandra Palace, while ninth seed Nathan Aspinall fell 3-1 to Callan Rydz.",
+      "zh-TW": "阿奇・塞爾夫在決勝盤0比2落後下以3比2擊敗喬・亨特，九號種子納森・阿斯皮納爾則以1比3不敵卡蘭・里茲。",
+      "zh-CN": "阿奇·塞尔夫在决胜盘0比2落后下以3比2击败乔·亨特，九号种子纳森·阿斯皮纳尔则以1比3不敌卡兰·里兹。"
     },
     "body": {
       "en": [
-        "Archie Self got the better of Joe Hunt as the 17-year-old marched on to round three of the PDC World Championship, but there was disappointment for Nathan Aspinall.",
+        "Deciding set, two legs down, and a 17-year-old standing over a 90 finish with the bullseye as the last dart. Archie Self hit it. In a few minutes at Alexandra Palace on Monday, a match slipping away from the teenager became the kind of comeback reserved for players with a decade more scar tissue, as Self beat fellow debutant Joe Hunt 3-2 to reach the third round of the PDC World Championship.",
+        "Self is collecting firsts at a pace inviting comparison he does not want. In round one, at 17 years and 28 days, he became the second-youngest match winner in main-draw history; in October he became the youngest televised nine-darter, taking Luke Littler's record. Littler alone has won here younger. The West Berkshire teenager wants no such comparisons. Monday suggests they will keep coming.",
+        "## A 130 checkout, then 177 and 170 to close the door on Hunt",
+        "This was no coronation. Hunt, who beat fifth seed Jonny Clayton in round one, took the first set holding throw. Self's first break, in leg four of set two, levelled it; Hunt broke twice in the third. Self's doubling was shaky — 13 from 39 overall — but 50 visits of 100-plus and a 96 average kept him alive. A break early in set four forced the decider, and even then he trailed 0-2 in legs.",
+        "The bullseye finish for 90 started the climb; a 130 checkout put him 3-2 up for the first time in the set, with win-by-two still to satisfy. Set-up shots of 177 and 170, then a 40 finish, did it — a veteran's board management from a debutant. Commentator Wayne Mardle called it “Littler-like”, praising that composure. Self said he felt at ease on Tuesday, more relaxed this time, loosening up over the past year. Next is 28th seed Andrew Gilding; on this evidence, seedings are thin protection.",
+        "## Aspinall's double five: the slip that ended a ninth seed's run",
+        "Nathan Aspinall's night turned on one dart going where it was never aimed. The ninth seed, twice a semi-finalist here and strong in round one, lost 3-1 to Callan Rydz — his second round-two exit in four years. Doubling at 25 per cent told its own story, and Rydz was ruthless, breaking in each of the first two sets and sealing them with 122 and 146 checkouts.",
+        "Aspinall took set three and was fighting in the fourth when, aiming at double 20, his dart clipped one already in the board and deflected into double five. In a highlight reel it looks like fate; in a practice room, carelessness. Either way the initiative went, world No 42 Rydz closed it out, and his reward is 2018 champion Rob Cross.",
+        "## Humphries averages 107.36, Gawlas makes Czech history",
+        "Monday's wider card mixed the expected with the quietly historic. Fourth seed Luke Humphries beat Bradley Brooks 3-0 averaging 107.36, despite 14 missed doubles in set two, and next plays Ritchie Edhouse, who edged 29th seed William O'Connor 3-2. Adam Gawlas, the 24-year-old part-time pizza delivery driver, beat Charlie Manby 3-1 to become the first Czech into round three, having already knocked out 13th seed Josh Rock; 20th seed Jermaine Wattimena awaits after Christmas.",
+        "Elsewhere, 21st seed Krzysztof Ratajski beat Christian Perez 3-1, Cross whitewashed Ricardo Pietreczko 3-0 despite 31 per cent doubling, and 12th seed Martin Schindler beat Karel Sedlacek 3-0 with a 170 checkout — his fourth last-32 run, weeks after becoming the first German to win a PDC major ranking title. He meets Ratajski next. Favourites are cruising, seeds falling to one bad leg, debutants refusing to act like debutants. Self, for one, is in no hurry to act his age.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/darts/articles/ck4ggl3r5209o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Archie Self got the better of Joe Hunt as the 17-year-old marched on to round three of the PDC World Championship, but there was disappointment for Nathan Aspinall.",
+        "決勝盤、落後兩局，一名17歲少年站在90分的結鏢前，最後一鏢要打紅心。阿奇・塞爾夫打中了。週一在亞歷山德拉宮，短短幾分鐘內，一場正從少年手中溜走的比賽，變成通常屬於多歷練十年老將的那種逆轉；塞爾夫以3比2擊敗同為首秀的喬・亨特，挺進PDC世界飛鏢錦標賽第三輪。",
+        "塞爾夫收集紀錄的速度，正招來他不想要的比較。首輪他以17歲又28天成為正賽史上第二年輕的勝者；十月成為電視轉播九鏢結鏢最年輕選手，搶走盧克・利特勒的紀錄，而利特勒是唯一比他更年輕就在這裡贏球的人。這名西伯克郡少年說不想被拿來與利特勒相比，只是週一的表現看來，比較恐怕停不下來。",
+        "## 130分結鏢開路，177與170替亨特關上門",
+        "這場比賽起初一點也不像加冕。首輪擊敗五號種子喬尼・克萊頓的亨特靠保發拿下第一盤；塞爾夫在第二盤第四局首次破發扳平，亨特卻在第三盤兩度破發。塞爾夫雙倍區並不穩，全場39次只把握13次，但50次單輪100分以上、平均96分的得分把他留在比賽裡。第四盤早段破發把比賽拖進決勝盤，他卻仍以0比2落後局數。",
+        "90分以紅心結鏢是爬升起點，130分結鏢讓他決勝盤首度3比2領先，淨勝兩局的賽制下工作還沒做完。他以177與170兩輪鋪墊、40分收尾，是老將的盤面管理，不是首秀新人的。解說員韋恩・馬德爾稱這表現「像利特勒」，讚的正是沉著。塞爾夫說自己週二就覺得自在，這次更放鬆，過去一年逐漸鬆開手腳。下一輪對28號種子安德魯・吉爾丁——以這場證據看，種子排名護盾很薄。",
+        "## 阿斯皮納爾的雙5：一支鏢滑掉九號種子的路",
+        "納森・阿斯皮納爾的夜晚，毀在一支去了從未瞄準之處的鏢。這位九號種子曾兩度打進四強、首輪強勢，卻以1比3敗給卡蘭・里茲，四年內第二次第二輪出局。25%的雙倍命中率說明一切，里茲毫不手軟，前兩盤都破發，並以122與146分結鏢封盤。",
+        "阿斯皮納爾拿下第三盤，第四盤纏鬥中瞄準雙20，鏢卻擦到盤上已插著的一支，偏進雙5。在精華片段裡像命運，在練習房裡像粗心；無論如何主動權就此交還，世界排名42的里茲收下比賽，下一輪面對2018年冠軍羅布・克羅斯。",
+        "## 漢弗里斯平均107.36，加夫拉斯寫下捷克歷史",
+        "週一其他賽程混合了意料之中與低調的歷史。四號種子盧克・漢弗里斯3比0擊敗布拉德利・布魯克斯，平均107.36分，儘管第二盤錯失14次雙倍；他下一輪對里奇・埃德豪斯，後者3比2險勝29號種子威廉・奧康納。24歲兼職送披薩的亞當・加夫拉斯3比1擊敗查理・曼比，成為首位打進第三輪的捷克選手，此前已淘汰13號種子喬許・羅克；聖誕後等著他的是20號種子傑梅因・瓦蒂梅納。",
+        "其他方面，21號種子克日什托夫・拉塔伊斯基3比1擊敗克里斯蒂安・佩雷斯；克羅斯3比0完封里卡多・皮特雷茨科，雙倍命中率僅31%；12號種子馬丁・辛德勒3比0擊敗卡雷爾・塞德拉切克並打出170分結鏢，第四次打進32強，而他十一月才成為首位贏得PDC主要排名賽冠軍的德國選手，下一輪對拉塔伊斯基。一屆由少年改寫年齡紀錄揭幕的錦標賽正回到熟悉形狀：熱門輕鬆過關，種子倒在一局失常之下，首秀新人拒絕表現得像首秀新人。至少塞爾夫一點也不急著表現得像他的年紀。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/darts/articles/ck4ggl3r5209o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Archie Self got the better of Joe Hunt as the 17-year-old marched on to round three of the PDC World Championship, but there was disappointment for Nathan Aspinall.",
+        "决胜盘、落后两局，一名17岁少年站在90分的结镖前，最后一镖要打红心。阿奇·塞尔夫打中了。周一在亚历山德拉宫，短短几分钟内，一场正从少年手中溜走的比赛，变成通常属于多历练十年老将的那种逆转；塞尔夫以3比2击败同为首秀的乔·亨特，挺进PDC世界飞镖锦标赛第三轮。",
+        "塞尔夫收集纪录的速度，正招来他不想要的比较。首轮他以17岁又28天成为正赛史上第二年轻的胜者；十月成为电视转播九镖结镖最年轻选手，抢走卢克·利特勒的纪录，而利特勒是唯一比他更年轻就在这里赢球的人。这名西伯克郡少年说不想被拿来与利特勒相比，只是周一的表现看来，比较恐怕停不下来。",
+        "## 130分结镖开路，177与170替亨特关上门",
+        "这场比赛起初一点也不像加冕。首轮击败五号种子乔尼·克莱顿的亨特靠保发拿下第一盘；塞尔夫在第二盘第四局首次破发扳平，亨特却在第三盘两度破发。塞尔夫双倍区并不稳，全场39次只把握13次，但50次单轮100分以上、平均96分的得分把他留在比赛里。第四盘早段破发把比赛拖进决胜盘，他却仍以0比2落后局数。",
+        "90分以红心结镖是爬升起点，130分结镖让他决胜盘首度3比2领先，净胜两局的赛制下工作还没做完。他以177与170两轮铺垫、40分收尾，是老将的盘面管理，不是首秀新人的。解说员韦恩·马德尔称这表现“像利特勒”，赞的正是沉着。塞尔夫说自己周二就觉得自在，这次更放松，过去一年逐渐松开手脚。下一轮对28号种子安德鲁·吉尔丁——以这场证据看，种子排名护盾很薄。",
+        "## 阿斯皮纳尔的双5：一支镖滑掉九号种子的路",
+        "纳森·阿斯皮纳尔的夜晚，毁在一支去了从未瞄准之处的镖。这位九号种子曾两度打进四强、首轮强势，却以1比3败给卡兰·里兹，四年内第二次第二轮出局。25%的双倍命中率说明一切，里兹毫不手软，前两盘都破发，并以122与146分结镖封盘。",
+        "阿斯皮纳尔拿下第三盘，第四盘缠斗中瞄准双20，镖却擦到盘上已插着的一支，偏进双5。在集锦里像命运，在练习房里像粗心；无论如何主动权就此交还，世界排名42的里兹收下比赛，下一轮面对2018年冠军罗布·克罗斯。",
+        "## 汉弗里斯平均107.36，加夫拉斯写下捷克历史",
+        "周一其他赛程混合了意料之中与低调的历史。四号种子卢克·汉弗里斯3比0击败布拉德利·布鲁克斯，平均107.36分，尽管第二盘错失14次双倍；他下一轮对里奇·埃德豪斯，后者3比2险胜29号种子威廉·奥康纳。24岁兼职送披萨的亚当·加夫拉斯3比1击败查理·曼比，成为首位打进第三轮的捷克选手，此前已淘汰13号种子乔什·罗克；圣诞后等着他的是20号种子杰梅因·瓦蒂梅纳。",
+        "其他方面，21号种子克日什托夫·拉塔伊斯基3比1击败克里斯蒂安·佩雷斯；克罗斯3比0完封里卡多·皮特雷茨科，双倍命中率仅31%；12号种子马丁·辛德勒3比0击败卡雷尔·塞德拉切克并打出170分结镖，第四次打进32强，而他十一月才成为首位赢得PDC主要排名赛冠军的德国选手，下一轮对拉塔伊斯基。一届由少年改写年龄纪录揭幕的锦标赛正回到熟悉形状：热门轻松过关，种子倒在一局失常之下，首秀新人拒绝表现得像首秀新人。至少塞尔夫一点也不急着表现得像他的年龄。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/darts/articles/ck4ggl3r5209o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/8763241/"
   },
   {
     "slug": "collective-csr-efforts-make-a-far-bigger-difference-than-any-of-us-a",
@@ -1055,9 +1223,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-21",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/5900186/pexels-photo-5900186.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/5207015/pexels-photo-5207015.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://focusgn.com/1spin4win-united-impact-charity-kenya",
     "sourceName": "Focus Gaming News",
@@ -1065,9 +1233,9 @@ window.ARTICLES_DATA = [
       "online-casino"
     ],
     "title": {
-      "en": "“Collective CSR efforts make a far bigger difference than any of us alone” – United for Impact shows the value of igaming collaboration",
-      "zh-TW": "“Collective CSR efforts make a far bigger difference than any of us alone” – United for Impact shows the value of igaming collaboration",
-      "zh-CN": "“Collective CSR efforts make a far bigger difference than any of us alone” – United for Impact shows the value of igaming collaboration"
+      "en": "\"Collective CSR efforts make a far bigger difference than any of us alone\": United for Impact shows the value of igaming collaboration",
+      "zh-CN": "7 万欧元、26 名肯尼亚病童：1spin4win 的联合公益把账算给所有人看",
+      "zh-TW": "7 萬歐元、26 名肯亞病童：1spin4win 的聯合公益把帳算給所有人看"
     },
     "kicker": {
       "en": "LATEST",
@@ -1075,24 +1243,58 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "The United for Impact initiative has brought together four igaming companies and Focus Gaming News to support specialist healthcare in Kenya, with further collaboration planned for 2027. Key takeaways: 1spin4win’s United for Impact initiative raised €70,000...",
-      "zh-TW": "The United for Impact initiative has brought together four igaming companies and Focus Gaming News to support specialist healthcare in Kenya, with further collaboration planned for 2027. Key takeaways: 1spin4win’s United for Impact initiative raised €70,000...",
-      "zh-CN": "The United for Impact initiative has brought together four igaming companies and Focus Gaming News to support specialist healthcare in Kenya, with further collaboration planned for 2027. Key takeaways: 1spin4win’s United for Impact initiative raised €70,000..."
+      "en": "United for Impact, launched by slot provider 1spin4win with industry partners, raised €70,000 in 2026 for specialist care for children in Kenya — 21 already in cancer treatment, five more funded for heart surgery and cancer care.",
+      "zh-CN": "老虎机供应商 1spin4win 与产业伙伴发起的 United for Impact，2026 年募得 7 万欧元，投入肯尼亚儿童的专科医疗：21 名孩子已接受癌症治疗，另有 5 名的心脏手术与癌症疗程也已编列经费。",
+      "zh-TW": "老虎機供應商 1spin4win 與產業夥伴發起的 United for Impact，2026 年募得 7 萬歐元，投入肯亞兒童的專科醫療：21 名孩子已接受癌症治療，另有 5 名的心臟手術與癌症療程也已編列經費。"
     },
     "body": {
       "en": [
-        "The United for Impact initiative has brought together four igaming companies and Focus Gaming News to support specialist healthcare in Kenya, with further collaboration planned for 2027. Key takeaways: 1spin4win’s United for Impact initiative raised €70,000 in 2026 to support specialist healthcare for children in Kenya. The total comprised €40,000 from 1spin4win and €30,000 from...",
+        "Twenty-one children from nine counties across Kenya are most of the way through cancer treatment. Most have reached the maintenance phase — the long, quieter stretch after the most intensive rounds — and should complete treatment by February 2027. That is the human end of United for Impact, launched in 2026 by online slot provider 1spin4win with Gertrude's Children's Hospital Foundation, and it is the right place to start: the money only matters insofar as it reaches those wards.",
+        "The initiative gathered companies from different corners of igaming: Affilka as founding partner, BGaming, Evenbeter and a trade media partner as supporting partners. Together they raised €70,000 in 2026 to improve access to specialist care — cancer treatment and heart surgery — for Kenyan children whose families could not otherwise afford it.",
+        "## €70,000, split €40,000 and €30,000",
+        "The split fits in one line: €40,000 from 1spin4win, €30,000 from the partners. That structure is part of the point. One mid-sized supplier writing a €40,000 cheque is a respectable gesture; persuading four other organisations to add €30,000 and attach their names to the outcome is leverage of a kind this industry usually reserves for commercial deals.",
+        "It also changes accountability. With several companies funding one programme, each has reason to ask where the money went, and the foundation reports to several audiences, not one — a healthier arrangement in a sector whose giving is often announced in round numbers and never revisited.",
+        "## KSh3.9 million spent, KSh5.99 million allocated",
+        "The foundation's progress report states the figures in Kenyan shillings, where they belong. About KSh3.9 million was disbursed between July and October 2026 for the 21 children's cancer treatment. A further KSh5.99 million is allocated to five more children — three needing open-heart surgery, two needing cancer care. Provided or allocated, support now covers 26 children.",
+        "A foundation representative put the purpose plainly: 21 children can continue life-saving treatment and five more will get heart surgery and cancer care, so that a family's finances do not decide a child's future. Specialist paediatric care is exactly the expense that breaks a household budget, and exactly where a defined contribution maps onto a named outcome.",
+        "## Transparency was the recruiting tool",
+        "By their own accounts, partners were persuaded less by the cause in the abstract than by being able to verify it. Affilka's Karyna Rudzenka said the foundation's background had been carefully checked, so partners know where funds go. BGaming's Maria Nesterenko cited reciprocity — 1spin4win supports BGaming's Charity Gala — and a clear aim. Evenbeter chief executive Dmitry Starostenkov was bluntest: partners know the exact impact, unlike corporate CSR run merely for compliance.",
+        "That contrast is the real story. Industry charity is often reputational insurance, bought in bulk and described vaguely. This ran the other way: a checked local foundation, a defined purpose, disbursements published in the currency spent, and children counted by treatment type. None of it needed a large budget — only a decision to show the numbers.",
+        "1spin4win marketing head Valiantsina Dubavets says support for the foundation continues in 2027, and hopes others are inspired to turn influence into lasting impact. Inspiration is hard to measure; the rest is on the record — 21 children in treatment, five more funded, and a template of pooled money, a local partner and published figures that any group of companies here could copy next year.",
         "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/1spin4win-united-impact-charity-kenya\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
       ],
       "zh-TW": [
-        "The United for Impact initiative has brought together four igaming companies and Focus Gaming News to support specialist healthcare in Kenya, with further collaboration planned for 2027. Key takeaways: 1spin4win’s United for Impact initiative raised €70,000 in 2026 to support specialist healthcare for children in Kenya. The total comprised €40,000 from 1spin4win and €30,000 from...",
+        "來自肯亞九個郡的 21 名孩子，癌症療程已走完大半。多數人進入維持期——密集治療之後漫長而安靜的一段——預計 2027 年 2 月完成治療。這是 United for Impact 的人的一端：它由線上老虎機供應商 1spin4win 與 Gertrude's Children's Hospital Foundation 在 2026 年共同發起。從這裡開頭才對，因為那些錢之所以重要，只在於它們真的抵達病房。",
+        "計畫把 igaming 產業不同角落的公司聚在一起：Affilka 是創始夥伴，BGaming、Evenbeter 與一家產業媒體夥伴是支持夥伴。幾家公司 2026 年共募得 70,000 歐元，讓原本負擔不起的肯亞家庭，也能讓孩子接受癌症治療與心臟手術等專科醫療。",
+        "## 70,000 歐元：40,000 加 30,000",
+        "分配一句話說得完：40,000 歐元來自 1spin4win，30,000 歐元來自夥伴。結構本身就是重點。一家中等規模供應商開出 40,000 歐元支票是體面善舉；說服另外四個組織再添 30,000 歐元、並把名字押在結果上，則是這個產業通常只用在商業交易上的槓桿。",
+        "它也改變究責方式。好幾家公司共同資助一個計畫，每家都有理由追問錢的去向，基金會的報告也有好幾個讀者。對一個習慣宣布整數金額、之後不再交代的產業來說，這健康得多。",
+        "## 已支出 390 萬先令，再編列 599 萬",
+        "基金會進度報告用肯亞先令呈現數字，那正是它們該用的單位。2026 年 7 至 10 月，約 390 萬先令已撥付 21 名孩子的癌症治療；另外 599 萬先令編列給 5 名孩子，3 名需要開心手術、2 名需要癌症治療。已提供或已編列的支援，合計涵蓋 26 名孩子。",
+        "基金會代表把目的說得很直白：21 名孩子能繼續救命的治療，另外 5 名將接受心臟手術與癌症照護，讓家庭經濟不決定孩子的未來。兒童專科醫療正是會壓垮家庭預算的支出，也正是能把一筆定義清楚的捐款對應到具體結果的地方。",
+        "## 透明度才是招募夥伴的工具",
+        "依夥伴們自己的說法，說服他們的與其說是抽象善因，不如說是可查證性。Affilka 的 Karyna Rudzenka 表示基金會背景經過仔細查核，夥伴能確定資金去向；BGaming 的 Maria Nesterenko 提到互惠——1spin4win 支持 BGaming 的 Charity Gala——以及目標清晰；Evenbeter 執行長 Dmitry Starostenkov 最直接：夥伴確切知道自己的貢獻帶來什麼影響，不像大企業只為符合規範而做的社會責任計畫。",
+        "這個對比才是真正的故事。產業慈善常被當成聲譽保險，整批購買、含糊描述。這次反其道而行：查核過的在地基金會、定義清楚的用途、用實際支出貨幣公布撥付、依治療類型計算人數。這些都不需要大預算，只需要決定把數字攤開。",
+        "1spin4win 行銷主管 Valiantsina Dubavets 表示，2027 年將繼續支持該基金會，也希望啟發同業把影響力轉為持久改變。啟發難以量測，其餘的都已寫在紀錄上：21 名孩子治療中、5 名經費已編列，還有一套合資、在地夥伴、公開數字的模板——任何一組同業公司明年想複製，都複製得了。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/1spin4win-united-impact-charity-kenya\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "The United for Impact initiative has brought together four igaming companies and Focus Gaming News to support specialist healthcare in Kenya, with further collaboration planned for 2027. Key takeaways: 1spin4win’s United for Impact initiative raised €70,000 in 2026 to support specialist healthcare for children in Kenya. The total comprised €40,000 from 1spin4win and €30,000 from...",
+        "来自肯尼亚九个郡的 21 名孩子，癌症疗程已走完大半。多数人进入维持期——密集治疗之后漫长而安静的一段——预计 2027 年 2 月完成治疗。这是 United for Impact 的人的一端：它由线上老虎机供应商 1spin4win 与 Gertrude's Children's Hospital Foundation 在 2026 年共同发起。从这里开头才对，因为那些钱之所以重要，只在于它们真的抵达病房。",
+        "计划把 igaming 产业不同角落的公司聚在一起：Affilka 是创始伙伴，BGaming、Evenbeter 与一家产业媒体伙伴是支持伙伴。几家公司 2026 年共募得 70,000 欧元，让原本负担不起的肯尼亚家庭，也能让孩子接受癌症治疗与心脏手术等专科医疗。",
+        "## 70,000 欧元：40,000 加 30,000",
+        "分配一句话说得完：40,000 欧元来自 1spin4win，30,000 欧元来自伙伴。结构本身就是重点。一家中等规模供应商开出 40,000 欧元支票是体面善举；说服另外四个组织再添 30,000 欧元、并把名字押在结果上，则是这个产业通常只用在商业交易上的杠杆。",
+        "它也改变问责方式。好几家公司共同资助一个计划，每家都有理由追问钱的去向，基金会的报告也有好几个读者。对一个习惯宣布整数金额、之后不再交代的产业来说，这健康得多。",
+        "## 已支出 390 万先令，再编列 599 万",
+        "基金会进度报告用肯尼亚先令呈现数字，那正是它们该用的单位。2026 年 7 至 10 月，约 390 万先令已拨付 21 名孩子的癌症治疗；另外 599 万先令编列给 5 名孩子，3 名需要开胸心脏手术、2 名需要癌症治疗。已提供或已编列的支援，合计涵盖 26 名孩子。",
+        "基金会代表把目的说得很直白：21 名孩子能继续救命的治疗，另外 5 名将接受心脏手术与癌症照护，让家庭经济不决定孩子的未来。儿童专科医疗正是会压垮家庭预算的支出，也正是能把一笔定义清楚的捐款对应到具体结果的地方。",
+        "## 透明度才是招募伙伴的工具",
+        "依伙伴们自己的说法，说服他们的与其说是抽象善因，不如说是可查证性。Affilka 的 Karyna Rudzenka 表示基金会背景经过仔细核查，伙伴能确定资金去向；BGaming 的 Maria Nesterenko 提到互惠——1spin4win 支持 BGaming 的 Charity Gala——以及目标清晰；Evenbeter 首席执行官 Dmitry Starostenkov 最直接：伙伴确切知道自己的贡献带来什么影响，不像大企业只为符合规范而做的社会责任计划。",
+        "这个对比才是真正的故事。产业慈善常被当成声誉保险，整批购买、含糊描述。这次反其道而行：核查过的本地基金会、定义清楚的用途、用实际支出货币公布拨付、依治疗类型计算人数。这些都不需要大预算，只需要决定把数字摊开。",
+        "1spin4win 市场主管 Valiantsina Dubavets 表示，2027 年将继续支持该基金会，也希望启发同行把影响力转为持久改变。启发难以量测，其余的都已写在纪录上：21 名孩子治疗中、5 名经费已编列，还有一套合资、本地伙伴、公开数字的模板——任何一组同行公司明年想复制，都复制得了。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/1spin4win-united-impact-charity-kenya\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/5207015/"
   },
   {
     "slug": "the-future-belongs-to-organisations-that-learn-faster-than-they-hire",
@@ -1100,9 +1302,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-21",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/11742808/pexels-photo-11742808.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/7212946/pexels-photo-7212946.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://focusgn.com/ai-igaming-jobs-hiring-trends-2027",
     "sourceName": "Focus Gaming News",
@@ -1110,9 +1312,9 @@ window.ARTICLES_DATA = [
       "online-casino"
     ],
     "title": {
-      "en": "“The future belongs to organisations that learn faster than they hire” – SOFTSWISS and Pentasia on igaming talent in 2027",
-      "zh-TW": "“The future belongs to organisations that learn faster than they hire” – SOFTSWISS and Pentasia on igaming talent in 2027",
-      "zh-CN": "“The future belongs to organisations that learn faster than they hire” – SOFTSWISS and Pentasia on igaming talent in 2027"
+      "en": "“The future belongs to organisations that learn faster than they hire”",
+      "zh-TW": "AI吃掉新人的梯子：iGaming搶資深人才，卻沒人培養下一代",
+      "zh-CN": "AI吃掉新人的梯子：iGaming抢资深人才，却没人培养下一代"
     },
     "kicker": {
       "en": "LATEST",
@@ -1120,24 +1322,55 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "SOFTSWISS and Pentasia examine how AI, regulation and changing recruitment priorities are reshaping talent development across the igaming industry. Key takeaways AI is reducing demand for junior iGaming roles while increasing the need for senior specialists...",
-      "zh-TW": "SOFTSWISS and Pentasia examine how AI, regulation and changing recruitment priorities are reshaping talent development across the igaming industry. Key takeaways AI is reducing demand for junior iGaming roles while increasing the need for senior specialists...",
-      "zh-CN": "SOFTSWISS and Pentasia examine how AI, regulation and changing recruitment priorities are reshaping talent development across the igaming industry. Key takeaways AI is reducing demand for junior iGaming roles while increasing the need for senior specialists..."
+      "en": "AI is shrinking junior roles while senior specialists get scarcer and pricier. The real contest is now over who builds the pipeline to 2030.",
+      "zh-TW": "AI正在縮減基層職缺，資深專才卻愈來愈稀缺昂貴。真正的競爭，是誰能建起通往2030年的人才管線。",
+      "zh-CN": "AI正在缩减基层职位，资深专才却越来越稀缺昂贵。真正的竞争，是谁能建起通往2030年的人才管线。"
     },
     "body": {
       "en": [
-        "SOFTSWISS and Pentasia examine how AI, regulation and changing recruitment priorities are reshaping talent development across the igaming industry. Key takeaways AI is reducing demand for junior iGaming roles while increasing the need for senior specialists in technology, compliance and AI governance. SOFTSWISS reports that AI initiatives across 12 teams save approximately 4,000 working hours...",
+        "Every industry has a bottom rung: routine work where juniors make mistakes, learn the shape of the job and become the people everyone relies on. In iGaming that rung is being sawn off. Data entry, basic coding and research — the tasks that once justified hiring entry-level staff in volume — are increasingly handled by AI, and with them goes the practice ground that produced today's senior specialists.",
+        "That tension runs through the 2027 iGaming Trends report, as read by SOFTSWISS chief HR officer Liudmila Glasunova and Pentasia managing director Alastair Cleland. Per unit of revenue, Cleland argues, the workforce is smaller, more senior and more specialised; one supplier cut staff twice in 2026 en route to AI-first by 2027. AI literacy is assumed on almost every brief, new seats — Heads of AI, AI automation engineers, AI governance roles, many from fintech — have appeared, and senior engineering, DevOps, cybersecurity and multi-jurisdiction compliance remain hardest to fill.",
+        "## 4,000 hours a month across 12 teams — and where the saved time goes",
+        "The gains are real: across 12 SOFTSWISS teams, AI saves roughly 4,000 working hours a month, about 500 eight-hour days. But Glasunova is careful: international labour findings suggest saved time has not yet become higher output; speed turns into quality only when staff have skills and room to experiment on real tasks.",
+        "SOFTSWISS built for that — a centralised AI platform, AI Basics for everyone, hackathons — directing rescued hours into learning, decisions and service. Yet tools freeing senior staff remove juniors' repetitions; expertise grows through practice, feedback, mentoring and stepwise responsibility, so employers must manufacture practice through practical tasks, Grow Days and mentoring.",
+        "## Chasing a 95% match while the perfect candidate signs elsewhere",
+        "Leaner teams hire differently: European employers seek 90 to 95 per cent skills matches, up from 75 to 80 per cent. Some caution is rational — small senior teams have less training room, and multiplying anti-money-laundering, advertising and licensing rules make a bad compliance hire a commercial and regulatory risk. But demand everything on day one and strong candidates sign with faster rivals.",
+        "Cleland's prescription: agree three or four non-negotiables, accept a trainable gap, keep two or three stages; an empty senior seat costs more than closing a known gap. Regulation cuts both ways: Brazil's 2025 first-time regulation created local entities, country managers, compliance and PIX roles, local knowledge at a premium; UK affordability checks, stake limits and higher duties squeeze margins toward consolidation. Predictability matters — uncertainty freezes hiring.",
+        "## A talent pool 340% larger, and the case for the office anyway",
+        "Remote-first hiring reaches a pool roughly 340 per cent larger than local recruitment, and flexibility decides offers where senior candidates hold leverage; strict office mandates have coincided with resignations. Yet live dealer studios, some security functions and regulator-expected roles must be on site, and fewer juniors make informal learning beside experienced colleagues more valuable. The best operators explain why people come in: hybrid in hubs, remote for scarce specialists.",
+        "SOFTSWISS has run distributed for years across time zones, with four offices in Poland, Georgia and Malta; about 30 per cent of employers in the World Economic Forum's Future of Jobs Survey 2026 see remote and hybrid work widening pools to 2032. Planning should follow capabilities, not titles — permanent core plus flexible interim layer — with 40 per cent of core skills changing by 2032. Back to the missing rung: where do 2030's seniors come from if junior intake keeps shrinking? Those automating training away will bid for a fixed pool at scarcity prices. Cleland's closing line is this column's verdict: the future belongs to organisations that learn faster than they hire.",
         "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/ai-igaming-jobs-hiring-trends-2027\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
       ],
       "zh-TW": [
-        "SOFTSWISS and Pentasia examine how AI, regulation and changing recruitment priorities are reshaping talent development across the igaming industry. Key takeaways AI is reducing demand for junior iGaming roles while increasing the need for senior specialists in technology, compliance and AI governance. SOFTSWISS reports that AI initiatives across 12 teams save approximately 4,000 working hours...",
+        "每個產業都有一級最底層的梯子：例行工作讓新人在其中犯錯、摸清工作的形狀，慢慢變成所有人倚賴的對象。在iGaming，這一級正被鋸掉。資料輸入、基礎程式撰寫與研究——曾支撐大量招募基層員工的任務——愈來愈多交給AI，隨之消失的，是培養出今日資深專才的練習場。",
+        "這正是《2027年iGaming趨勢報告》的核心張力，SOFTSWISS人力資源長柳德米拉・格拉蘇諾娃與Pentasia董事總經理阿拉斯泰爾・克利蘭如此解讀。克利蘭認為，以每單位營收計算，勞動力更小、更資深、更專門；一家供應商2026年已兩度裁員，朝2027年AI優先走去。如今幾乎每份職缺都預設AI素養，新職位——AI主管、AI自動化工程師、AI治理角色，許多來自金融科技——冒了出來，而資深工程、DevOps、資安與跨轄區合規仍最難填補。",
+        "## 12個團隊每月省下4,000小時——省下的時間去了哪裡",
+        "收益是真的：SOFTSWISS的12個團隊，AI每月省下約4,000個工作小時，約500個八小時工作天。但格拉蘇諾娃提醒：國際勞工組織研究顯示，省下的時間尚未變成更高產出；速度要變品質，員工需要技能與空間在真實任務上實驗。",
+        "SOFTSWISS為此搭建集中式AI平台、全員AI基礎課程與黑客松，把省下的時間投入學習、決策與服務。然而解放資深員工的工具移除了新人的例行重複；專業在實作、回饋、導師與逐步責任中養成，雇主必須製造練習：實作任務、「Grow Days」學習日與導師制。",
+        "## 追逐95%的匹配度，完美人選卻簽給了別人",
+        "更精簡的團隊招募方式不同：歐洲雇主尋找90%至95%匹配的人選，高於過去75%至80%。謹慎部分合理——小而資深的團隊訓練空間少，反洗錢、廣告與牌照規則增生下，錯誤的合規招募是商業與監管風險。但要求到職首日全備，優秀人選會簽給更快的對手。",
+        "克利蘭的處方：議定三、四項不可妥協條件，接受可訓練缺口，流程兩到三階段；空著的資深座位比補已知缺口更貴。監管是雙面刃：巴西2025年首次立法創造本地實體、國家經理、合規與PIX職位，本地知識享有溢價；英國可負擔能力檢查、投注上限與更高稅費擠壓利潤，推動整合。可預測性至關重要——不確定性凍結招募。",
+        "## 大340%的人才池，以及辦公室仍然存在的理由",
+        "遠端優先招募的人才池比本地大約340%，資深人選握有籌碼時彈性決定聘書；嚴格進辦公室命令已與離職同時出現。然而真人荷官攝影棚、部分安全職能與監管期望在地的職位必須在現場，新人變少也讓坐在資深同事旁的非正式學習更值錢。處理得好的營運商會說明理由：樞紐混合制，稀缺專才遠端。",
+        "SOFTSWISS多年跨時區分散運作，在波蘭、喬治亞與馬爾他設四間辦公室；世界經濟論壇《2026年未來就業調查》中約30%雇主認為遠端與混合工作能擴大至2032年的人才池。規劃應圍繞能力而非職稱——常設核心加彈性臨時層——40%核心技能將在2032年前改變。回到消失的梯子：基層招募萎縮，2030年的資深人選從哪來？把培訓自動化掉者將在固定人才池競價。克利蘭的結語也是本專欄判語：未來屬於學習快過招募的組織。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/ai-igaming-jobs-hiring-trends-2027\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "SOFTSWISS and Pentasia examine how AI, regulation and changing recruitment priorities are reshaping talent development across the igaming industry. Key takeaways AI is reducing demand for junior iGaming roles while increasing the need for senior specialists in technology, compliance and AI governance. SOFTSWISS reports that AI initiatives across 12 teams save approximately 4,000 working hours...",
+        "每个产业都有一级最底层的梯子：例行工作让新人在其中犯错、摸清工作的形状，慢慢变成所有人依赖的对象。在iGaming，这一级正被锯掉。数据录入、基础代码编写与研究——曾支撑大量招募基层员工的任务——越来越多交给AI，随之消失的，是培养出今日资深专才的练习场。",
+        "这正是《2027年iGaming趋势报告》的核心张力，SOFTSWISS人力资源长柳德米拉·格拉苏诺娃与Pentasia董事总经理阿拉斯泰尔·克利兰如此解读。克利兰认为，以每单位营收计算，劳动力更小、更资深、更专门；一家供应商2026年已两度裁员，朝2027年AI优先走去。如今几乎每份职位都预设AI素养，新职位——AI主管、AI自动化工程师、AI治理角色，许多来自金融科技——冒了出来，而资深工程、DevOps、网络安全与跨辖区合规仍最难填补。",
+        "## 12个团队每月省下4,000小时——省下的时间去了哪里",
+        "收益是真的：SOFTSWISS的12个团队，AI每月省下约4,000个工作小时，约500个八小时工作天。但格拉苏诺娃提醒：国际劳工组织研究显示，省下的时间尚未变成更高产出；速度要变质量，员工需要技能与空间在真实任务上实验。",
+        "SOFTSWISS为此搭建集中式AI平台、全员AI基础课程与黑客松，把省下的时间投入学习、决策与服务。然而解放资深员工的工具移除了新人的例行重复；专业在实作、反馈、导师与逐步责任中养成，雇主必须制造练习：实作任务、“Grow Days”学习日与导师制。",
+        "## 追逐95%的匹配度，完美人选却签给了别人",
+        "更精简的团队招募方式不同：欧洲雇主寻找90%至95%匹配的人选，高于过去75%至80%。谨慎部分合理——小而资深的团队训练空间少，反洗钱、广告与牌照规则增生下，错误的合规招募是商业与监管风险。但要求到职首日全备，优秀人选会签给更快的对手。",
+        "克利兰的处方：议定三、四项不可妥协条件，接受可训练缺口，流程两到三阶段；空着的资深座位比补已知缺口更贵。监管是双面刃：巴西2025年首次立法创造本地实体、国家经理、合规与PIX职位，本地知识享有溢价；英国可负担能力检查、投注上限与更高税费挤压利润，推动整合。可预测性至关重要——不确定性冻结招募。",
+        "## 大340%的人才池，以及办公室仍然存在的理由",
+        "远程优先招募的人才池比本地大约340%，资深人选握有筹码时弹性决定聘书；严格进办公室命令已与离职同时出现。然而真人荷官摄影棚、部分安全职能与监管期望在地的职位必须在现场，新人变少也让坐在资深同事旁的非正式学习更值钱。处理得好的运营商会说明理由：枢纽混合制，稀缺专才远程。",
+        "SOFTSWISS多年跨时区分布式运作，在波兰、格鲁吉亚与马耳他设四间办公室；世界经济论坛《2026年未来就业调查》中约30%雇主认为远程与混合工作能扩大至2032年的人才池。规划应围绕能力而非职称——常设核心加弹性临时层——40%核心技能将在2032年前改变。回到消失的梯子：基层招募萎缩，2030年的资深人选从哪来？把培训自动化掉者将在固定人才池竞价。克利兰的结语也是本专栏判语：未来属于学习快过招募的组织。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/ai-igaming-jobs-hiring-trends-2027\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/7212946/"
   },
   {
     "slug": "anders-dorph-prediction-markets-are-examples-of-how-the-gambling-mar",
@@ -1145,9 +1378,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-21",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/10543158/pexels-photo-10543158.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/30974134/pexels-photo-30974134.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://focusgn.com/danish-regulator-prediction-markets",
     "sourceName": "Focus Gaming News",
@@ -1155,9 +1388,9 @@ window.ARTICLES_DATA = [
       "online-casino"
     ],
     "title": {
-      "en": "Anders Dorph, : “Prediction markets are examples of how the gambling market continuously develops new products”",
-      "zh-TW": "Anders Dorph, : “Prediction markets are examples of how the gambling market continuously develops new products”",
-      "zh-CN": "Anders Dorph, : “Prediction markets are examples of how the gambling market continuously develops new products”"
+      "en": "Anders Dorph: \"Prediction markets are examples of how the gambling market continuously develops new products\"",
+      "zh-CN": "付钱押未来事件就是博弈：丹麦监管者 Anders Dorph 谈预测市场与 2027 新规",
+      "zh-TW": "付錢押未來事件就是博弈：丹麥監管者 Anders Dorph 談預測市場與 2027 新規"
     },
     "kicker": {
       "en": "LATEST",
@@ -1165,24 +1398,55 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "The head of Spillemyndigheden and GREF chair says Denmark treats such products as betting if players stake money, and outlines the rules taking effect in 2027. Key takeaways: Anders Dorph, director of the Danish Gambling Authority (Spillemyndigheden) and...",
-      "zh-TW": "The head of Spillemyndigheden and GREF chair says Denmark treats such products as betting if players stake money, and outlines the rules taking effect in 2027. Key takeaways: Anders Dorph, director of the Danish Gambling Authority (Spillemyndigheden) and...",
-      "zh-CN": "The head of Spillemyndigheden and GREF chair says Denmark treats such products as betting if players stake money, and outlines the rules taking effect in 2027. Key takeaways: Anders Dorph, director of the Danish Gambling Authority (Spillemyndigheden) and..."
+      "en": "Denmark's gambling law never names prediction markets, but director Anders Dorph says the test is simple: stake money on a future event for a monetary prize and it is betting — illegal if offered to Danes without a licence.",
+      "zh-CN": "丹麦博弈法从未点名预测市场，但监管机构负责人 Anders Dorph 说判准很简单：付钱押注未来事件、争取金钱奖励，那就是博弈；未持牌向丹麦玩家提供，就是非法博弈。",
+      "zh-TW": "丹麥博弈法從未點名預測市場，但監管機關首長 Anders Dorph 說判準很簡單：付錢押注未來事件、爭取金錢獎勵，那就是博弈；未持牌向丹麥玩家提供，就是非法博弈。"
     },
     "body": {
       "en": [
-        "The head of Spillemyndigheden and GREF chair says Denmark treats such products as betting if players stake money, and outlines the rules taking effect in 2027. Key takeaways: Anders Dorph, director of the Danish Gambling Authority (Spillemyndigheden) and chair of GREF, names the fight against illegal gambling as this year’s main challenge. GREF members are...",
+        "Pay a stake on the outcome of a future event, with a chance of a monetary prize, and you are betting. That is Anders Dorph's test, and under it the label a product gives itself — prediction market, forecasting platform, event contract — barely matters. Dorph directs Spillemyndigheden, the Danish Gambling Authority, and chairs GREF, the Gambling Regulators' European Forum, so the test carries weight beyond Denmark: it is how an orderly European market handles the product category that drew global attention through 2026.",
+        "Prediction markets drew particular notice in Denmark, Dorph notes, partly because people could bet on very special events, including wars. He calls them an example of how the gambling market continuously develops new products, demanding that regulators follow closely and assess quickly how to respond. Speed matters: a product can be marketed to Danish players long before any legislature debates what to call it.",
+        "## Not named in the Gambling Act, treated as betting anyway",
+        "The Danish Gambling Act does not regulate prediction markets by name, and Dorph's position is that it need not. A stake on a future event plus a monetary prize means betting; targeting that product at Danish players without a licence means illegal betting. Classification by function closes the obvious escape route — arguing that a novel format falls outside rules written before it existed.",
+        "It also makes the industry's favourite distinction, that forecasting is information rather than gambling, beside the point. Under the Danish reading, stake plus prize is enough. Whether other European regulators converge on that line will decide how much room prediction-market firms have to treat the continent as open territory, and Dorph's GREF chair puts him at the centre of that conversation.",
+        "## The bigger fight: unlicensed operators and Big Tech",
+        "Asked for the year's biggest challenge, Dorph names not prediction markets but the fight against illegal gambling. Players in the unlicensed market face operators who ignore Danish responsible-gambling rules. The illegal market also distorts every other debate: it is always an opposing argument on advertising, anti-money-laundering and responsible gambling, since any tightening is met with the claim that players will move offshore.",
+        "The response is increasingly collective. Regulators share knowledge, solutions, tools and experience across borders, and within GREF they are jointly pressuring Big Tech companies such as Google and Meta to help remove illegal gambling content. That recognises where unlicensed operators actually recruit — search results, social feeds and affiliate pages that platforms can choose to act on.",
+        "## 2027: whistle-to-whistle ban, five-year ROFUS, DNS blocking",
+        "At home, parliament's broad political agreement takes effect during 2027. An extended whistle-to-whistle ban will bar gambling advertising on television and streaming during live sport, when in-play prompts bite hardest. ROFUS, the national self-exclusion register across licensed betting, online casino and land-based casino, gains new functions including registration for at least five years. Affiliate sites promoting unlicensed operators can be DNS-blocked, hitting the referral layer, not just operators.",
+        "Dorph is blunt about the premise: broad consensus holds that too many Danes have gambling problems, and the package aims at a more responsible market. The agreement also requires measuring the initiatives' effects — the step governments often skip. Denmark is thus pulling prediction markets inside existing law today while tightening advertising, self-exclusion and affiliate promotion for 2027. The measurement clause will say whether either play worked, and Dorph sounds content to be judged by it.",
         "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/danish-regulator-prediction-markets\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
       ],
       "zh-TW": [
-        "The head of Spillemyndigheden and GREF chair says Denmark treats such products as betting if players stake money, and outlines the rules taking effect in 2027. Key takeaways: Anders Dorph, director of the Danish Gambling Authority (Spillemyndigheden) and chair of GREF, names the fight against illegal gambling as this year’s main challenge. GREF members are...",
+        "付一筆錢押注未來事件的結果，並有機會贏得金錢獎勵——這就是博弈。這是 Anders Dorph 的判準；在它之下，產品自稱預測市場、預測平台還是事件合約，幾乎不重要。Dorph 是丹麥博弈監管機關 Spillemyndigheden 的首長，也擔任歐洲博弈監管者論壇 GREF 主席，因此這個判準的分量超出丹麥：它代表一個有秩序的歐洲市場，如何處理這個 2026 年引發全球關注的產品類別。",
+        "Dorph 指出，預測市場在丹麥特別受注意，部分原因是人們可以押注非常特殊的事件，包括戰爭。他稱這類產品是博弈市場不斷開發新產品的例子，要求監管者密切跟進、迅速評估回應。速度很重要：產品可以在任何立法機關討論該怎麼稱呼它之前，就先向丹麥玩家行銷。",
+        "## 博弈法未點名，仍以博弈論處",
+        "丹麥博弈法未以名稱規範預測市場，Dorph 的立場是也不需要。付錢押注未來事件、加上金錢獎勵，就是博弈；未持牌把這類產品推向丹麥玩家，就是非法博弈。以功能分類，堵住了最明顯的逃逸路線——主張新形式不在舊規則的範圍內。",
+        "這也讓業者最愛的區分——預測是資訊、不是博弈——變得無關緊要。依丹麥的解讀，有押注、有獎勵就足夠。其他歐洲監管者是否走向同一條線，將決定預測市場公司還能把這塊大陸當成多少程度的開放領地，而 GREF 主席身分讓 Dorph 站在這場對話中央。",
+        "## 更大的戰場：無牌業者與科技巨頭",
+        "被問到今年最大挑戰，Dorph 說的不是預測市場，而是打擊非法博弈。無牌市場的玩家面對的是無視丹麥負責任博弈規則的業者。非法市場也扭曲其他辯論：談廣告、反洗錢或負責任博弈時，它永遠是反對論據，因為任何收緊都會被「玩家會轉往境外」擋回來。",
+        "回應越來越集體化。各國監管者跨國分享知識、解方、工具與經驗，並在 GREF 框架下共同向 Google、Meta 等科技巨頭施壓，要求合作移除非法博弈內容。這等於承認無牌業者真正的招攬管道：搜尋結果、社群動態與聯盟行銷頁面——平台可以選擇出手的地方。",
+        "## 2027 年：哨聲廣告禁令、ROFUS 五年、DNS 封鎖",
+        "國內方面，國會的廣泛政治協議將於 2027 年期間生效。擴大版「哨聲到哨聲」禁令禁止直播體育賽事期間在電視與串流播放博弈廣告，那正是即時投注提示最有威力的時段。涵蓋持牌投注、線上與實體賭場的 ROFUS 全國自我排除登記系統將新增功能，包括可登記至少五年。推廣無牌業者的聯盟網站可被 DNS 封鎖，打擊轉介層而不只是業者。",
+        "Dorph 對前提很直白：各界廣泛共識認為有博弈問題的丹麥人太多，這套措施要打造更負責任的市場。協議也要求量測措施效果——政府常跳過的一步。丹麥於是今天就用功能定義把預測市場拉進現行法律，同時為 2027 年收緊廣告、自我排除與聯盟推廣。量測條款將判定這兩步棋是否奏效，而 Dorph 聽起來樂於受此檢驗。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/danish-regulator-prediction-markets\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "The head of Spillemyndigheden and GREF chair says Denmark treats such products as betting if players stake money, and outlines the rules taking effect in 2027. Key takeaways: Anders Dorph, director of the Danish Gambling Authority (Spillemyndigheden) and chair of GREF, names the fight against illegal gambling as this year’s main challenge. GREF members are...",
+        "付一笔钱押注未来事件的结果，并有机会赢得金钱奖励——这就是博弈。这是 Anders Dorph 的判准；在它之下，产品自称预测市场、预测平台还是事件合约，几乎不重要。Dorph 是丹麦博弈监管机构 Spillemyndigheden 的负责人，也担任欧洲博弈监管者论坛 GREF 主席，因此这个判准的分量超出丹麦：它代表一个有秩序的欧洲市场，如何处理这个 2026 年引发全球关注的产品类别。",
+        "Dorph 指出，预测市场在丹麦特别受注意，部分原因是人们可以押注非常特殊的事件，包括战争。他称这类产品是博弈市场不断开发新产品的例子，要求监管者密切跟进、迅速评估回应。速度很重要：产品可以在任何立法机构讨论该怎么称呼它之前，就先向丹麦玩家营销。",
+        "## 博弈法未点名，仍以博弈论处",
+        "丹麦博弈法未以名称规范预测市场，Dorph 的立场是也不需要。付钱押注未来事件、加上金钱奖励，就是博弈；未持牌把这类产品推向丹麦玩家，就是非法博弈。以功能分类，堵住了最明显的逃逸路线——主张新形式不在旧规则的范围内。",
+        "这也让运营商最爱的区分——预测是信息、不是博弈——变得无关紧要。依丹麦的解读，有押注、有奖励就足够。其他欧洲监管者是否走向同一条线，将决定预测市场公司还能把这块大陆当成多少程度的开放领地，而 GREF 主席身份让 Dorph 站在这场对话中央。",
+        "## 更大的战场：无牌运营商与科技巨头",
+        "被问到今年最大挑战，Dorph 说的不是预测市场，而是打击非法博弈。无牌市场的玩家面对的是无视丹麦负责任博弈规则的运营商。非法市场也扭曲其他辩论：谈广告、反洗钱或负责任博弈时，它永远是反对论据，因为任何收紧都会被“玩家会转向境外”挡回来。",
+        "回应越来越集体化。各国监管者跨国分享知识、解决方案、工具与经验，并在 GREF 框架下共同向 Google、Meta 等科技巨头施压，要求合作移除非法博弈内容。这等于承认无牌运营商真正的招揽渠道：搜索结果、社交动态与联盟营销页面——平台可以选择出手的地方。",
+        "## 2027 年：哨声广告禁令、ROFUS 五年、DNS 封锁",
+        "国内方面，议会的广泛政治协议将于 2027 年期间生效。扩大版“哨声到哨声”禁令禁止直播体育赛事期间在电视与流媒体播放博弈广告，那正是即时投注提示最有威力的时段。涵盖持牌投注、线上与实体赌场的 ROFUS 全国自我排除登记系统将新增功能，包括可登记至少五年。推广无牌运营商的联盟网站可被 DNS 封锁，打击转介层而不只是运营商。",
+        "Dorph 对前提很直白：各界广泛共识认为有博弈问题的丹麦人太多，这套措施要打造更负责任的市场。协议也要求量测措施效果——政府常跳过的一步。丹麦于是今天就用功能定义把预测市场拉进现行法律，同时为 2027 年收紧广告、自我排除与联盟推广。量测条款将判定这两步棋是否奏效，而 Dorph 听起来乐于受此检验。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/danish-regulator-prediction-markets\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/30974134/"
   },
   {
     "slug": "will-streamers-dictate-the-future-of-esports",
