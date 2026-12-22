@@ -86,7 +86,7 @@ window.SITE_CONFIG = {
       "zh-CN": "搜索新闻、老虎机、赔率、优惠活动..."
     },
     searchBtn: { en: "Search", "zh-TW": "搜尋", "zh-CN": "搜索" },
-    trendingWire: { en: "Most Read Today", "zh-TW": "今日熱門排行", "zh-CN": "今日热门排行" },
+    trendingWire: { en: "Editors' Picks", "zh-TW": "編輯精選", "zh-CN": "编辑精选" },
     latestDispatches: { en: "Latest Player Dispatches", "zh-TW": "最新玩家頭條", "zh-CN": "最新玩家头条" },
     viewAll: { en: "View all →", "zh-TW": "查看全部 →", "zh-CN": "查看全部 →" },
     allTopics: { en: "All", "zh-TW": "全部", "zh-CN": "全部" },

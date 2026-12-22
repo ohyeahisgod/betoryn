@@ -56,13 +56,28 @@ for (const art of ARTICLES) {
 }
 
 // Listing pages (home grid, /latest/, category pages) show the newest
-// articles first. ARTICLES itself keeps manual guides first (hero/stack),
-// so listings sort by date; Array.prototype.sort is stable, so same-date
-// articles keep their existing order.
+// articles first. ARTICLES itself keeps manual guides first, so listings
+// sort by date; Array.prototype.sort is stable, so same-date articles
+// keep their existing order.
 const PAGE_SIZE = 12;
 const ARTICLES_BY_DATE = [...ARTICLES].sort((a, b) =>
   String(b.date || "").localeCompare(String(a.date || ""))
 );
+
+// Homepage hero rotates with the news: the lead + stack are the newest
+// synced articles that have finished editorial cleanup (both Chinese
+// titles written), so a just-synced English draft never becomes the
+// homepage lead during the sync-to-cleanup window. The manual guides
+// stay on the first screen as the editors' picks rail instead.
+const hasCjk = (s) => /[㐀-鿿]/.test(String(s || ""));
+const isCleaned = (a) =>
+  a.title && hasCjk(a.title["zh-TW"]) && hasCjk(a.title["zh-CN"]);
+const HERO_ARTICLES = ARTICLES_BY_DATE.filter(
+  (a) => a.sourceUrl && isCleaned(a)
+).slice(0, 5);
+const EDITORS_PICKS = ARTICLES.filter((a) => a.featured).slice(0, 5);
+const HOME_HERO = HERO_ARTICLES.length >= 5 ? HERO_ARTICLES : ARTICLES.slice(0, 5);
+const HOME_PICKS = EDITORS_PICKS.length ? EDITORS_PICKS : ARTICLES.slice(0, 5);
 
 function listingItems(catSlug) {
   return catSlug === "latest"
@@ -329,8 +344,7 @@ function renderLayout({
     ])
     .join("\n");
 
-  const breakingList = ARTICLES.filter((a) => a.breaking);
-  const tickerItems = (breakingList.length ? breakingList : ARTICLES.slice(0, 3)).map((a) => ({
+  const tickerItems = HOME_HERO.slice(0, 3).map((a) => ({
     href: `${base}/articles/${a.slug}/`,
     title: t(a.title, lang.code)
   }));
@@ -571,10 +585,12 @@ ${mainHtml}
 /* ---------- Page Builders ---------- */
 function buildHome(lang) {
   const base = `/${lang.slug}`;
-  const lead = ARTICLES[0];
+  const lead = HOME_HERO[0];
   const leadCat = getCategory(lead.category);
-  const stack = ARTICLES.slice(1, 5);
-  const trending = ARTICLES.slice(0, 5);
+  const stack = HOME_HERO.slice(1, 5);
+  const trending = HOME_PICKS;
+  const heroSlugs = new Set([...HOME_HERO, ...HOME_PICKS].map((a) => a.slug));
+  const homeGrid = ARTICLES_BY_DATE.filter((a) => !heroSlugs.has(a.slug)).slice(0, PAGE_SIZE);
 
   const mainHtml = `
     <div class="container">
@@ -663,7 +679,7 @@ function buildHome(lang) {
             .join("")}
         </nav>
         <div class="cards-grid-3" id="home-articles-grid">
-          ${ARTICLES_BY_DATE.slice(0, PAGE_SIZE).map((a) => renderArticleCard(a, lang)).join("")}
+          ${homeGrid.map((a) => renderArticleCard(a, lang)).join("")}
         </div>
         <div style="margin-top:28px;">
           ${renderAdSlot("home_native_feed", t(CONFIG.ui.sponsoredContent, lang.code))}
