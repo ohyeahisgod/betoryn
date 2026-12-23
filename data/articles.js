@@ -780,6 +780,591 @@ window.ARTICLES_DATA = [
     "imageCredit": "https://www.pexels.com/photo/person-using-a-blue-calculator-5900186/"
   },
   {
+    "slug": "stake-adds-serbia-and-paraguay-to-regulated-market-mission",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-23",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/12/23/stake-serbia-paraguay/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Stake adds Serbia and Paraguay to regulated market mission",
+      "zh-TW": "Stake adds Serbia and Paraguay to regulated market mission",
+      "zh-CN": "Stake adds Serbia and Paraguay to regulated market mission"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Stake has ambitious plans to secure licences in another 15 markets in 2027, according to the CEO of its parent company, Australian firm EasyGo. Ed Craven, EasyGo CEO, revealed on X earlier this week that the online sportsbook and casino has been granted...",
+      "zh-TW": "Stake has ambitious plans to secure licences in another 15 markets in 2027, according to the CEO of its parent company, Australian firm EasyGo. Ed Craven, EasyGo CEO, revealed on X earlier this week that the online sportsbook and casino has been granted...",
+      "zh-CN": "Stake has ambitious plans to secure licences in another 15 markets in 2027, according to the CEO of its parent company, Australian firm EasyGo. Ed Craven, EasyGo CEO, revealed on X earlier this week that the online sportsbook and casino has been granted..."
+    },
+    "body": {
+      "en": [
+        "Stake has ambitious plans to secure licences in another 15 markets in 2027, according to the CEO of its parent company, Australian firm EasyGo. Ed Craven, EasyGo CEO, revealed on X earlier this week that the online sportsbook and casino has been granted licences in Serbia and Paraguay. This brings the total number of licences […]",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/sportsbook/2026/12/23/stake-serbia-paraguay/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Stake has ambitious plans to secure licences in another 15 markets in 2027, according to the CEO of its parent company, Australian firm EasyGo. Ed Craven, EasyGo CEO, revealed on X earlier this week that the online sportsbook and casino has been granted licences in Serbia and Paraguay. This brings the total number of licences […]",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/sportsbook/2026/12/23/stake-serbia-paraguay/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Stake has ambitious plans to secure licences in another 15 markets in 2027, according to the CEO of its parent company, Australian firm EasyGo. Ed Craven, EasyGo CEO, revealed on X earlier this week that the online sportsbook and casino has been granted licences in Serbia and Paraguay. This brings the total number of licences […]",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/sportsbook/2026/12/23/stake-serbia-paraguay/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "william-hill-why-is-a-heritage-uk-bookmaker-heading-to-the-greek-sto",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-23",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/24643920/pexels-photo-24643920.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/featurednews/2026/12/23/william-hill-ballys-intralot-takeover/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "William Hill: why is a heritage UK bookmaker heading to the Greek stock exchange?",
+      "zh-TW": "William Hill: why is a heritage UK bookmaker heading to the Greek stock exchange?",
+      "zh-CN": "William Hill: why is a heritage UK bookmaker heading to the Greek stock exchange?"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "On 1 January 2027, William Hill owner evoke will become part of the Greek-American firm Bally’s Intralot, and on 4 January its listing on the London Stock Exchange will end. By buying evoke, Bally’s Intralot is acquiring one of the biggest betting players on...",
+      "zh-TW": "On 1 January 2027, William Hill owner evoke will become part of the Greek-American firm Bally’s Intralot, and on 4 January its listing on the London Stock Exchange will end. By buying evoke, Bally’s Intralot is acquiring one of the biggest betting players on...",
+      "zh-CN": "On 1 January 2027, William Hill owner evoke will become part of the Greek-American firm Bally’s Intralot, and on 4 January its listing on the London Stock Exchange will end. By buying evoke, Bally’s Intralot is acquiring one of the biggest betting players on..."
+    },
+    "body": {
+      "en": [
+        "On 1 January 2027, William Hill owner evoke will become part of the Greek-American firm Bally’s Intralot, and on 4 January its listing on the London Stock Exchange will end. By buying evoke, Bally’s Intralot is acquiring one of the biggest betting players on the British high street with a retail estate of over 1,000 […]",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/featurednews/2026/12/23/william-hill-ballys-intralot-takeover/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "On 1 January 2027, William Hill owner evoke will become part of the Greek-American firm Bally’s Intralot, and on 4 January its listing on the London Stock Exchange will end. By buying evoke, Bally’s Intralot is acquiring one of the biggest betting players on the British high street with a retail estate of over 1,000 […]",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/featurednews/2026/12/23/william-hill-ballys-intralot-takeover/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "On 1 January 2027, William Hill owner evoke will become part of the Greek-American firm Bally’s Intralot, and on 4 January its listing on the London Stock Exchange will end. By buying evoke, Bally’s Intralot is acquiring one of the biggest betting players on the British high street with a retail estate of over 1,000 […]",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/featurednews/2026/12/23/william-hill-ballys-intralot-takeover/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "uk-minister-gives-little-away-on-illegal-gambling-payments-clampdown",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-23",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/7594177/pexels-photo-7594177.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/social-responsibility/2026/12/23/uk-gambling-minister-answers/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "UK Minister gives little away on illegal gambling payments clampdown",
+      "zh-TW": "UK Minister gives little away on illegal gambling payments clampdown",
+      "zh-CN": "UK Minister gives little away on illegal gambling payments clampdown"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "The UK’s Gambling Minister has reiterated government support for banks offering tools like gambling blocks and cool-off periods, but has not elaborated on whether any further work will be done to link gambling harm prevention and financial services. Vicky...",
+      "zh-TW": "The UK’s Gambling Minister has reiterated government support for banks offering tools like gambling blocks and cool-off periods, but has not elaborated on whether any further work will be done to link gambling harm prevention and financial services. Vicky...",
+      "zh-CN": "The UK’s Gambling Minister has reiterated government support for banks offering tools like gambling blocks and cool-off periods, but has not elaborated on whether any further work will be done to link gambling harm prevention and financial services. Vicky..."
+    },
+    "body": {
+      "en": [
+        "The UK’s Gambling Minister has reiterated government support for banks offering tools like gambling blocks and cool-off periods, but has not elaborated on whether any further work will be done to link gambling harm prevention and financial services. Vicky Foxcroft twice used the same answer for similar parliamentary questions, which were both posed to her […]",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/social-responsibility/2026/12/23/uk-gambling-minister-answers/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "The UK’s Gambling Minister has reiterated government support for banks offering tools like gambling blocks and cool-off periods, but has not elaborated on whether any further work will be done to link gambling harm prevention and financial services. Vicky Foxcroft twice used the same answer for similar parliamentary questions, which were both posed to her […]",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/social-responsibility/2026/12/23/uk-gambling-minister-answers/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "The UK’s Gambling Minister has reiterated government support for banks offering tools like gambling blocks and cool-off periods, but has not elaborated on whether any further work will be done to link gambling harm prevention and financial services. Vicky Foxcroft twice used the same answer for similar parliamentary questions, which were both posed to her […]",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/social-responsibility/2026/12/23/uk-gambling-minister-answers/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "english-players-top-test-rankings-for-first-time-in-67-years",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-23",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/5900186/pexels-photo-5900186.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/cricket/articles/ck3rrl0jv0e3o",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "English players top Test rankings for first time in 67 years",
+      "zh-TW": "English players top Test rankings for first time in 67 years",
+      "zh-CN": "English players top Test rankings for first time in 67 years"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Joe Root and Ollie Robinson rise to the top of the Test batting and bowling rankings, respectively, marking the first time England have players atop both standings in red-ball cricket for 67 years.",
+      "zh-TW": "Joe Root and Ollie Robinson rise to the top of the Test batting and bowling rankings, respectively, marking the first time England have players atop both standings in red-ball cricket for 67 years.",
+      "zh-CN": "Joe Root and Ollie Robinson rise to the top of the Test batting and bowling rankings, respectively, marking the first time England have players atop both standings in red-ball cricket for 67 years."
+    },
+    "body": {
+      "en": [
+        "Joe Root and Ollie Robinson rise to the top of the Test batting and bowling rankings, respectively, marking the first time England have players atop both standings in red-ball cricket for 67 years.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/cricket/articles/ck3rrl0jv0e3o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Joe Root and Ollie Robinson rise to the top of the Test batting and bowling rankings, respectively, marking the first time England have players atop both standings in red-ball cricket for 67 years.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/ck3rrl0jv0e3o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Joe Root and Ollie Robinson rise to the top of the Test batting and bowling rankings, respectively, marking the first time England have players atop both standings in red-ball cricket for 67 years.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/ck3rrl0jv0e3o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "what-happened-to-us-can-happen-today-man-utd-s-relegation-warning",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-23",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/13179775/pexels-photo-13179775.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "'What happened to us can happen today' - Man Utd's relegation warning",
+      "zh-TW": "'What happened to us can happen today' - Man Utd's relegation warning",
+      "zh-CN": "'What happened to us can happen today' - Man Utd's relegation warning"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago.",
+      "zh-TW": "Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago.",
+      "zh-CN": "Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago."
+    },
+    "body": {
+      "en": [
+        "Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "a-broken-jaw-and-a-thriving-business-why-is-paul-still-fighting",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-23",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/7821761/pexels-photo-7821761.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/boxing/articles/cm3rgg9y72dwo",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "A broken jaw and a thriving business - why is Paul still fighting?",
+      "zh-TW": "A broken jaw and a thriving business - why is Paul still fighting?",
+      "zh-CN": "A broken jaw and a thriving business - why is Paul still fighting?"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Jake Paul - who fights on Christmas Eve - has become one of boxing's biggest draws, but how much of his appeal remains after defeat by Anthony Joshua?",
+      "zh-TW": "Jake Paul - who fights on Christmas Eve - has become one of boxing's biggest draws, but how much of his appeal remains after defeat by Anthony Joshua?",
+      "zh-CN": "Jake Paul - who fights on Christmas Eve - has become one of boxing's biggest draws, but how much of his appeal remains after defeat by Anthony Joshua?"
+    },
+    "body": {
+      "en": [
+        "Jake Paul - who fights on Christmas Eve - has become one of boxing's biggest draws, but how much of his appeal remains after defeat by Anthony Joshua?",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/boxing/articles/cm3rgg9y72dwo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Jake Paul - who fights on Christmas Eve - has become one of boxing's biggest draws, but how much of his appeal remains after defeat by Anthony Joshua?",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/boxing/articles/cm3rgg9y72dwo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Jake Paul - who fights on Christmas Eve - has become one of boxing's biggest draws, but how much of his appeal remains after defeat by Anthony Joshua?",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/boxing/articles/cm3rgg9y72dwo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "tonybet-gets-ksa-warning-not-a-fine-after-pointing-at-risk-player-to",
+    "category": "slots-games",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-23",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/7821937/pexels-photo-7821937.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://casinobeats.com/2026/12/23/tonybet-gets-ksa-warning-not-a-fine-after-pointing-at-risk-player-to-higher-deposit-limit/",
+    "sourceName": "CasinoBeats",
+    "tags": [
+      "slots-games"
+    ],
+    "title": {
+      "en": "Tonybet gets KSA warning, not a fine, after pointing at-risk player to higher deposit limit",
+      "zh-TW": "Tonybet gets KSA warning, not a fine, after pointing at-risk player to higher deposit limit",
+      "zh-CN": "Tonybet gets KSA warning, not a fine, after pointing at-risk player to higher deposit limit"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "The Dutch regulator has formally warned Tonybet for failing its duty of care after a probe into one player file. Rivals Unibet, 711 and LeoVegas were fined for similar failings, and the case shows where the KSA draws the line between a warning and a fine. The...",
+      "zh-TW": "The Dutch regulator has formally warned Tonybet for failing its duty of care after a probe into one player file. Rivals Unibet, 711 and LeoVegas were fined for similar failings, and the case shows where the KSA draws the line between a warning and a fine. The...",
+      "zh-CN": "The Dutch regulator has formally warned Tonybet for failing its duty of care after a probe into one player file. Rivals Unibet, 711 and LeoVegas were fined for similar failings, and the case shows where the KSA draws the line between a warning and a fine. The..."
+    },
+    "body": {
+      "en": [
+        "The Dutch regulator has formally warned Tonybet for failing its duty of care after a probe into one player file. Rivals Unibet, 711 and LeoVegas were fined for similar failings, and the case shows where the KSA draws the line between a warning and a fine. The post Tonybet gets KSA warning, not a fine, after pointing at-risk player to higher deposit limit appeared first on CasinoBeats .",
+        "<div class=\"article-callout\">Reference: <a href=\"https://casinobeats.com/2026/12/23/tonybet-gets-ksa-warning-not-a-fine-after-pointing-at-risk-player-to-higher-deposit-limit/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats original report →</a></div>"
+      ],
+      "zh-TW": [
+        "The Dutch regulator has formally warned Tonybet for failing its duty of care after a probe into one player file. Rivals Unibet, 711 and LeoVegas were fined for similar failings, and the case shows where the KSA draws the line between a warning and a fine. The post Tonybet gets KSA warning, not a fine, after pointing at-risk player to higher deposit limit appeared first on CasinoBeats .",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://casinobeats.com/2026/12/23/tonybet-gets-ksa-warning-not-a-fine-after-pointing-at-risk-player-to-higher-deposit-limit/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "The Dutch regulator has formally warned Tonybet for failing its duty of care after a probe into one player file. Rivals Unibet, 711 and LeoVegas were fined for similar failings, and the case shows where the KSA draws the line between a warning and a fine. The post Tonybet gets KSA warning, not a fine, after pointing at-risk player to higher deposit limit appeared first on CasinoBeats .",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://casinobeats.com/2026/12/23/tonybet-gets-ksa-warning-not-a-fine-after-pointing-at-risk-player-to-higher-deposit-limit/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "bc-game-expands-bc-engine-ecosystem-with-the-addition-of-its-fourth-",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-23",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/14317218/pexels-photo-14317218.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://focusgn.com/bc-game-engine-network-staking-rewards",
+    "sourceName": "Focus Gaming News",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "BC.GAME expands BC Engine ecosystem with the addition of its fourth node",
+      "zh-TW": "BC.GAME expands BC Engine ecosystem with the addition of its fourth node",
+      "zh-CN": "BC.GAME expands BC Engine ecosystem with the addition of its fourth node"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "More than 1,000 games from independent studios will be added to the platform as BC Engine surpasses 14 million BCD in cumulative staking rewards. Key takeaways: BC.GAME has added game distribution platform Engine as the fourth node in its BC Engine network....",
+      "zh-TW": "More than 1,000 games from independent studios will be added to the platform as BC Engine surpasses 14 million BCD in cumulative staking rewards. Key takeaways: BC.GAME has added game distribution platform Engine as the fourth node in its BC Engine network....",
+      "zh-CN": "More than 1,000 games from independent studios will be added to the platform as BC Engine surpasses 14 million BCD in cumulative staking rewards. Key takeaways: BC.GAME has added game distribution platform Engine as the fourth node in its BC Engine network...."
+    },
+    "body": {
+      "en": [
+        "More than 1,000 games from independent studios will be added to the platform as BC Engine surpasses 14 million BCD in cumulative staking rewards. Key takeaways: BC.GAME has added game distribution platform Engine as the fourth node in its BC Engine network. The integration will introduce more than 1,000 games from independent studios, with approximately...",
+        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/bc-game-engine-network-staking-rewards\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "More than 1,000 games from independent studios will be added to the platform as BC Engine surpasses 14 million BCD in cumulative staking rewards. Key takeaways: BC.GAME has added game distribution platform Engine as the fourth node in its BC Engine network. The integration will introduce more than 1,000 games from independent studios, with approximately...",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/bc-game-engine-network-staking-rewards\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "More than 1,000 games from independent studios will be added to the platform as BC Engine surpasses 14 million BCD in cumulative staking rewards. Key takeaways: BC.GAME has added game distribution platform Engine as the fourth node in its BC Engine network. The integration will introduce more than 1,000 games from independent studios, with approximately...",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/bc-game-engine-network-staking-rewards\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "booming-games-accelerates-global-expansion-with-tap-king-partnership",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-23",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/31160152/pexels-photo-31160152/free-photo-of-vibrant-football-match-at-night-stadium.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://focusgn.com/booming-games-tap-king-partnership",
+    "sourceName": "Focus Gaming News",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Booming Games accelerates global expansion with Tap King partnership",
+      "zh-TW": "Booming Games accelerates global expansion with Tap King partnership",
+      "zh-CN": "Booming Games accelerates global expansion with Tap King partnership"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "The agreement will expand the reach of Booming Games’ slot portfolio through Tap King’s operator network while opening opportunities for collaborative game development. Key takeaways: Booming Games has signed a strategic partnership with Tap King, a B2B...",
+      "zh-TW": "The agreement will expand the reach of Booming Games’ slot portfolio through Tap King’s operator network while opening opportunities for collaborative game development. Key takeaways: Booming Games has signed a strategic partnership with Tap King, a B2B...",
+      "zh-CN": "The agreement will expand the reach of Booming Games’ slot portfolio through Tap King’s operator network while opening opportunities for collaborative game development. Key takeaways: Booming Games has signed a strategic partnership with Tap King, a B2B..."
+    },
+    "body": {
+      "en": [
+        "The agreement will expand the reach of Booming Games’ slot portfolio through Tap King’s operator network while opening opportunities for collaborative game development. Key takeaways: Booming Games has signed a strategic partnership with Tap King, a B2B iGaming provider offering casino content and technology solutions. Tap King will integrate Booming Games’ slot portfolio into its...",
+        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/booming-games-tap-king-partnership\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "The agreement will expand the reach of Booming Games’ slot portfolio through Tap King’s operator network while opening opportunities for collaborative game development. Key takeaways: Booming Games has signed a strategic partnership with Tap King, a B2B iGaming provider offering casino content and technology solutions. Tap King will integrate Booming Games’ slot portfolio into its...",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/booming-games-tap-king-partnership\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "The agreement will expand the reach of Booming Games’ slot portfolio through Tap King’s operator network while opening opportunities for collaborative game development. Key takeaways: Booming Games has signed a strategic partnership with Tap King, a B2B iGaming provider offering casino content and technology solutions. Tap King will integrate Booming Games’ slot portfolio into its...",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/booming-games-tap-king-partnership\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "kambi-group-and-betparx-agree-sportsbook-partnership-extension",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-23",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/12705128/pexels-photo-12705128.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://focusgn.com/kambi-betparx-sportsbook-deal",
+    "sourceName": "Focus Gaming News",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Kambi Group and betPARX agree sportsbook partnership extension",
+      "zh-TW": "Kambi Group and betPARX agree sportsbook partnership extension",
+      "zh-CN": "Kambi Group and betPARX agree sportsbook partnership extension"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Latest renewal strengthens a partnership first established in 2018 and will see Kambi’s Turnkey Sportsbook solution continue to support the operator across four states. Key takeaways: Kambi Group has signed a multi-year extension to its sportsbook agreement...",
+      "zh-TW": "Latest renewal strengthens a partnership first established in 2018 and will see Kambi’s Turnkey Sportsbook solution continue to support the operator across four states. Key takeaways: Kambi Group has signed a multi-year extension to its sportsbook agreement...",
+      "zh-CN": "Latest renewal strengthens a partnership first established in 2018 and will see Kambi’s Turnkey Sportsbook solution continue to support the operator across four states. Key takeaways: Kambi Group has signed a multi-year extension to its sportsbook agreement..."
+    },
+    "body": {
+      "en": [
+        "Latest renewal strengthens a partnership first established in 2018 and will see Kambi’s Turnkey Sportsbook solution continue to support the operator across four states. Key takeaways: Kambi Group has signed a multi-year extension to its sportsbook agreement with Parx Online, Inc., operator of the betPARX brand. The partnership, which began in 2018, covers Kambi’s Turnkey...",
+        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/kambi-betparx-sportsbook-deal\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Latest renewal strengthens a partnership first established in 2018 and will see Kambi’s Turnkey Sportsbook solution continue to support the operator across four states. Key takeaways: Kambi Group has signed a multi-year extension to its sportsbook agreement with Parx Online, Inc., operator of the betPARX brand. The partnership, which began in 2018, covers Kambi’s Turnkey...",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/kambi-betparx-sportsbook-deal\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Latest renewal strengthens a partnership first established in 2018 and will see Kambi’s Turnkey Sportsbook solution continue to support the operator across four states. Key takeaways: Kambi Group has signed a multi-year extension to its sportsbook agreement with Parx Online, Inc., operator of the betPARX brand. The partnership, which began in 2018, covers Kambi’s Turnkey...",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/kambi-betparx-sportsbook-deal\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "why-great-content-is-no-longer-enough-for-sportsbooks",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-22",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/23391604/pexels-photo-23391604.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://igamingbusiness.com/sports-betting/great-content-sportsbooks/",
+    "sourceName": "iGaming Business",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Why great content is no longer enough for sportsbooks",
+      "zh-TW": "Why great content is no longer enough for sportsbooks",
+      "zh-CN": "Why great content is no longer enough for sportsbooks"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Delasport CEO Oren Cohen Shwartz tells iGB what sportsbook operators can learn from the world’s leading digital consumer brands and why personalisation and product differentiation are increasingly important.",
+      "zh-TW": "Delasport CEO Oren Cohen Shwartz tells iGB what sportsbook operators can learn from the world’s leading digital consumer brands and why personalisation and product differentiation are increasingly important.",
+      "zh-CN": "Delasport CEO Oren Cohen Shwartz tells iGB what sportsbook operators can learn from the world’s leading digital consumer brands and why personalisation and product differentiation are increasingly important."
+    },
+    "body": {
+      "en": [
+        "Delasport CEO Oren Cohen Shwartz tells iGB what sportsbook operators can learn from the world’s leading digital consumer brands and why personalisation and product differentiation are increasingly important.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/sports-betting/great-content-sportsbooks/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Delasport CEO Oren Cohen Shwartz tells iGB what sportsbook operators can learn from the world’s leading digital consumer brands and why personalisation and product differentiation are increasingly important.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/sports-betting/great-content-sportsbooks/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Delasport CEO Oren Cohen Shwartz tells iGB what sportsbook operators can learn from the world’s leading digital consumer brands and why personalisation and product differentiation are increasingly important.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/sports-betting/great-content-sportsbooks/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "malta-s-licence-count-keeps-falling-as-gaming-jobs-hold-near-15-000",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-22",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/24709179/pexels-photo-24709179.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/maltas-licence-count-keeps-falling-as-gaming-jobs-hold-near-15000/",
+    "sourceName": "iGaming Business",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Malta’s licence count keeps falling as gaming jobs hold near 15,000",
+      "zh-TW": "Malta’s licence count keeps falling as gaming jobs hold near 15,000",
+      "zh-CN": "Malta’s licence count keeps falling as gaming jobs hold near 15,000"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Malta's licence base shrank to 309 in the first half of 2026, while gaming jobs held at almost 15,000 and payments to the regulator rose to €44.4 million.",
+      "zh-TW": "Malta's licence base shrank to 309 in the first half of 2026, while gaming jobs held at almost 15,000 and payments to the regulator rose to €44.4 million.",
+      "zh-CN": "Malta's licence base shrank to 309 in the first half of 2026, while gaming jobs held at almost 15,000 and payments to the regulator rose to €44.4 million."
+    },
+    "body": {
+      "en": [
+        "Malta's licence base shrank to 309 in the first half of 2026, while gaming jobs held at almost 15,000 and payments to the regulator rose to €44.4 million.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/legal-compliance/maltas-licence-count-keeps-falling-as-gaming-jobs-hold-near-15000/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Malta's licence base shrank to 309 in the first half of 2026, while gaming jobs held at almost 15,000 and payments to the regulator rose to €44.4 million.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/legal-compliance/maltas-licence-count-keeps-falling-as-gaming-jobs-hold-near-15000/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Malta's licence base shrank to 309 in the first half of 2026, while gaming jobs held at almost 15,000 and payments to the regulator rose to €44.4 million.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/legal-compliance/maltas-licence-count-keeps-falling-as-gaming-jobs-hold-near-15000/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "brazil-s-attorney-general-s-office-sues-meta-and-tiktok-over-betting",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-22",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/17408748/pexels-photo-17408748.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/brazil-agu-sues-meta-tiktok-betting-ad-profits/",
+    "sourceName": "iGaming Business",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Brazil’s Attorney General’s Office sues Meta and TikTok over betting ad profits",
+      "zh-TW": "Brazil’s Attorney General’s Office sues Meta and TikTok over betting ad profits",
+      "zh-CN": "Brazil’s Attorney General’s Office sues Meta and TikTok over betting ad profits"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Meta and TikTok face legal action in Brazil over thousands of betting advertisements identified after the country's ban.",
+      "zh-TW": "Meta and TikTok face legal action in Brazil over thousands of betting advertisements identified after the country's ban.",
+      "zh-CN": "Meta and TikTok face legal action in Brazil over thousands of betting advertisements identified after the country's ban."
+    },
+    "body": {
+      "en": [
+        "Meta and TikTok face legal action in Brazil over thousands of betting advertisements identified after the country's ban.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/legal-compliance/brazil-agu-sues-meta-tiktok-betting-ad-profits/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Meta and TikTok face legal action in Brazil over thousands of betting advertisements identified after the country's ban.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/legal-compliance/brazil-agu-sues-meta-tiktok-betting-ad-profits/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Meta and TikTok face legal action in Brazil over thousands of betting advertisements identified after the country's ban.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/legal-compliance/brazil-agu-sues-meta-tiktok-betting-ad-profits/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
     "slug": "wsf-odds-724-5m-in-turnover-what-s-driving-the-growth-of-football-pr",
     "category": "sports-betting",
     "featured": false,
