@@ -780,6 +780,411 @@ window.ARTICLES_DATA = [
     "imageCredit": "https://www.pexels.com/photo/person-using-a-blue-calculator-5900186/"
   },
   {
+    "slug": "wsf-odds-724-5m-in-turnover-what-s-driving-the-growth-of-football-pr",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-22",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/17408748/pexels-photo-17408748.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/features/2026/12/22/wsf-odds-football-props-growth/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "WSF Odds: €724.5m in turnover – what’s driving the growth of football props?",
+      "zh-TW": "WSF Odds: €724.5m in turnover – what’s driving the growth of football props?",
+      "zh-CN": "WSF Odds: €724.5m in turnover – what’s driving the growth of football props?"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "The growth of football props in 2026 extended beyond the FIFA World Cup, with WSF Odds reporting a 44% year-on-year increase in turnover across its portfolio in the five months preceding the tournament. Operators using the specialist football odds supplier...",
+      "zh-TW": "The growth of football props in 2026 extended beyond the FIFA World Cup, with WSF Odds reporting a 44% year-on-year increase in turnover across its portfolio in the five months preceding the tournament. Operators using the specialist football odds supplier...",
+      "zh-CN": "The growth of football props in 2026 extended beyond the FIFA World Cup, with WSF Odds reporting a 44% year-on-year increase in turnover across its portfolio in the five months preceding the tournament. Operators using the specialist football odds supplier..."
+    },
+    "body": {
+      "en": [
+        "The growth of football props in 2026 extended beyond the FIFA World Cup, with WSF Odds reporting a 44% year-on-year increase in turnover across its portfolio in the five months preceding the tournament. Operators using the specialist football odds supplier generated €724.5m in turnover and almost €100m in gross gaming revenue (GGR) across the year. […]",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/features/2026/12/22/wsf-odds-football-props-growth/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "The growth of football props in 2026 extended beyond the FIFA World Cup, with WSF Odds reporting a 44% year-on-year increase in turnover across its portfolio in the five months preceding the tournament. Operators using the specialist football odds supplier generated €724.5m in turnover and almost €100m in gross gaming revenue (GGR) across the year. […]",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/features/2026/12/22/wsf-odds-football-props-growth/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "The growth of football props in 2026 extended beyond the FIFA World Cup, with WSF Odds reporting a 44% year-on-year increase in turnover across its portfolio in the five months preceding the tournament. Operators using the specialist football odds supplier generated €724.5m in turnover and almost €100m in gross gaming revenue (GGR) across the year. […]",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/features/2026/12/22/wsf-odds-football-props-growth/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "luckia-extends-commercial-support-for-spanish-football",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-22",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/13179775/pexels-photo-13179775.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/marketing/2026/12/22/luckia-spain-dgoj/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Luckia extends commercial support for Spanish football",
+      "zh-TW": "Luckia extends commercial support for Spanish football",
+      "zh-CN": "Luckia extends commercial support for Spanish football"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Spain-based betting firm Luckia has extended its major sponsorship commitment to the biggest events in Spanish football. The betting brand will continue to support Spain’s men’s national team, together with the Primera División and the Copa del Rey final. To...",
+      "zh-TW": "Spain-based betting firm Luckia has extended its major sponsorship commitment to the biggest events in Spanish football. The betting brand will continue to support Spain’s men’s national team, together with the Primera División and the Copa del Rey final. To...",
+      "zh-CN": "Spain-based betting firm Luckia has extended its major sponsorship commitment to the biggest events in Spanish football. The betting brand will continue to support Spain’s men’s national team, together with the Primera División and the Copa del Rey final. To..."
+    },
+    "body": {
+      "en": [
+        "Spain-based betting firm Luckia has extended its major sponsorship commitment to the biggest events in Spanish football. The betting brand will continue to support Spain’s men’s national team, together with the Primera División and the Copa del Rey final. To commemorate the extension of Luckia’s commitments, the betting firm’s President, José González, attended a signing […]",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/marketing/2026/12/22/luckia-spain-dgoj/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Spain-based betting firm Luckia has extended its major sponsorship commitment to the biggest events in Spanish football. The betting brand will continue to support Spain’s men’s national team, together with the Primera División and the Copa del Rey final. To commemorate the extension of Luckia’s commitments, the betting firm’s President, José González, attended a signing […]",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/marketing/2026/12/22/luckia-spain-dgoj/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Spain-based betting firm Luckia has extended its major sponsorship commitment to the biggest events in Spanish football. The betting brand will continue to support Spain’s men’s national team, together with the Primera División and the Copa del Rey final. To commemorate the extension of Luckia’s commitments, the betting firm’s President, José González, attended a signing […]",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/marketing/2026/12/22/luckia-spain-dgoj/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "germany-s-anti-illegal-gambling-lead-takes-on-bigger-role",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-22",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/7821761/pexels-photo-7821761.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/europe/2026/12/22/germany-illegal-gambling/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Germany’s anti-illegal gambling lead takes on bigger role",
+      "zh-TW": "Germany’s anti-illegal gambling lead takes on bigger role",
+      "zh-CN": "Germany’s anti-illegal gambling lead takes on bigger role"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "The lead figure for combating illegal gambling in Germany has taken on co-leadership responsibilities at the country’s gaming regulator. Nadja Wierzejewski will join the GGL’s Executive Board on 1 January 2027, working as Co-Chair of the authority alongside...",
+      "zh-TW": "The lead figure for combating illegal gambling in Germany has taken on co-leadership responsibilities at the country’s gaming regulator. Nadja Wierzejewski will join the GGL’s Executive Board on 1 January 2027, working as Co-Chair of the authority alongside...",
+      "zh-CN": "The lead figure for combating illegal gambling in Germany has taken on co-leadership responsibilities at the country’s gaming regulator. Nadja Wierzejewski will join the GGL’s Executive Board on 1 January 2027, working as Co-Chair of the authority alongside..."
+    },
+    "body": {
+      "en": [
+        "The lead figure for combating illegal gambling in Germany has taken on co-leadership responsibilities at the country’s gaming regulator. Nadja Wierzejewski will join the GGL’s Executive Board on 1 January 2027, working as Co-Chair of the authority alongside long-standing leadership figure Roland Benter. Wierzejewski has been Head of the GGL‘s Department for Combating Illegal Gambling […]",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/europe/2026/12/22/germany-illegal-gambling/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "The lead figure for combating illegal gambling in Germany has taken on co-leadership responsibilities at the country’s gaming regulator. Nadja Wierzejewski will join the GGL’s Executive Board on 1 January 2027, working as Co-Chair of the authority alongside long-standing leadership figure Roland Benter. Wierzejewski has been Head of the GGL‘s Department for Combating Illegal Gambling […]",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/europe/2026/12/22/germany-illegal-gambling/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "The lead figure for combating illegal gambling in Germany has taken on co-leadership responsibilities at the country’s gaming regulator. Nadja Wierzejewski will join the GGL’s Executive Board on 1 January 2027, working as Co-Chair of the authority alongside long-standing leadership figure Roland Benter. Wierzejewski has been Head of the GGL‘s Department for Combating Illegal Gambling […]",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/europe/2026/12/22/germany-illegal-gambling/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "it-s-four-years-since-a-winter-world-cup-in-qatar-what-will-saudi-ar",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-22",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cq1md4r181pvo",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
+      "zh-TW": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
+      "zh-CN": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "The 2022 World Cup was different to those that went before - but what can we expect in 2034?",
+      "zh-TW": "The 2022 World Cup was different to those that went before - but what can we expect in 2034?",
+      "zh-CN": "The 2022 World Cup was different to those that went before - but what can we expect in 2034?"
+    },
+    "body": {
+      "en": [
+        "The 2022 World Cup was different to those that went before - but what can we expect in 2034?",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/cq1md4r181pvo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "The 2022 World Cup was different to those that went before - but what can we expect in 2034?",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cq1md4r181pvo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "The 2022 World Cup was different to those that went before - but what can we expect in 2034?",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cq1md4r181pvo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "anderson-celebrates-birthday-with-win-over-smith",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-22",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/7594190/pexels-photo-7594190.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/darts/articles/cr1553wlkpgdo",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Anderson celebrates birthday with win over Smith",
+      "zh-TW": "Anderson celebrates birthday with win over Smith",
+      "zh-CN": "Anderson celebrates birthday with win over Smith"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Gary Anderson celebrates his 56th birthday in style as he thrashes Michael Smith in a battle of two former PDC World Championship winners at Alexandra Palace.",
+      "zh-TW": "Gary Anderson celebrates his 56th birthday in style as he thrashes Michael Smith in a battle of two former PDC World Championship winners at Alexandra Palace.",
+      "zh-CN": "Gary Anderson celebrates his 56th birthday in style as he thrashes Michael Smith in a battle of two former PDC World Championship winners at Alexandra Palace."
+    },
+    "body": {
+      "en": [
+        "Gary Anderson celebrates his 56th birthday in style as he thrashes Michael Smith in a battle of two former PDC World Championship winners at Alexandra Palace.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/darts/articles/cr1553wlkpgdo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Gary Anderson celebrates his 56th birthday in style as he thrashes Michael Smith in a battle of two former PDC World Championship winners at Alexandra Palace.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/darts/articles/cr1553wlkpgdo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Gary Anderson celebrates his 56th birthday in style as he thrashes Michael Smith in a battle of two former PDC World Championship winners at Alexandra Palace.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/darts/articles/cr1553wlkpgdo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "japan-2035-rugby-world-cup-would-spark-top-league-boom",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-22",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/9072321/pexels-photo-9072321.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/rugby-union/articles/cje33z5642pno",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Japan 2035 Rugby World Cup 'would spark Top League boom'",
+      "zh-TW": "Japan 2035 Rugby World Cup 'would spark Top League boom'",
+      "zh-CN": "Japan 2035 Rugby World Cup 'would spark Top League boom'"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "The Rugby World Cup's return to Japan, 16 years after the 2019 edition, would super-charge growth in the country's domestic game say bid officials",
+      "zh-TW": "The Rugby World Cup's return to Japan, 16 years after the 2019 edition, would super-charge growth in the country's domestic game say bid officials",
+      "zh-CN": "The Rugby World Cup's return to Japan, 16 years after the 2019 edition, would super-charge growth in the country's domestic game say bid officials"
+    },
+    "body": {
+      "en": [
+        "The Rugby World Cup's return to Japan, 16 years after the 2019 edition, would super-charge growth in the country's domestic game say bid officials",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/rugby-union/articles/cje33z5642pno\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "The Rugby World Cup's return to Japan, 16 years after the 2019 edition, would super-charge growth in the country's domestic game say bid officials",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/rugby-union/articles/cje33z5642pno\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "The Rugby World Cup's return to Japan, 16 years after the 2019 edition, would super-charge growth in the country's domestic game say bid officials",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/rugby-union/articles/cje33z5642pno\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "greentube-launches-first-south-african-bespoke-title-goldrush-book-o",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-22",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/24709179/pexels-photo-24709179.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://focusgn.com/greentube-goldrush-book-ra-south-africa",
+    "sourceName": "Focus Gaming News",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Greentube launches first South African bespoke title Goldrush Book of Ra XL",
+      "zh-TW": "Greentube launches first South African bespoke title Goldrush Book of Ra XL",
+      "zh-CN": "Greentube launches first South African bespoke title Goldrush Book of Ra XL"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Goldrush Book of Ra XL is a bespoke version of the Book of Ra series created with Goldrush, the first operator to offer Greentube’s games in the country. Key takeaways: Greentube has launched Goldrush Book of Ra XL, its first branded slot for the South...",
+      "zh-TW": "Goldrush Book of Ra XL is a bespoke version of the Book of Ra series created with Goldrush, the first operator to offer Greentube’s games in the country. Key takeaways: Greentube has launched Goldrush Book of Ra XL, its first branded slot for the South...",
+      "zh-CN": "Goldrush Book of Ra XL is a bespoke version of the Book of Ra series created with Goldrush, the first operator to offer Greentube’s games in the country. Key takeaways: Greentube has launched Goldrush Book of Ra XL, its first branded slot for the South..."
+    },
+    "body": {
+      "en": [
+        "Goldrush Book of Ra XL is a bespoke version of the Book of Ra series created with Goldrush, the first operator to offer Greentube’s games in the country. Key takeaways: Greentube has launched Goldrush Book of Ra XL, its first branded slot for the South African market, created with operator Goldrush. Goldrush was the first...",
+        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/greentube-goldrush-book-ra-south-africa\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Goldrush Book of Ra XL is a bespoke version of the Book of Ra series created with Goldrush, the first operator to offer Greentube’s games in the country. Key takeaways: Greentube has launched Goldrush Book of Ra XL, its first branded slot for the South African market, created with operator Goldrush. Goldrush was the first...",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/greentube-goldrush-book-ra-south-africa\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Goldrush Book of Ra XL is a bespoke version of the Book of Ra series created with Goldrush, the first operator to offer Greentube’s games in the country. Key takeaways: Greentube has launched Goldrush Book of Ra XL, its first branded slot for the South African market, created with operator Goldrush. Goldrush was the first...",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/greentube-goldrush-book-ra-south-africa\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "egt-with-a-new-installation-of-its-top-gaming-products-at-the-presti",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-22",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/8412720/pexels-photo-8412720.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://focusgn.com/egt-casino-cafe-paris-monaco",
+    "sourceName": "Focus Gaming News",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "EGT with a new installation of its top gaming products at the prestigious Casino Café de Paris in Monaco",
+      "zh-TW": "EGT with a new installation of its top gaming products at the prestigious Casino Café de Paris in Monaco",
+      "zh-CN": "EGT with a new installation of its top gaming products at the prestigious Casino Café de Paris in Monaco"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Casino Café de Paris is the first venue worldwide to run the multigame, installed on EGT’s new Compact 8 Roulette alongside Supreme series slot cabinets. Key takeaways: EGT has expanded its installation at Monte-Carlo Société des Bains de Mer’s Casino Café de...",
+      "zh-TW": "Casino Café de Paris is the first venue worldwide to run the multigame, installed on EGT’s new Compact 8 Roulette alongside Supreme series slot cabinets. Key takeaways: EGT has expanded its installation at Monte-Carlo Société des Bains de Mer’s Casino Café de...",
+      "zh-CN": "Casino Café de Paris is the first venue worldwide to run the multigame, installed on EGT’s new Compact 8 Roulette alongside Supreme series slot cabinets. Key takeaways: EGT has expanded its installation at Monte-Carlo Société des Bains de Mer’s Casino Café de..."
+    },
+    "body": {
+      "en": [
+        "Casino Café de Paris is the first venue worldwide to run the multigame, installed on EGT’s new Compact 8 Roulette alongside Supreme series slot cabinets. Key takeaways: EGT has expanded its installation at Monte-Carlo Société des Bains de Mer’s Casino Café de Paris in Monaco. The venue has added Supreme series S 55 S ST...",
+        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/egt-casino-cafe-paris-monaco\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Casino Café de Paris is the first venue worldwide to run the multigame, installed on EGT’s new Compact 8 Roulette alongside Supreme series slot cabinets. Key takeaways: EGT has expanded its installation at Monte-Carlo Société des Bains de Mer’s Casino Café de Paris in Monaco. The venue has added Supreme series S 55 S ST...",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/egt-casino-cafe-paris-monaco\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Casino Café de Paris is the first venue worldwide to run the multigame, installed on EGT’s new Compact 8 Roulette alongside Supreme series slot cabinets. Key takeaways: EGT has expanded its installation at Monte-Carlo Société des Bains de Mer’s Casino Café de Paris in Monaco. The venue has added Supreme series S 55 S ST...",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/egt-casino-cafe-paris-monaco\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "conor-mcgregor-kept-believing-till-the-very-end-manchester-united-ne",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-22",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/7594177/pexels-photo-7594177.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://focusgn.com/1xbet-conor-mcgregor-manchester-united-promo",
+    "sourceName": "Focus Gaming News",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Conor McGregor kept believing till the very end: Manchester United nearly came back against Arsenal!",
+      "zh-TW": "Conor McGregor kept believing till the very end: Manchester United nearly came back against Arsenal!",
+      "zh-CN": "Conor McGregor kept believing till the very end: Manchester United nearly came back against Arsenal!"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Press release.- The epic clash between Arsenal and Manchester United at the Emirates Stadium ended in a 3-2 win for the home side, but the Red Devils kept the fans in suspense even after conceding two goals. Meanwhile, United’s biggest supporter, Conor...",
+      "zh-TW": "Press release.- The epic clash between Arsenal and Manchester United at the Emirates Stadium ended in a 3-2 win for the home side, but the Red Devils kept the fans in suspense even after conceding two goals. Meanwhile, United’s biggest supporter, Conor...",
+      "zh-CN": "Press release.- The epic clash between Arsenal and Manchester United at the Emirates Stadium ended in a 3-2 win for the home side, but the Red Devils kept the fans in suspense even after conceding two goals. Meanwhile, United’s biggest supporter, Conor..."
+    },
+    "body": {
+      "en": [
+        "Press release.- The epic clash between Arsenal and Manchester United at the Emirates Stadium ended in a 3-2 win for the home side, but the Red Devils kept the fans in suspense even after conceding two goals. Meanwhile, United’s biggest supporter, Conor McGregor, believed in the team right up until the final whistle. The match...",
+        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/1xbet-conor-mcgregor-manchester-united-promo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Press release.- The epic clash between Arsenal and Manchester United at the Emirates Stadium ended in a 3-2 win for the home side, but the Red Devils kept the fans in suspense even after conceding two goals. Meanwhile, United’s biggest supporter, Conor McGregor, believed in the team right up until the final whistle. The match...",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/1xbet-conor-mcgregor-manchester-united-promo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Press release.- The epic clash between Arsenal and Manchester United at the Emirates Stadium ended in a 3-2 win for the home side, but the Red Devils kept the fans in suspense even after conceding two goals. Meanwhile, United’s biggest supporter, Conor McGregor, believed in the team right up until the final whistle. The match...",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/1xbet-conor-mcgregor-manchester-united-promo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
     "slug": "mass-gambling-ad-culling-enters-bulgaria-s-state-gazette",
     "category": "sports-betting",
     "featured": false,
