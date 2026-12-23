@@ -785,9 +785,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-22",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/17408748/pexels-photo-17408748.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/31160153/pexels-photo-31160153.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://sbcnews.co.uk/features/2026/12/22/wsf-odds-football-props-growth/",
     "sourceName": "SBC News",
@@ -795,9 +795,9 @@ window.ARTICLES_DATA = [
       "sports-betting"
     ],
     "title": {
-      "en": "WSF Odds: €724.5m in turnover – what’s driving the growth of football props?",
-      "zh-TW": "WSF Odds: €724.5m in turnover – what’s driving the growth of football props?",
-      "zh-CN": "WSF Odds: €724.5m in turnover – what’s driving the growth of football props?"
+      "en": "€724.5m in Football Props Turnover: The Player Markets Doing the Heavy Lifting",
+      "zh-CN": "7.245亿欧元投注量背后：足球球员盘口如何变成庄家利润引擎",
+      "zh-TW": "7.245億歐元投注量背後：足球球員盤口如何變成莊家利潤引擎"
     },
     "kicker": {
       "en": "LATEST",
@@ -805,24 +805,52 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "The growth of football props in 2026 extended beyond the FIFA World Cup, with WSF Odds reporting a 44% year-on-year increase in turnover across its portfolio in the five months preceding the tournament. Operators using the specialist football odds supplier...",
-      "zh-TW": "The growth of football props in 2026 extended beyond the FIFA World Cup, with WSF Odds reporting a 44% year-on-year increase in turnover across its portfolio in the five months preceding the tournament. Operators using the specialist football odds supplier...",
-      "zh-CN": "The growth of football props in 2026 extended beyond the FIFA World Cup, with WSF Odds reporting a 44% year-on-year increase in turnover across its portfolio in the five months preceding the tournament. Operators using the specialist football odds supplier..."
+      "en": "WSF Odds partners generated €724.5m in turnover and almost €100m in GGR in 2026, with growth already running at 44% before the World Cup. The split between volume markets and high-margin player props explains where sportsbooks now spend their trading resources.",
+      "zh-CN": "WSF Odds 合作庄家2026年交出7.245亿欧元投注量与近1亿欧元毛收入，而且世界杯开踢前五个月已同比增长44%。量大的盘口与毛利高的球员盘口分工，正改写庄家的交易资源配置。",
+      "zh-TW": "WSF Odds 合作莊家2026年交出7.245億歐元投注量與近1億歐元毛收入，而且世界盃開踢前五個月已年增44%。量大的盤口與毛利高的球員盤口分工，正改寫莊家的交易資源配置。"
     },
     "body": {
       "en": [
-        "The growth of football props in 2026 extended beyond the FIFA World Cup, with WSF Odds reporting a 44% year-on-year increase in turnover across its portfolio in the five months preceding the tournament. Operators using the specialist football odds supplier generated €724.5m in turnover and almost €100m in gross gaming revenue (GGR) across the year. […]",
+        "€724.5m in turnover against almost €100m in gross gaming revenue: that is the 2026 scoreboard for operators using WSF Odds, the specialist supplier that does nothing but football props. Put the two numbers side by side and the implied hold sits near 14% across the portfolio, a figure that already tells a story, because props are not priced like a simple win-draw-win market. Every extra selection, from shots on target to a named player to be carded, adds margin to the price.",
+        "## The 44% that arrived before the World Cup",
+        "The more revealing number is not the annual total but the timing. Between January and May, the five months before the FIFA World Cup, turnover across the WSF portfolio rose 44% year on year. Co-founder and chief executive Giovanni Bertoli points to investment in wider competition coverage, new market types, a stronger live product and distribution through both direct sportsbook deals and platform providers. The growth was structural before the tournament's seasonal surge, which matters for judging demand in a year without a global showpiece.",
+        "Bertoli links the shift to how supporters now watch football. Fantasy games, performance apps, social media and data-heavy broadcasts have made individual statistics familiar territory, and fans follow players across clubs and continents rather than only following one team. A bettor tracking a striker's shot volume already understands a shots-on-target price; the market needs no explaining from zero.",
+        "## 14% of turnover, almost 21% of revenue",
+        "The World Cup split shows why sportsbooks care about the mix rather than the headline volume. Team and match props produced 44% of turnover and 36% of GGR, goalscorer markets added another 29% of turnover, but player props delivered almost 21% of GGR from only 14% of turnover, at a margin of 24.3%. Volume markets feed traffic; player markets feed profit per euro staked. Hence WSF added 48 team and match markets in September while still investing in the player catalogue.",
+        "Pricing that catalogue is the hard part. Quoting shots on target for a handful of stars in a Champions League tie is manageable; doing it for hundreds of players across competitions every weekend, updating live and settling correctly, is an industrial operation. Betclic, where player props reached 20% of football stakes, already had goalscorer, assist and team-statistic markets, yet much of the expansion work was still manual. The specialist model outsources models, trading and settlement while the operator keeps control of margins and risk.",
+        "## One Serie C match taking 93% of the week",
+        "November supplied the extreme case. Ronaldinho, aged 46 and eleven years after his last competitive appearance, returned for Ravenna against Forlì in Italy's third division, sitting on 299 career goals. Across some partner sportsbooks that single fixture took more than 93% of the week's Serie C pre-match turnover in WSF markets, over fourteen times the other 27 fixtures combined. The lesson for trading desks is uncomfortable: the commercial value of a fixture can hinge on one name and one storyline, and only operators who already cover the obscure league can collect when the moment lands.",
+        "The next contest is about combination and speed. WSF's Pre-canned Combo, launched shortly before the World Cup, still took roughly 12% of turnover and 19% of GGR in June and July, suggesting many bettors prefer a ready-made bundle to building their own bet builder. Bertoli expects live betting and combinations to drive 2027. For punters, the practical read is simpler: the more granular the prop, the more margin is usually baked in, so the 24.3% player-prop figure is worth remembering before treating a statistics bet as a value bet.",
         "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/features/2026/12/22/wsf-odds-football-props-growth/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
       ],
       "zh-TW": [
-        "The growth of football props in 2026 extended beyond the FIFA World Cup, with WSF Odds reporting a 44% year-on-year increase in turnover across its portfolio in the five months preceding the tournament. Operators using the specialist football odds supplier generated €724.5m in turnover and almost €100m in gross gaming revenue (GGR) across the year. […]",
+        "7.245億歐元投注量，對上近1億歐元毛收入（GGR），這是專做足球特殊盤口的賠率供應商WSF Odds在2026年交出的成績單。把兩個數字並排看，整體留存率約14%，光是這一點就說明了特殊盤口與傳統勝和負盤口的定價邏輯不同：射正、領牌、助攻等選項愈多，賠率裡埋入的利潤空間就愈厚。",
+        "## 44%的成長在世界盃開踢前就已發生",
+        "真正值得看的不是全年總量，而是成長發生的時間點。今年1月至5月、也就是世界盃開踢前的五個月，WSF旗下盤口的投注量已較去年同期成長44%。共同創辦人兼執行長Giovanni Bertoli把原因歸於過去兩年擴大賽事覆蓋、開發新盤口、強化即時投注產品，並同時透過直簽莊家與平台供應商擴大分銷。這波成長在賽事高峰前就已成形，對判斷「沒有世界盃的年份需求還在不在」至關重要。",
+        "Bertoli認為，關鍵在球迷看球方式改變了。夢幻足球、球員數據App、社群媒體與大量引用統計的轉播分析，讓個人數據變成球迷的日常語言；球迷追蹤的是跨俱樂部、跨洲的球員，而不只是一支球隊。每週盯著前鋒射門數的人本就理解「射正」盤口，莊家不必再從零教育市場。",
+        "## 14%投注量，換來近21%收入",
+        "世界盃期間的結構拆解，更能看出莊家在意的是組合而非總量。球隊與賽事類盤口佔投注量44%、貢獻GGR的36%；進球者盤口再佔投注量29%；但球員盤口只佔投注量14%，卻貢獻近21%的GGR，利潤率高達24.3%。量大的盤口帶來人流，球員盤口衝單位利潤；WSF因此在9月新增48個球隊與賽事盤口，同時持續投資球員盤口。",
+        "難的是定價與結算的工業化。為歐冠一場比賽的幾位明星開射正賠率不難，難的是每個週末為不同聯賽數百名球員開盤、比賽中即時調整、賽後正確結算。球員盤口已佔足球投注額20%的Betclic，原本就有進球、助攻與球隊數據盤口，但擴張過程仍有大量人工作業。專業供應商模式的賣點正在於此：模型、交易與結算外包，莊家保留利潤率與風險的控制權。",
+        "## 一場丙級聯賽搶走整週九成三投注",
+        "11月出現了最極端的案例。46歲的Ronaldinho在相隔11年後復出職業賽場，代表Ravenna在義大利第三級聯賽對上Forlì，生涯進球數停在299球。在部分合作莊家，這一場比賽就佔了該週義丙賽前投注量的九成三以上，是其餘27場比賽合計的14倍多。對交易部門而言，這個案例並不舒服：一場比賽的商業價值可以完全繫於一個名字與一個故事，而只有事先就覆蓋冷門聯賽的莊家，才接得住這種瞬間爆發的需求。",
+        "下一階段的競爭在組合與速度。WSF在世界盃前不久推出的預組組合盤（Pre-canned Combo），在6、7月仍拿下約12%投注量與19% GGR，顯示許多投注者寧可買現成組合，也不想自己拼湊自組盤。Bertoli預期2027年的成長來自即時投注與盤口組合。對玩家而言，實用的解讀更直接：盤口愈細、選項愈多，賠率裡的利潤通常愈厚；把球員數據盤當成價值投注之前，先記住那個24.3%的利潤率。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/features/2026/12/22/wsf-odds-football-props-growth/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "The growth of football props in 2026 extended beyond the FIFA World Cup, with WSF Odds reporting a 44% year-on-year increase in turnover across its portfolio in the five months preceding the tournament. Operators using the specialist football odds supplier generated €724.5m in turnover and almost €100m in gross gaming revenue (GGR) across the year. […]",
+        "7.245亿欧元投注量，对上近1亿欧元毛收入（GGR），这是专做足球特殊盘口的赔率供应商WSF Odds在2026年交出的成绩单。把两个数字并排看，整体留存率约14%，光是这一点就说明了特殊盘口与传统胜平负盘口的定价逻辑不同：射正、领牌、助攻等选项越多，赔率里埋入的利润空间就越厚。",
+        "## 44%的增长在世界杯开踢前就已发生",
+        "真正值得看的不是全年总量，而是增长发生的时间点。今年1月至5月、也就是世界杯开踢前的五个月，WSF旗下盘口的投注量已较去年同期增长44%。联合创始人兼首席执行官Giovanni Bertoli把原因归于过去两年扩大赛事覆盖、开发新盘口、强化滚球产品，并同时通过直签庄家与平台供应商扩大分销。这波增长在赛事高峰前就已成形，对判断“没有世界杯的年份需求还在不在”至关重要。",
+        "Bertoli认为，关键在球迷看球方式改变了。梦幻足球、球员数据应用、社交媒体与大量引用统计的转播分析，让个人数据变成球迷的日常语言；球迷追踪的是跨俱乐部、跨洲的球员，而不只是一支球队。每周盯着前锋射门数的人本就理解“射正”盘口，庄家不必再从零教育市场。",
+        "## 14%投注量，换来近21%收入",
+        "世界杯期间的结构拆解，更能看出庄家在意的是组合而非总量。球队与赛事类盘口占投注量44%、贡献GGR的36%；进球者盘口再占投注量29%；但球员盘口只占投注量14%，却贡献近21%的GGR，利润率高达24.3%。量大的盘口带来流量，球员盘口冲单位利润；WSF因此在9月新增48个球队与赛事盘口，同时持续投资球员盘口。",
+        "难的是定价与结算的工业化。为欧冠一场比赛的几位球星开射正赔率不难，难的是每个周末为不同联赛数百名球员开盘、比赛进行中实时调整、赛后正确结算。球员盘口已占足球投注额20%的Betclic，原本就有进球、助攻与球队数据盘口，但扩张过程仍有大量人工作业。专业供应商模式的卖点正在于此：模型、交易与结算外包，庄家保留利润率与风险的控制权。",
+        "## 一场丙级联赛抢走整周九成三投注",
+        "11月出现了最极端的案例。46岁的Ronaldinho在相隔11年后重返职业赛场，代表Ravenna在意大利第三级联赛对阵Forlì，生涯进球数停在299球。在部分合作庄家，这一场比赛就占了该周意丙赛前投注量的九成三以上，是其余27场比赛合计的14倍多。对交易部门而言，这个案例并不舒服：一场比赛的商业价值可以完全系于一个名字与一个故事，而只有事先就覆盖冷门联赛的庄家，才接得住这种瞬间爆发的需求。",
+        "下一阶段的竞争在组合与速度。WSF在世界杯前不久推出的预组组合盘（Pre-canned Combo），在6、7月仍拿下约12%投注量与19% GGR，显示许多投注者宁可买现成组合，也不想自己拼凑自组盘。Bertoli预计2027年的增长来自滚球与盘口组合。对玩家而言，实用的解读更直接：盘口越细、选项越多，赔率里的利润通常越厚；把球员数据盘当成价值投注之前，先记住那个24.3%的利润率。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/features/2026/12/22/wsf-odds-football-props-growth/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/31160153/"
   },
   {
     "slug": "luckia-extends-commercial-support-for-spanish-football",
@@ -830,9 +858,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-22",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/13179775/pexels-photo-13179775.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/17355963/pexels-photo-17355963.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://sbcnews.co.uk/marketing/2026/12/22/luckia-spain-dgoj/",
     "sourceName": "SBC News",
@@ -840,9 +868,9 @@ window.ARTICLES_DATA = [
       "sports-betting"
     ],
     "title": {
-      "en": "Luckia extends commercial support for Spanish football",
-      "zh-TW": "Luckia extends commercial support for Spanish football",
-      "zh-CN": "Luckia extends commercial support for Spanish football"
+      "en": "Luckia Renews Its Spanish Football Backing, With Player Protection as the Headline",
+      "zh-CN": "Luckia续约西班牙足球：国家队、西甲与国王杯决赛的赞助改打玩家保护牌",
+      "zh-TW": "Luckia續約西班牙足球：國家隊、西甲與國王盃決賽的贊助改打玩家保護牌"
     },
     "kicker": {
       "en": "LATEST",
@@ -850,24 +878,52 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Spain-based betting firm Luckia has extended its major sponsorship commitment to the biggest events in Spanish football. The betting brand will continue to support Spain’s men’s national team, together with the Primera División and the Copa del Rey final. To...",
-      "zh-TW": "Spain-based betting firm Luckia has extended its major sponsorship commitment to the biggest events in Spanish football. The betting brand will continue to support Spain’s men’s national team, together with the Primera División and the Copa del Rey final. To...",
-      "zh-CN": "Spain-based betting firm Luckia has extended its major sponsorship commitment to the biggest events in Spanish football. The betting brand will continue to support Spain’s men’s national team, together with the Primera División and the Copa del Rey final. To..."
+      "en": "Luckia has extended its support for Spain's men's national team, the Primera División and the Copa del Rey final, signing at the federation's Madrid headquarters. With direct marketing between bookmakers and Spanish sports bodies banned since 2020, the deal is built entirely around responsible gaming.",
+      "zh-CN": "Luckia延长对西班牙男子国家队、西甲联赛与国王杯决赛的支持，在马德里的足协总部完成签约。自2020年起博彩公司与西班牙体育组织的直接营销合作遭禁，这份合约于是完全围绕负责任博彩设计。",
+      "zh-TW": "Luckia延長對西班牙男子國家隊、西甲聯賽與國王盃決賽的支持，在馬德里的足協總部完成簽約。自2020年起博弈公司與西班牙體育組織的直接行銷合作遭禁，這份合約於是完全圍繞負責任博弈設計。"
     },
     "body": {
       "en": [
-        "Spain-based betting firm Luckia has extended its major sponsorship commitment to the biggest events in Spanish football. The betting brand will continue to support Spain’s men’s national team, together with the Primera División and the Copa del Rey final. To commemorate the extension of Luckia’s commitments, the betting firm’s President, José González, attended a signing […]",
+        "The signing table in Madrid told the story before any statement did. Luckia president José González sat down with the Royal Spanish Football Federation (RFEF) and its general manager Manuel Lalinde at the federation's headquarters to extend the betting brand's commitment to the biggest stages in Spanish football: the men's national team, the Primera División and the Copa del Rey final. For a Spain-based operator, that is about as central a position in the domestic game as money can buy. What the money cannot buy, under current rules, is conventional marketing.",
+        "## Three properties, one restricted rulebook",
+        "Direct marketing arrangements between betting companies and Spanish sports organisations have been prohibited since 2020. That single fact reshapes what a sponsorship like this can be. There is no straightforward route from the national team's shirt or the cup final's backdrop to customer acquisition, so Luckia's arrangement focuses entirely on responsible gaming: joint work on player protection, awareness and prevention, with minors and other vulnerable groups named as the priority to protect from gambling harm.",
+        "Read commercially, the structure is a workaround that both sides can defend. The federation keeps a major domestic betting brand attached to its flagship properties without handing over advertising inventory the rules would not allow anyway. Luckia keeps its name inside the rooms where Spanish football is governed and celebrated, and converts the association into a legitimacy asset rather than a media buy. In a market where licensed operators constantly argue they are the safe alternative, being photographed at the federation's table is itself a message.",
+        "## The €45m penalty backdrop",
+        "That message lands in a specific climate. Spain has issued more than €45m in penalties against unlicensed gambling providers in the last few months alone, and black-market operators are described as increasingly prevalent across European jurisdictions. The regulated industry's long-standing complaint is that marketing restrictions put licensed firms at a disadvantage against offshore sites that ignore them, while operators and authorities share the job of keeping players inside the legal market and aware of its protection mechanisms. A responsible-gaming sponsorship is, in that argument, Exhibit A: the licensed sector funding the very safeguards the illegal sector never will.",
+        "The counterweight is competition inside the legal market itself. Madrid law firm Loyra Abogados has noted that 2027 will mark eight years since Spain's last major licensing round, a gap that reduces legal competition and raises the risk of players drifting to the black market. Fewer licensed rivals means each incumbent's brand position, including deals like this one, carries more weight, but it also means the legal offer refreshes more slowly than player demand.",
+        "## What the next twelve months test",
+        "Licensed bookmakers in Spain are expected to play a central role in building a more sustainable and responsible market over the next twelve months, and this extension is calibrated to that brief. The test will not be visibility, which the 2020 ban deliberately limits, but whether player-protection work attached to the national team, the league and the cup final reaches the audiences most at risk, particularly minors exposed to football's biggest occasions.",
+        "For readers outside Spain, the deal is a useful template for where sponsorship is heading in restricted markets: less logo, more licence to operate. Luckia has bought continuity at the top of Spanish football, the federation has bought a partner for its protection agenda, and both have done so inside a rulebook designed to keep betting brands at arm's length from the sport's marketing machine. Whether that balance holds as licensing questions sharpen into 2027 is the part worth watching.",
         "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/marketing/2026/12/22/luckia-spain-dgoj/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
       ],
       "zh-TW": [
-        "Spain-based betting firm Luckia has extended its major sponsorship commitment to the biggest events in Spanish football. The betting brand will continue to support Spain’s men’s national team, together with the Primera División and the Copa del Rey final. To commemorate the extension of Luckia’s commitments, the betting firm’s President, José González, attended a signing […]",
+        "馬德里足協總部的簽約桌，在任何聲明發出之前就先說完了故事。Luckia總裁José González與西班牙皇家足球協會（RFEF）及其總經理Manuel Lalinde同桌而坐，延長這家博弈品牌對西班牙足球最大舞台的支持：男子國家隊、西甲聯賽（Primera División）與國王盃決賽。對一家西班牙本土業者而言，這幾乎是金錢能買到的最核心位置；但在現行規則下，金錢買不到的，是傳統意義的行銷曝光。",
+        "## 三大舞台，一套受限的規則",
+        "自2020年起，博弈公司與西班牙體育組織之間的直接行銷合作已被禁止。單是這一條，就重塑了這類贊助的形態：從國家隊球衣或盃賽決賽背板直接導向獲客的路徑不存在，於是Luckia的安排完全聚焦於負責任博弈，雙方將共同推動玩家保護、宣導與預防工作，並把未成年人與其他弱勢群體列為防止博弈傷害的優先保護對象。",
+        "從商業角度看，這個結構是雙方都站得住腳的變通。足協讓一家本土主要博弈品牌繼續掛在旗艦賽事上，卻不必交出規則本來就不允許的廣告版位；Luckia則讓自己的名字留在西班牙足球的治理與慶典場合裡，把這層關係轉化為正當性資產，而非媒體採購。在一個持牌業者不斷主張自己才是安全選項的市場裡，能出現在足協的簽約桌旁，本身就是一種訊息。",
+        "## 4,500萬歐元罰款的背景音",
+        "這則訊息落在一個特定的氛圍裡。光是過去幾個月，西班牙就對未持牌博弈業者開出超過4,500萬歐元的罰款，黑市業者在歐洲各司法轄區也愈來愈猖獗。受監管產業長期的不滿是：行銷限制讓持牌業者處於劣勢，境外網站卻根本不理會這些限制；而把玩家留在合法市場內、讓他們知道保護機制的存在，是業者與主管機關共同的責任。在這套論述裡，一份以負責任博弈為核心的贊助正是最佳證據：持牌產業出資建設的，正是非法業者永遠不會提供的防護。",
+        "但天平的另一端，是合法市場內部的競爭。馬德里律師事務所Loyra Abogados指出，2027年將是西班牙上一次重大牌照發放滿八年，間隔過長會削弱合法競爭，也提高玩家流向黑市的風險。持牌對手愈少，每家既有業者的品牌位置——包括這類合約——分量就愈重；但同時也意味著合法產品的更新速度，可能跟不上玩家需求的變化。",
+        "## 未來十二個月的考題",
+        "西班牙持牌業者被期待在未來十二個月扮演核心角色，打造更永續、更負責任的市場，而這次續約正是對著這份考卷設計的。考驗不在曝光度——2020年的禁令本就刻意限制曝光——而在於掛在國家隊、聯賽與盃賽決賽名下的玩家保護工作，能否真正觸及風險最高的族群，特別是在足球最大場合中接觸到博弈訊息的未成年人。",
+        "對西班牙以外的讀者，這份合約是觀察受限市場贊助走向的樣本：商標變少，經營正當性變多。Luckia買到的是在西班牙足球頂層的延續，足協買到的是推動保護議程的夥伴，雙方都在一套刻意讓博弈品牌與體育行銷機器保持距離的規則內完成交易。隨著牌照問題在2027年逐漸尖銳，這個平衡能否維持，才是後續最值得盯住的一點。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/marketing/2026/12/22/luckia-spain-dgoj/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Spain-based betting firm Luckia has extended its major sponsorship commitment to the biggest events in Spanish football. The betting brand will continue to support Spain’s men’s national team, together with the Primera División and the Copa del Rey final. To commemorate the extension of Luckia’s commitments, the betting firm’s President, José González, attended a signing […]",
+        "马德里足协总部的签约桌，在任何声明发出之前就先说完了故事。Luckia总裁José González与西班牙皇家足球协会（RFEF）及其总经理Manuel Lalinde同桌而坐，延长这家博彩品牌对西班牙足球最大舞台的支持：男子国家队、西甲联赛（Primera División）与国王杯决赛。对一家西班牙本土运营商而言，这几乎是金钱能买到的最核心位置；但在现行规则下，金钱买不到的，是传统意义的营销曝光。",
+        "## 三大舞台，一套受限的规则",
+        "自2020年起，博彩公司与西班牙体育组织之间的直接营销合作已被禁止。单是这一条，就重塑了这类赞助的形态：从国家队球衣或杯赛决赛背景板直接导向获客的路径不存在，于是Luckia的安排完全聚焦于负责任博彩，双方将共同推动玩家保护、宣传与预防工作，并把未成年人与其他弱势群体列为防止博彩伤害的优先保护对象。",
+        "从商业角度看，这个结构是双方都站得住脚的变通。足协让一家本土主要博彩品牌继续挂在旗舰赛事上，却不必交出规则本来就不允许的广告版位；Luckia则让自己的名字留在西班牙足球的治理与庆典场合里，把这层关系转化成正当性资产，而非媒体采购。在一个持牌运营商不断主张自己才是安全选项的市场里，能出现在足协的签约桌旁，本身就是一种讯息。",
+        "## 4,500万欧元罚款的背景音",
+        "这则讯息落在一个特定的氛围里。光是过去几个月，西班牙就对未持牌博彩运营商开出超过4,500万欧元的罚款，黑市运营商在欧洲各司法辖区也越来越猖獗。受监管产业长期的不满是：营销限制让持牌运营商处于劣势，境外网站却根本不理会这些限制；而把玩家留在合法市场内、让他们知道保护机制的存在，是运营商与监管机构共同的责任。在这套论述里，一份以负责任博彩为核心的赞助正是最佳证据：持牌产业出资建设的，正是非法运营商永远不会提供的防护。",
+        "但天平的另一端，是合法市场内部的竞争。马德里律师事务所Loyra Abogados指出，2027年将是西班牙上一次重大牌照发放满八年，间隔过长会削弱合法竞争，也提高玩家流向黑市的风险。持牌对手越少，每家既有运营商的品牌位置——包括这类合约——分量就越重；但同时也意味着合法产品的更新速度，可能跟不上玩家需求的变化。",
+        "## 未来十二个月的考题",
+        "西班牙持牌运营商被期待在未来十二个月扮演核心角色，打造更可持续、更负责任的市场，而这次续约正是冲着这份考卷设计的。考验不在曝光度——2020年的禁令本就刻意限制曝光——而在于挂在国家队、联赛与杯赛决赛名下的玩家保护工作，能否真正触及风险最高的群体，特别是在足球最大场合中接触到博彩讯息的未成年人。",
+        "对西班牙以外的读者，这份合约是观察受限市场赞助走向的样本：商标变少，经营正当性变多。Luckia买到的是在西班牙足球顶层的延续，足协买到的是推动保护议程的伙伴，双方都在一套刻意让博彩品牌与体育营销机器保持距离的规则内完成交易。随着牌照问题在2027年逐渐尖锐，这个平衡能否维持，才是后续最值得盯住的一点。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/marketing/2026/12/22/luckia-spain-dgoj/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/17355963/"
   },
   {
     "slug": "germany-s-anti-illegal-gambling-lead-takes-on-bigger-role",
@@ -875,9 +931,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-22",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/7821761/pexels-photo-7821761.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/25053928/pexels-photo-25053928.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://sbcnews.co.uk/europe/2026/12/22/germany-illegal-gambling/",
     "sourceName": "SBC News",
@@ -885,9 +941,9 @@ window.ARTICLES_DATA = [
       "sports-betting"
     ],
     "title": {
-      "en": "Germany’s anti-illegal gambling lead takes on bigger role",
-      "zh-TW": "Germany’s anti-illegal gambling lead takes on bigger role",
-      "zh-CN": "Germany’s anti-illegal gambling lead takes on bigger role"
+      "en": "Germany's Illegal-Gambling Chief Steps Up to Co-Chair the Regulator",
+      "zh-CN": "德国打击非法博彩主管升任监管机构共同主席，2027年元旦上任",
+      "zh-TW": "德國打擊非法博弈主管升任監管機構共同主席，2027年元旦上任"
     },
     "kicker": {
       "en": "LATEST",
@@ -895,24 +951,52 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "The lead figure for combating illegal gambling in Germany has taken on co-leadership responsibilities at the country’s gaming regulator. Nadja Wierzejewski will join the GGL’s Executive Board on 1 January 2027, working as Co-Chair of the authority alongside...",
-      "zh-TW": "The lead figure for combating illegal gambling in Germany has taken on co-leadership responsibilities at the country’s gaming regulator. Nadja Wierzejewski will join the GGL’s Executive Board on 1 January 2027, working as Co-Chair of the authority alongside...",
-      "zh-CN": "The lead figure for combating illegal gambling in Germany has taken on co-leadership responsibilities at the country’s gaming regulator. Nadja Wierzejewski will join the GGL’s Executive Board on 1 January 2027, working as Co-Chair of the authority alongside..."
+      "en": "Nadja Wierzejewski, who has led the GGL's department for combating illegal gambling since July 2022, joins its executive board on 1 January 2027 as co-chair alongside Roland Benter. The promotion lands in the year Germany reviews the treaty that created the regulator.",
+      "zh-CN": "自2022年7月领导德国监管机构GGL打击非法博彩部门的Nadja Wierzejewski，将于2027年1月1日加入执行董事会，与Roland Benter共同担任主席。这次升任，正落在德国检讨创设该机构之条约的年份。",
+      "zh-TW": "自2022年7月領導德國監管機構GGL打擊非法博弈部門的Nadja Wierzejewski，將於2027年1月1日加入執行董事會，與Roland Benter共同擔任主席。這次升任，正落在德國檢討創設該機構之條約的年份。"
     },
     "body": {
       "en": [
-        "The lead figure for combating illegal gambling in Germany has taken on co-leadership responsibilities at the country’s gaming regulator. Nadja Wierzejewski will join the GGL’s Executive Board on 1 January 2027, working as Co-Chair of the authority alongside long-standing leadership figure Roland Benter. Wierzejewski has been Head of the GGL‘s Department for Combating Illegal Gambling […]",
+        "On 1 January 2027, Germany's gambling regulator finally gets the second chair it was designed to have. Nadja Wierzejewski joins the GGL's executive board as co-chair alongside Roland Benter, who has led the authority alone since it took full charge of the market in 2023. The contrast in their portfolios is the point: Benter represents the institution's founding leadership, while Wierzejewski arrives from the front line, having headed the department for combating illegal gambling since 1 July 2022.",
+        "## From Trier to the federal boardroom",
+        "Wierzejewski's route to the top job runs through state-level regulation. Before joining the federal regulator she was head of gambling supervision at the Supervisory and Service Directorate of Rhineland-Palatinate, based in Trier. That matters where rules carry a strong state imprint and operators complain about a patchwork of state online-casino regulations. A co-chair who has enforced rules from the state side, then spent more than four years chasing illegal operators federally, brings both ends of that argument into one office.",
+        "The timing is not incidental. German gambling was reorganised under the interstate treaty known as GlüStV 2021, the legislation that created the GGL with a dual leadership structure in mind. That treaty comes up for review in 2027, the same year Wierzejewski takes her seat. Elevating the illegal-gambling chief signals where the regulator expects the hardest fights of the review to be.",
+        "## The 77% figure and what it actually counts",
+        "Those fights start with a number. The GGL estimates the channelisation rate for 2025 at 77%, meaning roughly three quarters of play sits inside the regulated market. Trade bodies tell a darker story, with the German Sports Betting Association estimating losses to offshore operators of €300m to €400m during the World Cup alone, and operators blaming high taxes and advertising restrictions for tilting the field toward unregulated sites. Wierzejewski has publicly pressed on the definition itself, arguing at the Gaming in Germany 2026 conference that channelisation needs clarifying: does it count players, money, or both? Until settled, each side can quote the same market and reach opposite conclusions.",
+        "Her enforcement record offers a clue to her method. At the ICE Barcelona trade show in January 2026, she described progress in persuading payment providers not to work with illegal operators, noting that only in rare cases did the GGL need to apply a little pressure. Yet she also acknowledged the cat-and-mouse reality: some major payment brands still appear on illegal sites, but their logos no longer lead users to the expected application, passing them instead from one service provider to another. Choking off payments is slower than blocking sites, but attacks what offshore operators cannot fake: taking money.",
+        "## A dual chair for a single argument",
+        "Signs across Europe point to a broader showdown between regulated industries, regulators and the large technology platforms that distribute illegal offers. Germany's version will now be led by an institutional chair and an enforcement chief of equal rank. For licensed operators, the appointment cuts both ways. It promises a regulator more focused on the black market they compete against, but it also puts the official most associated with restriction-minded enforcement at the centre of the 2027 treaty review.",
+        "Wierzejewski's first year will therefore be read less as a personnel story than as a policy tell. If the review produces clearer channelisation measures and tougher payment and platform obligations, her promotion will look like preparation. If it stalls, the empty second chair will simply have been filled. Either way, from New Year's Day the fight against illegal gambling in Germany is no longer a department. It is half of the leadership.",
         "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/europe/2026/12/22/germany-illegal-gambling/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
       ],
       "zh-TW": [
-        "The lead figure for combating illegal gambling in Germany has taken on co-leadership responsibilities at the country’s gaming regulator. Nadja Wierzejewski will join the GGL’s Executive Board on 1 January 2027, working as Co-Chair of the authority alongside long-standing leadership figure Roland Benter. Wierzejewski has been Head of the GGL‘s Department for Combating Illegal Gambling […]",
+        "2027年1月1日，德國博弈監管機構終於補上它在設計上就該有的第二把椅子。Nadja Wierzejewski將加入GGL執行董事會，與自2023年該機構全面接管市場以來獨自領導的Roland Benter共同擔任主席。兩人職掌的對照正是重點：Benter代表機構的創設領導層，Wierzejewski則來自第一線——她自2022年7月1日起就領導打擊非法博弈部門，是德國對抗黑市的門面人物。",
+        "## 從特里爾到聯邦董事會",
+        "Wierzejewski通往高層的路，是從邦層級監管走上來的。加入聯邦監管機構之前，她是萊茵蘭-普法爾茨邦監督與服務總署的博弈監督主管，駐地在特里爾（Trier）。當地規則仍帶強烈邦色彩，業者也常抱怨各邦線上賭場規定拼湊不一。一位先在邦層級執法、再用四年多時間在聯邦層級追打非法業者的共同主席，等於把這場爭論的兩端都帶進了同一間辦公室。",
+        "時間點並非巧合。德國博弈是在2021年跨邦條約GlüStV 2021下重新組織的，正是這部法規創設了GGL，並預設了雙首長制架構。而這部條約將在2027年接受檢討——恰好就是Wierzejewski就座的那一年。把打擊非法博弈的主管升上來，等於昭告監管機構預期最硬的仗會打在哪裡。",
+        "## 77%這個數字，到底在算什麼",
+        "這些仗從一個數字開始。GGL估計2025年的導流率（channelisation）為77%，意即約四分之三的投注留在受監管市場內。產業團體講的卻是更暗的故事：德國體育博弈協會估計，光是世界盃期間流向境外業者的損失就達3億至4億歐元，業者並把高稅率與廣告限制指為讓天平倒向未監管網站的原因。Wierzejewski曾公開質疑定義本身，她在2026年德國博弈會議上主張，導流率必須先說清楚：算的是玩家人數、金額，還是兩者都算？未定案前，各方都能引用同一市場得出相反結論。",
+        "她的執法紀錄透露了她的手法。2026年1月在巴塞隆納ICE展會上，她描述了說服支付服務商不與非法業者合作的進展，並指出GGL只有在少數情況下才需要「稍微施壓」。但她也承認貓捉老鼠的現實：一些主要支付品牌仍出現在非法網站上，只是點擊標誌已不再通往預期的應用程式，而是把使用者在不同服務商之間轉來轉去。掐斷支付比封鎖網站慢，卻打中了境外業者唯一造不了假的東西——收錢的能力。",
+        "## 雙首長，對上同一場爭論",
+        "歐洲各地跡象顯示，受監管產業、監管機構與散布非法產品的大型科技平台之間，正醞釀一場更廣泛的對決。德國版本的這場對決，如今將由一對搭檔領軍：一位制度型主席，加上一位升至同等位階的執法主管。對持牌業者而言，這項任命是雙面刃：它預示監管機構會更專注於他們所面對的黑市競爭，但也把最具限制色彩的官員，放到了2027年條約檢討的中心位置。",
+        "因此，Wierzejewski的第一年，與其說是人事新聞，不如說是政策風向球。若檢討產出更清楚的導流率量測方式，以及更嚴格的支付與平台義務，她的升任就會看起來像是預先布局；若檢討停滯，那也不過是把空著的第二把椅子填上。無論如何，從元旦起，打擊非法博弈在德國不再只是一個部門，而是領導層的一半。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/europe/2026/12/22/germany-illegal-gambling/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "The lead figure for combating illegal gambling in Germany has taken on co-leadership responsibilities at the country’s gaming regulator. Nadja Wierzejewski will join the GGL’s Executive Board on 1 January 2027, working as Co-Chair of the authority alongside long-standing leadership figure Roland Benter. Wierzejewski has been Head of the GGL‘s Department for Combating Illegal Gambling […]",
+        "2027年1月1日，德国博彩监管机构终于补上它在设计上就该有的第二把椅子。Nadja Wierzejewski将加入GGL执行董事会，与自2023年该机构全面接管市场以来独自领导的Roland Benter共同担任主席。两人职掌的对照正是重点：Benter代表机构的创设领导层，Wierzejewski则来自第一线——她自2022年7月1日起就领导打击非法博彩部门，是德国对抗黑市的门面人物。",
+        "## 从特里尔到联邦董事会",
+        "Wierzejewski通往高层的路，是从州层级监管走上来的。加入联邦监管机构之前，她是莱茵兰-普法尔茨州监督与服务总署的博彩监督主管，驻地在特里尔（Trier）。当地规则仍带强烈州色彩，运营商也常抱怨各州在线赌场规定拼凑不一。一位先在州层级执法、再用四年多时间在联邦层级追打非法运营商的共同主席，等于把这场争论的两端都带进了同一间办公室。",
+        "时间点并非巧合。德国博彩是在2021年跨州条约GlüStV 2021下重新组织的，正是这部法规创设了GGL，并预设了双首长制架构。而这部条约将在2027年接受检讨——恰好就是Wierzejewski就座的那一年。把打击非法博彩的主管升上来，等于宣告监管机构预计最硬的仗会打在哪里。",
+        "## 77%这个数字，到底在算什么",
+        "这些仗从一个数字开始。GGL估计2025年的导流率（channelisation）为77%，意即约四分之三的投注留在受监管市场内。产业团体讲的却是更暗的故事：德国体育博彩协会估计，光是世界杯期间流向境外运营商的损失就达3亿至4亿欧元，运营商并把高税率与广告限制指为让天平倒向未监管网站的原因。Wierzejewski曾公开质疑定义本身，她在2026年德国博彩会议上主张，导流率必须先说清楚：算的是玩家人数、金额，还是两者都算？未定案前，各方都能引用同一市场得出相反结论。",
+        "她的执法记录透露了她的手法。2026年1月在巴塞罗那ICE展会上，她描述了说服支付服务商不与非法运营商合作的进展，并指出GGL只有在少数情况下才需要“稍微施压”。但她也承认猫捉老鼠的现实：一些主要支付品牌仍出现在非法网站上，只是点击标志已不再通往预期的应用程序，而是把用户在不同服务商之间转来转去。掐断支付比封锁网站慢，却打中了境外运营商唯一造不了假的东西——收钱的能力。",
+        "## 双首长，对上同一场争论",
+        "欧洲各地迹象显示，受监管产业、监管机构与散布非法产品的大型科技平台之间，正酝酿一场更广泛的对决。德国版本的这场对决，如今将由一对搭档领军：一位制度型主席，加上一位升至同等位阶的执法主管。对持牌运营商而言，这项任命是双面刃：它预示监管机构会更专注于他们所面对的黑市竞争，但也把最具限制色彩的官员，放到了2027年条约检讨的中心位置。",
+        "因此，Wierzejewski的第一年，与其说是人事新闻，不如说是政策风向标。若检讨产出更清楚的导流率量测方式，以及更严格的支付与平台义务，她的升任就会看起来像是预先布局；若检讨停滞，那也不过是把空着的第二把椅子填上。无论如何，从元旦起，打击非法博彩在德国不再只是一个部门，而是领导层的一半。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/europe/2026/12/22/germany-illegal-gambling/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/25053928/"
   },
   {
     "slug": "it-s-four-years-since-a-winter-world-cup-in-qatar-what-will-saudi-ar",
@@ -920,9 +1004,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-22",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/3069345/pexels-photo-3069345.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cq1md4r181pvo",
     "sourceName": "BBC Sport",
@@ -930,9 +1014,9 @@ window.ARTICLES_DATA = [
       "sports-betting"
     ],
     "title": {
-      "en": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
-      "zh-TW": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
-      "zh-CN": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?"
+      "en": "Four Years After Qatar's Winter World Cup, Saudi Arabia Raises the Same Calendar Question",
+      "zh-TW": "卡達冬季世界盃四週年：2034 沙烏地阿拉伯可能把賽程推到隔年一月",
+      "zh-CN": "卡塔尔冬季世界杯四周年：2034沙特阿拉伯可能把赛程推到次年一月"
     },
     "kicker": {
       "en": "LATEST",
@@ -940,24 +1024,52 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "The 2022 World Cup was different to those that went before - but what can we expect in 2034?",
-      "zh-TW": "The 2022 World Cup was different to those that went before - but what can we expect in 2034?",
-      "zh-CN": "The 2022 World Cup was different to those that went before - but what can we expect in 2034?"
+      "en": "Qatar 2022 broke the summer habit. With Saudi Arabia confirmed for 2034 and no dates set, heat, Ramadan and a bigger field could push kick-off into January 2035.",
+      "zh-TW": "2022 年卡達打破世界盃的夏季慣例；2034 年沙烏地阿拉伯日期未定，高溫、齋戒月與擴軍後的規模，可能把開幕推到 2035 年一月。",
+      "zh-CN": "2022年卡塔尔打破世界杯的夏季惯例；2034年沙特阿拉伯日期未定，高温、斋月与扩军后的规模，可能把开幕推到2035年一月。"
     },
     "body": {
       "en": [
-        "The 2022 World Cup was different to those that went before - but what can we expect in 2034?",
+        "Four years ago this week, a World Cup final was being played while club football in Europe was supposed to be deep into its winter programme. That sentence still sounds wrong, which is exactly why Qatar 2022 matters now. Saudi Arabia has been confirmed as host for 2034, yet the dates remain unset, and the calendar problem that defined Qatar has returned in a larger form.",
+        "Qatar won the right to host in 2010 with no suggestion the tournament would leave the summer. Extreme heat forced a move to November and December, compressing 32 teams and 64 matches into 29 days and stopping major European leagues in mid-season. On the pitch, Argentina drew 3-3 with France before winning the shootout 4-2, and Morocco became the first African semi-finalist. Off it, strict alcohol rules, compact stadiums and a far smaller travelling England support underlined how different it felt.",
+        "## A January start wearing a 2034 label",
+        "The Saudi edition cannot simply copy the Qatar window. The Asian Games are scheduled for Riyadh from 29 November to 14 December 2034, while Ramadan is expected from 12 November to 11 December. That squeeze has raised the possibility of a January 2035 kick-off for a tournament still called the 2034 World Cup. Nothing is confirmed, and FIFA president Gianni Infantino has urged an open mind on scheduling, but summer heat makes the traditional slot exceptionally difficult.",
+        "Scale makes the choice harder. Qatar staged 64 matches; 2034 is set for at least 48 teams and 104 games. A longer tournament needs more rest days, venues and room around it. Moving autumn international dates into the summer of 2034 could free space, but it would not remove collisions with domestic cups, European competition and the January transfer window.",
+        "## Club calendars would bend further than in 2022",
+        "In 2022 England's top two divisions stopped on 13 November and clubs returned on Boxing Day, eight days after the final. A January tournament would cut through the festive programme, the FA Cup third round and League Cup semi-finals, while European schedules would also need surgery. Players would arrive mid-season again, then return to a congested run-in with little recovery. Leagues asked to pause would reasonably ask who compensates them for a calendar they did not design.",
+        "There is also the question Qatar never escaped. A 2021 report said 6,500 migrant workers from five South Asian countries had died in Qatar since the bid was won; Qatar disputed that framing, saying 37 labourers died at World Cup sites, three from work-related causes. Women's and LGBTQ+ rights and the blocked OneLove armbands kept scrutiny on the hosts. Amnesty International has warned against sidelining human rights for 2034, and arguments about Saudi Arabia's record will intensify.",
+        "## Compact Doha versus a country-sized stage",
+        "Geography may be the most visible contrast. Qatar's stadiums sat within easy reach of Doha, so supporters could base themselves in one place. Saudi Arabia is vastly larger, meaning longer journeys, more flights and a tournament that feels spread across a country rather than gathered in one city. That can showcase more places, but it raises cost and emissions questions for fans already facing a winter trip. The 2022 lesson is not that a winter World Cup cannot work; the football proved it can. It is that moving the date solves the heat while creating new problems everywhere else. For 2034, those problems arrive with 16 more teams, 40 more matches and a calendar with even less slack.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/cq1md4r181pvo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "The 2022 World Cup was different to those that went before - but what can we expect in 2034?",
+        "四年前的這個星期，世界盃決賽正在進行，歐洲俱樂部足球原本卻應該深陷冬季賽程。這句話至今聽來仍不對勁，也正因如此，2022 年卡達那一屆依然重要。沙烏地阿拉伯已確認主辦 2034 年世界盃，日期卻尚未公布，而定義了卡達那屆的賽程難題，如今以更大的規模回來了。",
+        "卡達在 2010 年取得主辦權時，並沒有人提到賽事會離開夏季。極端高溫最終迫使比賽移到 11 月與 12 月，32 支球隊、64 場比賽被壓進 29 天，歐洲主要聯賽也在季中停擺。球場上，它交出一場非凡決賽：阿根廷與法國踢成 3 比 3，再以點球大戰 4 比 2 勝出；摩洛哥則成為首支打進四強的非洲球隊。球場外，嚴格的酒精規定、高度集中的球場，以及遠少於往常的英格蘭隨隊球迷，都凸顯那屆賽事有多不一樣。",
+        "## 掛著 2034 年之名，卻可能在隔年一月開踢",
+        "沙烏地阿拉伯這一屆無法直接複製卡達的時間窗。2034 年亞洲運動會已排定 11 月 29 日至 12 月 14 日在利雅德舉行，齋戒月預計落在 11 月 12 日至 12 月 11 日。兩相擠壓之下，出現了 2035 年一月才開幕、但仍稱為 2034 年世界盃的可能性。目前尚未有任何確認，國際足總主席英凡提諾過去也曾呼籲足球界對世界盃排程保持開放態度；不過方向已經清楚：夏季高溫讓傳統檔期變得異常困難。",
+        "規模讓抉擇更棘手。卡達辦了 64 場比賽；2034 年至少有 48 支球隊、104 場比賽，討論中也不排除再擴大。更長的賽事需要更多休息日、更多場地，周邊也要留出更多空間。把秋季國際賽檔期移到 2034 年夏天，類似卡達之前的做法，或許能騰出一些空檔，卻消除不了與國內盃賽、歐洲賽事及一月轉會窗的衝撞。",
+        "## 俱樂部賽曆要彎的幅度，比 2022 年更大",
+        "2022 年，英格蘭前兩個級別聯賽在 11 月 13 日停賽，俱樂部在決賽八天後的節禮日復賽。若改到一月開踢，將直接切進節慶檔期、足總盃第三輪與聯賽盃四強，歐冠與歐霸的賽程也得動手術。這不只是後勤問題。球員會再次在季中狀態下參賽，有些教練在卡達時喜歡這一點，但他們回歸後將面對擁擠的衝刺階段，幾乎沒有恢復時間。被要求停賽的聯賽，自然會問：這份不是他們設計的賽曆，代價由誰承擔？",
+        "還有卡達始終未能擺脫的問題。2021 年一份報告指出，自卡達取得主辦權以來，來自五個南亞國家的移工有 6,500 人死亡；卡達方面反駁這種說法，稱世界盃工地有 37 名勞工死亡，其中三人與工作有關。女性權利、LGBTQ+ 權利，以及被擋下的 OneLove 臂章，讓外界對主辦國的檢視貫穿全程。國際特赦組織已警告，不要在 2034 年把人權擱在一旁；隨著建設與籌備推進，圍繞沙烏地阿拉伯紀錄的類似爭論必然升溫。",
+        "## 集中的杜哈，對比以整個國家為舞台",
+        "地理或許是最看得見的對照。卡達的球場都位於杜哈周邊，球迷可以固定住在一處。沙烏地阿拉伯幅員大得多，意味著更長的旅程、更多航班，賽事感受也會是分散在一個國家各處，而非聚集在一座城市。這能展示更多地方，卻也讓已要在冬季出行的球迷面對更高成本與排放問題。2022 年的教訓不是冬季世界盃行不通，足球本身證明它可以；而是移動日期解決了高溫，卻在其他地方製造新問題。到了 2034 年，這些問題將伴隨多出的 16 支球隊、40 場比賽，以及更沒有彈性的賽曆一起到來。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cq1md4r181pvo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "The 2022 World Cup was different to those that went before - but what can we expect in 2034?",
+        "四年前的这个星期，世界杯决赛正在进行，欧洲俱乐部足球原本却应该深陷冬季赛程。这句话至今听来仍不对劲，也正因如此，2022年卡塔尔那一届依然重要。沙特阿拉伯已确认主办2034年世界杯，日期却尚未公布，而定义了卡塔尔那届的赛程难题，如今以更大的规模回来了。",
+        "卡塔尔在2010年取得主办权时，并没有人提到赛事会离开夏季。极端高温最终迫使比赛移到11月与12月，32支球队、64场比赛被压进29天，欧洲主要联赛也在赛季中途停摆。球场上，它交出一场非凡决赛：阿根廷与法国踢成3比3，再以点球大战4比2胜出；摩洛哥则成为首支打进四强的非洲球队。球场外，严格的酒精规定、高度集中的球场，以及远少于往常的英格兰随队球迷，都凸显那届赛事有多不一样。",
+        "## 挂着2034年之名，却可能在次年一月开踢",
+        "沙特阿拉伯这一届无法直接复制卡塔尔的时间窗。2034年亚洲运动会已排定11月29日至12月14日在利雅得举行，斋月预计落在11月12日至12月11日。两相挤压之下，出现了2035年一月才开幕、但仍称为2034年世界杯的可能性。目前尚未有任何确认，国际足联主席因凡蒂诺过去也曾呼吁足球界对世界杯排程保持开放态度；不过方向已经清楚：夏季高温让传统档期变得异常困难。",
+        "规模让抉择更棘手。卡塔尔办了64场比赛；2034年至少有48支球队、104场比赛，讨论中也不排除再扩大。更长的赛事需要更多休息日、更多场地，周边也要留出更多空间。把秋季国际比赛档期移到2034年夏天，类似卡塔尔之前的做法，或许能腾出一些空档，却消除不了与国内杯赛、欧洲赛事及一月转会窗的冲撞。",
+        "## 俱乐部赛历要弯的幅度，比2022年更大",
+        "2022年，英格兰前两个级别联赛在11月13日停赛，俱乐部在决赛八天后的节礼日复赛。若改到一月开踢，将直接切进节庆档期、足总杯第三轮与联赛杯四强，欧冠与欧联杯的赛程也得动手术。这不只是后勤问题。球员会再次在赛季中途状态下参赛，有些教练在卡塔尔时喜欢这一点，但他们回归后将面对拥挤的冲刺阶段，几乎没有恢复时间。被要求停赛的联赛，自然会问：这份不是他们设计的赛历，代价由谁承担？",
+        "还有卡塔尔始终未能摆脱的问题。2021年一份报告指出，自卡塔尔取得主办权以来，来自五个南亚国家的外来务工人员有6500人死亡；卡塔尔方面反驳这种说法，称世界杯工地有37名劳工死亡，其中三人与工作有关。女性权利、LGBTQ+权利，以及被挡下的OneLove臂章，让外界对主办国的审视贯穿全程。国际特赦组织已警告，不要在2034年把人权搁在一旁；随着建设与筹备推进，围绕沙特阿拉伯纪录的类似争论必然升温。",
+        "## 集中的多哈，对比以整个国家为舞台",
+        "地理或许是最看得见的对照。卡塔尔的球场都位于多哈周边，球迷可以固定住在一处。沙特阿拉伯幅员大得多，意味着更长的旅程、更多航班，赛事感受也会是分散在一个国家各处，而非聚集在一座城市。这能展示更多地方，却也让已要在冬季出行的球迷面对更高成本与排放问题。2022年的教训不是冬季世界杯行不通，足球本身证明它可以；而是移动日期解决了高温，却在其他地方制造新问题。到了2034年，这些问题将伴随多出的16支球队、40场比赛，以及更没有弹性的赛历一起到来。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cq1md4r181pvo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/3069345/"
   },
   {
     "slug": "anderson-celebrates-birthday-with-win-over-smith",
@@ -965,9 +1077,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-22",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/7594190/pexels-photo-7594190.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/18719128/pexels-photo-18719128.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/darts/articles/cr1553wlkpgdo",
     "sourceName": "BBC Sport",
@@ -975,9 +1087,9 @@ window.ARTICLES_DATA = [
       "sports-betting"
     ],
     "title": {
-      "en": "Anderson celebrates birthday with win over Smith",
-      "zh-TW": "Anderson celebrates birthday with win over Smith",
-      "zh-CN": "Anderson celebrates birthday with win over Smith"
+      "en": "Anderson Marks 56th Birthday by Sweeping Smith Aside in 16 Minutes",
+      "zh-TW": "56 歲生日只花約 16 分鐘：安德森 3 比 0 橫掃史密斯晉級第三輪",
+      "zh-CN": "56岁生日只花约16分钟：安德森3比0横扫史密斯晋级第三轮"
     },
     "kicker": {
       "en": "LATEST",
@@ -985,24 +1097,46 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Gary Anderson celebrates his 56th birthday in style as he thrashes Michael Smith in a battle of two former PDC World Championship winners at Alexandra Palace.",
-      "zh-TW": "Gary Anderson celebrates his 56th birthday in style as he thrashes Michael Smith in a battle of two former PDC World Championship winners at Alexandra Palace.",
-      "zh-CN": "Gary Anderson celebrates his 56th birthday in style as he thrashes Michael Smith in a battle of two former PDC World Championship winners at Alexandra Palace."
+      "en": "Gary Anderson dropped one leg against fellow former world champion Michael Smith at Alexandra Palace, winning 3-0 with three ton-plus checkouts.",
+      "zh-TW": "蓋瑞・安德森在亞歷山德拉宮只丟一局，以 3 比 0 擊敗同為前世界冠軍的麥可・史密斯，全場三次完成百分以上收尾。",
+      "zh-CN": "加里·安德森在亚历山德拉宫只丢一局，以3比0击败同为前世界冠军的迈克尔·史密斯，全场三次完成百分以上收尾。"
     },
     "body": {
       "en": [
-        "Gary Anderson celebrates his 56th birthday in style as he thrashes Michael Smith in a battle of two former PDC World Championship winners at Alexandra Palace.",
+        "The birthday cake could wait. At Alexandra Palace on Tuesday night, Gary Anderson marked turning 56 by taking Michael Smith apart in a little over 16 minutes, winning 3-0 in the second round of the PDC World Championship and dropping just one leg. A meeting of two former world champions had been billed as one of the ties of the round; in practice it became a demonstration of how quickly a darts match can tilt when one player finishes and the other cannot.",
+        "Anderson, champion in 2015 and 2016, set the tone immediately. He narrowly missed the bull for a 167 finish in the opening leg, then closed the first set in under five minutes with a 137 checkout on double 10. Smith, the 2023 champion, had averaged 105.98 in the first round, the highest mark of the tournament to that point, but none of that rhythm survived contact with Anderson's pace. The Scot scored heavily enough to keep pressure on every leg and, crucially, converted when the doubles came.",
+        "## Three ton-plus finishes, one leg conceded",
+        "The second set removed any remaining suspense. Anderson broke throw with a 105 checkout finished by successive double tops, followed it with a 133 finish, and only then allowed Smith his solitary leg. Even that brief opening closed quickly: Smith squandered five chances to force a deciding leg in the set, part of a miserable 1-from-16 record on doubles across the match. Anderson took the set 3-1, then swept the third 3-0, averaging 109.98 in that final set and 98.18 overall against Smith's 89.25.",
+        "The numbers explain the scoreline without quite capturing its feel. Anderson hit three checkouts above 100, Smith none; Anderson's highest finish was 137, Smith's 40. In a short format, missed doubles do not merely cost legs, they hand momentum and throw advantage to an opponent who is already flowing. Smith, once Anderson's protégé, looked exasperated as chances slid past, while Anderson's throw stayed metronomic. This was not a veteran surviving on reputation. It was a two-time champion playing the cleaner, faster, more ruthless match.",
+        "## What the whitewash says about both men",
+        "For Smith, the puzzle is the swing. Eight days earlier he had demolished Brody Klinge with an average close to 106; against Anderson he managed one successful double from 16 attempts and has slipped to 37th in the world rankings since lifting the trophy in 2023. Talent is not the question. Repeatability under pressure, especially on the finishing doubles that decide short sets, is where his game currently frays. A single bad night can happen to anyone at Alexandra Palace, but the margin here will sting because the scoring, 89.25, was not hopeless; the finishing was.",
+        "Anderson moves on to face Justin Hood after Christmas, and on this evidence he will not be a sentimental storyline but a genuine problem for whoever stands across from him. Age in darts is less about legs than about nerve, eyesight and the willingness to keep practising the same motion; Anderson showed all three in working order. Sixteen minutes, nine legs won, one conceded: as birthday presents go, a place in the third round with the crowd still buzzing is hard to improve on.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/darts/articles/cr1553wlkpgdo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Gary Anderson celebrates his 56th birthday in style as he thrashes Michael Smith in a battle of two former PDC World Championship winners at Alexandra Palace.",
+        "生日蛋糕可以先等一等。週二晚間在亞歷山德拉宮，蓋瑞・安德森用略多於 16 分鐘拆解了麥可・史密斯，在 PDC 世界飛鏢錦標賽第二輪以 3 比 0 勝出，全場只丟一局。兩位前世界冠軍的對決原本被視為本輪焦點之一，實際打起來，卻成了示範：當一方收尾俐落、另一方遲遲關不了門，飛鏢比賽可以傾斜得多快。",
+        "2015 與 2016 年冠軍安德森一開場就定調。他在首局差一點以命中紅心完成 167 分收尾，隨後在五分鐘內以 137 分、雙倍 10 區拿下第一盤。2023 年冠軍史密斯首輪平均分高達 105.98，是當時賽會最高，但那股節奏一碰上安德森的速度便蕩然無存。蘇格蘭人得分夠重，每一局都持續施壓，更關鍵的是，雙倍區機會出現時他都能把握。",
+        "## 三次百分收尾，只讓出一局",
+        "第二盤消除了最後懸念。安德森以連續兩支雙倍 20 區完成 105 分破發收尾，接著再來一記 133 分收尾，之後才讓史密斯拿下全場唯一一局。就連那道短暫縫隙也很快合上：史密斯錯失五次把該盤逼入決勝局的機會，那是他全場 16 次雙倍嘗試只成功一次的一部分。安德森以 3 比 1 拿下第二盤，再以 3 比 0 掃完第三盤，末盤平均分 109.98，全場 98.18，史密斯則是 89.25。",
+        "數字能解釋比分，卻還不足以呈現比賽的感受。安德森三次完成百分以上收尾，史密斯一次都沒有；最高收尾分別是 137 分與 40 分。在短盤制裡，錯失雙倍不只是丟掉一局，還把氣勢與發鏢優勢送給已經打順的對手。曾受安德森提攜的史密斯看著機會一次次溜走，神情難掩懊惱；安德森的投擲則像節拍器一樣穩定。這不是老將靠名氣撐場，而是兩屆冠軍打出了更乾淨、更快、更無情的一場比賽。",
+        "## 這場完封，說了兩個人什麼事",
+        "對史密斯而言，謎團在於落差。八天前他才以接近 106 分的平均分大勝布羅迪・克林格；面對安德森卻 16 次雙倍只中一次，自 2023 年捧盃後世界排名也滑落到第 37。天賦不是問題，壓力下能否重複穩定輸出，尤其決定短盤勝負的收尾雙倍，才是他目前最容易鬆動的地方。在亞歷山德拉宮，任何人都可能有一個糟糕的夜晚，但這場差距格外刺人，因為 89.25 的得分並非毫無希望，崩掉的是收尾。",
+        "安德森將在聖誕節後迎戰賈斯汀・胡德。依這場表現來看，他不會只是情懷故事，而是任何對手都得認真應付的麻煩。飛鏢選手的年齡，關鍵不在腿力，而在神經、視力，以及是否願意日復一日練習同一個動作；安德森三者都證明仍在狀態。約 16 分鐘、贏下九局、只丟一局：這樣的生日禮物，加上晉級第三輪與全場的熱度，很難再更好了。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/darts/articles/cr1553wlkpgdo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Gary Anderson celebrates his 56th birthday in style as he thrashes Michael Smith in a battle of two former PDC World Championship winners at Alexandra Palace.",
+        "生日蛋糕可以先等一等。周二晚间在亚历山德拉宫，加里·安德森用略多于16分钟拆解了迈克尔·史密斯，在PDC世界飞镖锦标赛第二轮以3比0胜出，全场只丢一局。两位前世界冠军的对决原本被视为本轮焦点之一，实际打起来，却成了示范：当一方收尾利落、另一方迟迟关不了门，飞镖比赛可以倾斜得多快。",
+        "2015与2016年冠军安德森一开场就定调。他在首局差一点以命中红心完成167分收尾，随后在五分钟内以137分、双倍10区拿下第一盘。2023年冠军史密斯首轮平均分高达105.98，是当时赛事最高，但那股节奏一碰上安德森的速度便荡然无存。苏格兰人得分够重，每一局都持续施压，更关键的是，双倍区机会出现时他都能把握。",
+        "## 三次百分收尾，只让出一局",
+        "第二盘消除了最后悬念。安德森以连续两支双倍20区完成105分破发收尾，接着再来一记133分收尾，之后才让史密斯拿下全场唯一一局。就连那道短暂缝隙也很快合上：史密斯错失五次把该盘逼入决胜局的机会，那是他全场16次双倍尝试只成功一次的一部分。安德森以3比1拿下第二盘，再以3比0扫完第三盘，末盘平均分109.98，全场98.18，史密斯则是89.25。",
+        "数字能解释比分，却还不足以呈现比赛的感受。安德森三次完成百分以上收尾，史密斯一次都没有；最高收尾分别是137分与40分。在短盘制里，错失双倍不只是丢掉一局，还把气势与发镖优势送给已经打顺的对手。曾受安德森提携的史密斯看着机会一次次溜走，神情难掩懊恼；安德森的投掷则像节拍器一样稳定。这不是老将靠名气撑场，而是两届冠军打出了更干净、更快、更无情的一场比赛。",
+        "## 这场零封，说了两个人什么事",
+        "对史密斯而言，谜团在于落差。八天前他才以接近106分的平均分大胜布罗迪·克林格；面对安德森却16次双倍只中一次，自2023年捧杯后世界排名也滑落到第37。天赋不是问题，压力下能否重复稳定输出，尤其决定短盘胜负的收尾双倍，才是他目前最容易松动的地方。在亚历山德拉宫，任何人都可能有一个糟糕的夜晚，但这场差距格外刺人，因为89.25的得分并非毫无希望，崩掉的是收尾。",
+        "安德森将在圣诞节后迎战贾斯汀·胡德。依这场表现来看，他不会只是情怀故事，而是任何对手都得认真应付的麻烦。飞镖选手的年龄，关键不在腿力，而在神经、视力，以及是否愿意日复一日练习同一个动作；安德森三者都证明仍在状态。约16分钟、赢下九局、只丢一局：这样的生日礼物，加上晋级第三轮与全场的热度，很难再更好了。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/darts/articles/cr1553wlkpgdo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/18719128/"
   },
   {
     "slug": "japan-2035-rugby-world-cup-would-spark-top-league-boom",
@@ -1010,9 +1144,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-22",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/9072321/pexels-photo-9072321.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/3702666/pexels-photo-3702666.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/rugby-union/articles/cje33z5642pno",
     "sourceName": "BBC Sport",
@@ -1020,9 +1154,9 @@ window.ARTICLES_DATA = [
       "sports-betting"
     ],
     "title": {
-      "en": "Japan 2035 Rugby World Cup 'would spark Top League boom'",
-      "zh-TW": "Japan 2035 Rugby World Cup 'would spark Top League boom'",
-      "zh-CN": "Japan 2035 Rugby World Cup 'would spark Top League boom'"
+      "en": "Japan's 2035 Rugby Bid Bets on a League One Boom, France-Style",
+      "zh-TW": "日本申辦 2035 橄欖球世界盃：賭的是 League One 複製法國式成長",
+      "zh-CN": "日本申办2035橄榄球世界杯：赌的是League One复制法国式成长"
     },
     "kicker": {
       "en": "LATEST",
@@ -1030,24 +1164,52 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "The Rugby World Cup's return to Japan, 16 years after the 2019 edition, would super-charge growth in the country's domestic game say bid officials",
-      "zh-TW": "The Rugby World Cup's return to Japan, 16 years after the 2019 edition, would super-charge growth in the country's domestic game say bid officials",
-      "zh-CN": "The Rugby World Cup's return to Japan, 16 years after the 2019 edition, would super-charge growth in the country's domestic game say bid officials"
+      "en": "Sixteen years after 2019, Japan wants the Rugby World Cup back, arguing a second tournament would super-charge League One and open Asia's frontier.",
+      "zh-TW": "距 2019 年 16 年後，日本希望橄欖球世界盃重返，認為第二度主辦能加速 League One 成長，並打開亞洲市場。",
+      "zh-CN": "距2019年16年后，日本希望橄榄球世界杯重返，认为第二度主办能加速League One成长，并打开亚洲市场。"
     },
     "body": {
       "en": [
-        "The Rugby World Cup's return to Japan, 16 years after the 2019 edition, would super-charge growth in the country's domestic game say bid officials",
+        "Japan is not pitching 2035 as a nostalgia act. Bid officials argue that bringing the Rugby World Cup back only 16 years after 2019 would super-charge the domestic game, fuel a France-style boom and open a new Asian frontier. It is a legacy argument, and unusually for a bid, the evidence is a league that already exists rather than one promised for later.",
+        "Japan faces Spain and a South American bid led by Argentina. World Rugby is expected to name a preferred candidate in June and confirm the successful bid in November. Both rivals would be first-time hosts, which gives them the romance of new territory; Japan counters with proof of delivery and a professional competition ready to catch the wave.",
+        "## Can League One catch a second wave?",
+        "Japan Rugby League One, launched in 2022 as successor to the Top League and stocked with southern-hemisphere Test stars, attracted 1.4 million fans last year. Its last three finals each drew more than 50,000. Neither Spain nor Argentina has a professional domestic league for new fans to follow after a World Cup, and that contrast is central: attention in 2035 would land on clubs and stars supporters can keep watching.",
+        "The model is explicit. Japanese Rugby Union president Masato Tsuchida points to France, hosts in 2007 and 2023, where the Top 14 grew alongside youth participation until rugby became, in his words, the country's second biggest sport next to football. The Top 14 now draws more than three million spectators a season and has closed the television gap on Ligue 1. Japan wants the same compounding effect on audience, sponsorship and player pathways.",
+        "## Does the venue and hosting record hold up?",
+        "Tokyo's National Stadium, built for the Olympic Games the city hosted in 2021, heads a list of 22 prospective venues. Its capacity sits just short of 67,000 and can be increased with seating over the running track. Officials also cite experience from the Olympics and the 2025 World Athletics Championships, the healthy financial return delivered in 2019, political support and corporate sponsors. In bid language that is the safe pair of hands; in practical terms it means fewer unknowns about stadiums, transport and ticketing than a first-time host can offer.",
+        "Deputy president Kensuke Iwabuchi frames the upside geographically: around 60 percent of the world's population lives in Asia, with a median age in the early 30s. The opportunity is to share 2035 with more of Asia and give people a way to stay involved afterwards. That growth story must be weighed against a return to Europe and prime broadcast slots there, after Australia in 2027 and the United States in 2031.",
+        "## What happens if 2035 goes elsewhere?",
+        "Japan also wants the 2037 Women's Rugby World Cup as a follow-up, mirroring Australia and the United States, though the two bid processes are being run separately this time. Tsuchida says officials are confident about both, while acknowledging possible later opportunities in 2039 and 2041. That fallback matters because it shows the 2035 pitch is part of a longer hosting strategy, not a single throw. The question for voters is whether rugby grows fastest by planting flags in new countries or by returning to a market where the league, crowds and sponsors are already moving. Japan's answer is written in its final attendances: give League One a World Cup to feed on, and the boom sustains itself.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/rugby-union/articles/cje33z5642pno\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "The Rugby World Cup's return to Japan, 16 years after the 2019 edition, would super-charge growth in the country's domestic game say bid officials",
+        "日本並不把 2035 年申辦包裝成懷舊之旅。申辦官員主張，距 2019 年僅 16 年便讓橄欖球世界盃重返，將加速國內賽事成長、帶動法國式的榮景，並為這項運動打開新的亞洲版圖。這是一套遺產論述，而且不同於許多申辦案，他們引用的證據是一個已經存在的聯賽，而非承諾未來才要打造的聯賽。",
+        "日本的對手是西班牙，以及由阿根廷領銜的南美申辦案。世界橄欖球總會預計在 6 月公布優先候選，11 月確認最終勝出者。兩個對手若勝出都將是首度主辦，帶有開拓新領土的浪漫；日本則以已證明能辦好賽事、且有職業聯賽準備承接熱潮作為反擊。",
+        "## League One 接得住第二波熱潮嗎？",
+        "2022 年推出的日本橄欖球 League One，是 Top League 的繼承者，陣中不乏南半球國家隊球星，去年吸引了 140 萬名球迷，過去三屆決賽每場觀眾都超過 5 萬人。西班牙與阿根廷都沒有職業國內聯賽，讓世界盃離開後的新球迷繼續追隨；這個對比正是日本論述的核心：2035 年的關注將落到俱樂部、賽程與球星身上，球迷下一個賽季還能繼續看。",
+        "他們的範本講得很明白。日本橄欖球協會會長土田雅人指向法國：2007 年與 2023 年兩度主辦期間，Top 14 與青少年參與同步成長，直到橄欖球依他的說法成為該國僅次於足球的第二大運動。法國 Top 14 如今每季觀眾超過 300 萬人，電視收視與法甲的差距也已縮小。日本想要同樣的複利效果：一屆不只是慶祝國內聯賽、更能擴大其觀眾、贊助與球員養成管道的世界盃。",
+        "## 場館與辦賽紀錄站得住腳嗎？",
+        "為 2021 年東京奧運而建的國立競技場，名列 22 個候選場館之首，容量接近 6.7 萬人，還可在跑道上方加裝座位擴充。官員也引用奧運與 2025 年世界田徑錦標賽的經驗、2019 年橄欖球世界盃健康的財務回報，以及政界支持與企業贊助。用申辦語言來說，這是穩妥可靠；用實際角度看，代表球場、交通與售票的未知數，少於首度主辦者所能提供的保證。",
+        "副會長岩淵健輔從地理角度談潛力：全球約六成人口住在亞洲，年齡中位數在 30 歲出頭。他說，2035 年的機會在於與更多亞洲地區分享這份經驗，並讓人們在賽事結束後仍有參與的管道。這正是各會員協會必須權衡的成長故事：另一邊是重返歐洲、以及在歐洲黃金時段播出的吸引力，尤其在 2027 年澳洲與 2031 年美國已把賽事帶往其他地區之後。",
+        "## 若 2035 年花落他家，日本還有後手嗎？",
+        "日本也希望接續主辦 2037 年女子橄欖球世界盃，仿效澳洲與美國的做法，儘管這次兩項申辦程序分開進行。土田表示官員對兩案都有信心，同時承認 2039 年與 2041 年也可能有機會。這條退路之所以重要，是因為它顯示 2035 年申辦屬於更長期的主辦策略，而非孤注一擲。投票者要回答的問題是：橄欖球成長最快的方式，是在新國家插旗，還是回到一個聯賽、觀眾與贊助都已在動的市場。日本的答案寫在它的決賽觀眾數字裡：給 League One 一屆世界盃滋養，榮景便能自我延續。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/rugby-union/articles/cje33z5642pno\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "The Rugby World Cup's return to Japan, 16 years after the 2019 edition, would super-charge growth in the country's domestic game say bid officials",
+        "日本并不把2035年申办包装成怀旧之旅。申办官员主张，距2019年仅16年便让橄榄球世界杯重返，将加速国内赛事成长、带动法国式的繁荣，并为这项运动打开新的亚洲版图。这是一套遗产论述，而且不同于许多申办案，他们引用的证据是一个已经存在的联赛，而非承诺未来才要打造的联赛。",
+        "日本的对手是西班牙，以及由阿根廷领衔的南美申办案。世界橄榄球联合会预计在6月公布优先候选，11月确认最终胜出者。两个对手若胜出都将是首度主办，带有开拓新领土的浪漫；日本则以已证明能办好赛事、且有职业联赛准备承接热潮作为反击。",
+        "## League One接得住第二波热潮吗？",
+        "2022年推出的日本橄榄球League One，是Top League的继承者，阵中不乏南半球国家队球星，去年吸引了140万名球迷，过去三届决赛每场观众都超过5万人。西班牙与阿根廷都没有职业国内联赛，让世界杯离开后的新球迷继续追随；这个对比正是日本论述的核心：2035年的关注将落到俱乐部、赛程与球星身上，球迷下一个赛季还能继续看。",
+        "他们的范本讲得很明白。日本橄榄球协会会长土田雅人指向法国：2007年与2023年两度主办期间，Top 14与青少年参与同步成长，直到橄榄球依他的说法成为该国仅次于足球的第二大运动。法国Top 14如今每季观众超过300万人，电视收视与法甲的差距也已缩小。日本想要同样的复利效果：一届不只是庆祝国内联赛、更能扩大其观众、赞助与球员培养管道的世界杯。",
+        "## 场馆与办赛纪录站得住脚吗？",
+        "为2021年东京奥运会而建的国立竞技场，名列22个候选场馆之首，容量接近6.7万人，还可在跑道上方加装座位扩充。官员也引用奥运会与2025年世界田径锦标赛的经验、2019年橄榄球世界杯健康的财务回报，以及政界支持与企业赞助。用申办语言来说，这是稳妥可靠；用实际角度看，代表球场、交通与售票的未知数，少于首度主办者所能提供的保证。",
+        "副会长岩渊健辅从地理角度谈潜力：全球约六成人口住在亚洲，年龄中位数在30岁出头。他说，2035年的机会在于与更多亚洲地区分享这份经验，并让人们在赛事结束后仍有参与的管道。这正是各会员协会必须权衡的成长故事：另一边是重返欧洲、以及在欧洲黄金时段播出的吸引力，尤其在2027年澳大利亚与2031年美国已把赛事带往其他地区之后。",
+        "## 若2035年花落他家，日本还有后手吗？",
+        "日本也希望接续主办2037年女子橄榄球世界杯，仿效澳大利亚与美国的做法，尽管这次两项申办程序分开进行。土田表示官员对两案都有信心，同时承认2039年与2041年也可能有机会。这条退路之所以重要，是因为它显示2035年申办属于更长期的主办策略，而非孤注一掷。投票者要回答的问题是：橄榄球成长最快的方式，是在新国家插旗，还是回到一个联赛、观众与赞助都已在动的市场。日本的答案写在它的决赛观众数字里：给League One一届世界杯滋养，繁荣便能自我延续。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/rugby-union/articles/cje33z5642pno\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/3702666/"
   },
   {
     "slug": "greentube-launches-first-south-african-bespoke-title-goldrush-book-o",
@@ -1055,9 +1217,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-22",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/24709179/pexels-photo-24709179.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/29790832/pexels-photo-29790832.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://focusgn.com/greentube-goldrush-book-ra-south-africa",
     "sourceName": "Focus Gaming News",
@@ -1065,9 +1227,9 @@ window.ARTICLES_DATA = [
       "online-casino"
     ],
     "title": {
-      "en": "Greentube launches first South African bespoke title Goldrush Book of Ra XL",
-      "zh-TW": "Greentube launches first South African bespoke title Goldrush Book of Ra XL",
-      "zh-CN": "Greentube launches first South African bespoke title Goldrush Book of Ra XL"
+      "en": "Book of Ra Gets a South African Nameplate in Goldrush XL Edition",
+      "zh-CN": "Book of Ra 换上南非门面：Goldrush 专属 XL 版登场",
+      "zh-TW": "Book of Ra 換上南非門面：Goldrush 專屬 XL 版登場"
     },
     "kicker": {
       "en": "LATEST",
@@ -1075,24 +1237,52 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Goldrush Book of Ra XL is a bespoke version of the Book of Ra series created with Goldrush, the first operator to offer Greentube’s games in the country. Key takeaways: Greentube has launched Goldrush Book of Ra XL, its first branded slot for the South...",
-      "zh-TW": "Goldrush Book of Ra XL is a bespoke version of the Book of Ra series created with Goldrush, the first operator to offer Greentube’s games in the country. Key takeaways: Greentube has launched Goldrush Book of Ra XL, its first branded slot for the South...",
-      "zh-CN": "Goldrush Book of Ra XL is a bespoke version of the Book of Ra series created with Goldrush, the first operator to offer Greentube’s games in the country. Key takeaways: Greentube has launched Goldrush Book of Ra XL, its first branded slot for the South..."
+      "en": "Greentube has made its first branded slot for South Africa with Goldrush, the operator that first carried its games there in April 2025. The bespoke Book of Ra edition keeps the series' expanding reels and free games while putting the local operator's name on the cabinet.",
+      "zh-CN": "Greentube 为南非市场推出首款定制品牌老虎机 Goldrush Book of Ra XL，合作对象正是 2025 年 4 月率先把其游戏带进当地的运营商 Goldrush。经典玩法保留，门面则换成本地品牌。",
+      "zh-TW": "Greentube 為南非市場推出首款客製品牌老虎機 Goldrush Book of Ra XL，合作對象正是 2025 年 4 月率先把其遊戲帶進當地的營運商 Goldrush。經典玩法保留，門面則換成在地品牌。"
     },
     "body": {
       "en": [
-        "Goldrush Book of Ra XL is a bespoke version of the Book of Ra series created with Goldrush, the first operator to offer Greentube’s games in the country. Key takeaways: Greentube has launched Goldrush Book of Ra XL, its first branded slot for the South African market, created with operator Goldrush. Goldrush was the first...",
+        "A slot that players in many markets already recognise by sight has arrived in South Africa wearing a local operator's name. Greentube's Goldrush Book of Ra XL is the supplier's first branded title made for the South African market, built with Goldrush rather than simply added to its lobby. That distinction matters: this is not another imported game placed on a shelf, but a familiar series re-fronted for one operator in one country.",
+        "## The familiar machinery stays under the new nameplate",
+        "The mechanics are drawn from the Book of Ra family. Expanding Reels widen the playing area, Golden Spins carry jackpots, and Free Games retain the Special Expanding Symbol feature that long-time players associate with the series. Keeping those elements intact is the point of a bespoke edition: the operator gets exclusivity of presentation without asking players to learn an unfamiliar game from zero. Recognition does the first piece of work, and the Goldrush branding does the second, turning a catalogue title into something that looks like it belongs to the site where it is played.",
+        "For a supplier, that balance is delicate. Change too much and the value of a proven series is diluted; change only the logo and the word bespoke starts to look generous. Here the pitch rests on combination rather than reinvention, pairing established features with a name South African players already see on the operator side of the screen.",
+        "## From first carrier in April 2025 to an exclusive edition",
+        "Goldrush was the first operator to offer Greentube's portfolio in South Africa, launching in April 2025. Since then, according to Greentube sales and key account manager Razvan Glodea, the partnership has produced consistent month-on-month gains and doubled performance across key metrics. He described Goldrush as one of the supplier's most valued partners and said it felt right that it should be the first South African operator to receive a branded Greentube game, calling the XL edition the company's most anticipated release in the region.",
+        "Goldrush marketing manager Peter Amblianities framed the launch from the other side of the counter: Book of Ra needs no introduction to its fans, and applying the operator's brand to one of Greentube's most important game families signals how far the relationship has come since the South African launch. The two companies also say they plan to expand their collaboration into new markets, while Greentube has added further operator partnerships in the region alongside NOVOMATIC Africa.",
+        "## What a bespoke title says about the market",
+        "Localisation in online casino content is often reduced to language and currency, but a branded edition works at a different level. It tells players that the operator is not merely reselling the same catalogue as every competitor, and it tells the supplier that its content has earned enough local traction to justify a dedicated version. In a market Greentube entered only in 2025, moving from first placement to an exclusive title within that span is a measure of how quickly the relationship has been commercialised.",
+        "The test now is whether the nameplate changes behaviour rather than just appearance. If players treat Goldrush Book of Ra XL as the home version of a game they already trust, both sides gain something a standard listing cannot offer: the operator owns a small piece of the series' identity in South Africa, and the supplier gains a local flagship instead of one more title in a crowded lobby.",
         "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/greentube-goldrush-book-ra-south-africa\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
       ],
       "zh-TW": [
-        "Goldrush Book of Ra XL is a bespoke version of the Book of Ra series created with Goldrush, the first operator to offer Greentube’s games in the country. Key takeaways: Greentube has launched Goldrush Book of Ra XL, its first branded slot for the South African market, created with operator Goldrush. Goldrush was the first...",
+        "一款在許多市場早已被玩家一眼認出的老虎機，到了南非，卻要先換上當地營運商的名字，才算真正落地。Greentube 推出的 Goldrush Book of Ra XL，是這家供應商專為南非市場打造的首款客製品牌作品，合作對象是營運商 Goldrush。它不是把一款進口遊戲再放上一個大廳貨架，而是把熟悉的系列重新包裝成只屬於一家營運商、一個市場的版本。",
+        "## 熟悉的玩法，留在一塊新門面之下",
+        "玩法骨架來自 Book of Ra 系列：Expanding Reels 讓轉軸區域擴張，Golden Spins 連結獎池，Free Games 則保留玩家最熟悉的特殊擴張符號機制。客製版的用意正在於此——營運商拿到的是呈現上的專屬性，玩家卻不必從零學一款陌生遊戲。辨識度先完成第一步，Goldrush 的品牌再完成第二步，把一款目錄裡的作品，變成看起來屬於這個站台自己的遊戲。",
+        "對供應商而言，這個平衡並不容易。改得太多，會稀釋一個已驗證系列的價值；只換標誌，「客製」二字又顯得勉強。這次的賣點是組合而非重造：成熟的玩法機制，配上南非玩家在營運商那一側早已看慣的名字。",
+        "## 從 2025 年 4 月的首家上架，到專屬版本",
+        "Goldrush 是第一家把 Greentube 遊戲帶進南非的營運商，於 2025 年 4 月上線。Greentube 銷售與重點客戶經理 Razvan Glodea 表示，合作以來業績逐月成長，關鍵指標表現翻倍；他稱 Goldrush 是公司最重視的夥伴之一，由它成為南非首家擁有 Greentube 品牌遊戲的營運商再合適不過，並形容 XL 版是公司在該地區最受期待的作品。",
+        "Goldrush 行銷經理 Peter Amblianities 則從櫃檯另一側看這件事：Book of Ra 對玩家而言無需介紹，把自家品牌放上 Greentube 最重要的遊戲系列之一，正顯示雙方自南非上線以來走過的距離。兩家公司也表示計畫把合作擴展到新市場；與此同時，Greentube 已在該地區與 NOVOMATIC Africa 並行增加更多營運商夥伴。",
+        "## 一款客製遊戲，透露了市場的什麼訊息",
+        "線上賭場內容的在地化，常被簡化成語言與貨幣，但品牌客製版運作的是另一個層次。它向玩家傳達：這家營運商不只是轉售與競爭對手相同的目錄；它也向供應商證明，內容在當地已累積足夠牽引力，值得做一個專屬版本。對一個 2025 年才進入南非的供應商來說，從首次上架走到專屬作品，本身就是關係商業化速度的量尺。",
+        "接下來的考驗，是這塊門面能否改變行為，而不只是改變外觀。若玩家把 Goldrush Book of Ra XL 當成一款早已信任的遊戲在南非的「主場版本」，雙方得到的東西，是一般上架給不了的：營運商在南非擁有了這個系列身分的一小部分，供應商則多了一款在地旗艦，而不是擁擠大廳裡又一款普通作品。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/greentube-goldrush-book-ra-south-africa\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Goldrush Book of Ra XL is a bespoke version of the Book of Ra series created with Goldrush, the first operator to offer Greentube’s games in the country. Key takeaways: Greentube has launched Goldrush Book of Ra XL, its first branded slot for the South African market, created with operator Goldrush. Goldrush was the first...",
+        "一款在许多市场早已被玩家一眼认出的老虎机，到了南非，却要先换上当地运营商的名字，才算真正落地。Greentube 推出的 Goldrush Book of Ra XL，是这家供应商专为南非市场打造的首款定制品牌作品，合作对象是运营商 Goldrush。它不是把一款进口游戏再放上一个大厅货架，而是把熟悉的系列重新包装成只属于一家运营商、一个市场的版本。",
+        "## 熟悉的玩法，留在一块新门面之下",
+        "玩法骨架来自 Book of Ra 系列：Expanding Reels 让转轴区域扩张，Golden Spins 连接奖池，Free Games 则保留玩家最熟悉的特殊扩张符号机制。定制版的用意正在于此——运营商拿到的是呈现上的专属性，玩家却不必从零学一款陌生游戏。辨识度先完成第一步，Goldrush 的品牌再完成第二步，把一款目录里的作品，变成看起来属于这个平台自己的游戏。",
+        "对供应商而言，这个平衡并不容易。改得太多，会稀释一个已验证系列的价值；只换标志，“定制”二字又显得勉强。这次的卖点是组合而非重造：成熟的玩法机制，配上南非玩家在运营商那一侧早已看惯的名字。",
+        "## 从 2025 年 4 月的首家上线，到专属版本",
+        "Goldrush 是第一家把 Greentube 游戏带进南非的运营商，于 2025 年 4 月上线。Greentube 销售与重点客户经理 Razvan Glodea 表示，合作以来业绩逐月增长，关键指标表现翻倍；他称 Goldrush 是公司最重视的伙伴之一，由它成为南非首家拥有 Greentube 品牌游戏的运营商再合适不过，并形容 XL 版是公司在该地区最受期待的作品。",
+        "Goldrush 市场经理 Peter Amblianities 则从柜台另一侧看这件事：Book of Ra 对玩家而言无需介绍，把自家品牌放上 Greentube 最重要的游戏系列之一，正显示双方自南非上线以来走过的距离。两家公司也表示计划把合作扩展到新市场；与此同时，Greentube 已在该地区与 NOVOMATIC Africa 并行增加更多运营商伙伴。",
+        "## 一款定制游戏，透露了市场的什么信息",
+        "线上赌场内容的本地化，常被简化成语言与货币，但品牌定制版运作的是另一个层面。它向玩家传达：这家运营商不只是转售与竞争对手相同的目录；它也向供应商证明，内容在当地已积累足够牵引力，值得做一个专属版本。对一个 2025 年才进入南非的供应商来说，从首次上线走到专属作品，本身就是关系商业化速度的量尺。",
+        "接下来的考验，是这块门面能否改变行为，而不只是改变外观。若玩家把 Goldrush Book of Ra XL 当成一款早已信任的游戏在南非的“主场版本”，双方得到的东西，是一般上线给不了的：运营商在南非拥有了这个系列身份的一小部分，供应商则多了一款本地旗舰，而不是拥挤大厅里又一款普通作品。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/greentube-goldrush-book-ra-south-africa\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/29790832/"
   },
   {
     "slug": "egt-with-a-new-installation-of-its-top-gaming-products-at-the-presti",
@@ -1100,9 +1290,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-22",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/8412720/pexels-photo-8412720.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/11892579/pexels-photo-11892579.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://focusgn.com/egt-casino-cafe-paris-monaco",
     "sourceName": "Focus Gaming News",
@@ -1110,9 +1300,9 @@ window.ARTICLES_DATA = [
       "online-casino"
     ],
     "title": {
-      "en": "EGT with a new installation of its top gaming products at the prestigious Casino Café de Paris in Monaco",
-      "zh-TW": "EGT with a new installation of its top gaming products at the prestigious Casino Café de Paris in Monaco",
-      "zh-CN": "EGT with a new installation of its top gaming products at the prestigious Casino Café de Paris in Monaco"
+      "en": "Monaco's Café de Paris Becomes First Floor to Run EGT's Supreme Red Union",
+      "zh-CN": "摩纳哥 Café de Paris 成全球首装 Supreme Red Union 的赌场",
+      "zh-TW": "摩納哥 Café de Paris 成全球首裝 Supreme Red Union 的賭場"
     },
     "kicker": {
       "en": "LATEST",
@@ -1120,24 +1310,52 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Casino Café de Paris is the first venue worldwide to run the multigame, installed on EGT’s new Compact 8 Roulette alongside Supreme series slot cabinets. Key takeaways: EGT has expanded its installation at Monte-Carlo Société des Bains de Mer’s Casino Café de...",
-      "zh-TW": "Casino Café de Paris is the first venue worldwide to run the multigame, installed on EGT’s new Compact 8 Roulette alongside Supreme series slot cabinets. Key takeaways: EGT has expanded its installation at Monte-Carlo Société des Bains de Mer’s Casino Café de...",
-      "zh-CN": "Casino Café de Paris is the first venue worldwide to run the multigame, installed on EGT’s new Compact 8 Roulette alongside Supreme series slot cabinets. Key takeaways: EGT has expanded its installation at Monte-Carlo Société des Bains de Mer’s Casino Café de..."
+      "en": "Casino Café de Paris in Monaco is the first venue worldwide to run EGT's Supreme Red Union multigame, installed on the new Compact 8 Roulette. The expansion also adds Supreme series cabinets and multiplayer terminals to a ten-year partnership.",
+      "zh-CN": "摩纳哥 Casino Café de Paris 成为全球首家运行 EGT Supreme Red Union 多合一游戏的场馆，搭载于全新 Compact 8 Roulette。这次扩充也为十年合作再添 Supreme 系列机台与多人终端。",
+      "zh-TW": "摩納哥 Casino Café de Paris 成為全球首家運行 EGT Supreme Red Union 多合一遊戲的場館，搭載於全新 Compact 8 Roulette。這次擴充也為十年合作再添 Supreme 系列機台與多人終端。"
     },
     "body": {
       "en": [
-        "Casino Café de Paris is the first venue worldwide to run the multigame, installed on EGT’s new Compact 8 Roulette alongside Supreme series slot cabinets. Key takeaways: EGT has expanded its installation at Monte-Carlo Société des Bains de Mer’s Casino Café de Paris in Monaco. The venue has added Supreme series S 55 S ST...",
+        "On a casino floor where space is measured in sightlines as much as square metres, a new roulette installation has to earn its place twice: once as furniture, once as a game. At Casino Café de Paris in Monaco, EGT's Compact 8 Roulette now sits in that test, carrying Supreme Red Union, a multigame being installed there for the first time anywhere in the world.",
+        "## Eight stations, and a global first on the screen",
+        "The Compact 8 Roulette is among the newest additions to EGT's electronic table games family, built around eight fully featured play stations with ergonomic details aimed at longer, more comfortable sessions. On it runs Supreme Red Union, and within that package the Panorama Roulette Single Zero game has, by the venue's early account, quickly found an audience. Electronic roulette of this kind occupies a middle ground on the floor: it keeps the shared rhythm of a wheel and a table, while the stations let each player manage their own bets on a screen.",
+        "Being the first installation worldwide gives the venue something money usually buys in other ways: a reason for regulars to look again at a corner of the floor they thought they knew. For EGT, a debut in Monaco carries a different weight. A multigame that survives its first weeks in a flagship room becomes easier to present to the next operator than any showroom demonstration.",
+        "## Supreme cabinets and multiplayer terminals join the floor",
+        "The roulette is only part of the expansion. Casino Café de Paris, operated by Monte-Carlo Société des Bains de Mer, has added Supreme series S 55 S ST slot cabinets supplied with VIP chairs, carrying mixes such as Supreme Selection Series. Alongside them come S 32 T terminals and G RSA roulette centres, widening the choice for players who prefer multiplayer formats over a solitary cabinet.",
+        "Read together, the additions describe a floor strategy rather than a shopping list. Premium cabinets address comfort and spectacle, terminals and roulette centres address sociability and pace, and the Compact 8 gives the room a centrepiece that is also a first. General manager Alain Assenza said the installation reflects a commitment to enhancing and diversifying the gaming offer, with a focus on innovation, comfort and guest experience, and that initial feedback has been particularly encouraging.",
+        "## Ten years, two casinos, one supplier relationship",
+        "None of this arrived cold. EGT sales manager Borislav Prokopiev noted that the Bulgarian manufacturer's products, including more than 50 slot cabinets and over 40 electronic table game solutions, have been present for ten years across the operator's two Monaco establishments, Casino Café de Paris and Casino de Monte-Carlo. That installed base explains why a global first lands here rather than somewhere larger: trust accumulated over a decade is what persuades an operator to let a supplier debut unproven combinations in a prestigious room.",
+        "Assenza described the partnership as built on mutual trust and a shared commitment to excellence, language that is easy to print and harder to sustain through repeated floor refits. The more concrete signal is the sequence itself: a decade of cabinets, then terminals, then the first Compact 8 running a new multigame. In Monaco, where novelty has to sit comfortably beside ritual, that is how a supplier becomes part of the room's furniture in the best sense.",
         "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/egt-casino-cafe-paris-monaco\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
       ],
       "zh-TW": [
-        "Casino Café de Paris is the first venue worldwide to run the multigame, installed on EGT’s new Compact 8 Roulette alongside Supreme series slot cabinets. Key takeaways: EGT has expanded its installation at Monte-Carlo Société des Bains de Mer’s Casino Café de Paris in Monaco. The venue has added Supreme series S 55 S ST...",
+        "在一間以視線與坪數同樣計較空間的賭場裡，一座新的輪盤設備必須通過兩次考驗：一次是作為家具，一次是作為遊戲。在摩納哥 Casino Café de Paris，EGT 的 Compact 8 Roulette 正接受這樣的檢驗——它搭載的 Supreme Red Union 多合一遊戲，是全球首次安裝運行。",
+        "## 八個座位，以及螢幕上的全球首裝",
+        "Compact 8 Roulette 是 EGT 電子桌遊家族的最新成員之一，圍繞八個功能完整的遊戲座位設計，並加入著眼於舒適久坐的人體工學細節。運行其上的 Supreme Red Union 中，Panorama Roulette Single Zero 據場館初步觀察已迅速找到客群。這類電子輪盤在樓面上占據一個中間地帶：它保留輪盤與桌面共享的節奏，每位玩家又能在自己的螢幕上管理下注。",
+        "成為全球首裝，給了場館一樣通常要用其他方式買到的東西：讓熟客重新看一眼自以為熟悉的樓面角落。對 EGT 而言，在摩納哥首演有另一層份量。一款多合一遊戲若能在旗艦場館熬過最初幾週，向下一家營運商提案時，就比任何展廳示範都更有說服力。",
+        "## Supreme 機台與多人終端一起進場",
+        "輪盤只是這次擴充的一部分。由 Monte-Carlo Société des Bains de Mer 經營的 Casino Café de Paris，新增了 Supreme 系列 S 55 S ST 老虎機機台，配備 VIP 座椅，搭載 Supreme Selection Series 等遊戲組合；同時進場的還有 S 32 T 終端與 G RSA 輪盤中心，為偏好多人玩法、而非獨自面對一台機器的玩家擴大選擇。",
+        "把這些新增設備放在一起看，描繪的是一種樓面策略，而非購物清單。高階機台處理舒適與視覺存在感，終端與輪盤中心處理社交性與節奏，Compact 8 則給場館一個同時是「全球首裝」的中心件。總經理 Alain Assenza 表示，這次安裝反映了持續提升與多元化遊戲供應的承諾，重點放在創新、舒適與賓客體驗，初步回饋尤其令人鼓舞。",
+        "## 十年、兩間賭場、一條供應商關係",
+        "這一切並非憑空而來。EGT 銷售經理 Borislav Prokopiev 指出，這家保加利亞製造商的產品——包括五十多台老虎機機台與四十多套電子桌遊方案——十年來一直存在於該營運商在摩納哥的兩間場館：Casino Café de Paris 與 Casino de Monte-Carlo。正是這批既有裝機，解釋了全球首裝為何落在這裡、而不是更大的地方：十年累積的信任，才說服營運商讓供應商在高階場館裡首演未經驗證的組合。",
+        "Assenza 把這段合作形容為建立在互信與對卓越的共同承諾之上；這種話容易印出來，要在一次次樓面更新中維持卻難得多。更具體的訊號是順序本身：十年的機台，接著終端，然後是搭載新多合一遊戲的首座 Compact 8。在摩納哥，新意必須與儀式感並肩而坐；供應商就是這樣，成為房間家具的一部分——以最好的那種意義。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/egt-casino-cafe-paris-monaco\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Casino Café de Paris is the first venue worldwide to run the multigame, installed on EGT’s new Compact 8 Roulette alongside Supreme series slot cabinets. Key takeaways: EGT has expanded its installation at Monte-Carlo Société des Bains de Mer’s Casino Café de Paris in Monaco. The venue has added Supreme series S 55 S ST...",
+        "在一间以视线与面积同样计较空间的赌场里，一座新的轮盘设备必须通过两次考验：一次是作为家具，一次是作为游戏。在摩纳哥 Casino Café de Paris，EGT 的 Compact 8 Roulette 正接受这样的检验——它搭载的 Supreme Red Union 多合一游戏，是全球首次安装运行。",
+        "## 八个座位，以及屏幕上的全球首装",
+        "Compact 8 Roulette 是 EGT 电子桌游家族的最新成员之一，围绕八个功能完整的游戏座位设计，并加入着眼于舒适久坐的人体工学细节。运行其上的 Supreme Red Union 中，Panorama Roulette Single Zero 据场馆初步观察已迅速找到客群。这类电子轮盘在楼面上占据一个中间地带：它保留轮盘与桌面共享的节奏，每位玩家又能在自己的屏幕上管理投注。",
+        "成为全球首装，给了场馆一样通常要用其他方式买到的东西：让熟客重新看一眼自以为熟悉的楼面角落。对 EGT 而言，在摩纳哥首演有另一层分量。一款多合一游戏若能在旗舰场馆熬过最初几周，向下一家运营商提案时，就比任何展厅演示都更有说服力。",
+        "## Supreme 机台与多人终端一起进场",
+        "轮盘只是这次扩充的一部分。由 Monte-Carlo Société des Bains de Mer 经营的 Casino Café de Paris，新增了 Supreme 系列 S 55 S ST 老虎机机台，配备 VIP 座椅，搭载 Supreme Selection Series 等游戏组合；同时进场的还有 S 32 T 终端与 G RSA 轮盘中心，为偏好多人玩法、而非独自面对一台机器的玩家扩大选择。",
+        "把这些新增设备放在一起看，描绘的是一种楼面策略，而非购物清单。高端机台处理舒适与视觉存在感，终端与轮盘中心处理社交性与节奏，Compact 8 则给场馆一个同时是“全球首装”的中心件。总经理 Alain Assenza 表示，这次安装反映了持续提升与多元化游戏供应的承诺，重点放在创新、舒适与宾客体验，初步反馈尤其令人鼓舞。",
+        "## 十年、两间赌场、一条供应商关系",
+        "这一切并非凭空而来。EGT 销售经理 Borislav Prokopiev 指出，这家保加利亚制造商的产品——包括五十多台老虎机机台与四十多套电子桌游方案——十年来一直存在于该运营商在摩纳哥的两间场馆：Casino Café de Paris 与 Casino de Monte-Carlo。正是这批既有装机，解释了全球首装为何落在这里、而不是更大的地方：十年积累的信任，才说服运营商让供应商在高端场馆里首演未经验证的组合。",
+        "Assenza 把这段合作形容为建立在互信与对卓越的共同承诺之上；这种话容易印出来，要在一次次楼面更新中维持却难得多。更具体的信号是顺序本身：十年的机台，接着终端，然后是搭载新多合一游戏的首座 Compact 8。在摩纳哥，新意必须与仪式感并肩而坐；供应商就是这样，成为房间家具的一部分——以最好的那种意义。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/egt-casino-cafe-paris-monaco\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/11892579/"
   },
   {
     "slug": "conor-mcgregor-kept-believing-till-the-very-end-manchester-united-ne",
@@ -1145,9 +1363,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-22",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/7594177/pexels-photo-7594177.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/8994432/pexels-photo-8994432.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://focusgn.com/1xbet-conor-mcgregor-manchester-united-promo",
     "sourceName": "Focus Gaming News",
@@ -1155,9 +1373,9 @@ window.ARTICLES_DATA = [
       "online-casino"
     ],
     "title": {
-      "en": "Conor McGregor kept believing till the very end: Manchester United nearly came back against Arsenal!",
-      "zh-TW": "Conor McGregor kept believing till the very end: Manchester United nearly came back against Arsenal!",
-      "zh-CN": "Conor McGregor kept believing till the very end: Manchester United nearly came back against Arsenal!"
+      "en": "United Lost 3-2, and the Near-Comeback Became the Story Being Sold",
+      "zh-CN": "曼联 2 比 3 输了，“差一点追平”成了被贩售的故事",
+      "zh-TW": "曼聯 2 比 3 輸了，「差一點追平」成了被販售的故事"
     },
     "kicker": {
       "en": "LATEST",
@@ -1165,24 +1383,52 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Press release.- The epic clash between Arsenal and Manchester United at the Emirates Stadium ended in a 3-2 win for the home side, but the Red Devils kept the fans in suspense even after conceding two goals. Meanwhile, United’s biggest supporter, Conor...",
-      "zh-TW": "Press release.- The epic clash between Arsenal and Manchester United at the Emirates Stadium ended in a 3-2 win for the home side, but the Red Devils kept the fans in suspense even after conceding two goals. Meanwhile, United’s biggest supporter, Conor...",
-      "zh-CN": "Press release.- The epic clash between Arsenal and Manchester United at the Emirates Stadium ended in a 3-2 win for the home side, but the Red Devils kept the fans in suspense even after conceding two goals. Meanwhile, United’s biggest supporter, Conor..."
+      "en": "Arsenal beat Manchester United 3-2 at the Emirates on December 20, with Bruno Fernandes scoring twice as United chased the game late. A column on how a brand ambassador's faith narrative turns a defeat into promotional material.",
+      "zh-CN": "阿森纳 12 月 20 日在酋长球场以 3 比 2 击败曼联，布鲁诺·费尔南德斯梅开二度，曼联末段苦追。这篇专栏谈品牌大使的“相信到底”叙事，如何把一场败仗变成宣传素材。",
+      "zh-TW": "阿森納 12 月 20 日在酋長球場以 3 比 2 擊敗曼聯，布魯諾・費爾南德斯梅開二度，曼聯末段苦追。這篇專欄談品牌大使的「相信到底」敘事，如何把一場敗仗變成宣傳素材。"
     },
     "body": {
       "en": [
-        "Press release.- The epic clash between Arsenal and Manchester United at the Emirates Stadium ended in a 3-2 win for the home side, but the Red Devils kept the fans in suspense even after conceding two goals. Meanwhile, United’s biggest supporter, Conor McGregor, believed in the team right up until the final whistle. The match...",
+        "The final whistle at the Emirates settled the arithmetic and left the emotion conveniently unfinished. Arsenal had beaten Manchester United 3-2 on December 20, yet the closing stretch belonged to the losing side: a post struck, saves forced, pressure sustained until there was no time left to spend it. A defeat with a pulse is, for anyone selling a story around football, far more useful than a defeat that simply ends.",
+        "## Three goals conceded, two scored, one usable narrative",
+        "The match itself was lopsided before it was dramatic. Christos Tzolis and Piero Hincapié gave Arsenal a comfortable lead, and after the break Kai Havertz made it 3-1, with the league leaders apparently in control. Mauricio Pochettino's United then raised their tempo, pressed higher and attacked with something closer to conviction. Bruno Fernandes scored twice, first from the penalty spot and then from a Marcus Rashford cross. Diogo Dalot hit the post, David Raya was called on repeatedly, and still Arsenal held on.",
+        "Strip away the framing and that is a familiar Premier League script: a leading side manages a game, a trailing side risks more because it has less to protect, and the scoreboard narrows without changing hands. The comeback that fails is sport's most generous plot device, because it lets everyone keep the feeling of momentum while the points go elsewhere.",
+        "## How “believing to the end” does its work",
+        "Into that gap stepped Conor McGregor, presented in the campaign as United's biggest supporter and as an ambassador for 1xBet, urging people not to write the team off despite the difficult situation and jokes about relegation to the Championship. The message is carefully unfalsifiable. If United had equalised, belief would look prophetic; losing 3-2, belief merely looks loyal. Either way the ambassador's posture survives the result, which is precisely what an endorsement is designed to do.",
+        "There is also a sleight of hand in the timing. Faith declared before a match is a prediction and can be wrong; faith celebrated after a near-comeback is a mood, and moods cannot be graded. The campaign's closing flourish, noting a team approaching Christmas in 20th place for the first time since 1936, turns even that indignity into colour. The worse the table looks, the more romantic the refusal to look away becomes.",
+        "## Where the promotion meets the emotion",
+        "The commercial mechanism attached to the match was a No Risk Bet offer: users whose bets on the game were unsuccessful were entitled to a refund of the amount as a free bet, within a specified limit. Read plainly, that is not the removal of risk but its conversion into another bet, with conditions attached. The emotional copy says an unsuccessful outcome need not mean the end of the story; the terms say the story continues inside the same product. Those two sentences are the same sentence wearing different clothes.",
+        "None of this makes the football less real. Fernandes' two goals, Dalot's post and Raya's saves happened, and United's second-half urgency was genuine. But readers should notice how quickly a match report becomes a parable about never giving up, and how neatly that parable points back to a promotion. Believing until the final whistle is a fine way to watch a team. It is a poor reason, on its own, to place the next bet.",
         "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/1xbet-conor-mcgregor-manchester-united-promo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
       ],
       "zh-TW": [
-        "Press release.- The epic clash between Arsenal and Manchester United at the Emirates Stadium ended in a 3-2 win for the home side, but the Red Devils kept the fans in suspense even after conceding two goals. Meanwhile, United’s biggest supporter, Conor McGregor, believed in the team right up until the final whistle. The match...",
+        "酋長球場的終場哨聲把比分算清了，卻把情緒留得恰到好處地未完。阿森納在 12 月 20 日以 3 比 2 擊敗曼聯，但比賽最後一段屬於輸球的一方：中柱、逼出撲救、壓力持續到再也沒有時間可用。一場還有脈搏的敗仗，對任何想圍繞足球販售故事的人來說，都比一場乾脆結束的敗仗有用得多。",
+        "## 失三球、追兩球，與一個可用的敘事",
+        "比賽本身先是一邊倒，然後才戲劇化。Christos Tzolis 與 Piero Hincapié 為阿森納建立舒適領先，下半場 Kai Havertz 把比分改寫為 3 比 1，聯賽領頭羊看似牢牢掌控局面。Mauricio Pochettino 的曼聯隨後加快節奏、壓得更前，進攻終於帶著一點信念。布魯諾・費爾南德斯梅開二度，先是罰球命中，再接 Marcus Rashford 的傳中破門。Diogo Dalot 射中門柱，David Raya 多次被迫撲救，阿森納終究守住了勝果。",
+        "剝掉包裝，這其實是英超最熟悉的劇本：領先一方管理比賽，落後一方因為無可失去而冒更多險，比分收窄，卻沒有易手。失敗的逆轉是體育最慷慨的情節裝置，因為它讓所有人保留勢頭的感覺，而積分去了別處。",
+        "## 「相信到底」這句話，如何運作",
+        "走進這個縫隙的，是 Conor McGregor。他在這波宣傳中被塑造成曼聯最忠實的支持者，同時也是 1xBet 的品牌大使，呼籲人們不要因為處境艱難、以及外界拿降級英冠開玩笑，就把這支球隊一筆勾銷。這套訊息設計得難以被推翻：若曼聯追平，相信就顯得有先見之明；以 2 比 3 輸掉，相信不過顯得忠誠。無論哪種結果，大使的姿態都不受比分影響——而這正是代言被設計出來的目的。",
+        "時機上還有一手偷換。賽前宣示的信念是預測，可能出錯；差一點逆轉之後慶祝的信念是情緒，而情緒無法被打分。宣傳的收尾甚至把球隊自 1936 年以來首次以第 20 名迎接聖誕寫成點綴：排名越難看，拒絕移開目光就越浪漫。",
+        "## 優惠機制與情緒敘事的接縫",
+        "附在這場比賽上的商業機制，是一項名為 No Risk Bet 的優惠：投注該場賽事未成功的用戶，可在指定上限內以免費投注形式獲得退款。平實地讀，這不是消除風險，而是把風險轉換成另一注，並附帶條件。情緒文案說，不成功的結果不必是故事的結束；條款則說，故事在同一個產品裡繼續。這兩句話，其實是同一句話換了衣服。",
+        "這一切並不讓足球變得不真實。費爾南德斯的兩球、Dalot 的中柱、Raya 的撲救都發生了，曼聯下半場的迫切也是真的。但讀者值得留意：一篇比賽報導如何迅速變成「永不放棄」的寓言，而這則寓言又如何工整地指回一項優惠。相信到終場哨響，是看一支球隊的好方式；但僅憑這一點，它不是下下一注的好理由。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/1xbet-conor-mcgregor-manchester-united-promo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Press release.- The epic clash between Arsenal and Manchester United at the Emirates Stadium ended in a 3-2 win for the home side, but the Red Devils kept the fans in suspense even after conceding two goals. Meanwhile, United’s biggest supporter, Conor McGregor, believed in the team right up until the final whistle. The match...",
+        "酋长球场的终场哨声把比分算清了，却把情绪留得恰到好处地未完。阿森纳在 12 月 20 日以 3 比 2 击败曼联，但比赛最后一段属于输球的一方：中柱、逼出扑救、压力持续到再也没有时间可用。一场还有脉搏的败仗，对任何想围绕足球贩售故事的人来说，都比一场干脆结束的败仗有用得多。",
+        "## 失三球、追两球，与一个可用的叙事",
+        "比赛本身先是一边倒，然后才戏剧化。Christos Tzolis 与 Piero Hincapié 为阿森纳建立舒适领先，下半场 Kai Havertz 把比分改写为 3 比 1，联赛领头羊看似牢牢掌控局面。Mauricio Pochettino 的曼联随后加快节奏、压得更前，进攻终于带着一点信念。布鲁诺·费尔南德斯梅开二度，先是点球命中，再接 Marcus Rashford 的传中破门。Diogo Dalot 射中门柱，David Raya 多次被迫扑救，阿森纳终究守住了胜果。",
+        "剥掉包装，这其实是英超最熟悉的剧本：领先一方管理比赛，落后一方因为无可失去而冒更多险，比分收窄，却没有易手。失败的逆转是体育最慷慨的情节装置，因为它让所有人保留势头的感觉，而积分去了别处。",
+        "## “相信到底”这句话，如何运作",
+        "走进这个缝隙的，是 Conor McGregor。他在这波宣传中被塑造成曼联最忠实的支持者，同时也是 1xBet 的品牌大使，呼吁人们不要因为处境艰难、以及外界拿降级英冠开玩笑，就把这支球队一笔勾销。这套信息设计得难以被推翻：若曼联追平，相信就显得有先见之明；以 2 比 3 输掉，相信不过显得忠诚。无论哪种结果，大使的姿态都不受比分影响——而这正是代言被设计出来的目的。",
+        "时机上还有一手偷换。赛前宣示的信念是预测，可能出错；差一点逆转之后庆祝的信念是情绪，而情绪无法被打分。宣传的收尾甚至把球队自 1936 年以来首次以第 20 名迎接圣诞写成点缀：排名越难看，拒绝移开目光就越浪漫。",
+        "## 优惠机制与情绪叙事的接缝",
+        "附在这场比赛上的商业机制，是一项名为 No Risk Bet 的优惠：投注该场赛事未成功的用户，可在指定上限内以免费投注形式获得退款。平实地读，这不是消除风险，而是把风险转换成另一注，并附带条件。情绪文案说，不成功的结果不必是故事的结束；条款则说，故事在同一个产品里继续。这两句话，其实是同一句话换了衣服。",
+        "这一切并不让足球变得不真实。费尔南德斯的两球、Dalot 的中柱、Raya 的扑救都发生了，曼联下半场的迫切也是真的。但读者值得留意：一篇比赛报道如何迅速变成“永不放弃”的寓言，而这则寓言又如何工整地指回一项优惠。相信到终场哨响，是看一支球队的好方式；但仅凭这一点，它不是下下一注的好理由。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/1xbet-conor-mcgregor-manchester-united-promo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/8994432/"
   },
   {
     "slug": "mass-gambling-ad-culling-enters-bulgaria-s-state-gazette",
