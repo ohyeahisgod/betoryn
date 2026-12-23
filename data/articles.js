@@ -785,9 +785,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-23",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/6779136/pexels-photo-6779136.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/12/23/stake-serbia-paraguay/",
     "sourceName": "SBC News",
@@ -796,8 +796,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Stake adds Serbia and Paraguay to regulated market mission",
-      "zh-TW": "Stake adds Serbia and Paraguay to regulated market mission",
-      "zh-CN": "Stake adds Serbia and Paraguay to regulated market mission"
+      "zh-CN": "Stake 再拿塞尔维亚与巴拉圭牌照，2027 年还想进十五个市场",
+      "zh-TW": "Stake 再拿塞爾維亞與巴拉圭牌照，2027 年還想進十五個市場"
     },
     "kicker": {
       "en": "LATEST",
@@ -805,24 +805,55 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Stake has ambitious plans to secure licences in another 15 markets in 2027, according to the CEO of its parent company, Australian firm EasyGo. Ed Craven, EasyGo CEO, revealed on X earlier this week that the online sportsbook and casino has been granted...",
-      "zh-TW": "Stake has ambitious plans to secure licences in another 15 markets in 2027, according to the CEO of its parent company, Australian firm EasyGo. Ed Craven, EasyGo CEO, revealed on X earlier this week that the online sportsbook and casino has been granted...",
-      "zh-CN": "Stake has ambitious plans to secure licences in another 15 markets in 2027, according to the CEO of its parent company, Australian firm EasyGo. Ed Craven, EasyGo CEO, revealed on X earlier this week that the online sportsbook and casino has been granted..."
+      "en": "Serbia and Paraguay take Stake past ten licences, and parent EasyGo says another 15 markets are planned for 2027 — a sharp turn for a brand long associated with offshore crypto casino play.",
+      "zh-CN": "塞尔维亚与巴拉圭让 Stake 的牌照总数突破十张，母公司 EasyGo 更放话 2027 年还要再进十五个市场。对一个长期与离岸加密赌场画上等号的品牌来说，这是相当明确的转向。",
+      "zh-TW": "塞爾維亞與巴拉圭讓 Stake 的牌照總數突破十張，母公司 EasyGo 更放話 2027 年還要再進十五個市場。對一個長期與離岸加密賭場畫上等號的品牌來說，這是相當明確的轉向。"
     },
     "body": {
       "en": [
-        "Stake has ambitious plans to secure licences in another 15 markets in 2027, according to the CEO of its parent company, Australian firm EasyGo. Ed Craven, EasyGo CEO, revealed on X earlier this week that the online sportsbook and casino has been granted licences in Serbia and Paraguay. This brings the total number of licences […]",
+        "Fifteen more markets in a single year is Stake's ambition for 2027, and the latest two steps landed this week: licences in Serbia and Paraguay. For a brand that built its name offshore, the interesting part is not two new flags on the map but the pace at which the map is being redrawn.",
+        "Ed Craven, chief executive of Australian parent EasyGo, announced the licences on X on 20 December, saying the group was excited to bring Stake to more people and cement its position as, in his words, the world's leading betting brand. The approvals take the licence count past ten, with ten secured during 2026 alone, including Denmark, Argentina's Buenos Aires region and Canada's Alberta.",
+        "## Serbia and Paraguay push the count past ten",
+        "Serbia is the more visible launch. The stake.rs domain now appears on the Serbian regulator's list of approved betting companies, under a licence held by Belgrade-based Vuduvik D.O.O. That detail matters: a local licence holder, a local domain and a place on an official register are the furniture of regulated operation, a long way from the single offshore licence model on which Stake.com was built.",
+        "Paraguay, announced alongside Serbia, extends the same logic into South America, where Stake already holds a foothold through Buenos Aires. Together they show a pattern: smaller regulated markets entered one licence at a time, not a single global shopfront.",
+        "## From a Curaçao licence to local registers",
+        "The contrast with Stake's past is stark. Stake.com grew into one of the sector's biggest offshore names as a crypto casino under a Curaçao licence, gaining worldwide visibility as title sponsor of the Sauber Formula One team, which raced as Stake F1 Team KICK Sauber in 2024 and 2025. EasyGo's other main asset is streaming platform Kick.",
+        "Earlier attempts at local regulation were not smooth. A UK domain run through a white-label deal with Isle of Man company TGP Europe ended in February 2023, when the licence was surrendered amid controversy over a marketing campaign. In Brazil, Stake was among the biggest licence holders until President Lula da Silva abruptly banned online gaming in September 2026 — a sequence in which Stake was briefly the country's only legal operator. Both episodes carry the same lesson: a licence is not a trophy but a relationship with a regulator that can change the rules.",
+        "## Fifteen markets will test execution, not ambition",
+        "That is why the 2027 target deserves a cooler reading than the announcement invites. Each market brings its own tax rate, advertising rules, identity checks, payment requirements and responsible-gambling obligations, and a product that works under one licence rarely transfers unchanged to the next. Fifteen launches in twelve months means fifteen local teams or partners, fifteen compliance regimes and fifteen chances for a marketing misstep like the one that ended the UK experiment.",
+        "None of that makes the strategy wrong. Regulated markets offer payment access, advertising inventory and banking relationships grey-market operation cannot reliably provide, and they are where the industry's long-term value increasingly sits. But the number to watch through 2027 is not how many licences Stake collects; it is how many markets are still operating, compliant and commercially meaningful a year after launch. Serbia and Paraguay are the latest entries in that ledger — and the ledger is about to get much longer.",
         "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/sportsbook/2026/12/23/stake-serbia-paraguay/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
       ],
       "zh-TW": [
-        "Stake has ambitious plans to secure licences in another 15 markets in 2027, according to the CEO of its parent company, Australian firm EasyGo. Ed Craven, EasyGo CEO, revealed on X earlier this week that the online sportsbook and casino has been granted licences in Serbia and Paraguay. This brings the total number of licences […]",
+        "一年之內再進十五個市場，是 Stake 為 2027 年訂下的目標，而朝這個目標邁出的最新兩步在本週落定：塞爾維亞與巴拉圭的牌照先後到手。對一個靠離岸市場打響名號的品牌來說，值得看的不是地圖上多了兩面旗，而是這張地圖被重畫的速度。",
+        "澳洲母公司 EasyGo 的執行長 Ed Craven 本週在 X 上公布這兩張牌照，表示團隊很興奮能把 Stake 帶給更多人，並進一步鞏固其口中「全球領先博弈品牌」的地位。加上這兩張，公司的牌照總數已突破十張，光是 2026 年就拿下十張，包括丹麥、阿根廷的布宜諾斯艾利斯地區，以及加拿大亞伯達省。",
+        "## 塞爾維亞與巴拉圭把牌照數推過十張",
+        "兩個新市場裡，塞爾維亞的落地痕跡比較清楚。stake.rs 網域已經出現在塞爾維亞監管機構的核准博弈公司名單上，牌照由一家總部在貝爾格勒的公司 Vuduvik D.O.O 持有。這個細節比表面看起來重要：本地持牌公司、本地網域、在官方名冊上佔一個位置，正是受監管營運的基本配備，與 Stake.com 當年靠單一離岸牌照走天下的模式相去甚遠。",
+        "與塞爾維亞同時公布的巴拉圭，則把同一套邏輯延伸進南美洲——Stake 在布宜諾斯艾利斯已經有一個據點。兩張牌照呈現的是一種模式：逐一進入中小型受監管市場，而非單一全球門面。",
+        "## 從庫拉索牌照到各地監管名單",
+        "與 Stake 的過去對照，反差相當鮮明。Stake.com 是靠庫拉索牌照營運的加密賭場起家，長成業界最大的離岸品牌之一，並透過冠名 Sauber 一級方程式車隊取得全球能見度，該車隊在 2024 與 2025 年以 Stake F1 Team KICK Sauber 之名出賽。EasyGo 的另一項主要資產是串流平台 Kick。",
+        "早先幾次嘗試進入本地監管並不順利。透過曼島公司 TGP Europe 白牌協議營運的英國網域，在 2023 年 2 月因行銷活動爭議交回牌照而告終。在巴西，Stake 曾是最大的持牌業者之一，直到總統魯拉在 2026 年 9 月突然禁止線上博弈——過程中 Stake 甚至有幾天是全國唯一合法營運商。這兩段經歷指向同一個教訓：牌照不是獎盃，而是與監管機構的關係，而對方隨時可能改規則。",
+        "## 十五個新市場考驗的是落地速度",
+        "正因如此，2027 年的目標值得用比公告冷靜一點的眼光看。每個新市場都有自己的稅率、廣告規範、身分查核、支付要求與責任博弈義務，在一張牌照下行得通的產品，幾乎不可能原封不動搬到下一張。十二個月開十五個市場，意味著十五組本地團隊或合作夥伴、十五套合規制度，以及十五次重演英國那種行銷失誤的機會。",
+        "這不代表策略錯誤。受監管市場能提供灰色市場給不了的支付管道、廣告版位與銀行關係，產業的長期價值也越來越集中在這些地方。但 2027 年真正該盯的數字，不是 Stake 收集了幾張牌照，而是這些市場在開站一年後，還有多少仍在營運、合規且具商業意義。塞爾維亞與巴拉圭是這本帳上的最新兩筆，而這本帳即將變得長得多。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/sportsbook/2026/12/23/stake-serbia-paraguay/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Stake has ambitious plans to secure licences in another 15 markets in 2027, according to the CEO of its parent company, Australian firm EasyGo. Ed Craven, EasyGo CEO, revealed on X earlier this week that the online sportsbook and casino has been granted licences in Serbia and Paraguay. This brings the total number of licences […]",
+        "一年之内再进十五个市场，是 Stake 为 2027 年定下的目标，而朝这个目标迈出的最新两步在本周落定：塞尔维亚与巴拉圭的牌照先后到手。对一个靠离岸市场打响名号的品牌来说，值得看的不是地图上多了两面旗，而是这张地图被重画的速度。",
+        "澳大利亚母公司 EasyGo 的首席执行官 Ed Craven 本周在 X 上公布这两张牌照，表示团队很兴奋能把 Stake 带给更多人，并进一步巩固其口中“全球领先博彩品牌”的地位。加上这两张，公司的牌照总数已突破十张，光是 2026 年就拿下十张，包括丹麦、阿根廷的布宜诺斯艾利斯地区，以及加拿大阿尔伯塔省。",
+        "## 塞尔维亚与巴拉圭把牌照数推过十张",
+        "两个新市场里，塞尔维亚的落地痕迹比较清楚。stake.rs 域名已经出现在塞尔维亚监管机构的获批博彩公司名单上，牌照由一家总部在贝尔格莱德的公司 Vuduvik D.O.O 持有。这个细节比表面看起来重要：本地持牌公司、本地域名、在官方名册上占一个位置，正是受监管运营的基本配置，与 Stake.com 当年靠单一离岸牌照走天下的模式相去甚远。",
+        "与塞尔维亚同时公布的巴拉圭，则把同一套逻辑延伸进南美洲——Stake 在布宜诺斯艾利斯已经有一个据点。两张牌照呈现的是一种模式：逐一进入中小型受监管市场，而非单一全球门面。",
+        "## 从库拉索牌照到各地监管名单",
+        "与 Stake 的过去对照，反差相当鲜明。Stake.com 是靠库拉索牌照运营的加密赌场起家，长成业界最大的离岸品牌之一，并通过冠名 Sauber 一级方程式车队取得全球能见度，该车队在 2024 与 2025 年以 Stake F1 Team KICK Sauber 之名出赛。EasyGo 的另一项主要资产是流媒体平台 Kick。",
+        "早先几次尝试进入本地监管并不顺利。通过马恩岛公司 TGP Europe 白标协议运营的英国域名，在 2023 年 2 月因营销活动争议交回牌照而告终。在巴西，Stake 曾是最大的持牌运营商之一，直到总统卢拉在 2026 年 9 月突然禁止线上博彩——过程中 Stake 甚至有几天是全国唯一合法运营商。这两段经历指向同一个教训：牌照不是奖杯，而是与监管机构的关系，而对方随时可能改规则。",
+        "## 十五个新市场考验的是落地速度",
+        "正因如此，2027 年的目标值得用比公告冷静一点的眼光看。每个新市场都有自己的税率、广告规范、身份核查、支付要求与责任博彩义务，在一张牌照下行得通的产品，几乎不可能原封不动搬到下一张。十二个月开十五个市场，意味着十五组本地团队或合作伙伴、十五套合规制度，以及十五次重演英国那种营销失误的机会。",
+        "这不代表策略错误。受监管市场能提供灰色市场给不了的支付渠道、广告版位与银行关系，产业的长期价值也越来越集中在这些地方。但 2027 年真正该盯的数字，不是 Stake 收集了几张牌照，而是这些市场在开站一年后，还有多少仍在运营、合规且具商业意义。塞尔维亚与巴拉圭是这本账上的最新两笔，而这本账即将变得长得多。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/sportsbook/2026/12/23/stake-serbia-paraguay/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/6779136/"
   },
   {
     "slug": "william-hill-why-is-a-heritage-uk-bookmaker-heading-to-the-greek-sto",
@@ -830,9 +861,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-23",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/24643920/pexels-photo-24643920.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/33201830/pexels-photo-33201830.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://sbcnews.co.uk/featurednews/2026/12/23/william-hill-ballys-intralot-takeover/",
     "sourceName": "SBC News",
@@ -841,8 +872,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "William Hill: why is a heritage UK bookmaker heading to the Greek stock exchange?",
-      "zh-TW": "William Hill: why is a heritage UK bookmaker heading to the Greek stock exchange?",
-      "zh-CN": "William Hill: why is a heritage UK bookmaker heading to the Greek stock exchange?"
+      "zh-CN": "William Hill 的下一个东家在雅典上市：1 月 1 日换手、1 月 4 日离开伦敦市场",
+      "zh-TW": "William Hill 的下一個東家在雅典上市：1 月 1 日換手、1 月 4 日離開倫敦市場"
     },
     "kicker": {
       "en": "LATEST",
@@ -850,24 +881,58 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "On 1 January 2027, William Hill owner evoke will become part of the Greek-American firm Bally’s Intralot, and on 4 January its listing on the London Stock Exchange will end. By buying evoke, Bally’s Intralot is acquiring one of the biggest betting players on...",
-      "zh-TW": "On 1 January 2027, William Hill owner evoke will become part of the Greek-American firm Bally’s Intralot, and on 4 January its listing on the London Stock Exchange will end. By buying evoke, Bally’s Intralot is acquiring one of the biggest betting players on...",
-      "zh-CN": "On 1 January 2027, William Hill owner evoke will become part of the Greek-American firm Bally’s Intralot, and on 4 January its listing on the London Stock Exchange will end. By buying evoke, Bally’s Intralot is acquiring one of the biggest betting players on..."
+      "en": "On 1 January 2027 evoke becomes part of Greek-American Bally's Intralot, and its London listing ends on 4 January — the final step in a chain of takeovers that has carried William Hill from Birmingham to Athens.",
+      "zh-CN": "2027 年 1 月 1 日，William Hill 的母公司 evoke 将成为希腊与美国背景的 Bally's Intralot 一部分，伦敦上市地位则在 1 月 4 日终止。这是把这个老牌英国博彩品牌一路从伯明翰带到雅典的收购链的最后一步。",
+      "zh-TW": "2027 年 1 月 1 日，William Hill 的母公司 evoke 將成為希臘與美國背景的 Bally's Intralot 一部分，倫敦上市地位則在 1 月 4 日終止。這是把這個老牌英國博弈品牌一路從伯明罕帶到雅典的收購鏈的最後一步。"
     },
     "body": {
       "en": [
-        "On 1 January 2027, William Hill owner evoke will become part of the Greek-American firm Bally’s Intralot, and on 4 January its listing on the London Stock Exchange will end. By buying evoke, Bally’s Intralot is acquiring one of the biggest betting players on the British high street with a retail estate of over 1,000 […]",
+        "Two dates on the January calendar close the story. On 1 January 2027, evoke — owner of William Hill — becomes part of the Greek-American firm Bally's Intralot. On 4 January, evoke's London Stock Exchange listing ends. Punters entering one of the more than 1,000 William Hill shops on British high streets will see nothing change that week; on paper, a heritage betting brand completes its move into a Greek-listed group.",
+        "This is not a deal just announced. Bally's Intralot tabled its £243.1m bid for evoke in June 2026 after months of speculation. January brings completion: a takeover chain running most of a decade reaches its end, and William Hill changes hands for the third time this decade.",
+        "## 1 January a new owner, 4 January off the London market",
+        "Alongside the retail estate, Bally's Intralot acquires William Hill Online and evoke's other brands. The buyer is a recent creation: Greek lottery-technology firm Intralot, listed in Athens since 1999, effectively merged with America's Bally's Corporation in July 2025, acquiring its international interactive business while Bally's took a majority stake. The combination completed that October under chief executive Robeson Reeves; Bally's brings 19 US casinos to the group.",
+        "An estate built over generations now sits in a group listed in Athens, rooted in lottery technology, with casinos in America.",
+        "## From Birmingham streets to Caesars to 888",
+        "The business began pre-war, when founder William Hill worked as a Birmingham bookmaker while gambling was largely confined to racecourses and private clubs. The Betting and Gaming Act 1960 liberalised the trade; by the late 1960s the firm was building the high-street presence that made it one of Britain's biggest retail betting brands. It listed in London in 2002, having launched online sports betting in 1998 and a casino in 2000.",
+        "The modern ownership chain started across the Atlantic. After the US Supreme Court repealed the federal ban known as PASPA in 2018, William Hill's American operations — licensed in Nevada since 2012 — made it a target. Caesars Entertainment bid £2.9bn in 2020, completed on 22 April 2021, then sought a buyer for everything outside the US. That September, 888 Holdings agreed to buy the non-US business for £2.2bn. The 888 group, founded in Antigua in 1997 and London-listed since 2005, rebranded as evoke in 2024, carrying considerable purchase debt with it.",
+        "## £243.1m buys scale under a debt shadow",
+        "That debt leads to Athens. Evoke struggled for years with roughly £1.8bn owed from the William Hill takeover. When the Chancellor raised online gaming tax to 40% from April 2026, pressure intensified, and in December 2025 evoke launched a strategic review including a possible sale of assets or the whole group.",
+        "The June 2026 bid priced the outcome: 52p per share, a 138% premium on the 21.9p traded when the review began, yet only about 11% of the £2.2bn paid for William Hill five years earlier. Both numbers are true at once — generous to shareholders who had watched value drain away, a fraction of what the same estate cost at the market's top.",
+        "What Bally's Intralot does with a thousand British shops is now the open question. January settles ownership, not how an Athens lottery-technology group and a Rhode Island casino operator will run a Birmingham-born bookmaker. That answer will be written on the high street.",
         "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/featurednews/2026/12/23/william-hill-ballys-intralot-takeover/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
       ],
       "zh-TW": [
-        "On 1 January 2027, William Hill owner evoke will become part of the Greek-American firm Bally’s Intralot, and on 4 January its listing on the London Stock Exchange will end. By buying evoke, Bally’s Intralot is acquiring one of the biggest betting players on the British high street with a retail estate of over 1,000 […]",
+        "一月日曆上的兩個日期，為這段故事畫下句點。2027 年 1 月 1 日，William Hill 的母公司 evoke 將成為希臘與美國背景的 Bally's Intralot 一部分；1 月 4 日，evoke 在倫敦證券交易所的上市地位終止。走進英國街頭一千多家 William Hill 店面之一的玩家，那一週不會看到任何變化；但在紙面上，這個老牌品牌正式完成進入希臘上市集團的旅程。",
+        "這不是剛宣布的交易。Bally's Intralot 早在 2026 年 6 月、經過數月傳聞後就提出以 2.431 億英鎊收購 evoke。一月帶來的是交割完成：延續大半個十年的收購鏈走到終點，William Hill 本十年第三度易主。",
+        "## 1 月 1 日換東家，1 月 4 日離開倫敦市場",
+        "除了實體店面網絡，Bally's Intralot 也取得 William Hill Online 與 evoke 的其他品牌。買方本身是近年的產物：1999 年起在雅典上市的希臘樂透技術公司 Intralot，2025 年 7 月與美國 Bally's Corporation 實質合併，取得其國際線上業務，Bally's 則持有多數股權。合併同年 10 月完成，由 Robeson Reeves 任執行長，Bally's 也帶來美國十九家賭場。",
+        "幾代人累積的英國街頭版圖，如今落入雅典上市、根源是樂透技術、賭場在美國的集團。",
+        "## 從伯明罕街頭到凱撒，再到 888",
+        "這門生意始於戰前，創辦人 William Hill 在伯明罕當莊家，當時博弈大體限於賽馬場與私人俱樂部。1960 年《博弈法》鬆綁行業後，公司在 1960 年代末建立起街頭版圖，成為英國最大零售博弈品牌之一；1998 年推出線上體育博弈、2000 年推出賭場，2002 年在倫敦上市。",
+        "現代股權鏈從大西洋彼岸開始。美國最高法院 2018 年廢除聯邦禁令 PASPA 後，William Hill 自 2012 年持有內華達牌照的美國業務成了獵物。凱撒娛樂 2020 年出價 29 億英鎊，2021 年 4 月 22 日完成收購，隨即出售美國以外資產；同年 9 月，888 Holdings 以 22 億英鎊買下非美國業務。1997 年在安地卡成立、2005 年起倫敦上市的 888，2024 年改名 evoke，並帶著收購留下的可觀債務。",
+        "## 2.431 億英鎊買下的是債務陰影下的規模",
+        "那筆債務正是通往雅典的線索。evoke 多年被收購 William Hill 留下的約 18 億英鎊債務壓著；英國線上博弈稅率自 2026 年 4 月起提高到 40% 後壓力更甚，evoke 於 2025 年 12 月啟動策略檢討，選項包括出售資產或整個集團。",
+        "2026 年 6 月的出價為結果定價：每股 52 便士，比檢討啟動時的 21.9 便士溢價 138%，卻只有五年前買下 William Hill 所付 22 億英鎊的約 11%。兩個數字同時成立——對看著價值流失的股東算大方，對同一批資產在市場高點的價格而言只是零頭。",
+        "Bally's Intralot 如何經營這一千家英國店面仍是懸念。一月只決定歸屬，答案會寫在英國街頭，而非交割公告裡。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/featurednews/2026/12/23/william-hill-ballys-intralot-takeover/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "On 1 January 2027, William Hill owner evoke will become part of the Greek-American firm Bally’s Intralot, and on 4 January its listing on the London Stock Exchange will end. By buying evoke, Bally’s Intralot is acquiring one of the biggest betting players on the British high street with a retail estate of over 1,000 […]",
+        "一月日历上的两个日期，为这段故事画下句点。2027 年 1 月 1 日，William Hill 的母公司 evoke 将成为希腊与美国背景的 Bally's Intralot 一部分；1 月 4 日，evoke 在伦敦证券交易所的上市地位终止。走进英国街头一千多家 William Hill 门店之一的玩家，那一周不会看到任何变化；但在纸面上，这个老牌品牌正式完成进入希腊上市集团的旅程。",
+        "这不是刚宣布的交易。Bally's Intralot 早在 2026 年 6 月、经过数月传闻后就提出以 2.431 亿英镑收购 evoke。一月带来的是交割完成：延续大半个十年的收购链走到终点，William Hill 本十年第三度易主。",
+        "## 1 月 1 日换东家，1 月 4 日离开伦敦市场",
+        "除了实体门店网络，Bally's Intralot 也取得 William Hill Online 与 evoke 的其他品牌。买方本身是近年的产物：1999 年起在雅典上市的希腊彩票技术公司 Intralot，2025 年 7 月与美国 Bally's Corporation 实质合并，取得其国际线上业务，Bally's 则持有多数股权。合并同年 10 月完成，由 Robeson Reeves 任首席执行官，Bally's 也带来美国十九家赌场。",
+        "几代人积累的英国街头版图，如今落入雅典上市、根源是彩票技术、赌场在美国的集团。",
+        "## 从伯明翰街头到凯撒，再到 888",
+        "这门生意始于战前，创始人 William Hill 在伯明翰当庄家，当时博彩大体限于赛马场与私人俱乐部。1960 年《博彩法》松绑行业后，公司在 1960 年代末建立起街头版图，成为英国最大零售博彩品牌之一；1998 年推出线上体育博彩、2000 年推出赌场，2002 年在伦敦上市。",
+        "现代股权链从大西洋彼岸开始。美国最高法院 2018 年废除联邦禁令 PASPA 后，William Hill 自 2012 年持有内华达牌照的美国业务成了猎物。凯撒娱乐 2020 年出价 29 亿英镑，2021 年 4 月 22 日完成收购，随即出售美国以外资产；同年 9 月，888 Holdings 以 22 亿英镑买下非美国业务。1997 年在安提瓜成立、2005 年起伦敦上市的 888，2024 年改名 evoke，并带着收购留下的可观债务。",
+        "## 2.431 亿英镑买下的是债务阴影下的规模",
+        "那笔债务正是通往雅典的线索。evoke 多年被收购 William Hill 留下的约 18 亿英镑债务压着；英国线上博彩税率自 2026 年 4 月起提高到 40% 后压力更甚，evoke 于 2025 年 12 月启动战略评估，选项包括出售资产或整个集团。",
+        "2026 年 6 月的出价为结果定价：每股 52 便士，比评估启动时的 21.9 便士溢价 138%，却只有五年前买下 William Hill 所付 22 亿英镑的约 11%。两个数字同时成立——对看着价值流失的股东算大方，对同一批资产在市场高点的价格而言只是零头。",
+        "Bally's Intralot 如何经营这一千家英国门店仍是悬念。一月只决定归属，答案会写在英国街头，而非交割公告里。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/featurednews/2026/12/23/william-hill-ballys-intralot-takeover/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/33201830/"
   },
   {
     "slug": "uk-minister-gives-little-away-on-illegal-gambling-payments-clampdown",
@@ -875,9 +940,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-23",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/7594177/pexels-photo-7594177.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/27253900/pexels-photo-27253900.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://sbcnews.co.uk/social-responsibility/2026/12/23/uk-gambling-minister-answers/",
     "sourceName": "SBC News",
@@ -886,8 +951,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "UK Minister gives little away on illegal gambling payments clampdown",
-      "zh-TW": "UK Minister gives little away on illegal gambling payments clampdown",
-      "zh-CN": "UK Minister gives little away on illegal gambling payments clampdown"
+      "zh-CN": "两个问题、同一段答案：英国博彩大臣对非法博彩支付只字未提",
+      "zh-TW": "兩個問題、同一段答案：英國博弈大臣對非法博弈支付隻字未提"
     },
     "kicker": {
       "en": "LATEST",
@@ -895,24 +960,55 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "The UK’s Gambling Minister has reiterated government support for banks offering tools like gambling blocks and cool-off periods, but has not elaborated on whether any further work will be done to link gambling harm prevention and financial services. Vicky...",
-      "zh-TW": "The UK’s Gambling Minister has reiterated government support for banks offering tools like gambling blocks and cool-off periods, but has not elaborated on whether any further work will be done to link gambling harm prevention and financial services. Vicky...",
-      "zh-CN": "The UK’s Gambling Minister has reiterated government support for banks offering tools like gambling blocks and cool-off periods, but has not elaborated on whether any further work will be done to link gambling harm prevention and financial services. Vicky..."
+      "en": "Vicky Foxcroft used the same answer twice when pressed on gambling blocks and talks with the financial regulator, leaving the question of payments to illegal operators untouched.",
+      "zh-CN": "英国博彩大臣 Vicky Foxcroft 被追问博彩封锁工具与和金融监管机构的协商时，两次用了同一段答案，而非法运营商收款这个问题，完全没有被触及。",
+      "zh-TW": "英國博弈大臣 Vicky Foxcroft 被追問博弈封鎖工具與和金融監管機構的協商時，兩次用了同一段答案，而非法營運商收款這個問題，完全沒有被碰觸。"
     },
     "body": {
       "en": [
-        "The UK’s Gambling Minister has reiterated government support for banks offering tools like gambling blocks and cool-off periods, but has not elaborated on whether any further work will be done to link gambling harm prevention and financial services. Vicky Foxcroft twice used the same answer for similar parliamentary questions, which were both posed to her […]",
+        "The same answer, word for word, twice. That is how UK Gambling Minister Vicky Foxcroft responded to two parliamentary questions about gambling payment blocks — and the repetition is itself the news, because the questions were not the same, and the harder one went unanswered.",
+        "Both came from Sammy Wilson of the Democratic Unionist Party. The first asked whether minimum standards — longer cooling-off periods, opt-in alerts to a trusted person — should apply when a customer removes a gambling block. The second asked what talks with the Financial Conduct Authority and banks had made blocks easier to find, activate and use consistently.",
+        "## Wilson asked two things; the answer covered one",
+        "To both, Foxcroft replied that most retail bank accounts and a growing number of payment providers offer opt-in gambling blocks, that the government welcomes these tools and efforts to make them more customisable, and that the FCA had highlighted such blocks as good practice in its 2025 publication on customers in vulnerable circumstances. Effective safeguards when customers remove blocks matter, she added, and firms should keep strengthening protections.",
+        "Against the questions, the gaps are plain. Minimum standards were neither endorsed nor rejected, only encouraged in general terms. Talks with the FCA were not described at all. Illegal gambling payments were not mentioned, and whether further work will link harm prevention with financial services was left open.",
+        "## Bank blocks stop licensed sites, not renamed payees",
+        "The tools themselves are real. Many UK banks let customers block or limit payments to gambling operators, and GamCare lists banks imposing a cool-off period before a block can be lifted; Monzo's can run from 48 hours to a year. For a customer putting distance between an impulse and a deposit at a licensed site, that friction can matter.",
+        "The blind spot is the black market. Automated blocks rely on merchant category codes, and offshore operators are often not labelled as gambling providers, so payment firms cannot tell where money is going. Crypto is among illegal sites' most prevalent payment methods, its anonymity potentially masking financial vulnerability, but debit, credit and online banking payments are also accepted at scale. A 2025 study by gambling-harms charity Deal Me Out found roughly £10m deposited into illegal gambling by around 1,600 British consumers — a sample hinting at a flow nobody is blocking.",
+        "## A £26m taskforce still owes a progress report",
+        "The government is not without machinery. An Illegal Gambling Taskforce has been created with £26m of funding over three years, and Foxcroft updated Parliament on its work last week in response to Liberal Democrat MP Daisy Cooper, saying a progress update would be published shortly and citing achievements including a reduction in \"Not on Gamstop\" adverts and an improved process for reporting illegal payments to the Gambling Commission.",
+        "That makes the silence in the Wilson answers harder to read as mere caution. A taskforce exists, money is committed, and the minister can point to early wins — yet asked directly about the payment rails illegal operators depend on, she offered a paragraph about bank blocks, pasted twice. Licensed operators and harm-prevention groups are left guessing how much progress is being made against sites that ignore every safeguard she praised. Until the promised update appears, the most informative document in this exchange remains the question asked twice and answered neither time.",
         "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/social-responsibility/2026/12/23/uk-gambling-minister-answers/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
       ],
       "zh-TW": [
-        "The UK’s Gambling Minister has reiterated government support for banks offering tools like gambling blocks and cool-off periods, but has not elaborated on whether any further work will be done to link gambling harm prevention and financial services. Vicky Foxcroft twice used the same answer for similar parliamentary questions, which were both posed to her […]",
+        "同一段答案，一字不差，用了兩次。這是英國博弈大臣 Vicky Foxcroft 回應兩道關於博弈支付封鎖的國會質詢的方式——而重複本身就是新聞，因為兩道問題並不相同，比較難的那一道，始終沒有得到回答。",
+        "兩道問題都來自民主統一黨的 Sammy Wilson。第一道問：客戶解除博弈交易封鎖時，是否應適用最低標準，例如更長的冷靜期、以及可選擇通知一位信任人士的提醒。第二道問：政府與金融行為監管局及銀行業談了什麼，要讓這些封鎖工具更容易被找到、啟用，並在不同支付產品間一致運作。",
+        "## 威爾森問了兩件事，答案只涵蓋一件",
+        "對兩道問題，Foxcroft 的回覆都是：多數零售銀行帳戶與越來越多支付業者已提供可選擇開啟的博弈封鎖，政府樂見這些工具以及讓它們更能客製化的努力，金融行為監管局也在 2025 年關於為弱勢處境客戶帶來良好結果的出版物中，把博弈交易封鎖列為良好做法。她補充，政府理解客戶解除封鎖時有效防護的重要性，並鼓勵業者持續強化保護。",
+        "對照問題，缺口一目了然：最低標準未被支持也未被否決，只是籠統「鼓勵」；與金融行為監管局的協商完全未被描述；非法博弈支付隻字未提，危害防制與金融服務是否進一步連結也懸而未決。",
+        "## 銀行封鎖擋得住持牌網站，擋不住改名的收款方",
+        "工具本身是真的。許多英國銀行讓客戶封鎖或限制對博弈營運商的付款，慈善組織 GamCare 也列出在解除封鎖前設有冷靜期的銀行。以 Monzo 為例，冷靜期可從 48 小時到一年。對想在衝動與持牌網站存款之間拉開距離的客戶來說，這點摩擦確實可能有用。",
+        "盲點在黑市。自動封鎖靠的是商家類別代碼，而離岸營運商往往根本不被標記為博弈業者，支付公司無從知道錢流向何處。加密貨幣是非法網站最常見的支付方式之一，其匿名性可能掩蓋財務脆弱性；但一般的金融卡、信用卡與網路銀行付款也被大量接受。博弈危害慈善組織 Deal Me Out 2025 年的一項研究發現，約 1,600 名英國消費者就向非法博弈存入了約 1,000 萬英鎊——這個樣本暗示了那股沒人擋得住的資金流有多大。",
+        "## 2,600 萬英鎊的工作小組還欠一份進度交代",
+        "政府並非沒有機制。一個打擊非法博弈的工作小組已經成立，三年經費 2,600 萬英鎊；Foxcroft 上週回應自由民主黨議員 Daisy Cooper 時也向國會報告其工作，表示進度更新即將公布，並列舉成果，包括「Not on Gamstop」廣告減少、向博弈委員會舉報非法支付的流程改善。",
+        "正因如此，威爾森質詢中的沉默更難被理解為單純謹慎。工作小組存在，錢也撥了，大臣本人還能指出早期成果——但當被直接問到非法營運商賴以維生的支付管道時，得到的回應是一段關於銀行封鎖的文字，貼了兩遍。持牌業者與危害防制團體只能猜測，對那些無視大臣所稱讚的每一道防護的網站，政府到底取得了多少進展。在承諾的進度更新出爐之前，這場交鋒中最有資訊量的文件，仍是那道被問了兩次、兩次都沒被回答的問題。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/social-responsibility/2026/12/23/uk-gambling-minister-answers/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "The UK’s Gambling Minister has reiterated government support for banks offering tools like gambling blocks and cool-off periods, but has not elaborated on whether any further work will be done to link gambling harm prevention and financial services. Vicky Foxcroft twice used the same answer for similar parliamentary questions, which were both posed to her […]",
+        "同一段答案，一字不差，用了两次。这是英国博彩大臣 Vicky Foxcroft 回应两道关于博彩支付封锁的议会质询的方式——而重复本身就是新闻，因为两道问题并不相同，比较难的那一道，始终没有得到回答。",
+        "两道问题都来自民主统一党的 Sammy Wilson。第一道问：客户解除博彩交易封锁时，是否应适用最低标准，例如更长的冷静期、以及可选择通知一位信任人士的提醒。第二道问：政府与金融行为监管局及银行业谈了什么，要让这些封锁工具更容易被找到、启用，并在不同支付产品间一致运作。",
+        "## 威尔森问了两件事，答案只涵盖一件",
+        "对两道问题，Foxcroft 的回复都是：多数零售银行账户与越来越多支付机构已提供可选择开启的博彩封锁，政府乐见这些工具以及让它们更能定制化的努力，金融行为监管局也在 2025 年关于为弱势处境客户带来良好结果的出版物中，把博彩交易封锁列为良好做法。她补充，政府理解客户解除封锁时有效防护的重要性，并鼓励机构持续强化保护。",
+        "对照问题，缺口一目了然：最低标准未被支持也未被否决，只是笼统“鼓励”；与金融行为监管局的协商完全未被描述；非法博彩支付只字未提，危害防治与金融服务是否进一步连接也悬而未决。",
+        "## 银行封锁挡得住持牌网站，挡不住改名的收款方",
+        "工具本身是真的。许多英国银行让客户封锁或限制对博彩运营商的付款，慈善组织 GamCare 也列出在解除封锁前设有冷静期的银行。以 Monzo 为例，冷静期可从 48 小时到一年。对想在冲动与持牌网站存款之间拉开距离的客户来说，这点摩擦确实可能有用。",
+        "盲点在黑市。自动封锁靠的是商户类别代码，而离岸运营商往往根本不被标记为博彩机构，支付公司无从知道钱流向何处。加密货币是非法网站最常见的支付方式之一，其匿名性可能掩盖财务脆弱性；但一般的借记卡、信用卡与网上银行付款也被大量接受。博彩危害慈善组织 Deal Me Out 2025 年的一项研究发现，约 1,600 名英国消费者就向非法博彩存入了约 1,000 万英镑——这个样本暗示了那股没人挡得住的资金流有多大。",
+        "## 2,600 万英镑的工作组还欠一份进度交代",
+        "政府并非没有机制。一个打击非法博彩的工作组已经成立，三年经费 2,600 万英镑；Foxcroft 上周回应自由民主党议员 Daisy Cooper 时也向议会报告其工作，表示进度更新即将公布，并列举成果，包括“Not on Gamstop”广告减少、向博彩委员会举报非法支付的流程改善。",
+        "正因如此，威尔森质询中的沉默更难被理解为单纯谨慎。工作组存在，钱也拨了，大臣本人还能指出早期成果——但当被直接问到非法运营商赖以维生的支付渠道时，得到的回应是一段关于银行封锁的文字，贴了两遍。持牌运营商与危害防治团体只能猜测，对那些无视大臣所称赞的每一道防护的网站，政府到底取得了多少进展。在承诺的进度更新出炉之前，这场交锋中最有信息量的文件，仍是那道被问了两次、两次都没被回答的问题。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/social-responsibility/2026/12/23/uk-gambling-minister-answers/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/27253900/"
   },
   {
     "slug": "english-players-top-test-rankings-for-first-time-in-67-years",
@@ -920,9 +1016,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-23",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/5900186/pexels-photo-5900186.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/9828070/pexels-photo-9828070.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/cricket/articles/ck3rrl0jv0e3o",
     "sourceName": "BBC Sport",
@@ -931,8 +1027,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "English players top Test rankings for first time in 67 years",
-      "zh-TW": "English players top Test rankings for first time in 67 years",
-      "zh-CN": "English players top Test rankings for first time in 67 years"
+      "zh-CN": "时隔67年 英格兰球员同时登顶测试赛击球与投球排名",
+      "zh-TW": "睽違67年 英格蘭球員同時登頂測試賽打擊與投球排名"
     },
     "kicker": {
       "en": "LATEST",
@@ -941,23 +1037,54 @@ window.ARTICLES_DATA = [
     },
     "excerpt": {
       "en": "Joe Root and Ollie Robinson rise to the top of the Test batting and bowling rankings, respectively, marking the first time England have players atop both standings in red-ball cricket for 67 years.",
-      "zh-TW": "Joe Root and Ollie Robinson rise to the top of the Test batting and bowling rankings, respectively, marking the first time England have players atop both standings in red-ball cricket for 67 years.",
-      "zh-CN": "Joe Root and Ollie Robinson rise to the top of the Test batting and bowling rankings, respectively, marking the first time England have players atop both standings in red-ball cricket for 67 years."
+      "zh-CN": "Joe Root 与 Ollie Robinson 分别登上测试赛击球与投球排名第一，英格兰球员同时占据两张榜首，是67年来头一遭。",
+      "zh-TW": "Joe Root 與 Ollie Robinson 分別登上測試賽打擊與投球排名第一，英格蘭球員同時佔據兩張榜首，是67年來頭一遭。"
     },
     "body": {
       "en": [
-        "Joe Root and Ollie Robinson rise to the top of the Test batting and bowling rankings, respectively, marking the first time England have players atop both standings in red-ball cricket for 67 years.",
+        "Two lists, one country. The latest Test rankings put an England player atop the batting chart and another atop the bowling chart, a double not managed since June 1959. Joe Root is back at No.1 among batters; Ollie Robinson leads the bowlers for the first time. Between Peter May and Tony Lock, the last English pair to hold both spots, and this week lies a 67-year gap.",
+        "The trigger was one match: England's 218-run win over South Africa in Johannesburg, the series opener and Stephen Fleming's first game as coach. Rankings reward concentrated impact, and both men shaped the result in the discipline the table measures.",
+        "## Root's 148 not out settles an argument with his own team-mate",
+        "Root's unbeaten 148 in the second innings, his 42nd Test century, lifted him past team-mate Harry Brook into first place. It is the 11th time the 35-year-old captain has held the top batting ranking, first reached in August 2015. He is also the oldest No.1 batter since Kumar Sangakkara in December 2014: not a young player riding one hot series, but a veteran whose output has survived several rebuilds.",
+        "That Brook was the man displaced matters for reading the table. England having the top two batters in the world, even briefly, points to a top order producing heavily at the same time, rather than one star carrying a fragile line-up. Rankings can flatter, but they rarely invent that kind of depth out of nothing. It also gives Fleming's new regime an early marker: a win built on its two most experienced players performing at their ceiling, in the same match, away from home.",
+        "## Robinson's five wickets complete a long road back",
+        "Robinson took five wickets in Johannesburg and moved past Mitchell Starc and Marco Jansen to the bowling summit, with a career-best rating. He is the first England bowler to top the rankings since James Anderson in March 2023. Unbeaten knocks of 47 and 20 also pushed him up nine places to fifth among all-rounders.",
+        "Since returning to the side, Robinson has taken 33 wickets in five Tests at an average of 11.00. Such averages do not last, but a ranking built on recent, weighted performances will always crown the bowler in the middle of such a run. The question the table cannot answer is durability, the recurring issue of his career.",
+        "## What a 67-year gap really measures",
+        "Reading the double as a statement about England's standing is tempting, and partly fair: beating the World Test Championship pacesetters away from home, with the captain making a century and the spearhead taking five wickets, is substantial. But rankings are a snapshot, not a trophy. Root has been overtaken ten times before; Robinson's hold will be tested when Starc plays again.",
+        "Still, snapshots have their own honesty. For one week, the best Test batter and the best Test bowler in the world, by the measure the sport itself uses, both wear England whites. The last time that sentence was true, May and Lock were the names. That is the company Root and Robinson now keep, however long the tables keep them there.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/cricket/articles/ck3rrl0jv0e3o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Joe Root and Ollie Robinson rise to the top of the Test batting and bowling rankings, respectively, marking the first time England have players atop both standings in red-ball cricket for 67 years.",
+        "兩張排行榜，一個國家。最新公布的測試賽排名中，打擊榜首與投球榜首同時寫著英格蘭球員的名字，這是自1959年6月以來未曾出現的畫面。Joe Root 重返打擊排名第一，Ollie Robinson 則是生涯首度登上投球榜首。上一次做到這件事的英格蘭組合是 Peter May 與 Tony Lock；中間隔著67年。",
+        "引爆點是同一場比賽：英格蘭在約翰尼斯堡以218分之差擊敗南非，拿下系列賽首戰，也是新任教練 Stephen Fleming 執教的第一場比賽。兩人恰好都在榜單衡量的環節決定了勝負。",
+        "## 148分不敗出局 Root 超越的是自己隊友",
+        "Root 第二局的148分不敗出局，是他生涯第42支測試賽百分，也讓他超越隊友 Harry Brook，回到打擊榜首。這是35歲的隊長第11次站上這個位置，他第一次登頂是在2015年8月。他同時是自2014年12月 Kumar Sangakkara 以來，年紀最大的打擊排名第一；這個對照把成就的性質說得很清楚：這不是年輕球員靠一個火熱系列賽衝上來，而是一名老將在身邊陣容幾度重建之後，產出依然站在最高點。",
+        "被他超越的人是 Brook，這一點對解讀榜單很重要。英格蘭一時包辦世界前兩名打者，顯示的是打線前端同時大量得分，而不是靠單一明星撐起脆弱的陣容。",
+        "## 五個三柱門 Robinson 走完漫長的回歸路",
+        "Robinson 在約翰尼斯堡一戰拿下五個三柱門，超越 Mitchell Starc 與 Marco Jansen 登上投球榜首，評分也創下生涯新高。他是自2023年3月 James Anderson 以來，第一位站上投球排名第一的英格蘭投手。他在打擊端兩局分別以47分與20分不敗出局，也讓他在全能球員排名上升九位、來到第五。",
+        "更長一段的數字解釋了這次跳升的來由。重返陣容之後，Robinson 五場測試賽拿下33個三柱門，平均每掉11.00分就換一個出局。一套以近期表現加權的排名制度，本來就會把冠冕交給正處於這種狀態的投手。榜單回答不了的問題是耐久度，而那正是他生涯反覆出現的課題。",
+        "## 67年的空白真正量出的是什麼",
+        "在客場擊敗世界測試錦標賽的領跑者，隊長打出一支百分、主力投手拿下五個三柱門，這是紮實的勝利。但排名是快照，不是獎盃。Root 之前十次站上榜首，也十次被超越；Robinson 的位置，則要等 Starc 再次出賽時才會受到真正的考驗。",
+        "不過，快照自有它的誠實。至少在這一週，依這項運動自己使用的標準，世界上最好的測試賽打者與最好的測試賽投手，穿的都是英格蘭的白色球衣。上一次這句話成立時，名字是 May 與 Lock。無論榜單讓他們停留多久，Root 與 Robinson 如今已經站在那樣的行列裡。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/ck3rrl0jv0e3o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Joe Root and Ollie Robinson rise to the top of the Test batting and bowling rankings, respectively, marking the first time England have players atop both standings in red-ball cricket for 67 years.",
+        "两张排行榜，一个国家。最新公布的测试赛排名中，击球榜首与投球榜首同时写着英格兰球员的名字，这是自1959年6月以来未曾出现的画面。Joe Root 重返击球排名第一，Ollie Robinson 则是生涯首度登上投球榜首。上一次做到这件事的英格兰组合是 Peter May 与 Tony Lock；中间隔着67年。",
+        "引爆点是同一场比赛：英格兰在约翰内斯堡以218分之差击败南非，拿下系列赛首战，也是新任教练 Stephen Fleming 执教的第一场比赛。两人恰好都在榜单衡量的环节决定了胜负。",
+        "## 148分不败出局 Root 超越的是自己队友",
+        "Root 第二局的148分不败出局，是他生涯第42支测试赛百分，也让他超越队友 Harry Brook，回到击球榜首。这是35岁的队长第11次站上这个位置，他第一次登顶是在2015年8月。他同时是自2014年12月 Kumar Sangakkara 以来，年龄最大的击球排名第一；这个对照把成就的性质说得很清楚：这不是年轻球员靠一个火热系列赛冲上来，而是一名老将在身边阵容几度重建之后，产出依然站在最高点。",
+        "被他超越的人是 Brook，这一点对解读榜单很重要。英格兰一时包办世界前两名击球手，显示的是击球线前端同时大量得分，而不是靠单一明星撑起脆弱的阵容。",
+        "## 五个三柱门 Robinson 走完漫长的回归路",
+        "Robinson 在约翰内斯堡一战拿下五个三柱门，超越 Mitchell Starc 与 Marco Jansen 登上投球榜首，评分也创下生涯新高。他是自2023年3月 James Anderson 以来，第一位站上投球排名第一的英格兰投手。他在击球端两局分别以47分与20分不败出局，也让他在全能球员排名上升九位、来到第五。",
+        "更长一段的数字解释了这次跳升的来由。重返阵容之后，Robinson 五场测试赛拿下33个三柱门，平均每丢11.00分就换一个出局。一套以近期表现加权的排名制度，本来就会把冠冕交给正处于这种状态的投手。榜单回答不了的问题是耐久度，而那正是他生涯反复出现的课题。",
+        "## 67年的空白真正量出的是什么",
+        "在客场击败世界测试锦标赛的领跑者，队长打出一支百分、主力投手拿下五个三柱门，这是扎实的胜利。但排名是快照，不是奖杯。Root 之前十次站上榜首，也十次被超越；Robinson 的位置，则要等 Starc 再次出赛时才会受到真正的考验。",
+        "不过，快照自有它的诚实。至少在这一周，依这项运动自己使用的标准，世界上最好的测试赛击球手与最好的测试赛投手，穿的都是英格兰的白色球衣。上一次这句话成立时，名字是 May 与 Lock。无论榜单让他们停留多久，Root 与 Robinson 如今已经站在那样的行列里。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/ck3rrl0jv0e3o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/9828070/"
   },
   {
     "slug": "what-happened-to-us-can-happen-today-man-utd-s-relegation-warning",
@@ -965,9 +1092,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-23",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/13179775/pexels-photo-13179775.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/1884574/pexels-photo-1884574.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o",
     "sourceName": "BBC Sport",
@@ -976,8 +1103,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "'What happened to us can happen today' - Man Utd's relegation warning",
-      "zh-TW": "'What happened to us can happen today' - Man Utd's relegation warning",
-      "zh-CN": "'What happened to us can happen today' - Man Utd's relegation warning"
+      "zh-CN": "“我们经历过的，今天也可能发生” 曼联降级警告来自1974年",
+      "zh-TW": "「我們經歷過的，今天也可能發生」 曼聯降級警告來自1974年"
     },
     "kicker": {
       "en": "LATEST",
@@ -986,23 +1113,54 @@ window.ARTICLES_DATA = [
     },
     "excerpt": {
       "en": "Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago.",
-      "zh-TW": "Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago.",
-      "zh-CN": "Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago."
+      "zh-CN": "经历过曼联1973-74赛季降级的 Sammy McIlroy，回望53年前那个赛季，并警告现在这支球队别以为不可能重演。",
+      "zh-TW": "經歷過曼聯1973-74賽季降級的 Sammy McIlroy，回望53年前那個球季，並警告現在這支球隊別以為不可能重演。"
     },
     "body": {
       "en": [
-        "Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago.",
+        "The scene Sammy McIlroy cannot shake is not a goal but a view. On 27 April 1974, at Old Trafford, Manchester United's players went up into the stand and looked out over the pitch and the supporters, taking in the fact that the club had been relegated. Six years earlier United had won the European Cup; now they were heading for the Second Division for the first time since 1937. McIlroy, then in the third of his 11 seasons at the club, still calls it the lowest point of his career.",
+        "Fifty-three years on, that memory is back in the present. United's 3-2 defeat at Arsenal means they will spend Christmas Day bottom of the Premier League, a position from which 30 of the previous 34 clubs have gone down. Captain Bruno Fernandes insisted relegation happens to other teams, not United. McIlroy's response, in essence, was that he once thought exactly the same.",
+        "## The afternoon Denis Law back-heeled United towards the drop",
+        "The defining image remains Denis Law, by then a Manchester City player, back-heeling the winner against his old club at Old Trafford. Law thought the goal had relegated United; before play could restart, fans came onto the pitch and Law walked straight down the tunnel. A third pitch invasion settled the afternoon into McIlroy's scene: players in the stand, staring at a ground that suddenly belonged to a second-tier club.",
+        "McIlroy made 419 appearances across 11 years from 1971 and played 29 league matches in the relegation season, finishing as top league scorer with six goals. That statistic explains the campaign: not a side swept aside weekly, but one that could not score.",
+        "## Fourteen clean sheets, nineteen blanks",
+        "Tommy Docherty's team kept 14 clean sheets in 1973-74 yet failed to score in 19 of 42 league games. They lost 16 matches by one goal, eight of them 1-0; their final five defeats all finished 1-0. By Boxing Day 1973, the joint-top league scorer was goalkeeper Alex Stepney, with two penalties. Defend well for months and still go down, if every narrow game breaks the same way.",
+        "McIlroy traces the roots to summer 1973, when Law and Bobby Charlton left as Docherty rebuilt. Goals and authority vanished together, and the new generation learned in public. His parallel with today is not tactical; it is the assumption inside a famous dressing room that stature itself is protection.",
+        "## Why the warning is aimed at the word \"impossible\"",
+        "United recovered quickly: straight back up as Second Division champions, third in the First Division in 1975-76, and an FA Cup final. McIlroy remembers the football that followed fondly, but does not romanticise relegation, and rejects the idea that modern finances make it impossible for a club of United's size, noting Tottenham struggled to stay up last season.",
+        "That is the core of his message to Fernandes and the current squad: saying it will not happen is the easy part, and the only evidence that counts is performance on the field. What happened to his team in 1973-74, he warns, can happen today, because the table does not check a club's history before it sorts the bottom three. The view from that stand in 1974 is what a warning looks like when it has already come true once.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago.",
+        "Sammy McIlroy 忘不掉的畫面不是一個進球，而是一個視角。1974年4月27日，在老特拉福德，曼聯球員走上看台，望著球場與底下的球迷。六年前，曼聯才贏下歐洲盃；如今他們要自1937年以來首度跌入乙級聯賽。當時正處於效力曼聯11個球季中第三年的 McIlroy，至今仍稱那是他生涯的最低點。",
+        "53年後，這段記憶被拉回了現在。曼聯以2比3輸給兵工廠，將在聖誕節當天墊底英超；而過去34支在聖誕節墊底的球隊，有30支最後降級。隊長 Bruno Fernandes 賽後堅稱，降級是別的球隊會遇到的事，不會發生在曼聯身上。McIlroy 的回應說穿了只有一句：他當年也是這樣想的。",
+        "## Denis Law 用腳後跟把老東家推向深淵的那個下午",
+        "那個春天最具代表性的畫面，至今仍是已轉投曼城的 Denis Law，在老特拉福德用腳後跟攻入致勝球，擊敗自己的老東家。Law 以為那個進球讓曼聯降了級；比賽還沒來得及重新開始，球迷已衝進場內，Law 則直接走回球員通道。第三度有人衝入球場後，場景定格：球員站在看台上，望著一座突然屬於乙級球隊的球場。",
+        "McIlroy 自1971年起效力曼聯11年，出賽419場，在降級球季踢了29場聯賽。他最後以6球成為球隊聯賽進球王。這個數字最能解釋那個球季：那不是一支每週被對手橫掃的球隊，而是一支進不了球的球隊。",
+        "## 14場零封，19場交白卷",
+        "Tommy Docherty 的球隊在1973-74賽季有14場零封，卻在42場聯賽中有19場一球未進。他們16場以一球之差落敗，其中8場是0比1，最後5場敗仗全是0比1。到1973年12月26日，球隊聯賽進球並列第一的，竟然是門將 Alex Stepney，他靠兩顆十二碼球上榜。靠防守撐幾個月，若膠著比賽總往同方向倒，還是會降級。",
+        "McIlroy 認為種子埋在1973年夏天：Docherty 試圖組建新球隊，Law 與 Bobby Charlton 同時離隊。進球與權威一起消失，新一代被迫邊踢邊學。他與今日對照的重點不在戰術，而在那種心態：一間名門更衣室裡的人，以為名氣本身就是一種保護。",
+        "## 這句警告針對的，是「不可能」三個字",
+        "曼聯確實很快就站了起來。他們隔季以乙級冠軍身分直接升回頂級聯賽，1975-76賽季拿下甲級第三並打進足總盃決賽。但他並不美化降級本身，也不同意現代足球的財力讓曼聯這種規模的球隊不可能降級；他指出，熱刺同樣是豪門，上季也差點保級失敗。",
+        "這正是他給 Fernandes 與現今陣容的核心訊息：說「不會發生」很容易，唯一算數的證據是場上的表現。他警告，1973-74賽季發生在他們身上的事，今天一樣可能發生，因為積分榜在排定降級區時，不會先查一間球會的歷史。1974年看台上那個視角，就是一句警告已經成真過一次的樣子。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago.",
+        "Sammy McIlroy 忘不掉的画面不是一个进球，而是一个视角。1974年4月27日，在老特拉福德，曼联球员走上看台，望着球场与底下的球迷。六年前，曼联才赢下欧洲冠军杯；如今他们要自1937年以来首度跌入乙级联赛。当时正处于效力曼联11个赛季中第三年的 McIlroy，至今仍称那是他生涯的最低点。",
+        "53年后，这段记忆被拉回了现在。曼联以2比3输给阿森纳，将在圣诞节当天垫底英超；而过去34支在圣诞节垫底的球队，有30支最后降级。队长 Bruno Fernandes 赛后坚称，降级是别的球队会遇到的事，不会发生在曼联身上。McIlroy 的回应说穿了只有一句：他当年也是这样想的。",
+        "## Denis Law 用脚后跟把老东家推向深渊的那个下午",
+        "那个春天最具代表性的画面，至今仍是已转投曼城的 Denis Law，在老特拉福德用脚后跟攻入制胜球，击败自己的老东家。Law 以为那个进球让曼联降了级；比赛还没来得及重新开始，球迷已冲进场内，Law 则直接走回球员通道。第三度有人冲入球场后，场景定格：球员站在看台上，望着一座突然属于乙级球队的球场。",
+        "McIlroy 自1971年起效力曼联11年，出场419次，在降级赛季踢了29场联赛。他最后以6球成为球队联赛射手王。这个数字最能解释那个赛季：那不是一支每周被对手横扫的球队，而是一支进不了球的球队。",
+        "## 14场零封，19场交白卷",
+        "Tommy Docherty 的球队在1973-74赛季有14场零封，却在42场联赛中有19场一球未进。他们16场以一球之差落败，其中8场是0比1，最后5场败仗全是0比1。到1973年12月26日，球队联赛进球并列第一的，竟然是门将 Alex Stepney，他靠两粒点球上榜。靠防守撑几个月，若胶着比赛总往同方向倒，还是会降级。",
+        "McIlroy 认为种子埋在1973年夏天：Docherty 试图组建新球队，Law 与 Bobby Charlton 同时离队。进球与权威一起消失，新一代被迫边踢边学。他与今日对照的重点不在战术，而在那种心态：一间豪门更衣室里的人，以为名气本身就是一种保护。",
+        "## 这句警告针对的，是“不可能”三个字",
+        "曼联确实很快就站了起来。他们隔季以乙级冠军身份直接升回顶级联赛，1975-76赛季拿下甲级第三并打进足总杯决赛。但他并不美化降级本身，也不同意现代足球的财力让曼联这种规模的球队不可能降级；他指出，热刺同样是豪门，上季也差点保级失败。",
+        "这正是他给 Fernandes 与现今阵容的核心信息：说“不会发生”很容易，唯一算数的证据是场上的表现。他警告，1973-74赛季发生在他们身上的事，今天一样可能发生，因为积分榜在排定降级区时，不会先查一家俱乐部的历史。1974年看台上那个视角，就是一句警告已经成真过一次的样子。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/1884574/"
   },
   {
     "slug": "a-broken-jaw-and-a-thriving-business-why-is-paul-still-fighting",
@@ -1010,9 +1168,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-23",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/7821761/pexels-photo-7821761.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/9944239/pexels-photo-9944239.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/boxing/articles/cm3rgg9y72dwo",
     "sourceName": "BBC Sport",
@@ -1021,8 +1179,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "A broken jaw and a thriving business - why is Paul still fighting?",
-      "zh-TW": "A broken jaw and a thriving business - why is Paul still fighting?",
-      "zh-CN": "A broken jaw and a thriving business - why is Paul still fighting?"
+      "zh-CN": "下颌碎了、生意正旺 Jake Paul 为什么还要打？",
+      "zh-TW": "下顎碎了、生意正旺 Jake Paul 為什麼還要打？"
     },
     "kicker": {
       "en": "LATEST",
@@ -1031,23 +1189,54 @@ window.ARTICLES_DATA = [
     },
     "excerpt": {
       "en": "Jake Paul - who fights on Christmas Eve - has become one of boxing's biggest draws, but how much of his appeal remains after defeat by Anthony Joshua?",
-      "zh-TW": "Jake Paul - who fights on Christmas Eve - has become one of boxing's biggest draws, but how much of his appeal remains after defeat by Anthony Joshua?",
-      "zh-CN": "Jake Paul - who fights on Christmas Eve - has become one of boxing's biggest draws, but how much of his appeal remains after defeat by Anthony Joshua?"
+      "zh-CN": "平安夜将再度出赛的 Jake Paul 已是拳击圈最大的票房招牌之一；但在输给 Anthony Joshua 之后，他的吸引力还剩下多少？",
+      "zh-TW": "平安夜將再度出賽的 Jake Paul 已是拳擊圈最大的票房招牌之一；但在輸給 Anthony Joshua 之後，他的吸引力還剩下多少？"
     },
     "body": {
       "en": [
-        "Jake Paul - who fights on Christmas Eve - has become one of boxing's biggest draws, but how much of his appeal remains after defeat by Anthony Joshua?",
+        "What does a man with a thriving business and a jaw already broken once owe the ring? For Jake Paul, apparently one more fight, then the ones after that. The 29-year-old returns on Christmas Eve in Dubai against Cedric Doumbe, a French kickboxing champion and mixed martial artist, a year after Anthony Joshua knocked him out and left him needing two operations. He has vowed to retire if he loses.",
+        "Paul's ability to sell a fight was never the question; his ability as a fighter is. That split is the phenomenon, and the Joshua defeat tested both halves: it exposed the distance to an elite heavyweight, yet drew an enormous audience. Dubai, without a household boxing name opposite him, is a cleaner measure of how much of the draw is Paul himself.",
+        "## A jaw, two operations, and a hyperbaric chamber",
+        "The sixth-round knockout in Miami broke Paul's jaw; working through recovery, it became infected, and the plates from the first operation were removed in a second. He has prepared partly in a hyperbaric chamber in his basement. None of it looks like the schedule of a man who needs money, which is why the headline question keeps being asked.",
+        "His explanation is regret, not income: a 45-year-old Paul, he has said, would be upset if the 29-year-old retired without seeing the project through. That answer stands up on its own. It does not settle the sporting question, because wanting to continue and being equipped to beat ranked boxers are different claims, and his record supports only the first.",
+        "## Twelve wins, and the asterisk that follows them",
+        "Paul's 12 wins have come largely against former mixed martial artists, including a 58-year-old Mike Tyson. His two defeats were to Tommy Fury and Joshua, the opponents with the most conventional boxing pedigree. He still talks of a world title while conceding he is only 14 fights in. Doumbe, a two-time kickboxing world champion at 6-1 in MMA, fits the pattern: credible combat athlete, not a ranked cruiserweight. That is not a criticism of Doumbe's toughness; it is a description of the lane Paul's career has stayed in.",
+        "His 2027 wish list tells the same story: Darren Till, Ryan Garcia and an MMA bout with Nate Diaz are commercial names, none an obvious route to a cruiserweight title. The matchmaking is no secret. It is a business maximising attention, rational for a promoter and limiting for a title claim.",
+        "## The business does not need his chin",
+        "That business is substantial. Most Valuable Promotions, co-founded with Nakisa Bidarian in 2021, helped bring the Katie Taylor-Amanda Serrano trilogy to a global audience, and Bidarian is blunt that commercial appeal outweighs belts in negotiations. Joshua-Paul drew an average global audience of about 33 million, against nearly 21 million for Joshua-Tyson Fury in Cardiff this month.",
+        "Christmas Eve, then, tests curiosity more than championship potential. Win, and the machine rolls towards his list; lose and keep his word, and he retires into a business already thriving without him taking punches. Either way, it will say less about boxing's hierarchy than about how long audiences keep paying to find a celebrity fighter's ceiling.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/boxing/articles/cm3rgg9y72dwo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Jake Paul - who fights on Christmas Eve - has become one of boxing's biggest draws, but how much of his appeal remains after defeat by Anthony Joshua?",
+        "一個生意正旺、下顎已經碎過一次的人，到底還欠擂台什麼？對 Jake Paul 來說，答案顯然是再打一場，然後再下一場。這位29歲的拳手將在平安夜於杜拜復出，對手是法國踢拳冠軍兼綜合格鬥選手 Cedric Doumbe；一年前他被 Anthony Joshua 擊倒，動了兩次手術，並宣稱這次輸了就退休。",
+        "Paul 賣得動一場比賽，從來不是問題；有爭議的是他作為拳手的能力。輸給 Joshua 那一戰同時檢驗了兩邊：它暴露了 Paul 與頂級重量級拳手之間的距離，卻依然吸引了龐大觀眾。這次杜拜之戰，對面角落沒有家喻戶曉的拳擊明星，反而能更乾淨地量出：這份票房裡，到底有多少是 Paul 本人。",
+        "## 一副下顎、兩次手術，與一座高壓氧艙",
+        "邁阿密那場第六回合擊倒，讓 Paul 下顎骨折；他在復原期間繼續工作，傷口感染，第一次手術裝上的固定板必須在第二次手術中取出。為了這次復出，他的備戰地點之一是自家地下室的高壓氧艙。這不像缺錢的人的日子，標題的問題因此被一再追問。",
+        "他自己的解釋談的是遺憾，不是收入：他說，若29歲的自己現在退休、沒有把這件事做完，45歲的他會對此感到不滿。但這回答不了競技問題，因為「想繼續打」與「有能力擊敗有排名的拳手」是兩回事，而他的戰績目前只支持前者。",
+        "## 十二場勝利，和跟在後面的那個星號",
+        "Paul 的12場勝利大多來自前綜合格鬥選手，還包括擊敗58歲的 Mike Tyson。他的兩場敗仗，則輸給 Tommy Fury 與 Joshua——恰好是對手中拳擊背景最正統的兩位。他仍談世界冠軍，也承認只打了14場。Doumbe 是兩屆踢拳世界冠軍，綜合格鬥戰績6勝1敗，正符合既有模式：是可敬的格鬥運動員，但不是有排名的次重量級拳手。",
+        "他的2027年願望清單說的是同一個故事。Darren Till、Ryan Garcia，以及與 Nate Diaz 打一場綜合格鬥，都是商業上吸引人的名字；沒有一個是通往次重量級世界冠軍的明顯道路。這是一門生意在挑選能把注意力放到最大的對手；對推廣公司而言合理，對冠軍宣稱而言則是限制。",
+        "## 這門生意不需要他的下巴",
+        "Paul 與 Nakisa Bidarian 在2021年共同創辦的 Most Valuable Promotions，曾把 Katie Taylor 與 Amanda Serrano 的三部曲帶到全球觀眾面前；Bidarian 也直言，談判桌上商業吸引力的份量勝過冠軍腰帶。串流數字也說明：Joshua 對 Paul 那場的全球平均觀眾約3,300萬，本月 Joshua 對 Tyson Fury 在卡迪夫一戰則接近2,100萬。",
+        "因此，平安夜這一戰最好理解為好奇心的測驗，而不是冠軍潛力的測驗。Paul 若贏，這台機器會朝他清單上的名字繼續前進；若輸，而且說到做到，他將退休，回到一門不需要他挨拳也已經興旺的推廣生意。它更多是在回答：觀眾願意繼續付費多久，去看清一位名人拳手的天花板究竟在哪裡。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/boxing/articles/cm3rgg9y72dwo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Jake Paul - who fights on Christmas Eve - has become one of boxing's biggest draws, but how much of his appeal remains after defeat by Anthony Joshua?",
+        "一个生意正旺、下颌已经碎过一次的人，到底还欠擂台什么？对 Jake Paul 来说，答案显然是再打一场，然后再下一场。这位29岁的拳手将在平安夜于迪拜复出，对手是法国踢拳冠军兼综合格斗选手 Cedric Doumbe；一年前他被 Anthony Joshua 击倒，动了两次手术，并宣称这次输了就退役。",
+        "Paul 卖得动一场比赛，从来不是问题；有争议的是他作为拳手的能力。输给 Joshua 那一战同时检验了两边：它暴露了 Paul 与顶级重量级拳手之间的距离，却依然吸引了庞大观众。这次迪拜之战，对面角落没有家喻户晓的拳击明星，反而能更干净地量出：这份票房里，到底有多少是 Paul 本人。",
+        "## 一副下颌、两次手术，与一座高压氧舱",
+        "迈阿密那场第六回合击倒，让 Paul 下颌骨折；他在康复期间继续工作，伤口感染，第一次手术装上的固定板必须在第二次手术中取出。为了这次复出，他的备战地点之一是自家地下室的高压氧舱。这不像缺钱的人的日子，标题的问题因此被一再追问。",
+        "他自己的解释谈的是遗憾，不是收入：他说，若29岁的自己现在退役、没有把这件事做完，45岁的他会对此感到不满。但这回答不了竞技问题，因为“想继续打”与“有能力击败有排名的拳手”是两回事，而他的战绩目前只支持前者。",
+        "## 十二场胜利，和跟在后面的那个星号",
+        "Paul 的12场胜利大多来自前综合格斗选手，还包括击败58岁的 Mike Tyson。他的两场败仗，则输给 Tommy Fury 与 Joshua——恰好是对手中拳击背景最正统的两位。他仍谈世界冠军，也承认只打了14场。Doumbe 是两届踢拳世界冠军，综合格斗战绩6胜1败，正符合既有模式：是可敬的格斗运动员，但不是有排名的次重量级拳手。",
+        "他的2027年愿望清单说的是同一个故事。Darren Till、Ryan Garcia，以及与 Nate Diaz 打一场综合格斗，都是商业上吸引人的名字；没有一个是通往次重量级世界冠军的明显道路。这是一门生意在挑选能把注意力放到最大的对手；对推广公司而言合理，对冠军宣称而言则是限制。",
+        "## 这门生意不需要他的下巴",
+        "Paul 与 Nakisa Bidarian 在2021年共同创办的 Most Valuable Promotions，曾把 Katie Taylor 与 Amanda Serrano 的三部曲带到全球观众面前；Bidarian 也直言，谈判桌上商业吸引力的分量胜过冠军腰带。流媒体数字也说明：Joshua 对 Paul 那场的全球平均观众约3300万，本月 Joshua 对 Tyson Fury 在卡迪夫一战则接近2100万。",
+        "因此，平安夜这一战最好理解为好奇心的测验，而不是冠军潜力的测验。Paul 若赢，这台机器会朝他清单上的名字继续前进；若输，而且说到做到，他将退役，回到一门不需要他挨拳也已经兴旺的推广生意。它更多是在回答：观众愿意继续付费多久，去看清一位名人拳手的天花板究竟在哪里。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/boxing/articles/cm3rgg9y72dwo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/9944239/"
   },
   {
     "slug": "tonybet-gets-ksa-warning-not-a-fine-after-pointing-at-risk-player-to",
@@ -1055,9 +1244,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-23",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/7821937/pexels-photo-7821937.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/4237156/pexels-photo-4237156.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://casinobeats.com/2026/12/23/tonybet-gets-ksa-warning-not-a-fine-after-pointing-at-risk-player-to-higher-deposit-limit/",
     "sourceName": "CasinoBeats",
@@ -1066,8 +1255,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Tonybet gets KSA warning, not a fine, after pointing at-risk player to higher deposit limit",
-      "zh-TW": "Tonybet gets KSA warning, not a fine, after pointing at-risk player to higher deposit limit",
-      "zh-CN": "Tonybet gets KSA warning, not a fine, after pointing at-risk player to higher deposit limit"
+      "zh-CN": "把高风险玩家指向更高存款上限 Tonybet遭荷兰监管警告未罚款",
+      "zh-TW": "把高風險玩家指向更高存款上限 Tonybet遭荷蘭監管警告未罰款"
     },
     "kicker": {
       "en": "LATEST",
@@ -1075,24 +1264,58 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "The Dutch regulator has formally warned Tonybet for failing its duty of care after a probe into one player file. Rivals Unibet, 711 and LeoVegas were fined for similar failings, and the case shows where the KSA draws the line between a warning and a fine. The...",
-      "zh-TW": "The Dutch regulator has formally warned Tonybet for failing its duty of care after a probe into one player file. Rivals Unibet, 711 and LeoVegas were fined for similar failings, and the case shows where the KSA draws the line between a warning and a fine. The...",
-      "zh-CN": "The Dutch regulator has formally warned Tonybet for failing its duty of care after a probe into one player file. Rivals Unibet, 711 and LeoVegas were fined for similar failings, and the case shows where the KSA draws the line between a warning and a fine. The..."
+      "en": "The Dutch regulator formally warned Tonybet for failing its duty of care in a case built around one player file, while rivals Unibet, 711 and LeoVegas were fined for similar failings.",
+      "zh-CN": "荷兰监管机构就单一玩家档案的调查，正式警告Tonybet未尽照护义务；相比之下，Unibet、711与LeoVegas此前都因类似缺失遭到罚款。",
+      "zh-TW": "荷蘭監管機構就單一玩家檔案的調查，正式警告Tonybet未盡照護義務；相較之下，Unibet、711與LeoVegas先前都因類似缺失遭到罰款。"
     },
     "body": {
       "en": [
-        "The Dutch regulator has formally warned Tonybet for failing its duty of care after a probe into one player file. Rivals Unibet, 711 and LeoVegas were fined for similar failings, and the case shows where the KSA draws the line between a warning and a fine. The post Tonybet gets KSA warning, not a fine, after pointing at-risk player to higher deposit limit appeared first on CasinoBeats .",
+        "One player file was enough. After a report reached the Dutch gambling regulator, the Kansspelautoriteit (KSA) examined how Tonybet had handled a single customer and concluded that the licensed online operator had failed its duty of care. The sanction, though, stopped at a formal warning rather than a fine, and that distinction is what makes the case worth reading closely.",
+        "The core failing was not simply inaction. Tonybet took no suitable action, or not enough of it, to limit excessive play and addiction, and at the same time pointed the player towards a higher deposit limit. In the regulator's reading, that nudge ran directly against the purpose of protecting the customer from excessive gambling: the tool meant to cap exposure was presented, in effect, as something to raise.",
+        "## A higher limit pointed the wrong way",
+        "Deposit limits sit at the centre of Dutch player-protection design because they turn an abstract duty into a concrete number. An operator that spots risky play is expected to slow the customer down and intervene where needed; steering that customer towards a higher ceiling reverses the logic. The KSA's standard, restated here, is systematic monitoring and a proper response to signs of risky play, not waiting until harm is undeniable.",
+        "That systematic wording matters. Having limits and alerts somewhere on a site is not enough; what counts is whether the signals change what the operator does next. Here the response fell short, and the higher-limit pointer compounded the problem.",
+        "## Why Unibet, 711 and LeoVegas paid fines",
+        "Against recent cases, a warning looks lenient until scope is compared. Unibet's failings ran from 14 July 2022 to 1 July 2024, with breaches in every file requested, slow intervention for customers depositing thousands of euros a day and income questions weeks later. LeoVegas was fined €500,000 for October 2023 to May 2024, announced 22 December 2025; 711 B.V. was fined €886,000 on 11 June 2026 for February 2022 to June 2024.",
+        "Those were multi-year patterns; Tonybet's case turned on one player, and the KSA noted its cooperation and promise to fix the failings. Together they sketch a proportionality ladder: breadth, duration and delay push towards a fine, while a narrower failing plus cooperation can end in a warning. That is an inference from outcomes, not a published tariff, but operators will read it that way.",
+        "## A warning that joins a longer list",
+        "Tonybet has met the KSA before. It was warned for offering prohibited bets on the Ballon d'Or winner and the FIFA Club World Cup golden ball, with the regulator stressing that operators remain responsible for markets even when a third party supplies them. Twice it sent marketing emails to young adult players, which it blamed on a system error; it reported the incidents itself, acted quickly and added extra checks plus a four-eyes principle.",
+        "During stricter World Cup supervision, the KSA also challenged an advert whose shirt numbers, national shirts and lookalikes clearly pointed to famous internationals, ordering it down at once and not reused in similar form; English-language customer service drew a challenge too. Individually none produced a fine, but cumulatively they leave Tonybet little room to call the latest warning an isolated slip.",
+        "For other licensees the message is sharp: once behaviour triggers concern, every later contact, including routine limit messaging, joins the duty-of-care record. A warning costs nothing today, yet documents the standard the next file will be judged against.",
         "<div class=\"article-callout\">Reference: <a href=\"https://casinobeats.com/2026/12/23/tonybet-gets-ksa-warning-not-a-fine-after-pointing-at-risk-player-to-higher-deposit-limit/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats original report →</a></div>"
       ],
       "zh-TW": [
-        "The Dutch regulator has formally warned Tonybet for failing its duty of care after a probe into one player file. Rivals Unibet, 711 and LeoVegas were fined for similar failings, and the case shows where the KSA draws the line between a warning and a fine. The post Tonybet gets KSA warning, not a fine, after pointing at-risk player to higher deposit limit appeared first on CasinoBeats .",
+        "一份玩家檔案，就足以讓監管機構出手。荷蘭博弈監管機構Kansspelautoriteit（KSA）接獲通報後，檢視持牌線上業者Tonybet如何處理單一顧客，認定其未盡照護義務。處分最終停在正式警告、沒有罰款，而警告與罰款之間的這條線，正是本案最值得細看之處。",
+        "核心問題不只是沒有行動。Tonybet未採取適當措施、或措施不足，以限制過度投注與成癮風險，同時還把該名玩家指向更高的存款上限。在監管機構看來，這個動作與保護顧客免於過度博弈的目標背道而馳：原本用來封頂曝險的工具，實際上被呈現成可以往上調的東西。",
+        "## 存款上限被指向錯誤方向",
+        "存款上限是荷蘭玩家保護設計的核心，因為它把抽象的照護義務變成具體數字。業者發現高風險跡象，理應讓顧客慢下來、必要時介入；引導同一名顧客提高上限，邏輯完全反轉。KSA重申的標準是系統性監測、對高風險跡象作出適當反應，而不是等傷害無可否認才處理。",
+        "「系統性」很關鍵。網站上有沒有限額與警示並不夠，重點是訊號有沒有改變業者下一步的做法。本案的應對不足，而指向更高上限的動作讓問題更嚴重。",
+        "## Unibet、711與LeoVegas為何被罰款",
+        "與近期案件相比，警告看似寬鬆，攤開範圍便清楚。Unibet缺失涵蓋2022年7月14日至2024年7月1日，調閱的每份檔案都有違規，對每日存款數千歐元者遲遲不介入、數週後才問收入。LeoVegas因2023年10月至2024年5月缺失罰50萬歐元，2025年12月22日公布；711 B.V.於2026年6月11日因2022年2月至2024年6月保護不足罰88.6萬歐元。",
+        "那些是跨年度模式；Tonybet本案是單一玩家，KSA也提到其配合與修正承諾。合看形成比例階梯：範圍、時間與延遲推向罰款，缺失較窄且配合則可能警告收場。這是結果推論、非公布價目，但業者會如此理解。",
+        "## 警告之外，Tonybet的前科清單",
+        "Tonybet與KSA打交道不是第一次。它曾因提供金球獎得主與國際足總俱樂部世界盃金球獎的禁用盤口收到警告，監管機構強調即使盤口由第三方供應，業者仍須負責。它也曾兩度把行銷電郵寄給年輕成年玩家，歸因於系統分類錯誤；事後主動通報、迅速處理，並加設額外檢查與四眼原則。",
+        "世界盃加強監管期間，KSA還挑戰一則廣告：人物球衣號碼、國家隊球衣與外貌明顯指向知名國際球員，要求立即下架、不得以類似形式再用；英語客服也曾遭質疑。這些事件單獨都未換來罰款，累積起來，Tonybet已很難把最新警告說成孤立疏失。",
+        "對其他業者，訊息很尖銳：行為一觸發疑慮，之後每次接觸，包括例行限額訊息，都進入照護紀錄。警告今天不花錢，卻留下下一份檔案被檢視的標準。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://casinobeats.com/2026/12/23/tonybet-gets-ksa-warning-not-a-fine-after-pointing-at-risk-player-to-higher-deposit-limit/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "The Dutch regulator has formally warned Tonybet for failing its duty of care after a probe into one player file. Rivals Unibet, 711 and LeoVegas were fined for similar failings, and the case shows where the KSA draws the line between a warning and a fine. The post Tonybet gets KSA warning, not a fine, after pointing at-risk player to higher deposit limit appeared first on CasinoBeats .",
+        "一份玩家档案，就足以让监管机构出手。荷兰博弈监管机构Kansspelautoriteit（KSA）接到通报后，检视持牌线上业者Tonybet如何处理单一顾客，认定其未尽照护义务。处分最终停在正式警告、没有罚款，而警告与罚款之间的这条线，正是本案最值得细看之处。",
+        "核心问题不只是没有行动。Tonybet未采取适当措施、或措施不足，以限制过度投注与成瘾风险，同时还把该名玩家指向更高的存款上限。在监管机构看来，这个动作与保护顾客免于过度博弈的目标背道而驰：原本用来封顶风险敞口的工具，实际上被呈现成可以往上调的东西。",
+        "## 存款上限被指向错误方向",
+        "存款上限是荷兰玩家保护设计的核心，因为它把抽象的照护义务变成具体数字。业者发现高风险迹象，理应让顾客慢下来、必要时介入；引导同一名顾客提高上限，逻辑完全反转。KSA重申的标准是系统性监测、对高风险迹象作出适当反应，而不是等伤害无可否认才处理。",
+        "“系统性”很关键。网站上有没有限额与警示并不够，重点是信号有没有改变业者下一步的做法。本案的应对不足，而指向更高上限的动作让问题更严重。",
+        "## Unibet、711与LeoVegas为何被罚款",
+        "与近期案件相比，警告看似宽松，摊开范围便清楚。Unibet缺失涵盖2022年7月14日至2024年7月1日，调阅的每份档案都有违规，对每日存款数千欧元者迟迟不介入、数周后才问收入。LeoVegas因2023年10月至2024年5月缺失罚50万欧元，2025年12月22日公布；711 B.V.于2026年6月11日因2022年2月至2024年6月保护不足罚88.6万欧元。",
+        "那些是跨年度模式；Tonybet本案是单一玩家，KSA也提到其配合与修正承诺。合看形成比例阶梯：范围、时间与延迟推向罚款，缺失较窄且配合则可能警告收场。这是结果推论、非公布价目，但业者会如此理解。",
+        "## 警告之外，Tonybet的前科清单",
+        "Tonybet与KSA打交道不是第一次。它曾因提供金球奖得主与国际足联俱乐部世界杯金球奖的禁用盘口收到警告，监管机构强调即使盘口由第三方供应，业者仍须负责。它也曾两度把营销电邮寄给年轻成年玩家，归因于系统分类错误；事后主动通报、迅速处理，并加设额外检查与四眼原则。",
+        "世界杯加强监管期间，KSA还挑战一则广告：人物球衣号码、国家队球衣与外貌明显指向知名国际球员，要求立即下架、不得以类似形式再用；英语客服也曾遭质疑。这些事件单独都未换来罚款，累积起来，Tonybet已很难把最新警告说成孤立疏失。",
+        "对其他业者，信息很尖锐：行为一触发疑虑，之后每次接触，包括例行限额信息，都进入照护记录。警告今天不花钱，却留下下一份档案被检视的标准。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://casinobeats.com/2026/12/23/tonybet-gets-ksa-warning-not-a-fine-after-pointing-at-risk-player-to-higher-deposit-limit/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/4237156/"
   },
   {
     "slug": "bc-game-expands-bc-engine-ecosystem-with-the-addition-of-its-fourth-",
@@ -1100,9 +1323,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-23",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/14317218/pexels-photo-14317218.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/30547618/pexels-photo-30547618.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://focusgn.com/bc-game-engine-network-staking-rewards",
     "sourceName": "Focus Gaming News",
@@ -1111,8 +1334,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "BC.GAME expands BC Engine ecosystem with the addition of its fourth node",
-      "zh-TW": "BC.GAME expands BC Engine ecosystem with the addition of its fourth node",
-      "zh-CN": "BC.GAME expands BC Engine ecosystem with the addition of its fourth node"
+      "zh-CN": "BC.GAME为BC Engine加入第四个节点 累计质押奖励突破1,400万BCD",
+      "zh-TW": "BC.GAME為BC Engine加入第四個節點 累計質押獎勵突破1,400萬BCD"
     },
     "kicker": {
       "en": "LATEST",
@@ -1120,24 +1343,55 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "More than 1,000 games from independent studios will be added to the platform as BC Engine surpasses 14 million BCD in cumulative staking rewards. Key takeaways: BC.GAME has added game distribution platform Engine as the fourth node in its BC Engine network....",
-      "zh-TW": "More than 1,000 games from independent studios will be added to the platform as BC Engine surpasses 14 million BCD in cumulative staking rewards. Key takeaways: BC.GAME has added game distribution platform Engine as the fourth node in its BC Engine network....",
-      "zh-CN": "More than 1,000 games from independent studios will be added to the platform as BC Engine surpasses 14 million BCD in cumulative staking rewards. Key takeaways: BC.GAME has added game distribution platform Engine as the fourth node in its BC Engine network...."
+      "en": "Game distribution platform Engine becomes the fourth BC Engine node, bringing more than 1,000 independent-studio games as cumulative staking rewards pass 14 million BCD.",
+      "zh-CN": "游戏发行平台Engine成为BC Engine第四个节点，将带来逾1,000款独立工作室游戏；该机制累计质押奖励已突破1,400万BCD。",
+      "zh-TW": "遊戲發行平台Engine成為BC Engine第四個節點，將帶來逾1,000款獨立工作室遊戲；該機制累計質押獎勵已突破1,400萬BCD。"
     },
     "body": {
       "en": [
-        "More than 1,000 games from independent studios will be added to the platform as BC Engine surpasses 14 million BCD in cumulative staking rewards. Key takeaways: BC.GAME has added game distribution platform Engine as the fourth node in its BC Engine network. The integration will introduce more than 1,000 games from independent studios, with approximately...",
+        "A fourth node sounds like plumbing. In BC.GAME's design, it is closer to a new tributary: game distribution platform Engine joins the BC Engine network, and with it comes a catalogue of more than 1,000 games from independent studios, roughly 150 of them in the initial rollout and the rest in phases. The announcement pairs that content expansion with a milestone, more than 14 million BCD in cumulative staking rewards since the mechanism launched on 8 April 2026.",
+        "Engine joins BC Originals, Croco Gaming and sportsbook provider BETBY. Rather than tying $BC to one product line, BC.GAME is wiring it across originals, third-party casino content, sports betting and now a distribution platform whose value is breadth.",
+        "## How the reward pool is filled",
+        "The mechanics deserve a slow read, because two different tokens are doing two different jobs. Players stake $BC, the platform's native token. Rewards are paid in BCD, a separate token pegged to the US dollar. The pool that funds those rewards receives 10 per cent of the expected profit from qualifying bets, and distributions go out hourly to eligible stakers. With Engine's arrival, BC.GAME says it will also allocate part of its own share of profits from eligible Engine games into the same pool.",
+        "Three qualifiers in that description carry most of the weight. Expected profit is a modelled figure, not cash already banked. Qualifying bets and eligible games mean not every wager or title necessarily contributes on the same terms. And a cumulative reward total describes what has been distributed in aggregate, not what any individual staker earned or should expect next. The structure links rewards to gaming activity, which also means the flow can vary with that activity.",
+        "## 14 million BCD, 790,000 stakers",
+        "The scale figures are the company's own: more than 14 million BCD, approximately US$14 million, distributed cumulatively, up from the 10 million BCD milestone announced in October 2026; more than 790,000 stakers; and nearly 1.2 billion $BC tokens staked. A public dashboard shows staking participants, hourly reward distributions, token buybacks and burns in real time, which at least lets outsiders watch the moving parts rather than rely on milestone announcements alone.",
+        "Chief executive Ali \"Ako\" Muhanned framed the ambition as an ecosystem where $BC has utility across a growing range of products, with BC Engine as connective tissue and eventually the platform's economic backbone. That is a strategy statement, not a performance guarantee: participation shows adoption, while any holder's reward level depends on pool inflows and how much is staked alongside them.",
+        "## Content breadth as token strategy",
+        "As a games story, 1,000-plus independent titles is a phased catalogue play. As a token story, each node widens the activity base that can feed the pool. Engine matters because one distribution integration aggregates many studios at once, extending both library and reward reach.",
+        "Unanswered are which Engine games are eligible, what share of profit enters the pool, and how hourly distributions per staker have trended as participation grew. Until then, the fourth node is infrastructure being laid, to be judged on the dashboard rather than the headline.",
         "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/bc-game-engine-network-staking-rewards\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
       ],
       "zh-TW": [
-        "More than 1,000 games from independent studios will be added to the platform as BC Engine surpasses 14 million BCD in cumulative staking rewards. Key takeaways: BC.GAME has added game distribution platform Engine as the fourth node in its BC Engine network. The integration will introduce more than 1,000 games from independent studios, with approximately...",
+        "「第四個節點」聽起來像水管工程，但在BC.GAME的設計裡，它更像一條新支流：遊戲發行平台Engine加入BC Engine網絡，隨之而來的是逾1,000款獨立工作室遊戲，首波約150款上架，其餘分階段推出。這次公布同時捎來一個里程碑——自該機制於2026年4月8日推出以來，累計質押獎勵已突破1,400萬BCD。",
+        "Engine與BC Originals、Croco Gaming及體育博彩供應商BETBY並列為節點。BC.GAME沒有把$BC綁在單一產品線上，而是接進原創遊戲、第三方賭場內容、體育投注，如今再加上以廣度取勝的發行平台。",
+        "## 獎勵池的錢從哪裡來",
+        "這套機制值得慢慢讀，因為兩種代幣做的是兩件不同的事。玩家質押的是平台原生代幣$BC；獎勵發放的則是BCD，一種與美元掛鉤的獨立代幣。支應獎勵的池子，來源是符合條件投注的預期利潤中的10%，並按小時分配給符合資格的質押者。隨著Engine加入，BC.GAME表示也會把自己從符合資格的Engine遊戲中分得的部分利潤，撥入同一個池子。",
+        "這段描述裡有三個限定詞承載了大部分重量。「預期利潤」是模型估算的數字，不是已經落袋的現金；「符合條件的投注」與「符合資格的遊戲」意味著並非每一筆投注或每一款作品都必然以相同條件貢獻；而累計獎勵總額描述的是整體已發放的量，不是任何一位質押者實際拿到、或下一步應該期待的數字。這套結構把獎勵與遊戲活動綁在一起，也意味著流量會隨活動量起伏。",
+        "## 1,400萬BCD與79萬名質押者",
+        "規模數字來自公司本身：累計發放逾1,400萬BCD，約合1,400萬美元，高於2026年10月公布的1,000萬BCD里程碑；質押者逾79萬人；質押中的$BC代幣近12億枚。公開儀表板即時顯示質押參與者、每小時獎勵分配、代幣回購與銷毀，至少讓外界能盯著運作中的零件，而不是只能靠里程碑式的公布。",
+        "執行長Ali「Ako」Muhanned把企圖心形容為讓$BC在日益擴大的產品範圍中都有用途的生態系，BC Engine是連結組織，最終成為平台的經濟骨幹。這是策略宣示，不是績效保證：參與人數顯示採用程度，每位持有者的獎勵水準則取決於池子流入量與共同質押的規模。",
+        "## 以內容廣度推動代幣策略",
+        "單看遊戲面，逾1,000款獨立作品是分階段的目錄擴張；從代幣面看，每個節點都擴大能餵養獎勵池的活動基礎。Engine一次匯聚許多工作室，一次整合就同時延伸遊戲庫與獎勵觸及。",
+        "未解的是哪些Engine遊戲符合資格、利潤有多少比例入池、參與成長下每位質押者的每小時分配趨勢如何。在此之前，第四個節點是正在鋪設的基礎設施，應以儀表板而非標題判斷。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/bc-game-engine-network-staking-rewards\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "More than 1,000 games from independent studios will be added to the platform as BC Engine surpasses 14 million BCD in cumulative staking rewards. Key takeaways: BC.GAME has added game distribution platform Engine as the fourth node in its BC Engine network. The integration will introduce more than 1,000 games from independent studios, with approximately...",
+        "“第四个节点”听起来像水管工程，但在BC.GAME的设计里，它更像一条新支流：游戏发行平台Engine加入BC Engine网络，随之而来的是逾1,000款独立工作室游戏，首波约150款上线，其余分阶段推出。这次公布同时带来一个里程碑——自该机制于2026年4月8日推出以来，累计质押奖励已突破1,400万BCD。",
+        "Engine与BC Originals、Croco Gaming及体育博彩供应商BETBY并列为节点。BC.GAME没有把$BC绑在单一产品线上，而是接进原创游戏、第三方赌场内容、体育投注，如今再加上以广度取胜的发行平台。",
+        "## 奖励池的钱从哪里来",
+        "这套机制值得慢慢读，因为两种代币做的是两件不同的事。玩家质押的是平台原生代币$BC；奖励发放的则是BCD，一种与美元挂钩的独立代币。支撑奖励的池子，来源是符合条件投注的预期利润中的10%，并按小时分配给符合资格的质押者。随着Engine加入，BC.GAME表示也会把自己从符合资格的Engine游戏中分得的部分利润，拨入同一个池子。",
+        "这段描述里有三个限定词承载了大部分重量。“预期利润”是模型估算的数字，不是已经落袋的现金；“符合条件的投注”与“符合资格的游戏”意味着并非每一笔投注或每一款作品都必然以相同条件贡献；而累计奖励总额描述的是整体已发放的量，不是任何一位质押者实际拿到、或下一步应该期待的数字。这套结构把奖励与游戏活动绑在一起，也意味着流量会随活动量起伏。",
+        "## 1,400万BCD与79万名质押者",
+        "规模数字来自公司本身：累计发放逾1,400万BCD，约合1,400万美元，高于2026年10月公布的1,000万BCD里程碑；质押者逾79万人；质押中的$BC代币近12亿枚。公开仪表板实时显示质押参与者、每小时奖励分配、代币回购与销毁，至少让外界能盯着运作中的零件，而不是只能靠里程碑式的公布。",
+        "首席执行官Ali“Ako”Muhanned把雄心形容为让$BC在日益扩大的产品范围中都有用途的生态系，BC Engine是连接组织，最终成为平台的经济骨干。这是策略宣示，不是业绩保证：参与人数显示采用程度，每位持有者的奖励水平则取决于池子流入量与共同质押的规模。",
+        "## 以内容广度推动代币策略",
+        "单看游戏面，逾1,000款独立作品是分阶段的目录扩张；从代币面看，每个节点都扩大能喂养奖励池的活动基础。Engine一次汇聚许多工作室，一次整合就同时延伸游戏库与奖励触及。",
+        "未解的是哪些Engine游戏符合资格、利润有多少比例入池、参与增长下每位质押者的每小时分配趋势如何。在此之前，第四个节点是正在铺设的基础设施，应以仪表板而非标题判断。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/bc-game-engine-network-staking-rewards\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/30547618/"
   },
   {
     "slug": "booming-games-accelerates-global-expansion-with-tap-king-partnership",
@@ -1145,9 +1399,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-23",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/31160152/pexels-photo-31160152/free-photo-of-vibrant-football-match-at-night-stadium.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/27977516/pexels-photo-27977516.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://focusgn.com/booming-games-tap-king-partnership",
     "sourceName": "Focus Gaming News",
@@ -1156,8 +1410,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Booming Games accelerates global expansion with Tap King partnership",
-      "zh-TW": "Booming Games accelerates global expansion with Tap King partnership",
-      "zh-CN": "Booming Games accelerates global expansion with Tap King partnership"
+      "zh-CN": "Booming Games与Tap King结盟 老虎机作品借运营商网络扩大版图",
+      "zh-TW": "Booming Games與Tap King結盟 老虎機作品借營運商網絡擴大版圖"
     },
     "kicker": {
       "en": "LATEST",
@@ -1165,24 +1419,55 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "The agreement will expand the reach of Booming Games’ slot portfolio through Tap King’s operator network while opening opportunities for collaborative game development. Key takeaways: Booming Games has signed a strategic partnership with Tap King, a B2B...",
-      "zh-TW": "The agreement will expand the reach of Booming Games’ slot portfolio through Tap King’s operator network while opening opportunities for collaborative game development. Key takeaways: Booming Games has signed a strategic partnership with Tap King, a B2B...",
-      "zh-CN": "The agreement will expand the reach of Booming Games’ slot portfolio through Tap King’s operator network while opening opportunities for collaborative game development. Key takeaways: Booming Games has signed a strategic partnership with Tap King, a B2B..."
+      "en": "Tap King will integrate Booming Games' slot portfolio across its operator network, with the two companies also exploring collaborative game development.",
+      "zh-CN": "Tap King将把Booming Games的老虎机作品整合进其运营商网络，双方同时探索共同开发游戏的机会。",
+      "zh-TW": "Tap King將把Booming Games的老虎機作品整合進其營運商網絡，雙方同時探索共同開發遊戲的機會。"
     },
     "body": {
       "en": [
-        "The agreement will expand the reach of Booming Games’ slot portfolio through Tap King’s operator network while opening opportunities for collaborative game development. Key takeaways: Booming Games has signed a strategic partnership with Tap King, a B2B iGaming provider offering casino content and technology solutions. Tap King will integrate Booming Games’ slot portfolio into its...",
+        "In the slot business, shelf space is rarely won one operator at a time. A studio can build a strong title yet spend years negotiating into lobbies market by market, so distribution matters as much as the games. Booming Games' strategic partnership with Tap King is best read that way: less a single launch than a shortcut onto many shelves at once.",
+        "Under the agreement, Tap King will integrate Booming Games' slot portfolio into its offering, expanding the games' availability across its operator network in international markets. Tap King supplies casino content and technology solutions to operators, so each operator already connected to its platform becomes a potential home for Booming titles without a separate integration each time. That is the arithmetic of aggregation: one technical connection, many storefronts.",
+        "## What each side brings to the shelf",
+        "Booming Games contributes the catalogue. The studio points to a portfolio of high-performing titles built on distinctive themes and features, designed to run across desktop and mobile. For Tap King's operator partners, the pitch is a broader premium selection aimed at varied player preferences, added without sourcing another studio directly. For Booming, the return is reach into new markets under its international expansion strategy, plus a foundation the companies describe as the start of a broader, long-term relationship.",
+        "Tap King's shelf is wider than slots: a modular ecosystem spanning casino content, sportsbook, platform technology and poker, emphasising flexible integration, efficient deployment and international access. Plugging in places Booming's games beside product lines operators may already buy from the same supplier, making content easier to adopt and harder to displace.",
+        "## From distribution to co-development",
+        "The more interesting clause is the one without a product attached yet. Beyond distribution, the two companies will explore collaborative content development, combining market knowledge, technology and industry expertise to create new gaming experiences for operators and players. \"Explore\" is doing real work in that sentence: no joint title, timetable or target market was announced, so this is an option on future co-development rather than a commitment to a specific game.",
+        "The quoted executives hint at the focus. Sasha Boerma, Tap King's business development lead for Africa, said successful partnerships extend beyond distribution; Solomon Godwin, Booming's head of Africa, cited shared views on innovation and sustainable growth. Both roles being Africa-focused suggests the continent is central, though the announcement speaks globally and names no markets.",
+        "## The gaps that decide whether it works",
+        "What the announcement leaves out will determine the deal's real weight: how many operators sit in Tap King's network, which jurisdictions the Booming portfolio will enter first, and whether the full catalogue or a curated selection travels. Slot distribution is also a performance business after the integration headlines fade. Operators keep games that hold their place in the lobby, so the partnership's value will show up in placement and play, not in the signing.",
+        "Still, this is how mid-sized studios scale: borrow a platform's operator relationships today, explore building together tomorrow. If co-development produces a title shaped by Tap King's market knowledge, it becomes more than a shortcut. Until then, Booming has bought shelf space, and the games must earn their keep on it.",
         "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/booming-games-tap-king-partnership\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
       ],
       "zh-TW": [
-        "The agreement will expand the reach of Booming Games’ slot portfolio through Tap King’s operator network while opening opportunities for collaborative game development. Key takeaways: Booming Games has signed a strategic partnership with Tap King, a B2B iGaming provider offering casino content and technology solutions. Tap King will integrate Booming Games’ slot portfolio into its...",
+        "在老虎機生意裡，架上位置很少一家一家談下來。工作室做出好作品，仍可能花數年逐個市場談進大廳，因此發行與遊戲本身同等重要。Booming Games與Tap King的策略夥伴關係應這樣看：不是單一上架，而是同時登上許多貨架的捷徑。",
+        "依協議，Tap King將把Booming Games的老虎機作品整合進其供應內容，擴大這些遊戲在其國際市場營運商網絡中的可得性。Tap King向營運商提供賭場內容與技術解決方案，因此每一家已接上其平台的營運商，都可能成為Booming作品的落腳處，不必逐家重新整合。這正是匯聚模式的算術：一次技術串接，許多個門面。",
+        "## 雙方各自帶什麼上架",
+        "Booming Games帶來的是目錄。該工作室主打一系列高表現作品，以鮮明主題與功能為特色，並為桌機與行動裝置而設計。對Tap King的營運商夥伴而言，賣點是不必再直接找另一家工作室，就能取得更廣的優質選擇，照顧不同玩家的偏好。對Booming而言，回報是依其國際擴張策略進入新市場，並為雙方所形容的更廣泛、長期關係打下基礎。",
+        "Tap King的貨架比老虎機更寬：模組化生態系涵蓋賭場內容、體育博彩、平台技術與撲克，強調靈活整合、高效部署與國際通路。接進去，等於把Booming遊戲放在營運商可能已向同一供應商採購的產品線旁，更容易被採用、更難被取代。",
+        "## 從發行走向共同開發",
+        "更有意思的，是那條還沒有產品掛鉤的條款。除了發行，雙方將探索共同開發內容的機會，結合市場知識、技術與產業專業，為營運商與玩家創造新的遊戲體驗。「探索」在這句話裡承擔了實際重量：沒有公布共同作品、時間表或目標市場，所以這是未來共同開發的一個選項，而不是對某款特定遊戲的承諾。",
+        "受訪高層職銜暗示重心。Tap King非洲業務發展主管Sasha Boerma說，成功夥伴關係不止於發行；Booming非洲負責人Solomon Godwin談到創新與永續成長的共同看法。兩人皆聚焦非洲，顯示該大陸是核心，儘管公布以全球措辭、未點名市場。",
+        "## 決定成敗的未公布細節",
+        "公布中省略的內容，將決定這筆交易的真正分量：Tap King網絡裡有多少營運商、Booming的作品先進入哪些司法管轄區、以及上架的是完整目錄還是精選子集。整合標題退燒之後，老虎機發行也是一門看表現的生意。營運商只會留下能在大廳站穩位置的遊戲，因此這段夥伴關係的價值將體現在版位與遊玩量上，而不是簽約那一刻。",
+        "不過這正是中型工作室擴張的路徑：今天借平台的營運商關係，明天探索共同打造。若共同開發產出由Tap King市場知識塑形的作品，意義就不止捷徑。在此之前，Booming買到架上位置，遊戲須在架上證明價值。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/booming-games-tap-king-partnership\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "The agreement will expand the reach of Booming Games’ slot portfolio through Tap King’s operator network while opening opportunities for collaborative game development. Key takeaways: Booming Games has signed a strategic partnership with Tap King, a B2B iGaming provider offering casino content and technology solutions. Tap King will integrate Booming Games’ slot portfolio into its...",
+        "在老虎机生意里，架上位置很少一家一家谈下来。工作室做出好作品，仍可能花数年逐个市场谈进大厅，因此发行与游戏本身同等重要。Booming Games与Tap King的战略伙伴关系应这样看：不是单一上线，而是同时登上许多货架的捷径。",
+        "依协议，Tap King将把Booming Games的老虎机作品整合进其供应内容，扩大这些游戏在其国际市场运营商网络中的可得性。Tap King向运营商提供赌场内容与技术解决方案，因此每一家已接上其平台的运营商，都可能成为Booming作品的落脚处，不必逐家重新整合。这正是汇聚模式的算术：一次技术对接，许多个门面。",
+        "## 双方各自带什么上架",
+        "Booming Games带来的是目录。该工作室主打一系列高表现作品，以鲜明主题与功能为特色，并为桌面与移动设备而设计。对Tap King的运营商伙伴而言，卖点是不必再直接找另一家工作室，就能取得更广的优质选择，照顾不同玩家的偏好。对Booming而言，回报是依其国际扩张策略进入新市场，并为双方所形容的更广泛、长期关系打下基础。",
+        "Tap King的货架比老虎机更宽：模块化生态系涵盖赌场内容、体育博彩、平台技术与扑克，强调灵活整合、高效部署与国际通路。接进去，等于把Booming游戏放在运营商可能已向同一供应商采购的产品线旁，更容易被采用、更难被取代。",
+        "## 从发行走向共同开发",
+        "更有意思的，是那条还没有产品挂钩的条款。除了发行，双方将探索共同开发内容的机会，结合市场知识、技术与产业专业，为运营商与玩家创造新的游戏体验。“探索”在这句话里承担了实际重量：没有公布共同作品、时间表或目标市场，所以这是未来共同开发的一个选项，而不是对某款特定游戏的承诺。",
+        "受访高层职务暗示重心。Tap King非洲业务发展主管Sasha Boerma说，成功伙伴关系不止于发行；Booming非洲负责人Solomon Godwin谈到创新与可持续增长的共同看法。两人皆聚焦非洲，显示该大陆是核心，尽管公布以全球措辞、未点名市场。",
+        "## 决定成败的未公布细节",
+        "公布中省略的内容，将决定这笔交易的真正分量：Tap King网络里有多少运营商、Booming的作品先进入哪些司法管辖区、以及上线的是完整目录还是精选子集。整合标题退烧之后，老虎机发行也是一门看表现的生意。运营商只会留下能在大厅站稳位置的游戏，因此这段伙伴关系的价值将体现在版位与游玩量上，而不是签约那一刻。",
+        "不过这正是中型工作室扩张的路径：今天借平台的运营商关系，明天探索共同打造。若共同开发产出由Tap King市场知识塑形的作品，意义就不止捷径。在此之前，Booming买到架上位置，游戏须在架上证明价值。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/booming-games-tap-king-partnership\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/27977516/"
   },
   {
     "slug": "kambi-group-and-betparx-agree-sportsbook-partnership-extension",
@@ -1190,9 +1475,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-23",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/12705128/pexels-photo-12705128.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/35120075/pexels-photo-35120075.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://focusgn.com/kambi-betparx-sportsbook-deal",
     "sourceName": "Focus Gaming News",
@@ -1201,8 +1486,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Kambi Group and betPARX agree sportsbook partnership extension",
-      "zh-TW": "Kambi Group and betPARX agree sportsbook partnership extension",
-      "zh-CN": "Kambi Group and betPARX agree sportsbook partnership extension"
+      "zh-CN": "Kambi与betPARX续约多年 2018年起的体育博彩合作延续四州",
+      "zh-TW": "Kambi與betPARX續約多年 2018年起的體育博彩合作延續四州"
     },
     "kicker": {
       "en": "LATEST",
@@ -1210,24 +1495,55 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Latest renewal strengthens a partnership first established in 2018 and will see Kambi’s Turnkey Sportsbook solution continue to support the operator across four states. Key takeaways: Kambi Group has signed a multi-year extension to its sportsbook agreement...",
-      "zh-TW": "Latest renewal strengthens a partnership first established in 2018 and will see Kambi’s Turnkey Sportsbook solution continue to support the operator across four states. Key takeaways: Kambi Group has signed a multi-year extension to its sportsbook agreement...",
-      "zh-CN": "Latest renewal strengthens a partnership first established in 2018 and will see Kambi’s Turnkey Sportsbook solution continue to support the operator across four states. Key takeaways: Kambi Group has signed a multi-year extension to its sportsbook agreement..."
+      "en": "A multi-year extension keeps Kambi's Turnkey Sportsbook behind betPARX online in four states and at retail properties in Pennsylvania, Maryland and Michigan.",
+      "zh-CN": "多年期续约让Kambi的Turnkey Sportsbook继续支撑betPARX在四州的线上业务，以及宾州、马里兰州与密西根州的实体据点。",
+      "zh-TW": "多年期續約讓Kambi的Turnkey Sportsbook繼續支撐betPARX在四州的線上業務，以及賓州、馬里蘭州與密西根州的實體據點。"
     },
     "body": {
       "en": [
-        "Latest renewal strengthens a partnership first established in 2018 and will see Kambi’s Turnkey Sportsbook solution continue to support the operator across four states. Key takeaways: Kambi Group has signed a multi-year extension to its sportsbook agreement with Parx Online, Inc., operator of the betPARX brand. The partnership, which began in 2018, covers Kambi’s Turnkey...",
+        "2018 is a long time ago in American sports betting. That was when Kambi Group and Parx Online, Inc., the operator of the betPARX brand, first partnered, in the earliest phase of the regulated US market's expansion. The two have now signed a multi-year extension, and the renewal says as much about the cost of switching sportsbook suppliers as it does about the product itself.",
+        "Under the extension, Kambi's Turnkey Sportsbook continues across betPARX's online and on-property portfolio. The retail side covers Parx Casino in Pennsylvania, described as the state's largest casino gaming complex, plus partnerships with Greenmount Station in Maryland and Gun Lake Casino in Michigan. Online, betPARX operates in all three of those states and in New Jersey, making four states in total. The geography is therefore mixed by design: casino floors in three states, phones and laptops in four.",
+        "## What \"turnkey\" actually buys",
+        "A turnkey sportsbook is an end-to-end supply arrangement: instead of building its own odds, trading operation and betting platform, the operator plugs into the supplier's. The brand, the licences and the customer relationship stay with betPARX, while the machinery that prices markets, manages risk and runs the betting product comes from Kambi. For a casino-led operator, that division of labour avoids maintaining a specialist trading desk through every league calendar and regulatory change.",
+        "Kambi's pitch rests on network scale: insights from €17 billion in global liquidity informing AI trading, product development and player engagement. Prices and risk models should improve when trained on flow from many markets rather than one book, giving smaller operators tools hard to justify building alone. The announcement does not disclose whether that shows up in hold or retention, but it is the argument renewals are sold on.",
+        "## Why renewals are the real scoreboard",
+        "Supplier deals are easiest to announce and hardest to keep. Each renewal lets an operator re-tender, insource or switch rivals, while migration disruption gives incumbents an advantage that still must be earned. Kambi chief executive Werner Becher called betPARX an important partnership and tied the renewal to its next growth phase.",
+        "From the operator's side, betPARX sportsbook operations director Thomas Rosenbaum pointed to Kambi's record of online and on-property delivery as having played an important role in the brand's growth and success. The pairing of those two messages, network intelligence from the supplier and delivery record from the operator, is the standard language of a renewal both sides wanted. The terms that would let outsiders price the deal, its length in years and its commercial structure, were not disclosed.",
+        "## Four states, one platform decision",
+        "The footprint shows how regional operators grow: a large Pennsylvania casino as anchor, retail in Maryland and Michigan through partners, New Jersey online. One platform across that patchwork keeps the product consistent across state lines and concentrates compliance and trading in a single system.",
+        "Extensions rarely headline like launches, but they are where the supplier market is decided. A 2018 partnership now runs another multi-year term across four states; the next test is whether betPARX's growth gives either side reason to reopen the question when this term ends.",
         "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/kambi-betparx-sportsbook-deal\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
       ],
       "zh-TW": [
-        "Latest renewal strengthens a partnership first established in 2018 and will see Kambi’s Turnkey Sportsbook solution continue to support the operator across four states. Key takeaways: Kambi Group has signed a multi-year extension to its sportsbook agreement with Parx Online, Inc., operator of the betPARX brand. The partnership, which began in 2018, covers Kambi’s Turnkey...",
+        "對美國體育博彩而言，2018年已經是很久以前的事了。那一年，Kambi Group與betPARX品牌營運商Parx Online, Inc.首次合作，正值美國受監管市場擴張的最初階段。雙方如今簽下多年期續約，而這次續約所透露的，與其說是產品本身，不如說是更換體育博彩供應商的成本。",
+        "依續約內容，Kambi的Turnkey Sportsbook將繼續支撐betPARX的線上與實體業務。實體方面涵蓋被形容為賓州最大賭場綜合體的Parx Casino，以及馬里蘭州的Greenmount Station與密西根州的Gun Lake Casino兩處合作據點。線上方面，betPARX在上述三州之外還營運紐澤西州，合計四個州。因此版圖先天混合：三州有賭場樓面，四州有手機與電腦上的投注。",
+        "## 「一站式」到底買到了什麼",
+        "一站式體育博彩是一種端到端的供應安排：營運商不必自建賠率、交易團隊與投注平台，而是直接接上供應商的系統。品牌、牌照與顧客關係留在betPARX手上，負責為盤口定價、管理風險並運行投注產品的機器，則來自Kambi。對以賭場為主體的營運商而言，這種分工免去了在每個聯賽賽程與法規變化中維持一支專業交易團隊的負擔。",
+        "Kambi賣點在網絡規模：以全球170億歐元流動性的洞察支撐人工智慧交易、產品開發與玩家參與。定價與風險模型以多市場流量訓練，理應優於單一帳本，也讓小營運商取得難以自建的工具。這是否反映在留存率或顧客留存，公布未揭露，但這正是續約販售的論點。",
+        "## 續約才是真正的記分板",
+        "供應商協議最容易公布、最難守住。每次續約，營運商都能重新招標、自建或轉投對手；遷移干擾給現任者優勢，但仍須靠表現賺。Kambi執行長Werner Becher稱betPARX是重要夥伴，並把續約連結其下一階段成長。",
+        "營運商方面，betPARX體育博彩營運總監Thomas Rosenbaum指出，Kambi在線上與實體交付上的紀錄，對該品牌的成長與成功扮演了重要角色。供應商談網絡智慧、營運商談交付紀錄，這組搭配是雙方都想要續約時的標準語言。能讓外界為交易定價的條款，也就是確切年數與商業結構，則沒有公布。",
+        "## 四個州，一次平台決策",
+        "版圖顯示區域營運商如何成長：賓州大型賭場為錨，透過夥伴延伸馬里蘭與密西根實體，線上加紐澤西。單一平台橫跨拼布，讓跨州產品一致，合規與交易也集中於一個系統。",
+        "續約不像新上線搶標題，卻是供應商市場真正分勝負之處。始於2018年的合作再續多年、橫跨四州；下個考驗是betPARX成長會否在本期到期時，給任一方重開問題的理由。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/kambi-betparx-sportsbook-deal\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Latest renewal strengthens a partnership first established in 2018 and will see Kambi’s Turnkey Sportsbook solution continue to support the operator across four states. Key takeaways: Kambi Group has signed a multi-year extension to its sportsbook agreement with Parx Online, Inc., operator of the betPARX brand. The partnership, which began in 2018, covers Kambi’s Turnkey...",
+        "对美国体育博彩而言，2018年已经是很久以前的事了。那一年，Kambi Group与betPARX品牌运营商Parx Online, Inc.首次合作，正值美国受监管市场扩张的最初阶段。双方如今签下多年期续约，而这次续约所透露的，与其说是产品本身，不如说是更换体育博彩供应商的成本。",
+        "依续约内容，Kambi的Turnkey Sportsbook将继续支撑betPARX的线上与实体业务。实体方面涵盖被形容为宾州最大赌场综合体的Parx Casino，以及马里兰州的Greenmount Station与密西根州的Gun Lake Casino两处合作据点。线上方面，betPARX在上述三州之外还运营新泽西州，合计四个州。因此版图先天混合：三州有赌场楼面，四州有手机与电脑上的投注。",
+        "## “一站式”到底买到了什么",
+        "一站式体育博彩是一种端到端的供应安排：运营商不必自建赔率、交易团队与投注平台，而是直接接上供应商的系统。品牌、牌照与顾客关系留在betPARX手上，负责为盘口定价、管理风险并运行投注产品的机器，则来自Kambi。对以赌场为主体的运营商而言，这种分工免去了在每个联赛赛程与法规变化中维持一支专业交易团队的负担。",
+        "Kambi卖点在网络规模：以全球170亿欧元流动性的洞察支撑人工智能交易、产品开发与玩家参与。定价与风险模型以多市场流量训练，理应优于单一账本，也让小运营商取得难以自建的工具。这是否反映在留存率或顾客留存，公布未披露，但这正是续约贩售的论点。",
+        "## 续约才是真正的记分板",
+        "供应商协议最容易公布、最难守住。每次续约，运营商都能重新招标、自建或转投对手；迁移干扰给现任者优势，但仍须靠表现赚。Kambi首席执行官Werner Becher称betPARX是重要伙伴，并把续约连接其下一阶段增长。",
+        "运营商方面，betPARX体育博彩运营总监Thomas Rosenbaum指出，Kambi在线上与实体交付上的记录，对该品牌的增长与成功扮演了重要角色。供应商谈网络智慧、运营商谈交付记录，这组搭配是双方都想要续约时的标准语言。能让外界为交易定价的条款，也就是确切年数与商业结构，则没有公布。",
+        "## 四个州，一次平台决策",
+        "版图显示区域运营商如何增长：宾州大型赌场为锚，通过伙伴延伸马里兰与密西根实体，线上加新泽西。单一平台横跨拼布，让跨州产品一致，合规与交易也集中于一个系统。",
+        "续约不像新上线抢标题，却是供应商市场真正分胜负之处。始于2018年的合作再续多年、横跨四州；下个考验是betPARX增长会否在本期到期时，给任一方重开问题的理由。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/kambi-betparx-sportsbook-deal\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/35120075/"
   },
   {
     "slug": "why-great-content-is-no-longer-enough-for-sportsbooks",
@@ -1235,9 +1551,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-22",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/23391604/pexels-photo-23391604.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/17801590/pexels-photo-17801590.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://igamingbusiness.com/sports-betting/great-content-sportsbooks/",
     "sourceName": "iGaming Business",
@@ -1246,8 +1562,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Why great content is no longer enough for sportsbooks",
-      "zh-TW": "Why great content is no longer enough for sportsbooks",
-      "zh-CN": "Why great content is no longer enough for sportsbooks"
+      "zh-TW": "內容再多也不夠了：體育博彩平台真正缺的是個人化",
+      "zh-CN": "内容再多也不够了：体育博彩平台真正缺的是个性化"
     },
     "kicker": {
       "en": "LATEST",
@@ -1255,24 +1571,55 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Delasport CEO Oren Cohen Shwartz tells iGB what sportsbook operators can learn from the world’s leading digital consumer brands and why personalisation and product differentiation are increasingly important.",
-      "zh-TW": "Delasport CEO Oren Cohen Shwartz tells iGB what sportsbook operators can learn from the world’s leading digital consumer brands and why personalisation and product differentiation are increasingly important.",
-      "zh-CN": "Delasport CEO Oren Cohen Shwartz tells iGB what sportsbook operators can learn from the world’s leading digital consumer brands and why personalisation and product differentiation are increasingly important."
+      "en": "Delasport chief executive Oren Cohen Shwartz argues sportsbooks should learn from leading digital consumer brands, where personalisation and product differentiation now decide who keeps the customer.",
+      "zh-TW": "Delasport 執行長 Oren Cohen Shwartz 認為，體育博彩平台該向大型數位消費品牌取經：個人化與產品差異，才是留住玩家的關鍵。",
+      "zh-CN": "Delasport 首席执行官 Oren Cohen Shwartz 认为，体育博彩平台该向大型数字消费品牌取经：个性化与产品差异，才是留住用户的关键。"
     },
     "body": {
       "en": [
-        "Delasport CEO Oren Cohen Shwartz tells iGB what sportsbook operators can learn from the world’s leading digital consumer brands and why personalisation and product differentiation are increasingly important.",
+        "A sportsbook can list thousands of events and hundreds of markets, price them as sharply as any rival, and still greet every customer with exactly the same homepage. For Delasport chief executive Oren Cohen Shwartz, that is the industry's blind spot: content has become the price of entry, not the reason anyone stays. What separates one book from another is how easily a player finds what they actually care about.",
+        "His reference points sit outside betting. A decade ago Netflix estimated personalisation saved it more than $1 billion a year, while Spotify and Instagram made an individualised home screen the default. Sportsbooks still expect players to dig through long lists of sports, competitions and markets. With H2 Gambling Capital projecting global online gambling revenue to pass $500 billion by 2030, that digging only gets more expensive.",
+        "## Why the long list loses people",
+        "Sport is intensely personal. One bettor follows a single club, another bets only on tennis, a third waits for prices to move in the final hour before kick-off. Serving those three people the same front page wastes technology that already exists to surface relevant content, Cohen Shwartz says, and squanders the passion that makes sport different from other entertainment.",
+        "There are historical reasons. Innovation long concentrated on pricing, trading automation, risk management and adding content, while the player experience advanced far more slowly. Worse, operators benchmark against competitors and suppliers replicate whatever worked, producing a cycle of imitation rather than innovation. Designed from scratch today, he doubts a sportsbook would look like the ones we have.",
+        "## A new logo is not differentiation",
+        "Swapping a logo, colours and banners does not make a product distinct. Cohen Shwartz argues that too many operators receive a finished product instead of tools to shape their own, when the real levers are pricing, content prioritisation, promotions, real-time engagement, player journeys and the interface itself. Even brands on the same underlying technology can feel entirely different if that technology is flexible enough.",
+        "Localisation is underestimated too. Translating the interface, supporting local currency and meeting regulations are only the floor; localisation also covers which content leads, pricing, trading strategy and engagement, because habits, preferred markets and odds formats differ sharply between countries, even where football dominates both. Technology can be global, he says, but the experience must be local and, ultimately, personal.",
+        "## AI with a job to do",
+        "On artificial intelligence, he identifies four areas of value: understanding preferences to improve discovery, spotting unusual betting patterns and refining prices in real time, automating repetitive work and support, and detecting early signs of problem gambling. Conversational interfaces could change interaction altogether. But AI is not an objective in itself; every initiative needs a clear purpose and measurable results, and advantage belongs to whoever uses it most effectively, not most often.",
+        "Nor will machines replace traders: markets do not always behave predictably, so experienced staff still decide when exposure should change and when a move is just noise. His closing point targets casino-led brands that treat sports as a commodity, when acquiring a sports bettor can cost 40% to 50% less than a casino player. Marketing brings players through the door, he says; the product gives them a reason to stay. Open a sportsbook and see whether its homepage knows who you are.",
         "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/sports-betting/great-content-sportsbooks/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
       ],
       "zh-TW": [
-        "Delasport CEO Oren Cohen Shwartz tells iGB what sportsbook operators can learn from the world’s leading digital consumer brands and why personalisation and product differentiation are increasingly important.",
+        "一家體育博彩平台可以上架成千上萬場賽事、幾百種玩法，賠率也跟對手咬得很緊，玩家打開 App 的第一眼，看到的卻可能跟所有人一模一樣。Delasport 執行長 Oren Cohen Shwartz 的看法很直接：內容只是入場券，不再是贏下市場的理由。真正拉開差距的，是玩家如何找到自己想看的東西，以及這個過程順不順手。",
+        "他舉的例子來自博彩業之外。Netflix 十年前就曾估計，個人化推薦技術每年替公司省下超過 10 億美元；Spotify 與 Instagram 也早把「每個人看到的首頁都不一樣」當成基本功。反觀體育博彩，業界至今仍期待玩家自己在冗長的運動、聯賽與玩法清單裡慢慢翻找。H2 Gambling Capital 預估全球線上博弈毛收入 2030 年將突破 5,000 億美元，市場越大，這種翻找的成本越顯眼。",
+        "## 長清單為什麼留不住人",
+        "體育本來就是最個人化的題材之一：有人只看自己支持的球隊，有人只下注網球盤口，有人專挑賽前最後一小時的賠率變化。兩個興趣完全不同的玩家，卻被丟進同一個首頁，在 Cohen Shwartz 看來是浪費。技術明明已經能把相關內容推到前面，許多平台卻還停留在「把所有東西都擺出來」的階段。",
+        "這有歷史原因。多年來創新幾乎都投在定價、交易自動化、風險管理與擴充內容上，玩家體驗明顯慢了一截。更麻煩的是模仿循環：營運商拿對手當標竿，供應商複製成功的功能，結果大家越做越像。如果今天從零設計一個平台，它還會長得跟現在一樣嗎？他的答案是不會。",
+        "## 換個標誌，不等於做出差異",
+        "差異化也不只是把標誌、顏色和橫幅換掉。Cohen Shwartz 認為，許多平台拿到的是一套「完成品」，而不是能自己塑形的工具；真正能拉開距離的是定價策略、內容排序、促銷設計、即時互動、玩家路徑與介面本身。即使共用同一家技術供應商，只要底層夠有彈性，兩家品牌完全可以長得不一樣。",
+        "在地化同樣被低估。翻譯介面、支援當地貨幣、符合法規只是最低門檻；他說的在地化還包括內容排序、定價、交易策略與互動方式。即使同樣以足球為主流，各國的下注習慣、偏好玩法與賠率格式也可能天差地遠。技術可以全球化，體驗必須在地、最終還要個人化。",
+        "## AI 要解決問題，不是裝飾品",
+        "談到 AI，他點出四個方向：理解偏好、改善內容探索；在交易與風控上辨識異常下注、即時調整定價；自動化重複工作與客服；及早察覺問題博弈跡象並介入。生成式 AI 的對話式介面還可能改變互動方式。但他警告，導入 AI 不該是目的本身，每個專案都要有清楚目標與可衡量的結果，優勢來自用得最有效的人，而不是用得最多的人。",
+        "他也不認為機器能取代交易員：市場不會總照模型走，資深人員的經驗仍在判斷何時調整曝險、何時只是雜訊。至於以賭場產品為主的品牌，他提醒體育博彩的戰略價值常被低估，取得一名體育博彩玩家的成本可能比賭場玩家低 40% 到 50%。行銷把人帶進門，產品才給人留下來的理由——下次打開任何一家平台，不妨看看它的首頁認不認得你。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/sports-betting/great-content-sportsbooks/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Delasport CEO Oren Cohen Shwartz tells iGB what sportsbook operators can learn from the world’s leading digital consumer brands and why personalisation and product differentiation are increasingly important.",
+        "一家体育博彩平台可以上架成千上万场比赛、几百种玩法，赔率也和对手咬得很紧，用户打开应用的第一眼，看到的却可能和所有人一模一样。Delasport 首席执行官 Oren Cohen Shwartz 的看法很直接：内容只是入场券，不再是赢下市场的理由。真正拉开差距的，是用户如何找到自己想看的东西，以及这个过程顺不顺手。",
+        "他举的例子来自博彩业之外。Netflix 十年前就曾估算，个性化推荐技术每年为公司省下超过 10 亿美元；Spotify 与 Instagram 也早把“每个人看到的首页都不一样”当成基本功。反观体育博彩，行业至今仍期待用户自己在冗长的运动、联赛与玩法列表里慢慢翻找。H2 Gambling Capital 预计全球在线博弈毛收入 2030 年将突破 5,000 亿美元，市场越大，这种翻找的成本越显眼。",
+        "## 长列表为什么留不住人",
+        "体育本来就是最个性化的题材之一：有人只看自己支持的球队，有人只投注网球盘口，有人专挑赛前最后一小时的赔率变化。两个兴趣完全不同的用户，却被丢进同一个首页，在 Cohen Shwartz 看来是浪费。技术明明已经能把相关内容推到前面，许多平台却还停留在“把所有东西都摆出来”的阶段。",
+        "这有历史原因。多年来创新几乎都投在定价、交易自动化、风险管理与扩充内容上，用户体验明显慢了一截。更麻烦的是模仿循环：运营商拿对手当标杆，供应商复制成功的功能，结果大家越做越像。如果今天从零设计一个平台，它还会长得和现在一样吗？他的答案是不会。",
+        "## 换个标志，不等于做出差异",
+        "差异化也不只是把标志、颜色和横幅换掉。Cohen Shwartz 认为，许多平台拿到的是一套“成品”，而不是能自己塑形的工具；真正能拉开距离的是定价策略、内容排序、促销设计、实时互动、用户路径与界面本身。即使共用同一家技术供应商，只要底层够有弹性，两家品牌完全可以长得不一样。",
+        "本地化同样被低估。翻译界面、支持当地货币、符合法规只是最低门槛；他说的本地化还包括内容排序、定价、交易策略与互动方式。即使同样以足球为主流，各国的投注习惯、偏好玩法与赔率格式也可能天差地远。技术可以全球化，体验必须本地、最终还要个性化。",
+        "## AI 要解决问题，不是装饰品",
+        "谈到 AI，他点出四个方向：理解偏好、改善内容探索；在交易与风控上识别异常投注、实时调整定价；自动化重复工作与客服；及早察觉问题博弈迹象并介入。生成式 AI 的对话式界面还可能改变互动方式。但他警告，引入 AI 不该是目的本身，每个项目都要有清楚目标与可衡量的结果，优势来自用得最有效的人，而不是用得最多的人。",
+        "他也不认为机器能取代交易员：市场不会总照模型走，资深人员的经验仍在判断何时调整风险敞口、何时只是噪声。至于以赌场产品为主的品牌，他提醒体育博彩的战略价值常被低估，获取一名体育博彩用户的成本可能比赌场用户低 40% 到 50%。营销把人带进门，产品才给人留下来的理由——下次打开任何一家平台，不妨看看它的首页认不认得你。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/sports-betting/great-content-sportsbooks/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/17801590/"
   },
   {
     "slug": "malta-s-licence-count-keeps-falling-as-gaming-jobs-hold-near-15-000",
@@ -1280,9 +1627,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-22",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/24709179/pexels-photo-24709179.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/17745127/pexels-photo-17745127.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://igamingbusiness.com/legal-compliance/maltas-licence-count-keeps-falling-as-gaming-jobs-hold-near-15000/",
     "sourceName": "iGaming Business",
@@ -1291,8 +1638,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Malta’s licence count keeps falling as gaming jobs hold near 15,000",
-      "zh-TW": "Malta’s licence count keeps falling as gaming jobs hold near 15,000",
-      "zh-CN": "Malta’s licence count keeps falling as gaming jobs hold near 15,000"
+      "zh-TW": "馬爾他牌照減到 309 張，博弈就業卻穩守近 15,000 人",
+      "zh-CN": "马耳他牌照减到 309 张，博弈就业却稳守近 15,000 人"
     },
     "kicker": {
       "en": "LATEST",
@@ -1301,23 +1648,51 @@ window.ARTICLES_DATA = [
     },
     "excerpt": {
       "en": "Malta's licence base shrank to 309 in the first half of 2026, while gaming jobs held at almost 15,000 and payments to the regulator rose to €44.4 million.",
-      "zh-TW": "Malta's licence base shrank to 309 in the first half of 2026, while gaming jobs held at almost 15,000 and payments to the regulator rose to €44.4 million.",
-      "zh-CN": "Malta's licence base shrank to 309 in the first half of 2026, while gaming jobs held at almost 15,000 and payments to the regulator rose to €44.4 million."
+      "zh-TW": "2026 年上半年，馬爾他的博弈牌照縮減至 309 張，但相關就業仍接近 15,000 人，業者繳給監管機構的款項更升至 4,440 萬歐元。",
+      "zh-CN": "2026 年上半年，马耳他的博弈牌照缩减至 309 张，但相关就业仍接近 15,000 人，业者缴给监管机构的款项更升至 4,440 万欧元。"
     },
     "body": {
       "en": [
-        "Malta's licence base shrank to 309 in the first half of 2026, while gaming jobs held at almost 15,000 and payments to the regulator rose to €44.4 million.",
+        "Two lines are moving in opposite directions. The number of licences issued by the Malta Gaming Authority keeps falling, while the jobs and money attached to the sector barely budge. The regulator's interim report for the first half of 2026, published on 17 December, makes the gap plain: fewer licences does not mean a smaller industry.",
+        "## 309 licences, 303 companies",
+        "At the end of June the MGA licensed 303 companies holding 309 licences, down from 312 a year earlier and well below the 345 recorded in the first half of 2023. That is 36 licences gone in three years, and the regulator attributes the decline to consolidation and operators reassessing how and where they structure licensed activities, rather than to an exodus. Part of the story, in other words, is the same business being done under fewer licences.",
+        "The mix matters more than the total. Supplier licences now number 177, or 57.3% of the whole, and accounted for six of the eight new licences issued during the period. MGA chairperson Ryan C Pace wrote in the authority's 2025 annual report, published in June, that new business models are emerging and Malta's role as a hub for international supplier businesses continues to strengthen. The figures back him up: the island's centre of gravity is shifting from operators who face players directly towards the companies selling them platforms, games and technology.",
+        "## Jobs flat, regulator payments up",
+        "Employment hardly moved. MGA licensees employed 14,976 full-time equivalents in Malta, slightly up from 14,775 a year earlier and equal to 4.8% of the national workforce. Of those, 9,829 worked on MGA-licensed online activities and 973 in land-based venues, while 4,174 worked on activities licensed elsewhere or for related companies. That last group is a reminder that Malta sells more than its own licence; it sells a ready-made cluster of staff and offices.",
+        "Money did not follow licences down either. The MGA collected €44.4 million in compliance contributions, licence fees, levies and consumption tax, up from €41.5 million in the first half of 2025. The sector generated an estimated €655.6 million in gross value added, about 5.6% of Malta's economic output and broadly flat against €659.4 million a year earlier, rising to 7.2% once indirect effects are included. The regulator notes the estimate includes firms it does not license and excludes some supplier activity, so it should be read with that caveat attached.",
+        "## What the enforcement numbers say",
+        "The other half of the report is enforcement. The MGA issued 26 administrative penalties worth €247,210, along with 17 warnings and 23 cease and desist letters, and it suspended one licence and cancelled another. Malta's Financial Intelligence Analysis Unit separately imposed anti-money laundering measures of just over €306,600 on two licensees. The fines are small next to €44.4 million of regulator income, but the volume of warnings and letters shows day-to-day supervisory friction has not faded with the licence count.",
+        "Taken together, Malta's story is concentration rather than decline: fewer companies and fewer licences, but the people and the money remain, and suppliers take a growing share. That cuts both ways for the regulator, because larger, more concentrated licensees mean fewer firms to supervise and more jobs and revenue riding on each one. Full-year figures will come in the MGA's Annual Report for 2026, which will show whether the first half's steadiness was a trend or just a half.",
         "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/legal-compliance/maltas-licence-count-keeps-falling-as-gaming-jobs-hold-near-15000/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
       ],
       "zh-TW": [
-        "Malta's licence base shrank to 309 in the first half of 2026, while gaming jobs held at almost 15,000 and payments to the regulator rose to €44.4 million.",
+        "兩條線往相反方向走：一條是馬爾他博弈管理局（MGA）發出的牌照數量，持續往下；另一條是這個產業養活的工作與繳出的錢，幾乎沒有退。MGA 在 12 月 17 日公布的 2026 年上半年期中報告，把這種落差攤得很清楚——牌照變少，不等於產業在縮小。",
+        "## 309 張牌照，303 家公司",
+        "截至 2026 年 6 月底，MGA 共核發 309 張牌照給 303 家公司，低於一年前的 312 張，更明顯低於 2023 年上半年的 345 張。三年少了 36 張，監管機構的解釋不是業者出走，而是產業整合，加上業者重新評估把受監管業務放在哪裡、如何安排架構。換句話說，牌照數下降有一部分是「同一批生意用更少的牌照在做」。",
+        "結構變化比總數更值得看。供應商牌照如今有 177 張，占總數 57.3%，上半年新發的 8 張牌照裡就有 6 張屬於這一類。MGA 主席 Ryan C Pace 在 6 月公布的 2025 年年報中說，新的商業模式不斷出現，馬爾他作為國際博弈供應商樞紐的角色持續增強。數字對得上他的說法：馬爾他的重心正從直接面對玩家的營運商，移向賣平台、遊戲與技術的供應商。",
+        "## 就業幾乎沒動，監管收入反而上升",
+        "就業面幾乎紋風不動。MGA 持牌業者在馬爾他的僱用人數為 14,976 個全職等值職位，略高於一年前的 14,775 個，占全國勞動力的 4.8%。其中 9,829 人從事 MGA 核准的線上業務，973 人在實體場所，另外 4,174 人做的是其他司法管轄區核准的業務或關係企業的工作。最後這一塊提醒我們，馬爾他賣的不只是自己的牌照，還有現成的人才與辦公聚落。",
+        "錢的流向同樣沒有跟著牌照數下滑。MGA 上半年收取的合規繳款、牌照費、徵費與消費稅合計 4,440 萬歐元，高於 2025 年同期的 4,150 萬歐元。產業估計創造 6.556 億歐元的毛附加價值，約占馬爾他經濟產出的 5.6%，與一年前的 6.594 億歐元大致持平；計入間接效應，占比升至 7.2%。監管機構也註明，這個估計包含未持有 MGA 牌照的公司，同時排除了部分供應商活動，解讀時要留一點餘地。",
+        "## 執法數字透露的另一面",
+        "報告的另一半是執法。上半年 MGA 開出 26 張行政罰單，金額合計 247,210 歐元，另有 17 次警告與 23 封要求停止違規的信函，並暫停一張牌照、撤銷另一張。馬爾他金融情報分析單位也對兩家持牌業者祭出合計略高於 306,600 歐元的反洗錢措施。罰款金額跟 4,440 萬歐元的監管收入相比不大，但警告與信函的數量說明，日常監理的摩擦並沒有隨著牌照減少而消失。",
+        "把這些數字放在一起，馬爾他的故事不是衰退，而是濃縮：公司更少、牌照更少，但人還在、錢還在，供應商的比重還在上升。這種結構對監管機構其實是雙面刃——業者規模變大、更集中，監理對象變少，卻也代表任何一家出問題，波及的就業與收入都更大。完整年度數字要等 MGA 的 2026 年年報，屆時才能確認上半年的穩定，是趨勢還是只是上半年。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/legal-compliance/maltas-licence-count-keeps-falling-as-gaming-jobs-hold-near-15000/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Malta's licence base shrank to 309 in the first half of 2026, while gaming jobs held at almost 15,000 and payments to the regulator rose to €44.4 million.",
+        "两条线往相反方向走：一条是马耳他博弈管理局（MGA）发出的牌照数量，持续往下；另一条是这个产业养活的工作与缴出的钱，几乎没有退。MGA 在 12 月 17 日公布的 2026 年上半年中期报告，把这种落差摊得很清楚——牌照变少，不等于产业在缩小。",
+        "## 309 张牌照，303 家公司",
+        "截至 2026 年 6 月底，MGA 共核发 309 张牌照给 303 家公司，低于一年前的 312 张，更明显低于 2023 年上半年的 345 张。三年少了 36 张，监管机构的解释不是业者出走，而是产业整合，加上业者重新评估把受监管业务放在哪里、如何安排架构。换句话说，牌照数下降有一部分是“同一批生意用更少的牌照在做”。",
+        "结构变化比总数更值得看。供应商牌照如今有 177 张，占总数 57.3%，上半年新发的 8 张牌照里就有 6 张属于这一类。MGA 主席 Ryan C Pace 在 6 月公布的 2025 年年报中说，新的商业模式不断出现，马耳他作为国际博弈供应商枢纽的角色持续增强。数字对得上他的说法：马耳他的重心正从直接面对用户的运营商，移向卖平台、游戏与技术的供应商。",
+        "## 就业几乎没动，监管收入反而上升",
+        "就业面几乎纹丝不动。MGA 持牌业者在马耳他的雇用人数为 14,976 个全职等值岗位，略高于一年前的 14,775 个，占全国劳动力的 4.8%。其中 9,829 人从事 MGA 批准的在线业务，973 人在实体场所，另外 4,174 人做的是其他司法辖区批准的业务或关联企业的工作。最后一块提醒我们，马耳他卖的不只是自己的牌照，还有现成的人才与办公聚落。",
+        "钱的流向同样没有跟着牌照数下滑。MGA 上半年收取的合规缴款、牌照费、征费与消费税合计 4,440 万欧元，高于 2025 年同期的 4,150 万欧元。产业估计创造 6.556 亿欧元的毛附加值，约占马耳他经济产出的 5.6%，与一年前的 6.594 亿欧元大致持平；计入间接效应，占比升至 7.2%。监管机构也注明，这个估计包含未持有 MGA 牌照的公司，同时排除了部分供应商活动，解读时要留一点余地。",
+        "## 执法数字透露的另一面",
+        "报告的另一半是执法。上半年 MGA 开出 26 张行政罚单，金额合计 247,210 欧元，另有 17 次警告与 23 封要求停止违规的信函，并暂停一张牌照、撤销另一张。马耳他金融情报分析单位也对两家持牌业者祭出合计略高于 306,600 欧元的反洗钱措施。罚款金额跟 4,440 万欧元的监管收入相比不大，但警告与信函的数量说明，日常监管的摩擦并没有随着牌照减少而消失。",
+        "把这些数字放在一起，马耳他的故事不是衰退，而是浓缩：公司更少、牌照更少，但人还在、钱还在，供应商的比重还在上升。这种结构对监管机构其实是双刃剑——业者规模变大、更集中，监管对象变少，却也意味着任何一家出问题，波及的就业与收入都更大。完整年度数字要等 MGA 的 2026 年年报，届时才能确认上半年的稳定，是趋势还是只是上半年。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/legal-compliance/maltas-licence-count-keeps-falling-as-gaming-jobs-hold-near-15000/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/17745127/"
   },
   {
     "slug": "brazil-s-attorney-general-s-office-sues-meta-and-tiktok-over-betting",
@@ -1325,9 +1700,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-22",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/17408748/pexels-photo-17408748.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/311624/pexels-photo-311624.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://igamingbusiness.com/legal-compliance/brazil-agu-sues-meta-tiktok-betting-ad-profits/",
     "sourceName": "iGaming Business",
@@ -1336,8 +1711,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Brazil’s Attorney General’s Office sues Meta and TikTok over betting ad profits",
-      "zh-TW": "Brazil’s Attorney General’s Office sues Meta and TikTok over betting ad profits",
-      "zh-CN": "Brazil’s Attorney General’s Office sues Meta and TikTok over betting ad profits"
+      "zh-TW": "巴西禁令後廣告還在跑，檢察總署起訴 Meta 與 TikTok 追討收益",
+      "zh-CN": "巴西禁令后广告还在跑，总检察署起诉 Meta 与 TikTok 追讨收益"
     },
     "kicker": {
       "en": "LATEST",
@@ -1345,24 +1720,52 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Meta and TikTok face legal action in Brazil over thousands of betting advertisements identified after the country's ban.",
-      "zh-TW": "Meta and TikTok face legal action in Brazil over thousands of betting advertisements identified after the country's ban.",
-      "zh-CN": "Meta and TikTok face legal action in Brazil over thousands of betting advertisements identified after the country's ban."
+      "en": "Meta and TikTok face legal action in Brazil over thousands of betting advertisements identified after the country's ban, with the state seeking the profits those ads generated.",
+      "zh-TW": "巴西下達博弈禁令後，Meta 與 TikTok 平台上仍被查出數千則博弈廣告；巴西聯邦檢察總署已提告，要求兩家公司交出廣告收益。",
+      "zh-CN": "巴西下达博弈禁令后，Meta 与 TikTok 平台上仍被查出数千则博弈广告；巴西联邦总检察署已提起诉讼，要求两家公司交出广告收益。"
     },
     "body": {
       "en": [
-        "Meta and TikTok face legal action in Brazil over thousands of betting advertisements identified after the country's ban.",
+        "The ban arrived, and the advertisements kept running anyway. Brazil prohibited betting activity in September 2026 through Provisional Measure 1,394, yet over the following two months thousands of paid ads promoting betting websites were still found inside the advertising systems of Meta and TikTok. Brazil's Attorney General's Office, the AGU, has now taken both companies to court on a precise argument: those ads should never have run, and the money the platforms made from them should not stay with the platforms.",
+        "## How 3,142 ads got counted",
+        "The evidence comes from the platforms' own advertising libraries. The National Secretariat for Digital Rights of the Ministry of Justice, Sedigi, surveyed the ad libraries of TikTok and Meta, the latter covering Facebook, Instagram, Threads, WhatsApp, Messenger and the Audience Network. Between 13 October and 30 November, five rounds of monitoring identified 1,770 advertisements for illegal gambling on Meta, while November monitoring on TikTok directly identified a further 1,372. Together that is 3,142 paid promotions that ran after the ban took effect.",
+        "Ad libraries were built by platforms to demonstrate transparency, and here they have become the regulator's counting tool. Enforcement of this kind used to founder on proving an ad ever existed; a public archive lets the state tally systematically, preserve the record and carry the numbers into court. The transparency mechanism the platforms created is now the evidence base for holding the platforms themselves responsible.",
+        "## The arithmetic of BRL3.14 million",
+        "The AGU's public civil action seeks payment of at least BRL3.14 million, about $555,771, tied to profits from the identified advertisements: BRL1.77 million from Meta and BRL1.37 million from TikTok. Further compensation for collective moral damages may be set by the courts, and the money is to go to the Fund for the Defence of Diffuse Rights, which finances projects benefiting society. The design is deliberate: this is not revenue for the treasury, but profit from unlawful ads redirected to public purposes.",
+        "The sum itself is modest for two multinational companies, closer to symbolic than painful. The real pressure sits in the other half of the claim. The AGU has urgently asked the Federal Court of the Federal District to compel both companies to adopt automated tools that prevent any new betting advertisements targeting the Brazilian public, with a minimum daily fine of BRL1,000 for each irregular advertisement if they fail to comply. A per-ad, per-day penalty means the cost of delay rises with every ad that slips through, rather than ending in a single negotiated settlement.",
+        "## Who guards the gate",
+        "At its core, the case asks where responsibility for enforcing a ban actually sits. Betting operators who kept buying ads after the prohibition are plainly in breach, but an ad only reaches Brazilian users after passing through a platform's review and delivery machinery. The AGU's position is that platforms cannot limit themselves to taking ads down afterwards; they must block them beforehand with automated systems, and answer for the profits already earned.",
+        "That question travels well beyond Brazil. Wherever a market bans a category of advertising, regulators will ask why the system let it through, and the existence of ad libraries makes claims of ignorance harder to sustain. How the court rules on disgorging profits and mandating automated prevention will decide whether this is a one-off fine or a step towards making platforms the enforcers of Brazil's ban. Before any ruling, the numbers have already made their point: after the prohibition, at least 3,142 ads completed their run.",
         "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/legal-compliance/brazil-agu-sues-meta-tiktok-betting-ad-profits/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
       ],
       "zh-TW": [
-        "Meta and TikTok face legal action in Brazil over thousands of betting advertisements identified after the country's ban.",
+        "禁令下達之後，廣告並沒有跟著消失。巴西在 2026 年 9 月透過第 1,394 號臨時措施禁止博弈活動，但接下來兩個多月，Meta 與 TikTok 的廣告系統裡仍被找出數千則推廣博弈網站的付費廣告。現在巴西聯邦檢察總署（AGU）把兩家公司告上法院，理由很具體：這些廣告不該存在，而平台從中賺到的錢，不該留在平台手裡。",
+        "## 3,142 則廣告是怎麼被數出來的",
+        "這起案件的證據來自平台自己的廣告資料庫。司法部全國數位權利秘書處（Sedigi）檢視了 TikTok 與 Meta 的廣告檔案庫，後者涵蓋 Facebook、Instagram、Threads、WhatsApp、Messenger 與 Audience Network。2026 年 10 月 13 日至 11 月 30 日之間，五輪監測在 Meta 平台上找出 1,770 則非法博弈廣告；TikTok 在 11 月的監測中也被直接查出 1,372 則。兩邊加起來 3,142 則，每一則都是禁令生效後仍在投放的付費內容。",
+        "廣告資料庫原本是平台用來展示透明度的工具，這次卻成了監管者數廣告的依據。這一點值得注意：過去這類執法往往卡在「證明廣告存在過」，而公開檔案庫讓政府能系統性地清點、留存紀錄，再把數字帶進法庭。平台自己建的透明機制，正在反過來成為追究平台責任的證據來源。",
+        "## 314 萬雷亞爾的帳怎麼算",
+        "AGU 提起的是公益民事訴訟，要求兩家公司支付至少 314 萬雷亞爾（約 55.6 萬美元），對應被查獲廣告帶來的收益：Meta 177 萬雷亞爾，TikTok 137 萬雷亞爾。除了這筆收益返還，法院還可能另外裁定集體精神損害賠償，金額由法院決定；款項將撥入「擴散性權利防衛基金」（FDD），用於造福社會的專案。換句話說，這起訴訟的設計不是讓國庫進帳，而是把違規廣告的利潤轉成公共用途。",
+        "金額本身不算大，對兩家跨國公司而言更像象徵性的。真正的壓力在訴訟的另一部分：AGU 緊急請求聯邦區聯邦法院命令兩家公司採用自動化工具，阻止任何針對巴西公眾的新博弈廣告；若不遵守，聯邦政府要求每則違規廣告每天至少罰 1,000 雷亞爾。罰款按則、按天累計，意味著拖延的成本會隨著漏網廣告的數量線性上升，而不是一筆談好的和解金就能了事。",
+        "## 法院要決定的是誰來把關",
+        "這起案件的核心問題，其實是禁令的執行責任落在誰身上。博弈業者在禁令後繼續買廣告，固然是違規的一方；但廣告能被投放、被系統接受、被推送給巴西使用者，中間經過的是平台的審核與投放機制。AGU 的主張等於是說，平台不能只在事後下架，還必須在事前用自動化手段擋下來，並且為已經賺到的收益負責。",
+        "對平台而言，這類要求牽涉的不只是巴西一地。只要一個市場對某類廣告下了禁令，監管者就會問同樣的問題：你的系統為什麼還讓它通過？而廣告資料庫的存在，讓「我們不知道」越來越難成立。法院最終如何裁定收益返還與自動化封堵的要求，將決定這起訴訟只是一次性的罰款，還是巴西把平台變成禁令執行者的一步。在裁定出爐之前，數字已經先說了話：禁令之後，至少 3,142 則廣告跑完了它們的投放。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/legal-compliance/brazil-agu-sues-meta-tiktok-betting-ad-profits/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Meta and TikTok face legal action in Brazil over thousands of betting advertisements identified after the country's ban.",
+        "禁令下达之后，广告并没有跟着消失。巴西在 2026 年 9 月通过第 1,394 号临时措施禁止博弈活动，但接下来两个多月，Meta 与 TikTok 的广告系统里仍被找出数千则推广博弈网站的付费广告。现在巴西联邦总检察署（AGU）把两家公司告上法院，理由很具体：这些广告不该存在，而平台从中赚到的钱，不该留在平台手里。",
+        "## 3,142 则广告是怎么被数出来的",
+        "这起案件的证据来自平台自己的广告资料库。司法部全国数字权利秘书处（Sedigi）检视了 TikTok 与 Meta 的广告档案库，后者涵盖 Facebook、Instagram、Threads、WhatsApp、Messenger 与 Audience Network。2026 年 10 月 13 日至 11 月 30 日之间，五轮监测在 Meta 平台上找出 1,770 则非法博弈广告；TikTok 在 11 月的监测中也被直接查出 1,372 则。两边加起来 3,142 则，每一则都是禁令生效后仍在投放的付费内容。",
+        "广告资料库原本是平台用来展示透明度的工具，这次却成了监管者数广告的依据。这一点值得注意：过去这类执法往往卡在“证明广告存在过”，而公开档案库让政府能系统性地清点、留存记录，再把数字带进法庭。平台自己建的透明机制，正在反过来成为追究平台责任的证据来源。",
+        "## 314 万雷亚尔的账怎么算",
+        "AGU 提起的是公益民事诉讼，要求两家公司支付至少 314 万雷亚尔（约 55.6 万美元），对应被查获广告带来的收益：Meta 177 万雷亚尔，TikTok 137 万雷亚尔。除了这笔收益返还，法院还可能另外裁定集体精神损害赔偿，金额由法院决定；款项将拨入“扩散性权利防卫基金”（FDD），用于造福社会的项目。换句话说，这起诉讼的设计不是让国库进账，而是把违规广告的利润转成公共用途。",
+        "金额本身不算大，对两家跨国公司而言更像象征性的。真正的压力在诉讼的另一部分：AGU 紧急请求联邦区联邦法院命令两家公司采用自动化工具，阻止任何针对巴西公众的新博弈广告；若不遵守，联邦政府要求每则违规广告每天至少罚 1,000 雷亚尔。罚款按则、按天累计，意味着拖延的成本会随着漏网广告的数量线性上升，而不是一笔谈好的和解金就能了事。",
+        "## 法院要决定的是谁来把关",
+        "这起案件的核心问题，其实是禁令的执行责任落在谁身上。博弈业者在禁令后继续买广告，固然是违规的一方；但广告能被投放、被系统接受、被推送给巴西用户，中间经过的是平台的审核与投放机制。AGU 的主张等于是说，平台不能只在事后下架，还必须在事前用自动化手段挡下来，并且为已经赚到的收益负责。",
+        "对平台而言，这类要求牵涉的不只是巴西一地。只要一个市场对某类广告下了禁令，监管者就会问同样的问题：你的系统为什么还让它通过？而广告资料库的存在，让“我们不知道”越来越难成立。法院最终如何裁定收益返还与自动化封堵的要求，将决定这起诉讼只是一次性的罚款，还是巴西把平台变成禁令执行者的一步。在裁定出炉之前，数字已经先说了话：禁令之后，至少 3,142 则广告跑完了它们的投放。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/legal-compliance/brazil-agu-sues-meta-tiktok-betting-ad-profits/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/311624/"
   },
   {
     "slug": "wsf-odds-724-5m-in-turnover-what-s-driving-the-growth-of-football-pr",
