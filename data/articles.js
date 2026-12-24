@@ -780,6 +780,366 @@ window.ARTICLES_DATA = [
     "imageCredit": "https://www.pexels.com/photo/person-using-a-blue-calculator-5900186/"
   },
   {
+    "slug": "italy-locks-gambling-reforms-into-draft-2027-budget",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-23",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/europe/italy/2026/12/23/italy-gambling-reform-2027/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Italy locks gambling reforms into draft 2027 Budget",
+      "zh-TW": "Italy locks gambling reforms into draft 2027 Budget",
+      "zh-CN": "Italy locks gambling reforms into draft 2027 Budget"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Italy’s Chamber of Deputies has guaranteed that outstanding gambling reforms will be included in the Budget Law 2027. Following three months of revisions, on Monday (21 December), PM Giorgia Meloni’s government secured a binding confidence vote (216 in favour...",
+      "zh-TW": "Italy’s Chamber of Deputies has guaranteed that outstanding gambling reforms will be included in the Budget Law 2027. Following three months of revisions, on Monday (21 December), PM Giorgia Meloni’s government secured a binding confidence vote (216 in favour...",
+      "zh-CN": "Italy’s Chamber of Deputies has guaranteed that outstanding gambling reforms will be included in the Budget Law 2027. Following three months of revisions, on Monday (21 December), PM Giorgia Meloni’s government secured a binding confidence vote (216 in favour..."
+    },
+    "body": {
+      "en": [
+        "Italy’s Chamber of Deputies has guaranteed that outstanding gambling reforms will be included in the Budget Law 2027. Following three months of revisions, on Monday (21 December), PM Giorgia Meloni’s government secured a binding confidence vote (216 in favour to 134 against) to advance the Budget Law 2027 to the Senate, ahead of its final […]",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/europe/italy/2026/12/23/italy-gambling-reform-2027/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Italy’s Chamber of Deputies has guaranteed that outstanding gambling reforms will be included in the Budget Law 2027. Following three months of revisions, on Monday (21 December), PM Giorgia Meloni’s government secured a binding confidence vote (216 in favour to 134 against) to advance the Budget Law 2027 to the Senate, ahead of its final […]",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/europe/italy/2026/12/23/italy-gambling-reform-2027/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Italy’s Chamber of Deputies has guaranteed that outstanding gambling reforms will be included in the Budget Law 2027. Following three months of revisions, on Monday (21 December), PM Giorgia Meloni’s government secured a binding confidence vote (216 in favour to 134 against) to advance the Budget Law 2027 to the Senate, ahead of its final […]",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/europe/italy/2026/12/23/italy-gambling-reform-2027/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "world-cup-boost-can-t-stop-changing-nature-of-portuguese-gambling",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-23",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/36663499/pexels-photo-36663499.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1400&h=800",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/12/23/world-cup-portuguse-betting/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "World Cup boost can’t stop changing nature of Portuguese gambling",
+      "zh-TW": "World Cup boost can’t stop changing nature of Portuguese gambling",
+      "zh-CN": "World Cup boost can’t stop changing nature of Portuguese gambling"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "The World Cup was by far the biggest draw for football-mad Portuguese punters over the summer, but casino gaming remains by far the most popular form of gambling in the country. According to Q3 2026 figures released by the SRIJ, Portugal’s gambling regulator,...",
+      "zh-TW": "The World Cup was by far the biggest draw for football-mad Portuguese punters over the summer, but casino gaming remains by far the most popular form of gambling in the country. According to Q3 2026 figures released by the SRIJ, Portugal’s gambling regulator,...",
+      "zh-CN": "The World Cup was by far the biggest draw for football-mad Portuguese punters over the summer, but casino gaming remains by far the most popular form of gambling in the country. According to Q3 2026 figures released by the SRIJ, Portugal’s gambling regulator,..."
+    },
+    "body": {
+      "en": [
+        "The World Cup was by far the biggest draw for football-mad Portuguese punters over the summer, but casino gaming remains by far the most popular form of gambling in the country. According to Q3 2026 figures released by the SRIJ, Portugal’s gambling regulator, the World Cup accounted for 17% of all football betting throughout the […]",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/sportsbook/2026/12/23/world-cup-portuguse-betting/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "The World Cup was by far the biggest draw for football-mad Portuguese punters over the summer, but casino gaming remains by far the most popular form of gambling in the country. According to Q3 2026 figures released by the SRIJ, Portugal’s gambling regulator, the World Cup accounted for 17% of all football betting throughout the […]",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/sportsbook/2026/12/23/world-cup-portuguse-betting/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "The World Cup was by far the biggest draw for football-mad Portuguese punters over the summer, but casino gaming remains by far the most popular form of gambling in the country. According to Q3 2026 figures released by the SRIJ, Portugal’s gambling regulator, the World Cup accounted for 17% of all football betting throughout the […]",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/sportsbook/2026/12/23/world-cup-portuguse-betting/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "svenska-spel-names-new-lottery-arm-director",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-23",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/7594190/pexels-photo-7594190.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/retail/2026/12/23/svenska-spel-marie-wedin/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Svenska Spel names new lottery arm Director",
+      "zh-TW": "Svenska Spel names new lottery arm Director",
+      "zh-CN": "Svenska Spel names new lottery arm Director"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Marie Wedin has been appointed by Swedish state-owned operator Svenska Spel as the Managing Director of its Tur lottery. Officially joining on 15 March 2027, Wedin will report to Svenska Spel President and Chief Executive Officer Anna Johnson. Her tenure will...",
+      "zh-TW": "Marie Wedin has been appointed by Swedish state-owned operator Svenska Spel as the Managing Director of its Tur lottery. Officially joining on 15 March 2027, Wedin will report to Svenska Spel President and Chief Executive Officer Anna Johnson. Her tenure will...",
+      "zh-CN": "Marie Wedin has been appointed by Swedish state-owned operator Svenska Spel as the Managing Director of its Tur lottery. Officially joining on 15 March 2027, Wedin will report to Svenska Spel President and Chief Executive Officer Anna Johnson. Her tenure will..."
+    },
+    "body": {
+      "en": [
+        "Marie Wedin has been appointed by Swedish state-owned operator Svenska Spel as the Managing Director of its Tur lottery. Officially joining on 15 March 2027, Wedin will report to Svenska Spel President and Chief Executive Officer Anna Johnson. Her tenure will include leading the operator’s strategic vision of its Triss, Eurojackpot and Lotto product portfolio. […]",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/retail/2026/12/23/svenska-spel-marie-wedin/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Marie Wedin has been appointed by Swedish state-owned operator Svenska Spel as the Managing Director of its Tur lottery. Officially joining on 15 March 2027, Wedin will report to Svenska Spel President and Chief Executive Officer Anna Johnson. Her tenure will include leading the operator’s strategic vision of its Triss, Eurojackpot and Lotto product portfolio. […]",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/retail/2026/12/23/svenska-spel-marie-wedin/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Marie Wedin has been appointed by Swedish state-owned operator Svenska Spel as the Managing Director of its Tur lottery. Officially joining on 15 March 2027, Wedin will report to Svenska Spel President and Chief Executive Officer Anna Johnson. Her tenure will include leading the operator’s strategic vision of its Triss, Eurojackpot and Lotto product portfolio. […]",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/retail/2026/12/23/svenska-spel-marie-wedin/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "van-gerwen-through-but-seeds-tumble-at-ally-pally",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-23",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/darts/articles/c6wyyevvn0weo",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Van Gerwen through but seeds tumble at Ally Pally",
+      "zh-TW": "Van Gerwen through but seeds tumble at Ally Pally",
+      "zh-CN": "Van Gerwen through but seeds tumble at Ally Pally"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Three-time winner Michael van Gerwen produces a clinical display to move into the PDC World Championship last 32, but there are also major upsets.",
+      "zh-TW": "Three-time winner Michael van Gerwen produces a clinical display to move into the PDC World Championship last 32, but there are also major upsets.",
+      "zh-CN": "Three-time winner Michael van Gerwen produces a clinical display to move into the PDC World Championship last 32, but there are also major upsets."
+    },
+    "body": {
+      "en": [
+        "Three-time winner Michael van Gerwen produces a clinical display to move into the PDC World Championship last 32, but there are also major upsets.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/darts/articles/c6wyyevvn0weo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Three-time winner Michael van Gerwen produces a clinical display to move into the PDC World Championship last 32, but there are also major upsets.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/darts/articles/c6wyyevvn0weo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Three-time winner Michael van Gerwen produces a clinical display to move into the PDC World Championship last 32, but there are also major upsets.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/darts/articles/c6wyyevvn0weo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "west-brom-great-escape-hero-hoult-dies-aged-54",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-23",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/23391604/pexels-photo-23391604.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "West Brom 'great escape' hero Hoult dies aged 54",
+      "zh-TW": "West Brom 'great escape' hero Hoult dies aged 54",
+      "zh-CN": "West Brom 'great escape' hero Hoult dies aged 54"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "West Bromwich Albion confirm that former goalkeeper Russell Hoult - who starred in their 'great escape' season - has died at the age of 54.",
+      "zh-TW": "West Bromwich Albion confirm that former goalkeeper Russell Hoult - who starred in their 'great escape' season - has died at the age of 54.",
+      "zh-CN": "West Bromwich Albion confirm that former goalkeeper Russell Hoult - who starred in their 'great escape' season - has died at the age of 54."
+    },
+    "body": {
+      "en": [
+        "West Bromwich Albion confirm that former goalkeeper Russell Hoult - who starred in their 'great escape' season - has died at the age of 54.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "West Bromwich Albion confirm that former goalkeeper Russell Hoult - who starred in their 'great escape' season - has died at the age of 54.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "West Bromwich Albion confirm that former goalkeeper Russell Hoult - who starred in their 'great escape' season - has died at the age of 54.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "woods-to-use-career-money-exemption-to-play-on-2027-tour",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-23",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/12705128/pexels-photo-12705128.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/golf/articles/c5n442ze87xdo",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Woods to use career money exemption to play on 2027 Tour",
+      "zh-TW": "Woods to use career money exemption to play on 2027 Tour",
+      "zh-CN": "Woods to use career money exemption to play on 2027 Tour"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Tiger Woods choses to activate his top-25 career money list exemption to compete on the 2027 PGA Tour before the deadline on Wednesday.",
+      "zh-TW": "Tiger Woods choses to activate his top-25 career money list exemption to compete on the 2027 PGA Tour before the deadline on Wednesday.",
+      "zh-CN": "Tiger Woods choses to activate his top-25 career money list exemption to compete on the 2027 PGA Tour before the deadline on Wednesday."
+    },
+    "body": {
+      "en": [
+        "Tiger Woods choses to activate his top-25 career money list exemption to compete on the 2027 PGA Tour before the deadline on Wednesday.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/golf/articles/c5n442ze87xdo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Tiger Woods choses to activate his top-25 career money list exemption to compete on the 2027 PGA Tour before the deadline on Wednesday.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/golf/articles/c5n442ze87xdo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Tiger Woods choses to activate his top-25 career money list exemption to compete on the 2027 PGA Tour before the deadline on Wednesday.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/golf/articles/c5n442ze87xdo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "n1-partners-2026-year-in-review-140-ftd-growth-and-10-international-",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-23",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/24709179/pexels-photo-24709179.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://focusgn.com/n1-partners-2026-year-in-review-140-ftd-growth-and-10-international-awards",
+    "sourceName": "Focus Gaming News",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "N1 Partners 2026 year in review: 140% FTD growth and 10 international awards",
+      "zh-TW": "N1 Partners 2026 year in review: 140% FTD growth and 10 international awards",
+      "zh-CN": "N1 Partners 2026 year in review: 140% FTD growth and 10 international awards"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "In 2026, N1 Partners expanded opportunities for sports traffic partners, launched the Prediction Markets vertical and introduced a series of tournaments for affiliates – N1 Traffic Cups. The company also collaborated with well-known artists on limited-edition...",
+      "zh-TW": "In 2026, N1 Partners expanded opportunities for sports traffic partners, launched the Prediction Markets vertical and introduced a series of tournaments for affiliates – N1 Traffic Cups. The company also collaborated with well-known artists on limited-edition...",
+      "zh-CN": "In 2026, N1 Partners expanded opportunities for sports traffic partners, launched the Prediction Markets vertical and introduced a series of tournaments for affiliates – N1 Traffic Cups. The company also collaborated with well-known artists on limited-edition..."
+    },
+    "body": {
+      "en": [
+        "In 2026, N1 Partners expanded opportunities for sports traffic partners, launched the Prediction Markets vertical and introduced a series of tournaments for affiliates – N1 Traffic Cups. The company also collaborated with well-known artists on limited-edition merch collections and became the first in the industry to bring football legend Gianluigi Buffon to an industry event,...",
+        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/n1-partners-2026-year-in-review-140-ftd-growth-and-10-international-awards\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "In 2026, N1 Partners expanded opportunities for sports traffic partners, launched the Prediction Markets vertical and introduced a series of tournaments for affiliates – N1 Traffic Cups. The company also collaborated with well-known artists on limited-edition merch collections and became the first in the industry to bring football legend Gianluigi Buffon to an industry event,...",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/n1-partners-2026-year-in-review-140-ftd-growth-and-10-international-awards\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "In 2026, N1 Partners expanded opportunities for sports traffic partners, launched the Prediction Markets vertical and introduced a series of tournaments for affiliates – N1 Traffic Cups. The company also collaborated with well-known artists on limited-edition merch collections and became the first in the industry to bring football legend Gianluigi Buffon to an industry event,...",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/n1-partners-2026-year-in-review-140-ftd-growth-and-10-international-awards\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "uplatform-brings-its-grow-wild-concept-to-ice-2027",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-23",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/11742808/pexels-photo-11742808.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://focusgn.com/uplatform-ice-barcelona-2027",
+    "sourceName": "Focus Gaming News",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Uplatform brings its GROW WILD concept to ICE 2027",
+      "zh-TW": "Uplatform brings its GROW WILD concept to ICE 2027",
+      "zh-CN": "Uplatform brings its GROW WILD concept to ICE 2027"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "The igaming provider will showcase two new solutions, host a dedicated entertainment programme and present its latest offerings at Stand 1C30. Key takeaways: Uplatform will exhibit at ICE Barcelona 2027 from January 18 to 20 at Stand 1C30, under the GROW WILD...",
+      "zh-TW": "The igaming provider will showcase two new solutions, host a dedicated entertainment programme and present its latest offerings at Stand 1C30. Key takeaways: Uplatform will exhibit at ICE Barcelona 2027 from January 18 to 20 at Stand 1C30, under the GROW WILD...",
+      "zh-CN": "The igaming provider will showcase two new solutions, host a dedicated entertainment programme and present its latest offerings at Stand 1C30. Key takeaways: Uplatform will exhibit at ICE Barcelona 2027 from January 18 to 20 at Stand 1C30, under the GROW WILD..."
+    },
+    "body": {
+      "en": [
+        "The igaming provider will showcase two new solutions, host a dedicated entertainment programme and present its latest offerings at Stand 1C30. Key takeaways: Uplatform will exhibit at ICE Barcelona 2027 from January 18 to 20 at Stand 1C30, under the GROW WILD concept. The stand will feature a bar, DJ, wheel of fortune, personalised pet...",
+        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/uplatform-ice-barcelona-2027\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "The igaming provider will showcase two new solutions, host a dedicated entertainment programme and present its latest offerings at Stand 1C30. Key takeaways: Uplatform will exhibit at ICE Barcelona 2027 from January 18 to 20 at Stand 1C30, under the GROW WILD concept. The stand will feature a bar, DJ, wheel of fortune, personalised pet...",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/uplatform-ice-barcelona-2027\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "The igaming provider will showcase two new solutions, host a dedicated entertainment programme and present its latest offerings at Stand 1C30. Key takeaways: Uplatform will exhibit at ICE Barcelona 2027 from January 18 to 20 at Stand 1C30, under the GROW WILD concept. The stand will feature a bar, DJ, wheel of fortune, personalised pet...",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/uplatform-ice-barcelona-2027\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
     "slug": "stake-adds-serbia-and-paraguay-to-regulated-market-mission",
     "category": "sports-betting",
     "featured": false,
