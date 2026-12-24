@@ -780,6 +780,456 @@ window.ARTICLES_DATA = [
     "imageCredit": "https://www.pexels.com/photo/person-using-a-blue-calculator-5900186/"
   },
   {
+    "slug": "bookies-corner-bumper-boxing-day-of-premier-league-action-approaches",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-24",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/6507967/pexels-photo-6507967.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/features/comment/2026/12/24/premier-league-boxing-day/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Bookies Corner: Bumper Boxing Day of Premier League action approaches",
+      "zh-TW": "Bookies Corner: Bumper Boxing Day of Premier League action approaches",
+      "zh-CN": "Bookies Corner: Bumper Boxing Day of Premier League action approaches"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "The Premier League is approaching the mid-point of the season as the festivities begin, and many football fans will be looking forward to a bumper day of football on Boxing Day as much as their Christmas dinners. We’re now 16 games into the season and...",
+      "zh-TW": "The Premier League is approaching the mid-point of the season as the festivities begin, and many football fans will be looking forward to a bumper day of football on Boxing Day as much as their Christmas dinners. We’re now 16 games into the season and...",
+      "zh-CN": "The Premier League is approaching the mid-point of the season as the festivities begin, and many football fans will be looking forward to a bumper day of football on Boxing Day as much as their Christmas dinners. We’re now 16 games into the season and..."
+    },
+    "body": {
+      "en": [
+        "The Premier League is approaching the mid-point of the season as the festivities begin, and many football fans will be looking forward to a bumper day of football on Boxing Day as much as their Christmas dinners. We’re now 16 games into the season and reigning champions Arsenal have established a six-point lead at the […]",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/features/comment/2026/12/24/premier-league-boxing-day/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "The Premier League is approaching the mid-point of the season as the festivities begin, and many football fans will be looking forward to a bumper day of football on Boxing Day as much as their Christmas dinners. We’re now 16 games into the season and reigning champions Arsenal have established a six-point lead at the […]",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/features/comment/2026/12/24/premier-league-boxing-day/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "The Premier League is approaching the mid-point of the season as the festivities begin, and many football fans will be looking forward to a bumper day of football on Boxing Day as much as their Christmas dinners. We’re now 16 games into the season and reigning champions Arsenal have established a six-point lead at the […]",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/features/comment/2026/12/24/premier-league-boxing-day/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "horse-racing-resilient-but-world-cup-eclipse-all-in-entain-s-2026-tr",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-24",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/12705128/pexels-photo-12705128.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/12/24/horse-racing-world-cup-entain/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Horse racing resilient but World Cup eclipse all in Entain’s 2026 trading",
+      "zh-TW": "Horse racing resilient but World Cup eclipse all in Entain’s 2026 trading",
+      "zh-CN": "Horse racing resilient but World Cup eclipse all in Entain’s 2026 trading"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "World Cup betting dominated betslips for Ladbrokes Coral owner Entain this year, but despite the allure of the globe’s biggest sporting tournament an old favourite still stood out… The Grand National remains the biggest betting event on the UK’s sporting...",
+      "zh-TW": "World Cup betting dominated betslips for Ladbrokes Coral owner Entain this year, but despite the allure of the globe’s biggest sporting tournament an old favourite still stood out… The Grand National remains the biggest betting event on the UK’s sporting...",
+      "zh-CN": "World Cup betting dominated betslips for Ladbrokes Coral owner Entain this year, but despite the allure of the globe’s biggest sporting tournament an old favourite still stood out… The Grand National remains the biggest betting event on the UK’s sporting..."
+    },
+    "body": {
+      "en": [
+        "World Cup betting dominated betslips for Ladbrokes Coral owner Entain this year, but despite the allure of the globe’s biggest sporting tournament an old favourite still stood out… The Grand National remains the biggest betting event on the UK’s sporting calendar according to Entain’s 2026 data. The race also stands out on the international sporting […]",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/sportsbook/2026/12/24/horse-racing-world-cup-entain/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "World Cup betting dominated betslips for Ladbrokes Coral owner Entain this year, but despite the allure of the globe’s biggest sporting tournament an old favourite still stood out… The Grand National remains the biggest betting event on the UK’s sporting calendar according to Entain’s 2026 data. The race also stands out on the international sporting […]",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/sportsbook/2026/12/24/horse-racing-world-cup-entain/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "World Cup betting dominated betslips for Ladbrokes Coral owner Entain this year, but despite the allure of the globe’s biggest sporting tournament an old favourite still stood out… The Grand National remains the biggest betting event on the UK’s sporting calendar according to Entain’s 2026 data. The race also stands out on the international sporting […]",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/sportsbook/2026/12/24/horse-racing-world-cup-entain/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "everymatrix-on-how-to-build-a-racing-product-from-the-ground-up",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-24",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/24709179/pexels-photo-24709179.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/featurednews/2026/12/24/everymatrix-racing-product-interview/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "EveryMatrix on how to build a racing product from the ground up",
+      "zh-TW": "EveryMatrix on how to build a racing product from the ground up",
+      "zh-CN": "EveryMatrix on how to build a racing product from the ground up"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Horse racing has traditionally been one of the sports most intrinsically linked with betting. For hundreds of years, people have bet on the outcome of racing meets and the first tote began in 1908. But with changing consumer behaviour, the sport and the...",
+      "zh-TW": "Horse racing has traditionally been one of the sports most intrinsically linked with betting. For hundreds of years, people have bet on the outcome of racing meets and the first tote began in 1908. But with changing consumer behaviour, the sport and the...",
+      "zh-CN": "Horse racing has traditionally been one of the sports most intrinsically linked with betting. For hundreds of years, people have bet on the outcome of racing meets and the first tote began in 1908. But with changing consumer behaviour, the sport and the..."
+    },
+    "body": {
+      "en": [
+        "Horse racing has traditionally been one of the sports most intrinsically linked with betting. For hundreds of years, people have bet on the outcome of racing meets and the first tote began in 1908. But with changing consumer behaviour, the sport and the betting industry around it must change. While football becomes a near monocultural […]",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/featurednews/2026/12/24/everymatrix-racing-product-interview/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Horse racing has traditionally been one of the sports most intrinsically linked with betting. For hundreds of years, people have bet on the outcome of racing meets and the first tote began in 1908. But with changing consumer behaviour, the sport and the betting industry around it must change. While football becomes a near monocultural […]",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/featurednews/2026/12/24/everymatrix-racing-product-interview/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Horse racing has traditionally been one of the sports most intrinsically linked with betting. For hundreds of years, people have bet on the outcome of racing meets and the first tote began in 1908. But with changing consumer behaviour, the sport and the betting industry around it must change. While football becomes a near monocultural […]",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/featurednews/2026/12/24/everymatrix-racing-product-interview/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "in-the-dark-ages-or-is-rugby-finally-letting-stars-shine",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-24",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/rugby-union/articles/crkgv7qleyg1o",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "'In the dark ages' - or is rugby finally letting stars shine?",
+      "zh-TW": "'In the dark ages' - or is rugby finally letting stars shine?",
+      "zh-CN": "'In the dark ages' - or is rugby finally letting stars shine?"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Has a focus on the team ethic held back rugby union as a sport? And is the power of personality starting to shine through?",
+      "zh-TW": "Has a focus on the team ethic held back rugby union as a sport? And is the power of personality starting to shine through?",
+      "zh-CN": "Has a focus on the team ethic held back rugby union as a sport? And is the power of personality starting to shine through?"
+    },
+    "body": {
+      "en": [
+        "Has a focus on the team ethic held back rugby union as a sport? And is the power of personality starting to shine through?",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/rugby-union/articles/crkgv7qleyg1o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Has a focus on the team ethic held back rugby union as a sport? And is the power of personality starting to shine through?",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/rugby-union/articles/crkgv7qleyg1o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Has a focus on the team ethic held back rugby union as a sport? And is the power of personality starting to shine through?",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/rugby-union/articles/crkgv7qleyg1o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "chasing-messi-and-solving-no-9-issue-inside-raphinha-s-brilliant-sea",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-24",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/24643920/pexels-photo-24643920.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cmdxx9xkz5d9o",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season",
+      "zh-TW": "Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season",
+      "zh-CN": "Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Raphinha is on track to beat Lionel Messi's record La Liga goalscoring season - how has he adapted so well to being Barcelona's striker?",
+      "zh-TW": "Raphinha is on track to beat Lionel Messi's record La Liga goalscoring season - how has he adapted so well to being Barcelona's striker?",
+      "zh-CN": "Raphinha is on track to beat Lionel Messi's record La Liga goalscoring season - how has he adapted so well to being Barcelona's striker?"
+    },
+    "body": {
+      "en": [
+        "Raphinha is on track to beat Lionel Messi's record La Liga goalscoring season - how has he adapted so well to being Barcelona's striker?",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/cmdxx9xkz5d9o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Raphinha is on track to beat Lionel Messi's record La Liga goalscoring season - how has he adapted so well to being Barcelona's striker?",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cmdxx9xkz5d9o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Raphinha is on track to beat Lionel Messi's record La Liga goalscoring season - how has he adapted so well to being Barcelona's striker?",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cmdxx9xkz5d9o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "norwich-name-tomasson-head-coach-in-clement-s-absence",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-24",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/7594190/pexels-photo-7594190.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Norwich name Tomasson head coach in Clement's absence",
+      "zh-TW": "Norwich name Tomasson head coach in Clement's absence",
+      "zh-CN": "Norwich name Tomasson head coach in Clement's absence"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Norwich City appoint Jon Dahl Tomasson as head coach while Philippe Clement undergoes treatment for cancer.",
+      "zh-TW": "Norwich City appoint Jon Dahl Tomasson as head coach while Philippe Clement undergoes treatment for cancer.",
+      "zh-CN": "Norwich City appoint Jon Dahl Tomasson as head coach while Philippe Clement undergoes treatment for cancer."
+    },
+    "body": {
+      "en": [
+        "Norwich City appoint Jon Dahl Tomasson as head coach while Philippe Clement undergoes treatment for cancer.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Norwich City appoint Jon Dahl Tomasson as head coach while Philippe Clement undergoes treatment for cancer.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Norwich City appoint Jon Dahl Tomasson as head coach while Philippe Clement undergoes treatment for cancer.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "bulgaria-s-gambling-ad-ban-starts-1-january-before-the-eu-standstill",
+    "category": "slots-games",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-24",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/3645005/pexels-photo-3645005.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://casinobeats.com/2026/12/24/bulgarias-gambling-ad-ban-starts-1-january-before-the-eu-standstill-on-its-rules-ends/",
+    "sourceName": "CasinoBeats",
+    "tags": [
+      "slots-games"
+    ],
+    "title": {
+      "en": "Bulgaria’s gambling ad ban starts 1 January, before the EU standstill on its rules ends",
+      "zh-TW": "Bulgaria’s gambling ad ban starts 1 January, before the EU standstill on its rules ends",
+      "zh-CN": "Bulgaria’s gambling ad ban starts 1 January, before the EU standstill on its rules ends"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Bulgaria's amended Gambling Act bans an estimated 95% of gambling advertising from 1 January 2027. The law also reshapes the market for affiliates, venues and online licensees, with fixed 2027 deadlines. The post Bulgaria’s gambling ad ban starts 1 January,...",
+      "zh-TW": "Bulgaria's amended Gambling Act bans an estimated 95% of gambling advertising from 1 January 2027. The law also reshapes the market for affiliates, venues and online licensees, with fixed 2027 deadlines. The post Bulgaria’s gambling ad ban starts 1 January,...",
+      "zh-CN": "Bulgaria's amended Gambling Act bans an estimated 95% of gambling advertising from 1 January 2027. The law also reshapes the market for affiliates, venues and online licensees, with fixed 2027 deadlines. The post Bulgaria’s gambling ad ban starts 1 January,..."
+    },
+    "body": {
+      "en": [
+        "Bulgaria's amended Gambling Act bans an estimated 95% of gambling advertising from 1 January 2027. The law also reshapes the market for affiliates, venues and online licensees, with fixed 2027 deadlines. The post Bulgaria’s gambling ad ban starts 1 January, before the EU standstill on its rules ends appeared first on CasinoBeats .",
+        "<div class=\"article-callout\">Reference: <a href=\"https://casinobeats.com/2026/12/24/bulgarias-gambling-ad-ban-starts-1-january-before-the-eu-standstill-on-its-rules-ends/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Bulgaria's amended Gambling Act bans an estimated 95% of gambling advertising from 1 January 2027. The law also reshapes the market for affiliates, venues and online licensees, with fixed 2027 deadlines. The post Bulgaria’s gambling ad ban starts 1 January, before the EU standstill on its rules ends appeared first on CasinoBeats .",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://casinobeats.com/2026/12/24/bulgarias-gambling-ad-ban-starts-1-january-before-the-eu-standstill-on-its-rules-ends/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Bulgaria's amended Gambling Act bans an estimated 95% of gambling advertising from 1 January 2027. The law also reshapes the market for affiliates, venues and online licensees, with fixed 2027 deadlines. The post Bulgaria’s gambling ad ban starts 1 January, before the EU standstill on its rules ends appeared first on CasinoBeats .",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://casinobeats.com/2026/12/24/bulgarias-gambling-ad-ban-starts-1-january-before-the-eu-standstill-on-its-rules-ends/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "as-landmark-college-sports-act-nears-signing-ncaa-strengthens-anti-p",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-23",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/23391604/pexels-photo-23391604.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://igamingbusiness.com/sustainable-gambling/ncaa-strengthens-anti-player-harassment-initiative-on-betting-2026/",
+    "sourceName": "iGaming Business",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "As landmark college sports act nears signing, NCAA strengthens anti-player harassment initiative on betting",
+      "zh-TW": "As landmark college sports act nears signing, NCAA strengthens anti-player harassment initiative on betting",
+      "zh-CN": "As landmark college sports act nears signing, NCAA strengthens anti-player harassment initiative on betting"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Major changes are in store for the NCAA following the passage of a landmark College sports act, one that could result in stronger protections for players on harassment from unruly bettors",
+      "zh-TW": "Major changes are in store for the NCAA following the passage of a landmark College sports act, one that could result in stronger protections for players on harassment from unruly bettors",
+      "zh-CN": "Major changes are in store for the NCAA following the passage of a landmark College sports act, one that could result in stronger protections for players on harassment from unruly bettors"
+    },
+    "body": {
+      "en": [
+        "Major changes are in store for the NCAA following the passage of a landmark College sports act, one that could result in stronger protections for players on harassment from unruly bettors",
+        "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/sustainable-gambling/ncaa-strengthens-anti-player-harassment-initiative-on-betting-2026/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Major changes are in store for the NCAA following the passage of a landmark College sports act, one that could result in stronger protections for players on harassment from unruly bettors",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/sustainable-gambling/ncaa-strengthens-anti-player-harassment-initiative-on-betting-2026/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Major changes are in store for the NCAA following the passage of a landmark College sports act, one that could result in stronger protections for players on harassment from unruly bettors",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/sustainable-gambling/ncaa-strengthens-anti-player-harassment-initiative-on-betting-2026/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "lithuania-blacklists-more-illegal-gambling-domains-as-total-hits-2-2",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-23",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/7821937/pexels-photo-7821937.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://igamingbusiness.com/offshore-gaming/lithuania-blacklists-more-illegal-gambling-domains-as-total-hits-2241/",
+    "sourceName": "iGaming Business",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Lithuania blacklists more illegal gambling domains as total hits 2,241",
+      "zh-TW": "Lithuania blacklists more illegal gambling domains as total hits 2,241",
+      "zh-CN": "Lithuania blacklists more illegal gambling domains as total hits 2,241"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "The Gaming Control Authority has asked internet service providers to block further unlicensed sites, as the country's licensed online market continues to grow.",
+      "zh-TW": "The Gaming Control Authority has asked internet service providers to block further unlicensed sites, as the country's licensed online market continues to grow.",
+      "zh-CN": "The Gaming Control Authority has asked internet service providers to block further unlicensed sites, as the country's licensed online market continues to grow."
+    },
+    "body": {
+      "en": [
+        "The Gaming Control Authority has asked internet service providers to block further unlicensed sites, as the country's licensed online market continues to grow.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/offshore-gaming/lithuania-blacklists-more-illegal-gambling-domains-as-total-hits-2241/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
+      ],
+      "zh-TW": [
+        "The Gaming Control Authority has asked internet service providers to block further unlicensed sites, as the country's licensed online market continues to grow.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/offshore-gaming/lithuania-blacklists-more-illegal-gambling-domains-as-total-hits-2241/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "The Gaming Control Authority has asked internet service providers to block further unlicensed sites, as the country's licensed online market continues to grow.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/offshore-gaming/lithuania-blacklists-more-illegal-gambling-domains-as-total-hits-2241/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "austrian-operators-question-eu-compatibility-of-no-payment-no-licenc",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-23",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/5900186/pexels-photo-5900186.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/austrian-operators-question-eu-compatibility-of-no-payment-no-licence-rule/",
+    "sourceName": "iGaming Business",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Austrian operators question EU compatibility of “no payment, no licence” rule",
+      "zh-TW": "Austrian operators question EU compatibility of “no payment, no licence” rule",
+      "zh-CN": "Austrian operators question EU compatibility of “no payment, no licence” rule"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Unpaid player judgments could keep operators out of Austria's new online market.",
+      "zh-TW": "Unpaid player judgments could keep operators out of Austria's new online market.",
+      "zh-CN": "Unpaid player judgments could keep operators out of Austria's new online market."
+    },
+    "body": {
+      "en": [
+        "Unpaid player judgments could keep operators out of Austria's new online market.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/legal-compliance/austrian-operators-question-eu-compatibility-of-no-payment-no-licence-rule/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Unpaid player judgments could keep operators out of Austria's new online market.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/legal-compliance/austrian-operators-question-eu-compatibility-of-no-payment-no-licence-rule/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Unpaid player judgments could keep operators out of Austria's new online market.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/legal-compliance/austrian-operators-question-eu-compatibility-of-no-payment-no-licence-rule/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
     "slug": "italy-locks-gambling-reforms-into-draft-2027-budget",
     "category": "sports-betting",
     "featured": false,
