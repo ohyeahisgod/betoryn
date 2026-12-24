@@ -785,9 +785,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-23",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/29893959/pexels-photo-29893959.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://sbcnews.co.uk/europe/italy/2026/12/23/italy-gambling-reform-2027/",
     "sourceName": "SBC News",
@@ -796,8 +796,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Italy locks gambling reforms into draft 2027 Budget",
-      "zh-TW": "Italy locks gambling reforms into draft 2027 Budget",
-      "zh-CN": "Italy locks gambling reforms into draft 2027 Budget"
+      "zh-TW": "義大利把博弈改革鎖進2027年預算法草案",
+      "zh-CN": "意大利把博彩改革锁进2027年预算法草案"
     },
     "kicker": {
       "en": "LATEST",
@@ -805,24 +805,52 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Italy’s Chamber of Deputies has guaranteed that outstanding gambling reforms will be included in the Budget Law 2027. Following three months of revisions, on Monday (21 December), PM Giorgia Meloni’s government secured a binding confidence vote (216 in favour...",
-      "zh-TW": "Italy’s Chamber of Deputies has guaranteed that outstanding gambling reforms will be included in the Budget Law 2027. Following three months of revisions, on Monday (21 December), PM Giorgia Meloni’s government secured a binding confidence vote (216 in favour...",
-      "zh-CN": "Italy’s Chamber of Deputies has guaranteed that outstanding gambling reforms will be included in the Budget Law 2027. Following three months of revisions, on Monday (21 December), PM Giorgia Meloni’s government secured a binding confidence vote (216 in favour..."
+      "en": "Italy's Chamber of Deputies passed a binding confidence vote by 216 votes to 134, sending the 2027 Budget Law to the Senate with higher machine taxes, a supplier register and wider powers for the ADM.",
+      "zh-TW": "義大利眾議院以216票對134票通過具約束力的信任投票，把2027年預算法送交參議院；機器稅調升、供應商登記與ADM監管擴大，一併被寫進法案。",
+      "zh-CN": "意大利众议院以216票对134票通过具约束力的信任投票，把2027年预算法送交参议院；机器税上调、供应商登记与ADM监管扩大，一并被写进法案。"
     },
     "body": {
       "en": [
-        "Italy’s Chamber of Deputies has guaranteed that outstanding gambling reforms will be included in the Budget Law 2027. Following three months of revisions, on Monday (21 December), PM Giorgia Meloni’s government secured a binding confidence vote (216 in favour to 134 against) to advance the Budget Law 2027 to the Senate, ahead of its final […]",
+        "216 votes to 134. That was the margin on Monday 21 December when Giorgia Meloni's government won a binding confidence vote in the Chamber of Deputies and sent the 2027 Budget Law to the Senate, where it must be finally approved by 31 December. It is Meloni's last budget before the 2027 general election, after three months of revisions in which the coalition argued most fiercely over pension reform, a bank levy and a 26% exit tax on foreign residents. Gambling was never at the centre of the fiscal plan, yet the law carries three developments that reshape how the sector is taxed and supervised.",
+        "## Machine taxes rise, modernisation earns a discount",
+        "From 1 January the single gambling machine tax, the PREU, rises on both machine categories: AWP amusement-with-prizes machines go from 24% to 25%, video lottery terminals (VLTs) from 8.6% to 9.6%. The rise comes with a modernisation incentive — AWP machines returning at least 70% to players can qualify for a preferential 20% rate. Operators keeping ageing machines pay more; those investing in newer, higher-returning terminals earn a materially lower bill.",
+        "The budget also loosens two long-standing limits. The maximum AWP stake doubles from €1 to €2 and the maximum prize from €100 to €200. VLT operators may cut the minimum payout rate from 83% to 82%, with concessionaires given 18 months for the technical adjustments. The land-based machine sector is asked to pay more tax while receiving slightly more commercial room in return.",
+        "## One register, and a platform bill that can reach €400,000",
+        "The second change keeps the Ministry of Economy and Finance's mandatory supplier register, its technical framework to be designed by the Customs and Monopolies Agency (ADM). Every player-facing licence must disclose the individual contracts in its supply chain. Registration costs €20,000 per platform per concession over nine years, so a platform serving 20 concessionaires could face €400,000. The concessionaire pays first and may recover the cost from the supplier. The ministry expects about €50 million (£41 million) in 2027 from roughly 2,500 platform arrangements, with fees for existing arrangements settled by 30 June.",
+        "ADM oversight covers platform, system, application and random number generator suppliers, and the ministry says the framework could later extend to third-party payment, IT and cybersecurity suppliers. The sequence matters: registration starts with the companies closest to game outcomes and player accounts, then follows the technology stack outward. Suppliers used to entering Italy through a concessionaire's licence will find visibility a condition of doing business, not a contractual detail.",
+        "## The ADM gains sanctions while land-based reform stalls",
+        "The third development is institutional. The ADM must assess online gambling suppliers' integrity, technical capability and organisational suitability, supervising cybersecurity, data protection and AI compliance, with powers to sanction, suspend or revoke registrations. Its director has 120 days from the law taking effect to set implementation rules. Registration is not product technical certification, however, and it removes none of the concessionaires' existing obligations.",
+        "What the budget does not do is restart land-based gambling reorganisation, and the government is unlikely to try in 2027. Modernising gambling into an economically effective tax sector was a first-term Meloni commitment, but in August she told deputy economy minister Maurizio Leo to end talks with the Conference of Regions, closing nearly three years of negotiations without result. The authorisation under the tax delegation law expired on 29 August. In an election year the government will not return to that table, leaving Italian concessions in indefinite suspension even as the new taxes and register take effect.",
         "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/europe/italy/2026/12/23/italy-gambling-reform-2027/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
       ],
       "zh-TW": [
-        "Italy’s Chamber of Deputies has guaranteed that outstanding gambling reforms will be included in the Budget Law 2027. Following three months of revisions, on Monday (21 December), PM Giorgia Meloni’s government secured a binding confidence vote (216 in favour to 134 against) to advance the Budget Law 2027 to the Senate, ahead of its final […]",
+        "216票對134票。12月21日週一，義大利總理Giorgia Meloni政府在眾議院贏下具約束力的信任投票，把2027年預算法送交參議院，法案須在12月31日前最終通過。這是Meloni面對2027年大選前的最後一份預算，歷經三個月修訂，執政聯盟吵得最兇的是退休金改革、銀行徵費與對外國居民課徵26%的「離境稅」。博弈原本不在財政計畫核心，但這份預算法帶來三項重大發展，足以改變產業被課稅與被監管的方式。",
+        "## 機器稅先漲，更新設備才有優惠",
+        "自1月1日起，單一博弈機稅（PREU）兩大類別同步調升：AWP娛樂獎勵機由24%升至25%，VLT視訊樂透終端由8.6%升至9.6%。調升搭配更新誘因——回報率至少70%的AWP可享20%優惠稅率。繼續用老舊機器的營運商付得更多，投資新一代高回報終端的業者則換到明顯較低的稅負。",
+        "預算法同時鬆綁兩項行之有年的上限：AWP最高投注由1歐元翻倍至2歐元，最高獎金由100歐元翻倍至200歐元。VLT營運商可把最低派彩率由83%降至82%，特許業者有18個月完成技術調整。整套組合等於要求陸上機器產業多繳稅，同時給它稍大的商業空間，代價與甜頭綁在同一份法案裡。",
+        "## 一張登記表，平台最高要付40萬歐元",
+        "第二項改變是保留財政部（MEF）的強制供應商登記制度，技術框架由海關與專賣局（ADM）設計，所有面向玩家的牌照須揭露供應鏈個別合約。登記費每平台、每特許2萬歐元，涵蓋九年，服務20家特許業者的平台成本可達40萬歐元。費用由特許業者先繳、可向供應商追償。財政部預估，以約2,500個平台安排計，2027年可帶來5,000萬歐元（約4,100萬英鎊），既有安排的費用須在6月30日前結清。",
+        "ADM監管涵蓋平台、系統、應用程式與隨機數產生器（RNG）供應商；財政部說，框架建立後可能擴及第三方支付、資訊科技與資安供應商。次序值得留意：登記先從最接近遊戲結果與玩家帳戶的公司開始，再沿技術供應鏈往外延伸。習慣透過特許業者牌照進入義大利的供應商，將發現「被看見」是做生意的先決條件，不再只是合約細節。",
+        "## ADM拿到制裁權，陸上重組卻停在原地",
+        "第三項發展屬於制度面。ADM須建立框架，評估線上博弈供應商的誠信、技術能力與組織適任性，監管涵蓋資安、資料保護與人工智慧合規，可制裁、暫停或撤銷登記；ADM局長須在法例生效後120天內訂定實施規定。但要分清楚：登記不等於產品技術認證，也不免除特許業者既有義務。供應商多一道門檻，特許業者的責任並未變輕。",
+        "預算法沒有做的，是重啟陸上博弈法重組，政府2027年也不太可能回頭。把博弈現代化為對經濟有效的稅收部門曾是Meloni首任承諾，但8月她指示經濟財政部副部長Maurizio Leo終止與大區會議（Conference of Regions）談判，近三年協商無果而終；稅務授權法下的重組授權已於8月29日到期。選舉年政府不會重返談判桌，義大利博弈特許於是陷入無止境懸置：新稅率與登記照常上路，最根本的法律框架卻停在原地。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/europe/italy/2026/12/23/italy-gambling-reform-2027/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Italy’s Chamber of Deputies has guaranteed that outstanding gambling reforms will be included in the Budget Law 2027. Following three months of revisions, on Monday (21 December), PM Giorgia Meloni’s government secured a binding confidence vote (216 in favour to 134 against) to advance the Budget Law 2027 to the Senate, ahead of its final […]",
+        "216票对134票。12月21日周一，意大利总理Giorgia Meloni政府在众议院赢下具约束力的信任投票，把2027年预算法送交参议院，法案须在12月31日前最终通过。这是Meloni面对2027年大选前的最后一份预算，历经三个月修订，执政联盟吵得最凶的是养老金改革、银行征费与对外籍居民课征26%的“离境税”。博彩原本不在财政计划核心，但这份预算法带来三项重大发展，足以改变行业被课税与被监管的方式。",
+        "## 机器税先涨，更新设备才有优惠",
+        "自1月1日起，单一博彩机税（PREU）两大类别同步上调：AWP娱乐奖励机由24%升至25%，VLT视频彩票终端由8.6%升至9.6%。上调搭配更新激励——回报率至少70%的AWP可享20%优惠税率。继续用老旧机器的运营商付得更多，投资新一代高回报终端的企业则换到明显更低的税负。",
+        "预算法同时放宽两项沿用多年的上限：AWP最高投注由1欧元翻倍至2欧元，最高奖金由100欧元翻倍至200欧元。VLT运营商可把最低派彩率由83%降至82%，特许经营者有18个月完成技术调整。整套组合等于要求线下机器行业多缴税，同时给它稍大的商业空间，代价与甜头绑在同一份法案里。",
+        "## 一张登记表，平台最高要付40万欧元",
+        "第二项改变是保留财政部（MEF）的强制供应商登记制度，技术框架由海关与专卖局（ADM）设计，所有面向玩家的牌照须披露供应链个别合同。登记费每平台、每特许2万欧元，涵盖九年，服务20家特许经营者的平台成本可达40万欧元。费用由特许经营者先缴、可向供应商追偿。财政部预计，以约2,500个平台安排计，2027年可带来5,000万欧元（约4,100万英镑），既有安排的费用须在6月30日前结清。",
+        "ADM监管涵盖平台、系统、应用程序与随机数生成器（RNG）供应商；财政部说，框架建立后可能扩及第三方支付、信息技术与网络安全供应商。次序值得留意：登记先从最接近游戏结果与玩家账户的公司开始，再沿技术供应链向外延伸。习惯通过特许经营者牌照进入意大利的供应商，将发现“被看见”是做生意的先决条件，不再只是合同细节。",
+        "## ADM拿到制裁权，线下重组却停在原地",
+        "第三项发展属于制度层面。ADM须建立框架，评估线上博彩供应商的诚信、技术能力与组织适任性，监管涵盖网络安全、数据保护与人工智能合规，可制裁、暂停或撤销登记；ADM局长须在法例生效后120天内制定实施规定。但要分清楚：登记不等于产品技术认证，也不免除特许经营者既有义务。供应商多一道门槛，特许经营者的责任并未变轻。",
+        "预算法没有做的，是重启线下博彩法重组，政府2027年也不太可能回头。把博彩现代化为对经济有效的税收部门曾是Meloni首个任期的承诺，但8月她指示经济财政部副部长Maurizio Leo终止与大区会议（Conference of Regions）谈判，近三年协商无果而终；税务授权法下的重组授权已于8月29日到期。选举年政府不会重返谈判桌，意大利博彩特许于是陷入无止境悬置：新税率与登记照常上路，最根本的法律框架却停在原地。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/europe/italy/2026/12/23/italy-gambling-reform-2027/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/29893959/"
   },
   {
     "slug": "world-cup-boost-can-t-stop-changing-nature-of-portuguese-gambling",
@@ -830,9 +858,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-23",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/36663499/pexels-photo-36663499.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1400&h=800",
+    "image": "https://images.pexels.com/photos/27271661/pexels-photo-27271661.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/12/23/world-cup-portuguse-betting/",
     "sourceName": "SBC News",
@@ -841,8 +869,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "World Cup boost can’t stop changing nature of Portuguese gambling",
-      "zh-TW": "World Cup boost can’t stop changing nature of Portuguese gambling",
-      "zh-CN": "World Cup boost can’t stop changing nature of Portuguese gambling"
+      "zh-TW": "世界盃熱潮擋不住葡萄牙博弈重心轉向賭場",
+      "zh-CN": "世界杯热潮挡不住葡萄牙博彩重心转向赌场"
     },
     "kicker": {
       "en": "LATEST",
@@ -850,24 +878,46 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "The World Cup was by far the biggest draw for football-mad Portuguese punters over the summer, but casino gaming remains by far the most popular form of gambling in the country. According to Q3 2026 figures released by the SRIJ, Portugal’s gambling regulator,...",
-      "zh-TW": "The World Cup was by far the biggest draw for football-mad Portuguese punters over the summer, but casino gaming remains by far the most popular form of gambling in the country. According to Q3 2026 figures released by the SRIJ, Portugal’s gambling regulator,...",
-      "zh-CN": "The World Cup was by far the biggest draw for football-mad Portuguese punters over the summer, but casino gaming remains by far the most popular form of gambling in the country. According to Q3 2026 figures released by the SRIJ, Portugal’s gambling regulator,..."
+      "en": "The World Cup took 17% of Portuguese football betting in the third quarter, yet casino games claimed 71.5% of gross gaming revenue and grew 11.3% year on year while sports betting fell 12.3%.",
+      "zh-TW": "葡萄牙第三季世界盃佔足球投注17%，但賭場遊戲拿下總收入71.5%且年增11.3%，體育投注反而年減12.3%。",
+      "zh-CN": "葡萄牙第三季世界杯占足球投注17%，但赌场游戏拿下总收入71.5%且年增11.3%，体育投注反而年减12.3%。"
     },
     "body": {
       "en": [
-        "The World Cup was by far the biggest draw for football-mad Portuguese punters over the summer, but casino gaming remains by far the most popular form of gambling in the country. According to Q3 2026 figures released by the SRIJ, Portugal’s gambling regulator, the World Cup accounted for 17% of all football betting throughout the […]",
+        "The World Cup was the biggest focus for Portuguese fans this summer. The money, however, was somewhere else: casino games remained the country's most popular form of gambling. That contrast runs through the third-quarter figures published by the regulator SRIJ. The World Cup accounted for 17% of all football betting across the quarter — a remarkable share given that most of the tournament had finished before July and Portugal were eliminated on 6 July. A competition that was effectively over before the quarter had properly begun still supplied nearly one football bet in five.",
+        "## Football takes seven bets in ten, the World Cup takes the quarter",
+        "The second most popular competition was the domestic top flight, the Primeira Liga, with 9.5% of football betting. Football dominated betting overall, taking 70.1% of total betting volume during the period, with tennis the clear second sport at 24.8% as the US Open and Wimbledon drew particular interest. The pattern is familiar but the proportions are striking: Portuguese punters are overwhelmingly football punters, and within football a short international tournament can still outweigh the league they follow every week.",
+        "For Portugal's 13 licensed betting operators, the question is what happens next. A World Cup quarter manufactures attention that no domestic fixture list can match, and the challenge is carrying that participation into the fourth quarter, when the calendar returns to league football and the casual audience drifts away. The SRIJ numbers frame the task precisely: the tournament delivered the spike, but the operators who keep those customers will be the ones whose product works when there is no national-team story to sell.",
+        "## A €87.4 million sports market anchoring two expansion maps",
+        "Portugal is not one of Europe's largest markets. Sports betting volume reached €87.4 million, about £73.2 million, representing 28.5% of total gross gaming revenue, while online GGR overall came to €307 million. Yet the market carries weight beyond its size for Betclic and Betano, for whom Portugal is a key territory and an anchor for international expansion. Betclic's parent company acquired Tipico as it pushes further into Europe, while Betano has been building positions across Latin America and Africa. A stable, regulated home base matters when the growth story is being written elsewhere.",
+        "Casino, though, overshadowed everything. Casino games generated €219.8 million in the quarter, 71.5% of total GGR, and grew 11.3% year on year. Sports betting moved in the opposite direction, falling 12.3% over the same period. Even in a quarter containing the tail end of a World Cup — the single most powerful betting event in the calendar — the casino vertical not only held its lead but extended it, while the sportsbook side shrank.",
+        "That is the real story inside the SRIJ release. Online casino is already the main engine of the Portuguese market, and the third quarter shows the balance tilting further in its favour. Football still commands the attention, the conversation and seven of every ten bets; the revenue, increasingly, belongs to the casino. Operators planning around the next tournament cycle would do well to notice which side of their business actually paid for this one.",
         "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/sportsbook/2026/12/23/world-cup-portuguse-betting/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
       ],
       "zh-TW": [
-        "The World Cup was by far the biggest draw for football-mad Portuguese punters over the summer, but casino gaming remains by far the most popular form of gambling in the country. According to Q3 2026 figures released by the SRIJ, Portugal’s gambling regulator, the World Cup accounted for 17% of all football betting throughout the […]",
+        "世界盃是今夏葡萄牙球迷最大的焦點，錢卻在別的地方：賭場遊戲依然是這個國家最受歡迎的博弈形式。監管機構SRIJ公布的2026年第三季數據，整份都在講這個對照。世界盃佔整季足球投注的17%——要知道，賽事大半在7月之前就已結束，葡萄牙更在7月6日出局。一個在季度真正展開前就近乎落幕的比賽，仍然包辦了將近五分之一的足球投注，這個比例本身就說明了世界盃的拉力。",
+        "## 足球包辦七成投注，世界盃包辦整個季度",
+        "第二受歡迎的賽事是國內頂級聯賽葡超（Primeira Liga），佔足球投注9.5%，只有世界盃的一半多一點。足球全面主導投注市場，佔整體投注量70.1%；網球是明確的第二名，佔24.8%，其中美網與溫網特別熱門。這個格局並不陌生，但比例相當驚人：葡萄牙玩家絕大多數是足球玩家，而在足球之內，一個短短數週的國際賽事，份量仍能壓過他們每週追看的本土聯賽。",
+        "對葡萄牙13家持牌投注營運商來說，真正的課題在季度之後。世界盃製造的關注度，是任何國內賽程都比不上的；如何把這批參與延續到第四季——當賽程回到聯賽節奏、偶然進場的觀眾逐漸散去——才是考驗。SRIJ的數字把任務框得很清楚：賽事負責帶來高峰，但能留住顧客的，是那些在沒有國家隊故事可賣時，產品依然成立的營運商。",
+        "## 8,740萬歐元的體育市場，撐起兩家業者的擴張地圖",
+        "葡萄牙不是歐洲最大的市場。體育投注量為8,740萬歐元、約7,320萬英鎊，佔博弈總收入（GGR）的28.5%，線上GGR總計則為3.07億歐元。但對Betclic與Betano而言，這個市場的份量超過它的規模：葡萄牙是兩者的關鍵市場，也是國際擴張的錨點。Betclic母公司收購Tipico、進軍歐洲，Betano則布局拉丁美洲與非洲。當成長故事寫在別的洲，一個穩定、受監管的根據地，價值遠不止帳面上的收入。",
+        "然而賭場壓過了一切。賭場遊戲本季帶來2.198億歐元，佔總GGR的71.5%，而且年增11.3%；體育投注走勢恰好相反，年減12.3%。這是一個包含世界盃尾聲的季度——那是博弈日曆上最強的單一事件——即便如此，賭場不但守住領先，還把差距拉大，體育投注那一側反而萎縮。注意力與收入，正在往兩個不同方向走。",
+        "這才是SRIJ這份數據真正的故事。線上賭場已經是葡萄牙市場的主要動力，第三季的數字顯示天平繼續往賭場傾斜。足球仍然掌握關注、話題，以及每十注裡的七注；但收入愈來愈屬於賭場。正在為下一個大賽週期做規劃的營運商，不妨先看清楚：這一季真正替他們買單的，究竟是生意的哪一邊。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/sportsbook/2026/12/23/world-cup-portuguse-betting/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "The World Cup was by far the biggest draw for football-mad Portuguese punters over the summer, but casino gaming remains by far the most popular form of gambling in the country. According to Q3 2026 figures released by the SRIJ, Portugal’s gambling regulator, the World Cup accounted for 17% of all football betting throughout the […]",
+        "世界杯是今夏葡萄牙球迷最大的焦点，钱却在别的地方：赌场游戏依然是这个国家最受欢迎的博彩形式。监管机构SRIJ公布的2026年第三季数据，整份都在讲这个对照。世界杯占整季足球投注的17%——要知道，赛事大半在7月之前就已结束，葡萄牙更在7月6日出局。一个在季度真正展开前就近乎落幕的比赛，仍然包办了将近五分之一的足球投注，这个比例本身就说明了世界杯的拉力。",
+        "## 足球包办七成投注，世界杯包办整个季度",
+        "第二受欢迎的赛事是国内顶级联赛葡超（Primeira Liga），占足球投注9.5%，只有世界杯的一半多一点。足球全面主导投注市场，占整体投注量70.1%；网球是明确的第二名，占24.8%，其中美网与温网特别热门。这个格局并不陌生，但比例相当惊人：葡萄牙玩家绝大多数是足球玩家，而在足球之内，一个短短数周的国际赛事，分量仍能压过他们每周追看的本土联赛。",
+        "对葡萄牙13家持牌投注运营商来说，真正的课题在季度之后。世界杯制造的关注度，是任何国内赛程都比不上的；如何把这批参与延续到第四季——当赛程回到联赛节奏、偶然进场的观众逐渐散去——才是考验。SRIJ的数字把任务框得很清楚：赛事负责带来高峰，但能留住顾客的，是那些在没有国家队故事可卖时，产品依然成立的运营商。",
+        "## 8,740万欧元的体育市场，撑起两家企业的扩张地图",
+        "葡萄牙不是欧洲最大的市场。体育投注量为8,740万欧元、约7,320万英镑，占博彩总收入（GGR）的28.5%，线上GGR总计则为3.07亿欧元。但对Betclic与Betano而言，这个市场的分量超过它的规模：葡萄牙是两者的关键市场，也是国际扩张的锚点。Betclic母公司收购Tipico、进军欧洲，Betano则布局拉丁美洲与非洲。当增长故事写在别的洲，一个稳定、受监管的根据地，价值远不止账面上的收入。",
+        "然而赌场压过了一切。赌场游戏本季带来2.198亿欧元，占总GGR的71.5%，而且年增11.3%；体育投注走势恰好相反，年减12.3%。这是一个包含世界杯尾声的季度——那是博彩日历上最强的单一事件——即便如此，赌场不但守住领先，还把差距拉大，体育投注那一侧反而萎缩。注意力与收入，正在往两个不同方向走。",
+        "这才是SRIJ这份数据真正的故事。线上赌场已经是葡萄牙市场的主要动力，第三季的数字显示天平继续往赌场倾斜。足球仍然掌握关注、话题，以及每十注里的七注；但收入越来越属于赌场。正在为下一个大赛周期做规划的运营商，不妨先看清楚：这一季真正替他们买单的，究竟是生意的哪一边。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/sportsbook/2026/12/23/world-cup-portuguse-betting/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/27271661/"
   },
   {
     "slug": "svenska-spel-names-new-lottery-arm-director",
@@ -875,9 +925,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-23",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/7594190/pexels-photo-7594190.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/13418612/pexels-photo-13418612.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://sbcnews.co.uk/retail/2026/12/23/svenska-spel-marie-wedin/",
     "sourceName": "SBC News",
@@ -886,8 +936,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Svenska Spel names new lottery arm Director",
-      "zh-TW": "Svenska Spel names new lottery arm Director",
-      "zh-CN": "Svenska Spel names new lottery arm Director"
+      "zh-TW": "Svenska Spel 任命 Marie Wedin 掌管 Tur 彩券部門",
+      "zh-CN": "Svenska Spel 任命 Marie Wedin 掌管 Tur 彩票部门"
     },
     "kicker": {
       "en": "LATEST",
@@ -895,24 +945,55 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Marie Wedin has been appointed by Swedish state-owned operator Svenska Spel as the Managing Director of its Tur lottery. Officially joining on 15 March 2027, Wedin will report to Svenska Spel President and Chief Executive Officer Anna Johnson. Her tenure will...",
-      "zh-TW": "Marie Wedin has been appointed by Swedish state-owned operator Svenska Spel as the Managing Director of its Tur lottery. Officially joining on 15 March 2027, Wedin will report to Svenska Spel President and Chief Executive Officer Anna Johnson. Her tenure will...",
-      "zh-CN": "Marie Wedin has been appointed by Swedish state-owned operator Svenska Spel as the Managing Director of its Tur lottery. Officially joining on 15 March 2027, Wedin will report to Svenska Spel President and Chief Executive Officer Anna Johnson. Her tenure will..."
+      "en": "Sweden's state-owned operator Svenska Spel has appointed Marie Wedin to lead its Tur lottery arm from 15 March 2027, bringing retail and brand experience to Triss, Eurojackpot and Lotto.",
+      "zh-TW": "瑞典國營營運商 Svenska Spel 任命 Marie Wedin 自 2027 年 3 月 15 日起掌管 Tur 彩券部門，為 Triss、Eurojackpot 與 Lotto 帶來零售與品牌經驗。",
+      "zh-CN": "瑞典国有运营商 Svenska Spel 任命 Marie Wedin 自 2027 年 3 月 15 日起掌管 Tur 彩票部门，为 Triss、Eurojackpot 与 Lotto 带来零售与品牌经验。"
     },
     "body": {
       "en": [
-        "Marie Wedin has been appointed by Swedish state-owned operator Svenska Spel as the Managing Director of its Tur lottery. Officially joining on 15 March 2027, Wedin will report to Svenska Spel President and Chief Executive Officer Anna Johnson. Her tenure will include leading the operator’s strategic vision of its Triss, Eurojackpot and Lotto product portfolio. […]",
+        "Convenience retail is a business measured in seconds: a customer walks in, decides quickly, pays, and leaves. That is the world Marie Wedin is coming from — and a clue to why Svenska Spel chose her to lead its lottery operation. The Swedish state-owned operator has appointed Wedin as Managing Director of Tur, its lottery arm, with a start date of 15 March 2027. She will report to President and Chief Executive Anna Johnson.",
+        "## From shop counters to lottery products",
+        "Wedin joins from Reitan Convenience Sweden, where she has served as Commercial Director. The company manages the 7-Eleven retail network in the Nordics, where assortment, visibility and repeat visits matter daily. Before that she held senior roles at McKinsey and brand specialist Lynxeye. Her background is less about gambling mechanics than keeping familiar consumer products relevant as habits change.",
+        "That distinction matters for Tur. Wedin will be responsible for the strategic vision of a portfolio built around Triss, Eurojackpot and Lotto. These are established flagships many Swedish players already know, so the task is not launching a brand from zero. It is refreshing the reasons to choose them, online or in store, without weakening the trust long-running lottery brands depend on.",
+        "## Flagships with a public purpose",
+        "Svenska Spel positions those three products as key drivers of its financial commitment to Swedish sport, society and culture. That framing gives the appointment a weight beyond a routine management change. A state-owned operator's lottery arm must grow in a way that can be defended publicly: effective, sustainable and recognisably responsible. Johnson, in welcoming Wedin, pointed to her solid experience in driving business development and change with the customer at the centre, and to the important role she will play in developing the lottery business toward sustainable growth and becoming the customer's first choice.",
+        "Wedin's own emphasis, as paraphrased in the announcement, follows a similar line. She was drawn by the chance to further develop a mature lottery business with strong brands such as Triss and Lotto, and she highlighted the significance of a company that gives back to society, especially sport. Having previously driven growth for well-known consumer products, she believes she can bring a new perspective so that customers choose Svenska Spel both online and in store.",
+        "## What her retail background could change",
+        "Read as a signal, the hire suggests Svenska Spel sees the next contest for lottery growth in customer experience as much as prize formats. Convenience retail teaches that availability alone is not loyalty: placement, clarity, speed and fitting an everyday routine shape whether someone returns. The same applies to a scratch card bought with other items or a draw entered on a phone.",
+        "Her brand experience points the same way. Mature brands rarely fade because nobody has heard of them; they fade when their story stops moving. Wedin inherits recognised names — an advantage, but also a constraint, since change must feel like evolution, not a break with what players trust.",
+        "No detailed strategy has been set out yet. For now the signal is the profile chosen: a commercial leader from convenience retail and brand work, tasked with keeping Triss, Eurojackpot and Lotto central to growth and public contribution alike. Whether that becomes a visibly different lottery offer is what her tenure will answer.",
         "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/retail/2026/12/23/svenska-spel-marie-wedin/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
       ],
       "zh-TW": [
-        "Marie Wedin has been appointed by Swedish state-owned operator Svenska Spel as the Managing Director of its Tur lottery. Officially joining on 15 March 2027, Wedin will report to Svenska Spel President and Chief Executive Officer Anna Johnson. Her tenure will include leading the operator’s strategic vision of its Triss, Eurojackpot and Lotto product portfolio. […]",
+        "便利商店的生意，是以秒計算的：客人走進來、快速做決定、結帳、離開。Marie Wedin 正是從這樣的世界走出來，這也是理解 Svenska Spel 為何選她的鑰匙。這家瑞典國營營運商已任命 Wedin 為旗下 Tur 彩券部門的董事總經理，2027 年 3 月 15 日正式上任，並向總裁兼執行長 Anna Johnson 匯報。",
+        "## 從門市櫃檯到彩券產品",
+        "Wedin 來自 Reitan Convenience Sweden，先前擔任商業總監；該公司是北歐 7-Eleven 零售網絡的國際管理者，商品組合、陳列與回訪率每天都要見真章。更早之前，她也在 McKinsey 與品牌專家 Lynxeye 擔任高階職務。她的專長與其說是博弈玩法設計，不如說是讓熟悉的消費產品在習慣改變時，依然留在人們的選擇清單裡。",
+        "這個差別對 Tur 很重要。Wedin 將負責 Triss、Eurojackpot 與 Lotto 產品組合的策略願景。這三個都是瑞典玩家早已熟悉的旗艦產品，她的課題不是從零推一個新名字，而是更新人們在線上或門市選擇它們的理由，同時不削弱老牌彩券最倚賴的信任感。",
+        "## 旗艦產品背後的公共承諾",
+        "Svenska Spel 把這三項產品定位為支持瑞典體育、社會與文化之財務承諾的關鍵驅動力，這讓這次任命的分量不只是一般的人事異動。國營營運商的彩券部門，成長必須經得起公共檢視：有效、永續，也要看得出負責任的態度。Johnson 在歡迎 Wedin 加入時，特別提到她在以顧客為中心推動業務發展與變革方面經驗扎實，並認為她將在發展彩券業務、實現永續成長與成為顧客首選的目標上扮演重要角色。",
+        "Wedin 自己的說法也呼應了同一個方向。她表示，吸引她的是進一步發展一個擁有 Triss、Lotto 等強勢品牌的成熟彩券業務的機會；公司回饋社會、尤其體育這一點，對她也意義重大。她過去曾為知名消費產品推動成長，相信自己能帶來新視角，讓顧客無論在線上還是門市都選擇他們。",
+        "## 零售背景可能帶來什麼改變",
+        "若把任命當作訊號，Svenska Spel 顯然認為彩券成長的下一場競爭不只在獎金形式，也在顧客體驗。便利零售的道理很現實：買得到，不等於會忠誠；陳列、清楚程度、順手與否、是否融入日常，都影響回訪。順手買一張刮刮樂、在手機上參加開獎，同樣如此。",
+        "她的品牌經驗也指向同一個方向：成熟品牌很少因沒人聽過而衰退，更多是故事停止前進。Wedin 接手的是已有知名度的名字，這是優勢也是限制——改變必須像演進，不能像與玩家信任決裂。",
+        "具體策略尚未公布，訊號先藏在人選輪廓裡：一位來自便利零售與品牌的商業領導者，任務是讓 Triss、Eurojackpot 與 Lotto 同時站在成長與公共貢獻的中心。能否轉化成玩家看得見的新面貌，是她任期要回答的問題。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/retail/2026/12/23/svenska-spel-marie-wedin/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Marie Wedin has been appointed by Swedish state-owned operator Svenska Spel as the Managing Director of its Tur lottery. Officially joining on 15 March 2027, Wedin will report to Svenska Spel President and Chief Executive Officer Anna Johnson. Her tenure will include leading the operator’s strategic vision of its Triss, Eurojackpot and Lotto product portfolio. […]",
+        "便利店的生意，是以秒计算的：顾客走进来、快速做决定、结账、离开。Marie Wedin 正是从这样的世界走出来，这也是理解 Svenska Spel 为何选她的钥匙。这家瑞典国有运营商已任命 Wedin 为旗下 Tur 彩票部门的董事总经理，2027 年 3 月 15 日正式上任，并向总裁兼首席执行官 Anna Johnson 汇报。",
+        "## 从门店柜台到彩票产品",
+        "Wedin 来自 Reitan Convenience Sweden，此前担任商业总监；该公司是北欧 7-Eleven 零售网络的国际管理者，商品组合、陈列与回访率每天都要见真章。更早之前，她也在 McKinsey 与品牌专家 Lynxeye 担任高管职务。她的专长与其说是博彩玩法设计，不如说是让熟悉的消费产品在习惯改变时，依然留在人们的选择清单里。",
+        "这个差别对 Tur 很重要。Wedin 将负责 Triss、Eurojackpot 与 Lotto 产品组合的战略愿景。这三个都是瑞典玩家早已熟悉的旗舰产品，她的课题不是从零推一个新名字，而是更新人们在线上或门店选择它们的理由，同时不削弱老牌彩票最依赖的信任感。",
+        "## 旗舰产品背后的公共承诺",
+        "Svenska Spel 把这三项产品定位为支持瑞典体育、社会与文化之财务承诺的关键驱动力，这让这次任命的分量不只是一般的人事变动。国有运营商的彩票部门，增长必须经得起公共审视：有效、可持续，也要看得出负责任的态度。Johnson 在欢迎 Wedin 加入时，特别提到她在以顾客为中心推动业务发展与变革方面经验扎实，并认为她将在发展彩票业务、实现可持续增长与成为顾客首选的目标上扮演重要角色。",
+        "Wedin 自己的说法也呼应了同一个方向。她表示，吸引她的是进一步发展一个拥有 Triss、Lotto 等强势品牌的成熟彩票业务的机会；公司回馈社会、尤其体育这一点，对她也意义重大。她过去曾为知名消费产品推动增长，相信自己能带来新视角，让顾客无论在线上还是门店都选择他们。",
+        "## 零售背景可能带来什么改变",
+        "若把任命当作信号，Svenska Spel 显然认为彩票增长的下一场竞争不只在奖金形式，也在顾客体验。便利零售的道理很现实：买得到，不等于会忠诚；陈列、清晰程度、顺手与否、是否融入日常，都影响回访。顺手买一张刮刮乐、在手机上参加开奖，同样如此。",
+        "她的品牌经验也指向同一个方向：成熟品牌很少因没人听过而衰退，更多是故事停止前进。Wedin 接手的是已有知名度的名字，这是优势也是限制——改变必须像演进，不能像与玩家信任决裂。",
+        "具体战略尚未公布，信号先藏在人选轮廓里：一位来自便利零售与品牌的商业领导者，任务是让 Triss、Eurojackpot 与 Lotto 同时站在增长与公共贡献的中心。能否转化为玩家看得见的新面貌，是她任期要回答的问题。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/retail/2026/12/23/svenska-spel-marie-wedin/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/13418612/"
   },
   {
     "slug": "van-gerwen-through-but-seeds-tumble-at-ally-pally",
@@ -920,9 +1001,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-23",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/10680031/pexels-photo-10680031.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/darts/articles/c6wyyevvn0weo",
     "sourceName": "BBC Sport",
@@ -931,8 +1012,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Van Gerwen through but seeds tumble at Ally Pally",
-      "zh-TW": "Van Gerwen through but seeds tumble at Ally Pally",
-      "zh-CN": "Van Gerwen through but seeds tumble at Ally Pally"
+      "zh-TW": "Van Gerwen 過關、種子接連落馬 Ally Pally 第三輪版圖大亂",
+      "zh-CN": "Van Gerwen 过关、种子接连落马 Ally Pally 第三轮版图大乱"
     },
     "kicker": {
       "en": "LATEST",
@@ -940,24 +1021,55 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Three-time winner Michael van Gerwen produces a clinical display to move into the PDC World Championship last 32, but there are also major upsets.",
-      "zh-TW": "Three-time winner Michael van Gerwen produces a clinical display to move into the PDC World Championship last 32, but there are also major upsets.",
-      "zh-CN": "Three-time winner Michael van Gerwen produces a clinical display to move into the PDC World Championship last 32, but there are also major upsets."
+      "en": "Michael van Gerwen beat Keane Barry to reach the PDC World Championship third round at Alexandra Palace, on a night when the seeded order in his section kept collapsing around him.",
+      "zh-TW": "Michael van Gerwen 在 Alexandra Palace 擊敗 Keane Barry 晉級 PDC 世界飛鏢錦標賽第三輪，而他所在分區的種子秩序也在同晚持續崩解。",
+      "zh-CN": "Michael van Gerwen 在 Alexandra Palace 击败 Keane Barry 晋级 PDC 世界飞镖锦标赛第三轮，而他所在分区的种子秩序也在同晚持续崩解。"
     },
     "body": {
       "en": [
-        "Three-time winner Michael van Gerwen produces a clinical display to move into the PDC World Championship last 32, but there are also major upsets.",
+        "One favourite did his job; almost everything around him fell apart. Three-time champion Michael van Gerwen beat Keane Barry to reach the third round of the PDC World Darts Championship at Alexandra Palace, but the bigger story was how open his section had become: by the end of the night, 15 of the 32 seeds were out before the last 32.",
+        "## A controlled win, with one wobble",
+        "Van Gerwen, 37 and seeded sixth, took the first set 3-0 in legs with two breaks, then broke again in the fourth leg of the second set. Barry refused to fold, sweeping the third set 3-0 with finishes of 118, 90 and 112 that briefly changed the match's temperature. Both held throw in the fourth, and Van Gerwen sealed it in the deciding leg.",
+        "His average finished close to 98 with 45 per cent on doubles — finishing that stops a comeback before it becomes a crisis. Reports around the venue mentioned an eye infection, though his play showed little sign of being derailed. The streak continues: he has reached the third round every year since 2012.",
+        "## The section that keeps opening up",
+        "When the tournament resumes after the Christmas break on 27 December, Van Gerwen will face 27th seed Ryan Joyce, who beat Nitin Kumar 3-0. On paper that is manageable for the section's highest-ranked survivor, because Wessel Nijman, Ryan Searle, Luke Woodhouse and third seed Gerwyn Price have all already gone.",
+        "Tuesday was particularly brutal for the seeds in the fourth quarter. Dutch 11th seed Nijman lost 0-3 to Max Hopp, the 2015 world youth champion. Searle, the English 14th seed who reached the semi-finals last year, went down 1-3 to Cam Crabtree, the 2026 world youth champion. Hong Kong's Man Lok Leung then edged 19th seed Woodhouse 3-2, leaving Leung as the only Asian player in the last 32 and setting up a meeting with Crabtree. Later in the night Damon Heta also lost to Dave Chisnall, taking the count of departed seeds to 15. That is the context that makes a routine-looking win feel larger: in a section shedding seeds this quickly, simply holding your own line becomes a form of progress, and every survivor's path to the later rounds quietly shortens.",
+        "## Soutar survives the five-set route",
+        "Scotland's Alan Soutar took the harder route, beating Australia's Raymond Smith in five sets to reach the third round for the first time since 2023. Smith had knocked out Price in round one, so Soutar also ended a possible giant-killing run.",
+        "Soutar next plays Germany's 30th seed Niko Springer, who beat Japan's Ryuta Arihara 3-1 for his first third-round place — one man returning after a long wait, another arriving for the first time, with the established names mostly gone.",
+        "So the win carries two readings. Individually, a sixth seed closed a match professionally despite Barry's burst. Collectively, the draw has thinned so fast that the pressure changes shape: on 27 December, Van Gerwen is no longer chasing his section's favourites — he is the one everyone else chases.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/darts/articles/c6wyyevvn0weo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Three-time winner Michael van Gerwen produces a clinical display to move into the PDC World Championship last 32, but there are also major upsets.",
+        "一位熱門順利過關，他身邊的秩序卻幾乎全盤崩解。三屆冠軍 Michael van Gerwen 在 Alexandra Palace 擊敗 Keane Barry，晉級 PDC 世界飛鏢錦標賽第三輪（32 強）；但更大的故事是他所在分區打開的程度——到當晚結束，32 名種子已有 15 人出局。",
+        "## 一場受控的勝利，中段一度搖晃",
+        "37 歲、6 號種子的 Van Gerwen 一開局就定下節奏：首盤直落三局、兩次破發拿下，第二盤又在第四局破發，把領先再拉開。愛爾蘭選手 Barry 沒有就此繳械，第三盤靠 118、90、112 的關鍵結鏢直落三局扳回，一度讓比賽的溫度完全改變。第四盤雙方各自保發，Van Gerwen 在決勝局封勝，沒有讓局面再拖下去。",
+        "他的平均分接近 98、雙倍命中率 45%，是能在反撲變成危機前先按住它的結鏢水準。場邊有消息指他帶著眼部不適出賽，場上卻看不出節奏受影響。他自 2012 年以來每年打進第三輪的紀錄，也延續了下來。",
+        "## 不斷打開的那個分區",
+        "聖誕假期後賽事將於 12 月 27 日重啟，Van Gerwen 將對上 27 號種子 Ryan Joyce——Joyce 以 3-0 擊敗 Nitin Kumar 晉級。紙面上，這對該分區剩餘最高排名的 Van Gerwen 來說是相對好打的籤；之所以如此，是因為已經出局的名單太長：Wessel Nijman、Ryan Searle、Luke Woodhouse 都已在該區落馬，3 號種子 Gerwyn Price 也不例外。",
+        "週二對第四分區的種子尤其殘酷。荷蘭 11 號種子 Nijman 以 0-3 慘敗給 2015 年世界青年冠軍 Max Hopp；去年打進四強的英格蘭 14 號種子 Searle，以 1-3 輸給 2026 年世界青年冠軍 Cam Crabtree；香港選手梁文洛（Man Lok Leung）再以 3-2 險勝 19 號種子 Woodhouse，成為 32 強中唯一亞洲選手，下一輪將對 Crabtree。當晚稍後 Damon Heta 也輸給 Dave Chisnall，出局種子累計來到 15 人。",
+        "## Soutar 苦戰五盤走另一條路",
+        "蘇格蘭的 Alan Soutar 則苦戰五盤擊敗澳洲的 Raymond Smith，自 2023 年以來首度進第三輪。Smith 首輪曾爆冷淘汰 Price，Soutar 這一勝也關上了「巨人殺手」故事延燒的門。",
+        "Soutar 下一輪將對德國的 Niko Springer；這位 30 號種子以 3-1 擊敗日本的 Ryuta Arihara，首度進第三輪。這組對戰恰好概括了這個分區現在的狀態：一位久違重返這個舞台，一位第一次抵達，而原本應該擋在他們前面的成名種子，大多已經不在了。",
+        "因此 Van Gerwen 這一勝有兩種讀法。就個人而言，這是一位 6 號種子知道如何收尾的表現，即使 Barry 中段打出那波結鏢也沒有亂了陣腳。就整個分區而言，籤表變薄的速度太快，壓力也跟著換了形狀：他不再是追趕分區熱門的人，12 月 27 日重啟時，他就是其他人要追趕的那個熱門。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/darts/articles/c6wyyevvn0weo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Three-time winner Michael van Gerwen produces a clinical display to move into the PDC World Championship last 32, but there are also major upsets.",
+        "一位热门顺利过关，他身边的秩序却几乎全盘崩解。三届冠军 Michael van Gerwen 在 Alexandra Palace 击败 Keane Barry，晋级 PDC 世界飞镖锦标赛第三轮（32 强）；但更大的故事是他所在分区打开的程度——到当晚结束，32 名种子已有 15 人出局。",
+        "## 一场受控的胜利，中段一度摇晃",
+        "37 岁、6 号种子的 Van Gerwen 一开局就定下节奏：首盘直落三局、两次破发拿下，第二盘又在第四局破发，把领先再拉开。爱尔兰选手 Barry 没有就此缴械，第三盘靠 118、90、112 的关键结镖直落三局扳回，一度让比赛的温度完全改变。第四盘双方各自保发，Van Gerwen 在决胜局封胜，没有让局面再拖下去。",
+        "他的平均分接近 98、双倍命中率 45%，是能在反扑变成危机前先按住它的结镖水准。场边有消息指他带着眼部不适出赛，场上却看不出节奏受影响。他自 2012 年以来每年打进第三轮的纪录，也延续了下来。",
+        "## 不断打开的那个分区",
+        "圣诞假期后赛事将于 12 月 27 日重启，Van Gerwen 将对上 27 号种子 Ryan Joyce——Joyce 以 3-0 击败 Nitin Kumar 晋级。纸面上，这对该分区剩余最高排名的 Van Gerwen 来说是相对好打的签；之所以如此，是因为已经出局的名单太长：Wessel Nijman、Ryan Searle、Luke Woodhouse 都已在该区落马，3 号种子 Gerwyn Price 也不例外。",
+        "周二对第四分区的种子尤其残酷。荷兰 11 号种子 Nijman 以 0-3 惨败给 2015 年世界青年冠军 Max Hopp；去年打进四强的英格兰 14 号种子 Searle，以 1-3 输给 2026 年世界青年冠军 Cam Crabtree；中国香港选手梁文洛（Man Lok Leung）再以 3-2 险胜 19 号种子 Woodhouse，成为 32 强中唯一亚洲选手，下一轮将对 Crabtree。当晚稍后 Damon Heta 也输给 Dave Chisnall，出局种子累计来到 15 人。",
+        "## Soutar 苦战五盘走另一条路",
+        "苏格兰的 Alan Soutar 则苦战五盘击败澳大利亚的 Raymond Smith，自 2023 年以来首度进第三轮。Smith 首轮曾爆冷淘汰 Price，Soutar 这一胜也关上了“巨人杀手”故事延烧的门。",
+        "Soutar 下一轮将对德国的 Niko Springer；这位 30 号种子以 3-1 击败日本的 Ryuta Arihara，首度进第三轮。这组对阵恰好概括了这个分区现在的状态：一位久违重返这个舞台，一位第一次抵达，而原本应该挡在他们前面的成名种子，大多已经不在了。",
+        "因此 Van Gerwen 这一胜有两种读法。就个人而言，这是一位 6 号种子知道如何收尾的表现，即使 Barry 中段打出那波结镖也没有乱了阵脚。就整个分区而言，签表变薄的速度太快，压力也跟着换了形状：他不再是追赶分区热门的人，12 月 27 日重启时，他就是其他人要追赶的那个热门。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/darts/articles/c6wyyevvn0weo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/10680031/"
   },
   {
     "slug": "west-brom-great-escape-hero-hoult-dies-aged-54",
@@ -965,9 +1077,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-23",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/23391604/pexels-photo-23391604.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/32205615/pexels-photo-32205615.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o",
     "sourceName": "BBC Sport",
@@ -976,8 +1088,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "West Brom 'great escape' hero Hoult dies aged 54",
-      "zh-TW": "West Brom 'great escape' hero Hoult dies aged 54",
-      "zh-CN": "West Brom 'great escape' hero Hoult dies aged 54"
+      "zh-CN": "西布朗“大逃亡”功臣门将 Hoult 去世，享年54岁",
+      "zh-TW": "西布朗「大逃亡」功臣門將 Hoult 逝世，享年54歲"
     },
     "kicker": {
       "en": "LATEST",
@@ -985,24 +1097,52 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "West Bromwich Albion confirm that former goalkeeper Russell Hoult - who starred in their 'great escape' season - has died at the age of 54.",
-      "zh-TW": "West Bromwich Albion confirm that former goalkeeper Russell Hoult - who starred in their 'great escape' season - has died at the age of 54.",
-      "zh-CN": "West Bromwich Albion confirm that former goalkeeper Russell Hoult - who starred in their 'great escape' season - has died at the age of 54."
+      "en": "West Bromwich Albion have confirmed the death of former goalkeeper Russell Hoult at 54, remembering the man who guarded the goal through the club's famous great escape season.",
+      "zh-CN": "西布朗维奇证实前门将 Russell Hoult 去世，享年54岁。他是球队2004-05赛季奇迹保级“大逃亡”的守门功臣。",
+      "zh-TW": "西布朗維奇證實前門將 Russell Hoult 逝世，享年54歲。他是球隊2004-05球季奇蹟保級「大逃亡」的守門功臣。"
     },
     "body": {
       "en": [
-        "West Bromwich Albion confirm that former goalkeeper Russell Hoult - who starred in their 'great escape' season - has died at the age of 54.",
+        "For West Bromwich Albion, the 2004-05 campaign still carries a name of its own: the great escape. Bottom of the Premier League at Christmas and eight points adrift of safety, Albion somehow survived on the final day. Russell Hoult was in goal for 36 matches that season, The club have confirmed that Hoult has died at the age of 54.",
+        "## Six years at the centre of Albion's rise",
+        "Hoult joined West Brom in January 2001 and stayed for six years, longer than at any other club in his career. He made more than 200 appearances, spanning promotion, relegation and return, and giving a changing side one constant presence between the posts. His value was cumulative: season after season, through very different pressures, he was simply there.",
+        "His first full season set the tone. In 2001-02 he helped Albion win promotion to the Premier League, keeping a club-record number of clean sheets and earning a place in the PFA Division One Team of the Year. Two penalty saves still stand out. On 15 September 2001, late against Watford, he denied Marcus Gayle from the spot to protect a 2-1 lead. The following season, away at Aston Villa, he kept out Dion Dublin's penalty to secure a goalless draw. ",
+        "## Admired at his club, overlooked beyond it",
+        "There was a time when an England call seemed possible. Hoult was watched by national team manager Sven-Göran Eriksson, yet the cap never came. In 2004, when Albion marked their 125th anniversary with a vote on the club's greatest players, supporters placed Hoult among the sixteen names chosen. For a goalkeeper to sit in that company is its own form of recognition.",
+        "Loyalty was part of that bond. When Albion were relegated, Hoult stayed, and the club returned to the Premier League the following season, with him having helped the team to promotion twice in all. His career also took in Leicester City, Derby County and several other clubs before he retired in 2012, but it is the West Brom years that give his story its shape. Only some players become part of how a club explains itself to the next generation.",
+        "## A long illness, borne in public view",
+        "Hoult's final years were marked by serious illness. In September 2023 he was diagnosed with primary sclerosing cholangitis, a rare chronic liver disease. In August 2024 he learned that he had stage four bile duct cancer, and he had been receiving palliative care since last year. In confirming his death, West Brom said everyone at the club was deeply saddened by the loss of a goalkeeper who twice helped the team to promotion. ",
+        "Russell Hoult was born on 22 November 1972 and died on 23 December 2026. The great escape will be retold whenever Albion's history is told, and his name belongs inside that story rather than beside it. Yet his career was never only one season: it was six years of clean sheets, penalty saves and staying when leaving would have been easier. That is the fuller measure of the man the club is mourning.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "West Bromwich Albion confirm that former goalkeeper Russell Hoult - who starred in their 'great escape' season - has died at the age of 54.",
+        "有些球季會成為一支球隊的代名詞。對西布朗維奇來說，2004-05球季至今仍有一個專屬的名字——「大逃亡」。那年聖誕節時，西布朗在英超積分榜墊底，落後安全區8分，幾乎所有人都認為降級已成定局；但球隊硬是撐到最後一輪，奇蹟般完成保級。那一季站在球門前36次的人，是門將 Russell Hoult。如今球會證實，Hoult 已逝世，享年54歲。",
+        "## 六年時光，陪球隊走過升降",
+        "Hoult 在2001年1月加入西布朗，一待就是六年，是他職業生涯效力最久的俱樂部，出場超過200次。這段期間，西布朗經歷升級、降級與重返英超，陣容不斷更替，球門前的人卻始終沒換。他的價值是累積出來的：無論球隊處在什麼位置，他都在那裡，這種穩定本身就是貢獻。",
+        "他效力西布朗的第一個完整球季便奠定了地位。2001-02球季，他協助球隊升級英超，創下俱樂部紀錄的零封場次，並入選 PFA 甲級聯賽年度最佳陣容。那個年代的兩次十二碼撲救，至今仍被球迷提起：2001年9月15日對 Watford，他在比賽尾聲撲出 Marcus Gayle 的十二碼，保住2比1的領先；隔季作客 Aston Villa，他又擋下 Dion Dublin 的十二碼，幫助球隊0比0逼和對手。",
+        "## 球迷心中的偉大，卻無緣國家隊",
+        "Hoult 曾經離英格蘭國家隊很近。當時的國家隊主帥 Sven-Göran Eriksson 曾關注他的表現，但徵召始終沒有到來。2004年西布朗慶祝建會125週年，舉辦史上最偉大球員票選，球迷把 Hoult 選進了16人的名單之中。一支歷史超過百年的球隊，能讓一名門將躋身這樣的行列，本身就是最有力的肯定。",
+        "忠誠也是他與這支球隊之間的重要連結。西布朗降級時，Hoult 選擇留隊，球隊隨即在翌季重返英超；他前後兩度協助球隊升級。他的生涯還效力過 Leicester City、Derby County 等多家俱樂部，2012年退休。但真正定義他職業生涯的，始終是西布朗那六年。球員來來去去，只有少數人會成為俱樂部向下一代球迷講述自身歷史時，繞不開的名字。",
+        "## 與病魔共處的最後幾年",
+        "Hoult 的晚年飽受疾病折磨。2023年9月，他確診原發性硬化性膽管炎，一種罕見的慢性肝病；2024年8月，他得知自己罹患第四期膽管癌，去年起接受安寧照護。西布朗在證實死訊的聲明中表示，全會上下對這位兩度助隊升級的門將逝世深感悲痛。",
+        "Russell Hoult 生於1972年11月22日，2026年12月23日逝世。只要西布朗的歷史還有人講述，「大逃亡」就會被一再提起，而他的名字屬於那個故事的核心，不是附註。但他的生涯不只是一個球季：那是六年的堅守與撲救，是在離開更容易時選擇留下。這是球會與球迷此刻悼念的完整模樣。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "West Bromwich Albion confirm that former goalkeeper Russell Hoult - who starred in their 'great escape' season - has died at the age of 54.",
+        "有些赛季会成为一支球队的代名词。对西布朗维奇来说，2004-05赛季至今仍有一个专属的名字——“大逃亡”。那年圣诞节时，西布朗在英超积分榜垫底，落后安全区8分，几乎所有人都认为降级已成定局；但球队硬是撑到最后一轮，奇迹般完成保级。那一季站在球门前36次的人，是门将 Russell Hoult。如今俱乐部证实，Hoult 已去世，享年54岁。",
+        "## 六年时光，陪球队走过升降",
+        "Hoult 在2001年1月加入西布朗，一待就是六年，是他职业生涯效力最久的俱乐部，出场超过200次。这段期间，西布朗经历升级、降级与重返英超，阵容不断更替，球门前的人却始终没换。他的价值是累积出来的：无论球队处在什么位置，他都在那里，这种稳定本身就是贡献。",
+        "他效力西布朗的第一个完整赛季便奠定了地位。2001-02赛季，他协助球队升级英超，创下俱乐部纪录的零封场次，并入选 PFA 甲级联赛年度最佳阵容。那个年代的两次点球扑救，至今仍被球迷提起：2001年9月15日对 Watford，他在比赛尾声扑出 Marcus Gayle 的点球，保住2比1的领先；次季客场挑战 Aston Villa，他又挡下 Dion Dublin 的点球，帮助球队0比0逼平对手。",
+        "## 球迷心中的伟大，却无缘国家队",
+        "Hoult 曾经离英格兰国家队很近。当时的国家队主帅 Sven-Göran Eriksson 曾关注他的表现，但征召始终没有到来。2004年西布朗庆祝建会125周年，举办史上最伟大球员评选，球迷把 Hoult 选进了16人的名单之中。一支历史超过百年的球队，能让一名门将跻身这样的行列，本身就是最有力的肯定。",
+        "忠诚也是他与这支球队之间的重要连结。西布朗降级时，Hoult 选择留队，球队随即在次季重返英超；他前后两度协助球队升级。他的生涯还效力过 Leicester City、Derby County 等多家俱乐部，2012年退役。但真正定义他职业生涯的，始终是西布朗那六年。球员来来去去，只有少数人会成为俱乐部向下一代球迷讲述自身历史时，绕不开的名字。",
+        "## 与病魔共处的最后几年",
+        "Hoult 的晚年饱受疾病折磨。2023年9月，他确诊原发性硬化性胆管炎，一种罕见的慢性肝病；2024年8月，他得知自己罹患第四期胆管癌，去年起接受安宁疗护。西布朗在证实死讯的声明中表示，全俱乐部上下对这位两度助队升级的门将去世深感悲痛。",
+        "Russell Hoult 生于1972年11月22日，2026年12月23日去世。只要西布朗的历史还有人讲述，“大逃亡”就会被一再提起，而他的名字属于那个故事的核心，不是附注。但他的生涯不只是一个赛季：那是六年的坚守与扑救，是在离开更容易时选择留下。这是俱乐部与球迷此刻悼念的完整模样。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/32205615/"
   },
   {
     "slug": "woods-to-use-career-money-exemption-to-play-on-2027-tour",
@@ -1010,9 +1150,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-23",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/12705128/pexels-photo-12705128.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/6256852/pexels-photo-6256852.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/golf/articles/c5n442ze87xdo",
     "sourceName": "BBC Sport",
@@ -1021,8 +1161,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Woods to use career money exemption to play on 2027 Tour",
-      "zh-TW": "Woods to use career money exemption to play on 2027 Tour",
-      "zh-CN": "Woods to use career money exemption to play on 2027 Tour"
+      "zh-CN": "82胜仍需入场券：Woods 将动用生涯奖金豁免出战2027巡回赛",
+      "zh-TW": "82勝仍需入場券：Woods 將動用生涯獎金豁免出戰2027巡迴賽"
     },
     "kicker": {
       "en": "LATEST",
@@ -1030,24 +1170,52 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Tiger Woods choses to activate his top-25 career money list exemption to compete on the 2027 PGA Tour before the deadline on Wednesday.",
-      "zh-TW": "Tiger Woods choses to activate his top-25 career money list exemption to compete on the 2027 PGA Tour before the deadline on Wednesday.",
-      "zh-CN": "Tiger Woods choses to activate his top-25 career money list exemption to compete on the 2027 PGA Tour before the deadline on Wednesday."
+      "en": "Tiger Woods will use his top-25 career money exemption to play the 2027 PGA Tour season, a choice revealed by the Tour's priority rankings after Wednesday's deadline.",
+      "zh-CN": "Tiger Woods 将使用生涯奖金榜前25名豁免参加2027年 PGA 巡回赛，这项选择在周三截止后由巡回赛公布的优先排名揭露。",
+      "zh-TW": "Tiger Woods 將使用生涯獎金榜前25名豁免參加2027年 PGA 巡迴賽，這項選擇在週三截止後由巡迴賽公布的優先排名揭露。"
     },
     "body": {
       "en": [
-        "Tiger Woods choses to activate his top-25 career money list exemption to compete on the 2027 PGA Tour before the deadline on Wednesday.",
+        "Eighty-two victories ought to be enough. Tiger Woods shares the PGA Tour wins record with Sam Snead, yet for 2027 he still needs a formal way in — and has chosen one. Woods will use his top-25 career money exemption to play on Tour in 2027, a decision made before Wednesday's deadline and revealed in the Tour's priority rankings. The paperwork is a reminder that the system treats everyone, eventually, by category rather than by legend.",
+        "## Why doesn't lifetime membership cover Woods?",
+        "Why does a lifetime member need an exemption at all? Woods holds that status on the strength of his 82 Tour titles, but the lifetime-member priority category is no longer available to him. It requires a scoring average within three strokes of the field average, and a player who sits out more than a full season loses access to that route. Woods has gone more than a season without a Tour start, so that route is closed. Lifetime membership recognises the career; it does not guarantee a tee time.",
+        "Woods stands second on the all-time money list, behind only Scottie Scheffler, with career earnings of more than 120 million dollars. He holds two one-time exemptions from that list — top 25 and top 50 — and is spending the stronger on 2027. Using it gives him access to more events in 2027, which matters if he is rebuilding a schedule rather than making occasional appearances.",
+        "## Which doors does the exemption actually open?",
+        "It does not open every door. Woods can also reach the Signature Events through the sponsor exemption for players with more than 80 Tour wins. He holds exemptions into three of the four majors in 2027, but not yet the U.S. Open at Pebble Beach, where he has won before. That may require a special USGA exemption, as at Pinehurst in 2024. He has not yet qualified for The Players Championship either: a full season is possible, but some big weeks still depend on invitations.",
+        "The Tour moves to a two-track structure in 2028, and the top 95 players in the 2027 FedEx Cup standings will advance into the Championship Series. If Woods wants to use a career money exemption to enter that 2028 series, he must play at least 15 Tour events in 2027. That makes 2027 more than a comeback tour: every start counts towards a place in the Tour's new top tier.",
+        "## What if his body cannot reach fifteen starts?",
+        "The rules do contain safety nets. If injury prevents him from reaching 15 events, he can apply for a medical exemption. If injury limits him to five or fewer starts, excluding majors, the top-25 exemption can be reused in 2028. He may also play up to five unofficial or PGA Tour Champions events in 2027 without affecting those rights. The system gives him a genuine attempt, not an unlimited one; five starts versus fifteen could shape two seasons at once.",
+        "Matt Kuchar, Webb Simpson and Davis Love III will also use career money exemptions in 2027, but no schedule will be read as closely as Woods'. He turns 51 on 30 December, is due to play in the TGL season opener for Jupiter Links on 27 December, and his first Tour start of 2027 could come at the Genesis Invitational at Riviera, the event he hosts — though that remains expectation rather than a confirmed plan. The exemption settles eligibility. Turning it into a season is the part still to be played.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/golf/articles/c5n442ze87xdo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Tiger Woods choses to activate his top-25 career money list exemption to compete on the 2027 PGA Tour before the deadline on Wednesday.",
+        "82座冠軍，照理說應該足夠了。Tiger Woods 與 Sam Snead 並列 PGA 巡迴賽史上最多勝，但當他準備迎接2027年球季時，仍需要一張正式的入場券——而他已經選好了。Woods 將使用生涯獎金榜前25名豁免，參加2027年巡迴賽；他在週三截止日前做出選擇，巡迴賽公布的2027優先排名揭露了這件事。制度最終看的是類別，不是傳奇。",
+        "## 終身會員，為什麼還不夠？",
+        "終身會員為什麼還需要豁免？Woods 憑82座巡迴賽冠軍取得終身會員身分，但終身會員的優先類別資格已經失效。該類別要求選手的平均桿數落在全場平均三桿之內，而且只要缺席超過一整季，就失去這條途徑的資格。Woods 已超過一季未在巡迴賽出賽，這條路因此關閉。終身會員肯定他的生涯，卻不保證開球時間。",
+        "Woods 在生涯獎金榜排名第2，僅次於 Scottie Scheffler，生涯獎金逾1.2億美元。他手上有兩個生涯獎金豁免可用，前25名與前50名各一次，而他決定把較強的那一個用在2027年。使用這項豁免，他2027年能參加更多賽事，有助重建完整賽程，而非偶爾露面。",
+        "## 這張豁免，到底能打開哪些門？",
+        "但它並非萬能。Woods 還可透過80勝以上選手的贊助商豁免參加簽名賽事（Signature Events）。四大賽方面，他在2027年握有其中三項的豁免資格，唯獨美國公開賽目前沒有——該賽事將在 Pebble Beach 舉行，正是他曾奪冠的球場，可能需要 USGA 的特別豁免，就像2024年在 Pinehurst 那樣。他目前也尚未取得球員錦標賽（The Players）的資格。完整球季有可能，幾個重要週末仍取決於邀請與裁定。",
+        "巡迴賽2028年將改制為雙軌制，2027年 FedEx Cup 前95名進軍 Championship Series。若 Woods 想用生涯獎金豁免進入2028年的 Championship Series，他在2027年必須至少出賽15場巡迴賽。這讓2027年不只是復出巡演：每一次出賽，都關係到他能否進入巡迴賽新體制的上層。",
+        "## 如果身體撐不到15場呢？",
+        "規則裡留了安全網。若傷病讓他打不到15場，他可以申請醫療豁免；若因傷只出賽5場或更少（不含大賽），前25名豁免可以在2028年再用一次，不會就此作廢。他在2027年還可參加最多5場非正式賽事或 PGA 巡迴賽冠軍巡迴賽（Champions）賽事，而不影響上述權利。制度給他一次真正的嘗試，不是無限次；5場與15場的差距，可能同時決定兩個球季。",
+        "Matt Kuchar、Webb Simpson 與 Davis Love III 在2027年同樣使用生涯獎金豁免，但沒有人的賽程會被盯得比 Woods 更緊。他將在12月30日滿51歲，12月27日預計參加 TGL 新賽季開幕戰，代表 Jupiter Links 隊出賽；2027年的首場巡迴賽，外界推測可能是他主辦的 Genesis Invitational（Riviera），但那仍是推測，不是確定的賽程。豁免解決了資格；能否把它變成完整球季，還要在球場上回答。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/golf/articles/c5n442ze87xdo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Tiger Woods choses to activate his top-25 career money list exemption to compete on the 2027 PGA Tour before the deadline on Wednesday.",
+        "82座冠军，照理说应该足够了。Tiger Woods 与 Sam Snead 并列 PGA 巡回赛史上最多胜，但当他准备迎接2027年赛季时，仍需要一张正式的入场券——而他已经选好了。Woods 将使用生涯奖金榜前25名豁免，参加2027年巡回赛；他在周三截止日前做出选择，巡回赛公布的2027优先排名揭露了这件事。制度最终看的是类别，不是传奇。",
+        "## 终身会员，为什么还不够？",
+        "终身会员为什么还需要豁免？Woods 凭82座巡回赛冠军取得终身会员身份，但终身会员的优先类别资格已经失效。该类别要求选手的平均杆数落在全场平均三杆之内，而且只要缺席超过一整季，就失去这条途径的资格。Woods 已超过一季未在巡回赛出赛，这条路因此关闭。终身会员肯定他的生涯，却不保证开球时间。",
+        "Woods 在生涯奖金榜排名第2，仅次于 Scottie Scheffler，生涯奖金逾1.2亿美元。他手上有两个生涯奖金豁免可用，前25名与前50名各一次，而他决定把较强的那个用在2027年。使用这项豁免，他2027年能参加更多赛事，有助重建完整赛程，而非偶尔露面。",
+        "## 这张豁免，到底能打开哪些门？",
+        "但它并非万能。Woods 还可通过80胜以上选手的赞助商豁免参加签名赛事（Signature Events）。四大赛方面，他在2027年握有其中三项的豁免资格，唯独美国公开赛目前没有——该赛事将在 Pebble Beach 举行，正是他曾夺冠的球场，可能需要 USGA 的特别豁免，就像2024年在 Pinehurst 那样。他目前也尚未取得球员锦标赛（The Players）的资格。完整赛季有可能，几个重要周末仍取决于邀请与裁定。",
+        "巡回赛2028年将改制为双轨制，2027年 FedEx Cup 前95名进军 Championship Series。若 Woods 想用生涯奖金豁免进入2028年的 Championship Series，他在2027年必须至少出赛15场巡回赛。这让2027年不只是复出巡演：每一次出赛，都关系到他能否进入巡回赛新体制的上层。",
+        "## 如果身体撑不到15场呢？",
+        "规则里留了安全网。若伤病让他打不到15场，他可以申请医疗豁免；若因伤只出赛5场或更少（不含大赛），前25名豁免可以在2028年再用一次，不会就此作废。他在2027年还可参加最多5场非正式赛事或 PGA 巡回赛冠军巡回赛（Champions）赛事，而不影响上述权利。制度给他一次真正的尝试，不是无限次；5场与15场的差距，可能同时决定两个赛季。",
+        "Matt Kuchar、Webb Simpson 与 Davis Love III 在2027年同样使用生涯奖金豁免，但没有人的赛程会被盯得比 Woods 更紧。他将在12月30日满51岁，12月27日预计参加 TGL 新赛季揭幕战，代表 Jupiter Links 队出赛；2027年的首场巡回赛，外界推测可能是他主办的 Genesis Invitational（Riviera），但那仍是推测，不是确定的赛程。豁免解决了资格；能否把它变成完整赛季，还要在球场上回答。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/golf/articles/c5n442ze87xdo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/6256852/"
   },
   {
     "slug": "n1-partners-2026-year-in-review-140-ftd-growth-and-10-international-",
@@ -1055,9 +1223,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-23",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/24709179/pexels-photo-24709179.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/6532362/pexels-photo-6532362.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://focusgn.com/n1-partners-2026-year-in-review-140-ftd-growth-and-10-international-awards",
     "sourceName": "Focus Gaming News",
@@ -1066,8 +1234,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "N1 Partners 2026 year in review: 140% FTD growth and 10 international awards",
-      "zh-TW": "N1 Partners 2026 year in review: 140% FTD growth and 10 international awards",
-      "zh-CN": "N1 Partners 2026 year in review: 140% FTD growth and 10 international awards"
+      "zh-CN": "N1 Partners 2026 年度回顾：首次存款增长 140%，斩获 10 项国际奖项",
+      "zh-TW": "N1 Partners 2026 年度回顧：首次存款成長 140%，抱回 10 項國際獎項"
     },
     "kicker": {
       "en": "LATEST",
@@ -1075,24 +1243,55 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "In 2026, N1 Partners expanded opportunities for sports traffic partners, launched the Prediction Markets vertical and introduced a series of tournaments for affiliates – N1 Traffic Cups. The company also collaborated with well-known artists on limited-edition...",
-      "zh-TW": "In 2026, N1 Partners expanded opportunities for sports traffic partners, launched the Prediction Markets vertical and introduced a series of tournaments for affiliates – N1 Traffic Cups. The company also collaborated with well-known artists on limited-edition...",
-      "zh-CN": "In 2026, N1 Partners expanded opportunities for sports traffic partners, launched the Prediction Markets vertical and introduced a series of tournaments for affiliates – N1 Traffic Cups. The company also collaborated with well-known artists on limited-edition..."
+      "en": "N1 Partners says first-time deposits rose 140% in 2026, partner payouts reached 130% of the 2025 level, and the programme collected 10 international awards.",
+      "zh-CN": "N1 Partners 公布 2026 年首次存款同比增长 140%，合作伙伴派彩达到 2025 年水平的 130%，全年斩获 10 项国际奖项。",
+      "zh-TW": "N1 Partners 公布 2026 年首次存款年增 140%，合作夥伴派彩達 2025 年水準的 130%，全年拿下 10 項國際獎項。"
     },
     "body": {
       "en": [
-        "In 2026, N1 Partners expanded opportunities for sports traffic partners, launched the Prediction Markets vertical and introduced a series of tournaments for affiliates – N1 Traffic Cups. The company also collaborated with well-known artists on limited-edition merch collections and became the first in the industry to bring football legend Gianluigi Buffon to an industry event,...",
+        "A 140% rise in first-time deposits and 10 international awards headline N1 Partners' 2026 review. The company also puts partner payouts at 130% of the 2025 level, with more than 2,000 partner meetings worldwide and appearances at 19 international events. Together, the figures describe growth bought with presence as much as product: more deposits for operators, more money returned to affiliates, and a calendar designed to keep the brand in every room.",
+        "## Payouts at 130%, deposits up 140%",
+        "The two percentages belong together. Deposit growth alone can be flattered by cheap, short-lived traffic; rising payouts at least indicate partners were paid for that volume. That pairing is what affiliates will test first when comparing offers for 2027. The meeting count makes a similar point about how this segment works: market by market and face to face, not through a dashboard alone.",
+        "## Sport, prediction markets and the Traffic Cups",
+        "Expansion beyond casino traffic was the product story. Before the World Cup, N1 Sport Promo launched for sports and prediction-market partners, alongside a Prediction Markets vertical reaching beyond traditional sports betting to economics, politics, entertainment and show-business audiences, all monetisable through one partner relationship. The N1 Traffic Cups added competition: the first N1 SEO Traffic Cup drew over 300 teams, while the autumn Special Edition, open to casino, betting and prediction-market traffic, offers 11 prizes including a Four Seasons cruise, a Rolex and the latest iPhone, with winners announced by 15 January 2027.",
+        "## Barcelona, London, Lisbon, then Buffon in Rome",
+        "Events supplied the theatre. The iGB Affiliate Barcelona party hosted over 600 guests and revealed the N1 Puzzle Promo result and helicopter winner. At iGB L!VE London, the Duality art concept debuted with Clym Evernden, whose clients include Hermès and Prada, alongside designer Taras Yoom's Yoomoota collectible toys, previously shown at PAD London and in Miami. Lisbon's SBC Summit paired an art collaboration with Guilherme Atanásio and the N1 Partners Night networking party.",
+        "Rome delivered the headline guest. At SiGMA World, illustrator Koketit, whose work Cartier and Porsche have used, created a capsule merchandise range, while football legend Gianluigi Buffon met visitors and signed autographs as special guest. The company says it was Buffon's first iGaming conference and that it was the first in the industry to bring him to a sector event. Each stop also added limited-edition merchandise and a new Yoomoota figure, for partners to collect.",
+        "## Ten awards, spread across categories",
+        "The trophy count matters less than its spread. Best affiliate programme honours came at the GamingTECH Awards, MAC Awards and EiGE Awards; AffPapa's iGaming Awards LATAM named it multi-brand affiliate programme of the year, and December's Affiliate Space Awards gave it best CPA affiliate programme. The N1 Puzzle Promo won at the European iGaming Awards and iGaming News Awards and was highly commended at the iGB Affiliate Awards, while the SBC Affiliate Leaders Awards added silver for large affiliate programme and bronze for digital marketing campaign.",
+        "Content, rather than another party, closed the year: expert material through N1 Insights, N1 Know-How and Market DNA, plus a 23 December N1 Voice livestream reviewing which strategies worked, which fell short and which carry into 2027. On 15 January, the Traffic Cup Special Edition top 11 and cruise winner will be announced, ahead of new tournaments, international events and joint projects promised for the year. The question left hanging is whether deposit growth at this pace survives a year without a World Cup.",
         "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/n1-partners-2026-year-in-review-140-ftd-growth-and-10-international-awards\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
       ],
       "zh-TW": [
-        "In 2026, N1 Partners expanded opportunities for sports traffic partners, launched the Prediction Markets vertical and introduced a series of tournaments for affiliates – N1 Traffic Cups. The company also collaborated with well-known artists on limited-edition merch collections and became the first in the industry to bring football legend Gianluigi Buffon to an industry event,...",
+        "首次存款年增 140%，加 10 項國際獎項，是 N1 Partners 2026 回顧的開場。公司公布派彩達 2025 年水準的 130%，全年逾 2,000 場夥伴會議、參加 19 場國際活動。數字合看，成長靠產品也靠在場：更多存款、更多派彩回流夥伴，行程則確保品牌不缺席。",
+        "## 派彩 130% 與首次存款 140% 要一起看",
+        "兩個百分比要配對看。存款成長容易被廉價、短命的流量灌水；派彩上升，至少說明夥伴確實拿到錢。夥伴比較 2027 年條件時會先驗證這點。逾 2,000 場會議也顯示，這個產業靠逐個市場面對面談，不是只看後台面板。",
+        "## 體育、預測市場與 Traffic Cups",
+        "產品主線是走出賭場流量。世界盃前推出 N1 Sport Promo 服務體育與預測市場合作夥伴，並開闢預測市場新領域，觸及經濟、政治、娛樂與演藝受眾，同一合作關係即可變現。Traffic Cups 加上競賽：首屆 N1 SEO Traffic Cup 逾 300 支隊伍參加；秋季 Special Edition 歡迎博弈、投注與預測市場流量，11 項獎品包括 Four Seasons 郵輪、Rolex 手錶與最新 iPhone，贏家 2027 年 1 月 15 日前公布。",
+        "## 巴塞隆納、倫敦、里斯本，再到羅馬的 Buffon",
+        "活動是這份回顧的舞台。iGB Affiliate Barcelona 派對迎來逾 600 位賓客，公布 N1 Puzzle Promo 結果與直升機得主。倫敦 iGB L!VE 首推 Duality 藝術合作，Clym Evernden 客戶包括 Hermès 與 Prada，同場 Yoomoota 收藏玩具首秀，設計師 Taras Yoom 作品曾展於倫敦 PAD 與邁阿密。里斯本 SBC Summit 與 Guilherme Atanásio 合作藝術專案，並辦 N1 Partners Night 派對。",
+        "羅馬帶來最熱嘉賓。SiGMA World 上，作品曾被 Cartier 與 Porsche 採用的 Koketit 推周邊膠囊系列，足球傳奇 Buffon 任特別嘉賓，在攤位見客簽名。公司稱這是他首度出席 iGaming 會議，公司也是業界首家把他帶到業界活動的公司。各站另有限量周邊與 Yoomoota 新款，以 Duality 概念貫穿，供夥伴逐步集齊。",
+        "## 10 項獎項，分布比數量更重要",
+        "獎項分布比總數更值得看。最佳聯盟計畫在 GamingTECH Awards、MAC Awards 與 EiGE Awards 到手；AffPapa iGaming Awards LATAM 頒年度多品牌計畫；12 月 Affiliate Space Awards 給最佳 CPA 計畫。N1 Puzzle Promo 獲 European iGaming Awards 與 iGaming News Awards 獎、iGB Affiliate Awards 高度推薦；SBC Affiliate Leaders Awards 添大型計畫銀獎與數位行銷銅獎。",
+        "年末以內容收尾：N1 Insights、N1 Know-How 與 Market DNA 專家系列，12 月 23 日 N1 Voice 直播檢討哪些策略有效、哪些帶進 2027 年。1 月 15 日公布 Traffic Cup Special Edition 前 11 名與郵輪得主，後續有新錦標賽、國際活動與聯合專案。問題很直接：沒有世界盃的年份，這種存款成長還能否複製。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/n1-partners-2026-year-in-review-140-ftd-growth-and-10-international-awards\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "In 2026, N1 Partners expanded opportunities for sports traffic partners, launched the Prediction Markets vertical and introduced a series of tournaments for affiliates – N1 Traffic Cups. The company also collaborated with well-known artists on limited-edition merch collections and became the first in the industry to bring football legend Gianluigi Buffon to an industry event,...",
+        "首次存款同比增长 140%，加 10 项国际奖项，是 N1 Partners 2026 回顾的开场。公司公布派彩达 2025 年水平的 130%，全年逾 2,000 场伙伴会议、参加 19 场国际活动。数字合看，增长靠产品也靠在场：更多存款、更多派彩回流伙伴，行程则确保品牌不缺席。",
+        "## 派彩 130% 与首次存款 140% 要一起看",
+        "两个百分比要配对看。存款增长容易被廉价、短命的流量注水；派彩上升，至少说明伙伴确实拿到钱。伙伴比较 2027 年条件时会先验证这点。逾 2,000 场会议也显示，这个行业靠逐个市场面对面谈，不是只看后台面板。",
+        "## 体育、预测市场与 Traffic Cups",
+        "产品主线是走出赌场流量。世界杯前推出 N1 Sport Promo 服务体育与预测市场合作伙伴，并开辟预测市场新领域，触及经济、政治、娱乐与演艺受众，同一合作关系即可变现。Traffic Cups 加上竞赛：首届 N1 SEO Traffic Cup 逾 300 支队伍参加；秋季 Special Edition 欢迎博彩、投注与预测市场流量，11 项奖品包括 Four Seasons 邮轮、Rolex 手表与最新 iPhone，赢家 2027 年 1 月 15 日前公布。",
+        "## 巴塞罗那、伦敦、里斯本，再到罗马的 Buffon",
+        "活动是这份回顾的舞台。iGB Affiliate Barcelona 派对迎来逾 600 位宾客，公布 N1 Puzzle Promo 结果与直升机得主。伦敦 iGB L!VE 首推 Duality 艺术合作，Clym Evernden 客户包括 Hermès 与 Prada，同场 Yoomoota 收藏玩具首秀，设计师 Taras Yoom 作品曾展于伦敦 PAD 与迈阿密。里斯本 SBC Summit 与 Guilherme Atanásio 合作艺术项目，并办 N1 Partners Night 派对。",
+        "罗马带来最热嘉宾。SiGMA World 上，作品曾被 Cartier 与 Porsche 采用的 Koketit 推周边胶囊系列，足球传奇 Buffon 任特别嘉宾，在展位见客签名。公司称这是他首度出席 iGaming 会议，公司也是行业首家把他带到行业活动的公司。各站另有限量周边与 Yoomoota 新款，以 Duality 概念贯穿，供伙伴逐步集齐。",
+        "## 10 项奖项，分布比数量更重要",
+        "奖项分布比总数更值得看。最佳联盟计划在 GamingTECH Awards、MAC Awards 与 EiGE Awards 到手；AffPapa iGaming Awards LATAM 颁年度多品牌计划；12 月 Affiliate Space Awards 给最佳 CPA 计划。N1 Puzzle Promo 获 European iGaming Awards 与 iGaming News Awards 奖、iGB Affiliate Awards 高度推荐；SBC Affiliate Leaders Awards 添大型计划银奖与数字营销铜奖。",
+        "年末以内容收尾：N1 Insights、N1 Know-How 与 Market DNA 专家系列，12 月 23 日 N1 Voice 直播检讨哪些策略有效、哪些带进 2027 年。1 月 15 日公布 Traffic Cup Special Edition 前 11 名与邮轮得主，后续有新锦标赛、国际活动与联合项目。问题很直接：没有世界杯的年份，这种存款增长还能否复制。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/n1-partners-2026-year-in-review-140-ftd-growth-and-10-international-awards\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/6532362/"
   },
   {
     "slug": "uplatform-brings-its-grow-wild-concept-to-ice-2027",
@@ -1100,9 +1299,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-23",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/11742808/pexels-photo-11742808.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/17889942/pexels-photo-17889942.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://focusgn.com/uplatform-ice-barcelona-2027",
     "sourceName": "Focus Gaming News",
@@ -1111,8 +1310,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Uplatform brings its GROW WILD concept to ICE 2027",
-      "zh-TW": "Uplatform brings its GROW WILD concept to ICE 2027",
-      "zh-CN": "Uplatform brings its GROW WILD concept to ICE 2027"
+      "zh-CN": "Uplatform 带着 GROW WILD 概念登陆 ICE 2027",
+      "zh-TW": "Uplatform 帶著 GROW WILD 概念登陸 ICE 2027"
     },
     "kicker": {
       "en": "LATEST",
@@ -1120,24 +1319,55 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "The igaming provider will showcase two new solutions, host a dedicated entertainment programme and present its latest offerings at Stand 1C30. Key takeaways: Uplatform will exhibit at ICE Barcelona 2027 from January 18 to 20 at Stand 1C30, under the GROW WILD...",
-      "zh-TW": "The igaming provider will showcase two new solutions, host a dedicated entertainment programme and present its latest offerings at Stand 1C30. Key takeaways: Uplatform will exhibit at ICE Barcelona 2027 from January 18 to 20 at Stand 1C30, under the GROW WILD...",
-      "zh-CN": "The igaming provider will showcase two new solutions, host a dedicated entertainment programme and present its latest offerings at Stand 1C30. Key takeaways: Uplatform will exhibit at ICE Barcelona 2027 from January 18 to 20 at Stand 1C30, under the GROW WILD..."
+      "en": "Uplatform exhibits at ICE Barcelona 2027 on stand 1C30 under GROW WILD, pairing a bar, DJ and engraved pet collars with an antifraud solution and a ready-made iFrame casino.",
+      "zh-CN": "Uplatform 将参加 ICE Barcelona 2027，展位 1C30 以 GROW WILD 为主题，酒吧与 DJ 之外，还推出赌场防诈方案与 Casino iFrame。",
+      "zh-TW": "Uplatform 將參加 ICE Barcelona 2027，攤位 1C30 以 GROW WILD 為主題，酒吧與 DJ 之外，還推出賭場防詐方案與 Casino iFrame。"
     },
     "body": {
       "en": [
-        "The igaming provider will showcase two new solutions, host a dedicated entertainment programme and present its latest offerings at Stand 1C30. Key takeaways: Uplatform will exhibit at ICE Barcelona 2027 from January 18 to 20 at Stand 1C30, under the GROW WILD concept. The stand will feature a bar, DJ, wheel of fortune, personalised pet...",
+        "A stand with its own bar and DJ, a wheel of fortune and personalised pet-collar engraving is an unusual sales pitch. That contrast is the point of Uplatform's GROW WILD concept for ICE Barcelona 2027, running 18 to 20 January at Fira Barcelona Gran Via, stand 1C30. The slogan is MOVE SMART. GROW WILD, the stand promise UPLATFORM. OUR SOLUTIONS. YOUR WILD SUCCESS., and the pitch that in the wild, the strongest players do not hunt alone.",
+        "## Stand 1C30: beer, collars and a wheel",
+        "The full concept remains under wraps, but early details promise a wild stand, bold prints and more attitude than a typical exhibition booth. Entertainment is specific: visitors can spin the wheel of fortune, then choose a pet collar at the engraving station and have it personalised on site, a one-off gift for the beast at home. The team says it is proudest of the beer: ICE Beer, brewed with organiser World Gaming, served on draught at the stand and in the venue beer garden, following the Blooming IPA the pair brewed for ICE 2026. The idea is unchanged: strong partnerships start with relaxed conversation, and good beer helps. All three days, the full team will meet operators to hear what they are building and where they want to grow in 2027.",
+        "## Barcelona debut one: antifraud at every step",
+        "The serious payload is two new products. Casino Antifraud Solution, built specifically for iGaming, runs real-time risk checks at every step of the player journey, with automated decisions, AI tools and expert support. Its stated aims, protecting operator revenue and lowering operating costs, move fraud control from a back-office cost line into the commercial conversation. For operators balancing abuse against conversion, how that line is drawn in the demo will be the telling detail.",
+        "## Barcelona debut two: a casino in an iFrame",
+        "Casino iFrame is a complete, ready-made casino running under the operator's brand as a natural extension of an existing platform. Uplatform operates the games and content; player accounts and wallets stay with the operator. That split is the product in one sentence: the operator keeps the customer relationship and the money, and outsources the casino floor. For a sports-led brand wanting a casino without building one, it is far shorter than a platform migration.",
+        "## Turnkey, sportsbook API and 35,000 games",
+        "Both launches sit on three established lines. Turnkey is a fully localised platform, sports-only, casino-only or both, with an in-house sportsbook, extensive casino content, over 600 payment solutions and the tools to launch and expand. Sportsbook API plugs that sportsbook into an existing product: over 200 sports, 60-plus esports titles, more than 1.5 million pre-match and live events, balanced odds, 68-plus languages and fast integration. Casino Aggregator adds over 35,000 games from more than 150 providers under one contract and one integration.",
+        "Together, the range offers three levels of commitment, from adding one feed to handing over the whole platform, and the Barcelona pair fills both ends: risk protection for operators who already have traffic, and a ready-made casino for those unwilling to assemble one game by game. That breadth is the real GROW WILD argument.",
+        "ICE diaries fill quickly, so Uplatform invites operators and partners to book meetings in advance. Sensible advice for any stand with a bar and DJ, but Barcelona's real test is whether visitors drawn by beer and a pet collar stay for the antifraud demo. GROW WILD gets people through the door; the split between operator control and outsourced operations has to close the meeting.",
         "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/uplatform-ice-barcelona-2027\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
       ],
       "zh-TW": [
-        "The igaming provider will showcase two new solutions, host a dedicated entertainment programme and present its latest offerings at Stand 1C30. Key takeaways: Uplatform will exhibit at ICE Barcelona 2027 from January 18 to 20 at Stand 1C30, under the GROW WILD concept. The stand will feature a bar, DJ, wheel of fortune, personalised pet...",
+        "自帶酒吧與 DJ 的攤位、幸運輪盤，還有現場刻字的寵物項圈站，這不是販售平台基礎設施的常見方式。而這種對照，正是 Uplatform 為 ICE Barcelona 2027 準備的 GROW WILD 概念：2027 年 1 月 18 至 20 日在 Fira Barcelona Gran Via，攤位 1C30，標語 MOVE SMART. GROW WILD，攤位承諾「UPLATFORM. OUR SOLUTIONS. YOUR WILD SUCCESS.」，訴求是「在野外，最強的玩家不單獨狩獵」。",
+        "## 攤位 1C30：啤酒、項圈與幸運輪盤",
+        "完整概念仍保密，初步細節已指向狂野攤位、大膽印花，以及比一般展場更有態度的呈現。娛樂節目很具體：訪客轉完幸運輪盤，可在刻字站挑寵物項圈、現場個人化刻字，帶走送給家裡「野獸」的獨一無二禮物。團隊最自豪的是啤酒：與主辦方 World Gaming 合釀的 ICE Beer，在攤位與展館啤酒花園生啤供應，延續 ICE 2026 兩家合釀 Blooming IPA 的做法，理念不變，強大夥伴關係始於輕鬆對話，好啤酒有幫助。三天全隊都在攤位，聽營運商在打造什麼、2027 年想在哪成長。",
+        "## 巴塞隆納首發一：每一步都查的防詐",
+        "正經的產品彈藥有兩項。Casino Antifraud Solution 專為 iGaming 打造，在玩家旅程每一步即時風險檢查，搭配自動化決策、AI 工具與專家支援，目標保護營運商收入、降低營運成本。把防詐從後台成本項目拉進商業對話，是它的定位；對在濫用防範與轉換率之間拿捏的營運商，現場演示如何劃這條線，會是最值得看的細節。",
+        "## 巴塞隆納首發二：裝進 iFrame 的賭場",
+        "Casino iFrame 是完整現成賭場，以營運商品牌運作，成為既有平台的自然延伸。分工清楚：Uplatform 運營遊戲與內容，玩家帳戶與錢包留在營運商。也就是說，營運商保住客戶關係與資金，把賭場樓面外包。對以體育為主、想加賭場卻不想從零打造的品牌，這條路比整套平台遷移短得多，也保留了品牌主導權。",
+        "## Turnkey、體育 API 與 35,000 款遊戲",
+        "兩項新產品建立在三條既有產品線上。Turnkey 是一站式全本地化平台，純體育、純賭場或兩者皆可，含自有體育博彩、豐富賭場內容、600 多種支付方案與啟動擴張工具。Sportsbook API 把自有體育博彩快速整合進既有產品：200 多種運動、60 多個電競項目、150 萬場以上賽前與滾球賽事、均衡賠率、68 種以上語言。Casino Aggregator 則有 35,000 多款遊戲、150 多家供應商，一份合約、一次整合。",
+        "合起來看，這套產品提供三種投入程度，從接入單一產品到交出整套平台；巴塞隆納兩項新方案補上兩端：一端給已有流量的營運商做風險防護，一端給不想逐款拼湊的營運商現成賭場。真正的 GROW WILD 論點其實是這種寬度：處於不同階段的營運商，都能在同一供應商找到成長路徑，而不必每擴一步就換一次夥伴。",
+        "ICE 檔期很快額滿，公司邀請營運商與合作夥伴提前預約會議。對有酒吧與 DJ 的攤位，這建議很實際；但巴塞隆納真正的考驗，是為啤酒與寵物項圈而來的訪客，會不會留下來看完防詐演示。GROW WILD 負責把人帶進門，能否談成合作，靠的仍是營運商掌控與外包運營之間那條分工線。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/uplatform-ice-barcelona-2027\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "The igaming provider will showcase two new solutions, host a dedicated entertainment programme and present its latest offerings at Stand 1C30. Key takeaways: Uplatform will exhibit at ICE Barcelona 2027 from January 18 to 20 at Stand 1C30, under the GROW WILD concept. The stand will feature a bar, DJ, wheel of fortune, personalised pet...",
+        "自带酒吧与 DJ 的展位、幸运轮盘，还有现场刻字的宠物项圈站，这不是销售平台基础设施的常见方式。而这种对照，正是 Uplatform 为 ICE Barcelona 2027 准备的 GROW WILD 概念：2027 年 1 月 18 至 20 日在 Fira Barcelona Gran Via，展位 1C30，标语 MOVE SMART. GROW WILD，展位承诺「UPLATFORM. OUR SOLUTIONS. YOUR WILD SUCCESS.」，诉求是「在野外，最强的玩家不单独狩猎」。",
+        "## 展位 1C30：啤酒、项圈与幸运轮盘",
+        "完整概念仍保密，初步细节已指向狂野展位、大胆印花，以及比一般展场更有态度的呈现。娱乐节目很具体：访客转完幸运轮盘，可在刻字站挑宠物项圈、现场个性化刻字，带走送给家里「野兽」的独一无二礼物。团队最自豪的是啤酒：与主办方 World Gaming 合酿的 ICE Beer，在展位与展馆啤酒花园生啤供应，延续 ICE 2026 两家合酿 Blooming IPA 的做法，理念不变，强大伙伴关系始于轻松对话，好啤酒有帮助。三天全队都在展位，听运营商在打造什么、2027 年想在哪里成长。",
+        "## 巴塞罗那首发一：每一步都查的防诈",
+        "正经的产品弹药有两项。Casino Antifraud Solution 专为 iGaming 打造，在玩家旅程每一步实时风险检查，搭配自动化决策、AI 工具与专家支持，目标保护运营商收入、降低运营成本。把防诈从后台成本项目拉进商业对话，是它的定位；对在滥用防范与转化率之间拿捏的运营商，现场演示如何划这条线，会是最值得看的细节。",
+        "## 巴塞罗那首发二：装进 iFrame 的赌场",
+        "Casino iFrame 是完整现成赌场，以运营商品牌运作，成为既有平台的自然延伸。分工清楚：Uplatform 运营游戏与内容，玩家账户与钱包留在运营商。也就是说，运营商保住客户关系与资金，把赌场楼面外包。对以体育为主、想加赌场却不想从零打造的品牌，这条路比整套平台迁移短得多，也保留了品牌主导权。",
+        "## Turnkey、体育 API 与 35,000 款游戏",
+        "两项新产品建立在三条既有产品线上。Turnkey 是一站式全本地化平台，纯体育、纯赌场或两者皆可，含自有体育博彩、丰富赌场内容、600 多种支付方案与启动扩张工具。Sportsbook API 把自有体育博彩快速整合进既有产品：200 多种运动、60 多个电竞项目、150 万场以上赛前与滚球赛事、均衡赔率、68 种以上语言。Casino Aggregator 则有 35,000 多款游戏、150 多家供应商，一份合同、一次整合。",
+        "合起来看，这套产品提供三种投入程度，从接入单一产品到交出整套平台；巴塞罗那两项新方案补上两端：一端给已有流量的运营商做风险防护，一端给不想逐款拼凑的运营商现成赌场。真正的 GROW WILD 论点其实是这种宽度：处于不同阶段的运营商，都能在同一供应商找到成长路径。",
+        "ICE 档期很快约满，公司邀请运营商与合作伙伴提前预约会议。对有酒吧与 DJ 的展位，这建议很实际；但巴塞罗那真正的考验，是为啤酒与宠物项圈而来的访客，会不会留下来看完防诈演示。GROW WILD 负责把人带进门，能否谈成合作，靠的仍是运营商掌控与外包运营之间那条分工线。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/uplatform-ice-barcelona-2027\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/17889942/"
   },
   {
     "slug": "stake-adds-serbia-and-paraguay-to-regulated-market-mission",
