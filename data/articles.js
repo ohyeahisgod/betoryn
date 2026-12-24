@@ -785,9 +785,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-24",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/6507967/pexels-photo-6507967.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/31163019/pexels-photo-31163019.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://sbcnews.co.uk/features/comment/2026/12/24/premier-league-boxing-day/",
     "sourceName": "SBC News",
@@ -796,8 +796,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Bookies Corner: Bumper Boxing Day of Premier League action approaches",
-      "zh-TW": "Bookies Corner: Bumper Boxing Day of Premier League action approaches",
-      "zh-CN": "Bookies Corner: Bumper Boxing Day of Premier League action approaches"
+      "zh-TW": "莊家視角：英超節禮日大戰將至，注單全往客隊與墊底曼聯擠",
+      "zh-CN": "庄家视角：英超节礼日大战将至，注单全往客队与垫底曼联挤"
     },
     "kicker": {
       "en": "LATEST",
@@ -805,24 +805,52 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "The Premier League is approaching the mid-point of the season as the festivities begin, and many football fans will be looking forward to a bumper day of football on Boxing Day as much as their Christmas dinners. We’re now 16 games into the season and...",
-      "zh-TW": "The Premier League is approaching the mid-point of the season as the festivities begin, and many football fans will be looking forward to a bumper day of football on Boxing Day as much as their Christmas dinners. We’re now 16 games into the season and...",
-      "zh-CN": "The Premier League is approaching the mid-point of the season as the festivities begin, and many football fans will be looking forward to a bumper day of football on Boxing Day as much as their Christmas dinners. We’re now 16 games into the season and..."
+      "en": "Sixteen rounds in, Arsenal lead by six and Manchester United sit bottom — yet the Boxing Day money is piling onto away teams and, improbably, onto United themselves.",
+      "zh-TW": "英超踢完16輪，阿森納領先6分、曼聯墊底；但節禮日的注單卻高度集中在兩場晚場的客隊身上，連墊底的曼聯都被買成熱門。",
+      "zh-CN": "英超踢完16轮，阿森纳领先6分、曼联垫底；但节礼日的注单却高度集中在两场晚场的客队身上，连垫底的曼联都被买成热门。"
     },
     "body": {
       "en": [
-        "The Premier League is approaching the mid-point of the season as the festivities begin, and many football fans will be looking forward to a bumper day of football on Boxing Day as much as their Christmas dinners. We’re now 16 games into the season and reigning champions Arsenal have established a six-point lead at the […]",
+        "Sixteen rounds into the Premier League season, the Christmas table has drama at both ends: defending champions Arsenal are already six points clear, Manchester City are about to learn the outcome of their appeal over 114 charges covering 2009 to 2018, and Manchester United go into Christmas bottom, in 20th place. The money tells a different story: turnover is concentrated on a handful of fixtures, often pointing the opposite way to the form table.",
+        "## Why do two evening games take about 40% of the money?",
+        "The two Boxing Day evening kick-offs — Newcastle against Manchester City and Hull against Liverpool — account for roughly 40% of Premier League turnover, with most of it on the away teams. Yet Newcastle and Hull both sit in the top three of the six-game form table, Hull are unbeaten at home this season, and Hull have won their last three home league meetings with Liverpool, a run stretching back to 2013. Form tables measure six weeks; punters buy reputation and squad depth. When a big club travels at a backable price, money backs the badge to correct itself, leaving in-form hosts underpriced.",
+        "bet365's Joe Price flagged other moves. Ipswich at home to Brentford are being opposed while the market waits for clarity on their managerial appointment; Sunderland's price has drifted away at Everton mainly because of Régis Le Bris's injury list; and Brighton are popular away at Fulham. The 12:30 standalone fixture, Aston Villa against Leeds, is the game Price says he is personally most looking forward to.",
+        "## Why are bottom-placed United still favourites?",
+        "On Sunday, bottom-placed Manchester United host Nottingham Forest — and United are favourites. Forest are unbeaten in five and have their backers, but United's second half in the 3-2 defeat to Arsenal was markedly better, earning them one more chance from the market. LeoVegas put numbers on it: United's expected goals created rank among the league's best, the chances are being made and wasted, and Bruno Fernandes's goal contributions trail only Erling Haaland's. The market is buying a correction — production in place, conversion to come — at 23/20. But xG does not score by itself; if finishing stays this wasteful, the favourite tag only gets dearer.",
+        "## Why is nobody buying the upsets at 10/3?",
+        "Fulham and Ipswich have won five games between them all season, and Ipswich have not won a league match since beating Fulham in early October. Yet upset prices of 11/4 and 10/3 draw barely any interest: Brentford have taken 92% of match-result bets in their game, while Fulham's thin squad, long injury list and Robinson's suspension have shortened Brighton's price. Price described Ipswich as sleepwalking towards relegation, with the managerial appointment the key call.",
+        "## Who has been repriced in the scorer and outright markets?",
+        "Behind Haaland in the scorer markets sits Harvey Barnes, fresh from two goals and an assist, while Leeds' Dominic Calvert-Lewin reached ten for the season — second only to Haaland — with two against Fulham, though only one of his ten came away from home. Price also fancies Igor Thiago against Ipswich's fragile defence. Hull, tipped to finish bottom, are ninth, 12 points clear of the drop zone and fancied to stay up. Brighton have taken more Betfair title bets than anyone, sit third, seven points behind Arsenal, and are 16/1 with LeoVegas, from 150/1. Arsenal are 1/5 to retain the title, from 6/4 in August. Brentford are 4/5, from 7/1, for a top-six finish, fourth favourites to do so. United's relegation price has collapsed from 500/1 to 4/1. Christmas, in short, is the half-season script being repriced in cash.",
         "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/features/comment/2026/12/24/premier-league-boxing-day/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
       ],
       "zh-TW": [
-        "The Premier League is approaching the mid-point of the season as the festivities begin, and many football fans will be looking forward to a bumper day of football on Boxing Day as much as their Christmas dinners. We’re now 16 games into the season and reigning champions Arsenal have established a six-point lead at the […]",
+        "英超踢完16輪進入聖誕檔期：衛冕軍阿森納已經拉開6分差距，曼城即將得知2009年至2018年間114項違規上訴的結果，曼聯則在聖誕前沉到第20名墊底。但注單流向講的是另一個故事：資金高度集中在少數幾場，方向還常常和近況表唱反調。",
+        "## 兩場晚場，為什麼吃掉約四成投注額？",
+        "節禮日兩場晚場——紐卡索對曼城、赫爾城對利物浦——合計佔了英超投注額約四成，錢多半押在客隊身上。紐卡索與赫爾城近6場的狀態都排在聯賽前三，赫爾城本季主場還沒輸過，主場對利物浦的聯賽交手更是三連勝，只是紀錄要追溯到2013年。落差就在這裡：狀態榜看最近六週，注單看名氣與陣容深度。強隊作客、賠率不算太短時，多數人寧可買「大牌會自己修正」那一邊，狀態火熱的主隊反而被低估。",
+        "bet365的Joe Price點名了幾場走勢：伊普斯威奇主場對布倫特福德被明顯看衰，市場在等教練人選明朗；桑德蘭作客艾佛頓的賠率走高，主因是主帥Régis Le Bris手上的傷兵名單；布萊頓作客富勒姆則受到追捧。至於12:30的獨場阿斯頓維拉對里茲聯，Price直說那是他個人最期待的一場。",
+        "## 墊底的曼聯，憑什麼還是熱門？",
+        "最反直覺的是週日那場：墊底的曼聯主場迎戰諾丁漢森林，熱門竟然是曼聯。森林近5場不敗，確實吸引了不少受注者，但曼聯上一場2比3輸給阿森納的下半場踢得明顯更好，成了市場願意再給一次機會的理由。LeoVegas的觀察更具體：曼聯創造的預期進球（xG）在聯賽名列前段，機會製造得出來、把握卻差；布魯諾・費爾南德斯的進球貢獻僅次於哈蘭德。市場買的是「產量已經在那裡，只差把機會換成進球」的修正行情，曼聯勝賠開在23/20。但xG不會自己進球，把握力若持續低迷，這個熱門身分只會越來越貴。",
+        "## 爆冷賠率開到10/3，為什麼還是沒人買？",
+        "富勒姆與伊普斯威奇本季合計只贏了5場，伊普斯威奇自10月初擊敗富勒姆之後，聯賽就再也沒贏過。兩隊爆冷的賠率分別開到11/4與10/3，市場卻幾乎無人問津：布倫特福德拿走了勝負盤92%的注單；富勒姆陣容單薄、傷兵一長串，羅賓森又停賽，布萊頓的賠率因此一路縮短。Price形容伊普斯威奇像夢遊一樣走向降級，教練任命將是關鍵。問題被歸因於「還沒找到帶隊的人」時，注單不會在答案揭曉前進場。",
+        "## 射手盤與長線盤，誰被重新定價了？",
+        "射手盤方面，哈蘭德之外最熱的是上一輪繳出2球1助攻的哈維・巴恩斯；里茲聯的卡爾弗特-勒溫上週末對富勒姆梅開二度，本季10球僅次於哈蘭德，但10球裡只有1球是在客場進的，主客落差讓行情打了折扣。Price則看好蒂亞戈面對伊普斯威奇脆弱的防線能有所斬獲。長線盤的修正更戲劇化：開季被莊家預測墊底降級的赫爾城，如今排第9、領先降級區12分，保級已被看好；布萊頓在Betfair冠軍盤的注單數全聯賽最多，現居第3、落後阿森納7分，LeoVegas的冠軍賠率從150/1縮到16/1；阿森納衛冕只剩1/5，8月時還是6/4；布倫特福德打進前六的賠率由7/1縮到4/5，成了第4熱門；曼聯的降級賠率則從開季500/1縮到4/1。聖誕檔期的盤口，說穿了是市場替半季劇本重新標價。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/features/comment/2026/12/24/premier-league-boxing-day/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "The Premier League is approaching the mid-point of the season as the festivities begin, and many football fans will be looking forward to a bumper day of football on Boxing Day as much as their Christmas dinners. We’re now 16 games into the season and reigning champions Arsenal have established a six-point lead at the […]",
+        "英超踢完16轮进入圣诞档期：卫冕冠军阿森纳已经拉开6分差距，曼城即将得知2009年至2018年间114项违规上诉的结果，曼联则在圣诞前沉到第20名垫底。但注单流向讲的是另一个故事：资金高度集中在少数几场，方向还常常和近况表唱反调。",
+        "## 两场晚场，为什么吃掉约四成投注额？",
+        "节礼日两场晚场——纽卡斯尔对曼城、赫尔城对利物浦——合计占了英超投注额约四成，钱多半押在客队身上。纽卡斯尔与赫尔城近6场的表现都排在联赛前三，赫尔城本赛季主场还没输过，主场对利物浦的联赛交手更是三连胜，只是纪录要追溯到2013年。落差就在这里：状态榜看最近六周，注单看名气与阵容深度。强队做客、赔率不算太短时，多数人宁可买“大牌会自己修正”那一边，状态火热的主队反而被低估。",
+        "bet365的Joe Price点名了几场走势：伊普斯威奇主场对布伦特福德被明显看衰，市场在等教练人选明朗；桑德兰做客埃弗顿的赔率走高，主因是主帅Régis Le Bris手上的伤兵名单；布莱顿做客富勒姆则受到追捧。至于12:30的独场阿斯顿维拉对利兹联，Price直说那是他个人最期待的一场。",
+        "## 垫底的曼联，凭什么还是热门？",
+        "最反直觉的是周日那场：垫底的曼联主场迎战诺丁汉森林，热门竟然是曼联。森林近5场不败，确实吸引了不少投注者，但曼联上一场2比3输给阿森纳的下半场踢得明显更好，成了市场愿意再给一次机会的理由。LeoVegas的观察更具体：曼联创造的预期进球（xG）在联赛名列前段，机会制造得出来、把握却差；布鲁诺・费尔南德斯的进球贡献仅次于哈兰德。市场买的是“产量已经在那里，只差把机会换成进球”的修正行情，曼联胜赔开在23/20。但xG不会自己进球，把握力若持续低迷，这个热门身份只会越来越贵。",
+        "## 爆冷赔率开到10/3，为什么还是没人买？",
+        "富勒姆与伊普斯威奇本赛季合计只赢了5场，伊普斯威奇自10月初击败富勒姆之后，联赛就再也没赢过。两队爆冷的赔率分别开到11/4与10/3，市场却几乎无人问津：布伦特福德拿走了胜负盘92%的注单；富勒姆阵容单薄、伤兵一长串，罗宾逊又停赛，布莱顿的赔率因此一路缩短。Price形容伊普斯威奇像梦游一样走向降级，教练任命将是关键。问题被归因于“还没找到带队的人”时，注单不会在答案揭晓前进场。",
+        "## 射手盘与长线盘，谁被重新定价了？",
+        "射手盘方面，哈兰德之外最热的是上一轮交出2球1助攻的哈维・巴恩斯；利兹联的卡尔弗特-勒温上周末对富勒姆梅开二度，本赛季10球仅次于哈兰德，但10球里只有1球是在客场进的，主客落差让行情打了折扣。Price则看好蒂亚戈面对伊普斯威奇脆弱的防线能有所斩获。长线盘的修正更戏剧化：开季被庄家预测垫底降级的赫尔城，如今排第9、领先降级区12分，保级已被看好；布莱顿在Betfair冠军盘的注单数全联赛最多，现居第3、落后阿森纳7分，LeoVegas的冠军赔率从150/1缩到16/1；阿森纳卫冕只剩1/5，8月时还是6/4；布伦特福德打进前六的赔率由7/1缩到4/5，成了第4热门；曼联的降级赔率则从开季500/1缩到4/1。圣诞档期的盘口，说穿了是市场替半季剧本重新标价。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/features/comment/2026/12/24/premier-league-boxing-day/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/31163019/"
   },
   {
     "slug": "horse-racing-resilient-but-world-cup-eclipse-all-in-entain-s-2026-tr",
@@ -830,9 +858,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-24",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/12705128/pexels-photo-12705128.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/12995066/pexels-photo-12995066.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/12/24/horse-racing-world-cup-entain/",
     "sourceName": "SBC News",
@@ -840,9 +868,9 @@ window.ARTICLES_DATA = [
       "sports-betting"
     ],
     "title": {
-      "en": "Horse racing resilient but World Cup eclipse all in Entain’s 2026 trading",
-      "zh-TW": "Horse racing resilient but World Cup eclipse all in Entain’s 2026 trading",
-      "zh-CN": "Horse racing resilient but World Cup eclipse all in Entain’s 2026 trading"
+      "en": "Horse racing resilient but World Cup eclipses all in Entain's 2026 trading",
+      "zh-TW": "賽馬守住英國王座，世界盃卻吞掉Entain整個2026：年終投注榜解析",
+      "zh-CN": "赛马守住英国王座，世界杯却吞掉Entain整个2026：年终投注榜解析"
     },
     "kicker": {
       "en": "LATEST",
@@ -850,24 +878,49 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "World Cup betting dominated betslips for Ladbrokes Coral owner Entain this year, but despite the allure of the globe’s biggest sporting tournament an old favourite still stood out… The Grand National remains the biggest betting event on the UK’s sporting...",
-      "zh-TW": "World Cup betting dominated betslips for Ladbrokes Coral owner Entain this year, but despite the allure of the globe’s biggest sporting tournament an old favourite still stood out… The Grand National remains the biggest betting event on the UK’s sporting...",
-      "zh-CN": "World Cup betting dominated betslips for Ladbrokes Coral owner Entain this year, but despite the allure of the globe’s biggest sporting tournament an old favourite still stood out… The Grand National remains the biggest betting event on the UK’s sporting..."
+      "en": "The Grand National still outdrew the World Cup final two to one in Entain's 2026 betting — but 18 of the group's 20 busiest events were World Cup matches.",
+      "zh-TW": "Entain公布2026年投注榜：英國大賽馬日的注單數是世界盃決賽的兩倍，但全集團最熱20場賽事裡有18場是世界盃比賽。",
+      "zh-CN": "Entain公布2026年投注榜：英国大赛马日的注单数是世界杯决赛的两倍，但全集团最热20场赛事里有18场是世界杯比赛。"
     },
     "body": {
       "en": [
-        "World Cup betting dominated betslips for Ladbrokes Coral owner Entain this year, but despite the allure of the globe’s biggest sporting tournament an old favourite still stood out… The Grand National remains the biggest betting event on the UK’s sporting calendar according to Entain’s 2026 data. The race also stands out on the international sporting […]",
+        "Entain's year-end review is a leaderboard rewritten by a single tournament. Entain — Ladbrokes, Coral, bwin and 50% of BetMGM with MGM Resorts — has published its 2026 betting data: 18 of its 20 busiest events of the year were World Cup matches. The Spain–Argentina final ranked third, England against Argentina fourth and England against Norway fifth, with England matches alone filling a quarter of the top 20. The US-staged World Cup, late kick-offs and all, became the group's main growth engine.",
+        "## What does 18 World Cup matches in the top 20 actually mean?",
+        "The concentration is striking: the World Cup absorbed almost a whole year's attention, match after match, bets rolling along the schedule. Group trading director Tom Ritzema called the World Cup the defining event of 2026, pointing to England's run to the semi-finals and knockout clashes between nations across the globe producing an extraordinary concentration of betting. For a bookmaker it cuts both ways: volume arrives fast and large, while every other sport queues for exposure.",
+        "## How does the Grand National still double the World Cup final?",
+        "Yet top spot is not the World Cup's. The Grand National remains Britain's most bet-on event, attracting twice as many bets as the World Cup final and leading the international chart as well. Racing's resilience is cultural: one race a year, mass participation, a ritual drawing in people who never otherwise bet. Ritzema made the same point, noting that sporting passion looks different in different places, and that the Grand National and the Super Bowl can rival or even surpass global showpieces on the strength of home-market culture. Racing is also chasing younger audiences, and racecourse attendances rose 5% in 2025. But resilience is not a broad revival. The Cheltenham Gold Cup fell from 14th to 22nd — heat concentrated in flagship races, the middle tier losing pulling power.",
+        "## Which events got pushed down the chart?",
+        "The Super Bowl ranked second, driven mostly by the US brand BetMGM, with around 3.7 million people watching in Britain — a transatlantic cultural export holding its place. Anthony Joshua's heavyweight clash with Tyson Fury generated serious heat in Britain but could not break into the top 20. American football slid across the board: the AFC Championship game fell from fourth in 2025 to 44th, and NFL season-long markets managed only 49th, while the Masters golf dropped from third to 27th. Entain blames the World Cup's dominance: when every screen shows the same tournament, rivals have not got worse, they just cannot get the audience's time. That displacement is near-unavoidable in a World Cup year; what differs is each sport's home base — thick enough for the Grand National, not for season-long futures.",
+        "## Behind the chart, Entain's map is shrinking",
+        "One detail sits outside the rankings: during the World Cup Entain operated in more markets than by year-end. Its Brazilian business was taken over by the government, and the group is gradually withdrawing from Central and Eastern Europe. In other words, this chart of a World Cup swallowing everything was produced against a shrinking footprint — a growth engine leaning ever harder on one global tournament and a handful of domestic flagships, even as markets are exited one by one. The 2026 report card has two sides. The World Cup proved the unmatched pulling power of a mega-event, and the Grand National proved a home-grown ritual can hold its ground. But when a year without a World Cup comes around, what fills those 18 slots is a question Entain will need to answer well in advance.",
         "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/sportsbook/2026/12/24/horse-racing-world-cup-entain/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
       ],
       "zh-TW": [
-        "World Cup betting dominated betslips for Ladbrokes Coral owner Entain this year, but despite the allure of the globe’s biggest sporting tournament an old favourite still stood out… The Grand National remains the biggest betting event on the UK’s sporting calendar according to Entain’s 2026 data. The race also stands out on the international sporting […]",
+        "Entain的年終盤點，是一張被單一賽事改寫的排行榜。這家旗下擁有Ladbrokes、Coral與bwin、並與MGM Resorts合資持有BetMGM五成股份的集團公布2026年投注數據：全集團最熱門的20場賽事裡，有18場是世界盃比賽。西班牙對阿根廷的決賽排第3，英格蘭對阿根廷排第4、對挪威排第5，光是英格蘭的比賽就佔了前20名的四分之一。在美國舉辦、開球偏晚的世界盃，反而成了全年主要成長引擎。",
+        "## 前20名有18場世界盃，這是什麼概念？",
+        "把榜單攤開看，集中程度相當驚人。世界盃不是「包辦了幾場大戰」，而是幾乎把一整年的注意力都吸走了：從小組賽到淘汰賽，比賽一場接一場，注單也跟著賽程滾動累積。集團交易總監Tom Ritzema的說法是，世界盃是2026年的標誌性賽事，英格蘭打進四強，加上全球各國在淘汰賽的交鋒，帶來了驚人的投注集中。這對莊家是雙面刃：量來得快又大，其他運動那幾週卻只能排隊等曝光。",
+        "## 大賽馬日憑什麼還贏世界盃決賽一倍？",
+        "榜首卻不是世界盃。英國大賽馬日（Grand National）依然是英國最熱門的投注賽事，注單數是世界盃決賽的兩倍，在國際榜上也居首。這說明賽馬的韌性來自文化而非賽程密度：一年一場、全民參與、連平常不碰投注的人都會買一張，這種「儀式型」需求不是任何聯賽或盃賽能複製的。Ritzema也點出，不同運動的熱情在各地呈現不同樣貌，大賽馬日與超級盃靠本土市場文化，就能匹敵甚至超越全球盛事。賽馬這邊還有另一個訊號：它正努力吸引年輕族群，2025年賽馬場入場人數年增5%。不過韌性不等於全面復甦——切爾滕漢姆金盃（Cheltenham Gold Cup）從第14名跌到第22名，熱度集中在少數招牌賽事，中段賽事號召力仍在流失。",
+        "## 哪些項目被世界盃擠下榜？",
+        "被擠下去的名單同樣有故事。超級盃排第2，注單多半來自美國品牌BetMGM，英國約有370萬人收看，靠的是跨大西洋的文化輸出。安東尼・約書亞對泰森・富里的重量級拳賽在英國熱度很高，卻沒能擠進前20。美式足球整體明顯下滑：AFC冠軍戰從2025年的第4名跌到第44名，NFL賽季長線盤只排第49；美國高爾夫大師賽也從第3名跌到第27名。Entain把原因歸於世界盃在全球市場的主導地位——當全世界的螢幕都被同一項賽事佔據，其他賽事不是變差了，而是根本搶不到觀眾的時間。「注意力排擠」在世界盃年幾乎無可避免，差別只在本土基本盤夠不夠厚：厚如大賽馬日守得住，薄如長線盤就被沖到榜尾。",
+        "## 榜單背後，Entain的版圖也在縮小",
+        "最後一個值得注意的細節藏在榜單之外：世界盃期間Entain經營的市場，比年底時還多。巴西業務被政府收走，集團同時逐步退出中東歐市場。換句話說，這張「世界盃吞掉一切」的榜單，是在版圖收縮的背景下交出的——成長引擎越來越依賴單一全球賽事與少數本土招牌，市場卻一個一個退出。2026年的成績單因此有兩面：世界盃證明了大賽事的吸金能力無可取代，大賽馬日證明了本土文化儀式守得住；但當下一個沒有世界盃的年份來臨，靠什麼填補那18個席位，會是Entain必須提前回答的問題。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/sportsbook/2026/12/24/horse-racing-world-cup-entain/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "World Cup betting dominated betslips for Ladbrokes Coral owner Entain this year, but despite the allure of the globe’s biggest sporting tournament an old favourite still stood out… The Grand National remains the biggest betting event on the UK’s sporting calendar according to Entain’s 2026 data. The race also stands out on the international sporting […]",
+        "Entain的年终盘点，是一张被单一赛事改写的排行榜。这家旗下拥有Ladbrokes、Coral与bwin、并与MGM Resorts合资持有BetMGM五成股份的集团公布2026年投注数据：全集团最热门的20场赛事里，有18场是世界杯比赛。西班牙对阿根廷的决赛排第3，英格兰对阿根廷排第4、对挪威排第5，光是英格兰的比赛就占了前20名的四分之一。在美国举办、开球偏晚的世界杯，反而成了全年主要增长引擎。",
+        "## 前20名有18场世界杯，这是什么概念？",
+        "把榜单摊开看，集中程度相当惊人。世界杯不是“包办了几场大战”，而是几乎把一整年的注意力都吸走了：从小组赛到淘汰赛，比赛一场接一场，注单也跟着赛程滚动累积。集团交易总监Tom Ritzema的说法是，世界杯是2026年的标志性赛事，英格兰打进四强，加上全球各国在淘汰赛的交锋，带来了惊人的投注集中。这对庄家是双刃剑：量来得快又大，其他运动那几周却只能排队等曝光。",
+        "## 大赛马日凭什么还赢世界杯决赛一倍？",
+        "榜首却不是世界杯。英国大赛马日（Grand National）依然是英国最热门的投注赛事，注单数是世界杯决赛的两倍，在国际榜上也居首。这说明赛马的韧性来自文化而非赛程密度：一年一场、全民参与、连平常不碰投注的人都会买一张，这种“仪式型”需求不是任何联赛或杯赛能复制的。Ritzema也指出，不同运动的热情在各地呈现不同样貌，大赛马日与超级碗靠本土市场文化，就能匹敌甚至超越全球盛事。赛马这边还有另一个信号：它正努力吸引年轻族群，2025年赛马场入场人数年增5%。不过韧性不等于全面复苏——切尔滕汉姆金杯（Cheltenham Gold Cup）从第14名跌到第22名，热度集中在少数招牌赛事，中段赛事号召力仍在流失。",
+        "## 哪些项目被世界杯挤下榜？",
+        "被挤下去的名单同样有故事。超级碗排第2，注单多半来自美国品牌BetMGM，英国约有370万人收看，靠的是跨大西洋的文化输出。安东尼・约书亚对泰森・富里的重量级拳赛在英国热度很高，却没能挤进前20。美式橄榄球整体明显下滑：AFC冠军战从2025年的第4名跌到第44名，NFL赛季长线盘只排第49；美国高尔夫大师赛也从第3名跌到第27名。Entain把原因归于世界杯在全球市场的主导地位——当全世界的屏幕都被同一项赛事占据，其他赛事不是变差了，而是根本抢不到观众的时间。“注意力排挤”在世界杯年几乎无可避免，差别只在本土基本盘够不够厚：厚如大赛马日守得住，薄如长线盘就被冲到榜尾。",
+        "## 榜单背后，Entain的版图也在缩小",
+        "最后一个值得注意的细节藏在榜单之外：世界杯期间Entain经营的市场，比年底时还多。巴西业务被政府收走，集团同时逐步退出中东欧市场。换句话说，这张“世界杯吞掉一切”的榜单，是在版图收缩的背景下交出的——增长引擎越来越依赖单一全球赛事与少数本土招牌，市场却一个一个退出。2026年的成绩单因此有两面：世界杯证明了大赛事的吸金能力无可取代，大赛马日证明了本土文化仪式守得住；但当下一个没有世界杯的年份来临，靠什么填补那18个席位，会是Entain必须提前回答的问题。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/sportsbook/2026/12/24/horse-racing-world-cup-entain/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/12995066/"
   },
   {
     "slug": "everymatrix-on-how-to-build-a-racing-product-from-the-ground-up",
@@ -875,9 +928,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-24",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/24709179/pexels-photo-24709179.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/12904896/pexels-photo-12904896.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://sbcnews.co.uk/featurednews/2026/12/24/everymatrix-racing-product-interview/",
     "sourceName": "SBC News",
@@ -886,8 +939,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "EveryMatrix on how to build a racing product from the ground up",
-      "zh-TW": "EveryMatrix on how to build a racing product from the ground up",
-      "zh-CN": "EveryMatrix on how to build a racing product from the ground up"
+      "zh-CN": "从零打造赛马投注产品：EveryMatrix 想把老运动做成新生意",
+      "zh-TW": "從零打造賽馬投注產品：EveryMatrix 想把老運動做成新生意"
     },
     "kicker": {
       "en": "LATEST",
@@ -895,24 +948,55 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Horse racing has traditionally been one of the sports most intrinsically linked with betting. For hundreds of years, people have bet on the outcome of racing meets and the first tote began in 1908. But with changing consumer behaviour, the sport and the...",
-      "zh-TW": "Horse racing has traditionally been one of the sports most intrinsically linked with betting. For hundreds of years, people have bet on the outcome of racing meets and the first tote began in 1908. But with changing consumer behaviour, the sport and the...",
-      "zh-CN": "Horse racing has traditionally been one of the sports most intrinsically linked with betting. For hundreds of years, people have bet on the outcome of racing meets and the first tote began in 1908. But with changing consumer behaviour, the sport and the..."
+      "en": "Horse racing's betting roots go back to the first tote in 1908. EveryMatrix rebuilt its racing product from scratch in 2025 — trading chief Mark Wilson and commercial director Richard Woodworth explain the logic.",
+      "zh-CN": "赛马与博彩的联系可追溯到 1908 年第一个彩池投注。EveryMatrix 在 2025 年把赛马产品从零重做，交易主管 Mark Wilson 与商务总监 Richard Woodworth 拆解背后的逻辑。",
+      "zh-TW": "賽馬與博弈的連結可追溯到 1908 年第一個彩池投注。EveryMatrix 在 2025 年把賽馬產品從零重做，交易主管 Mark Wilson 與商務總監 Richard Woodworth 拆解背後的邏輯。"
     },
     "body": {
       "en": [
-        "Horse racing has traditionally been one of the sports most intrinsically linked with betting. For hundreds of years, people have bet on the outcome of racing meets and the first tote began in 1908. But with changing consumer behaviour, the sport and the betting industry around it must change. While football becomes a near monocultural […]",
+        "Horse racing and betting have been tied together for centuries; when the first tote appeared in 1908, watching a race and having money on it were already fused. Football has since grown into something close to a single cultural behemoth, yet racing has not disappeared — it has been pushed into a position where it must explain itself again. That is the bet EveryMatrix made in 2025, building a new racing betting product from the ground up: an old sport is not a sport with no room to grow, provided the product catches up with today's consumer.",
+        "## The numbers: online dips, the racecourse heats up",
+        "In the year to March 2026, online racing betting slipped 0.4% and UK betting-shop turnover fell 3%, with hundreds of shops closing. Over the same period, on-course turnover at racecourses grew 12%, and UK online racing gross gaming revenue rose 1%. Read together, that is not a market in uniform decline but one moving house: money leaving the high-street shop, some heading online, some returning to the racecourse itself.",
+        "Richard Woodworth, commercial director at EveryMatrix Sports, puts it plainly: wallet share is being eaten into, but the product itself performs well, and the real challenge is positioning — attracting both UK and international audiences. Football never has to argue for its own existence; racing must tell a new generation why it deserves an afternoon.",
+        "## Getting people through the gate is only step one",
+        "The growth in on-course turnover echoes the wider post-pandemic revival of live events. Racing has been chasing a younger crowd with after-racing concerts and student promotions, all designed to get people through the gate. Woodworth's point is that arrival is only the beginning: newcomers must be drawn into the horses and the stories before a one-off day out becomes a habit. Operators' community-building runs on the same logic — community first, stickiness second.",
+        "## After buying FSB, why rebuild instead of patch?",
+        "Acquiring FSB Technology in 2024 gave EveryMatrix a rare chance to rebuild rather than patch. The result is a customisable platform giving operators far more control, with bonus features, jackpots and engagement tools built in to reach audiences who would never previously have touched racing. Trading chief Mark Wilson's examples are concrete. Extra-place terms can be set by each operator rather than shared across everyone, and bonus structures can be woven into the betting flow — back a horse at Cheltenham, for instance, and free bets for the next few races arrive automatically.",
+        "Pricing control is the sharper edge. Wilson stresses that clients can control their own pricing instead of matching every other operator under the same umbrella. Woodworth adds that rivals who outsource racing to third parties cannot see the customer's end-to-end betting journey. Owning the technology lets behaviour be analysed across racing, football and esports, with insights handed back to operators — what is being sold is not just an interface but a way of understanding the customer.",
+        "## The 2027 wager: international reach and AI",
+        "Looking to 2027, EveryMatrix sees growth in international markets, is talking to rights holders about widening racing's global footprint, and expects new clients to go live next year. Wilson predicts betting volumes will rise as consumer behaviour evolves and services improve, and argues that data and AI are opening new markets — the next two years of change in how consumers engage, he suggests, could outpace the previous twenty. That sounds bold, but it follows from the rebuild logic: once operators hold the controls and data flows across sports, racing competes not just with other racing products but with every entertainment fighting for attention. For an old sport chasing new business, the contest is who gets the experience right first.",
         "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/featurednews/2026/12/24/everymatrix-racing-product-interview/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
       ],
       "zh-TW": [
-        "Horse racing has traditionally been one of the sports most intrinsically linked with betting. For hundreds of years, people have bet on the outcome of racing meets and the first tote began in 1908. But with changing consumer behaviour, the sport and the betting industry around it must change. While football becomes a near monocultural […]",
+        "賽馬和博弈的連結可追溯數百年，1908 年第一個彩池投注（tote）出現時，「看比賽」和「下注」就已綁在一起。足球後來長成近乎單一的文化巨獸，賽馬卻沒有消失，只是被擠到更需要重新定位的位置。EveryMatrix 在 2025 年從零打造全新賽馬投注產品，賭的正是這件事：老運動不等於沒成長空間，關鍵是產品有沒有跟上今天的消費者。",
+        "## 數字先說話：線上微跌，馬場現場卻熱起來",
+        "截至 2026 年 3 月的一年裡，線上賽馬投注下滑 0.4%，英國投注店營業額下滑 3%，背後是數百家店關閉；但同一段時間，賽馬場現場營業額成長 12%，英國賽馬線上博彩總收入（GGR）也成長 1%。這不是全面萎縮的市場，而是一個正在搬家的市場——錢從街邊投注店流走，一部分去線上，一部分回到馬場本身。",
+        "EveryMatrix Sports 商務總監 Richard Woodworth 的說法很直接：錢包份額確實被分食，但產品本身表現很好，真正的挑戰在定位——怎麼吸引英國本地與國際客群。足球不需要解釋自己為什麼存在，賽馬卻要重新告訴新一代觀眾，它為什麼值得一個下午。",
+        "## 把人帶進馬場之後，還要讓他們留下來",
+        "現場營業額的成長，呼應疫情之後現場活動的整體復甦。賽馬產業近年拚年輕化：賽後演唱會、學生推廣活動，都是把人先帶進馬場的手段。但 Woodworth 提醒，進場只是第一步，關鍵是讓人投入馬匹與故事——認識一匹馬、追一個騎師，人才會從「來玩一次」變成「下次還想來」。營運商拚社群經營也是同一條邏輯：先有社群，才有黏著度。",
+        "## 收購 FSB 之後，為什麼重做而不是修補",
+        "EveryMatrix 2024 年收購 FSB Technology 後，得到難得機會：不打補丁，把賽馬產品從頭做一遍。新產品走可客製平台路線，營運商掌控度更高，紅利功能、jackpot 與互動工具都做進去，瞄準過去不會碰賽馬的新客群。交易主管 Mark Wilson 舉的例子很具體：額外名額條款（extra-place terms）可以各家自訂，不必所有營運商共用同一套；紅利結構也能整合進投注流程，例如在 Cheltenham 下注後，後續幾場自動送出免費注。",
+        "更關鍵的是定價權。Wilson 強調，客戶可以掌控自己的定價，不必跟同一個傘下的其他營運商開同樣的價。Woodworth 指出，競爭對手多把賽馬外包給第三方，看不清用戶下注全貌；自有技術能跨賽馬、足球與電競分析行為，再把洞察交回營運商。賣的不只是介面，而是一套理解用戶的工具。",
+        "## 2027 年的賭注：國際市場與 AI",
+        "展望 2027 年，EveryMatrix 看到的是國際市場的成長機會，正與權利方洽談擴大賽馬的國際版圖，並預計明年有新客戶上線。Wilson 預測，隨著消費者行為演變、服務跟著升級，投注量會增加；數據與 AI 正在開啟新市場，他甚至認為，未來兩年消費者參與方式的進展，可能超過過去 20 年。這話大膽，但放在「從零重做」的脈絡裡合理：控制權回到營運商手上、數據跨運動打通後，賽馬競爭的不只是其他賽馬產品，而是所有爭奪注意力的娛樂。老運動的新生意，拼的是誰先把體驗做對。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/featurednews/2026/12/24/everymatrix-racing-product-interview/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Horse racing has traditionally been one of the sports most intrinsically linked with betting. For hundreds of years, people have bet on the outcome of racing meets and the first tote began in 1908. But with changing consumer behaviour, the sport and the betting industry around it must change. While football becomes a near monocultural […]",
+        "赛马和博彩的联系可追溯数百年，1908 年第一个彩池投注（tote）出现时，“看比赛”和“下注”就已绑在一起。足球后来长成近乎单一的文化巨兽，赛马却没有消失，只是被挤到更需要重新定位的位置。EveryMatrix 在 2025 年从零打造全新赛马投注产品，赌的正是这件事：老运动不等于没成长空间，关键是产品有没有跟上今天的消费者。",
+        "## 数字先说话：线上微跌，马场现场却热起来",
+        "截至 2026 年 3 月的一年里，线上赛马投注下滑 0.4%，英国投注店营业额下滑 3%，背后是数百家店关闭；但同一段时间，赛马场现场营业额成长 12%，英国赛马线上博彩总收入（GGR）也成长 1%。这不是全面萎缩的市场，而是一个正在搬家的市场——钱从街边投注店流走，一部分去线上，一部分回到马场本身。",
+        "EveryMatrix Sports 商务总监 Richard Woodworth 的说法很直接：钱包份额确实被分食，但产品本身表现很好，真正的挑战在定位——怎么吸引英国本地与国际客群。足球不需要解释自己为什么存在，赛马却要重新告诉新一代观众，它为什么值得一个下午。",
+        "## 把人带进马场之后，还要让他们留下来",
+        "现场营业额的成长，呼应疫情之后现场活动的整体复苏。赛马产业近年拼年轻化：赛后演唱会、学生推广活动，都是把人先带进马场的手段。但 Woodworth 提醒，进场只是第一步，关键是让人投入马匹与故事——认识一匹马、追一个骑师，人才会从“来玩一次”变成“下次还想来”。运营商拼社群运营也是同一条逻辑：先有社群，才有黏着度。",
+        "## 收购 FSB 之后，为什么重做而不是修补",
+        "EveryMatrix 2024 年收购 FSB Technology 后，得到难得机会：不打补丁，把赛马产品从头做一遍。新产品走可定制平台路线，运营商掌控度更高，红利功能、jackpot 与互动工具都做进去，瞄准过去不会碰赛马的新客群。交易主管 Mark Wilson 举的例子很具体：额外名额条款（extra-place terms）可以各家自订，不必所有运营商共用同一套；红利结构也能整合进投注流程，例如在 Cheltenham 下注后，后续几场自动送出免费注。",
+        "更关键的是定价权。Wilson 强调，客户可以掌控自己的定价，不必跟同一个伞下的其他运营商开同样的价。Woodworth 指出，竞争对手多把赛马外包给第三方，看不清用户下注全貌；自有技术能跨赛马、足球与电竞分析行为，再把洞察交回运营商。卖的不只是界面，而是一套理解用户的工具。",
+        "## 2027 年的赌注：国际市场与 AI",
+        "展望 2027 年，EveryMatrix 看到的是国际市场的成长机会，正与权利方洽谈扩大赛马的国际版图，并预计明年有新客户上线。Wilson 预测，随着消费者行为演变、服务跟着升级，投注量会增加；数据与 AI 正在开启新市场，他甚至认为，未来两年消费者参与方式的进展，可能超过过去 20 年。这话大胆，但放在“从零重做”的脉络里合理：控制权回到运营商手上、数据跨运动打通后，赛马竞争的不只是其他赛马产品，而是所有争夺注意力的娱乐。老运动的新生意，拼的是谁先把体验做对。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/featurednews/2026/12/24/everymatrix-racing-product-interview/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/12904896/"
   },
   {
     "slug": "in-the-dark-ages-or-is-rugby-finally-letting-stars-shine",
@@ -920,9 +1004,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-24",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/29715709/pexels-photo-29715709.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/rugby-union/articles/crkgv7qleyg1o",
     "sourceName": "BBC Sport",
@@ -931,8 +1015,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "'In the dark ages' - or is rugby finally letting stars shine?",
-      "zh-TW": "'In the dark ages' - or is rugby finally letting stars shine?",
-      "zh-CN": "'In the dark ages' - or is rugby finally letting stars shine?"
+      "zh-CN": "还停留在黑暗时代？橄榄球终于愿意让球星发光了吗",
+      "zh-TW": "還停留在黑暗時代？橄欖球終於願意讓球星發光了嗎"
     },
     "kicker": {
       "en": "LATEST",
@@ -940,24 +1024,52 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Has a focus on the team ethic held back rugby union as a sport? And is the power of personality starting to shine through?",
-      "zh-TW": "Has a focus on the team ethic held back rugby union as a sport? And is the power of personality starting to shine through?",
-      "zh-CN": "Has a focus on the team ethic held back rugby union as a sport? And is the power of personality starting to shine through?"
+      "en": "Former England flanker James Haskell says rugby union still suppresses personality. With players now building their own audiences, is the sport's team-first ethic finally loosening?",
+      "zh-CN": "前英格兰侧翼 James Haskell 直言橄榄球联盟仍在压抑球员个性。当球员开始自己经营观众，这项运动的团队伦理终于松动了吗？",
+      "zh-TW": "前英格蘭側翼 James Haskell 直言橄欖球聯盟仍在壓抑球員個性。當球員開始自己經營觀眾，這項運動的團隊倫理終於鬆動了嗎？"
     },
     "body": {
       "en": [
-        "Has a focus on the team ethic held back rugby union as a sport? And is the power of personality starting to shine through?",
+        "James Haskell has never been the quiet type. The former England flanker won 77 caps between 2007 and 2019, and since retiring in 2019 he has reinvented himself as a podcaster and DJ. So when he says rugby union suppresses the personalities of its players, it is worth hearing him out — not because he is neutral, but because his career is almost a case study in the tension he describes.",
+        "## A website, a message board, and a lesson learned young",
+        "As a teenager breaking into the Wasps first team, Haskell's father set up a website to promote him, without his knowledge. What arrived was not fan mail but a message board full of abuse. It was an early education in what Haskell calls tall poppy syndrome: the instinct to cut down anyone who sticks their head above the rest. Young players who try to promote themselves, he argues, run straight into it. \"We like athletes to have personality, but not too much — always be humble,\" is how he sums up the unwritten rule. Rugby still carries old-school values; at grassroots level that is fine, but this is the entertainment business, and the two do not sit comfortably together.",
+        "## Media minders and the cost of saying nothing",
+        "His sharpest criticism is reserved for the machinery around the England team: media minders at media days telling players what to say and what not to say. The result, in his view, is empty soundbites that do more harm than good — interviews nobody remembers, from players nobody gets to know. Other sports, he points out, have made the opposite choice work: UFC, the NFL and the NBA let athletes show who they are, and the audiences follow. Rugby, Haskell says, has the characters to pull in a younger generation — Jonny May's glorious oddness, Joe Marler delighting viewers on the reality show The Traitors — but will not let them be themselves. On letting players show personality, his verdict is blunt: the sport is still in the dark ages.",
+        "## The Farrell video that said it all",
+        "Nothing captures the divide like the 2016 England tour of Australia, when Haskell filmed selfie videos contrasting his own antics with the famously serious Owen Farrell. The clips racked up nearly 1.5 million views. Farrell, supremely professional, wanted no part of it. Joel Stocker, who had been employed by England for seven months making in-house content for the RFU, recalls that Farrell's reaction was probably the consensus of the whole squad. That is the culture in miniature: one player building an audience, the rest of the room wishing he would stop.",
+        "## Cracks in the dressing-room wall",
+        "And yet the ground is shifting. Players now want to film their own content, build followings and run their own channels. Agents, too, are waking up to the fact that rugby is not everything: a player's brand is no longer judged on ability alone, but on personality and difference. That commercial logic may succeed where arguments about entertainment failed, because it speaks the language teams understand — value. A player with an audience is worth more, and everyone in the chain knows it.",
+        "So is the team ethic holding rugby back, or is personality finally breaking through? The honest answer is both. The dressing room still prizes humility and sameness, and media days still produce careful nothing. But the players coming through grew up watching athletes in other sports become stars on their own terms, and they are quietly doing the same. Haskell's dark ages may not be over — but there is light coming through the cracks, and it is the players themselves holding the torch.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/rugby-union/articles/crkgv7qleyg1o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Has a focus on the team ethic held back rugby union as a sport? And is the power of personality starting to shine through?",
+        "James Haskell 從來不是安靜的那種人。這位前英格蘭側翼在 2007 到 2019 年間為國家隊出賽 77 次，2019 年退役後轉型做播客與 DJ。所以當他說橄欖球聯盟（rugby union）在壓抑球員的個性時，值得聽他把話說完——不是因為他中立，而是因為他的職業生涯本身，幾乎就是他所描述的那種拉扯的活教材。",
+        "## 一個網站、一塊留言板，和年少時學到的一課",
+        "Haskell 青少年時期剛擠進 Wasps 一隊時，他的父親在他不知情的情況下替他架了一個網站宣傳。結果湧進來的不是球迷留言，而是滿滿的辱罵。這是他所謂「高罌粟症候群」（tall poppy syndrome）的早期教育：誰冒出頭，就把誰壓下去。他認為，年輕球員想自我宣傳，迎面撞上的就是這堵牆。「我們喜歡運動員有個性，但不要太多，永遠要謙遜」——這是他對那條不成文規矩的總結。橄欖球仍帶著老派價值觀；在草根層面這沒什麼不好，但這終究是娛樂事業，兩者放在一起並不相容。",
+        "## 媒體管理人員，與「什麼都沒說」的代價",
+        "他最尖銳的批評，留給英格蘭隊周邊的那套機器：媒體日上的媒體管理人員（media minders）指導球員什麼該說、什麼不該說。結果在他看來，是空洞的場面話，傷害大於好處——沒人記得的訪問，來自沒人真正認識的球員。他指出，其他運動做了相反的選擇而且行得通：UFC、NFL、NBA 都讓運動員展現自己，觀眾自然跟上。橄欖球其實有吸引年輕世代的人物——Jonny May 那種古怪的魅力、Joe Marler 上實境節目《The Traitors》讓觀眾驚艷——卻不准他們做自己。在允許球員展現個性這件事上，他的結論毫不留情：這項運動還停留在黑暗時代。",
+        "## 那支 Farrell 影片，什麼都說了",
+        "沒有什麼比 2016 年英格蘭澳洲巡迴賽更能說明這道裂痕。當時 Haskell 拍自拍影片，把自己的搞笑和出了名嚴肅的 Owen Farrell 放在一起對比，剪輯觀看次數接近 150 萬。極度專業的 Farrell 完全不想參與。Joel Stocker 當時受雇於英格蘭隊七個月、為 RFU 製作自製內容，他回憶說，Farrell 的反應大概就是全隊的共識。這就是那種文化的縮影：一個球員在建立自己的觀眾，房間裡其他所有人只希望他停下來。",
+        "## 更衣室的牆，開始出現裂縫",
+        "然而地面正在移動。現在的球員想自己拍片、建立追蹤者、經營自己的社群。經紀人也開始意識到，橄欖球不是全部：一個球員的品牌不再只看球技，還要看個性與差異。這種商業邏輯，可能比「娛樂至上」的論點更有說服力，因為它說的是球隊聽得懂的語言——價值。一個自帶觀眾的球員更值錢，這條鏈上的每個人都心知肚明。",
+        "所以，團隊倫理拖累了橄欖球，還是個性的力量終於開始透光？誠實的答案是：兩者都是。更衣室依然崇尚謙遜與一致，媒體日依然產出小心翼翼的空話。但新一代球員是看著其他運動的運動員用自己的方式成為明星長大的，他們正悄悄做著同樣的事。Haskell 說的黑暗時代或許還沒結束——但光已經從裂縫裡透進來，而舉著火把的，正是球員自己。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/rugby-union/articles/crkgv7qleyg1o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Has a focus on the team ethic held back rugby union as a sport? And is the power of personality starting to shine through?",
+        "James Haskell 从来不是安静的那种人。这位前英格兰侧翼在 2007 到 2019 年间为国家队出场 77 次，2019 年退役后转型做播客与 DJ。所以当他说橄榄球联盟（rugby union）在压抑球员的个性时，值得听他把话说完——不是因为他中立，而是因为他的职业生涯本身，几乎就是他所描述的那种拉扯的活教材。",
+        "## 一个网站、一块留言板，和年少时学到的一课",
+        "Haskell 青少年时期刚挤进 Wasps 一队时，他的父亲在他不知情的情况下替他架了一个网站宣传。结果涌进来的不是球迷留言，而是满满的辱骂。这是他所谓“高罂粟症候群”（tall poppy syndrome）的早期教育：谁冒出头，就把谁压下去。他认为，年轻球员想自我宣传，迎面撞上的就是这堵墙。“我们喜欢运动员有个性，但不要太多，永远要谦逊”——这是他对那条不成文规矩的总结。橄榄球仍带着老派价值观；在草根层面这没什么不好，但这终究是娱乐事业，两者放在一起并不相容。",
+        "## 媒体管理人员，与“什么都没说”的代价",
+        "他最尖锐的批评，留给英格兰队周边的那套机器：媒体日上的媒体管理人员（media minders）指导球员什么该说、什么不该说。结果在他看来，是空洞的场面话，伤害大于好处——没人记得的采访，来自没人真正认识的球员。他指出，其他运动做了相反的选择而且行得通：UFC、NFL、NBA 都让运动员展现自己，观众自然跟上。橄榄球其实有吸引年轻世代的人物——Jonny May 那种古怪的魅力、Joe Marler 上真人秀《The Traitors》让观众惊艳——却不准他们做自己。在允许球员展现个性这件事上，他的结论毫不留情：这项运动还停留在黑暗时代。",
+        "## 那支 Farrell 视频，什么都说了",
+        "没有什么比 2016 年英格兰澳洲巡回赛更能说明这道裂痕。当时 Haskell 拍自拍视频，把自己的搞笑和出了名严肃的 Owen Farrell 放在一起对比，剪辑观看次数接近 150 万。极度专业的 Farrell 完全不想参与。Joel Stocker 当时受雇于英格兰队七个月、为 RFU 制作自制内容，他回忆说，Farrell 的反应大概就是全队的共识。这就是那种文化的缩影：一个球员在建立自己的观众，房间里其他所有人只希望他停下来。",
+        "## 更衣室的墙，开始出现裂缝",
+        "然而地面正在移动。现在的球员想自己拍片、建立追随者、经营自己的社群。经纪人也开始意识到，橄榄球不是全部：一个球员的品牌不再只看球技，还要看个性与差异。这种商业逻辑，可能比“娱乐至上”的论点更有说服力，因为它说的是球队听得懂的语言——价值。一个自带观众的球员更值钱，这条链上的每个人都心知肚明。",
+        "所以，团队伦理拖累了橄榄球，还是个性的力量终于开始透光？诚实的答案是：两者都是。更衣室依然崇尚谦逊与一致，媒体日依然产出小心翼翼的空话。但新一代球员是看着其他运动的运动员用自己的方式成为明星长大的，他们正悄悄做着同样的事。Haskell 说的黑暗时代或许还没结束——但光已经从裂缝里透进来，而举着火把的，正是球员自己。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/rugby-union/articles/crkgv7qleyg1o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/29715709/"
   },
   {
     "slug": "chasing-messi-and-solving-no-9-issue-inside-raphinha-s-brilliant-sea",
@@ -965,9 +1077,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-24",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/24643920/pexels-photo-24643920.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/9405210/pexels-photo-9405210.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cmdxx9xkz5d9o",
     "sourceName": "BBC Sport",
@@ -976,8 +1088,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season",
-      "zh-TW": "Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season",
-      "zh-CN": "Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season"
+      "zh-TW": "追趕梅西的五十大關，拉菲尼亞順手解了巴塞隆納的九號位難題",
+      "zh-CN": "追赶梅西的五十大关，拉菲尼亚顺手解了巴塞罗那的九号位难题"
     },
     "kicker": {
       "en": "LATEST",
@@ -985,24 +1097,52 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Raphinha is on track to beat Lionel Messi's record La Liga goalscoring season - how has he adapted so well to being Barcelona's striker?",
-      "zh-TW": "Raphinha is on track to beat Lionel Messi's record La Liga goalscoring season - how has he adapted so well to being Barcelona's striker?",
-      "zh-CN": "Raphinha is on track to beat Lionel Messi's record La Liga goalscoring season - how has he adapted so well to being Barcelona's striker?"
+      "en": "Raphinha has 24 La Liga goals in 17 games for Barcelona, seven clear of Kylian Mbappé and ahead of Lionel Messi's pace in his 50-goal season. A move from the left wing to centre-forward has turned a captain into a record chaser.",
+      "zh-TW": "拉菲尼亞本季西甲十七場攻入二十四球，領先姆巴佩七球，進度甚至快過梅西單季五十球那年。從左邊鋒移到中鋒後，這位隊長不只填補空缺，還開始追趕隊史最難破的紀錄。",
+      "zh-CN": "拉菲尼亚本季西甲十七场攻入二十四球，领先姆巴佩七球，进度甚至快过梅西单季五十球那年。从左路移到中锋后，这位队长不只填补空缺，还开始追赶队史最难破的纪录。"
     },
     "body": {
       "en": [
-        "Raphinha is on track to beat Lionel Messi's record La Liga goalscoring season - how has he adapted so well to being Barcelona's striker?",
+        "Seventeen league games, twenty-four goals. Raphinha is scoring at 1.41 goals per La Liga match for Barcelona, roughly once every 53 minutes, with the best scoring efficiency and shot conversion rate in the division. Eight of those appearances have brought at least two goals. Numbers like that invite one comparison, and for once it is not an exaggeration.",
+        "## Seventeen games in, seven goals ahead of Messi's pace",
+        "Lionel Messi scored 50 league goals in 37 games in 2011-12, a mark that has stood as the outer limit of a La Liga season. At the same stage of that campaign Messi had 17 goals; Raphinha has 24, seven more. Twenty rounds remain. Hold anything close to this rhythm and the projection lands around 52 to 54 goals. Breaking 50 would require 27 more, at 1.35 per game — a slight easing from his current rate, not an acceleration. Cristiano Ronaldo's 48 in 2014-15, second-highest, sits nearby.",
+        "The scoring race around him underlines the gap. Kylian Mbappé has 17 goals in 17 games, seven behind. Raphinha's 24 already exceed his own total across all competitions last season, and he is one short of the 25 that won Mbappé the league's top-scorer award in 2025-26. Barcelona lead Real Madrid by eight points; this is the engine of a side pulling away, not empty production.",
+        "## From the left wing to the No 9 shirt",
+        "Early in 2026 Raphinha played mainly on the left. Then Robert Lewandowski and Ferran Torres left in the summer, and the club's most obvious problem — who leads the line — was handed to its captain. He has answered it so completely that the question has changed: not whether the vacancy is filled, but whether Barcelona have found their most productive centre-forward in years. Hansi Flick has called him the perfect captain, and the armband has come with output: 60 goal involvements in 57 games in Flick's first season, 2024-25, set the base, and this year has gone well past it.",
+        "The milestones have stacked up quickly. In early December a brace in the 4-1 win over Celta Vigo took him to 100 Barcelona goals in his 196th appearance; another brace followed in a 3-0 win over Real Sociedad. By early December he and his attacking partner had combined for 64 goal involvements across the Champions League and La Liga, the most productive pairing in Europe's top five leagues. His calendar year 2026 stands at 43 goals in all competitions, a career high after 24 in each of the previous two years, and his Barcelona total of 104 places him 21st in the club's history.",
+        "## The xG gap that cuts both ways",
+        "There is a warning inside the numbers. His expected goals figure is 17.81, meaning he has scored roughly six more than the quality of his chances would normally produce. That is partly a finisher in rare form, and partly a reminder that runs this hot usually cool. He also returned from the World Cup carrying an injury and has already missed one match this season, so availability is part of the equation over twenty remaining rounds.",
+        "None of that diminishes what the first seventeen games have been. A winger moved inside to solve a squad problem is now outpacing the greatest scoring season the league has seen, captaining the leaders and doing it with a seven-goal cushion over his nearest rival. Whether he lands in the forties or beyond fifty, the No 9 issue looks less like an issue than it has in years — the answer was already in the team, one position to the right.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/cmdxx9xkz5d9o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Raphinha is on track to beat Lionel Messi's record La Liga goalscoring season - how has he adapted so well to being Barcelona's striker?",
+        "西甲十七場，二十四球。拉菲尼亞本季平均每場攻入一點四一球，大約五十三分鐘就進一球，進球效率與射門轉化率都是全西甲最佳，其中八場比賽單場至少梅開二度。這樣的產量自然會讓人想到一個名字，而這一次，把他拿來和那個人比較並不算誇張。",
+        "## 十七場的進度，比梅西當年還多七球",
+        "梅西在二零一一至一二球季以三十七場五十球寫下西甲單季紀錄，那幾乎是這個聯賽進球產量的天花板。同樣踢到第十七場時，梅西當年是十七球，拉菲尼亞已經二十四球，整整多出七球。聯賽還剩二十輪，若維持接近目前的節奏，投影大約落在五十二至五十四球；想跨過五十球大關，他還需要二十七球，場均一點三五球，甚至比現在的節奏略低。史上第二高的，是克里斯蒂亞諾・羅納度二零一四至一五球季的四十八球，也在同一射程之內。",
+        "射手榜的差距同樣說明問題。姆巴佩十七場十七球，落後他七球。拉菲尼亞的二十四球，已經超過自己上季所有賽事的總和，距離姆巴佩上季拿下西甲金靴的二十五球也只差一球。與此同時，巴塞隆納領先皇家馬德里八分，這不是一支失速球隊裡的刷數據，而是一支正在拉開距離的球隊最核心的引擎。",
+        "## 從左邊鋒移到中鋒，九號位就這樣解了",
+        "二零二六年初，拉菲尼亞主要踢左邊鋒。夏天萊萬多夫斯基與費蘭・托雷斯相繼離隊，球隊最明顯的空缺——誰來站在最前面——交到了隊長手上。他的回應徹底到讓問題本身換了題目：現在要問的不再是空缺補上了沒有，而是巴塞隆納是不是意外找到了近年最高產的中鋒人選。教練弗利克稱他是「完美隊長」，而隊長袖標帶來的還有產量——二零二四至二五球季，弗利克執教首季，他五十七場參與六十次進球，那已是高標，本季卻還要再往上走。",
+        "里程碑來得又快又密。十二月初對塞爾塔維戈梅開二度、球隊四比一獲勝，他在第一百九十六場比賽達成巴塞隆納生涯第一百球；之後對皇家社會再梅開二度，球隊三比零取勝。十二月初時，他與進攻搭檔在歐冠與西甲合計參與六十四次進球，是五大聯賽最強的進攻組合。整個二零二六日曆年，他在所有賽事攻入四十三球，創下生涯新高，前兩年各是二十四球；巴塞隆納生涯一百零四球，排在隊史第二十一位。",
+        "## 預期進球落後實際六球，熱度能維持多久",
+        "數字裡也藏著提醒。他的預期進球值是十七點八一，也就是說，實際進球比機會品質通常能換到的多出約六球。這一部分是射手狀態巔峰的證明——選射門的時機、信心與執行同時到位；另一部分則提醒人們，這種熱得發燙的終結效率通常會降溫。他世界盃後帶傷歸隊，本季已經缺席一場，剩下二十輪裡，能否穩定出賽同樣是方程式的一部分。",
+        "但這些都不減損前十七場的份量。一名邊鋒被移到中路解決陣容難題，如今進度快過西甲史上最偉大的進球球季，戴著隊長袖標帶領榜首球隊，還領先最接近的追趕者七球。最終數字落在四十幾球還是跨過五十，巴塞隆納的九號位問題都已多年來最不像問題——因為答案原本就在隊裡，只差往右移一個位置。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cmdxx9xkz5d9o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Raphinha is on track to beat Lionel Messi's record La Liga goalscoring season - how has he adapted so well to being Barcelona's striker?",
+        "西甲十七场，二十四球。拉菲尼亚本季平均每场打进一点四一球，大约五十三分钟就进一球，进球效率与射门转化率都是全西甲最佳，其中八场比赛单场至少梅开二度。这样的产量自然会让人想到一个名字，而这一次，把他拿来和那个人比较并不算夸张。",
+        "## 十七场的进度，比梅西当年还多七球",
+        "梅西在二零一一至一二赛季以三十七场五十球写下西甲单季纪录，那几乎是这个联赛进球产量的天花板。同样踢到第十七场时，梅西当年是十七球，拉菲尼亚已经二十四球，整整多出七球。联赛还剩二十轮，若维持接近目前的节奏，投影大约落在五十二至五十四球；想跨过五十球大关，他还需要二十七球，场均一点三五球，甚至比现在的节奏略低。史上第二高的，是克里斯蒂亚诺·罗纳尔多二零一四至一五赛季的四十八球，也在同一射程之内。",
+        "射手榜的差距同样说明问题。姆巴佩十七场十七球，落后他七球。拉菲尼亚的二十四球，已经超过自己上季所有赛事的总和，距离姆巴佩上季拿下西甲金靴的二十五球也只差一球。与此同时，巴塞罗那领先皇家马德里八分，这不是一支失速球队里的刷数据，而是一支正在拉开距离的球队最核心的引擎。",
+        "## 从左路移到中锋，九号位就这样解了",
+        "二零二六年初，拉菲尼亚主要踢左边锋。夏天莱万多夫斯基与费兰·托雷斯相继离队，球队最明显的空缺——谁来站在最前面——交到了队长手上。他的回应彻底到让问题本身换了题目：现在要问的不再是空缺补上了没有，而是巴塞罗那是不是意外找到了近年最高产的中锋人选。主帅弗利克称他是“完美队长”，而队长袖标带来的还有产量——二零二四至二五赛季，弗利克执教首季，他五十七场参与六十次进球，那已是高标，本季却还要再往上走。",
+        "里程碑来得又快又密。十二月初对塞尔塔梅开二度、球队四比一获胜，他在第一百九十六场比赛达成巴塞罗那生涯第一百球；之后对皇家社会再梅开二度，球队三比零取胜。十二月初时，他与进攻搭档在欧冠与西甲合计参与六十四次进球，是五大联赛最强的进攻组合。整个二零二六日历年，他在所有赛事打进四十三球，创下生涯新高，前两年各是二十四球；巴塞罗那生涯一百零四球，排在队史第二十一位。",
+        "## 预期进球落后实际六球，热度能维持多久",
+        "数字里也藏着提醒。他的预期进球值是十七点八一，也就是说，实际进球比机会质量通常能换到的多出约六球。这部分是射手状态巅峰的证明——选择射门的时机、信心与执行同时到位；另一部分则提醒人们，这种热得发烫的终结效率通常会降温。他世界杯后带伤归队，本季已经缺席一场，剩下二十轮里，能否稳定出场同样是方程式的一部分。",
+        "但这些都不减损前十七场的分量。一名边锋被移到中路解决阵容难题，如今进度快过西甲史上最伟大的进球赛季，戴着队长袖标带领榜首球队，还领先最接近的追赶者七球。最终数字落在四十几球还是跨过五十，巴塞罗那的九号位问题都已多年未有地不像问题——因为答案原本就在队里，只差往右移一个位置。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cmdxx9xkz5d9o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/9405210/"
   },
   {
     "slug": "norwich-name-tomasson-head-coach-in-clement-s-absence",
@@ -1010,9 +1150,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-24",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/7594190/pexels-photo-7594190.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/30726603/pexels-photo-30726603.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do",
     "sourceName": "BBC Sport",
@@ -1021,8 +1161,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Norwich name Tomasson head coach in Clement's absence",
-      "zh-TW": "Norwich name Tomasson head coach in Clement's absence",
-      "zh-CN": "Norwich name Tomasson head coach in Clement's absence"
+      "zh-TW": "克萊門特治療期間，諾里奇請湯馬森接下教鞭",
+      "zh-CN": "克莱门特治疗期间，诺里奇请托马森接下教鞭"
     },
     "kicker": {
       "en": "LATEST",
@@ -1030,24 +1170,52 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Norwich City appoint Jon Dahl Tomasson as head coach while Philippe Clement undergoes treatment for cancer.",
-      "zh-TW": "Norwich City appoint Jon Dahl Tomasson as head coach while Philippe Clement undergoes treatment for cancer.",
-      "zh-CN": "Norwich City appoint Jon Dahl Tomasson as head coach while Philippe Clement undergoes treatment for cancer."
+      "en": "Norwich City have appointed Jon Dahl Tomasson as head coach until the end of 2026-27 while Philippe Clement undergoes treatment for pancreatic cancer. The club says Clement's health and his family's space to focus on recovery come first.",
+      "zh-TW": "諾里奇任命湯馬森為一隊主教練，合約至二零二六至二七球季結束，讓確診胰臟癌的克萊門特能專心治療。球會表明，他的健康與家人專注康復的空間，排在一切之前。",
+      "zh-CN": "诺里奇任命托马森为一线队主教练，合同至二零二六至二七赛季结束，让确诊胰腺癌的克莱门特能专心治疗。俱乐部表明，他的健康与家人专注康复的空间，排在一切之前。"
     },
     "body": {
       "en": [
-        "Norwich City appoint Jon Dahl Tomasson as head coach while Philippe Clement undergoes treatment for cancer.",
+        "Norwich City have appointed Jon Dahl Tomasson as first-team head coach, on a contract running to 30 June 2027, the end of the 2026-27 season. It is an interim arrangement in everything but name, made in circumstances nobody at the club would have chosen: Philippe Clement, the head coach Tomasson is standing in for, was diagnosed with pancreatic cancer earlier this month.",
+        "## A contract to June 2027, and a team asked to keep going",
+        "Tomasson, 50, the Danish coach formerly of Blackburn Rovers and the Sweden national team, will be joined by assistant Remy Reynierse and coach analyst Liam Holt, working alongside the club's existing technical staff. The agreement remains subject to international clearance, the right to work and FA and EFL approval. First-team coach Ryan Garry has led the side for the past four Championship matches and is expected to remain in charge for the Boxing Day trip to West Ham on 26 December, so the handover, such as it is, will be gradual rather than abrupt.",
+        "On the pitch, Norwich are ninth in the Championship, one place outside the play-off spots, and unbeaten in 11 matches. That run is part of why this appointment reads the way it does. The club are not tearing up a failing project; they are trying to protect a working one, and the people who built it, while its head coach is away for what his own open letter described as months of treatment.",
+        "## Clement back in Belgium, health put first",
+        "Clement, 52, has returned to Belgium for treatment, taking extended sick leave, with surgery expected after chemotherapy. Sporting director Ben Knapper put the priorities plainly: thoughts are with Philippe and his family, his health and wellbeing are the absolute priority, the club will support his treatment and recovery in every way and stay in close contact, and his positivity, resilience and determination have been an inspiration. The decision, Knapper said, was taken with full consideration for its sensitivity and for Clement's own wishes — giving him and his family time and space to focus on recovery, while supporting players and staff to continue the positive work already under way.",
+        "Tomasson's first words in the role followed the same line. Before tactics or targets, he sent his best wishes to Clement and his family: health matters most, and everyone at the club is behind him. For a new head coach walking into a dressing room mid-season, it was the only reasonable place to start, and he started there.",
+        "## Thirty seconds of applause in the 52nd minute",
+        "The supporters have already found their own way of saying it. During this month's match away at Lincoln, play paused for 30 seconds in the 52nd minute — Clement's age — for applause around the ground, and a banner in the home stand read that cancer has no colours. It is a small detail, but it captures the tone around this appointment better than any statement: a football club doing the practical things a football club must do, while being clear about which things are not really about football.",
+        "Tomasson inherits a team in form, a staff that has held things together for four matches, and a brief that is as much about steadiness as ambition. Norwich sit a place outside the play-offs with momentum behind them. Keeping that going, without pretending the reason for his arrival is anything other than what it is, is the job.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Norwich City appoint Jon Dahl Tomasson as head coach while Philippe Clement undergoes treatment for cancer.",
+        "諾里奇任命湯馬森為一隊主教練，合約至二零二七年六月三十日，也就是二零二六至二七球季結束。這實質上是一項臨時接任的安排，背景卻是球會裡沒有人願意面對的情況：他要暫代的主帥克萊門特，本月稍早確診胰臟癌。",
+        "## 合約到二零二七年六月，球隊被請託繼續前進",
+        "五十歲的丹麥教練湯馬森曾執教布萊克本與瑞典國家隊，這次將與助理雷尼爾塞、教練分析師霍爾特一同到任，和球會現有的技術團隊合作。協議仍待國際許可、工作權以及英格蘭足總與英格蘭足球聯賽批准。一隊教練加里過去四場英冠賽事已經帶隊，十二月二十六日節禮日作客西漢姆，預計仍由他指揮，所以這次交接不會是突然的切換，而是逐步進行。對球員來說，訓練場上的人事變動被刻意放慢，熟悉的日常盡量不被打斷，這本身就是球會想傳遞的訊息：在不確定的時期裡，先把能確定的事做好。",
+        "球場上，諾里奇目前排在英冠第九，距離升級附加賽區只差一名，而且已經十一場不敗。這段走勢，正是這項任命讀起來如此克制的原因之一：球會不是在推倒一個失敗的計畫，而是試著守住一個運作良好的計畫，以及打造它的人——在他依公開信所說、面臨數月治療的這段時間裡。",
+        "## 克萊門特返回比利時，健康排在第一位",
+        "五十二歲的克萊門特已返回比利時治療，延長病假，化療之後預計接受手術。體育總監克納珀把優先順序說得很清楚：心繫克萊門特與他的家人，他的健康與福祉是絕對優先，球會會全力支持他的治療與康復，並保持密切聯繫；他的正向、韌性與決心令人鼓舞。克納珀表示，這個決定充分考慮了事情的敏感性與克萊門特本人的意願——讓他與家人有時間和空間專注康復，同時支援球員與職員，延續已經展開的正面工作。",
+        "湯馬森上任後的首段話走的是同一條線。在談戰術或目標之前，他先向克萊門特與家人致上祝福：健康最重要，全隊都支持他。對一位季中走進更衣室的新主帥來說，這是唯一合理的起點，而他就從那裡開始。",
+        "## 第五十二分鐘，三十秒的掌聲",
+        "球迷早已用自己的方式表達。本月作客林肯的比賽裡，第五十二分鐘——正是克萊門特的年齡——比賽暫停三十秒，全場鼓掌，主場看台還掛起橫幅，寫著「癌症不分顏色」。這是個小細節，卻比任何聲明都更能說明這次任命周圍的氣氛：一家足球會做著足球會必須做的實際安排，同時很清楚，哪些事情其實與足球無關。",
+        "湯馬森接手的，是一支狀態正好的球隊、一組已經撐過四場比賽的教練團隊，以及一份與其說是野心、不如說是穩定更重要的任務。諾里奇距離附加賽區一名之差，身後有著勢頭。把這一切延續下去，同時不假裝他到來的原因是別的什麼——這就是這份工作。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Norwich City appoint Jon Dahl Tomasson as head coach while Philippe Clement undergoes treatment for cancer.",
+        "诺里奇任命托马森为一线队主教练，合同至二零二七年六月三十日，也就是二零二六至二七赛季结束。这实质上是一项临时接任的安排，背景却是俱乐部里没有人愿意面对的情况：他要暂代的主帅克莱门特，本月稍早确诊胰腺癌。",
+        "## 合同到二零二七年六月，球队被托付继续前进",
+        "五十岁的丹麦教练托马森曾执教布莱克本与瑞典国家队，这次将与助理雷尼尔塞、教练分析师霍尔特一同到任，和俱乐部现有的技术团队合作。协议仍待国际许可、工作权以及英格兰足总与英格兰足球联赛批准。一线队教练加里过去四场英冠赛事已经带队，十二月二十六日节礼日客场对阵西汉姆，预计仍由他指挥，所以这次交接不会是突然的切换，而是逐步进行。对球员来说，训练场上的人事变动被刻意放慢，熟悉的日常尽量不被打断，这本身就是俱乐部想传递的信息：在不确定的时期里，先把能确定的事做好。",
+        "球场上，诺里奇目前排在英冠第九，距离升级附加赛区只差一名，而且已经十一场不败。这段走势，正是这项任命读起来如此克制的原因之一：俱乐部不是在推倒一个失败的计划，而是试着守住一个运作良好的计划，以及打造它的人——在他依公开信所说、面临数月治疗的这段时间里。",
+        "## 克莱门特返回比利时，健康排在第一位",
+        "五十二岁的克莱门特已返回比利时治疗，延长病假，化疗之后预计接受手术。体育总监克纳珀把优先顺序说得很清楚：心系克莱门特与他的家人，他的健康与福祉是绝对优先，俱乐部会全力支持他的治疗与康复，并保持密切联系；他的积极、韧性与决心令人鼓舞。克纳珀表示，这个决定充分考虑了事情的敏感性与克莱门特本人的意愿——让他与家人有时间和空间专注康复，同时支持球员与职员，延续已经展开的积极工作。",
+        "托马森上任后的首段话走的是同一条线。在谈战术或目标之前，他先向克莱门特与家人致上祝福：健康最重要，全队都支持他。对一位赛季中途走进更衣室的新主帅来说，这是唯一合理的起点，而他就从那里开始。",
+        "## 第五十二分钟，三十秒的掌声",
+        "球迷早已用自己的方式表达。本月客场对阵林肯的比赛里，第五十二分钟——正是克莱门特的年龄——比赛暂停三十秒，全场鼓掌，主场看台还挂起横幅，写着“癌症不分颜色”。这是个小细节，却比任何声明都更能说明这次任命周围的气氛：一家足球俱乐部做着足球俱乐部必须做的实际安排，同时很清楚，哪些事情其实与足球无关。",
+        "托马森接手的，是一支状态正好的球队、一组已经撑过四场比赛的教练团队，以及一份与其说是野心、不如说是稳定更重要的任务。诺里奇距离附加赛区一名之差，身后有着势头。把这一切延续下去，同时不假装他到来的原因是别的什么——这就是这份工作。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/30726603/"
   },
   {
     "slug": "bulgaria-s-gambling-ad-ban-starts-1-january-before-the-eu-standstill",
@@ -1055,9 +1223,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-24",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/3645005/pexels-photo-3645005.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/1089194/pexels-photo-1089194.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://casinobeats.com/2026/12/24/bulgarias-gambling-ad-ban-starts-1-january-before-the-eu-standstill-on-its-rules-ends/",
     "sourceName": "CasinoBeats",
@@ -1065,9 +1233,9 @@ window.ARTICLES_DATA = [
       "slots-games"
     ],
     "title": {
-      "en": "Bulgaria’s gambling ad ban starts 1 January, before the EU standstill on its rules ends",
-      "zh-TW": "Bulgaria’s gambling ad ban starts 1 January, before the EU standstill on its rules ends",
-      "zh-CN": "Bulgaria’s gambling ad ban starts 1 January, before the EU standstill on its rules ends"
+      "en": "Bulgaria's gambling ad ban starts 1 January, before the EU standstill on its rules ends",
+      "zh-CN": "保加利亚博弈广告禁令1月1日上路，欧盟静止期却要到1月18日才结束",
+      "zh-TW": "保加利亞博弈廣告禁令1月1日上路，歐盟靜止期卻要到1月18日才結束"
     },
     "kicker": {
       "en": "LATEST",
@@ -1075,24 +1243,55 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Bulgaria's amended Gambling Act bans an estimated 95% of gambling advertising from 1 January 2027. The law also reshapes the market for affiliates, venues and online licensees, with fixed 2027 deadlines. The post Bulgaria’s gambling ad ban starts 1 January,...",
-      "zh-TW": "Bulgaria's amended Gambling Act bans an estimated 95% of gambling advertising from 1 January 2027. The law also reshapes the market for affiliates, venues and online licensees, with fixed 2027 deadlines. The post Bulgaria’s gambling ad ban starts 1 January,...",
-      "zh-CN": "Bulgaria's amended Gambling Act bans an estimated 95% of gambling advertising from 1 January 2027. The law also reshapes the market for affiliates, venues and online licensees, with fixed 2027 deadlines. The post Bulgaria’s gambling ad ban starts 1 January,..."
+      "en": "Bulgaria will switch off an estimated 95% of gambling advertising on 1 January 2027, even though the EU standstill on a related notification runs until 18 January. Only narrow affiliate, sponsorship and own-channel routes survive.",
+      "zh-CN": "保加利亚2027年1月1日起将关掉估计95%的博弈广告，但欧盟相关通报的静止期要到1月18日才结束。只剩联盟营销、体育赞助与自有渠道等窄例外。",
+      "zh-TW": "保加利亞2027年1月1日起將關掉估計95%的博弈廣告，但歐盟相關通報的靜止期要到1月18日才結束。只剩聯盟行銷、體育贊助與自有管道等窄例外。"
     },
     "body": {
       "en": [
-        "Bulgaria's amended Gambling Act bans an estimated 95% of gambling advertising from 1 January 2027. The law also reshapes the market for affiliates, venues and online licensees, with fixed 2027 deadlines. The post Bulgaria’s gambling ad ban starts 1 January, before the EU standstill on its rules ends appeared first on CasinoBeats .",
+        "Bulgaria's new gambling advertising regime begins with a calendar problem. The amended Gambling Act switches off an estimated 95% of gambling advertising from 1 January 2027, yet the standstill in the EU's TRIS system for a separate advertising notification, 2026/0558/BG, does not end until 18 January. The domestic ban starts seventeen days before that EU process closes, leaving operators to follow Sofia's timetable first.",
+        "## 95% of advertising goes dark, a few narrow routes remain",
+        "The prohibition reaches television, radio, print, websites, social media, influencers, billboards and public spaces. What survives is deliberately limited: limited channels for licensed affiliates, sports sponsorship, operators' own websites and apps, and casino signage. That places Bulgaria among the EU's strictest advertising markets: promotion does not vanish, but what remains is controlled, brand-led and far less able to chase new customers in public.",
+        "Operators have two months after the start date to adjust, and the penalties for breaches are described as substantial. The grace period softens the landing without changing the direction. A campaign that was ordinary media buying at the end of December becomes a compliance question in January, and the two-month window is for removing or reshaping activity, not for testing how far the new lines can be stretched.",
+        "## From a total ban to narrow exceptions",
+        "The final law is strict, but it is not the strictest version Sofia put on paper. Notification 2026/0536/BG, sent to the European Commission through TRIS on 2 October 2026, originally proposed a complete advertising ban and revoking affiliate licences. The adopted text keeps narrow exceptions for affiliates, sponsorship and operators' own channels. That retreat matters commercially: promotion is compressed rather than abolished, and the businesses that remain visible will be those already holding licences, sponsorship positions or an audience inside their own products.",
+        "The legislative path moved quickly at the end of the year. The 52nd National Assembly adopted the changes on 8 December 2026, President Iliana Iotova signed decree No. 380 in Sofia on 18 December, and the text was published from page 154 of issue 115. On 23 December the Council of Ministers adopted a position asking the European Commission to add rules banning online gambling advertising to the Digital Services Act, a sign that Bulgaria wants its domestic stance reflected in wider EU platform rules.",
+        "## Affiliates, premises and a year of compliance dates",
+        "Affiliates face the sharpest restructuring. Those operating as individuals or sole traders are directly affected and must become licensed legal entities to keep advertising. Promotion is limited to one website plus at most five other online channels, may use only the brand itself, and may not carry bonus information or a call to bet. In practice, comparison-style marketing built around offers and urgency loses its core tools, while a smaller number of licensed entities carry the compliance burden.",
+        "Land-based operators have their own deadline, with casinos and gaming halls required to meet new location rules by 18 May. Entry costs also rise: licences issued after 2026 carry a new one-off fee, set at €400,000 for an online betting licence. A local-presence requirement for online licensees follows later, and implementing regulations must be adopted by 31 March 2027.",
+        "Online and land-based operators, suppliers and affiliates all face fixed compliance dates through 2027. Together, the advertising ban is only the first move in a structural rewrite of who may operate in Bulgaria and how they may promote themselves. The January standstill mismatch may dominate the legal conversation for a few weeks, but the longer contest is over the narrow channels left once billboards, broadcasts and social feeds go quiet.",
         "<div class=\"article-callout\">Reference: <a href=\"https://casinobeats.com/2026/12/24/bulgarias-gambling-ad-ban-starts-1-january-before-the-eu-standstill-on-its-rules-ends/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats original report →</a></div>"
       ],
       "zh-TW": [
-        "Bulgaria's amended Gambling Act bans an estimated 95% of gambling advertising from 1 January 2027. The law also reshapes the market for affiliates, venues and online licensees, with fixed 2027 deadlines. The post Bulgaria’s gambling ad ban starts 1 January, before the EU standstill on its rules ends appeared first on CasinoBeats .",
+        "保加利亞新的博弈廣告制度，一上路就先碰到日曆上的尷尬。修訂版《博弈法》自2027年1月1日起，禁止估計95%的博弈廣告；但歐盟TRIS系統中另一份廣告通報2026/0558/BG的靜止期，要到2027年1月18日才結束。換句話說，國內禁令比歐盟程序收尾早了十七天，營運商得先按索菲亞的時間表調整，再回頭看布魯塞爾那邊的動靜。",
+        "## 95%廣告熄燈，只剩幾條窄通道",
+        "禁令涵蓋電視、廣播、平面媒體、網站、社群平台、網紅、看板與公共空間。留下來的通道刻意收得很窄：持牌聯盟行銷的有限管道、體育贊助、營運商自有網站與app，以及賭場招牌。這讓保加利亞成為歐盟廣告管制最嚴格的市場之一。關鍵不在於推廣痕跡完全消失，而是剩下的曝光都必須受控、以品牌本身為主，很難再於公共場域主動追逐新客。",
+        "營運商在生效後有兩個月調整期，違規罰則則被形容為可觀。這段緩衝能讓業者撤下或改版既有投放，卻不改變政策方向。十二月底還屬常規媒體採買的廣告，進了一月就變成合規問題；兩個月是用來清理與重塑的，不是用來試探新紅線能拉多遠的。",
+        "## 從全面封殺退到窄例外",
+        "定案已經很嚴，但還不是索菲亞原本寫下的最嚴版本。2026年10月2日送交歐盟執委會TRIS的通報2026/0536/BG，原擬全面禁止廣告，並撤銷聯盟業者牌照。最後通過的文本保留了聯盟行銷、體育贊助與自有管道的窄例外。這個退讓在商業上意義重大：推廣是被壓縮，而不是被根除；能繼續被看見的，會是手上已有牌照、贊助位置，或自有產品內已累積受眾的業者。",
+        "立法在年底推進得很快。第52屆國民議會於2026年12月8日通過修法，總統Iliana Iotova在12月18日於索菲亞簽署第380號令公布，文本刊於第115期第154頁起。12月23日，部長會議又通過一項立場，要求歐盟執委會把線上博弈廣告禁令規則加入《數位服務法》。這顯示保加利亞不只想在國內收緊，也希望把自己的立場推進到更廣的歐盟平台規範裡。",
+        "## 聯盟業者、實體場所與一整年的合規日曆",
+        "衝擊最直接的是聯盟業者。以個人或獨資身分經營者首當其衝，必須成為持牌法人才能繼續廣告；推廣限於一個網站加最多五個其他線上管道，只能使用品牌本身，不得出現紅利資訊，也不得有下注號召。實務上，靠優惠比較與催促語氣運作的行銷模式，核心工具幾乎被拿光，合規成本則集中到數量更少的持牌法人身上。",
+        "陸上營運商也有自己的期限，賭場與遊戲廳須在5月18日前符合新的地點規則。新進者成本同步上升：2026年後核發的牌照要收新的一次性費用，線上投注牌照為40萬歐元。線上持牌者的本地據點要求稍晚跟上，相關實施條例須在2027年3月31日前通過。",
+        "線上與陸上營運商、供應商和聯盟業者，在2027年都有各自固定的合規日期。把這些放在一起看，廣告禁令只是第一步，背後是一場結構性改寫：誰能在保加利亞經營、又能用什麼方式推廣自己。1月那十七天的靜止期落差，或許會主導幾週的法律討論；但看板、廣播與社群動態安靜下來之後，真正的競爭會落在那幾條還開著的窄通道上。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://casinobeats.com/2026/12/24/bulgarias-gambling-ad-ban-starts-1-january-before-the-eu-standstill-on-its-rules-ends/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Bulgaria's amended Gambling Act bans an estimated 95% of gambling advertising from 1 January 2027. The law also reshapes the market for affiliates, venues and online licensees, with fixed 2027 deadlines. The post Bulgaria’s gambling ad ban starts 1 January, before the EU standstill on its rules ends appeared first on CasinoBeats .",
+        "保加利亚新的博弈广告制度，一上路就先碰到日历上的尴尬。修订版《博弈法》自2027年1月1日起，禁止估计95%的博弈广告；但欧盟TRIS系统中另一份广告通报2026/0558/BG的静止期，要到2027年1月18日才结束。换句话说，国内禁令比欧盟程序收尾早了十七天，运营商得先按索菲亚的时间表调整，再回头看布鲁塞尔那边的动静。",
+        "## 95%广告熄灯，只剩几条窄通道",
+        "禁令涵盖电视、广播、平面媒体、网站、社交平台、网红、广告牌与公共空间。留下来的渠道刻意收得很窄：持牌联盟营销的有限渠道、体育赞助、运营商自有网站与应用，以及赌场招牌。这让保加利亚成为欧盟广告管制最严格的市场之一。关键不在于推广痕迹完全消失，而是剩下的曝光都必须受控、以品牌本身为主，很难再在公共场域主动追逐新客。",
+        "运营商在生效后有两个月调整期，违规罚则则被形容为可观。这段缓冲能让业者撤下或改版既有投放，却不改变政策方向。十二月底还属常规媒体采买的广告，进了一月就变成合规问题；两个月是用来清理与重塑的，不是用测试新红线能拉多远的。",
+        "## 从全面封杀退到窄例外",
+        "定案已经很严，但还不是索菲亚原本写下的最严版本。2026年10月2日送交欧盟委员会TRIS的通报2026/0536/BG，原拟全面禁止广告，并撤销联盟业者牌照。最后通过的文本保留了联盟营销、体育赞助与自有渠道的窄例外。这个退让在商业上意义重大：推广是被压缩，而不是被根除；能继续被看见的，会是手上已有牌照、赞助位置，或自有产品内已积累受众的业者。",
+        "立法在年底推进得很快。第52届国民议会于2026年12月8日通过修法，总统Iliana Iotova在12月18日于索菲亚签署第380号令公布，文本刊于第115期第154页起。12月23日，部长会议又通过一项立场，要求欧盟委员会把线上博弈广告禁令规则加入《数字服务法》。这显示保加利亚不只想在国内收紧，也希望把自己的立场推进到更广的欧盟平台规范里。",
+        "## 联盟业者、实体场所与一整年的合规日历",
+        "冲击最直接的是联盟业者。以个人或独资身份经营者首当其冲，必须成为持牌法人才能继续广告；推广限于一个网站加最多五个其他线上渠道，只能使用品牌本身，不得出现红利信息，也不得有下注号召。实务上，靠优惠比较与催促语气运作的营销模式，核心工具几乎被拿光，合规成本则集中到数量更少的持牌法人身上。",
+        "陆上运营商也有自己的期限，赌场与游戏厅须在5月18日前符合新的地点规则。新进者成本同步上升：2026年后核发的牌照要收新的一次性费用，线上投注牌照为40万欧元。线上持牌者的本地据点要求稍晚跟上，相关实施条例须在2027年3月31日前通过。",
+        "线上与陆上运营商、供应商和联盟业者，在2027年都有各自固定的合规日期。把这些放在一起看，广告禁令只是第一步，背后是一场结构性改写：谁能在保加利亚经营、又能用什么方式推广自己。1月那十七天的静止期落差，或许会主导几周的法律讨论；但广告牌、广播与社交动态安静下来之后，真正的竞争会落在那几条还开着的窄通道上。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://casinobeats.com/2026/12/24/bulgarias-gambling-ad-ban-starts-1-january-before-the-eu-standstill-on-its-rules-ends/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/1089194/"
   },
   {
     "slug": "as-landmark-college-sports-act-nears-signing-ncaa-strengthens-anti-p",
@@ -1100,9 +1299,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-23",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/23391604/pexels-photo-23391604.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/29405615/pexels-photo-29405615.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://igamingbusiness.com/sustainable-gambling/ncaa-strengthens-anti-player-harassment-initiative-on-betting-2026/",
     "sourceName": "iGaming Business",
@@ -1111,8 +1310,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "As landmark college sports act nears signing, NCAA strengthens anti-player harassment initiative on betting",
-      "zh-TW": "As landmark college sports act nears signing, NCAA strengthens anti-player harassment initiative on betting",
-      "zh-CN": "As landmark college sports act nears signing, NCAA strengthens anti-player harassment initiative on betting"
+      "zh-CN": "大学体育法案待签署之际，NCAA加强打击博彩骚扰学生运动员",
+      "zh-TW": "大學體育法案待簽署之際，NCAA加強打擊博彩騷擾學生運動員"
     },
     "kicker": {
       "en": "LATEST",
@@ -1120,24 +1319,61 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Major changes are in store for the NCAA following the passage of a landmark College sports act, one that could result in stronger protections for players on harassment from unruly bettors",
-      "zh-TW": "Major changes are in store for the NCAA following the passage of a landmark College sports act, one that could result in stronger protections for players on harassment from unruly bettors",
-      "zh-CN": "Major changes are in store for the NCAA following the passage of a landmark College sports act, one that could result in stronger protections for players on harassment from unruly bettors"
+      "en": "With the Protect College Sports Act heading to the president and the football playoff quarter-finals approaching, the NCAA is pushing a Massachusetts-led model that links campus education to enforcement against betting-related abuse.",
+      "zh-CN": "《Protect College Sports Act》送交总统签署、大学美式橄榄球季后赛八强赛将至之际，NCAA正推动马萨诸塞州模式，把校园教育与博彩骚扰执法串起来。",
+      "zh-TW": "《Protect College Sports Act》送交總統簽署、大學美式足球季後賽八強賽將至之際，NCAA正推動麻薩諸塞州模式，把校園教育與博彩騷擾執法串起來。"
     },
     "body": {
       "en": [
-        "Major changes are in store for the NCAA following the passage of a landmark College sports act, one that could result in stronger protections for players on harassment from unruly bettors",
+        "The college football playoff quarter-finals are approaching, and the NCAA faces upheaval well beyond the field. Earlier this week the US Senate passed an amended version of the landmark Protect College Sports Act and sent it to President Donald Trump for signing. Trump praised Texas Republican Senator Ted Cruz for moving the bill through, and the White House is said to be planning a formal signing ceremony during the upcoming playoff.",
+        "## A signing ceremony, and a betting line for student-athletes",
+        "The act restricts student-athletes from betting on regulated sportsbooks or trading sports-event contracts on domestic prediction markets. As their schools take centre stage, the athletes themselves are placed inside the integrity perimeter. NCAA president Charlie Baker, the former Massachusetts governor, has repeatedly written to the national derivatives regulator asking for safeguards around college sports markets, so the bill lands on ground he has long been preparing.",
+        "Timing gives the legislation unusual visibility: a signing staged around the playoff ties federal action to the games drawing betting interest, letting the NCAA present athlete protection as part of the spectacle, not a statement after abuse.",
+        "## “I just don't want you to get that first one”",
+        "At a gambling legislation conference in Savannah on 10 December, Baker called the campus social environment tighter than before. A former Harvard JV basketball player, he described the pressure athletes feel mixing with other students in dining halls, sharpened by sports betting's reach. He role-played the approach: “I'm not asking you to throw the game, I just don't want you to get that first one,” referring to a particular statistic.",
+        "That hypothetical shows why individual player markets worry regulators: the request sounds small and targets one number, not the result. Two days later, Clint Hangebrauck, the NCAA's director of enterprise risk management, addressed an anti-harassment panel at the NCLGS 2026 winter meeting.",
+        "## The Massachusetts model: education, investigation, consequences",
+        "The NCAA has built a first-of-its-kind model with the Massachusetts Gaming Commission and integrity monitor IC360: campus education on recognising and reporting abuse, the commission's “Bet on Respect” investigative and enforcement authority, then IC360's ProhiBet Bad Actor programme delivering betting consequences. Hangebrauck said athletes should not treat threats and harassment as the price of competing, and credited Massachusetts with real accountability.",
+        "The need is concrete. In the 2024 NCAA tournament, North Carolina forward Armando Bacot had 18 points and seven rebounds in a big win over Michigan State, yet received hundreds of angry messages tied to his individual statistics market. North Carolina still offers such markets. Hangebrauck cited research showing how often this happens, argued the most dangerous markets should come down, and estimated five to ten more states could consider the Massachusetts model in 2027.",
+        "## Eleven guilty pleas turn sentencing into a warning",
+        "Alongside the harassment push sits a darker case. By Thursday at least eleven defendants had pleaded guilty in one of college basketball's largest point-shaving scandals, most of them former players, including former DePaul forward Micawber Etienne, sentenced earlier this month to about a year in prison. The bribery scheme involved over 39 players and at least 17 teams, manipulated more than 29 NCAA games, produced over $3 million in fraudulent bets and cost sportsbooks more than $1.1 million.",
+        "Hangebrauck said the NCAA does not welcome prosecutions, but called the sentences a wake-up call and deterrent: inside information and manipulation can bring serious criminal consequences, not just NCAA discipline. Next year the championship game moves for the first time to Allegiant Stadium in Las Vegas, near the Mandalay Bay casino — the biggest stage edging closer to the betting floor, and why the NCAA wants guardrails built before kickoff.",
         "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/sustainable-gambling/ncaa-strengthens-anti-player-harassment-initiative-on-betting-2026/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
       ],
       "zh-TW": [
-        "Major changes are in store for the NCAA following the passage of a landmark College sports act, one that could result in stronger protections for players on harassment from unruly bettors",
+        "大學美式足球季後賽八強賽將至，NCAA要面對的劇變卻不只在球場上。本週稍早，美國參議院通過修訂版里程碑式法案《Protect College Sports Act》，送交總統Donald Trump簽署。Trump稱讚德州共和黨參議員Ted Cruz推動法案過關，白宮也傳出規劃在季後賽期間舉行正式簽署儀式。",
+        "## 簽署儀式與季後賽同台，學生運動員先被劃進紅線",
+        "法案限制學生運動員在受監管體育博彩平台下注，或在國內預測市場交易體育賽事合約。當學校站上全國舞台，運動員本人也被劃進誠信防線之內。NCAA會長Charlie Baker是前麻薩諸塞州州長，曾多次致函全國衍生品監管機關，要求為大學體育市場設置保障；這部法案落下的，正是他鋪陳已久的地面。",
+        "時機讓法案有了不尋常的能見度。簽署若與季後賽同台，聯邦行動會直接綁上吸引博彩關注的比賽，保護運動員也能被放進賽事本身來談。",
+        "## 「我只是不要你拿到第一」：餐廳裡的壓力",
+        "Baker在12月10日Savannah博弈立法會議的爐邊對談中，形容校園社交環境比以往更「緊繃」。他大學時是Harvard JV籃球隊員，談到運動員在校園餐廳與其他學生互動的壓力，體育博彩的放大讓這種壓力更難躲開。他角色扮演運動員可能聽到的話：「我不是要你放水，我只是不要你拿到第一。」那個「第一」指一項個人數據。",
+        "這個場景說明個人表現盤口為何令人擔憂：請求很小，瞄準的只是一個數字，不是比賽結果。兩天後，NCAA企業風險管理總監Clint Hangebrauck在NCLGS 2026冬季會議反騷擾座談發言，把問題帶到執法桌前。",
+        "## 麻薩諸塞模式：教育、調查到投注後果",
+        "NCAA已與麻薩諸塞州博弈委員會、誠信監測商IC360推出首創模式：校園教育教運動員辨識與通報濫用，接上委員會「Bet on Respect」的調查執法權，再由IC360的ProhiBet Bad Actor方案落實投注後果。Hangebrauck說，運動員不該把威脅騷擾當作競賽代價，並肯定麻薩諸塞州展現真正的問責。",
+        "需求很具體。2024年NCAA錦標賽，North Carolina前鋒Armando Bacot對Michigan State拿18分、7籃板，球隊大勝，仍因個人數據盤口收到數百則憤怒訊息；該州至今仍提供這類盤口。Hangebrauck指出研究數據顯示此事大量發生，主張下架最危險的盤口，並樂觀預估2027年另有5到10州考慮採用麻薩諸塞模式。",
+        "## 11人認罪之後，判刑成為嚇阻訊號",
+        "反騷擾行動旁，還有一宗更沉重的案件。截至週四至少11名被告認罪，屬大學籃球史上最大放水醜聞之一，多數為前球員，包括本月稍早被判約一年徒刑的前DePaul前鋒Micawber Etienne。整體賄賂計畫涉及39名以上球員、至少17支球隊，操縱29場以上NCAA比賽，詐欺投注逾300萬美元，博彩公司損失逾110萬美元。",
+        "Hangebrauck說NCAA不樂見起訴，但判刑是警鐘與有效嚇阻：內線消息與操縱比賽不只是違反NCAA規則，還可能有嚴重刑事後果。明年全國冠軍賽首度移師Las Vegas的Allegiant Stadium，鄰近Mandalay Bay賭場。最大舞台正往博彩樓層靠近，NCAA想在開球前先把護欄裝好。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/sustainable-gambling/ncaa-strengthens-anti-player-harassment-initiative-on-betting-2026/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Major changes are in store for the NCAA following the passage of a landmark College sports act, one that could result in stronger protections for players on harassment from unruly bettors",
+        "大学美式橄榄球季后赛八强赛将至，NCAA要面对的剧变却不只在球场上。本周稍早，美国参议院通过修订版里程碑式法案《Protect College Sports Act》，送交总统Donald Trump签署。Trump称赞得克萨斯州共和党参议员Ted Cruz推动法案过关，白宫也传出规划在季后赛期间举行正式签署仪式。",
+        "## 签署仪式与季后赛同台，学生运动员先被划进红线",
+        "法案限制学生运动员在受监管体育博彩平台下注，或在国内预测市场交易体育赛事合约。当学校站上全国舞台，运动员本人也被划进诚信防线之内。NCAA会长Charlie Baker是前马萨诸塞州州长，曾多次致函全国衍生品监管机关，要求为大学体育市场设置保障；这部法案落下的，正是他铺陈已久的地面。",
+        "时机让法案有了不寻常的能见度。签署若与季后赛同台，联邦行动会直接绑上吸引博彩关注的比赛，保护运动员也能被放进赛事本身来谈。",
+        "## 「我只是不要你拿到第一」：餐厅里的压力",
+        "Baker在12月10日Savannah博弈立法会议的炉边对谈中，形容校园社交环境比以往更「紧绷」。他大学时是Harvard JV篮球队员，谈到运动员在校园餐厅与其他学生互动的压力，体育博彩的放大让这种压力更难躲开。他角色扮演运动员可能听到的话：「我不是要你放水，我只是不要你拿到第一。」那个「第一」指一项个人数据。",
+        "这个场景说明个人表现盘口为何令人担忧：请求很小，瞄准的只是一个数字，不是比赛结果。两天后，NCAA企业风险管理总监Clint Hangebrauck在NCLGS 2026冬季会议反骚扰座谈发言，把问题带到执法桌前。",
+        "## 马萨诸塞模式：教育、调查到投注后果",
+        "NCAA已与马萨诸塞州博弈委员会、诚信监测商IC360推出首创模式：校园教育教运动员识别与通报滥用，接上委员会「Bet on Respect」的调查执法权，再由IC360的ProhiBet Bad Actor方案落实投注后果。Hangebrauck说，运动员不该把威胁骚扰当作竞赛代价，并肯定马萨诸塞州展现真正的问责。",
+        "需求很具体。2024年NCAA锦标赛，North Carolina前锋Armando Bacot对Michigan State拿18分、7篮板，球队大胜，仍因个人数据盘口收到数百则愤怒信息；该州至今仍提供这类盘口。Hangebrauck指出研究数据显示此事大量发生，主张下架最危险的盘口，并乐观预估2027年另有5到10州考虑采用马萨诸塞模式。",
+        "## 11人认罪之后，判刑成为吓阻信号",
+        "反骚扰行动旁，还有一宗更沉重的案件。截至周四至少11名被告认罪，属大学篮球史上最大放水丑闻之一，多数为前球员，包括本月稍早被判约一年徒刑的前DePaul前锋Micawber Etienne。整体贿赂计划涉及39名以上球员、至少17支球队，操纵29场以上NCAA比赛，欺诈投注逾300万美元，博彩公司损失逾110万美元。",
+        "Hangebrauck说NCAA不乐见起诉，但判刑是警钟与有效吓阻：内线消息与操纵比赛不只是违反NCAA规则，还可能有严重刑事后果。明年全国冠军赛首度移师Las Vegas的Allegiant Stadium，邻近Mandalay Bay赌场。最大舞台正往博彩楼层靠近，NCAA想在开球前先把护栏装好。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/sustainable-gambling/ncaa-strengthens-anti-player-harassment-initiative-on-betting-2026/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/29405615/"
   },
   {
     "slug": "lithuania-blacklists-more-illegal-gambling-domains-as-total-hits-2-2",
@@ -1145,9 +1381,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-23",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/7821937/pexels-photo-7821937.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/28449013/pexels-photo-28449013.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://igamingbusiness.com/offshore-gaming/lithuania-blacklists-more-illegal-gambling-domains-as-total-hits-2241/",
     "sourceName": "iGaming Business",
@@ -1156,8 +1392,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Lithuania blacklists more illegal gambling domains as total hits 2,241",
-      "zh-TW": "Lithuania blacklists more illegal gambling domains as total hits 2,241",
-      "zh-CN": "Lithuania blacklists more illegal gambling domains as total hits 2,241"
+      "zh-CN": "立陶宛非法博彩黑名单扩至2,241个域名，持牌线上收入前九月增22%",
+      "zh-TW": "立陶宛非法博弈黑名單擴至2,241個網域，持牌線上收入前九月增22%"
     },
     "kicker": {
       "en": "LATEST",
@@ -1165,24 +1401,49 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "The Gaming Control Authority has asked internet service providers to block further unlicensed sites, as the country's licensed online market continues to grow.",
-      "zh-TW": "The Gaming Control Authority has asked internet service providers to block further unlicensed sites, as the country's licensed online market continues to grow.",
-      "zh-CN": "The Gaming Control Authority has asked internet service providers to block further unlicensed sites, as the country's licensed online market continues to grow."
+      "en": "Lithuania's gambling regulator has added more domains to its illegal online gambling blacklist, taking the total to 2,241, even as licensed online revenue rose about 22% in the first nine months of 2026.",
+      "zh-CN": "立陶宛博彩监管机构再将更多域名列入非法线上博彩黑名单，总数达2,241个；与此同时，持牌线上博彩收入在2026年前九个月同比增长约22%。",
+      "zh-TW": "立陶宛博弈監管機關再將更多網域列入非法線上博弈黑名單，總數達2,241個；與此同時，持牌線上博弈收入在2026年前九個月年增約22%。"
     },
     "body": {
       "en": [
-        "The Gaming Control Authority has asked internet service providers to block further unlicensed sites, as the country's licensed online market continues to grow.",
+        "Lithuania's illegal gambling blacklist now runs to 2,241 domains. The Gambling Control Authority, which sits under the Ministry of Finance, has added a further batch of sites to the list and ordered internet service providers to block access to the newly named domains. The regulator said its investigation found the sites were offering gambling in Lithuania without a licence, in breach of national rules, though it did not publish the operators' names or say how many domains were added this time.",
+        "## How the 2,241-domain list is enforced",
+        "Under Lithuania's Gambling Law, only companies holding the relevant licences and permits may run online gambling in the country; as of the end of September, 12 licensed gambling companies were operating. When illegal activity is identified, the authority can deploy two blocking tools at once: payment blocking, which cuts off the money flows, and DNS blocking, which stops the domains resolving for local users. Offending operators are placed on a public blacklist that is updated regularly, so each new batch extends an enforcement record that providers and payment firms can check against.",
+        "The authority also used the announcement to issue a broader warning, saying it \"strongly recommends\" that all online operators review any activity connected with Lithuania and make sure unlicensed services are not open to customers there. That wording matters for interpretation: the blacklist is not only a list of blocked addresses, it is also a signal to operators running grey-area traffic that the regulator is actively scanning for it, and that being added to the list can happen without the companies involved being named publicly.",
+        "## 78% of the market is online, led by category A slots",
+        "The enforcement push comes while the licensed market is growing quickly. Gross gaming revenue from licensed online gambling rose about 22% year on year in the first nine months of 2026, to nearly €179 million. Online accounted for 78% of a total market worth €229 million, which itself grew 14%. Within online, category A slot machines led the way, with revenue up 30% to €131.6 million — meaning a single product vertical generated well over half of all licensed online revenue, and roughly 57% of the entire Lithuanian gambling market by value.",
+        "Read together, the two sets of numbers describe the regulator's balancing act. A blacklist of 2,241 domains shows the scale of unlicensed supply still targeting Lithuanian players, while double-digit growth in the licensed segment suggests the legal channel is capturing more of that demand. The concentration in category A slots, however, also means market growth is leaning heavily on one product type, which is precisely the segment regulators tend to watch most closely when harm concerns rise.",
+        "## A player card planned for 2029, tighter rules debated now",
+        "Lawmakers are already looking beyond blocking. Amendments to the Gambling Law before the Seimas, Lithuania's parliament, would introduce a mandatory player card, currently expected to take effect on 1 January 2029. Earlier this month, the parliament's addiction prevention committee also called for a national gambling harm prevention plan. So while the blacklist handles the unlicensed fringe, the domestic debate is shifting toward how tightly the licensed market itself should be controlled — and the 22% online growth rate gives that debate a clear financial backdrop.",
         "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/offshore-gaming/lithuania-blacklists-more-illegal-gambling-domains-as-total-hits-2241/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
       ],
       "zh-TW": [
-        "The Gaming Control Authority has asked internet service providers to block further unlicensed sites, as the country's licensed online market continues to grow.",
+        "立陶宛的非法博弈黑名單，如今已累積到2,241個網域。財政部下屬的博弈管制局再把一批網站列入名單，並要求網際網路服務供應商封鎖這些新列名的網域。監管機關表示，調查發現這些網站未持有牌照，卻在立陶宛境內提供博弈服務，違反國家法規；不過機關並未公布相關業者的名稱，也沒有說明這次新增了多少個網域。",
+        "## 2,241個網域，靠支付與DNS雙重封鎖執行",
+        "依立陶宛《博弈法》，只有持有相關牌照與許可的公司，才能在當地經營線上博弈；截至今年9月底，市場上共有12家持牌博弈公司。一旦發現非法活動，監管機關可以同時動用兩種封鎖工具：一是支付封鎖，切斷資金往來；二是DNS封鎖，讓這些網域在當地用戶端無法解析。違規業者會被列入定期更新的公開黑名單，每新增一批，封鎖紀錄就再延長一截，供應商與支付業者也能對照查核。",
+        "監管機關同時藉這次公布發出更廣泛的警告，稱其「強烈建議」所有線上營運商檢視與立陶宛相關的活動，確保未持牌服務不向當地客戶開放。這句話的訊號意義不小：黑名單不只是封鎖地址的清單，也是在提醒經營灰色地帶流量的業者，當局正主動掃描這類活動，而且被列入名單時，業者名稱未必會被公開點名，封鎖卻照樣生效。",
+        "## 線上佔市場78%，A類遊戲機台貢獻逾半",
+        "這波執法動作，正值持牌市場快速成長之際。持牌線上博弈的總收入（GGR）在2026年前九個月年增約22%，來到近1.79億歐元；線上佔整體市場2.29億歐元的78%，而市場總額本身也成長了14%。線上產品中以A類遊戲機台領先，收入成長30%至1.316億歐元，換句話說，單一產品類別就貢獻了持牌線上收入的一半以上，約佔立陶宛整體博弈市場價值的57%。",
+        "把兩組數字放在一起看，正好呈現監管機關的兩難平衡。2,241個網域的黑名單，顯示仍有大量未持牌供給瞄準立陶宛玩家；持牌市場雙位數成長，則說明合法管道正吸納更多需求。然而收入高度集中在A類遊戲機台，也意味市場成長明顯押注單一產品，而這正是博弈危害疑慮升高時，監管機關通常盯得最緊的環節。這也是黑名單持續擴大之餘，判讀市場健康程度時值得對照觀察的一面。",
+        "## 玩家卡擬2029年上路，持牌管制同步收緊",
+        "議員的目光已不只放在封鎖上。國會（Seimas）審議中的《博弈法》修正案擬引入強制玩家卡，預計2029年1月1日上路；本月稍早，國會成癮預防委員會也呼籲制定全國博弈危害預防計畫。換言之，黑名單處理的是未持牌的外圍供給，國內辯論的焦點則逐漸轉向持牌市場本身該管多緊，而線上收入22%的成長速度，正是這場辯論最直接的財務背景。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/offshore-gaming/lithuania-blacklists-more-illegal-gambling-domains-as-total-hits-2241/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "The Gaming Control Authority has asked internet service providers to block further unlicensed sites, as the country's licensed online market continues to grow.",
+        "立陶宛的非法博彩黑名单，如今已累积到2,241个域名。财政部下属的博彩管制局再把一批网站列入名单，并要求互联网服务提供商封锁这些新列名的域名。监管机构表示，调查发现这些网站未持有牌照，却在立陶宛境内提供博彩服务，违反国家法规；不过机构并未公布相关运营商的名称，也没有说明这次新增了多少个域名。",
+        "## 2,241个域名，靠支付与DNS双重封锁执行",
+        "依照立陶宛《博彩法》，只有持有相关牌照与许可的公司，才能在当地经营线上博彩；截至今年9月底，市场上共有12家持牌博彩公司。一旦发现非法活动，监管机构可以同时动用两种封锁工具：一是支付封锁，切断资金往来；二是DNS封锁，让这些域名在当地用户端无法解析。违规运营商会被列入定期更新的公开黑名单，每新增一批，封锁记录就再延长一截，服务商与支付机构也能对照核查。",
+        "监管机构同时借这次公布发出更广泛的警告，称其“强烈建议”所有线上运营商检视与立陶宛相关的活动，确保未持牌服务不向当地客户开放。这句话的信号意义不小：黑名单不只是封锁地址的清单，也是在提醒经营灰色地带流量的运营商，当局正主动扫描这类活动，而且被列入名单时，运营商名称未必会被公开点名，封锁却照样生效。",
+        "## 线上占市场78%，A类游戏机台贡献逾半",
+        "这波执法动作，正值持牌市场快速增长之际。持牌线上博彩的总收入（GGR）在2026年前九个月同比增长约22%，来到近1.79亿欧元；线上占整体市场2.29亿欧元的78%，而市场总额本身也增长了14%。线上产品中以A类游戏机台领先，收入增长30%至1.316亿欧元，换句话说，单一产品类别就贡献了持牌线上收入的一半以上，约占立陶宛整体博彩市场价值的57%。",
+        "把两组数字放在一起看，正好呈现监管机构的两难平衡。2,241个域名的黑名单，显示仍有大量未持牌供给瞄准立陶宛玩家；持牌市场双位数增长，则说明合法渠道正吸纳更多需求。然而收入高度集中在A类游戏机台，也意味着市场增长明显押注单一产品，而这正是博彩危害疑虑升高时，监管机构通常盯得最紧的环节。",
+        "## 玩家卡拟2029年上路，持牌管制同步收紧",
+        "议员的目光已不只放在封锁上。国会（Seimas）审议中的《博彩法》修正案拟引入强制玩家卡，预计2029年1月1日上路；本月稍早，国会成瘾预防委员会也呼吁制定全国博彩危害预防计划。换言之，黑名单处理的是未持牌的外围供给，国内辩论的焦点则逐渐转向持牌市场本身该管多紧，而线上收入22%的增长速度，正是这场辩论最直接的财务背景。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/offshore-gaming/lithuania-blacklists-more-illegal-gambling-domains-as-total-hits-2241/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/28449013/"
   },
   {
     "slug": "austrian-operators-question-eu-compatibility-of-no-payment-no-licenc",
@@ -1190,9 +1451,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-23",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/5900186/pexels-photo-5900186.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/6077447/pexels-photo-6077447.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://igamingbusiness.com/legal-compliance/austrian-operators-question-eu-compatibility-of-no-payment-no-licence-rule/",
     "sourceName": "iGaming Business",
@@ -1201,8 +1462,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Austrian operators question EU compatibility of “no payment, no licence” rule",
-      "zh-TW": "Austrian operators question EU compatibility of “no payment, no licence” rule",
-      "zh-CN": "Austrian operators question EU compatibility of “no payment, no licence” rule"
+      "zh-CN": "奥地利“不付款、没牌照”惹议，运营商质疑是否符合欧盟法",
+      "zh-TW": "奧地利「不付款、沒牌照」惹議，營運商質疑是否符合歐盟法"
     },
     "kicker": {
       "en": "LATEST",
@@ -1210,24 +1471,49 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Unpaid player judgments could keep operators out of Austria's new online market.",
-      "zh-TW": "Unpaid player judgments could keep operators out of Austria's new online market.",
-      "zh-CN": "Unpaid player judgments could keep operators out of Austria's new online market."
+      "en": "Austria's online operators' association is questioning whether a key condition of the new licensing regime — proving Austrian court judgments can be enforced in an applicant's home country — is compatible with EU law.",
+      "zh-CN": "奥地利线上博彩运营商协会质疑新牌照制度的关键条件是否符合欧盟法：申请者须证明奥地利法院判决能在其母国执行，设在马耳他的运营商首当其冲。",
+      "zh-TW": "奧地利線上博弈營運商協會質疑新牌照制度的關鍵條件是否符合歐盟法：申請者須證明奧地利法院判決能在其母國執行，設在馬爾他的業者首當其衝。"
     },
     "body": {
       "en": [
-        "Unpaid player judgments could keep operators out of Austria's new online market.",
+        "Austria is opening its online gambling market, but one condition attached to the new licences is already being challenged on European grounds. The Austrian online operators' association OVWG has questioned whether a key requirement of the new regime is compatible with EU law: applicants must demonstrate that Austrian court judgments can be enforced in their home country. The association says the rule raises questions of proportionality, equal treatment and EU-law compatibility, particularly for operators based in Malta, and that it deserves further legal clarification.",
+        "## What does \"no payment, no licence\" actually require?",
+        "The label comes from Hermann Pamminger, secretary general of the European Casino Association, who wrote on LinkedIn on 22 December that this was \"Austria's answer to Malta's Bill 55: no payment, no licence\", stressing it was his personal view. Pamminger also works for Casinos Austria-Austrian Lotteries, whose win2day brand held Austria's only online licence before the market opening. He was responding to an analysis in Der Standard by lawyer Oliver Peschel, who represents players suing unlicensed operators.",
+        "Under section 14(2a) of the reformed Gambling Act, anyone who previously offered online gambling in Austria without a licence must pay every final judgment awarded to players by Austrian civil courts before a licence can be granted, and applicants must declare this under oath. The obligation covers the whole corporate group through to the ultimate beneficial owner, and it follows the brand even if a different company uses it. The regulator will publish the list of applicants so players can report unpaid judgments. In Peschel's reading, the requirement that judgments be enforceable abroad effectively rules out a Malta base.",
+        "## Where the two sides disagree: proportionality or player protection?",
+        "The operators' side frames the condition as a market-access barrier dressed as consumer protection: if a Malta-based company cannot show Austrian judgments are enforceable at home, it is excluded regardless of its compliance record elsewhere. The other side sees the same rule as closing a long-standing enforcement gap, in which players won Austrian court cases against unlicensed operators but struggled to collect. The finance ministry estimates around 20,000 players could benefit, which gives the government a concrete constituency for keeping the condition in place.",
+        "OVWG president Simon Priglinger-Simader struck a careful tone, saying the association strongly welcomes Austria's historic introduction of an open licensing system and that applicants must comply with the rules, while adding it is too early to predict how many companies will apply in 2027. Market strategy expert Franziska Leimlehner added a separate caution: an unlimited number of licences does not necessarily produce a highly competitive market, so the eventual shape of competition remains an open question.",
+        "## The Bill 55 backdrop and the 2027 timetable",
+        "The dispute sits inside a wider European standoff over Malta's Bill 55. The European Commission opened infringement proceedings over the Maltese law in June 2025; on 19 November the Court of Justice of the EU declined to rule on whether it complies with EU law; and on 26 October Malta's Court of Appeal referred seven questions to the EU court in a case brought by an Austrian player against TSG Interactive Gaming Europe, the company behind PokerStars. Austria's Federal Council approved the reform on 16 December, with publication in the Federal Law Gazette still pending. Licences can be issued from 1 January 2027 and take effect on 1 October, while operators without an Austrian licence must stop serving Austrian players by the end of this year to remain eligible to apply — a deadline that makes the legal argument over \"no payment, no licence\" anything but academic.",
         "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/legal-compliance/austrian-operators-question-eu-compatibility-of-no-payment-no-licence-rule/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
       ],
       "zh-TW": [
-        "Unpaid player judgments could keep operators out of Austria's new online market.",
+        "奧地利正要開放線上博弈市場，但新牌照附帶的一項條件，已經先在歐洲法層面遭到挑戰。奧地利線上博弈營運商協會OVWG質疑，新制度的關鍵要求是否符合歐盟法：申請者必須證明，奧地利法院的判決能在其母國被執行。協會認為，這項規定引發比例原則、平等待遇與歐盟法相容性的疑問，對設在馬爾他的營運商影響尤其明顯，值得進一步法律釐清。",
+        "## 「不付款、沒牌照」到底要求什麼？",
+        "這個說法來自歐洲賭場協會秘書長Hermann Pamminger。他12月22日在LinkedIn寫道，這是「奧地利對馬爾他Bill 55的回應：不付款、沒牌照」，並強調是個人觀點。Pamminger同時任職於Casinos Austria-Austrian Lotteries，其win2day品牌在市場開放前持有奧地利唯一的線上牌照。他這番話，是回應律師Oliver Peschel在Der Standard發表的分析；Peschel代表的是起訴未持牌營運商的玩家一方。",
+        "依改革後《博弈法》第14條第2a項，曾未持牌在奧地利經營線上博弈者，必須先付清奧地利民事法院判給玩家的每一筆確定判決，才能取得牌照，申請者並須就此宣誓聲明。這項義務涵蓋整個企業集團、延伸至最終受益所有人，而且跟著品牌走，即使品牌換了公司使用也一樣。監管機關將公布申請者名單，讓玩家通報未付的判決。Peschel認為，要求判決能在境外執行，實際效果就是排除以馬爾他為基地的業者。",
+        "## 爭點在哪：比例原則，還是玩家保護？",
+        "營運商一方的看法是，這項條件表面上是消費者保護，實質卻是市場准入門檻：設在馬爾他的公司若無法證明奧地利判決能在母國執行，無論它在其他市場的合規紀錄如何，都會被擋在門外。另一方則把同一條規定看成補上長期存在的執行缺口——過去玩家在奧地利法院告贏未持牌業者，卻難以實際拿到錢。財政部估計約有2萬名玩家可因此受惠，這也讓政府有具體理由把條件保留下來。",
+        "OVWG會長Simon Priglinger-Simader的措辭相當謹慎：協會強烈歡迎奧地利歷史性引入開放牌照制度，申請者也須遵守法規，但現在預測2027年會有多少家公司申請，還言之過早。市場策略專家Franziska Leimlehner則提出另一層提醒：牌照數量不設上限，不必然帶來高度競爭的市場，最終競爭格局如何，仍是未定之數。",
+        "## Bill 55的歐洲僵局，與2027年時程",
+        "這場爭議的背景，是圍繞馬爾他Bill 55的歐洲僵局。歐盟執委會已在2025年6月就該法啟動侵權程序；11月19日，歐洲法院拒絕裁定該法是否符合歐盟法；10月26日，馬爾他上訴法院則在一名奧地利玩家訴TSG Interactive Gaming Europe（PokerStars背後公司）的案件中，向歐洲法院提出七個問題。奧地利聯邦參議院已在12月16日批准改革，待聯邦法律公報公布。牌照自2027年1月1日起可核發、10月1日生效；未持奧地利牌照的業者，則須在今年年底前停止服務奧地利玩家，才符合申請資格——這個期限，讓「不付款、沒牌照」的法律爭論一點也不只是學術問題。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/legal-compliance/austrian-operators-question-eu-compatibility-of-no-payment-no-licence-rule/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Unpaid player judgments could keep operators out of Austria's new online market.",
+        "奥地利正要开放线上博彩市场，但新牌照附带的一项条件，已经先在欧洲法层面遭到挑战。奥地利线上博彩运营商协会OVWG质疑，新制度的关键要求是否符合欧盟法：申请者必须证明，奥地利法院的判决能在其母国被执行。协会认为，这项规定引发比例原则、平等待遇与欧盟法相容性的疑问，对设在马耳他的运营商影响尤其明显，值得进一步法律澄清。",
+        "## “不付款、没牌照”到底要求什么？",
+        "这个说法来自欧洲赌场协会秘书长Hermann Pamminger。他12月22日在LinkedIn写道，这是“奥地利对马耳他Bill 55的回应：不付款、没牌照”，并强调是个人观点。Pamminger同时任职于Casinos Austria-Austrian Lotteries，其win2day品牌在市场开放前持有奥地利唯一的线上牌照。他这番话，是回应律师Oliver Peschel在Der Standard发表的分析；Peschel代表的是起诉未持牌运营商的玩家一方。",
+        "依照改革后《博彩法》第14条第2a项，曾未持牌在奥地利经营线上博彩者，必须先付清奥地利民事法院判给玩家的每一笔确定判决，才能取得牌照，申请者并须就此宣誓声明。这项义务涵盖整个企业集团、延伸至最终受益所有人，而且跟着品牌走，即使品牌换了公司使用也一样。监管机构将公布申请者名单，让玩家通报未付的判决。Peschel认为，要求判决能在境外执行，实际效果就是排除以马耳他为基地的运营商。",
+        "## 争点在哪：比例原则，还是玩家保护？",
+        "运营商一方的看法是，这项条件表面上是消费者保护，实质却是市场准入门槛：设在马耳他的公司若无法证明奥地利判决能在母国执行，无论它在其他市场的合规记录如何，都会被挡在门外。另一方则把同一条规定看成补上长期存在的执行缺口——过去玩家在奥地利法院告赢未持牌运营商，却难以实际拿到钱。财政部估计约有2万名玩家可因此受益，这也让政府有具体理由把条件保留下来。",
+        "OVWG会长Simon Priglinger-Simader的措辞相当谨慎：协会强烈欢迎奥地利历史性引入开放牌照制度，申请者也须遵守法规，但现在预测2027年会有多少家公司申请，还言之过早。市场策略专家Franziska Leimlehner则提出另一层提醒：牌照数量不设上限，不必然带来高度竞争的市场，最终竞争格局如何，仍是未定之数。",
+        "## Bill 55的欧洲僵局，与2027年时程",
+        "这场争议的背景，是围绕马耳他Bill 55的欧洲僵局。欧盟委员会已在2025年6月就该法启动侵权程序；11月19日，欧洲法院拒绝裁定该法是否符合欧盟法；10月26日，马耳他上诉法院则在一名奥地利玩家诉TSG Interactive Gaming Europe（PokerStars背后公司）的案件中，向欧洲法院提出七个问题。奥地利联邦参议院已在12月16日批准改革，待联邦法律公报公布。牌照自2027年1月1日起可核发、10月1日生效；未持奥地利牌照的运营商，则须在今年年底前停止服务奥地利玩家，才符合申请资格——这个期限，让“不付款、没牌照”的法律争论一点也不只是学术问题。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/legal-compliance/austrian-operators-question-eu-compatibility-of-no-payment-no-licence-rule/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/6077447/"
   },
   {
     "slug": "italy-locks-gambling-reforms-into-draft-2027-budget",
