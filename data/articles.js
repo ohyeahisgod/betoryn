@@ -780,6 +780,276 @@ window.ARTICLES_DATA = [
     "imageCredit": "https://www.pexels.com/photo/person-using-a-blue-calculator-5900186/"
   },
   {
+    "slug": "how-are-bookies-celebrating-christmas-coral-gets-festive-while-paddy",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-24",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/13179775/pexels-photo-13179775.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/marketing/2026/12/24/paddy-power-betway-coral-christmas/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "How are bookies celebrating Christmas? Coral gets festive while Paddy Power and Betway go to the darts",
+      "zh-TW": "How are bookies celebrating Christmas? Coral gets festive while Paddy Power and Betway go to the darts",
+      "zh-CN": "How are bookies celebrating Christmas? Coral gets festive while Paddy Power and Betway go to the darts"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "The festive season is always a busy one for marketers. But while for most customer facing businesses advertising focuses on products as gifts, for the betting industry the sporting calendar is the main focus. In the UK, Boxing Day football and horse racing...",
+      "zh-TW": "The festive season is always a busy one for marketers. But while for most customer facing businesses advertising focuses on products as gifts, for the betting industry the sporting calendar is the main focus. In the UK, Boxing Day football and horse racing...",
+      "zh-CN": "The festive season is always a busy one for marketers. But while for most customer facing businesses advertising focuses on products as gifts, for the betting industry the sporting calendar is the main focus. In the UK, Boxing Day football and horse racing..."
+    },
+    "body": {
+      "en": [
+        "The festive season is always a busy one for marketers. But while for most customer facing businesses advertising focuses on products as gifts, for the betting industry the sporting calendar is the main focus. In the UK, Boxing Day football and horse racing and the weeks-long action of the World Darts Championship (WDC) provide a […]",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/marketing/2026/12/24/paddy-power-betway-coral-christmas/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "The festive season is always a busy one for marketers. But while for most customer facing businesses advertising focuses on products as gifts, for the betting industry the sporting calendar is the main focus. In the UK, Boxing Day football and horse racing and the weeks-long action of the World Darts Championship (WDC) provide a […]",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/marketing/2026/12/24/paddy-power-betway-coral-christmas/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "The festive season is always a busy one for marketers. But while for most customer facing businesses advertising focuses on products as gifts, for the betting industry the sporting calendar is the main focus. In the UK, Boxing Day football and horse racing and the weeks-long action of the World Darts Championship (WDC) provide a […]",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/marketing/2026/12/24/paddy-power-betway-coral-christmas/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "who-will-be-football-s-winners-and-losers-in-2027-bbc-sport-predicti",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-24",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Who will be football's winners and losers in 2027? BBC Sport predictions",
+      "zh-TW": "Who will be football's winners and losers in 2027? BBC Sport predictions",
+      "zh-CN": "Who will be football's winners and losers in 2027? BBC Sport predictions"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup.",
+      "zh-TW": "BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup.",
+      "zh-CN": "BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup."
+    },
+    "body": {
+      "en": [
+        "BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "briton-cameron-outpoints-mayer-in-enthralling-title-rematch",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-24",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/6248959/pexels-photo-6248959.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/boxing/articles/cmdxxvdy1l2vo",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Briton Cameron outpoints Mayer in enthralling title rematch",
+      "zh-TW": "Briton Cameron outpoints Mayer in enthralling title rematch",
+      "zh-CN": "Briton Cameron outpoints Mayer in enthralling title rematch"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Britain's Chantelle Cameron outpoints American rival Mikaela Mayer for a second time in an enthralling contest in Dubai to retain her unified light-middleweight world titles.",
+      "zh-TW": "Britain's Chantelle Cameron outpoints American rival Mikaela Mayer for a second time in an enthralling contest in Dubai to retain her unified light-middleweight world titles.",
+      "zh-CN": "Britain's Chantelle Cameron outpoints American rival Mikaela Mayer for a second time in an enthralling contest in Dubai to retain her unified light-middleweight world titles."
+    },
+    "body": {
+      "en": [
+        "Britain's Chantelle Cameron outpoints American rival Mikaela Mayer for a second time in an enthralling contest in Dubai to retain her unified light-middleweight world titles.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/boxing/articles/cmdxxvdy1l2vo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Britain's Chantelle Cameron outpoints American rival Mikaela Mayer for a second time in an enthralling contest in Dubai to retain her unified light-middleweight world titles.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/boxing/articles/cmdxxvdy1l2vo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Britain's Chantelle Cameron outpoints American rival Mikaela Mayer for a second time in an enthralling contest in Dubai to retain her unified light-middleweight world titles.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/boxing/articles/cmdxxvdy1l2vo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "paul-knocked-out-before-farcical-ksi-confrontation",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-24",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/7821937/pexels-photo-7821937.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/boxing/articles/cq4gg74kz9eyo",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Paul knocked out before farcical KSI confrontation",
+      "zh-TW": "Paul knocked out before farcical KSI confrontation",
+      "zh-CN": "Paul knocked out before farcical KSI confrontation"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Jake Paul is knocked out by former kickboxing world champion Cedric Doumbe before squaring up to fellow YouTuber KSI on a farcical night in Dubai.",
+      "zh-TW": "Jake Paul is knocked out by former kickboxing world champion Cedric Doumbe before squaring up to fellow YouTuber KSI on a farcical night in Dubai.",
+      "zh-CN": "Jake Paul is knocked out by former kickboxing world champion Cedric Doumbe before squaring up to fellow YouTuber KSI on a farcical night in Dubai."
+    },
+    "body": {
+      "en": [
+        "Jake Paul is knocked out by former kickboxing world champion Cedric Doumbe before squaring up to fellow YouTuber KSI on a farcical night in Dubai.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/boxing/articles/cq4gg74kz9eyo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Jake Paul is knocked out by former kickboxing world champion Cedric Doumbe before squaring up to fellow YouTuber KSI on a farcical night in Dubai.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/boxing/articles/cq4gg74kz9eyo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Jake Paul is knocked out by former kickboxing world champion Cedric Doumbe before squaring up to fellow YouTuber KSI on a farcical night in Dubai.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/boxing/articles/cq4gg74kz9eyo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "kingfin-case-study-how-a-telegram-funnel-generated-116k-in-revenue-a",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-24",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/6507967/pexels-photo-6507967.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://focusgn.com/kingfin-case-study-how-a-telegram-funnel-generated-116k-in-revenue-at-117-roi-in-africa",
+    "sourceName": "Focus Gaming News",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Kingfin case study: How a Telegram funnel generated $116k in revenue at 117% ROI in Africa",
+      "zh-TW": "Kingfin case study: How a Telegram funnel generated $116k in revenue at 117% ROI in Africa",
+      "zh-CN": "Kingfin case study: How a Telegram funnel generated $116k in revenue at 117% ROI in Africa"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "From Traffic Acquisition to Building an Ecosystem In the trading vertical, there are several points between a click, registration, and the deposit where affiliates risk losing potential customers. This is especially important when working with a Revenue Share...",
+      "zh-TW": "From Traffic Acquisition to Building an Ecosystem In the trading vertical, there are several points between a click, registration, and the deposit where affiliates risk losing potential customers. This is especially important when working with a Revenue Share...",
+      "zh-CN": "From Traffic Acquisition to Building an Ecosystem In the trading vertical, there are several points between a click, registration, and the deposit where affiliates risk losing potential customers. This is especially important when working with a Revenue Share..."
+    },
+    "body": {
+      "en": [
+        "From Traffic Acquisition to Building an Ecosystem In the trading vertical, there are several points between a click, registration, and the deposit where affiliates risk losing potential customers. This is especially important when working with a Revenue Share model, where earnings depend on ongoing activity on the platform. In this latest Kingfin case study, the...",
+        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/kingfin-case-study-how-a-telegram-funnel-generated-116k-in-revenue-at-117-roi-in-africa\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "From Traffic Acquisition to Building an Ecosystem In the trading vertical, there are several points between a click, registration, and the deposit where affiliates risk losing potential customers. This is especially important when working with a Revenue Share model, where earnings depend on ongoing activity on the platform. In this latest Kingfin case study, the...",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/kingfin-case-study-how-a-telegram-funnel-generated-116k-in-revenue-at-117-roi-in-africa\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "From Traffic Acquisition to Building an Ecosystem In the trading vertical, there are several points between a click, registration, and the deposit where affiliates risk losing potential customers. This is especially important when working with a Revenue Share model, where earnings depend on ongoing activity on the platform. In this latest Kingfin case study, the...",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/kingfin-case-study-how-a-telegram-funnel-generated-116k-in-revenue-at-117-roi-in-africa\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "holiday-traffic-how-player-behaviour-changes-provider-and-operator-p",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-24",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/7821761/pexels-photo-7821761.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://focusgn.com/holiday-traffic-how-player-behaviour-changes-provider-and-operator-perspectives",
+    "sourceName": "Focus Gaming News",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Holiday traffic: How player behaviour changes – Provider and operator perspectives",
+      "zh-TW": "Holiday traffic: How player behaviour changes – Provider and operator perspectives",
+      "zh-CN": "Holiday traffic: How player behaviour changes – Provider and operator perspectives"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Press release.- December and the first few weeks of January stand out in the iGaming calendar. Operators launch holiday campaigns, themed categories appear in casino lobbies, and promotional calendars fill up. Alex, Chief Business Development Officer at Royal...",
+      "zh-TW": "Press release.- December and the first few weeks of January stand out in the iGaming calendar. Operators launch holiday campaigns, themed categories appear in casino lobbies, and promotional calendars fill up. Alex, Chief Business Development Officer at Royal...",
+      "zh-CN": "Press release.- December and the first few weeks of January stand out in the iGaming calendar. Operators launch holiday campaigns, themed categories appear in casino lobbies, and promotional calendars fill up. Alex, Chief Business Development Officer at Royal..."
+    },
+    "body": {
+      "en": [
+        "Press release.- December and the first few weeks of January stand out in the iGaming calendar. Operators launch holiday campaigns, themed categories appear in casino lobbies, and promotional calendars fill up. Alex, Chief Business Development Officer at Royal Partners, and Olga Hlukhouskaya, Business Development Director at 1spin4win, share their insights into how player behaviour changes...",
+        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/holiday-traffic-how-player-behaviour-changes-provider-and-operator-perspectives\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Press release.- December and the first few weeks of January stand out in the iGaming calendar. Operators launch holiday campaigns, themed categories appear in casino lobbies, and promotional calendars fill up. Alex, Chief Business Development Officer at Royal Partners, and Olga Hlukhouskaya, Business Development Director at 1spin4win, share their insights into how player behaviour changes...",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/holiday-traffic-how-player-behaviour-changes-provider-and-operator-perspectives\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Press release.- December and the first few weeks of January stand out in the iGaming calendar. Operators launch holiday campaigns, themed categories appear in casino lobbies, and promotional calendars fill up. Alex, Chief Business Development Officer at Royal Partners, and Olga Hlukhouskaya, Business Development Director at 1spin4win, share their insights into how player behaviour changes...",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/holiday-traffic-how-player-behaviour-changes-provider-and-operator-perspectives\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
     "slug": "bookies-corner-bumper-boxing-day-of-premier-league-action-approaches",
     "category": "sports-betting",
     "featured": false,
