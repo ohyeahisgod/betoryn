@@ -785,9 +785,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-24",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/13179775/pexels-photo-13179775.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/257909/pexels-photo-257909.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://sbcnews.co.uk/marketing/2026/12/24/paddy-power-betway-coral-christmas/",
     "sourceName": "SBC News",
@@ -796,8 +796,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "How are bookies celebrating Christmas? Coral gets festive while Paddy Power and Betway go to the darts",
-      "zh-TW": "How are bookies celebrating Christmas? Coral gets festive while Paddy Power and Betway go to the darts",
-      "zh-CN": "How are bookies celebrating Christmas? Coral gets festive while Paddy Power and Betway go to the darts"
+      "zh-TW": "莊家怎樣過聖誕？Coral 玩《終極警探》賽馬梗，Paddy Power 與 Betway 進駐飛鏢場",
+      "zh-CN": "庄家怎样过圣诞？Coral 玩《虎胆龙威》赛马梗，Paddy Power 与 Betway 进驻飞镖场"
     },
     "kicker": {
       "en": "LATEST",
@@ -805,24 +805,49 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "The festive season is always a busy one for marketers. But while for most customer facing businesses advertising focuses on products as gifts, for the betting industry the sporting calendar is the main focus. In the UK, Boxing Day football and horse racing...",
-      "zh-TW": "The festive season is always a busy one for marketers. But while for most customer facing businesses advertising focuses on products as gifts, for the betting industry the sporting calendar is the main focus. In the UK, Boxing Day football and horse racing...",
-      "zh-CN": "The festive season is always a busy one for marketers. But while for most customer facing businesses advertising focuses on products as gifts, for the betting industry the sporting calendar is the main focus. In the UK, Boxing Day football and horse racing..."
+      "en": "Britain's festive betting calendar splits three ways this year: Coral borrows a Christmas-film argument for the racing, Paddy Power turns every 180 into charity money, Betway borrows the loudest voice in darts, and the National Lottery sells the oldest Christmas wish of all.",
+      "zh-TW": "英國今年的聖誕博彩行事曆分成幾條線：Coral 借聖誕電影之爭替賽馬造勢，Paddy Power 把每一次一八零分變成慈善捐款，Betway 請來飛鏢場最響亮的聲音，國家彩票則賣最老派的聖誕願望。",
+      "zh-CN": "英国今年的圣诞博彩日历分成几条线：Coral 借圣诞电影之争替赛马造势，Paddy Power 把每一次一八零分变成慈善捐款，Betway 请来飞镖场最响亮的声音，国家彩票则卖最老派的圣诞愿望。"
     },
     "body": {
       "en": [
-        "The festive season is always a busy one for marketers. But while for most customer facing businesses advertising focuses on products as gifts, for the betting industry the sporting calendar is the main focus. In the UK, Boxing Day football and horse racing and the weeks-long action of the World Darts Championship (WDC) provide a […]",
+        "Is Die Hard a Christmas film? The argument returns every December, and this year Coral has planted its flag firmly on the yes side — then handed the film's most famous catchphrase to a racecourse. For most shops, Christmas advertising means selling gifts. For British bookmakers, the season is a fixture list: Boxing Day football and racing, and a World Darts Championship running for weeks either side of the holiday. Each brand has picked its corner of that calendar.",
+        "## Coral's Yippee Ki-Neigh and the Festive Four",
+        "Coral's campaign, Yippee Ki-Neigh, is a spoof built around champion jockey Sean Bowen, his brother James, and trainers Joe Tizzard and Brendan Powell, filmed at Newbury Racecourse and restaging scenes inspired by the Bruce Willis action classic. Entain's Simon Clare called it an ambitious idea, produced entirely in-house. The joke has a job to do: it promotes the inaugural Festive Four, four days of televised racing from 26 to 29 December — Kempton Park's Christmas Festival on the 26th and 27th, sponsored by sister brand Ladbrokes, the Coral Welsh Grand National at Chepstow on the 28th, and the Coral Challow Hurdle at Newbury on the 29th. The spoof is the wrapping; the programme is the present.",
+        "## Paddy Power's 180s, counted in pounds for charity",
+        "If racing owns Boxing Day, darts owns the whole stretch. This year's World Darts Championship began on 11 December, runs to a final on 3 January, and has defending champion Luke Littler as favourite. Paddy Power has partnered the event since 2025, arriving with a multi-million-pound charity partnership with Prostate Cancer UK, and its Big 180 mechanic turns the tournament's signature score into donations. By day 13, the count had reached 703 maximums and £703,000 pledged. Every roar from the Alexandra Palace crowd doubles as a running total that updates itself nightly.",
+        "## Betway borrows Russ Bray's roar",
+        "Paddy Power may hold the sponsorship, but Betway has found a way into the same room: Russ Bray, the referee whose bellowed call of 180 is part of the championship's soundtrack. In Betway's festive film, Bray coaches football pundit Jason Cundy through delivering the announcement properly. The clip is the Christmas edition of Clubhouse, launched earlier in 2026 with Thierry Henry after Betway's £20 million Manchester United sponsorship deal. The sponsor buys the stage; the challenger borrows the voice everyone knows.",
+        "## Allwyn and the lottery's Christmas wish",
+        "The fourth route belongs to Allwyn, operator of the National Lottery, whose This Christmas It Could Be You campaign runs from 7 November into early January as part of its wider Amazing Things Happen When You Believe platform. Steve Parkinson called it the lottery's biggest Christmas campaign yet, the first to bring the whole portfolio under one festive banner. Scratchcards make natural stocking gifts, and lottery funding for charities carries extra weight in a season of giving. Together, the four campaigns map the British Christmas: racing sells the days after the 25th, darts the nights around it, the lottery the hope that the new year starts differently. The Die Hard debate, at least, Coral has settled for its own purposes.",
         "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/marketing/2026/12/24/paddy-power-betway-coral-christmas/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
       ],
       "zh-TW": [
-        "The festive season is always a busy one for marketers. But while for most customer facing businesses advertising focuses on products as gifts, for the betting industry the sporting calendar is the main focus. In the UK, Boxing Day football and horse racing and the weeks-long action of the World Darts Championship (WDC) provide a […]",
+        "《終極警探》到底算不算聖誕電影？這個爭論每年十二月重演，Coral 今年直接選邊站，把片中最有名的台詞搬進馬場。對多數商家來說，聖誕廣告賣的是禮物；對英國莊家來說，這段日子是一張賽程表：拆禮物日的足球與賽馬，還有橫跨假期數週的世界飛鏢錦標賽。每個品牌各佔一角。",
+        "## Coral 的「Yippee Ki-Neigh」與聖誕四日賽",
+        "Coral 的廣告名叫「Yippee Ki-Neigh」，把主角的招牌台詞改成馬嘶諧音，找來冠軍騎師 Sean Bowen、他的弟弟 James，以及練馬師 Joe Tizzard 與 Brendan Powell，在 Newbury 馬場重演向這部動作經典致敬的場面。Entain 的 Simon Clare 說這是個大膽想法，影片全由內部製作。笑點背後有正事：推廣首屆「Festive Four」聖誕四日賽，十二月二十六日至二十九日電視轉播，涵蓋二十六、二十七日在 Kempton Park 由同集團 Ladbrokes 冠名的聖誕賽馬節，二十八日在 Chepstow 的 Coral 威爾斯大賽，以及二十九日在 Newbury 的 Coral Challow 跳欄賽。戲仿是包裝紙，賽程才是禮物。",
+        "## Paddy Power 的一八零分，逐分換成善款",
+        "拆禮物日屬於賽馬，整個假期屬於飛鏢。今年世界飛鏢錦標賽十二月十一日開打，決賽排在一月三日，衛冕冠軍 Luke Littler 是大熱門。Paddy Power 自二零二五年起成為賽事夥伴，進場時就帶著與 Prostate Cancer UK 的數百萬英鎊慈善合作，其「Big 180」機制把這項運動最具代表性的滿分，逐次換算成捐款。到第十三個比賽日，累計已打出七百零三次一八零分，承諾捐款達七十萬三千英鎊。Alexandra Palace 每一次歡呼，同時都是一個每晚自動更新的總數。",
+        "## Betway 借用 Russ Bray 的招牌吼聲",
+        "冠名在 Paddy Power 手上，Betway 卻找到進同一間房的方法：請來裁判 Russ Bray，他那聲拉長的一八零分宣讀，早已是錦標賽聲景的一部分。在 Betway 的聖誕影片裡，Bray 親自指導足球評論員 Jason Cundy 如何正確吼出那一聲。這是 Betway 今年稍早推出的 Clubhouse 系列聖誕版，首支廣告由 Thierry Henry 主演，緊接其與曼聯二千萬英鎊的贊助協議。冠名商買下舞台，挑戰者借走全場都認得的聲音。",
+        "## Allwyn 與彩票的聖誕願望",
+        "第四條路線屬於國家彩票營運商 Allwyn。其「This Christmas It Could Be You」活動由十一月七日跑到一月初，是更大型的「Amazing Things Happen When You Believe」平台一部分。Steve Parkinson 表示，這是彩票歷來最大型的聖誕活動，第一次把整個產品組合放進同一節日主題。刮刮卡適合塞進聖誕襪，彩票為慈善機構帶來的資金，在這個季節更有份量。四個活動拼出英國聖誕版圖：賽馬賣二十五日之後那幾天，飛鏢賣假期前後的夜晚，彩票賣新一年可能不一樣的想像。至少《終極警探》之爭，Coral 已替自己下了結論。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/marketing/2026/12/24/paddy-power-betway-coral-christmas/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "The festive season is always a busy one for marketers. But while for most customer facing businesses advertising focuses on products as gifts, for the betting industry the sporting calendar is the main focus. In the UK, Boxing Day football and horse racing and the weeks-long action of the World Darts Championship (WDC) provide a […]",
+        "《虎胆龙威》到底算不算圣诞电影？这个争论每年十二月重演，Coral 今年直接选边站，把片中最有名的台词搬进马场。对多数商家来说，圣诞广告卖的是礼物；对英国庄家来说，这段日子是一张赛程表：节礼日的足球与赛马，还有横跨假期数周的世界飞镖锦标赛。每个品牌各占一角。",
+        "## Coral 的「Yippee Ki-Neigh」与圣诞四日赛",
+        "Coral 的广告名叫「Yippee Ki-Neigh」，把主角的招牌台词改成马嘶谐音，找来冠军骑师 Sean Bowen、他的弟弟 James，以及练马师 Joe Tizzard 与 Brendan Powell，在 Newbury 马场重演向这部动作经典致敬的场面。Entain 的 Simon Clare 说这是个大胆想法，影片全由内部制作。笑点背后有正事：推广首届「Festive Four」圣诞四日赛，十二月二十六日至二十九日电视转播，涵盖二十六、二十七日在 Kempton Park 由同集团 Ladbrokes 冠名的圣诞赛马节，二十八日在 Chepstow 的 Coral 威尔士大赛，以及二十九日在 Newbury 的 Coral Challow 跳栏赛。戏仿是包装纸，赛程才是礼物。",
+        "## Paddy Power 的一八零分，逐分换成善款",
+        "节礼日属于赛马，整个假期属于飞镖。今年世界飞镖锦标赛十二月十一日开打，决赛排在一月三日，卫冕冠军 Luke Littler 是大热门。Paddy Power 自二零二五年起成为赛事伙伴，进场时就带着与 Prostate Cancer UK 的数百万英镑慈善合作，其「Big 180」机制把这项运动最具代表性的满分，逐次换算成捐款。到第十三个比赛日，累计已打出七百零三次一八零分，承诺捐款达七十万三千英镑。Alexandra Palace 每一次欢呼，同时都是一个每晚自动更新的总数。",
+        "## Betway 借用 Russ Bray 的招牌吼声",
+        "冠名在 Paddy Power 手上，Betway 却找到进同一间房的方法：请来裁判 Russ Bray，他那声拉长的一八零分宣读，早已是锦标赛声景的一部分。在 Betway 的圣诞影片里，Bray 亲自指导足球评论员 Jason Cundy 如何正确吼出那一声。这是 Betway 今年稍早推出的 Clubhouse 系列圣诞版，首支广告由 Thierry Henry 主演，紧接其与曼联二千万英镑的赞助协议。冠名商买下舞台，挑战者借走全场都认得的声音。",
+        "## Allwyn 与彩票的圣诞愿望",
+        "第四条路线属于国家彩票运营商 Allwyn。其「This Christmas It Could Be You」活动由十一月七日跑到一月初，是更大型的「Amazing Things Happen When You Believe」平台一部分。Steve Parkinson 表示，这是彩票历来最大型的圣诞活动，第一次把整个产品组合放进同一节日主题。刮刮卡适合塞进圣诞袜，彩票为慈善机构带来的资金，在这个季节更有分量。四个活动拼出英国圣诞版图：赛马卖二十五日之后那几天，飞镖卖假期前后的夜晚，彩票卖新一年可能不一样的想象。至少《虎胆龙威》之争，Coral 已替自己下了结论。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/marketing/2026/12/24/paddy-power-betway-coral-christmas/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/257909/"
   },
   {
     "slug": "who-will-be-football-s-winners-and-losers-in-2027-bbc-sport-predicti",
@@ -830,9 +855,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-24",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/3448250/pexels-photo-3448250.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo",
     "sourceName": "BBC Sport",
@@ -840,9 +865,9 @@ window.ARTICLES_DATA = [
       "sports-betting"
     ],
     "title": {
-      "en": "Who will be football's winners and losers in 2027? BBC Sport predictions",
-      "zh-TW": "Who will be football's winners and losers in 2027? BBC Sport predictions",
-      "zh-CN": "Who will be football's winners and losers in 2027? BBC Sport predictions"
+      "en": "Who will be football's winners and losers in 2027? The predictions",
+      "zh-TW": "二零二七年足球贏家與輸家預測：冠軍有共識，其餘全是分歧",
+      "zh-CN": "二零二七年足球赢家与输家预测：冠军有共识，其余全是分歧"
     },
     "kicker": {
       "en": "LATEST",
@@ -850,24 +875,49 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup.",
-      "zh-TW": "BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup.",
-      "zh-CN": "BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup."
+      "en": "A panel of football reporters agrees completely on two champions for 2027 — Arsenal and Chelsea in the WSL — and on almost nothing else, from the rest of the top four to relegation, Europe and the Women's World Cup, with a possible Manchester City punishment hanging over the lot.",
+      "zh-TW": "一組足球記者對二零二七年的兩個冠軍完全有共識——阿森納與女子超級聯賽的切爾西——其餘幾乎全部分歧：前四名餘額、降級、歐洲賽事與女子世界盃無一例外，而曼城可能面臨的處分更懸在所有預測之上。",
+      "zh-CN": "一组足球记者对二零二七年的两个冠军完全有共识——阿森纳与女子超级联赛的切尔西——其余几乎全部分歧：前四名余额、降级、欧洲赛事与女子世界杯无一例外，而曼城可能面临的处分更悬在所有预测之上。"
     },
     "body": {
       "en": [
-        "BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup.",
+        "The most revealing thing about a set of predictions for 2027 is not who gets picked. It is where the picking stops being unanimous. Asked to name football's winners and losers across the Premier League, the Women's Super League, Europe and the Women's World Cup, a panel of football reporters agreed completely on exactly two champions — Arsenal, and Chelsea in the WSL — and then split on nearly everything underneath them. Two certainties at the top, a scramble everywhere else — that shape tells the story better than any single name.",
+        "## Arsenal and Chelsea, the two unanimous champions",
+        "Unanimity among reporters is rare enough to be information in itself. It means the panel sees a gap, not just a favourite: a squad and a structure that look built to absorb the injuries, congestion and bad months that usually turn a title race into an argument. Arsenal carrying every vote in the Premier League, and Chelsea doing the same in the WSL, points to the same judgement in two competitions — that the strongest team is also the deepest, and that depth is what a long season rewards. Predictions this far out are bets on resilience, and on that measure both stand apart.",
+        "## Top four, relegation and the crowded middle",
+        "Below the champions, consensus dissolves. The remaining top-four places drew split verdicts, and so did relegation — the two zones where a season's margins are thinnest. That is no accident. The gap between fourth and seventh, or between seventeenth and eighteenth, is often a single transfer window, one injury to the wrong player, or a run of fixtures that arrives at the wrong time. Reporters dividing there are not being indecisive; they are pricing in how little separates the clubs involved. The split marks where the table will be argued over until the final weeks, not settled by spring.",
+        "## Europe and the Women's World Cup, where knockouts scramble judgement",
+        "The disagreement widens further in the Champions League, the Women's Champions League and the Women's World Cup, and again the pattern makes sense. League titles reward the best team over months; knockout tournaments reward the best team on a given night, with a draw, a red card or a penalty shoot-out able to erase a season's worth of superiority in an evening. A panel that speaks with one voice about league champions but fragments over cup winners is really describing two different kinds of uncertainty — the slow, measurable kind at home, and the sudden kind in a bracket. The Women's World Cup adds another layer: national teams gather rarely, and form can turn on one tournament's rhythm.",
+        "## The Manchester City punishment hanging over every answer",
+        "Over all of it sits one caveat the panel could not predict away: the possibility of a punishment for Manchester City, and what it would do to the table if it lands. A points deduction or worse would not merely move one club; it would redraw the top-four race, shift European places down the table and potentially change the relegation picture at a stroke. That is why the split verdicts below Arsenal deserve a second reading. Some of that disagreement is football judgement, but some of it is contingency — answers that hold only if the season is decided purely on the pitch. Until that question is resolved, every 2027 prediction carries an asterisk, and the two unanimous champions are the only picks that look safe from it.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup.",
+        "一組二零二七年預測最能說明問題的，不是選了誰，而是共識在哪裡開始瓦解。一組足球記者被要求點名英超、女子超級聯賽、歐洲賽事與女子世界盃的贏家與輸家，結果只在兩個冠軍上完全一致——阿森納，以及女子超級聯賽的切爾西——往下幾乎每一項都意見分歧。頂端是兩個確定答案，其餘全是混戰，這個形狀比任何單一名字都更能說明未來一年。",
+        "## 阿森納與切爾西，兩個全票冠軍",
+        "記者之間出現全票，本身就是資訊。那代表他們看到的不是熱門，而是一道差距：一套陣容與結構，足以吸收傷病、賽程密集與低潮月份——那些通常把冠軍爭奪變成爭論的因素。阿森納在英超拿下每一票、切爾西在女子超級聯賽同樣如此，指向兩個聯賽相同的判斷：最強的球隊同時也是陣容最深的，而漫長球季獎勵的正是深度。提早這麼久做的預測，本質上押的是抗逆能力，而在這把尺上，兩家球會顯然都與對手拉開了距離。",
+        "## 前四名、降級與擁擠的中段",
+        "冠軍之下，共識立刻消散。前四名的其餘席位意見分歧，降級名額亦然——這正是球季差距最薄的兩個區域。這並非巧合。第四名與第七名之間、第十七名與第十八名之間，往往只隔一個轉會窗、一名關鍵球員的傷病，或一段在錯誤時間到來的賽程。在這些地方分歧的記者不是拿不定主意，而是在為各隊之間微小的差距定價。對讀者而言，分歧本身就是有用的部分：它標出了積分榜預期要爭到最後幾週、而非春天就塵埃落定的位置。",
+        "## 歐洲賽事與女子世界盃，淘汰賽打亂判斷",
+        "到了歐洲冠軍聯賽、女子歐洲冠軍聯賽與女子世界盃，分歧進一步擴大，而這個模式同樣合理。聯賽冠軍獎勵數個月裡最好的球隊；淘汰賽獎勵某一個晚上最好的球隊，一次抽籤、一張紅牌或一場點球大戰，就能在一晚抹掉整季的優勢。一個對聯賽冠軍口徑一致、對盃賽冠軍四分五裂的記者群，其實是在描述兩種不同的不確定性：本土那種緩慢、可量度的，以及籤表裡那種突如其來的。女子世界盃還多一層變數，國家隊集結機會稀少，狀態可能隨單一賽事的節奏翻轉。",
+        "## 懸在所有答案之上的曼城處分",
+        "而在這一切之上，還有一個記者群無法預測掉的但書：曼城可能面臨的處分，以及它一旦落下會如何改寫積分榜。扣分或更重的處罰不只是移動一家球會的位置，它會重畫前四名競爭、把歐洲賽席位往下順延，甚至一舉改變降級形勢。這正是阿森納之下那些分歧答案值得再讀一次的原因。其中一部分是足球判斷，另一部分是應變預案——只有當球季純粹在球場上決定時才成立的答案。在這個問題解決之前，每一項二零二七年預測都帶著星號，而兩個全票冠軍，是看起來唯一不受它影響的選擇。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup.",
+        "一组二零二七年预测最能说明问题的，不是选了谁，而是共识在哪里开始瓦解。一组足球记者被要求点名英超、女子超级联赛、欧洲赛事与女子世界杯的赢家与输家，结果只在两个冠军上完全一致——阿森纳，以及女子超级联赛的切尔西——往下几乎每一项都意见分歧。顶端是两个确定答案，其余全是混战，这个形状比任何单一名字都更能说明未来一年。",
+        "## 阿森纳与切尔西，两个全票冠军",
+        "记者之间出现全票，本身就是信息。那代表他们看到的不是热门，而是一道差距：一套阵容与结构，足以吸收伤病、赛程密集与低潮月份——那些通常把冠军争夺变成争论的因素。阿森纳在英超拿下每一票、切尔西在女子超级联赛同样如此，指向两个联赛相同的判断：最强的球队同时也是阵容最深的，而漫长赛季奖励的正是深度。提早这么久做的预测，本质上押的是抗逆能力，而在这把尺上，两家俱乐部显然都与对手拉开了距离。",
+        "## 前四名、降级与拥挤的中段",
+        "冠军之下，共识立刻消散。前四名的其余席位意见分歧，降级名额亦然——这正是赛季差距最薄的两个区域。这并非巧合。第四名与第七名之间、第十七名与第十八名之间，往往只隔一个转会窗、一名关键球员的伤病，或一段在错误时间到来的赛程。在这些地方分歧的记者不是拿不定主意，而是在为各队之间微小的差距定价。对读者而言，分歧本身就是有用的部分：它标出了积分榜预期要争到最后几周、而非春天就尘埃落定的位置。",
+        "## 欧洲赛事与女子世界杯，淘汰赛打乱判断",
+        "到了欧洲冠军联赛、女子欧洲冠军联赛与女子世界杯，分歧进一步扩大，而这个模式同样合理。联赛冠军奖励数个月里最好的球队；淘汰赛奖励某一个晚上最好的球队，一次抽签、一张红牌或一场点球大战，就能在一晚抹掉整季的优势。一个对联赛冠军口径一致、对杯赛冠军四分五裂的记者群，其实是在描述两种不同的不确定性：本土那种缓慢、可量度的，以及签表里那种突如其来的。女子世界杯还多一层变数，国家队集结机会稀少，状态可能随单一赛事的节奏翻转。",
+        "## 悬在所有答案之上的曼城处分",
+        "而在这一切之上，还有一个记者群无法预测掉的但书：曼城可能面临的处分，以及它一旦落下会如何改写积分榜。扣分或更重的处罚不只是移动一家俱乐部的位置，它会重画前四名竞争、把欧洲赛席位往下顺延，甚至一举改变降级形势。这正是阿森纳之下那些分歧答案值得再读一次的原因。其中一部分是足球判断，另一部分是应变预案——只有当赛季纯粹在球场上决定时才成立的答案。在这个问题解决之前，每一项二零二七年预测都带着星号，而两个全票冠军，是看起来唯一不受它影响的选择。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/3448250/"
   },
   {
     "slug": "briton-cameron-outpoints-mayer-in-enthralling-title-rematch",
@@ -875,9 +925,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-24",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/6248959/pexels-photo-6248959.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/8469890/pexels-photo-8469890.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/boxing/articles/cmdxxvdy1l2vo",
     "sourceName": "BBC Sport",
@@ -886,8 +936,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Briton Cameron outpoints Mayer in enthralling title rematch",
-      "zh-TW": "Briton Cameron outpoints Mayer in enthralling title rematch",
-      "zh-CN": "Briton Cameron outpoints Mayer in enthralling title rematch"
+      "zh-CN": "眼角淌血仍打满十回合，卡梅伦二度点数击败梅耶卫冕",
+      "zh-TW": "眼角淌血仍打滿十回合，卡梅倫二度點數擊敗梅耶衛冕"
     },
     "kicker": {
       "en": "LATEST",
@@ -895,24 +945,52 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Britain's Chantelle Cameron outpoints American rival Mikaela Mayer for a second time in an enthralling contest in Dubai to retain her unified light-middleweight world titles.",
-      "zh-TW": "Britain's Chantelle Cameron outpoints American rival Mikaela Mayer for a second time in an enthralling contest in Dubai to retain her unified light-middleweight world titles.",
-      "zh-CN": "Britain's Chantelle Cameron outpoints American rival Mikaela Mayer for a second time in an enthralling contest in Dubai to retain her unified light-middleweight world titles."
+      "en": "Chantelle Cameron beat Mikaela Mayer on points for the second time in four months in Dubai, retaining her unified 154lb titles despite a cut that bloodied her eye from the sixth round on.",
+      "zh-CN": "卡梅伦在迪拜再度以点数击败梅耶，四个月内第二度赢下这组对决。第六回合眼角被打开、血流满面，她仍守住一百五十四磅级的统一冠军腰带。",
+      "zh-TW": "卡梅倫在杜拜再度以點數擊敗梅耶，四個月內第二度贏下這組對決。第六回合眼角被打開、血流滿面，她仍守住一百五十四磅級的統一冠軍腰帶。"
     },
     "body": {
       "en": [
-        "Britain's Chantelle Cameron outpoints American rival Mikaela Mayer for a second time in an enthralling contest in Dubai to retain her unified light-middleweight world titles.",
+        "By the final bell, Chantelle Cameron's eye was bloodied, her face marked up, and her arm was the one raised. The Briton outpointed American rival Mikaela Mayer for the second time in four months in Dubai, winning a unanimous decision — 97-93 and twice 96-94 — to retain her unified light-middleweight world titles at 154lb, the WBA and WBO belts among them, in the co-main event at the Coca-Cola Arena.",
+        "## Ten three-minute rounds, and neither woman gave ground",
+        "This rematch was fought at championship pace over ten three-minute rounds and rarely slowed. Cameron pressed forward behind volume, working in combinations and refusing to let Mayer settle at range; Mayer answered with cleaner single shots and tried to turn the champion as she came in. Round after round the pattern held: Cameron busier, Mayer sharper in spots, both landing enough to make the scoring genuinely uncomfortable — two styles that interlock rather than cancel out, producing exchanges instead of stalemates.",
+        "The punch statistics tell the volume story plainly: Cameron landed 331 punches to Mayer's 261, a margin built on sustained pressure rather than any single dominant spell. Seventy extra landed shots do not automatically win rounds, and Mayer's supporters will argue her work carried the heavier single punches. But over thirty minutes, the judges rewarded the fighter throwing, landing and forcing the terms of engagement more often — on two cards, by the narrowest workable margin.",
+        "## The sixth-round cut turned the fight into a test of nerve",
+        "Mayer targeted the injury and had her best moments in the second half, which is why two cards finished 96-94, six rounds to four. One more swing round her way and the rematch would have ended level, the argument still running. Instead, the rounds Cameron banked before the cut were the deposit she drew on when the fight turned against her physically.",
+        "Mayer, to her credit, targeted the injury and had her best moments in the second half, which is precisely why two scorecards finished at 96-94 — six rounds to four. Had one more swing round gone the American's way, the rematch would have ended level and the argument would still be running. Instead Cameron's early bank of rounds, built before the cut, proved to be the deposit she drew on when the fight turned against her physically.",
+        "## Two wins in four months, and still a trilogy argument",
+        "The records now read 24-1 for Cameron and 22-4 for Mayer, and on paper the rivalry should be settled: two meetings in four months, two decisions for the same woman. Mayer does not see it that way. She disputed the verdict again in Dubai and the talk afterwards turned, inevitably, to a third fight. The case writes itself — two close decisions, a cut that shaped the rematch, scorecards close enough to argue over — and in a division where Cameron holds the belts, a trilogy is the largest available event for both.",
+        "The counter-argument is just as clear. Cameron has now beaten Mayer twice, under different conditions, and champions are entitled to move on to fresh challengers rather than keep re-proving the same point. Whether a third meeting happens will come down to money and sanctioning-body obligations more than merit. What Dubai established, bloodied eye and all, is that beating Cameron over ten rounds requires outworking her for thirty minutes — and Mayer, for all her quality, has twice come up just short of that.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/boxing/articles/cmdxxvdy1l2vo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Britain's Chantelle Cameron outpoints American rival Mikaela Mayer for a second time in an enthralling contest in Dubai to retain her unified light-middleweight world titles.",
+        "終場鈴響時，卡梅倫的眼角淌著血，臉上滿是痕跡，而被高舉起來的，是她的手。這位英國拳手在杜拜第二度以點數擊敗美國宿敵梅耶，四個月內贏下兩次對決，三位裁判一致判她獲勝——九十七比九十三，以及兩張九十六比九十四——在可口可樂競技場的聯合主賽中，守住一百五十四磅級輕中量級的統一世界冠軍腰帶，其中包括 WBA 與 WBO 兩條主要腰帶。",
+        "## 十個三分鐘回合，誰也不肯退讓",
+        "這場二番戰以冠軍戰的節奏打滿十個三分鐘回合，幾乎沒有慢下來過。卡梅倫靠著出拳量往前壓，以組合拳進攻，不讓梅耶在外圍站穩節奏；梅耶則以更乾淨的單發重拳回應，試圖在冠軍壓進來時把她轉開。一回合接一回合，局面始終如此：卡梅倫更忙碌，梅耶在某些時刻更銳利，兩人都打中了足夠多的拳，讓計分變得真正棘手。這正是這組對決的本質——兩人的風格彼此咬合，而不是互相抵銷，於是擂台上不斷出現對攻，而不是僵持。",
+        "出拳數據把「量」的故事說得很清楚：十回合下來，卡梅倫命中三百三十一拳，梅耶命中二百六十一拳，這個差距來自持續的壓迫，而不是某一段壓倒性的爆發。多命中七十拳並不自動等於贏下回合，梅耶的支持者會主張，她的拳每一發都更重。但在三十分鐘的尺度上，裁判獎勵的是那個更常出拳、更常命中、更常決定交戰方式的人——而且在其中兩張計分卡上，差距小到不能再小。",
+        "## 第六回合的傷口，把比賽變成膽識的考驗",
+        "比賽的質地在第六回合改變：卡梅倫眼角被打開，血開始流下來。從那一刻起，她要應付的對手變成兩個：眼前的梅耶，以及身後的時鐘、止血師，還有裁判隨時可能介入的裁量。傷口若惡化，一場冠軍戰可以在沒有任何一拳揮出的情況下被喊停，場內所有人都懂這筆帳。卡梅倫的回應不是保護傷口，而是提高出拳量，在還能打的時候先把回合存下來，把傷口交給角落團隊在回合間處理。",
+        "梅耶也確實抓住了機會，針對傷口進攻，在後半段打出她最好的表現——這正是兩張計分卡停在九十六比九十四，也就是六比四回合的原因。只要再有一個搖擺回合倒向這位美國拳手，這場二番戰就會以平手收場，爭論至今不會停。結果，卡梅倫在受傷之前存下的回合領先，成了比賽在身體條件上轉而對她不利時，她能提取的存款。",
+        "## 四個月贏兩次，三番戰的爭論卻還沒結束",
+        "兩人的戰績如今是卡梅倫二十四勝一敗、梅耶二十二勝四敗。白紙黑字看，這段恩怨應該已經了結：四個月內交手兩次，兩次判定都判給同一個人。梅耶不這麼認為，她在杜拜再度對判決提出異議，賽後話題也不可避免地轉向第三戰。理由現成得很——兩次接近的判定、一道左右了二番戰走向的傷口、近到足以吵上很久的計分卡——而在卡梅倫握有腰帶的量級裡，三番戰是兩人目前能打的最大一場。",
+        "反方的理由同樣清楚：卡梅倫已經在不同條件下兩度擊敗梅耶，冠軍有權往前走、迎戰新的挑戰者，而不是一再證明同一件事。第三戰會不會發生，最終取決於金錢與各組織的強制挑戰安排，多過於誰更配得上。杜拜這一夜確立的是，連同那隻淌血的眼睛一起：想在十回合裡擊敗卡梅倫，就得在三十分鐘裡比她更拚——而梅耶縱有實力，已經兩次差了那麼一點。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/boxing/articles/cmdxxvdy1l2vo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Britain's Chantelle Cameron outpoints American rival Mikaela Mayer for a second time in an enthralling contest in Dubai to retain her unified light-middleweight world titles.",
+        "终场铃响时，卡梅伦的眼角淌着血，脸上满是痕迹，而被高举起来的，是她的手。这位英国拳手在迪拜第二度以点数击败美国宿敌梅耶，四个月内赢下两次对决，三位裁判一致判她获胜——九十七比九十三，以及两张九十六比九十四——在可口可乐竞技场的联合主赛中，守住一百五十四磅级轻中量级的统一世界冠军腰带，其中包括 WBA 与 WBO 两条主要腰带。",
+        "## 十个三分钟回合，谁也不肯退让",
+        "这场二番战以冠军战的节奏打满十个三分钟回合，几乎没有慢下来过。卡梅伦靠着出拳量往前压，以组合拳进攻，不让梅耶在外围站稳节奏；梅耶则以更干净的单发重拳回应，试图在冠军压进来时把她转开。一回合接一回合，局面始终如此：卡梅伦更忙碌，梅耶在某些时刻更锐利，两人都打中了足够多的拳，让计分变得真正棘手。这正是这组对决的本质——两人的风格彼此咬合，而不是互相抵消，于是擂台上不断出现对攻，而不是僵持。",
+        "出拳数据把“量”的故事说得很清楚：十回合下来，卡梅伦命中三百三十一拳，梅耶命中二百六十一拳，这个差距来自持续的压迫，而不是某一段压倒性的爆发。多命中七十拳并不自动等于赢下回合，梅耶的支持者会主张，她的拳每一发都更重。但在三十分钟的尺度上，裁判奖励的是那个更常出拳、更常命中、更常决定交战方式的人——而且在其中两张计分卡上，差距小到不能再小。",
+        "## 第六回合的伤口，把比赛变成胆识的考验",
+        "比赛的质地在第六回合改变：卡梅伦眼角被打开，血开始流下来。从那一刻起，她要应付的对手变成两个：眼前的梅耶，以及身后的时钟、止血师，还有裁判随时可能介入的裁量。伤口若恶化，一场冠军战可以在没有任何一拳挥出的情况下被喊停，场内所有人都懂这笔账。卡梅伦的回应不是保护伤口，而是提高出拳量，在还能打的时候先把回合存下来，把伤口交给角落团队在回合间处理。",
+        "梅耶也确实抓住了机会，针对伤口进攻，在后半段打出她最好的表现——这正是两张计分卡停在九十六比九十四，也就是六比四回合的原因。只要再有一个摇摆回合倒向这位美国拳手，这场二番战就会以平手收场，争论至今不会停。结果，卡梅伦在受伤之前存下的回合领先，成了比赛在身体条件上转而对她不利时，她能提取的存款。",
+        "## 四个月赢两次，三番战的争论却还没结束",
+        "两人的战绩如今是卡梅伦二十四胜一负、梅耶二十二胜四负。白纸黑字看，这段恩怨应该已经了结：四个月内交手两次，两次判定都判给同一个人。梅耶不这么认为，她在迪拜再度对判决提出异议，赛后话题也不可避免地转向第三战。理由现成得很——两次接近的判定、一道左右了二番战走向的伤口、近到足以吵上很久的计分卡——而在卡梅伦握有腰带的量级里，三番战是两人目前能打的最大一场。",
+        "反方的理由同样清楚：卡梅伦已经在不同条件下两度击败梅耶，冠军有权往前走、迎战新的挑战者，而不是一再证明同一件事。第三战会不会发生，最终取决于金钱与各组织的强制挑战安排，多过于谁更配得上。迪拜这一夜确立的是，连同那只淌血的眼睛一起：想在十回合里击败卡梅伦，就得在三十分钟里比她更拼——而梅耶纵有实力，已经两次差了那么一点。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/boxing/articles/cmdxxvdy1l2vo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/8469890/"
   },
   {
     "slug": "paul-knocked-out-before-farcical-ksi-confrontation",
@@ -920,9 +998,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-24",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/7821937/pexels-photo-7821937.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/3531081/pexels-photo-3531081.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/boxing/articles/cq4gg74kz9eyo",
     "sourceName": "BBC Sport",
@@ -931,8 +1009,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Paul knocked out before farcical KSI confrontation",
-      "zh-TW": "Paul knocked out before farcical KSI confrontation",
-      "zh-CN": "Paul knocked out before farcical KSI confrontation"
+      "zh-CN": "刚被击倒就和 KSI 在擂台上推搡，保罗的迪拜之夜只剩闹剧",
+      "zh-TW": "剛被擊倒就和 KSI 在擂台上推擠，保羅的杜拜之夜只剩鬧劇"
     },
     "kicker": {
       "en": "LATEST",
@@ -940,24 +1018,52 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Jake Paul is knocked out by former kickboxing world champion Cedric Doumbe before squaring up to fellow YouTuber KSI on a farcical night in Dubai.",
-      "zh-TW": "Jake Paul is knocked out by former kickboxing world champion Cedric Doumbe before squaring up to fellow YouTuber KSI on a farcical night in Dubai.",
-      "zh-CN": "Jake Paul is knocked out by former kickboxing world champion Cedric Doumbe before squaring up to fellow YouTuber KSI on a farcical night in Dubai."
+      "en": "Jake Paul was knocked out in the sixth round by former kickboxing champion Cedric Doumbe in Dubai — then, minutes later, was squaring up to KSI in the ring. The sport ended; the spectacle carried on without it.",
+      "zh-CN": "保罗在迪拜第六回合被前踢拳冠军杜姆贝击倒，几分钟后却又在擂台上和 KSI 对峙推搡。比赛结束了，秀还在继续——只是那已经与拳击无关。",
+      "zh-TW": "保羅在杜拜第六回合被前踢拳冠軍杜姆貝擊倒，幾分鐘後卻又在擂台上和 KSI 對峙推擠。比賽結束了，秀還在繼續——只是那已經與拳擊無關。"
     },
     "body": {
       "en": [
-        "Jake Paul is knocked out by former kickboxing world champion Cedric Doumbe before squaring up to fellow YouTuber KSI on a farcical night in Dubai.",
+        "Minutes after being knocked out, Jake Paul was back on his feet and in someone else's face. Not Cedric Doumbe's — the man who had just stopped him — but KSI's, the fellow YouTuber who climbed into the ring in Dubai and squared up to him while officials scrambled to pull the scene apart. It was the whole Paul enterprise in miniature: a real fight, a real defeat, then immediately a trailer for the next product.",
+        "## A left hook at 2:59 settled the sporting part",
+        "Strip away the theatre and the result was unambiguous. Doumbe, a former Glory kickboxing champion in only his second professional boxing match, knocked Paul out in the sixth round, a left hook ending matters at 2:59. Now 2-0 as a boxer, he answered every question about his transition with timing and power against a far more experienced boxer. This was no celebrity exhibition drifting to the cards; it was a knockout by a legitimate combat athlete, against a man who had asked to be taken seriously.",
+        "Paul's record now stands at 12-3, and its shape is hard to argue with. This was his second consecutive knockout defeat, after the broken jaw suffered against Anthony Joshua in December last year. There is no shame in either loss. But consecutive stoppages, one leaving a fractured jaw, change the conversation from matchmaking to medical prudence. Fighters who keep getting knocked out do not choose indefinitely how the story ends.",
+        "## The retirement vow lasted until the next camera",
+        "Paul had vowed to retire if he lost. He lost, cleanly and by knockout, and within minutes the vow was walked back for a confrontation with KSI — a fight teased for years, for which no date exists. That shows which promises here are load-bearing: the retirement pledge was promotion, and so was the scuffle, just for a different night. Even Doumbe seemed bemused, remarking afterwards that it all felt very weird — the man he had just knocked out was already arranging his next scene.",
+        "Fairness requires adding that Paul is not unusual in modern boxing. The sport has always sold personalities alongside punches, and he brings enormous audiences to cards featuring genuine champions — this same Dubai bill carried a unified title rematch of real quality. Promoters book him because he sells, broadcasters air him because people watch, opponents sign because the money is life-changing. The farce is not one man's invention; it is a market working as designed.",
+        "## Spectacle is a business model, not a ranking",
+        "The problem is only labelling. A knockout loss to a 2-0 former kickboxer, however talented, sets a ceiling on Paul's honest place in his division — yet the machinery around him treats every defeat as a plot twist, not a result. In the meritocratic version of this sport, 12-3 with back-to-back knockout losses means rebuilding against modest opposition or stopping. In the spectacle version, it means a shoving match with a YouTuber and fresh speculation.",
+        "Dubai gave both versions on the same night, in the same ring. One ended with a champion's bloodied eye and a scorecard argument worth having. The other ended with a man who had just been knocked out performing anger at somebody he was not fighting. Boxing can accommodate both, and plainly intends to. But only one of them was sport, and it was not the one people will be shown clips of this week.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/boxing/articles/cq4gg74kz9eyo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Jake Paul is knocked out by former kickboxing world champion Cedric Doumbe before squaring up to fellow YouTuber KSI on a farcical night in Dubai.",
+        "被擊倒幾分鐘後，保羅又站了起來，湊到另一個人面前對峙。不是杜姆貝——那個剛剛終結他的人——而是 KSI，這位同樣出身網路影片的對手爬進杜拜的擂台，和他臉貼臉僵持，官員與兩邊團隊忙著把場面拉開。這一幕是整個「保羅事業」的縮影：一場真的比賽、一場真的敗仗，然後立刻接上下一件產品的預告片。",
+        "## 第六回合二分五十九秒，左勾拳結束了運動的部分",
+        "撇開戲劇效果，比賽結果本身毫無含糊可言。前 Glory 踢拳冠軍杜姆貝，職業拳擊生涯才打第二場，就在第六回合擊倒保羅，一記左勾拳在該回合二分五十九秒結束一切。杜姆貝的拳擊戰績來到二勝零敗；外界對他從踢拳轉戰拳擊的疑問，他的時機掌握與力量，面對一個拳擊經驗遠多於他的對手時，給出了答案。這不是一場拖到計分卡的名流表演賽，而是一次擊倒，由一位真正的格鬥選手完成，對手還曾要求外界認真看待他。",
+        "保羅的戰績如今是十二勝三敗，形狀已經很難再辯。這是他連續第二場被擊倒落敗，上一場是去年十二月對約書亞時被打到下顎骨折。輸給約書亞不丟臉，輸給杜姆貝這種資歷的選手也不丟臉。但連續被終結，其中一場還留下骨折的下顎，討論就從「下一場跟誰打」變成「醫學上是否還該打」。一直被擊倒的拳手，沒辦法無限期自己決定故事怎麼結束。",
+        "## 退役宣言只撐到下一台攝影機前",
+        "保羅賽前放話，這場輸了就退役。他輸了，輸得乾淨、輸在擊倒，而幾分鐘之內，宣言就被收回，換成與 KSI 的對峙——一場被吊了好幾年胃口、至今連日期都沒有的比賽。這個順序說明了，在這個世界裡，哪些承諾是承重的：退役宣言是宣傳，推擠也是宣傳，只是宣傳的是另一個夜晚。連真正的贏家杜姆貝都對這種優先順序感到困惑，賽後表示整件事感覺非常怪——他剛擊倒的人，已經忙著安排下一場戲了。",
+        "公平地說，保羅在現代拳擊裡並不特殊。這項運動一直同時販賣個性與拳頭，而保羅確實把龐大觀眾帶進了同時有真正冠軍出賽的賽事——同一個杜拜之夜，就有一場品質貨真價實的統一冠軍二番戰。推廣人找他，因為他賣座；轉播商播他，因為有人看；對手簽約，因為那筆錢足以改變人生。這場鬧劇不是一個人的發明，而是一個市場完全照設計運作的結果。",
+        "## 秀是一種商業模式，不是一種排名",
+        "問題只在於標籤。被一位二勝零敗的前踢拳選手擊倒——無論對方多有天分——都為保羅在所屬量級的誠實評估裡劃下天花板；然而他周圍的機器，把每一場敗仗都當成劇情轉折，而不是比賽結果。在這項運動講究實力的版本裡，十二勝三敗、連續被擊倒，意味著從不起眼的對手重新打起，或乾脆停下來。在秀的版本裡，它意味著和一位網路名人推擠一場，再開啟新一輪猜測。",
+        "杜拜在同一個夜晚、同一座擂台上，把兩個版本都演完了。一個以冠軍淌血的眼角和一場值得吵的計分收尾；另一個，以一個剛被擊倒的人，對著根本沒在跟他打的人表演憤怒收尾。拳擊容得下兩者，而且顯然打算繼續容下去。但其中只有一個是運動，而本週大家會被推播片段的那個，不是它。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/boxing/articles/cq4gg74kz9eyo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Jake Paul is knocked out by former kickboxing world champion Cedric Doumbe before squaring up to fellow YouTuber KSI on a farcical night in Dubai.",
+        "被击倒几分钟后，保罗又站了起来，凑到另一个人面前对峙。不是杜姆贝——那个刚刚终结他的人——而是 KSI，这位同样出身网络视频的对手爬进迪拜的擂台，和他脸贴脸僵持，官员与两边团队忙着把场面拉开。这一幕是整个“保罗事业”的缩影：一场真的比赛、一场真的败仗，然后立刻接上下一件产品的预告片。",
+        "## 第六回合二分五十九秒，左勾拳结束了运动的部分",
+        "撇开戏剧效果，比赛结果本身毫无含糊可言。前 Glory 踢拳冠军杜姆贝，职业拳击生涯才打第二场，就在第六回合击倒保罗，一记左勾拳在该回合二分五十九秒结束一切。杜姆贝的拳击战绩来到二胜零负；外界对他从踢拳转战拳击的疑问，他的时机掌握与力量，面对一个拳击经验远多于他的对手时，给出了答案。这不是一场拖到计分卡的名流表演赛，而是一次击倒，由一位真正的格斗选手完成，对手还曾要求外界认真看待他。",
+        "保罗的战绩如今是十二胜三负，形状已经很难再辩。这是他连续第二场被击倒落败，上一场是去年十二月对约书亚时被打到下颌骨折。输给约书亚不丢脸，输给杜姆贝这种资历的选手也不丢脸。但连续被终结，其中一场还留下骨折的下颌，讨论就从“下一场跟谁打”变成“医学上是否还该打”。一直被击倒的拳手，没办法无限期自己决定故事怎么结束。",
+        "## 退役宣言只撑到下一台摄影机前",
+        "保罗赛前放话，这场输了就退役。他输了，输得干净、输在击倒，而几分钟之内，宣言就被收回，换成与 KSI 的对峙——一场被吊了好几年胃口、至今连日期都没有的比赛。这个顺序说明了，在这个世界里，哪些承诺是承重的：退役宣言是宣传，推搡也是宣传，只是宣传的是另一个夜晚。连真正的赢家杜姆贝都对这种优先顺序感到困惑，赛后表示整件事感觉非常怪——他刚击倒的人，已经忙着安排下一场戏了。",
+        "公平地说，保罗在现代拳击里并不特殊。这项运动一直同时贩卖个性与拳头，而保罗确实把庞大观众带进了同时有真正冠军出赛的赛事——同一个迪拜之夜，就有一场品质货真价实的统一冠军二番战。推广人找他，因为他卖座；转播商播他，因为有人看；对手签约，因为那笔钱足以改变人生。这场闹剧不是一个人的发明，而是一个市场完全照设计运作的结果。",
+        "## 秀是一种商业模式，不是一种排名",
+        "问题只在于标签。被一位二胜零负的前踢拳选手击倒——无论对方多有天分——都为保罗在所属量级的诚实评估里划下天花板；然而他周围的机器，把每一场败仗都当成剧情转折，而不是比赛结果。在这项运动讲究实力的版本里，十二胜三负、连续被击倒，意味着从不起眼的对手重新打起，或干脆停下来。在秀的版本里，它意味着和一位网络名人推搡一场，再开启新一轮猜测。",
+        "迪拜在同一个夜晚、同一座擂台上，把两个版本都演完了。一个以冠军淌血的眼角和一场值得吵的计分收尾；另一个，以一个刚被击倒的人，对着根本没在跟他打的人表演愤怒收尾。拳击容得下两者，而且显然打算继续容下去。但其中只有一个是运动，而本周大家会被推送片段的那个，不是它。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/boxing/articles/cq4gg74kz9eyo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/3531081/"
   },
   {
     "slug": "kingfin-case-study-how-a-telegram-funnel-generated-116k-in-revenue-a",
@@ -965,9 +1071,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-24",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/6507967/pexels-photo-6507967.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/7342998/pexels-photo-7342998.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://focusgn.com/kingfin-case-study-how-a-telegram-funnel-generated-116k-in-revenue-at-117-roi-in-africa",
     "sourceName": "Focus Gaming News",
@@ -976,8 +1082,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Kingfin case study: How a Telegram funnel generated $116k in revenue at 117% ROI in Africa",
-      "zh-TW": "Kingfin case study: How a Telegram funnel generated $116k in revenue at 117% ROI in Africa",
-      "zh-CN": "Kingfin case study: How a Telegram funnel generated $116k in revenue at 117% ROI in Africa"
+      "zh-CN": "拆解 Kingfin 的 Telegram 漏斗：三个月非洲流量如何做出 117% ROI",
+      "zh-TW": "拆解 Kingfin 的 Telegram 漏斗：三個月非洲流量如何做出 117% ROI"
     },
     "kicker": {
       "en": "LATEST",
@@ -985,24 +1091,49 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "From Traffic Acquisition to Building an Ecosystem In the trading vertical, there are several points between a click, registration, and the deposit where affiliates risk losing potential customers. This is especially important when working with a Revenue Share...",
-      "zh-TW": "From Traffic Acquisition to Building an Ecosystem In the trading vertical, there are several points between a click, registration, and the deposit where affiliates risk losing potential customers. This is especially important when working with a Revenue Share...",
-      "zh-CN": "From Traffic Acquisition to Building an Ecosystem In the trading vertical, there are several points between a click, registration, and the deposit where affiliates risk losing potential customers. This is especially important when working with a Revenue Share..."
+      "en": "A partner-contributed Kingfin case study puts hard numbers on a Telegram-led funnel in Africa: 9,542 registrations, 2,325 first deposits and a claimed 117.29% ROI between September and November. The structure is instructive; the figures are the operator's own.",
+      "zh-CN": "Kingfin 公开一组非洲 Telegram 漏斗的完整账目：九月至十一月 9,542 个注册、2,325 次首存，宣称 ROI 达 117.29%。漏斗的搭法值得拆，数字本身则是业者自报。",
+      "zh-TW": "Kingfin 公開一組非洲 Telegram 漏斗的完整帳目：九月至十一月 9,542 個註冊、2,325 次首存，宣稱 ROI 達 117.29%。漏斗的搭法值得拆，數字本身則是業者自報。"
     },
     "body": {
       "en": [
-        "From Traffic Acquisition to Building an Ecosystem In the trading vertical, there are several points between a click, registration, and the deposit where affiliates risk losing potential customers. This is especially important when working with a Revenue Share model, where earnings depend on ongoing activity on the platform. In this latest Kingfin case study, the...",
+        "Start with the ledger, because that is the point of this case. Between 1 September and 30 November 2026, a Telegram-led funnel for the trading brand Kingfin across seven African markets recorded, by its own account, 9,542 registrations and 2,325 first-time deposits, a conversion rate of 24.37%. Revenue share at 70% came to $116,249 against $53,500 of spend, leaving $62,749 of stated profit and a return on investment of 117.29%.",
+        "## Seven markets, one low entry price",
+        "The traffic came from Nigeria, South Africa, Ghana, Kenya, Uganda, Zambia and Zimbabwe. These are mobile-first markets where a messaging app is often the default internet, and where a $5 minimum deposit in the target countries lowers the first step from a considered purchase to a small experiment. The case is explicit that the low entry price was part of the design. In a revenue-share model, where the affiliate earns from ongoing activity rather than a one-off bounty, that first small deposit is only valuable if the player stays, which is why the funnel was built as a retention system, not just an acquisition pipe.",
+        "## From a Facebook click to a bot named AFRICA BOT",
+        "The route ran in five steps: Facebook Ads bought the initial click, a Telegram channel received the visitor, a bot called AFRICA BOT handled the conversation, registration and first deposit followed, and retention began immediately. An integration with the Olymptrade API connected the bot to account data, so messages could react to what a user had actually done rather than broadcasting the same prompt to everyone. None of this arrived fully formed. Tests in July failed, and the case is unusually candid that the September-to-November run was the rebuilt version, after the earlier approach did not convert. Development of the bot and its surrounding tooling cost about $5,000, a fixed cost that sits outside the media spend in the headline ROI.",
+        "## AI answers fast, humans keep people",
+        "The most useful finding is who, or what, does the retaining. Automated and AI-assisted replies handled speed and volume: instant answers, reminders, routine guidance at hours no team covers. Human operators, by contrast, were better at the moments that decide whether a new depositor becomes a regular, particularly around live sessions, where a real person hosting and responding built a habit that automated messages alone did not. The case therefore lands on a hybrid rather than a replacement story. Automation carried the funnel's throughput; people carried its trust. For an industry that often sells bots as a way to remove staff costs, that division of labour is the honest part of the numbers.",
+        "## Read the 117% with the right label attached",
+        "A necessary caution before anyone copies the blueprint. This is a partner-contributed case study: the figures are reported by the team that ran the campaign, presented to showcase its own funnel, and they have not been independently audited. The ROI excludes the $5,000 development cost from its spend line, says nothing about player losses behind the revenue share, and covers one quarter in specific markets with a $5 entry point that will not transplant everywhere. None of that makes the structure uninteresting. A messaging channel that owns the relationship, a bot wired into account data, and humans reserved for live, trust-building moments is a coherent answer to the oldest leak in affiliate marketing, the gap between a click and a second deposit. But the 117.29% should be read as a claim to interrogate, not a benchmark to budget against.",
         "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/kingfin-case-study-how-a-telegram-funnel-generated-116k-in-revenue-at-117-roi-in-africa\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
       ],
       "zh-TW": [
-        "From Traffic Acquisition to Building an Ecosystem In the trading vertical, there are several points between a click, registration, and the deposit where affiliates risk losing potential customers. This is especially important when working with a Revenue Share model, where earnings depend on ongoing activity on the platform. In this latest Kingfin case study, the...",
+        "先看帳目，因為這正是這個案例的重點。2026 年 9 月 1 日至 11 月 30 日，一套為交易品牌 Kingfin 在七個非洲市場運作、以 Telegram 為核心的漏斗，依業者自報錄得 9,542 個註冊與 2,325 次首存，註冊到首存的轉化率為 24.37%。以 70% 分潤率計算的收益分成達 116,249 美元，對照 53,500 美元支出，帳面利潤 62,749 美元，投資報酬率 117.29%。",
+        "## 七個市場，同一個低門檻",
+        "流量來自奈及利亞、南非、迦納、肯亞、烏干達、尚比亞與辛巴威，這個組合比表面看來更關鍵。這些市場以手機為主要上網方式，訊息軟體往往就是預設的網路入口；而目標國家 5 美元的最低存款門檻，把第一步從一筆需要考慮的消費，降成一次小額嘗試。案例明言，低門檻是設計的一部分，不是當地定價的巧合。在收益分成模式下，推廣方賺的是玩家後續持續活動的分成，而非一次性的獎金，因此那筆小額首存只有在玩家留下來時才有價值——這也是為什麼整套漏斗從一開始就被建成留存系統，而不只是一條拉客的管線。",
+        "## 從 Facebook 點擊到名為 AFRICA BOT 的機器人",
+        "整條路徑分五步：Facebook 廣告買下最初的點擊，Telegram 頻道接住訪客，名為 AFRICA BOT 的機器人接手對話，註冊與首存在同一流程內完成，留存工作隨即展開。透過與 Olymptrade 的 API 串接，機器人能讀到帳戶資料，訊息因此可以依使用者實際做過什麼來反應，而不是對所有人廣播同一句提示。這套東西不是一次到位的：7 月的測試失敗了，案例難得坦白，9 月至 11 月這一輪是重建後的版本，舊做法根本轉化不動。機器人與周邊工具的開發成本約 5,000 美元，這筆固定成本並未計入標題 ROI 的支出欄。",
+        "## AI 回得快，人留得住",
+        "最有參考價值的發現，在於留存到底由誰——或由什麼——來做。自動化與 AI 輔助回覆負責速度與量：即時答覆、提醒、在團隊無法覆蓋的時段給出例行指引。真人客服則在決定新存款者會不會變成常客的時刻表現更好，特別是直播時段：由真人主持、即時回應所建立的習慣，是自動訊息單獨做不到的。因此這個案例的結論是混合模式，而非取代故事：自動化扛起漏斗的吞吐量，人扛起信任。對一個常把機器人包裝成省人力成本的產業來說，這種分工正是這組數字裡最誠實的部分。",
+        "## 117% 這個數字，要連同標籤一起讀",
+        "在任何人照抄這張藍圖之前，有個必要的提醒。這是一份由合作方提供的案例：數字由執行團隊自行呈報，目的是展示自家漏斗，並未經獨立稽核。ROI 的支出欄至少排除了 5,000 美元開發成本，對收益分成背後的玩家虧損隻字未提，而且只涵蓋單一季度、特定市場與 5 美元門檻，這套條件無法原封不動搬到任何地方。這不代表結構本身不值得看：一個握有關係的訊息頻道、一個串上帳戶資料的機器人、把真人留給直播與建立信任的時刻，正面回應了聯盟行銷最古老的漏口——點擊與第二次存款之間的那段空白。但這也意味著，117.29% 應該被當成一個需要追問的主張來讀，而不是拿來編預算的基準。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/kingfin-case-study-how-a-telegram-funnel-generated-116k-in-revenue-at-117-roi-in-africa\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "From Traffic Acquisition to Building an Ecosystem In the trading vertical, there are several points between a click, registration, and the deposit where affiliates risk losing potential customers. This is especially important when working with a Revenue Share model, where earnings depend on ongoing activity on the platform. In this latest Kingfin case study, the...",
+        "先看账目，因为这正是这个案例的重点。2026 年 9 月 1 日至 11 月 30 日，一套为交易品牌 Kingfin 在七个非洲市场运作、以 Telegram 为核心的漏斗，依业者自报录得 9,542 个注册与 2,325 次首存，注册到首存的转化率为 24.37%。以 70% 分成率计算的收益分成达 116,249 美元，对照 53,500 美元支出，账面利润 62,749 美元，投资回报率 117.29%。",
+        "## 七个市场，同一个低门槛",
+        "流量来自尼日利亚、南非、加纳、肯尼亚、乌干达、赞比亚与津巴布韦，这个组合比表面看来更关键。这些市场以手机为主要上网方式，消息软件往往就是默认的网络入口；而目标国家 5 美元的最低存款门槛，把第一步从一笔需要考虑的消费，降成一次小额尝试。案例明言，低门槛是设计的一部分，不是当地定价的巧合。在收益分成模式下，推广方赚的是玩家后续持续活动的分成，而非一次性的奖金，因此那笔小额首存只有在玩家留下来时才有价值——这也是为什么整套漏斗从一开始就被建成留存系统，而不只是一条拉客的管线。",
+        "## 从 Facebook 点击到名为 AFRICA BOT 的机器人",
+        "整条路径分五步：Facebook 广告买下最初的点击，Telegram 频道接住访客，名为 AFRICA BOT 的机器人接手对话，注册与首存在同一流程内完成，留存工作随即展开。通过与 Olymptrade 的 API 对接，机器人能读到账户数据，消息因此可以依用户实际做过什么来反应，而不是对所有人广播同一句提示。这套东西不是一次到位的：7 月的测试失败了，案例难得坦白，9 月至 11 月这一轮是重建后的版本，旧做法根本转化不动。机器人与周边工具的开发成本约 5,000 美元，这笔固定成本并未计入标题 ROI 的支出栏。",
+        "## AI 回得快，人留得住",
+        "最有参考价值的发现，在于留存到底由谁——或由什么——来做。自动化与 AI 辅助回复负责速度与量：即时答复、提醒、在团队无法覆盖的时段给出例行指引。真人客服则在决定新存款者会不会变成常客的时刻表现更好，特别是直播时段：由真人主持、即时回应所建立的习惯，是自动消息单独做不到的。因此这个案例的结论是混合模式，而非取代故事：自动化扛起漏斗的吞吐量，人扛起信任。对一个常把机器人包装成省人力成本的行业来说，这种分工正是这组数字里最诚实的部分。",
+        "## 117% 这个数字，要连同标签一起读",
+        "在任何人照抄这张蓝图之前，有个必要的提醒。这是一份由合作方提供的案例：数字由执行团队自行呈报，目的是展示自家漏斗，并未经独立审计。ROI 的支出栏至少排除了 5,000 美元开发成本，对收益分成背后的玩家亏损只字未提，而且只涵盖单一季度、特定市场与 5 美元门槛，这套条件无法原封不动搬到任何地方。这不代表结构本身不值得看：一个握有关系的消息频道、一个接上账户数据的机器人、把真人留给直播与建立信任的时刻，正面回应了联盟营销最古老的漏口——点击与第二次存款之间的那段空白。但这也意味着，117.29% 应该被当成一个需要追问的主张来读，而不是拿来编预算的基准。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/kingfin-case-study-how-a-telegram-funnel-generated-116k-in-revenue-at-117-roi-in-africa\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/7342998/"
   },
   {
     "slug": "holiday-traffic-how-player-behaviour-changes-provider-and-operator-p",
@@ -1010,9 +1141,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-24",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/7821761/pexels-photo-7821761.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/31379653/pexels-photo-31379653.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://focusgn.com/holiday-traffic-how-player-behaviour-changes-provider-and-operator-perspectives",
     "sourceName": "Focus Gaming News",
@@ -1021,8 +1152,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Holiday traffic: How player behaviour changes – Provider and operator perspectives",
-      "zh-TW": "Holiday traffic: How player behaviour changes – Provider and operator perspectives",
-      "zh-CN": "Holiday traffic: How player behaviour changes – Provider and operator perspectives"
+      "zh-CN": "假期流量问答：圣诞到跨年，玩家行为如何改变",
+      "zh-TW": "假期流量問答：聖誕到跨年，玩家行為如何改變"
     },
     "kicker": {
       "en": "LATEST",
@@ -1030,24 +1161,49 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Press release.- December and the first few weeks of January stand out in the iGaming calendar. Operators launch holiday campaigns, themed categories appear in casino lobbies, and promotional calendars fill up. Alex, Chief Business Development Officer at Royal...",
-      "zh-TW": "Press release.- December and the first few weeks of January stand out in the iGaming calendar. Operators launch holiday campaigns, themed categories appear in casino lobbies, and promotional calendars fill up. Alex, Chief Business Development Officer at Royal...",
-      "zh-CN": "Press release.- December and the first few weeks of January stand out in the iGaming calendar. Operators launch holiday campaigns, themed categories appear in casino lobbies, and promotional calendars fill up. Alex, Chief Business Development Officer at Royal..."
+      "en": "December rewrites the iGaming calendar. Royal Partners' Alex and 1spin4win's Olga Hlukhouskaya describe who shows up, when the peak really lands, and why January needs a different plan from Christmas week.",
+      "zh-CN": "十二月会改写 iGaming 的日历。Royal Partners 的 Alex 与 1spin4win 的 Olga Hlukhouskaya 谈谁会出现、高峰真正落在哪一天，以及为什么一月需要与圣诞周不同的打法。",
+      "zh-TW": "十二月會改寫 iGaming 的行事曆。Royal Partners 的 Alex 與 1spin4win 的 Olga Hlukhouskaya 談誰會出現、高峰真正落在哪一天，以及為什麼一月需要與聖誕週不同的打法。"
     },
     "body": {
       "en": [
-        "Press release.- December and the first few weeks of January stand out in the iGaming calendar. Operators launch holiday campaigns, themed categories appear in casino lobbies, and promotional calendars fill up. Alex, Chief Business Development Officer at Royal Partners, and Olga Hlukhouskaya, Business Development Director at 1spin4win, share their insights into how player behaviour changes...",
+        "Flip the calendar to the last page and the iGaming year changes shape. December and the first weeks of January bring holiday campaigns, themed casino lobbies and promotional schedules packed tighter than any other stretch. To separate habit from evidence, we put the season's recurring questions to two people who watch it from opposite sides of the supply chain: Alex, Chief Business Development Officer at Royal Partners, and Olga Hlukhouskaya, Business Development Director at game provider 1spin4win.",
+        "## Who actually shows up in December: new players or loyal ones?",
+        "Both, but they behave like different audiences sharing one lobby. The holiday period draws in new and returning players attracted by festive campaigns and seasonal themes, while established regulars play more often and stay longer because they simply have more free time. That mix is the season's defining tension. Acquisition offers pitched at newcomers sit alongside retention mechanics for loyal players, and an operator that treats December traffic as one homogeneous surge will misread both halves. Alex and Olga agree on the practical consequence: segmentation matters more in December than in an ordinary month, because the gap between a first-time visitor and a committed regular is at its widest.",
+        "## When does the peak really land?",
+        "Not on Christmas Day itself, when family obligations win. The traffic peak tends to arrive around 30 December, in the loose days between Christmas and New Year when people are off work, at home and looking for entertainment. Geography stretches the season further. In Eastern Europe the holiday window runs longer, so what looks like a sharp spike in one market becomes a broader plateau in another, and campaign calendars that end abruptly on 1 January cut off demand that is still there. New Year's Eve brings its own signature: average session length climbs from about 12 minutes to 15 or 16, a sign that players who do log in that night are settling in rather than dipping in and out.",
+        "## What do players actually play, and how do they find it?",
+        "Visibility decides more than novelty. Seasonal titles placed prominently in the lobby get played; the same games buried three screens deep do not, however good the artwork. Mechanics with a clear festive hook travel well, with Hold and Win-style features and titles such as Christmas Joy Plus Coin cited as the kind of game that matches the mood: simple to understand, built around a visible prize moment. Around the games, operators lean on tournaments and multi-stage campaigns that unfold across the whole holiday stretch rather than single-day promotions, giving players a reason to return on the quiet days between the peaks instead of spending everything on one night.",
+        "## What happens when January arrives?",
+        "The taper is real but gradual. Activity eases through January and only settles back toward normal levels around February, which is why both interviewees treat the post-holiday weeks as part of the same campaign rather than an afterthought. Players acquired in December need a reason to stay once the decorations come down, and multi-stage formats that carry into the new year do that work better than a hard stop. One caveat hangs over every December comparison: holiday data is unusually hard to read, because the calendar itself moves, with weekdays, paydays and public holidays landing differently each year. The direction of the season is consistent. The exact size of any one year's spike deserves more scepticism than it usually gets.",
         "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/holiday-traffic-how-player-behaviour-changes-provider-and-operator-perspectives\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
       ],
       "zh-TW": [
-        "Press release.- December and the first few weeks of January stand out in the iGaming calendar. Operators launch holiday campaigns, themed categories appear in casino lobbies, and promotional calendars fill up. Alex, Chief Business Development Officer at Royal Partners, and Olga Hlukhouskaya, Business Development Director at 1spin4win, share their insights into how player behaviour changes...",
+        "把行事曆翻到最後一頁，iGaming 的一年就換了形狀。十二月與一月頭幾週帶來假期活動、節慶主題的遊戲大廳，以及全年排得最密的促銷檔期。為了分清習慣與證據，我們把這個季節反覆出現的問題，交給兩位站在供應鏈兩端的人：Royal Partners 商務發展長 Alex，以及遊戲供應商 1spin4win 的商務發展總監 Olga Hlukhouskaya。",
+        "## 十二月出現的到底是誰：新玩家還是老玩家？",
+        "兩者都有，但他們像是共用同一個大廳的兩批不同受眾。假期會吸引被節慶活動與季節主題帶進來的新玩家與回流玩家；既有的常客則因為空閒時間變多，玩得更頻繁、停留更久。這種混合正是這個季節的核心張力：面向新客的拉新優惠，與面向忠誠玩家的留存機制並排存在，業者若把十二月流量當成一波同質的高峰 來看，兩半都會看錯。Alex 與 Olga 對實務結論看法一致：十二月的分眾比平常月份更重要，因為初次訪客與死忠常客之間的差距，在這時拉到最大。",
+        "## 高峰真正落在哪一天？",
+        "不在聖誕節當天，那天家庭義務獲勝。流量高峰通常落在 12 月 30 日前後，也就是聖誕與新年之間那幾天鬆散的日子：人們不用上班、待在家裡、找娛樂。地理因素會把季節拉得更長：在東歐，假期窗口持續更久，於是某個市場看似陡峭的尖峰，到了另一個市場變成寬廣的高原，而在 1 月 1 日戛然而止的活動檔期，會切斷仍然存在的需求。跨年夜有自己的特徵：平均遊玩時長從約 12 分鐘升到 15 至 16 分鐘，顯示那晚登入的玩家是坐下來玩，而不是蜻蜓點水。",
+        "## 玩家實際玩什麼，又是怎麼找到的？",
+        "能見度比新鮮感更能決定成敗。被放在大廳顯眼位置的季節遊戲有人玩；同一款遊戲若埋在三層畫面深處，畫面再好也沒人碰。帶有清楚節慶鉤子的機制傳播得特別好，Hold and Win 類玩法與《Christmas Joy Plus Coin》這類作品被點名為契合氣氛的類型：規則易懂、圍繞一個看得見的獎勵時刻設計。遊戲之外，業者倚重錦標賽與橫跨整個假期的多階段活動，而不是單日促銷，讓玩家在高峰之間的平靜日子也有回來的理由，不必把一切押在同一個晚上。",
+        "## 一月來臨之後會發生什麼？",
+        "退潮是真的，但很緩慢。活躍度在一月逐漸回落，要到二月前後才回到接近平常的水準，這也是為什麼兩位受訪者都把假期後的幾週視為同一場活動的一部分，而非事後補救。十二月拉進來的玩家，在裝飾拆掉之後需要留下來的理由，而延續到新年的多階段形式，比硬生生喊停更能完成這件事。最後有個提醒懸在每一次十二月比較之上：假期數據特別難讀，因為行事曆本身每年都在移動，星期、發薪日與公眾假期落點年年不同。這個季節的方向是一致的；但任何一年尖峰的確切大小，都值得比平常多一點懷疑。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/holiday-traffic-how-player-behaviour-changes-provider-and-operator-perspectives\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Press release.- December and the first few weeks of January stand out in the iGaming calendar. Operators launch holiday campaigns, themed categories appear in casino lobbies, and promotional calendars fill up. Alex, Chief Business Development Officer at Royal Partners, and Olga Hlukhouskaya, Business Development Director at 1spin4win, share their insights into how player behaviour changes...",
+        "把日历翻到最后一页，iGaming 的一年就换了形状。十二月与一月头几周带来假期活动、节庆主题的游戏大厅，以及全年排得最密的促销档期。为了分清习惯与证据，我们把这个季节反复出现的问题，交给两位站在供应链两端的人：Royal Partners 商务发展长 Alex，以及游戏供应商 1spin4win 的商务发展总监 Olga Hlukhouskaya。",
+        "## 十二月出现的到底是谁：新玩家还是老玩家？",
+        "两者都有，但他们像是共用同一个大厅的两批不同受众。假期会吸引被节庆活动与季节主题带进来的新玩家与回流玩家；既有的常客则因为空闲时间变多，玩得更频繁、停留更久。这种混合正是这个季节的核心张力：面向新客的拉新优惠，与面向忠诚玩家的留存机制并排存在，业者若把十二月流量当成一波同质的高峰 来看，两半都会看错。Alex 与 Olga 对实务结论看法一致：十二月的分众比平常月份更重要，因为初次访客与死忠常客之间的差距，在这时拉到最大。",
+        "## 高峰真正落在哪一天？",
+        "不在圣诞节当天，那天家庭义务获胜。流量高峰通常落在 12 月 30 日前后，也就是圣诞与新年之间那几天松散的日子：人们不用上班、待在家里、找娱乐。地理因素会把季节拉得更长：在东欧，假期窗口持续更久，于是某个市场看似陡峭的尖峰，到了另一个市场变成宽广的高原，而在 1 月 1 日戛然而止的活动档期，会切断仍然存在的需求。跨年夜有自己的特征：平均游玩时长从约 12 分钟升到 15 至 16 分钟，显示那晚登录的玩家是坐下来玩，而不是蜻蜓点水。",
+        "## 玩家实际玩什么，又是怎么找到的？",
+        "能见度比新鲜感更能决定成败。被放在大厅显眼位置的季节游戏有人玩；同一款游戏若埋在三层画面深处，画面再好也没人碰。带有清楚节庆钩子的机制传播得特别好，Hold and Win 类玩法与《Christmas Joy Plus Coin》这类作品被点名为契合气氛的类型：规则易懂、围绕一个看得见的奖励时刻设计。游戏之外，业者倚重锦标赛与横跨整个假期的多阶段活动，而不是单日促销，让玩家在高峰之间的平静日子也有回来的理由，不必把一切押在同一个晚上。",
+        "## 一月来临之后会发生什么？",
+        "退潮是真的，但很缓慢。活跃度在一月逐渐回落，要到二月前后才回到接近平常的水平，这也是为什么两位受访者都把假期后的几周视为同一场活动的一部分，而非事后补救。十二月拉进来的玩家，在装饰拆掉之后需要留下来的理由，而延续到新年的多阶段形式，比硬生生喊停更能完成这件事。最后有个提醒悬在每一次十二月比较之上：假期数据特别难读，因为日历本身每年都在移动，星期、发薪日与公众假期落点年年不同。这个季节的方向是一致的；但任何一年尖峰的确切大小，都值得比平常多一点怀疑。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/holiday-traffic-how-player-behaviour-changes-provider-and-operator-perspectives\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/31379653/"
   },
   {
     "slug": "bookies-corner-bumper-boxing-day-of-premier-league-action-approaches",
