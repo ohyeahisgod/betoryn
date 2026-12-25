@@ -785,9 +785,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-25",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/4593309/pexels-photo-4593309.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo",
     "sourceName": "BBC Sport",
@@ -796,8 +796,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "The 26 best sports photos of 2026 - and the stories behind them",
-      "zh-TW": "The 26 best sports photos of 2026 - and the stories behind them",
-      "zh-CN": "The 26 best sports photos of 2026 - and the stories behind them"
+      "zh-TW": "2026年26張最佳體育照片：快門背後的濕身、等待與五小時修圖",
+      "zh-CN": "2026年26张最佳体育照片：快门背后的湿身、等待与五小时修图"
     },
     "kicker": {
       "en": "LATEST",
@@ -805,24 +805,52 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "How exactly do you photograph cars racing at 200mph? Why is getting drenched sometimes part of the job? And which of these images needed five hours of editing?",
-      "zh-TW": "How exactly do you photograph cars racing at 200mph? Why is getting drenched sometimes part of the job? And which of these images needed five hours of editing?",
-      "zh-CN": "How exactly do you photograph cars racing at 200mph? Why is getting drenched sometimes part of the job? And which of these images needed five hours of editing?"
+      "en": "How do you photograph cars at almost 200mph, why does getting soaked count as part of the job, and which frame needed five hours at a computer? The photographers behind the year's 26 defining images explain their craft.",
+      "zh-TW": "時速近200英里的賽車怎麼拍？為什麼全身濕透也算工作的一部分？哪一張照片花了五小時後製？拍下今年26張代表作的攝影師，親自拆解鏡頭背後的功夫。",
+      "zh-CN": "时速近200英里的赛车怎么拍？为什么全身湿透也算工作的一部分？哪一张照片花了五小时后期？拍下今年26张代表作的摄影师，亲自拆解镜头背后的功夫。"
     },
     "body": {
       "en": [
-        "How exactly do you photograph cars racing at 200mph? Why is getting drenched sometimes part of the job? And which of these images needed five hours of editing?",
+        "The hardest photograph of the year may have been taken at one-eighth of a second. On a rooftop inside Daytona International Speedway, Chris Graythen waited for the blue hour after sunset, when sky and infield sink into the same deep blue against the lit banking. Cars were running two and three wide at almost 200mph on 31-degree banking, travelling about 10 metres inside a single exposure. Graythen panned smoothly with the pack, keeping detail in the machines while the speedway dissolved into streaks of colour. It is one of 26 images chosen as the best sports photographs of 2026, from a World Cup and Winter Olympics to a London park cricket pitch.",
+        "## One-eighth of a second at Daytona",
+        "Speed, in these frames, is rarely frozen. It is negotiated. Cris Esqueda's boxing photograph does the opposite of Graythen's pan, arresting a fraction of a second in which a fighter's face distorts on impact and sweat hangs in the air. At the other extreme, Clive Brunskill shot at 40 frames per second through the confetti at the Madrid Open, locking focus at the last moment so Jannik Sinner's face and trophy stayed clear after a one-sided final against Alexander Zverev.",
+        "## Lying in the dew, standing in the water",
+        "Some of the year's best positions were simply uncomfortable. Yong Teck Lim began a golf round after overnight rain, read the dew and silhouettes on the first tee, then lay flat on the grass and got soaked for the angle; sometimes that is part of the job, he noted, and the trade-off was worth it. Al Bello planted himself in front of Carson Benge after the New York Mets rookie broke the team's rookie hits record, correctly guessing a celebratory drenching was coming and that he would get one chance at it.",
+        "## The five-hour halfpipe",
+        "The most constructed image took the longest to make. For a Winter Olympics layering project, Hector Vivas clamped a camera to the ice at the women's snowboard halfpipe final in Milano-Cortina, anchored it so it could not move, fired it by remote shutter all competition, then spent about five hours stacking the runs into one composite containing the entire final. Nothing is invented, yet no spectator ever saw that picture with their own eyes. It poses a fair question for 2026: is the definitive image the one caught in an instant, or the one assembled afterwards?",
+        "## Angles nobody else bothered with",
+        "Much of the collection is a lesson in standing somewhere unusual. Charlotte Wilson shot from the tribune rather than pitchside and captured a whole match's emotions in one symmetrical frame as England missed a place in the World Cup final. Julian Finney worked from a catwalk above the Kansas City stadium and found Lionel Messi walking alone to take a corner, ringed by thousands of fans, in what was almost his final World Cup match. In Beijing, Lintao Zhang hunted fresh perspectives at the gymnastics World Challenge Cup until Luca Flora Lovasz soared into a frame where hoop and costume colours locked into something almost abstract.",
+        "What unites the 26 is not the size of the event. A cave in Turkey found by Naomi Baker on her first England women's camp back from maternity leave, sits comfortably beside a World Cup catwalk. Scores will blur; these frames are how 2026 will be remembered, which is why the waiting, the soaking and the five hours at a screen were worth it.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "How exactly do you photograph cars racing at 200mph? Why is getting drenched sometimes part of the job? And which of these images needed five hours of editing?",
+        "今年最難拍的一張照片，快門可能只開了八分之一秒。在 Daytona 國際賽道的屋頂上，Chris Graythen 等著日落後的「藍色時刻」，天色與內場同時沉入深藍，襯著燈火通明的斜坡彎道。賽車以接近時速200英里、兩三台並排衝過31度斜坡，一次曝光就移動約10公尺；他平穩跟著車群搖鏡，讓車身保有細節，賽道化成色彩拖影。這是2026年26張最佳體育照片之一，題材從足球世界盃、米蘭－科爾蒂納冬季奧運，到倫敦公園裡乾旱的板球場。",
+        "## Daytona 的八分之一秒",
+        "在這些畫面裡，速度很少被凍結，而是被拿捏。Cris Esqueda 的拳擊照片走相反路線：抓住不到一秒的瞬間，拳手的臉在重擊下變形，汗珠懸在半空。另一個極端是 Clive Brunskill 在馬德里公開賽以每秒40格連拍穿過彩紙，最後一刻鎖定焦點，讓 Jannik Sinner 一面倒擊敗 Alexander Zverev 後舉盃的臉與獎盃都清晰。兩個極端之間，才是真正的功力：決定讓多少糊掉，又把多少釘死。",
+        "## 躺進露水裡，站在水花邊",
+        "今年幾個最好的機位，說穿了就是不舒服。Yong Teck Lim 在隔夜雨後的清晨拍高爾夫，看準第一洞的露水與剪影，趴平草地全身濕透換角度；他說有時候這就是工作的一部分，而交易很划算。Sona Maleterova 在伯明罕歐洲田徑錦標賽用10mm超廣角拍3000公尺障礙水池跳躍，同樣沒能全身而退。Al Bello 站在剛打破紐約大都會隊史新秀安打紀錄的 Carson Benge 正前方，賭慶祝潑水即將到來、而他只有一次機會——他賭對了。",
+        "## 花五小時疊出的U型池決賽",
+        "整組裡最「做」出來的一張花了最久。為了冬季奧運的疊圖計畫，Hector Vivas 把相機夾在米蘭－科爾蒂納女子單板滑雪U型池決賽的冰面上，確保紋風不動，整場以遙控快門拍攝，再花約五小時把所有滑行疊進一張合成圖，讓整場決賽同時存在。畫面沒有虛構，但沒有觀眾親眼看過這個景象。它丟出一個好問題：決定性的影像，是瞬間抓住的那張，還是事後組裝的那張？",
+        "## 沒人想站的位置",
+        "這批作品很大一部分在教人站到不尋常的地方。Charlotte Wilson 不蹲場邊改坐看台，用對稱構圖收進英格蘭無緣世界盃決賽那場的全部情緒。Julian Finney 爬上堪薩斯城球場貓道，看見 Lionel Messi 在數以千計球迷環繞下獨自走向角球區，那幾乎是他的世界盃告別戰。Maja Hitij 背著器材爬兩趟柏林勝利紀念柱285級階梯，假裝空拍機，拍下馬拉松5萬6千名跑者的一部分。在北京，Lintao Zhang 在體操世界挑戰盃不斷找角度，直到 Luca Flora Lovasz 騰空，呼拉圈與服裝色彩扣成近乎抽象的圖案。",
+        "把26張連在一起的不是賽事規模。Naomi Baker 產假後首度隨英格蘭女足集訓，在土耳其找到洞穴，讓陽光從洞頂灑下替休息球員打出對比，與世界盃貓道上的梅西並列毫不遜色。比分會模糊，2026年卻會透過這些畫面被記住——等待、濕透的衣服、五小時盯螢幕，正是為此值得。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "How exactly do you photograph cars racing at 200mph? Why is getting drenched sometimes part of the job? And which of these images needed five hours of editing?",
+        "今年最难拍的一张照片，快门可能只开了八分之一秒。在 Daytona 国际赛道的屋顶上，Chris Graythen 等着日落后的“蓝色时刻”，天色与内场同时沉入深蓝，衬着灯火通明的斜坡弯道。赛车以接近时速200英里、两三台并排冲过31度斜坡，一次曝光就移动约10米；他平稳跟着车群摇镜，让车身保留细节，赛道化成色彩拖影。这是2026年26张最佳体育照片之一，题材从足球世界杯、米兰－科尔蒂纳冬奥会，到伦敦公园里干旱的板球场。",
+        "## Daytona 的八分之一秒",
+        "在这些画面里，速度很少被冻结，而是被拿捏。Cris Esqueda 的拳击照片走相反路线：抓住不到一秒的瞬间，拳手的脸在重击下变形，汗珠悬在半空。另一个极端是 Clive Brunskill 在马德里公开赛以每秒40格连拍穿过彩纸，最后一刻锁定焦点，让 Jannik Sinner 一边倒击败 Alexander Zverev 后举杯的脸与奖杯都清晰。两个极端之间，才是真正的功力：决定让多少糊掉，又把多少钉死。",
+        "## 躺进露水里，站在水花边",
+        "今年几个最好的机位，说穿了就是不舒服。Yong Teck Lim 在隔夜雨后的清晨拍高尔夫，看准第一洞的露水与剪影，趴平草地全身湿透换角度；他说有时候这就是工作的一部分，而交易很划算。Sona Maleterova 在伯明翰欧洲田径锦标赛用10mm超广角拍3000米障碍水池跳跃，同样没能全身而退。Al Bello 站在刚打破纽约大都会队史新秀安打纪录的 Carson Benge 正前方，赌庆祝泼水即将到来、而他只有一次机会——他赌对了。",
+        "## 花五小时叠出的U型池决赛",
+        "整组里最“做”出来的一张花了最久。为了冬奥会的叠图项目，Hector Vivas 把相机夹在米兰－科尔蒂纳女子单板滑雪U型池决赛的冰面上，确保纹丝不动，整场以遥控快门拍摄，再花约五小时把所有滑行叠进一张合成图，让整场决赛同时存在。画面没有虚构，但没有观众亲眼看过这个景象。它抛出一个好问题：决定性的影像，是瞬间抓住的那张，还是事后组装的那张？",
+        "## 没人想站的位置",
+        "这批作品很大一部分在教人站到不寻常的地方。Charlotte Wilson 不蹲场边改坐看台，用对称构图收进英格兰无缘世界杯决赛那场的全部情绪。Julian Finney 爬上堪萨斯城球场猫道，看见 Lionel Messi 在数以千计球迷环绕下独自走向角球区，那几乎是他的世界杯告别战。Maja Hitij 背着器材爬两趟柏林胜利纪念柱285级台阶，假装无人机，拍下马拉松5.6万名跑者的一部分。在北京，Lintao Zhang 在体操世界挑战杯不断找角度，直到 Luca Flora Lovasz 腾空，呼啦圈与服装色彩扣成近乎抽象的图案。",
+        "把26张连在一起的不是赛事规模。Naomi Baker 产假后首次随英格兰女足集训，在土耳其找到洞穴，让阳光从洞顶洒下替休息球员打出对比，与世界杯猫道上的梅西并列毫不逊色。比分会模糊，2026年却会通过这些画面被记住——等待、湿透的衣服、五小时盯屏幕，正是为此值得。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/4593309/"
   },
   {
     "slug": "tribe-out-of-tour-after-christmas-eve-eye-surgery",
@@ -830,9 +858,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-25",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/7594177/pexels-photo-7594177.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/3602833/pexels-photo-3602833.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo",
     "sourceName": "BBC Sport",
@@ -841,8 +869,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Tribe out of tour after Christmas Eve eye surgery",
-      "zh-TW": "Tribe out of tour after Christmas Eve eye surgery",
-      "zh-CN": "Tribe out of tour after Christmas Eve eye surgery"
+      "zh-TW": "平安夜緊急眼部手術，Tribe 確定缺席節禮日測試賽與南非巡迴",
+      "zh-CN": "平安夜紧急眼部手术，Tribe 确定缺席节礼日测试赛与南非巡回"
     },
     "kicker": {
       "en": "LATEST",
@@ -850,24 +878,49 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Asa Tribe is out of the Boxing Day Test and the rest of England’s tour of South Africa after having an eye operation on Christmas Eve.",
-      "zh-TW": "Asa Tribe is out of the Boxing Day Test and the rest of England’s tour of South Africa after having an eye operation on Christmas Eve.",
-      "zh-CN": "Asa Tribe is out of the Boxing Day Test and the rest of England’s tour of South Africa after having an eye operation on Christmas Eve."
+      "en": "A week after a composed Test debut, Asa Tribe spent Christmas Eve in a Johannesburg operating theatre. The eye surgery was successful, but England lose their new number three for Centurion and Cape Town.",
+      "zh-TW": "測試賽首秀沉穩過關才一週，Asa Tribe 的平安夜卻在約翰尼斯堡的手術室裡度過。眼部手術成功，但英格蘭確定在森圖里昂與開普敦兩戰失去這位新三號打者。",
+      "zh-CN": "测试赛首秀沉稳过关才一周，Asa Tribe 的平安夜却在约翰内斯堡的手术室里度过。眼部手术成功，但英格兰确定在森图里昂与开普敦两战失去这位新三号打者。"
     },
     "body": {
       "en": [
-        "Asa Tribe is out of the Boxing Day Test and the rest of England’s tour of South Africa after having an eye operation on Christmas Eve.",
+        "Christmas Eve was supposed to be about a second Test cap. Instead, Asa Tribe spent it in an operating theatre in Johannesburg, and England will go into the Boxing Day Test at Centurion without the batter who, a week earlier, had looked entirely at home on debut. The 22-year-old Glamorgan player has been ruled out of the rest of the South Africa tour after eye surgery on Christmas Eve, ending a breakthrough fortnight in the cruellest possible way.",
+        "## From sinus trouble to surgery in 48 hours",
+        "The timeline moved quickly. Tribe fell ill with a sinus problem after England trained at Centurion Park on Wednesday. As his condition deteriorated he missed Thursday's training session and was admitted to Morningside Hospital in Johannesburg, where the illness led to an eye issue requiring an operation that night. Local surgeons were scrambled on Christmas Eve, and the surgery was successful. Tribe, who is long-sighted and wears spectacles even when batting, is recovering in hospital and is expected to be discharged during the Boxing Day Test. There is no timescale on his recovery, and he is due to return home before the three-Test series ends. His parents had arrived in South Africa on Christmas morning hoping to watch him play.",
+        "## A debut that promised more",
+        "What makes the timing so harsh is how well the story had been going. Tribe, Jersey-born and the first Jerseyman to play Test cricket, had only been in the squad for about a day, called up to replace the injured Ben McKinney, when Jamie Smith woke up ill on the morning of the first Test at the Wanderers. Tribe found out he was playing roughly two hours before the toss, took a blow on the shoulder from Anrich Nortje with his first ball in Test cricket, and still made a composed 56. He added 36 in the second innings, 92 runs in all, fielded well at first slip, and England won by 218 runs to lead the series 1-0. A second cap at Centurion looked a formality.",
+        "## Smith to number three, Cox keeps the gloves",
+        "Tribe's absence reshuffles England's order rather than simply restoring it. Smith returns to the XI and will bat at number three for the first time in his Test career, while Jordan Cox, who took the wicketkeeping gloves when Smith fell ill in Johannesburg, keeps them and stays down the order. It is a notable show of faith in Cox and a fresh experiment for Smith, who has batted at first drop 13 times in first-class cricket, averaging 43.23 with two hundreds, but never in a Test. The alternative, Ollie Pope, has done the job 63 times for England yet appears to sit at the bottom of the pecking order.",
+        "## No replacement named, and a green pitch waiting",
+        "England have not yet named a replacement in the squad, backing the group on hand to chase an unassailable 2-0 lead against the world's top-ranked Test side. That will not come easily at Centurion, where South Africa have won 25 of their 31 Tests and captain Temba Bavuma has warned of a green, seam-friendly pitch designed to help the fast bowlers on both sides. England's attack, with Jofra Archer among those relishing such surfaces, may not mind. But the batting order they send out on Boxing Day will carry an asterisk: the young man who earned the number three spot a week ago will be watching from a hospital ward, his tour over almost before it began.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Asa Tribe is out of the Boxing Day Test and the rest of England’s tour of South Africa after having an eye operation on Christmas Eve.",
+        "平安夜本該是迎接第二頂測試賽帽子的前夕，Asa Tribe 卻在約翰尼斯堡的手術室裡度過。一週前才在首秀顯得老神在在的這位打者，確定缺席森圖里昂的節禮日測試賽，英格蘭的打線也因此被迫重排。這位22歲的 Glamorgan 球員在平安夜接受眼部手術後，確定退出南非巡迴的剩餘賽程，一段原本風光的突破之旅，以最殘忍的方式畫下句點。",
+        "## 從鼻竇不適到進手術室，只有48小時",
+        "病情發展得很快。Tribe 週三在森圖里昂公園隨隊訓練後，出現鼻竇方面的不適；狀況持續惡化，他缺席了週四的訓練，隨後被送進約翰尼斯堡的 Morningside 醫院，病情牽連到眼睛，必須在當晚動手術。當地外科醫師在平安夜緊急集結，手術順利完成。Tribe 本身是遠視，連上場打擊都戴著眼鏡；他目前在醫院休養，預計在節禮日測試賽進行期間出院。復原時間尚無定論，他將在三場測試賽系列結束前先行返國。更令人唏噓的是，他的父母聖誕節早上才抵達南非，原本是來看兒子比賽的。",
+        "## 首秀打得像老將，劇本卻急轉直下",
+        "時機之所以如此殘酷，是因為故事原本走得太順。出生於澤西島、是史上第一位打測試賽的澤西人的 Tribe，原本只是頂替受傷的 Ben McKinney 入選，進隊才約一天，Jamie Smith 就在約翰尼斯堡首戰當天早上病倒。Tribe 大約在擲幣前兩小時才知道自己要上場，測試賽生涯第一球就被 Anrich Nortje 砸中肩膀，卻仍沉穩打下56分；第二局再添36分，整場貢獻92分，在一壘滑接位置的守備也穩健，英格蘭以218分大勝，系列賽1比0領先。在森圖里昂拿到第二頂帽子，原本看似只是形式。",
+        "## Smith 移到三號，Cox 續掌手套",
+        "Tribe 缺陣帶來的不是單純的「原班人馬回歸」，而是整條打線重組。Smith 回到先發名單，將生涯首度在測試賽擔任三號打者；當初因 Smith 病倒而接下捕手手套的 Jordan Cox 則續任捕手，留在後段棒次。這是對 Cox 的明顯信任，也是對 Smith 的新實驗：他在首級板球打過13次三號，平均43.23、兩支百分，卻從未在測試賽站過這個位置。另一個選項 Ollie Pope 為英格蘭打了63次三號，如今卻似乎排在順位的最末端。",
+        "## 替補未定，森圖里昂的綠色球道在等",
+        "英格蘭尚未宣布遞補人選，選擇信任現有陣容，去挑戰對世界排名第一的測試賽球隊取得2比0的絕對領先。這在森圖里昂絕不容易：南非在這裡31場測試賽贏了25場，隊長 Temba Bavuma 更預告會準備一條偏綠、利於快速投手的球道。擁有 Jofra Archer 等愛打這種場地的英格蘭投手群或許樂見其成。但節禮日走上場的那條打線，終究少了一個人——一週前靠自己贏下三號位置的年輕人，只能在病房裡看著這一切，他的巡迴之旅幾乎還沒開始就結束了。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Asa Tribe is out of the Boxing Day Test and the rest of England’s tour of South Africa after having an eye operation on Christmas Eve.",
+        "平安夜本该是迎接第二顶测试赛帽子的前夕，Asa Tribe 却在约翰内斯堡的手术室里度过。一周前才在首秀显得老神在在的这位打者，确定缺席森图里昂的节礼日测试赛，英格兰的打线也因此被迫重排。这位22岁的 Glamorgan 球员在平安夜接受眼部手术后，确定退出南非巡回的剩余赛程，一段原本风光的突破之旅，以最残忍的方式画下句点。",
+        "## 从鼻窦不适到进手术室，只有48小时",
+        "病情发展得很快。Tribe 周三在森图里昂公园随队训练后，出现鼻窦方面的不适；状况持续恶化，他缺席了周四的训练，随后被送进约翰内斯堡的 Morningside 医院，病情牵连到眼睛，必须在当晚动手术。当地外科医生在平安夜紧急集结，手术顺利完成。Tribe 本身是远视，连上场打击都戴着眼镜；他目前在医院休养，预计在节礼日测试赛进行期间出院。恢复时间尚无定论，他将在三场测试赛系列结束前先行回国。更令人唏嘘的是，他的父母圣诞节早上才抵达南非，原本是来看儿子比赛的。",
+        "## 首秀打得像老将，剧本却急转直下",
+        "时机之所以如此残酷，是因为故事原本走得太顺。出生于泽西岛、是史上第一位打测试赛的泽西人的 Tribe，原本只是顶替受伤的 Ben McKinney 入选，进队才约一天，Jamie Smith 就在约翰内斯堡首战当天早上病倒。Tribe 大约在掷币前两小时才知道自己要上场，测试赛生涯第一球就被 Anrich Nortje 砸中肩膀，却仍沉稳打下56分；第二局再添36分，整场贡献92分，在一垒滑接位置的防守也稳健，英格兰以218分大胜，系列赛1比0领先。在森图里昂拿到第二顶帽子，原本看似只是形式。",
+        "## Smith 移到三号，Cox 续掌手套",
+        "Tribe 缺阵带来的不是单纯的“原班人马回归”，而是整条打线重组。Smith 回到首发名单，将生涯首次在测试赛担任三号打者；当初因 Smith 病倒而接下捕手手套的 Jordan Cox 则续任捕手，留在后段棒次。这是对 Cox 的明显信任，也是对 Smith 的新实验：他在首级板球打过13次三号，平均43.23、两支百分，却从未在测试赛站过这个位置。另一个选项 Ollie Pope 为英格兰打了63次三号，如今却似乎排在顺位的最末端。",
+        "## 替补未定，森图里昂的绿色球道在等",
+        "英格兰尚未宣布递补人选，选择信任现有阵容，去挑战对世界排名第一的测试赛球队取得2比0的绝对领先。这在森图里昂绝不容易：南非在这里31场测试赛赢了25场，队长 Temba Bavuma 更预告会准备一条偏绿、利于快速投手的球道。拥有 Jofra Archer 等爱打这种场地的英格兰投手群或许乐见其成。但节礼日走上场的那条打线，终究少了一个人——一周前靠自己赢下三号位置的年轻人，只能在病房里看着这一切，他的巡回之旅几乎还没开始就结束了。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/3602833/"
   },
   {
     "slug": "66-goals-in-10-games-the-most-remarkable-day-in-english-football-his",
@@ -875,9 +928,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-25",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/14317218/pexels-photo-14317218.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/1933597/pexels-photo-1933597.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo",
     "sourceName": "BBC Sport",
@@ -886,8 +939,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "66 goals in 10 games - the most remarkable day in English football history?",
-      "zh-TW": "66 goals in 10 games - the most remarkable day in English football history?",
-      "zh-CN": "66 goals in 10 games - the most remarkable day in English football history?"
+      "zh-TW": "10場66球：1963年節禮日，英格蘭足球史上最瘋狂的下午",
+      "zh-CN": "10场66球：1963年节礼日，英格兰足球史上最疯狂的下午"
     },
     "kicker": {
       "en": "LATEST",
@@ -895,24 +948,52 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.",
-      "zh-TW": "If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.",
-      "zh-CN": "If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963."
+      "en": "Every December the same screenshot returns: the First Division results from Boxing Day 1963, when 10 matches produced 66 goals. The scorelines are famous; the stories inside them are stranger still.",
+      "zh-TW": "每年12月，同一張截圖總會在社群上回歸：1963年節禮日的英格蘭甲組聯賽賽果，10場比賽轟進66球。比分人人耳熟，比分裡的故事卻更離奇。",
+      "zh-CN": "每年12月，同一张截图总会在社交媒体上回归：1963年节礼日的英格兰甲组联赛赛果，10场比赛轰进66球。比分人人耳熟，比分里的故事却更离奇。"
     },
     "body": {
       "en": [
-        "If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.",
+        "If you spend any time on social media in December, you have seen the screenshot: 10 First Division results from Boxing Day 1963, each more implausible than the last. Fulham 10-1 Ipswich Town, West Ham United 2-8 Blackburn Rovers, Burnley 6-1 Manchester United, Liverpool 6-1 Stoke City, West Bromwich Albion 4-4 Tottenham Hotspur. The afternoon produced 66 goals in 10 games, 6.6 per match, a top-flight record untouched through more than six decades of festive football.",
+        "## Fulham 10-1 Ipswich: three goals in three minutes",
+        "The headline result came at Craven Cottage, against an Ipswich side crowned champions 18 months earlier under Alf Ramsey. Ramsey had been poached by England, Jackie Milburn had taken over, and Ipswich arrived bottom. Fulham were 1-0 up when Graham Leggat scored three times between the 17th and 20th minutes, then the fastest hat-trick in top-flight history, a record that stood 52 years until Sadio Mane broke it in 2015. Leggat added a fourth, Bobby Howfield scored a hat-trick, and future England manager Bobby Robson was also on target. It remains Fulham's biggest league win and Ipswich's heaviest defeat, in a season when Ipswich conceded 121 goals and went down.",
+        "## Burnley 6-1 United, and the teenager it unleashed",
+        "The most consequential thrashing came at Turf Moor. United, nearly six years on from Munich and still being rebuilt by Matt Busby, had won the FA Cup seven months earlier but finished 15th and 19th in the previous two seasons. Burnley, 1960 champions and top-four regulars, were no pushovers: Andy Lochhead scored four and Paddy Crerand was sent off. Busby called up two teenagers for the return at Old Trafford two days later, 16-year-old debutant Willie Anderson and 17-year-old George Best, making his second appearance. Best scored the first of his 179 United goals in a 5-1 win and became a regular almost overnight; within a month he was alongside Denis Law and Bobby Charlton, the trio that would win the league in 1965 and 1967 and the European Cup in 1968.",
+        "## The rest of the avalanche",
+        "Leaders Blackburn won 8-2 at West Ham, Fred Pickering and Andy McEvoy both scoring hat-tricks. Roger Hunt scored four as Liverpool beat Stoke 6-1 on the way to Bill Shankly's first title. Chelsea won 5-1 at Blackpool; two games finished 3-3. Even the lowest-scoring game mattered: Leicester beat champions Everton 2-0 through two Ken Keyworth goals and a Gordon Banks clean sheet, then won 3-0 at Goodison 48 hours later. Those were Everton's only league defeats between December and March, and they finished five points behind Liverpool.",
+        "## A strike, tracksuit bottoms, and a missing match",
+        "The 4-4 at The Hawthorns nearly never happened. West Brom's players were feuding with manager Jimmy Hagan, who insisted they train in shorts, not tracksuit bottoms, despite plummeting temperatures. Ten handed in transfer requests on 10 December, more than 20 reportedly struck days later, and only a Christmas Eve board meeting allowing tracksuit bottoms in cold weather got the game on. Jimmy Greaves scored twice for Tottenham before Don Howe equalised in the 80th minute. The graphic even misses a postponed Birmingham v Arsenal game, won 4-1 by Arsenal two days later: really 71 goals, not 66.",
+        "The returns, played 48 hours later in a scheduling quirk almost unimaginable now, showed how freakish it had been: Ipswich beat Fulham 4-2, West Ham won 3-1 at Blackburn, United thrashed Burnley 5-1. Sixty-six goals, a 52-year hat-trick record, a tracksuit strike and the launch of George Best. If English football has known a more remarkable day, it has kept itself very quiet.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.",
+        "12月滑社群，你一定看過那張截圖：1963年節禮日的10場甲組聯賽賽果，一場比一場不像真的。富勒姆10比1伊普斯威奇、西漢姆2比8布萊克本、伯恩利6比1曼聯、利物浦6比1史托克城、西布朗4比4熱刺。那個下午10場轟進66球，平均6.6球，頂級聯賽紀錄超過六十年無人能破。數字是迷因，數字裡的事才是歷史。",
+        "## 富勒姆10比1伊普斯威奇：三分鐘三球",
+        "最搶眼的比分在克拉文農舍。伊普斯威奇18個月前才在 Alf Ramsey 帶領下奪冠，Ramsey 被英格蘭挖走後 Jackie Milburn 接手，球隊來訪時已榜尾。富勒姆先進一球，Graham Leggat 在第17到20分鐘連進三球，寫下當時頂級聯賽最快帽子戲法，紀錄保持52年，直到2015年被 Sadio Mane 打破。Leggat 再添一球，Bobby Howfield 也演帽子戲法，未來英格蘭主帥 Bobby Robson 同樣進球。這仍是富勒姆最大聯賽勝利、伊普斯威奇最慘敗仗；那季他們丟121球降級。",
+        "## 伯恩利6比1曼聯，逼出17歲少年",
+        "影響最深的慘敗在特夫摩爾。慕尼黑空難近六年後 Matt Busby 仍在重建曼聯，球隊七個月前拿足總盃，前兩季卻只排15、19名。1960年冠軍伯恩利年年穩居前四，Andy Lochhead 獨進四球，Paddy Crerand 被罰下。Busby 在兩天後老特拉福德回程戰拉上兩名少年：16歲首秀的 Willie Anderson 與第二次上場、17歲的 George Best。Best 在5比1大勝攻入曼聯生涯179球的第一球，幾乎一夜成為主力；不到一個月他已與 Denis Law、Bobby Charlton 同場，那組後來贏下1965、1967年聯賽與1968年歐洲盃的三叉戟，就誕生於羞辱之後。",
+        "## 雪崩的其餘部分",
+        "榜首布萊克本客場8比2西漢姆，Fred Pickering 與 Andy McEvoy 各演帽子戲法。Roger Hunt 四球，利物浦6比1史托克城，朝 Bill Shankly 首座聯賽冠軍前進。切爾西5比1黑池、諾丁漢森林3比3雪菲爾聯、狼隊3比3維拉、雪菲爾星期三3比0博爾頓。進球最少的一場也關鍵：萊斯特城靠 Ken Keyworth 兩球與 Gordon Banks 零封2比0擊敗衛冕冠軍艾佛頓，48小時後又客場3比0。那是艾佛頓12月到3月僅有的聯賽敗仗，最終以5分屈居利物浦之後。",
+        "## 罷工、長褲，和一場消失的比賽",
+        "山楂球場4比4差點踢不成。西布朗球員與主帥 Jimmy Hagan 對立，他堅持天寒也要穿短褲訓練、不准運動長褲。12月10日10人遞交轉會申請，數日後據報逾20人罷訓，直到平安夜董事會同意寒冷天氣可穿長褲，比賽才進行。Jimmy Greaves 為熱刺梅開二度，Don Howe 第80分鐘追平。截圖還少一場：22隊本該11場，伯明罕對兵工廠因天氣延期，兩天後兵工廠4比1獲勝。那天本該是71球，不是66球。",
+        "48小時後就踢回程戰，這種排程今天難以想像，也襯托那天的反常：伊普斯威奇4比2富勒姆、西漢姆客場3比1布萊克本、曼聯5比1伯恩利。66球、保持52年的帽子戲法紀錄、為長褲而起的罷工，加上 Best 橫空出世——如果英格蘭足球還有更非凡的一天，它藏得非常安靜。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.",
+        "12月刷社交媒体，你一定看过那张截图：1963年节礼日的10场甲组联赛赛果，一场比一场不像真的。富勒姆10比1伊普斯威奇、西汉姆2比8布莱克本、伯恩利6比1曼联、利物浦6比1斯托克城、西布朗4比4热刺。那个下午10场轰进66球，平均6.6球，顶级联赛纪录超过六十年无人能破。数字是梗，数字里的事才是历史。",
+        "## 富勒姆10比1伊普斯威奇：三分钟三球",
+        "最抢眼的比分在克拉文农舍。伊普斯威奇18个月前才在 Alf Ramsey 带领下夺冠，Ramsey 被英格兰挖走后 Jackie Milburn 接手，球队来访时已榜尾。富勒姆先进一球，Graham Leggat 在第17到20分钟连进三球，写下当时顶级联赛最快帽子戏法，纪录保持52年，直到2015年被 Sadio Mane 打破。Leggat 再添一球，Bobby Howfield 也演帽子戏法，未来英格兰主帅 Bobby Robson 同样进球。这仍是富勒姆最大联赛胜利、伊普斯威奇最惨败仗；那季他们丢121球降级。",
+        "## 伯恩利6比1曼联，逼出17岁少年",
+        "影响最深的惨败在特夫摩尔。慕尼黑空难近六年后 Matt Busby 仍在重建曼联，球队七个月前拿足总杯，前两季却只排15、19名。1960年冠军伯恩利年年稳居前四，Andy Lochhead 独进四球，Paddy Crerand 被罚下。Busby 在两天后老特拉福德回程战拉上两名少年：16岁首秀的 Willie Anderson 与第二次上场、17岁的 George Best。Best 在5比1大胜攻入曼联生涯179球的第一球，几乎一夜成为主力；不到一个月他已与 Denis Law、Bobby Charlton 同场，那组后来赢下1965、1967年联赛与1968年欧洲冠军杯的三叉戟，就诞生于羞辱之后。",
+        "## 雪崩的其余部分",
+        "榜首布莱克本客场8比2西汉姆，Fred Pickering 与 Andy McEvoy 各演帽子戏法。Roger Hunt 四球，利物浦6比1斯托克城，朝 Bill Shankly 首座联赛冠军前进。切尔西5比1布莱克浦、诺丁汉森林3比3谢菲尔德联、狼队3比3维拉、谢菲尔德星期三3比0博尔顿。进球最少的一场也关键：莱斯特城靠 Ken Keyworth 两球与 Gordon Banks 零封2比0击败卫冕冠军埃弗顿，48小时后又客场3比0。那是埃弗顿12月到3月仅有的联赛败仗，最终以5分屈居利物浦之后。",
+        "## 罢工、长裤，和一场消失的比赛",
+        "山楂球场4比4差点踢不成。西布朗球员与主帅 Jimmy Hagan 对立，他坚持天寒也要穿短裤训练、不准运动长裤。12月10日10人递交转会申请，数日后据报逾20人罢训，直到平安夜董事会同意寒冷天气可穿长裤，比赛才进行。Jimmy Greaves 为热刺梅开二度，Don Howe 第80分钟追平。截图还少一场：22队本该11场，伯明翰对阿森纳因天气延期，两天后阿森纳4比1获胜。那天本该是71球，不是66球。",
+        "48小时后就踢回程战，这种排程今天难以想象，也衬托那天的反常：伊普斯威奇4比2富勒姆、西汉姆客场3比1布莱克本、曼联5比1伯恩利。66球、保持52年的帽子戏法纪录、为长裤而起的罢工，加上 Best 横空出世——如果英格兰足球还有更非凡的一天，它藏得非常安静。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/1933597/"
   },
   {
     "slug": "ksa-upholds-24-846m-qbet-fine-but-novatech-has-left-the-cura-ao-comp",
@@ -920,9 +1001,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-25",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/5833747/pexels-photo-5833747.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/6077326/pexels-photo-6077326.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://casinobeats.com/2026/12/25/ksa-upholds-e24-846m-qbet-fine-but-novatech-has-left-the-curacao-company-register/",
     "sourceName": "CasinoBeats",
@@ -931,8 +1012,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Ksa upholds €24.846m Qbet fine, but Novatech has left the Curaçao company register",
-      "zh-TW": "Ksa upholds €24.846m Qbet fine, but Novatech has left the Curaçao company register",
-      "zh-CN": "Ksa upholds €24.846m Qbet fine, but Novatech has left the Curaçao company register"
+      "zh-CN": "罚单守住了，公司却已除名：荷兰对 Qbet 的 2,484.6 万欧元处罚卡在收款",
+      "zh-TW": "罰單守住了，公司卻已除名：荷蘭對 Qbet 的 2,484.6 萬歐元裁罰卡在收款"
     },
     "kicker": {
       "en": "LATEST",
@@ -940,24 +1021,55 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "The Dutch regulator has rejected Novatech Solutions' objection, so its penalty over the unlicensed Qbet.com and 55Bet.com sites survives the Ksa's own review. The company was struck off in Curaçao the day after the fine was made public, which raises the...",
-      "zh-TW": "The Dutch regulator has rejected Novatech Solutions' objection, so its penalty over the unlicensed Qbet.com and 55Bet.com sites survives the Ksa's own review. The company was struck off in Curaçao the day after the fine was made public, which raises the...",
-      "zh-CN": "The Dutch regulator has rejected Novatech Solutions' objection, so its penalty over the unlicensed Qbet.com and 55Bet.com sites survives the Ksa's own review. The company was struck off in Curaçao the day after the fine was made public, which raises the..."
+      "en": "The Dutch regulator rejected Novatech Solutions' objection and left the €24.846 million penalty intact, yet the former Qbet and 55Bet operator was struck off in Curaçao a day after the fine became public.",
+      "zh-CN": "荷兰监管机构驳回 Novatech Solutions 的异议，2,484.6 万欧元罚款维持不变；但这家 Qbet 与 55Bet 前运营商在罚款公开次日，就已从库拉索公司登记中除名。",
+      "zh-TW": "荷蘭監管機關駁回 Novatech Solutions 的異議，2,484.6 萬歐元罰款維持不變；但這家 Qbet 與 55Bet 前營運商在罰款公開隔天，就已從庫拉索公司登記中除名。"
     },
     "body": {
       "en": [
-        "The Dutch regulator has rejected Novatech Solutions' objection, so its penalty over the unlicensed Qbet.com and 55Bet.com sites survives the Ksa's own review. The company was struck off in Curaçao the day after the fine was made public, which raises the question of whether large fines can reach offshore operators. The post Ksa upholds €24.846m Qbet fine, but Novatech has left the Curaçao company register appeared first on CasinoBeats .",
+        "A fine can survive every internal challenge and still leave the hardest question untouched. The Kansspelautoriteit, the Dutch gambling regulator known as the Ksa, has dismissed Novatech Solutions' objection, so the €24,846,000 penalty over the unlicensed Qbet.com and 55Bet.com sites remains in place. Yet Novatech was struck off the Curaçao company register the day after the fine was made public, and the latest decision does not say whether any of the money has been paid.",
+        "## Qbet and 55Bet: a penalty built on turnover",
+        "The fine decision is dated 16 December 2025 and was published on 10 March 2026. It covered unlicensed games of chance offered through the two sites. Lodging an objection did not suspend the decision, according to the regulator's earlier order, so the objection was a test of the reasoning rather than a pause button on enforcement.",
+        "The Ksa set the penalty first at 6.5% of turnover. That calculation produced a sum above 10% of Novatech's worldwide turnover, so the regulator reduced it to the legal maximum. In other words, the headline €24.846 million is not the regulator's estimate of the scale of the business; it is the ceiling the law allowed it to impose.",
+        "That distinction matters because the Ksa chose a turnover-based penalty instead of its standard fines. It estimated that Novatech and Fortaprime SRL had earned more from Dutch players' stakes than a standard penalty would capture. Fortaprime was fined €1,795,000 on the same day, while the regulator stated that Novatech made hundreds of millions from its illegal offering, mostly from players in the Netherlands.",
+        "## From record fine to a missing register entry",
+        "When announced in March 2026, the Novatech penalty was the largest the Ksa had imposed. It has since been overtaken by the case against EOD Code SRL, the company behind Instantcasino and Skyhills, in a decision dated 6 October 2026. Before the legal cap was applied there, the calculation came to €292.6 million, against global turnover put at almost €373 million.",
+        "The two cases expose the same enforcement pattern. Turnover-based calculations point to very large illegal earnings, but the statutory cap trims the payable fine far below that arithmetic. For licensed Dutch operators competing against unlicensed sites, the deterrent therefore depends less on the number in the press release than on whether the offshore company can be made to pay it.",
+        "Novatech had already faced an order subject to penalty payments on 30 October 2024. No objection was lodged against that order, and it is now final. Pressure also came from elsewhere: on 11 March 2026, Sweden's Spelinspektionen banned Novatech Solutions N.V. from offering gambling in Sweden without a Swedish licence, and Nederlandse Loterij began a civil case against the operators and directors behind Qbet, companies based in Curaçao and Costa Rica, with a first hearing set for 9 April at the District Court of The Hague.",
+        "## Collection, not calculation, is the open file",
+        "Rejecting the objection completes the Ksa's own review and leaves Novatech the option of taking the case to court. It does not, by itself, move €24.846 million into Dutch hands. With the company no longer on the Curaçao register, the practical route from an upheld decision to recovered money is the part of this case that remains unproven, and it is the part other offshore operators will be watching most closely.",
         "<div class=\"article-callout\">Reference: <a href=\"https://casinobeats.com/2026/12/25/ksa-upholds-e24-846m-qbet-fine-but-novatech-has-left-the-curacao-company-register/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats original report →</a></div>"
       ],
       "zh-TW": [
-        "The Dutch regulator has rejected Novatech Solutions' objection, so its penalty over the unlicensed Qbet.com and 55Bet.com sites survives the Ksa's own review. The company was struck off in Curaçao the day after the fine was made public, which raises the question of whether large fines can reach offshore operators. The post Ksa upholds €24.846m Qbet fine, but Novatech has left the Curaçao company register appeared first on CasinoBeats .",
+        "一張罰單可以通過監管機關自己的每一道複查，卻仍然回答不了最難的那個問題。荷蘭博弈監管機關 Kansspelautoriteit（Ksa）已駁回 Novatech Solutions 的異議，針對未持牌網站 Qbet.com 與 55Bet.com 開出的 24,846,000 歐元罰款維持不變。然而，Novatech 在罰款公開的隔天就被從庫拉索公司登記中除名，而最新決定並未說明這筆錢是否已經繳納。",
+        "## Qbet 與 55Bet：以營業額為基礎的裁罰",
+        "這項裁罰決定日期為 2025 年 12 月 16 日，於 2026 年 3 月 10 日公開，內容涉及兩個網站提供的未持牌博弈遊戲。依監管機關先前的命令，提出異議並不會暫停決定的效力，因此這次異議考驗的是裁罰理由本身，而不是替執行按下暫停鍵。",
+        "Ksa 最初把罰款定為營業額的 6.5%，但算出的金額超過 Novatech 全球營業額的 10%，監管機關只好把罰款降到法定上限。換句話說，2,484.6 萬歐元這個醒目數字並不是監管機關對其業務規模的估計，而是法律允許它開出的天花板。",
+        "這個區別之所以重要，是因為 Ksa 這次捨棄標準罰款、改採營業額基礎，理由是它估計 Novatech 與 Fortaprime SRL 從荷蘭玩家投注中賺到的錢，遠非標準罰額所能涵蓋。Fortaprime 在同一天被罰 1,795,000 歐元；監管機關同時表示，Novatech 從非法營運中賺進數億歐元，其中大部分來自荷蘭玩家。",
+        "## 從創紀錄罰款到登記名單上消失",
+        "2026 年 3 月公布時，Novatech 的罰款是 Ksa 歷來最高的一筆。此後它已被 Instantcasino 與 Skyhills 背後公司 EOD Code SRL 的案件超越，該決定日期為 2026 年 10 月 6 日；在套用法定上限之前，那案的計算金額高達 2.926 億歐元，而其全球營業額被估計為接近 3.73 億歐元。",
+        "兩個案件呈現同一個執法模式：以營業額計算的結果指向龐大的非法收益，但法定上限把實際可開出的罰款壓得遠低於那套算術。對與未持牌網站競爭的荷蘭持牌業者而言，嚇阻力因此較少取決於新聞稿上的數字，更多取決於境外公司究竟能不能被迫付款。",
+        "Novatech 先前已在 2024 年 10 月 30 日收到附帶罰款的命令，該命令無人提出異議，如今已經確定。壓力也來自其他方向：2026 年 3 月 11 日，瑞典 Spelinspektionen 禁止 Novatech Solutions N.V. 在未取得瑞典牌照下於瑞典提供博弈；Nederlandse Loterij 則對 Qbet 背後位於庫拉索與哥斯大黎加的營運商及董事提起民事訴訟，首場聽證定於 4 月 9 日在海牙地方法院舉行。",
+        "## 收得到錢，才算真的執法",
+        "駁回異議完成了 Ksa 自己的複查程序，也讓 Novatech 仍可選擇把案件帶上法院。但這一步本身並不會把 2,484.6 萬歐元送進荷蘭手中。當公司已不在庫拉索登記名單上，從一項維持不變的決定走到實際追回款項，中間那條路仍未被證明可行，而那正是其他境外業者會盯得最緊的部分。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://casinobeats.com/2026/12/25/ksa-upholds-e24-846m-qbet-fine-but-novatech-has-left-the-curacao-company-register/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "The Dutch regulator has rejected Novatech Solutions' objection, so its penalty over the unlicensed Qbet.com and 55Bet.com sites survives the Ksa's own review. The company was struck off in Curaçao the day after the fine was made public, which raises the question of whether large fines can reach offshore operators. The post Ksa upholds €24.846m Qbet fine, but Novatech has left the Curaçao company register appeared first on CasinoBeats .",
+        "一张罚单可以通过监管机构自己的每一道复查，却仍然回答不了最难的那个问题。荷兰博彩监管机构 Kansspelautoriteit（Ksa）已驳回 Novatech Solutions 的异议，针对无牌网站 Qbet.com 与 55Bet.com 开出的 24,846,000 欧元罚款维持不变。然而，Novatech 在罚款公开的次日就被从库拉索公司登记中除名，而最新决定并未说明这笔钱是否已经缴纳。",
+        "## Qbet 与 55Bet：以营业额为基础的处罚",
+        "这项处罚决定日期为 2025 年 12 月 16 日，于 2026 年 3 月 10 日公开，内容涉及两个网站提供的无牌博彩游戏。按照监管机构先前的命令，提出异议并不会暂停决定的效力，因此这次异议考验的是处罚理由本身，而不是为执行按下暂停键。",
+        "Ksa 最初把罚款定为营业额的 6.5%，但算出的金额超过 Novatech 全球营业额的 10%，监管机构只好把罚款降到法定上限。换句话说，2,484.6 万欧元这个醒目数字并不是监管机构对其业务规模的估计，而是法律允许它开出的天花板。",
+        "这个区别之所以重要，是因为 Ksa 这次放弃标准罚款、改用营业额基础，理由是它估计 Novatech 与 Fortaprime SRL 从荷兰玩家投注中赚到的钱，远非标准罚额所能涵盖。Fortaprime 在同一天被罚 1,795,000 欧元；监管机构同时表示，Novatech 从非法经营中赚进数亿欧元，其中大部分来自荷兰玩家。",
+        "## 从创纪录罚款到登记名单上消失",
+        "2026 年 3 月公布时，Novatech 的罚款是 Ksa 历来最高的一笔。此后它已被 Instantcasino 与 Skyhills 背后公司 EOD Code SRL 的案件超越，该决定日期为 2026 年 10 月 6 日；在适用法定上限之前，那案的计算金额高达 2.926 亿欧元，而其全球营业额被估计为接近 3.73 亿欧元。",
+        "两个案件呈现同一个执法模式：以营业额计算的结果指向庞大的非法收益，但法定上限把实际可开出的罚款压得远低于那套算术。对与无牌网站竞争的荷兰持牌运营商而言，威慑力因此较少取决于新闻稿上的数字，更多取决于境外公司究竟能不能被迫付款。",
+        "Novatech 先前已在 2024 年 10 月 30 日收到附带罚款的命令，该命令无人提出异议，如今已经确定。压力也来自其他方向：2026 年 3 月 11 日，瑞典 Spelinspektionen 禁止 Novatech Solutions N.V. 在未取得瑞典牌照的情况下在瑞典提供博彩；Nederlandse Loterij 则对 Qbet 背后位于库拉索与哥斯达黎加的运营商及董事提起民事诉讼，首场听证定于 4 月 9 日在海牙地方法院举行。",
+        "## 收得到钱，才算真的执法",
+        "驳回异议完成了 Ksa 自己的复查程序，也让 Novatech 仍可选择把案件带上法院。但这一步本身并不会把 2,484.6 万欧元送进荷兰手中。当公司已不在库拉索登记名单上，从一项维持不变的决定走到实际追回款项，中间那条路仍未被证明可行，而那正是其他境外运营商会盯得最紧的部分。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://casinobeats.com/2026/12/25/ksa-upholds-e24-846m-qbet-fine-but-novatech-has-left-the-curacao-company-register/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/6077326/"
   },
   {
     "slug": "gambling-stocks-in-2026-what-drove-the-sell-off",
@@ -965,9 +1077,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-24",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/17408748/pexels-photo-17408748.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/210607/pexels-photo-210607.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://igamingbusiness.com/finance/gambling-stocks-in-2026-what-drove-the-sell-off/",
     "sourceName": "iGaming Business",
@@ -976,8 +1088,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Gambling stocks in 2026: What drove the sell-off?",
-      "zh-TW": "Gambling stocks in 2026: What drove the sell-off?",
-      "zh-CN": "Gambling stocks in 2026: What drove the sell-off?"
+      "zh-CN": "12 只博彩股只剩 Playtech 收红：2026 年这场抛售是谁点的火",
+      "zh-TW": "12 檔博弈股只剩 Playtech 收紅：2026 年這場拋售是誰點的火"
     },
     "kicker": {
       "en": "LATEST",
@@ -985,24 +1097,52 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Only Playtech was in positive territory in a sample of 12 gambling stocks. At the other end of the table, the former Gambling.com Group lost nine-tenths of its value.",
-      "zh-TW": "Only Playtech was in positive territory in a sample of 12 gambling stocks. At the other end of the table, the former Gambling.com Group lost nine-tenths of its value.",
-      "zh-CN": "Only Playtech was in positive territory in a sample of 12 gambling stocks. At the other end of the table, the former Gambling.com Group lost nine-tenths of its value."
+      "en": "Only Playtech finished positive among 12 sampled gambling stocks in 2026, while Grandstand, the former Gambling.com Group, lost about nine-tenths of its value as prediction markets, taxes and promotion costs squeezed the sector.",
+      "zh-CN": "2026 年抽样的 12 只博彩股中，只有 Playtech 收红；前 Gambling.com Group、现名 Grandstand 的公司市值蒸发约九成，预测市场、税负与促销成本同时挤压整个行业。",
+      "zh-TW": "2026 年抽樣的 12 檔博弈股中，只有 Playtech 收紅；前 Gambling.com Group、現名 Grandstand 的公司市值蒸發約九成，預測市場、稅負與促銷成本同時擠壓整個產業。"
     },
     "body": {
       "en": [
-        "Only Playtech was in positive territory in a sample of 12 gambling stocks. At the other end of the table, the former Gambling.com Group lost nine-tenths of its value.",
+        "Of 12 gambling stocks sampled for 2026, only Playtech finished positive, up 31%. At the other end, Grandstand, formerly Gambling.com Group, fell 91%, losing roughly nine-tenths of its value. Between those poles, prediction markets, tax rises and the cost of defending customers hit in the same year.",
+        "## Kalshi, Polymarket and the $50 billion contrast",
+        "The turning point for Flutter Entertainment and DraftKings is dated to September 2025, when Kalshi launched sports event parlays. By 20 December 2026 the pair had shed some $50 billion in combined equity value since then, according to Stifel, which put Kalshi and Polymarket's combined private valuations at $55 billion. Bank of America reckoned US sports betting volumes were broadly flat in 2026 while annualised prediction-market trading value rose from $125 billion to about $1.9 trillion, though contracts changing hands repeatedly make that a poor measure of stakes diverted from FanDuel.",
+        "Flutter shows the defensive cost: shares down 69% by late November; US revenue up 6% to $1.46 billion in the three months to September, yet only $3 million of adjusted EBITDA, down 94%, after prediction-market investment and launching in Alberta. Promotions edged towards 40% of gross gaming revenue, which management called temporarily necessary to defend its position.",
+        "## Brazil goes dark, British duty bites",
+        "Dan Taylor became Flutter chief executive on 1 October; within a week licensed sites in Brazil went dark. President Luiz Inácio Lula da Silva's provisional measure put $5.7 billion of annual industry net revenue at risk, and Flutter took an $873 million non-cash impairment on Brazil in the third quarter. In the UK, remote gaming duty rose from 21% to 40% in April, leaving £60 per £100 of taxable online casino revenue instead of £79. S&P cut Flutter to BB in November, Moody's from Ba1 to Ba2 in December; Entain fell from the FTSE 100 to the FTSE 250 in September despite 10 straight quarters of online growth.",
+        "## Grandstand's nine-tenths slide",
+        "Tax rises also reached suppliers. Inspired Entertainment, down 61%, faces about $10 million of EBITDA cost from the UK duty rise and $1 million more in virtual sports next April; supplying some 52% of UK betting-shop machines leaves it exposed to closures. Grandstand was squeezed harder: taxes ate into revenue-share deals, sportsbooks cut NFL-season spending, and lost search traffic had to be bought back. Third-quarter revenue rose 3% to $40.3 million while adjusted EBITDA fell 23% to $10 million; full-year guidance dropped from $45 million to $50 million in August to $37 million, with a strategic review. Bragg Gaming, down 77%, will drop Nasdaq and keep Toronto to save listing costs.",
+        "## Playtech's past races, a ruling in 2028",
+        "Playtech's exception was betting on motor races already run. Success with Hard Rock Digital lifted its 2026 EBITDA guidance in November from more than €270 million to more than €300 million. Genius Sports raised guidance to $287 million to $297 million yet fell 37%, ahead of Sportradar, down 42%, and DraftKings, down 50%. Macquarie put Flutter near eight times forecast 2027 EBITDA, below its historical low-to-mid-teens multiple. Stifel favours Flutter if courts side with the states, DraftKings if exchanges prevail, with a Supreme Court ruling in mid-2028 in its base case: the sector enters 2027 priced for damage, its biggest legal answer two Super Bowls away.",
         "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/finance/gambling-stocks-in-2026-what-drove-the-sell-off/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
       ],
       "zh-TW": [
-        "Only Playtech was in positive territory in a sample of 12 gambling stocks. At the other end of the table, the former Gambling.com Group lost nine-tenths of its value.",
+        "2026 年抽樣的 12 檔博弈股中，只有 Playtech 收紅，上漲 31%。另一端，前 Gambling.com Group、現名 Grandstand 的公司下跌 91%，市值蒸發約九成。預測市場、稅負與守客成本同一年一起壓了上來。",
+        "## Kalshi、Polymarket 與 500 億美元的對照",
+        "Flutter Entertainment 與 DraftKings 的轉折點被定在 2025 年 9 月 Kalshi 推出體育賽事串關產品之時。到 2026 年 12 月 20 日，兩者合計蒸發約 500 億美元市值；Stifel 則把 Kalshi 與 Polymarket 的私募估值合計放在 550 億美元。美國銀行估計美國體育博彩量 2026 年大致持平，預測市場年化交易價值從 1,250 億美元升至約 1.9 兆美元，但合約反覆轉手，難以衡量流失的投注額。",
+        "Flutter 顯示了防守代價：股價到 11 月底較年初跌 69%；截至 9 月的 3 個月美國營收成長 6% 至 14.6 億美元，調整後 EBITDA 卻只有 300 萬美元，年減 94%。促銷支出逼近總博弈營收 40%，管理層稱這是守住位置所需的暫時水準。",
+        "## 巴西熄燈，英國稅率咬人",
+        "Dan Taylor 10 月 1 日接任 Flutter 執行長，不到一週巴西持牌網站就熄了燈。總統的臨時措施令產業每年 57 億美元淨營收面臨風險，Flutter 第 3 季對巴西提列 8.73 億美元非現金減損。英國遠端博弈稅 4 月從 21% 升至 40%，每 100 英鎊應稅線上賭場營收只剩 60 英鎊，低於先前的 79 英鎊。S&P 11 月把 Flutter 降至 BB，Moody's 12 月從 Ba1 降至 Ba2；Entain 9 月從 FTSE 100 掉入 FTSE 250。",
+        "## Grandstand 蒸發九成的滑落",
+        "稅負也傳到供應商。下跌 61% 的 Inspired Entertainment 光因英國稅升就面臨約 1,000 萬美元 EBITDA 成本，明年 4 月虛擬體育還可能再少 100 萬美元；它供應約 52% 的英國博彩店機台。Grandstand 被夾得更緊：稅負侵蝕營收分成，體育博彩業者在 NFL 賽季縮減支出，流失的搜尋流量得花錢買回。第 3 季營收成長 3% 至 4,030 萬美元，調整後 EBITDA 跌 23% 至 1,000 萬美元；全年展望從 8 月的 4,500 萬至 5,000 萬美元降到 3,700 萬美元，並啟動策略檢討。下跌 77% 的 Bragg Gaming 將放棄 Nasdaq、保留多倫多以省上市成本。",
+        "## Playtech 的「過去賽車」與 2028 年裁決",
+        "Playtech 的例外是對已跑完賽車下注的產品。與 Hard Rock Digital 合作成功，促使它 11 月把 2026 年 EBITDA 展望從 2.7 億歐元以上上調至 3 億歐元以上。Genius Sports 上調展望至 2.87 億至 2.97 億美元，股價卻跌 37%，優於 Sportradar（-42%）與 DraftKings（-50%）。Macquarie 計算 Flutter 約為 2027 年預估 EBITDA 的 8 倍，低於歷史十幾倍出頭。Stifel 認為法院站在各州一方時 Flutter 占優勢、交易所勝出則看好 DraftKings，基本情境把最高法院裁決放在 2028 年年中：產業帶著已反映損傷的價格進入 2027 年，最大的法律答案還隔著兩個超級盃。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/finance/gambling-stocks-in-2026-what-drove-the-sell-off/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Only Playtech was in positive territory in a sample of 12 gambling stocks. At the other end of the table, the former Gambling.com Group lost nine-tenths of its value.",
+        "2026 年抽样的 12 只博彩股中，只有 Playtech 收红，上涨 31%。另一端，前 Gambling.com Group、现名 Grandstand 的公司下跌 91%，市值蒸发约九成。预测市场、税负与守客成本同一年一起压了上来。",
+        "## Kalshi、Polymarket 与 500 亿美元的对照",
+        "Flutter Entertainment 与 DraftKings 的转折点被定在 2025 年 9 月 Kalshi 推出体育赛事串关产品之时。到 2026 年 12 月 20 日，两者合计蒸发约 500 亿美元市值；Stifel 则把 Kalshi 与 Polymarket 的私募估值合计放在 550 亿美元。美国银行估计美国体育博彩量 2026 年大致持平，预测市场年化交易价值从 1,250 亿美元升至约 1.9 万亿美元，但合约反复转手，难以衡量流失的投注额。",
+        "Flutter 显示了防守代价：股价到 11 月底较年初跌 69%；截至 9 月的 3 个月美国营收增长 6% 至 14.6 亿美元，调整后 EBITDA 却只有 300 万美元，同比下降 94%。促销支出逼近总博彩营收 40%，管理层称这是守住位置所需的暂时水平。",
+        "## 巴西熄灯，英国税率咬人",
+        "Dan Taylor 10 月 1 日接任 Flutter 首席执行官，不到一周巴西持牌网站就熄了灯。总统的临时措施令行业每年 57 亿美元净营收面临风险，Flutter 第三季度对巴西计提 8.73 亿美元非现金减值。英国远程博彩税 4 月从 21% 升至 40%，每 100 英镑应税线上赌场营收只剩 60 英镑，低于此前的 79 英镑。S&P 11 月把 Flutter 降至 BB，Moody's 12 月从 Ba1 降至 Ba2；Entain 9 月从 FTSE 100 掉入 FTSE 250。",
+        "## Grandstand 蒸发九成的滑落",
+        "税负也传到供应商。下跌 61% 的 Inspired Entertainment 光因英国税升就面临约 1,000 万美元 EBITDA 成本，明年 4 月虚拟体育还可能再少 100 万美元；它供应约 52% 的英国博彩店机器。Grandstand 被夹得更紧：税负侵蚀营收分成，体育博彩运营商在 NFL 赛季缩减支出，流失的搜索流量得花钱买回。第三季度营收增长 3% 至 4,030 万美元，调整后 EBITDA 跌 23% 至 1,000 万美元；全年展望从 8 月的 4,500 万至 5,000 万美元降到 3,700 万美元，并启动战略评估。下跌 77% 的 Bragg Gaming 将放弃 Nasdaq、保留多伦多以省上市成本。",
+        "## Playtech 的“过去赛车”与 2028 年裁决",
+        "Playtech 的例外是对已跑完赛车下注的产品。与 Hard Rock Digital 合作成功，促使它 11 月把 2026 年 EBITDA 展望从 2.7 亿欧元以上上调至 3 亿欧元以上。Genius Sports 上调展望至 2.87 亿至 2.97 亿美元，股价却跌 37%，优于 Sportradar（-42%）与 DraftKings（-50%）。Macquarie 计算 Flutter 约为 2027 年预估 EBITDA 的 8 倍，低于历史十几倍出头。Stifel 认为法院站在各州一方时 Flutter 占优势、交易所胜出则看好 DraftKings，基本情形把最高法院裁决放在 2028 年年中：行业带着已反映损伤的价格进入 2027 年，最大的法律答案还隔着两个超级碗。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/finance/gambling-stocks-in-2026-what-drove-the-sell-off/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/210607/"
   },
   {
     "slug": "unlicensed-sites-win-on-the-offer-not-lighter-rules-says-gamecheck-s",
@@ -1010,9 +1150,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-24",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/7821761/pexels-photo-7821761.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/11391948/pexels-photo-11391948.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://igamingbusiness.com/legal-compliance/unlicensed-sites-win-on-the-offer-not-lighter-rules-says-gamechecks-elliott/",
     "sourceName": "iGaming Business",
@@ -1021,8 +1161,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Unlicensed sites win on the offer, not lighter rules, says Gamecheck’s Elliott",
-      "zh-TW": "Unlicensed sites win on the offer, not lighter rules, says Gamecheck’s Elliott",
-      "zh-CN": "Unlicensed sites win on the offer, not lighter rules, says Gamecheck’s Elliott"
+      "zh-CN": "玩家离开不是嫌保护太严？Gamecheck 创始人：无牌站赢在优惠够大",
+      "zh-TW": "玩家出走不是嫌保護太嚴？Gamecheck 創辦人：無牌站贏在優惠夠大"
     },
     "kicker": {
       "en": "LATEST",
@@ -1030,24 +1170,55 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "The verification service's founder says stricter player protection is rarely why players move to unlicensed sites.",
-      "zh-TW": "The verification service's founder says stricter player protection is rarely why players move to unlicensed sites.",
-      "zh-CN": "The verification service's founder says stricter player protection is rarely why players move to unlicensed sites."
+      "en": "Gamecheck founder James Elliott argues that bonuses, no-ID sign-ups and crypto payments pull players offshore far more often than frustration with player protection — a claim that deserves a closer test.",
+      "zh-CN": "验证服务 Gamecheck 创始人 James Elliott 认为，玩家流向无牌网站，多半是被红利、免身份核查与加密货币付款吸引，而不是嫌玩家保护太严。这个说法值得拆开检验。",
+      "zh-TW": "驗證服務 Gamecheck 創辦人 James Elliott 認為，玩家流向無牌網站，多半是被紅利、免身分查核與加密貨幣付款吸引，而不是嫌玩家保護太嚴。這個說法值得拆開檢驗。"
     },
     "body": {
       "en": [
-        "The verification service's founder says stricter player protection is rarely why players move to unlicensed sites.",
+        "It is a convenient story for any operator that wants looser rules: tighten player protection, the argument goes, and customers will simply drift to unlicensed sites where nobody asks awkward questions. James Elliott, founder and director of the verification service Gamecheck, is pushing back on that logic. Some players do leave, he accepts, but stricter protection is rarely at the top of the list of reasons they migrate offshore.",
+        "The distinction matters, because the two explanations point to opposite remedies. If protection itself drives people away, regulators are trapped. If the pull is mainly a better-looking offer, licensed operators can still compete without dismantling safeguards.",
+        "## Bigger bonuses, faster doors",
+        "The attractions Elliott names are commercial first, regulatory second: larger bonuses, sign-ups without ID checks, crypto payments and products unavailable in a player's home market, with streamers also steering audiences offshore. A bonus is an offer. Crypto is a payment preference. An unavailable product is a catalogue gap. Only the missing ID check is really about friction, and even there the appeal is speed at the door, not a considered objection to being protected.",
+        "This is where his argument is strongest. Most players comparing two casino lobbies are not conducting a seminar on licensing regimes; they are comparing what lands in the account, how quickly they can play and whether the game they want is there. A licensed site that loses on all three fronts cannot blame the rulebook alone for the result.",
+        "## The exception that proves the risk",
+        "Elliott will develop the theme in January in Barcelona, hosting a session titled “Short-Term Revenue or Long-Term Value? Turning Responsible Gaming into a Commercial Advantage”. The operator pushing hardest in any given quarter often looks like the winner, he argues, while the benefits of caution arrive later through payment providers, regulators and game studios — the regulator who phones with a question rather than opening an investigation. None of that shows on a revenue chart, but it makes the business easier and ultimately more profitable.",
+        "The product on the other side of that bypass can be worse than unregulated. Gamecheck says it has detected more than 13,500 sites carrying fake games, copies of real titles where the operator can tamper with the outcome. As Elliott puts it, a smoother sign-up counts for nothing if you cannot get your winnings out. A generous bonus attached to a rigged copy of a familiar slot is not a better offer; it is a better advertisement for a worse product.",
+        "## Caution that pays later",
+        "Elliott will develop the theme in January in Barcelona, hosting a session titled “Short-Term Revenue or Long-Term Value? Turning Responsible Gaming into a Commercial Advantage”. His case is that the operator pushing hardest in any given quarter often looks like the winner, while the benefits of caution arrive later through payment providers, regulators and game studios — the regulator who phones with a question rather than opening an investigation, for instance. None of that shows on a revenue chart, he argues, but it makes the business easier and ultimately more profitable.",
+        "That is a plausible account of how trust compounds, and it aligns with his central claim: the licensed side's job is to make the choice obvious and to be good enough that nobody feels the need to look elsewhere. For readers, the practical version is simpler. Before chasing the largest headline bonus, check who licenses the site, whether the games are the genuine article and how withdrawals actually work. The offer is what glitters; the exit is where its value is decided.",
         "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/legal-compliance/unlicensed-sites-win-on-the-offer-not-lighter-rules-says-gamechecks-elliott/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
       ],
       "zh-TW": [
-        "The verification service's founder says stricter player protection is rarely why players move to unlicensed sites.",
+        "這是一個對想鬆綁規則的業者非常方便的故事：玩家保護一收緊，客人就會漂向沒人問東問西的無牌網站。驗證服務 Gamecheck 的創辦人兼董事 James Elliott 卻對這套邏輯提出反駁。他承認確實有玩家離開，但更嚴格的保護，很少是他們轉往境外網站的首要原因。",
+        "這個區別並非文字遊戲，因為兩種解釋指向完全相反的解法。若保護本身把人推走，監管者便進退兩難；若拉力主要來自看起來更划算的優惠，持牌業者仍有空間競爭，不必拆掉安全網。",
+        "## 紅利更大、開門更快",
+        "Elliott 列出的吸引力，先是商業因素，其次才是監管因素：更大的紅利、免身分查核的註冊、加密貨幣付款，以及玩家所在市場玩不到的產品，直播主的導流也扮演一定角色。仔細看這份清單，會浮現一個模式：紅利是優惠，加密貨幣是付款偏好，玩不到的產品是目錄缺口；真正與「摩擦」有關的只有免查核，而它吸引人的也是進門速度，而非玩家深思熟慮後反對被保護。",
+        "這正是他的論點最有力的地方。多數玩家在比較兩個娛樂城大廳時，做的不是一場牌照制度研討會，而是比較入帳金額、開玩速度，以及想玩的遊戲在不在。若持牌站在這三方面全輸，不能只怪規則太嚴。",
+        "## 例外恰恰點出風險所在",
+        "Elliott 自己補上了關鍵的保留意見：對某些人來說，無牌網站是自我排除後繼續玩下去的管道，而這群人正是規則要保護的對象。這一句話重新框定了整場辯論。保護帶來的摩擦，對一般客人或許只是小小不便；對脆弱的少數人而言，那道屏障本身就是目的所在，拆掉它不會帶來健康競爭，只會開出一條繞道。",
+        "而繞道另一端的產品，可能比「不受監管」更糟。Gamecheck 表示已偵測到超過 13,500 個搭載假遊戲的網站，這些是真實遊戲的複製品，業者可以竄改結果。正如 Elliott 所說，若贏了錢卻領不出來，註冊再順暢也毫無意義。附在熟悉老虎機仿冒品上的豐厚紅利，不是更好的優惠，只是為更差的產品打了更好的廣告。",
+        "## 謹慎的回報來得比較慢",
+        "Elliott 將於一月在巴塞隆納主持一場題為「短期營收還是長期價值？把負責任博弈變成商業優勢」的座談，進一步闡述這個主題。他的看法是，任一季度裡衝得最兇的業者往往看似贏家，謹慎的好處卻稍後才透過付款服務商、監管機關與遊戲工作室顯現，例如監管者是打電話來詢問，而不是直接展開調查。這些都不會出現在營收圖表上，但他認為，這會讓經營更容易，最終也更賺錢。",
+        "這套「信任會複利」的說法頗具說服力，也與他的核心主張一致：持牌陣營的工作，是讓選擇變得一目了然，並且好到沒人覺得需要另尋他處。對讀者而言，實用版本更簡單：追逐最大紅利數字之前，先確認網站由誰發牌、遊戲是否為正版、提款實際如何運作。優惠負責閃閃發光，它的價值卻是在出口處決定的。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/legal-compliance/unlicensed-sites-win-on-the-offer-not-lighter-rules-says-gamechecks-elliott/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "The verification service's founder says stricter player protection is rarely why players move to unlicensed sites.",
+        "这是一个对想松绑规则的运营商非常方便的故事：玩家保护一收紧，客人就会漂向没人问东问西的无牌网站。验证服务 Gamecheck 的创始人兼董事 James Elliott 却对这套逻辑提出反驳。他承认确实有玩家离开，但更严格的保护，很少是他们转向境外网站的首要原因。",
+        "这个区别并非文字游戏，因为两种解释指向完全相反的解法。若保护本身把人推走，监管者便进退两难；若拉力主要来自看起来更划算的优惠，持牌运营商仍有空间竞争，不必拆掉安全网。",
+        "## 红利更大、开门更快",
+        "Elliott 列出的吸引力，先是商业因素，其次才是监管因素：更大的红利、免身份核查的注册、加密货币付款，以及玩家所在市场玩不到的产品，主播的导流也扮演一定角色。仔细看这份清单，会浮现一个模式：红利是优惠，加密货币是付款偏好，玩不到的产品是目录缺口；真正与“摩擦”有关的只有免核查，而它吸引人的也是进门速度，而非玩家深思熟虑后反对被保护。",
+        "这正是他的论点最有力的地方。多数玩家在比较两个娱乐城大厅时，做的不是一场牌照制度研讨会，而是比较到账金额、开玩速度，以及想玩的游戏在不在。若持牌站在三方面全输，不能只怪规则太严。",
+        "## 例外恰恰点出风险所在",
+        "Elliott 自己补上了关键的保留意见：对某些人来说，无牌网站是自我排除后继续玩下去的渠道，而这群人正是规则要保护的对象。这一句话重新框定了整场辩论。保护带来的摩擦，对一般客人或许只是小小不便；对脆弱的少数人而言，那道屏障本身就是目的所在，拆掉它不会带来健康竞争，只会开出一条绕道。",
+        "而绕道另一端的产品，可能比“不受监管”更糟。Gamecheck 表示已检测到超过 13,500 个搭载假游戏的网站，这些是真实游戏的复制品，运营商可以篡改结果。正如 Elliott 所说，若赢了钱却提不出来，注册再顺畅也毫无意义。附在熟悉老虎机仿冒品上的丰厚红利，不是更好的优惠，只是为更差的产品打了更好的广告。",
+        "## 谨慎的回报来得比较慢",
+        "Elliott 将于一月在巴塞罗那主持一场题为“短期营收还是长期价值？把负责任博弈变成商业优势”的座谈，进一步阐述这个主题。他的看法是，任一季度里冲得最凶的运营商往往看似赢家，谨慎的好处却稍后才通过付款服务商、监管机构与游戏工作室显现，例如监管者是打电话来询问，而不是直接展开调查。这些都不会出现在营收图表上，但他认为，这会让经营更容易，最终也更赚钱。",
+        "这套“信任会复利”的说法颇具说服力，也与他的核心主张一致：持牌阵营的工作，是让选择变得一目了然，并且好到没人觉得需要另寻他处。对读者而言，实用版本更简单：追逐最大红利数字之前，先确认网站由谁发牌、游戏是否为正版、提款实际如何运作。优惠负责闪闪发光，它的价值却是在出口处决定的。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/legal-compliance/unlicensed-sites-win-on-the-offer-not-lighter-rules-says-gamechecks-elliott/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/11391948/"
   },
   {
     "slug": "mrq-trials-in-house-livestreaming-in-bid-to-challenge-offshore-domin",
@@ -1055,9 +1226,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-24",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/5900186/pexels-photo-5900186.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/7676405/pexels-photo-7676405.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://igamingbusiness.com/legal-compliance/mrq-live-in-house-streaming-feature-trial/",
     "sourceName": "iGaming Business",
@@ -1066,8 +1237,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "MrQ trials in-house livestreaming in bid to challenge offshore dominance",
-      "zh-TW": "MrQ trials in-house livestreaming in bid to challenge offshore dominance",
-      "zh-CN": "MrQ trials in-house livestreaming in bid to challenge offshore dominance"
+      "zh-CN": "把直播搬进自家 App：MrQ 试水温，挑战境外站的直播地盘",
+      "zh-TW": "把直播搬進自家 App：MrQ 試水溫，挑戰境外站的直播地盤"
     },
     "kicker": {
       "en": "LATEST",
@@ -1075,24 +1246,55 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "MrQ is testing a livestreaming feature that could offer a way to challenge offshore operators' livestreaming dominance.",
-      "zh-TW": "MrQ is testing a livestreaming feature that could offer a way to challenge offshore operators' livestreaming dominance.",
-      "zh-CN": "MrQ is testing a livestreaming feature that could offer a way to challenge offshore operators' livestreaming dominance."
+      "en": "British operator MrQ is beta-testing livestreams inside its own app, with in-house streamers, chat and a rewards minigame — an attempt to reclaim an audience that currently watches slots on offshore sites.",
+      "zh-CN": "英国运营商 MrQ 正在自家 App 内测试直播功能，由自家主播开播，结合聊天室与奖励小游戏，试图把目前在境外网站看老虎机直播的观众拉回来。",
+      "zh-TW": "英國業者 MrQ 正在自家 App 內測試直播功能，由自家直播主開台，結合聊天室與獎勵小遊戲，試圖把目前在境外網站看老虎機直播的觀眾拉回來。"
     },
     "body": {
       "en": [
-        "MrQ is testing a livestreaming feature that could offer a way to challenge offshore operators' livestreaming dominance.",
+        "Open MrQ in its current trial and, alongside the casino lobby is a section of live broadcasts to browse. Pick one and an in-house streamer is playing a slot — Pirots 5 in the preview the operator shared — while other players chat in the comments and join a gamified multiplayer minigame paying out Qoins, MrQ's virtual rewards currency. It looks familiar because it is meant to: the livestream format players already know, rebuilt inside a licensed British operator's walls.",
+        "The feature is in beta within a closed community group, and chief executive Savvas Fellas will not name a launch date yet. His stated goal is greater entertainment, but the target is plain. People already watch slots being played, he argues; they just do it elsewhere, and much of what they watch is casinos not licensed in Britain. MrQ would rather that happened on a licensed site, with its own players, in a way it can stand behind.",
+        "## The offshore streaming model being challenged",
+        "Slot streaming currently lives on platforms such as Kick, owned by crypto operator giant Stake, where streamers predominantly play with offshore operators. Earlier this year Stake alone accounted for 60% of all iGaming brand mentions across Twitch and Kick — a measure of how completely black and grey markets own this shop window. Fellas calls streaming one of the main ways players find those sites, and notes the black market has had it to itself for years.",
+        "That dominance comes with practices a licensed operator cannot copy. Stream Hatchet's content manager Mark Rowland has noted creators are often given free credit to gamble with on stream, and unscrupulous operators have repeatedly been accused of fixing odds so streamers win more on camera, complaints that circulate widely if anecdotally. The spectacle is not always the game an ordinary player would be playing.",
+        "## Why bringing the stream indoors changes the compliance maths",
+        "Licensed operators in the UK and many regulated markets have stayed away from livestreaming because broadcasting gambling to a potentially global audience is a compliance minefield. Licensing consultant Lewis Stewart of Luke ARC notes Britain has no dedicated livestreaming rules; instead, several bodies of legislation collide around age restriction, influencer activity and content that might appeal to under-18s, with rules on streaming platforms and advertising to minors tightening since 2022. Most operators avoided the format altogether.",
+        "Moving the stream inside the operator's platform changes that calculation, Stewart notes, because the operator controls who can watch and what is suitable to show. Oversight remains: ASA advertising regulation and the Gambling Commission's licensing codes still apply, vulnerable customers must be protected, and contracted streamers must comply with the requirements. The walled garden is easier to police than the open platform, but it is still policed.",
+        "## Real play, losses included",
+        "Fellas's pitch leans on that control. Protections come first, he says, which is why the trial started small and in-house; it has to be real play, with losses shown as well as wins. Outside creators could join later if they fit how the company does things, but on MrQ's site and under its rules, and the feature opens up once the company is comfortable with it.",
+        "Whether a closed, curated stream can match the chaotic pull of offshore broadcasts is unproven, and the beta's small scale means nobody has the answer yet. But the logic is hard to fault: if watching slots already shapes where players choose to play, licensed operators leaving that stage empty protect nobody — they hand the audience to the sites with the fewest scruples about what happens on it.",
         "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/legal-compliance/mrq-live-in-house-streaming-feature-trial/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
       ],
       "zh-TW": [
-        "MrQ is testing a livestreaming feature that could offer a way to challenge offshore operators' livestreaming dominance.",
+        "在目前的試行版本打開 MrQ，除了熟悉的娛樂城大廳，還多了一個可瀏覽的直播專區。點進其中一台，自家直播主正在玩老虎機——業者分享的預覽裡玩的是 Pirots 5——其他玩家在留言區聊天，還能參加遊戲化的多人小遊戲，贏取 MrQ 的虛擬獎勵貨幣 Qoins。畫面眼熟，因為它本來就該眼熟：這是玩家早已習慣的直播形式，只是搬進一家英國持牌業者的自家圍牆內重建。",
+        "功能仍在測試，僅於封閉社群群組運行，執行長 Savvas Fellas 也不急著公布上線日期。他明言目標是更多娛樂，但矛頭指向何處一清二楚：人們本來就在看別人玩老虎機，只是去別處看，而且很多是未在英國取得牌照的娛樂城。MrQ 寧願這件事發生在持牌網站上、和自家玩家一起、用它能背書的方式進行。",
+        "## 它要挑戰的境外直播模式",
+        "老虎機直播目前盤踞在 Kick 等平台——Kick 由加密貨幣業者巨頭 Stake 擁有——直播主多半在境外業者那裡玩。今年稍早，Stake 一家就佔 Twitch 與 Kick 上所有 iGaming 品牌提及量的 60%，足見黑市與灰色市場對這個櫥窗的掌控有多徹底。Fellas 認為直播是玩家找到那些網站的主要管道之一，黑市獨佔這塊領域已有數年。",
+        "這種主導伴隨著持牌業者無法複製的做法。直播數據公司 Stream Hatchet 的內容經理 Mark Rowland 曾指出，創作者常拿到免費額度在直播中下注；不肖業者也屢被指控調整賠率，讓直播主在鏡頭前贏得更多，這類抱怨雖多屬軼事，卻流傳甚廣。鏡頭前的奇觀，未必是一般玩家實際玩到的那場遊戲。",
+        "## 把直播搬進室內，合規帳怎麼算",
+        "英國與許多受監管市場的持牌業者大多對直播敬而遠之，因為向潛在全球觀眾播送博弈內容，合規上處處是雷。合規顧問公司 Luke ARC 的牌照顧問 Lewis Stewart 指出，英國沒有專門的直播法規，而是多套法例在此交錯，涉及年齡限制、網紅活動與可能吸引未滿 18 歲者的內容；自 2022 年以來，直播平台與未成年廣告的監管更不斷收緊。多數業者因此避開這種形式。",
+        "Stewart 認為，把直播移進自家平台，帳就不同了：誰能看、能播什麼，都由業者掌控。但監管並未消失：ASA 的廣告規範與博弈委員會的牌照守則仍然適用，脆弱顧客必須受到保護，受聘直播主也須遵守要求。有圍牆的花園比開放平台容易管理，但依然有人在管。",
+        "## 真實遊玩，輸錢也要播出來",
+        "Fellas 的說法正押在這種掌控力上。他表示保護優先，所以試行從小規模、自家團隊開始；必須是真實遊玩，輸贏都要呈現。外部創作者日後若符合公司作風也可加入，但要在 MrQ 網站上、遵守它的規則；功能要等公司對運作有把握才開放。",
+        "封閉而精心策劃的直播能否匹敵境外播送混亂的吸引力，仍未有定論，測試規模之小也意味著沒人有答案。但邏輯難以反駁：若看老虎機直播早已影響玩家去哪裡玩，持牌業者讓舞台空著，保護不了任何人——只是把觀眾拱手讓給對台上發生什麼事最不在乎的網站。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/legal-compliance/mrq-live-in-house-streaming-feature-trial/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "MrQ is testing a livestreaming feature that could offer a way to challenge offshore operators' livestreaming dominance.",
+        "在目前的试行版本打开 MrQ，除了熟悉的娱乐城大厅，还多了一个可浏览的直播专区。点进其中一台，自家主播正在玩老虎机——运营商分享的预览里玩的是 Pirots 5——其他玩家在留言区聊天，还能参加游戏化的多人小游戏，赢取 MrQ 的虚拟奖励货币 Qoins。画面眼熟，因为它本来就该眼熟：这是玩家早已习惯的直播形式，只是搬进一家英国持牌运营商的自家围墙内重建。",
+        "功能仍在测试，仅于封闭社群群组运行，首席执行官 Savvas Fellas 也不急着公布上线日期。他明言目标是更多娱乐，但矛头指向何处一清二楚：人们本来就在看别人玩老虎机，只是去别处看，而且很多是未在英国取得牌照的娱乐城。MrQ 宁愿这件事发生在持牌网站上、和自家玩家一起、用它能背书的方式进行。",
+        "## 它要挑战的境外直播模式",
+        "老虎机直播目前盘踞在 Kick 等平台——Kick 由加密货币运营商巨头 Stake 拥有——主播多半在境外运营商那里玩。今年稍早，Stake 一家就占 Twitch 与 Kick 上所有 iGaming 品牌提及量的 60%，足见黑市与灰色市场对这个橱窗的掌控有多彻底。Fellas 认为直播是玩家找到那些网站的主要渠道之一，黑市独占这块领域已有数年。",
+        "这种主导伴随着持牌运营商无法复制的做法。直播数据公司 Stream Hatchet 的内容经理 Mark Rowland 曾指出，创作者常拿到免费额度在直播中下注；不肖运营商也屡被指控调整赔率，让主播在镜头前赢得更多，这类抱怨虽多属轶事，却流传甚广。镜头前的奇观，未必是一般玩家实际玩到的那场游戏。",
+        "## 把直播搬进室内，合规账怎么算",
+        "英国与许多受监管市场的持牌运营商大多对直播敬而远之，因为向潜在全球观众播送博弈内容，合规上处处是雷。合规顾问公司 Luke ARC 的牌照顾问 Lewis Stewart 指出，英国没有专门的直播法规，而是多套法例在此交错，涉及年龄限制、网红活动与可能吸引未满 18 岁者的内容；自 2022 年以来，直播平台与未成年广告的监管更不断收紧。多数运营商因此避开这种形式。",
+        "Stewart 认为，把直播移进自家平台，账就不同了：谁能看、能播什么，都由运营商掌控。但监管并未消失：ASA 的广告规范与博弈委员会的牌照守则仍然适用，脆弱顾客必须受到保护，受聘主播也须遵守要求。有围墙的花园比开放平台容易管理，但依然有人在管。",
+        "## 真实游玩，输钱也要播出来",
+        "Fellas 的说法正押在这种掌控力上。他表示保护优先，所以试行从小规模、自家团队开始；必须是真实游玩，输赢都要呈现。外部创作者日后若符合公司作风也可加入，但要在 MrQ 网站上、遵守它的规则；功能要等公司对运作有把握才开放。",
+        "封闭而精心策划的直播能否匹敌境外播送混乱的吸引力，仍未有定论，测试规模之小也意味着没人有答案。但逻辑难以反驳：若看老虎机直播早已影响玩家去哪里玩，持牌运营商让舞台空着，保护不了任何人——只是把观众拱手让给对台上发生什么事最不在乎的网站。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/legal-compliance/mrq-live-in-house-streaming-feature-trial/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/7676405/"
   },
   {
     "slug": "how-are-bookies-celebrating-christmas-coral-gets-festive-while-paddy",
