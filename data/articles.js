@@ -780,6 +780,321 @@ window.ARTICLES_DATA = [
     "imageCredit": "https://www.pexels.com/photo/person-using-a-blue-calculator-5900186/"
   },
   {
+    "slug": "the-26-best-sports-photos-of-2026-and-the-stories-behind-them",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-25",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "The 26 best sports photos of 2026 - and the stories behind them",
+      "zh-TW": "The 26 best sports photos of 2026 - and the stories behind them",
+      "zh-CN": "The 26 best sports photos of 2026 - and the stories behind them"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "How exactly do you photograph cars racing at 200mph? Why is getting drenched sometimes part of the job? And which of these images needed five hours of editing?",
+      "zh-TW": "How exactly do you photograph cars racing at 200mph? Why is getting drenched sometimes part of the job? And which of these images needed five hours of editing?",
+      "zh-CN": "How exactly do you photograph cars racing at 200mph? Why is getting drenched sometimes part of the job? And which of these images needed five hours of editing?"
+    },
+    "body": {
+      "en": [
+        "How exactly do you photograph cars racing at 200mph? Why is getting drenched sometimes part of the job? And which of these images needed five hours of editing?",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "How exactly do you photograph cars racing at 200mph? Why is getting drenched sometimes part of the job? And which of these images needed five hours of editing?",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "How exactly do you photograph cars racing at 200mph? Why is getting drenched sometimes part of the job? And which of these images needed five hours of editing?",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "tribe-out-of-tour-after-christmas-eve-eye-surgery",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-25",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/7594177/pexels-photo-7594177.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Tribe out of tour after Christmas Eve eye surgery",
+      "zh-TW": "Tribe out of tour after Christmas Eve eye surgery",
+      "zh-CN": "Tribe out of tour after Christmas Eve eye surgery"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Asa Tribe is out of the Boxing Day Test and the rest of England’s tour of South Africa after having an eye operation on Christmas Eve.",
+      "zh-TW": "Asa Tribe is out of the Boxing Day Test and the rest of England’s tour of South Africa after having an eye operation on Christmas Eve.",
+      "zh-CN": "Asa Tribe is out of the Boxing Day Test and the rest of England’s tour of South Africa after having an eye operation on Christmas Eve."
+    },
+    "body": {
+      "en": [
+        "Asa Tribe is out of the Boxing Day Test and the rest of England’s tour of South Africa after having an eye operation on Christmas Eve.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Asa Tribe is out of the Boxing Day Test and the rest of England’s tour of South Africa after having an eye operation on Christmas Eve.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Asa Tribe is out of the Boxing Day Test and the rest of England’s tour of South Africa after having an eye operation on Christmas Eve.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "66-goals-in-10-games-the-most-remarkable-day-in-english-football-his",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-25",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/14317218/pexels-photo-14317218.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "66 goals in 10 games - the most remarkable day in English football history?",
+      "zh-TW": "66 goals in 10 games - the most remarkable day in English football history?",
+      "zh-CN": "66 goals in 10 games - the most remarkable day in English football history?"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.",
+      "zh-TW": "If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.",
+      "zh-CN": "If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963."
+    },
+    "body": {
+      "en": [
+        "If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "ksa-upholds-24-846m-qbet-fine-but-novatech-has-left-the-cura-ao-comp",
+    "category": "slots-games",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-25",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/5833747/pexels-photo-5833747.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://casinobeats.com/2026/12/25/ksa-upholds-e24-846m-qbet-fine-but-novatech-has-left-the-curacao-company-register/",
+    "sourceName": "CasinoBeats",
+    "tags": [
+      "slots-games"
+    ],
+    "title": {
+      "en": "Ksa upholds €24.846m Qbet fine, but Novatech has left the Curaçao company register",
+      "zh-TW": "Ksa upholds €24.846m Qbet fine, but Novatech has left the Curaçao company register",
+      "zh-CN": "Ksa upholds €24.846m Qbet fine, but Novatech has left the Curaçao company register"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "The Dutch regulator has rejected Novatech Solutions' objection, so its penalty over the unlicensed Qbet.com and 55Bet.com sites survives the Ksa's own review. The company was struck off in Curaçao the day after the fine was made public, which raises the...",
+      "zh-TW": "The Dutch regulator has rejected Novatech Solutions' objection, so its penalty over the unlicensed Qbet.com and 55Bet.com sites survives the Ksa's own review. The company was struck off in Curaçao the day after the fine was made public, which raises the...",
+      "zh-CN": "The Dutch regulator has rejected Novatech Solutions' objection, so its penalty over the unlicensed Qbet.com and 55Bet.com sites survives the Ksa's own review. The company was struck off in Curaçao the day after the fine was made public, which raises the..."
+    },
+    "body": {
+      "en": [
+        "The Dutch regulator has rejected Novatech Solutions' objection, so its penalty over the unlicensed Qbet.com and 55Bet.com sites survives the Ksa's own review. The company was struck off in Curaçao the day after the fine was made public, which raises the question of whether large fines can reach offshore operators. The post Ksa upholds €24.846m Qbet fine, but Novatech has left the Curaçao company register appeared first on CasinoBeats .",
+        "<div class=\"article-callout\">Reference: <a href=\"https://casinobeats.com/2026/12/25/ksa-upholds-e24-846m-qbet-fine-but-novatech-has-left-the-curacao-company-register/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats original report →</a></div>"
+      ],
+      "zh-TW": [
+        "The Dutch regulator has rejected Novatech Solutions' objection, so its penalty over the unlicensed Qbet.com and 55Bet.com sites survives the Ksa's own review. The company was struck off in Curaçao the day after the fine was made public, which raises the question of whether large fines can reach offshore operators. The post Ksa upholds €24.846m Qbet fine, but Novatech has left the Curaçao company register appeared first on CasinoBeats .",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://casinobeats.com/2026/12/25/ksa-upholds-e24-846m-qbet-fine-but-novatech-has-left-the-curacao-company-register/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "The Dutch regulator has rejected Novatech Solutions' objection, so its penalty over the unlicensed Qbet.com and 55Bet.com sites survives the Ksa's own review. The company was struck off in Curaçao the day after the fine was made public, which raises the question of whether large fines can reach offshore operators. The post Ksa upholds €24.846m Qbet fine, but Novatech has left the Curaçao company register appeared first on CasinoBeats .",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://casinobeats.com/2026/12/25/ksa-upholds-e24-846m-qbet-fine-but-novatech-has-left-the-curacao-company-register/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "gambling-stocks-in-2026-what-drove-the-sell-off",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-24",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/17408748/pexels-photo-17408748.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://igamingbusiness.com/finance/gambling-stocks-in-2026-what-drove-the-sell-off/",
+    "sourceName": "iGaming Business",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Gambling stocks in 2026: What drove the sell-off?",
+      "zh-TW": "Gambling stocks in 2026: What drove the sell-off?",
+      "zh-CN": "Gambling stocks in 2026: What drove the sell-off?"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Only Playtech was in positive territory in a sample of 12 gambling stocks. At the other end of the table, the former Gambling.com Group lost nine-tenths of its value.",
+      "zh-TW": "Only Playtech was in positive territory in a sample of 12 gambling stocks. At the other end of the table, the former Gambling.com Group lost nine-tenths of its value.",
+      "zh-CN": "Only Playtech was in positive territory in a sample of 12 gambling stocks. At the other end of the table, the former Gambling.com Group lost nine-tenths of its value."
+    },
+    "body": {
+      "en": [
+        "Only Playtech was in positive territory in a sample of 12 gambling stocks. At the other end of the table, the former Gambling.com Group lost nine-tenths of its value.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/finance/gambling-stocks-in-2026-what-drove-the-sell-off/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Only Playtech was in positive territory in a sample of 12 gambling stocks. At the other end of the table, the former Gambling.com Group lost nine-tenths of its value.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/finance/gambling-stocks-in-2026-what-drove-the-sell-off/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Only Playtech was in positive territory in a sample of 12 gambling stocks. At the other end of the table, the former Gambling.com Group lost nine-tenths of its value.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/finance/gambling-stocks-in-2026-what-drove-the-sell-off/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "unlicensed-sites-win-on-the-offer-not-lighter-rules-says-gamecheck-s",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-24",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/7821761/pexels-photo-7821761.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/unlicensed-sites-win-on-the-offer-not-lighter-rules-says-gamechecks-elliott/",
+    "sourceName": "iGaming Business",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Unlicensed sites win on the offer, not lighter rules, says Gamecheck’s Elliott",
+      "zh-TW": "Unlicensed sites win on the offer, not lighter rules, says Gamecheck’s Elliott",
+      "zh-CN": "Unlicensed sites win on the offer, not lighter rules, says Gamecheck’s Elliott"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "The verification service's founder says stricter player protection is rarely why players move to unlicensed sites.",
+      "zh-TW": "The verification service's founder says stricter player protection is rarely why players move to unlicensed sites.",
+      "zh-CN": "The verification service's founder says stricter player protection is rarely why players move to unlicensed sites."
+    },
+    "body": {
+      "en": [
+        "The verification service's founder says stricter player protection is rarely why players move to unlicensed sites.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/legal-compliance/unlicensed-sites-win-on-the-offer-not-lighter-rules-says-gamechecks-elliott/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
+      ],
+      "zh-TW": [
+        "The verification service's founder says stricter player protection is rarely why players move to unlicensed sites.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/legal-compliance/unlicensed-sites-win-on-the-offer-not-lighter-rules-says-gamechecks-elliott/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "The verification service's founder says stricter player protection is rarely why players move to unlicensed sites.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/legal-compliance/unlicensed-sites-win-on-the-offer-not-lighter-rules-says-gamechecks-elliott/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "mrq-trials-in-house-livestreaming-in-bid-to-challenge-offshore-domin",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-24",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/5900186/pexels-photo-5900186.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/mrq-live-in-house-streaming-feature-trial/",
+    "sourceName": "iGaming Business",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "MrQ trials in-house livestreaming in bid to challenge offshore dominance",
+      "zh-TW": "MrQ trials in-house livestreaming in bid to challenge offshore dominance",
+      "zh-CN": "MrQ trials in-house livestreaming in bid to challenge offshore dominance"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "MrQ is testing a livestreaming feature that could offer a way to challenge offshore operators' livestreaming dominance.",
+      "zh-TW": "MrQ is testing a livestreaming feature that could offer a way to challenge offshore operators' livestreaming dominance.",
+      "zh-CN": "MrQ is testing a livestreaming feature that could offer a way to challenge offshore operators' livestreaming dominance."
+    },
+    "body": {
+      "en": [
+        "MrQ is testing a livestreaming feature that could offer a way to challenge offshore operators' livestreaming dominance.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/legal-compliance/mrq-live-in-house-streaming-feature-trial/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
+      ],
+      "zh-TW": [
+        "MrQ is testing a livestreaming feature that could offer a way to challenge offshore operators' livestreaming dominance.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/legal-compliance/mrq-live-in-house-streaming-feature-trial/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "MrQ is testing a livestreaming feature that could offer a way to challenge offshore operators' livestreaming dominance.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/legal-compliance/mrq-live-in-house-streaming-feature-trial/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
     "slug": "how-are-bookies-celebrating-christmas-coral-gets-festive-while-paddy",
     "category": "sports-betting",
     "featured": false,
