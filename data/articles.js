@@ -780,6 +780,51 @@ window.ARTICLES_DATA = [
     "imageCredit": "https://www.pexels.com/photo/person-using-a-blue-calculator-5900186/"
   },
   {
+    "slug": "unlicensed-gambling-companies-banned-from-sponsoring-british-sport",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-26",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/24643920/pexels-photo-24643920.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/featurednews/2026/12/26/unlicensed-gambling-companies-banned-from-sponsoring-british-sport/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Unlicensed gambling companies banned from sponsoring British sport",
+      "zh-TW": "Unlicensed gambling companies banned from sponsoring British sport",
+      "zh-CN": "Unlicensed gambling companies banned from sponsoring British sport"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "A long awaited ban on unlicensed gambling companies partnering with British sports clubs will come into effect in 2027. The Department of Digital, Culture, Media and Sport (DCMS), which has been consulting on a possible ban for much of 2026, confirmed the ban...",
+      "zh-TW": "A long awaited ban on unlicensed gambling companies partnering with British sports clubs will come into effect in 2027. The Department of Digital, Culture, Media and Sport (DCMS), which has been consulting on a possible ban for much of 2026, confirmed the ban...",
+      "zh-CN": "A long awaited ban on unlicensed gambling companies partnering with British sports clubs will come into effect in 2027. The Department of Digital, Culture, Media and Sport (DCMS), which has been consulting on a possible ban for much of 2026, confirmed the ban..."
+    },
+    "body": {
+      "en": [
+        "A long awaited ban on unlicensed gambling companies partnering with British sports clubs will come into effect in 2027. The Department of Digital, Culture, Media and Sport (DCMS), which has been consulting on a possible ban for much of 2026, confirmed the ban on Boxing Day (26 December). The ban will come into effect from […]",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/featurednews/2026/12/26/unlicensed-gambling-companies-banned-from-sponsoring-british-sport/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "A long awaited ban on unlicensed gambling companies partnering with British sports clubs will come into effect in 2027. The Department of Digital, Culture, Media and Sport (DCMS), which has been consulting on a possible ban for much of 2026, confirmed the ban on Boxing Day (26 December). The ban will come into effect from […]",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/featurednews/2026/12/26/unlicensed-gambling-companies-banned-from-sponsoring-british-sport/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "A long awaited ban on unlicensed gambling companies partnering with British sports clubs will come into effect in 2027. The Department of Digital, Culture, Media and Sport (DCMS), which has been consulting on a possible ban for much of 2026, confirmed the ban on Boxing Day (26 December). The ban will come into effect from […]",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/featurednews/2026/12/26/unlicensed-gambling-companies-banned-from-sponsoring-british-sport/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
     "slug": "the-26-best-sports-photos-of-2026-and-the-stories-behind-them",
     "category": "sports-betting",
     "featured": false,
@@ -1070,6 +1115,51 @@ window.ARTICLES_DATA = [
       ]
     },
     "imageCredit": "https://www.pexels.com/photo/6077326/"
+  },
+  {
+    "slug": "take-on-bbc-sport-s-christmas-crossword",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-24",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/24709179/pexels-photo-24709179.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Take on BBC Sport's Christmas crossword",
+      "zh-TW": "Take on BBC Sport's Christmas crossword",
+      "zh-CN": "Take on BBC Sport's Christmas crossword"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.",
+      "zh-TW": "All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.",
+      "zh-CN": "All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get."
+    },
+    "body": {
+      "en": [
+        "All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
   },
   {
     "slug": "gambling-stocks-in-2026-what-drove-the-sell-off",
