@@ -780,6 +780,186 @@ window.ARTICLES_DATA = [
     "imageCredit": "https://www.pexels.com/photo/person-using-a-blue-calculator-5900186/"
   },
   {
+    "slug": "why-donnarumma-is-struggling-and-what-man-city-should-do",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-26",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Why Donnarumma is struggling - and what Man City should do",
+      "zh-TW": "Why Donnarumma is struggling - and what Man City should do",
+      "zh-CN": "Why Donnarumma is struggling - and what Man City should do"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma has this season.",
+      "zh-TW": "Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma has this season.",
+      "zh-CN": "Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma has this season."
+    },
+    "body": {
+      "en": [
+        "Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma has this season.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma has this season.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma has this season.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "it-felt-like-the-backyard-lebron-and-bronny-make-father-son-history",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-26",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/24643920/pexels-photo-24643920.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/basketball/articles/c98rrj3zy816o",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "'It felt like the backyard' - LeBron and Bronny make father-son history",
+      "zh-TW": "'It felt like the backyard' - LeBron and Bronny make father-son history",
+      "zh-CN": "'It felt like the backyard' - LeBron and Bronny make father-son history"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "LeBron and Bronny James make history as the first father-son duo to play against each other in an NBA game.",
+      "zh-TW": "LeBron and Bronny James make history as the first father-son duo to play against each other in an NBA game.",
+      "zh-CN": "LeBron and Bronny James make history as the first father-son duo to play against each other in an NBA game."
+    },
+    "body": {
+      "en": [
+        "LeBron and Bronny James make history as the first father-son duo to play against each other in an NBA game.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/basketball/articles/c98rrj3zy816o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "LeBron and Bronny James make history as the first father-son duo to play against each other in an NBA game.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/basketball/articles/c98rrj3zy816o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "LeBron and Bronny James make history as the first father-son duo to play against each other in an NBA game.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/basketball/articles/c98rrj3zy816o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "bears-seal-play-off-spot-as-bills-close-in-on-afc-top-seed",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-26",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/31160152/pexels-photo-31160152/free-photo-of-vibrant-football-match-at-night-stadium.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/american-football/articles/cjlyy29z0vexo",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Bears seal play-off spot as Bills close in on AFC top seed",
+      "zh-TW": "Bears seal play-off spot as Bills close in on AFC top seed",
+      "zh-CN": "Bears seal play-off spot as Bills close in on AFC top seed"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "The Chicago Bears secure a play-off spot as the Buffalo Bills close in on AFC top seed after victory on Christmas Day.",
+      "zh-TW": "The Chicago Bears secure a play-off spot as the Buffalo Bills close in on AFC top seed after victory on Christmas Day.",
+      "zh-CN": "The Chicago Bears secure a play-off spot as the Buffalo Bills close in on AFC top seed after victory on Christmas Day."
+    },
+    "body": {
+      "en": [
+        "The Chicago Bears secure a play-off spot as the Buffalo Bills close in on AFC top seed after victory on Christmas Day.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/american-football/articles/cjlyy29z0vexo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "The Chicago Bears secure a play-off spot as the Buffalo Bills close in on AFC top seed after victory on Christmas Day.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/american-football/articles/cjlyy29z0vexo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "The Chicago Bears secure a play-off spot as the Buffalo Bills close in on AFC top seed after victory on Christmas Day.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/american-football/articles/cjlyy29z0vexo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "every-low-risk-casino-assessed-by-the-gambling-commission-failed-aml",
+    "category": "slots-games",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-26",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/3657154/pexels-photo-3657154.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://casinobeats.com/2026/12/26/every-low-risk-casino-assessed-by-the-gambling-commission-failed-aml-checks-in-2025-26/",
+    "sourceName": "CasinoBeats",
+    "tags": [
+      "slots-games"
+    ],
+    "title": {
+      "en": "Every low-risk casino assessed by the Gambling Commission failed AML checks in 2025-26",
+      "zh-TW": "Every low-risk casino assessed by the Gambling Commission failed AML checks in 2025-26",
+      "zh-CN": "Every low-risk casino assessed by the Gambling Commission failed AML checks in 2025-26"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "All four casino businesses rated low-risk failed their anti-money laundering assessments in 2025-26, pushing the sector's non-compliance rate to 52%. The result raises questions about the risk ratings behind 131 low-risk businesses. The post Every low-risk...",
+      "zh-TW": "All four casino businesses rated low-risk failed their anti-money laundering assessments in 2025-26, pushing the sector's non-compliance rate to 52%. The result raises questions about the risk ratings behind 131 low-risk businesses. The post Every low-risk...",
+      "zh-CN": "All four casino businesses rated low-risk failed their anti-money laundering assessments in 2025-26, pushing the sector's non-compliance rate to 52%. The result raises questions about the risk ratings behind 131 low-risk businesses. The post Every low-risk..."
+    },
+    "body": {
+      "en": [
+        "All four casino businesses rated low-risk failed their anti-money laundering assessments in 2025-26, pushing the sector's non-compliance rate to 52%. The result raises questions about the risk ratings behind 131 low-risk businesses. The post Every low-risk casino assessed by the Gambling Commission failed AML checks in 2025-26 appeared first on CasinoBeats .",
+        "<div class=\"article-callout\">Reference: <a href=\"https://casinobeats.com/2026/12/26/every-low-risk-casino-assessed-by-the-gambling-commission-failed-aml-checks-in-2025-26/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats original report →</a></div>"
+      ],
+      "zh-TW": [
+        "All four casino businesses rated low-risk failed their anti-money laundering assessments in 2025-26, pushing the sector's non-compliance rate to 52%. The result raises questions about the risk ratings behind 131 low-risk businesses. The post Every low-risk casino assessed by the Gambling Commission failed AML checks in 2025-26 appeared first on CasinoBeats .",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://casinobeats.com/2026/12/26/every-low-risk-casino-assessed-by-the-gambling-commission-failed-aml-checks-in-2025-26/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "All four casino businesses rated low-risk failed their anti-money laundering assessments in 2025-26, pushing the sector's non-compliance rate to 52%. The result raises questions about the risk ratings behind 131 low-risk businesses. The post Every low-risk casino assessed by the Gambling Commission failed AML checks in 2025-26 appeared first on CasinoBeats .",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://casinobeats.com/2026/12/26/every-low-risk-casino-assessed-by-the-gambling-commission-failed-aml-checks-in-2025-26/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
     "slug": "unlicensed-gambling-companies-banned-from-sponsoring-british-sport",
     "category": "sports-betting",
     "featured": false,
