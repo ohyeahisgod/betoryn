@@ -785,9 +785,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-26",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/29073416/pexels-photo-29073416.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo",
     "sourceName": "BBC Sport",
@@ -796,8 +796,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Why Donnarumma is struggling - and what Man City should do",
-      "zh-TW": "Why Donnarumma is struggling - and what Man City should do",
-      "zh-CN": "Why Donnarumma is struggling - and what Man City should do"
+      "zh-CN": "名气护不住状态时：多纳鲁马的低谷与曼城的选择题",
+      "zh-TW": "當名氣不再能護航：多納魯馬的低潮與曼城的選擇題"
     },
     "kicker": {
       "en": "LATEST",
@@ -805,24 +805,58 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma has this season.",
-      "zh-TW": "Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma has this season.",
-      "zh-CN": "Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma has this season."
+      "en": "Gianluigi Donnarumma arrived at Manchester City as one of the world's best goalkeepers, yet errors are piling up. Tony Pulis asks whether reputation, rather than trust in the deputy, is keeping him in the team.",
+      "zh-CN": "多纳鲁马以世界顶级门将的身份加盟曼城，本赛季却失误频频。普利斯提出一个尖锐问题：让他继续首发的，究竟是名气，还是教练组对替补门将缺乏信任？",
+      "zh-TW": "多納魯馬以世界頂級門將之姿加盟曼城，本季卻失誤頻傳。普利斯提出一個尖銳問題：讓他繼續先發的，究竟是名氣，還是教練團對替補門將缺乏信任？"
     },
     "body": {
       "en": [
-        "Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma has this season.",
+        "There is a particular silence after a goalkeeper passes the ball straight to an opponent in his own area. It is not quite anger. It is disbelief, then a question nobody can avoid: how long can this go on? For Gianluigi Donnarumma, that question now follows him from match to match.",
+        "## A reputation that no longer protects him",
+        "Donnarumma is 27, stands 6ft 5in and joined Manchester City from Paris St-Germain in summer 2025 as one of the world's best goalkeepers. That reputation explains the patience around him. Manager Enzo Maresca keeps backing his No.1, even as many City fans lose patience with form well below par.",
+        "The numbers explain why. He has made more mistakes leading to goals than any other Premier League goalkeeper in all competitions this season, with five errors directly producing goals. There is mitigation: Arsenal's second goal in a 2-2 draw was later ruled a foul on the keeper by the Premier League's Key Match Incidents panel. But mitigation is not reassurance, and the pattern is hard to dismiss as bad luck.",
+        "On 19 December, City beat Hull City 2-1 at the Etihad. Haaland had scored twice before Donnarumma passed straight to Ilyas Ansah, who scored. A Hull stoppage-time goal was ruled out for offside, sparing City worse. Maresca called it the first mistake of that type in five months, said the keeper was the first one shaking, and noted his good saves. All true, perhaps. It does not explain why errors keep arriving.",
+        "## Two jobs, neither looking comfortable",
+        "City's keeper must do two demanding jobs, and Donnarumma looks uneasy in both. First, the oldest: crosses and corners swung into a crowded six-yard box. Height helps, but a keeper often jumps from near-standing, twists through bodies and needs agility, flexibility and confidence to come. That confidence looks fragile.",
+        "Second, playing out from the back. City use him almost as a third centre-back in build-up, from goal kicks and open play, inviting opponents to press and force quick decisions. Against Hull, that decision-making let him down. The scares are not isolated: a backpass against Coventry almost rolled over his own line; a clearance hit Porto's William Gomes and flew narrowly wide; a weak Antonio Nusa shot for RB Leipzig squirmed through his grasp and went narrowly over. Routine moments are becoming events.",
+        "## The question behind the team sheet",
+        "Tony Pulis, the former Stoke and West Brom manager, frames it sharply: is Donnarumma picked on reputation, or because No.2 Geronimo Rulli is not trusted? Rulli, 34, an Argentina international, rejoined City in August for £1.7m from Marseille, but his three appearances have all come in the Carabao Cup. Without regular competition, a keeper short of confidence can lose his edge; comfort itself becomes part of the problem.",
+        "When Pulis faced such calls, he consulted his goalkeeper coach, studied clips and judged technique against concentration and indecision, with character under pressure the main concern. That distinction matters. Technique can be coached and concentration can return, but repeated indecision is harder to hide — especially with City second in the Premier League yet having won only two of their previous nine league games.",
+        "Maresca's loyalty may protect a talented keeper until form returns. Or it may postpone a decision the evidence keeps forcing. Strip away the name and judge only this season: would Donnarumma still be first on the team sheet?",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma has this season.",
+        "門將在自家禁區把球直接送給對手後，看台會出現一種特別的安靜。那不完全是憤怒，更像難以置信，接著浮現誰都躲不開的問題：還要這樣多久？對多納魯馬而言，這個問題正一場接一場跟著他。",
+        "## 名氣開始擋不住質疑",
+        "多納魯馬27歲，身高6呎5吋，2025年夏天從巴黎聖日耳曼加盟曼城時，是公認的世界最佳門將之一。這份名氣說明了外界的耐心。總教練馬雷斯卡仍公開力挺他，但不少曼城球迷已逐漸失去耐心，因為他的表現遠低於應有水準。",
+        "數字說明了原因。本季各項賽事，他因失誤直接導致失球的次數比英超任何門將都多，達到五次。當然有可議之處：2比2戰平兵工廠一役，對方第二球事後被英超關鍵判決檢討小組認定對門將犯規。只是情有可原不等於令人安心，反覆失誤也越來越難歸咎運氣。",
+        "12月19日，曼城主場2比1擊敗赫爾城。哈蘭德已梅開二度，多納魯馬卻把球直接傳給安薩破門；赫爾城補時進球因越位被判無效，曼城才免於更糟結局。馬雷斯卡說這是五個月來第一次這類失誤，門將本人抖得最厲害，也做出了好撲救。這些或許都對，卻沒回答失誤為何一再出現。",
+        "## 兩份工作，哪一份都不自在",
+        "曼城門將要同時做好兩份高難度工作，多納魯馬目前兩邊都不自在。第一份最傳統：處理吊進人擠人小禁區的傳中與角球。身高有幫助，但門將常要近乎原地起跳、穿越人群擊球，需要敏捷、柔韌，更需要出擊的信心，而那份信心看來很脆弱。",
+        "第二份是從後場組織。曼城在球門球與運動戰中幾乎把他當第三名中後衛，對手得以逼搶、逼他快速決定；對赫爾城正是壓力下判斷失準。驚險也不只一次：對考文垂，回傳球差點滾過自家球門線；解圍打中波圖的威廉・戈梅斯後險險偏出；萊比錫努薩力道不大的射門從他手中滑脫，擦門楣而過。平常的處理，正變成一場場事故。",
+        "## 先發名單背後的那個問題",
+        "曾執教斯托克城與西布朗的普利斯問得最直接：多納魯馬靠名氣先發，還是因為二號門將魯利不被信任？魯利34歲、阿根廷國腳，8月以170萬英鎊從馬賽重返曼城，三次出場卻全在聯賽盃。缺乏真正的競爭，信心不足的門將更容易失去警覺，安穩本身就成了問題的一部分。",
+        "普利斯面對用人疑慮時，會諮詢門將教練、研究片段，分辨問題在技術、專注力還是猶豫，最看重性格與抗壓。這個區分很重要：技術可練，專注力可回來，壓力下反覆猶豫卻難以遮掩。尤其曼城雖居英超第二，近九場聯賽只贏兩場，每丟一分都很沉重。",
+        "馬雷斯卡的力挺，可能是保護有天賦的門將熬過低潮；也可能只是延後證據不斷逼上檯面的決定。這不是要否定他的過去，而是先發位置本就該由當下狀態決定。若拿掉名字、只看本季表現，多納魯馬還會是先發名單上的第一個人嗎？",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma has this season.",
+        "门将在自家禁区把球直接送给对手后，看台会出现一种特别的安静。那不完全是愤怒，更像难以置信，接着浮现谁都躲不开的问题：还要这样多久？对多纳鲁马而言，这个问题正一场接一场跟着他。",
+        "## 名气开始挡不住质疑",
+        "多纳鲁马27岁，身高6英尺5英寸，2025年夏天从巴黎圣日耳曼加盟曼城时，是公认的世界最佳门将之一。这份名气说明了外界的耐心。主教练马雷斯卡仍公开力挺他，但不少曼城球迷已逐渐失去耐心，因为他的表现远低于应有水准。",
+        "数据说明了原因。本赛季各项赛事，他因失误直接导致丢球的次数比英超任何门将都多，达到五次。当然有可议之处：2比2战平阿森纳一役，对方第二球事后被英超关键判罚复核小组认定对门将犯规。只是情有可原不等于令人安心，反复失误也越来越难归咎运气。",
+        "12月19日，曼城主场2比1击败赫尔城。哈兰德已梅开二度，多纳鲁马却把球直接传给安萨破门；赫尔城补时进球因越位被判无效，曼城才免于更糟结局。马雷斯卡说这是五个月来第一次这类失误，门将本人抖得最厉害，也做出了好扑救。这些或许都对，却没回答失误为何一再出现。",
+        "## 两份工作，哪一份都不自在",
+        "曼城门将要同时做好两份高难度工作，多纳鲁马目前两边都不自在。第一份最传统：处理吊进人挤人小禁区的传中与角球。身高有帮助，但门将常要近乎原地起跳、穿越人群击球，需要敏捷、柔韧，更需要出击的信心，而那份信心看来很脆弱。",
+        "第二份是从后场组织。曼城在球门球与运动战中几乎把他当第三名中后卫，对手得以逼抢、逼他快速决定；对赫尔城正是压力下判断失准。惊险也不只一次：对考文垂，回传球差点滚过自家球门线；解围打中波尔图的威廉·戈梅斯后险险偏出；莱比锡努萨力量不大的射门从他手中滑脱，擦横梁而过。平常的处理，正变成一场场事故。",
+        "## 首发名单背后的那个问题",
+        "曾执教斯托克城与西布朗的普利斯问得最直接：多纳鲁马靠名气首发，还是因为二号门将鲁利不被信任？鲁利34岁、阿根廷国脚，8月以170万英镑从马赛重返曼城，三次出场却全在联赛杯。缺乏真正的竞争，信心不足的门将更容易失去警觉，安稳本身就成了问题的一部分。",
+        "普利斯面对用人疑虑时，会咨询门将教练、研究片段，分辨问题在技术、专注力还是犹豫，最看重性格与抗压。这个区分很重要：技术可练，专注力可回来，压力下反复犹豫却难以遮掩。尤其曼城虽居英超第二，近九场联赛只赢两场，每丢一分都很沉重。",
+        "马雷斯卡的力挺，可能是保护有天赋的门将熬过低谷；也可能只是延后证据不断逼上台面的决定。这不是否定他的过去，而是首发位置本就该由当下状态决定。若拿掉名字、只看本赛季表现，多纳鲁马还会是首发名单上的第一个人吗？",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/29073416/"
   },
   {
     "slug": "it-felt-like-the-backyard-lebron-and-bronny-make-father-son-history",
@@ -830,9 +864,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-26",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/24643920/pexels-photo-24643920.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/5837012/pexels-photo-5837012.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/basketball/articles/c98rrj3zy816o",
     "sourceName": "BBC Sport",
@@ -841,8 +875,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "'It felt like the backyard' - LeBron and Bronny make father-son history",
-      "zh-TW": "'It felt like the backyard' - LeBron and Bronny make father-son history",
-      "zh-CN": "'It felt like the backyard' - LeBron and Bronny make father-son history"
+      "zh-CN": "“就像在自家后院”詹姆斯父子同场对决创历史",
+      "zh-TW": "「就像在自家後院」勒布朗與布朗尼寫下父子對決新頁"
     },
     "kicker": {
       "en": "LATEST",
@@ -850,24 +884,55 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "LeBron and Bronny James make history as the first father-son duo to play against each other in an NBA game.",
-      "zh-TW": "LeBron and Bronny James make history as the first father-son duo to play against each other in an NBA game.",
-      "zh-CN": "LeBron and Bronny James make history as the first father-son duo to play against each other in an NBA game."
+      "en": "LeBron James and Bronny James shared the floor as opponents for 72 seconds on Christmas Day in Los Angeles, a first for the NBA and for America's four major professional leagues.",
+      "zh-CN": "圣诞节的洛杉矶，詹姆斯与布朗尼以对手身份同场72秒，写下NBA乃至美国四大职业联赛从未有过的父子对决。",
+      "zh-TW": "聖誕節的洛杉磯，勒布朗與布朗尼以對手身分同場72秒，寫下NBA乃至美國四大職業聯盟從未有過的父子對決。"
     },
     "body": {
       "en": [
-        "LeBron and Bronny James make history as the first father-son duo to play against each other in an NBA game.",
+        "\"It felt like the backyard.\" Bronny James said it after the game, describing a possession that was anything but ordinary. This backyard came with a Christmas Day crowd in Los Angeles and his father, in a Philadelphia 76ers uniform, backing him down. Philadelphia beat the Lakers 126-104, but the number that will travel furthest is 72 seconds: the stretch when LeBron and Bronny stood on opposite sides of an NBA game.",
+        "## A homecoming in unfamiliar colours",
+        "LeBron's return carried enough weight before his son checked in. He spent eight seasons as a Laker, left last July for Philadelphia on a two-year, $8m deal, and is playing an unprecedented 24th NBA season. He turns 42 on Wednesday, with the 76ers in Phoenix after facing the Clippers in Los Angeles on Sunday. Back in a familiar arena, he had 24 points, 12 rebounds and six assists in 32 minutes.",
+        "He also passed Oscar Robertson for the most Christmas Day assists and Russell Westbrook for the most Christmas Day steals. Yet the loudest anticipation came late in a blowout. History needed a decided game: Luka Doncic was injured and out, Joel Embiid was unavailable, and both coaching staffs had room to let sentiment share the floor with competition.",
+        "## Seventy-two seconds, arranged by a timeout",
+        "Bronny checked in with 5:48 left in the fourth quarter, Philadelphia ahead 111-91, as the Lakers removed their starters. At the same timeout LeBron was substituted out, and the moment seemed lost. Then coach Nick Nurse called a timeout, LeBron returned with 4:44 remaining, and father and son were opponents at last. They shared the floor for 72 seconds before LeBron left for good with 3:32 to play.",
+        "They became the first father-son duo to play against each other in an NBA game, and the first father-son opponents in any of America's four major professional leagues. They had already been the first father-son teammates, for the Lakers against Minnesota in October 2024. Bronny, the 55th pick two years ago out of USC, spent two seasons beside his father; in this third season he had averaged 3.4 minutes across eight appearances before Christmas.",
+        "## The stop Bronny will keep",
+        "When the switch came, 6ft 1in Bronny picked up 6ft 9in LeBron, who backed him down and launched a 16-foot turnaround fadeaway that missed off the rim. Bronny had a season-high seven points on 3-of-3 shooting, including a three, plus one rebound in six minutes. Afterwards he said: \"It felt like practice for the past couple years. So, it was pretty cool to get a stop on him and create another moment for both of us.\"",
+        "LeBron conceded the family scoreboard: \"He got the stop. 1-0, Bronny.\" He said you do not even dream about that type of stuff, that seeing his son play the game he loves at the highest level mattered most, and that family is more important than anything on the floor. His mother, Bronny's grandmother, sister and brother watched from the stands, Christmas together still awaited, and father and son hugged after the whistle.",
+        "The Lakers do not go to Philadelphia until March, so this rivalry's next chapter has a date but no script. Bronny must turn a season-high cameo into steadier minutes; LeBron keeps stretching a career beyond familiar limits. For one night, the league's longest story narrowed to a backyard possession and a son with the first stop.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/basketball/articles/c98rrj3zy816o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "LeBron and Bronny James make history as the first father-son duo to play against each other in an NBA game.",
+        "「感覺就像在自家後院。」布朗尼·詹姆斯賽後這樣形容那次防守。只是這座後院有聖誕節的洛杉磯觀眾，還有穿著費城76人球衣、正把他往籃下推的父親。76人以126比104擊敗洛杉磯湖人，但這一晚最值得記住的數字是72秒——勒布朗·詹姆斯與布朗尼以對手身分站在同一座球場上的時間。",
+        "## 回到洛杉磯，卻穿著客隊球衣",
+        "兒子上場之前，勒布朗的重返已足夠有戲。他在湖人待了八季，去年7月轉投76人，簽下兩年800萬美元合約，如今打的是前所未見的第24個NBA球季。週三他將滿42歲，當天76人作客鳳凰城；在此之前，球隊先留在洛杉磯，週日對快艇。回到熟悉球館，他32分鐘拿下24分、12籃板、6助攻。",
+        "他還超越奧斯卡·羅伯森，成為聖誕大戰總助攻最多的球員，總抄截也超越羅素·衛斯特布魯克。只是比賽早早失去懸念後，全場等待的並不是紀錄。湖人球星盧卡·唐西奇因傷缺陣，76人的喬爾·恩比德也無法上場，分差拉開、輪換鬆動，兩邊教練團才有空間讓情感與競賽同時站在場上。",
+        "## 一次暫停，把父子推向對面",
+        "第四節剩下5分48秒，76人以111比91領先，湖人換下先發，布朗尼上場；同一次暫停，勒布朗也被換下，父子同場眼看就要擦身而過。76人教練尼克·諾斯隨即喊出暫停，勒布朗在剩下4分44秒時回來，父子終於成為對手。兩人同場1分12秒，勒布朗在剩下3分32秒時退場，不再回來。",
+        "他們成為NBA史上第一對在正式比賽中交手的父子，也是美國四大職業聯盟史上第一對父子對手。2024年10月湖人對明尼蘇達灰狼時，他們已是NBA第一對同隊父子。布朗尼是兩年前的第55順位新秀，來自南加州大學，前兩季與父親並肩作戰；本季是第三季，角色有限，聖誕節前出賽8場，場均僅3.4分鐘。",
+        "## 布朗尼守下的那一球",
+        "換防後，身高6呎1吋的布朗尼對上6呎9吋的父親。勒布朗背身往裡推，翻身投出16呎後仰跳投，球打在籃框上彈出。布朗尼6分鐘3投全中，包括一記三分球，拿下本季新高7分與1籃板。他賽後說：「感覺就像過去幾年的練習。能守住他，再為我們兩人創造另一個時刻，真的很酷。」",
+        "勒布朗笑著認下家庭記分板：「他守住了，1比0，布朗尼領先。」他說這種事連做夢都不敢想，看著兒子在最高層級打自己熱愛的比賽最重要，家人也比球場上的一切都重要。看台上有他的母親、布朗尼的祖母、妹妹與弟弟，一家人還要一起過聖誕節；終場哨響後，父子相擁。",
+        "湖人要到3月才作客費城，這段父子對決的下一章有日期，卻還沒有劇本。布朗尼得把本季最佳的短暫演出變成更穩定的上場時間，勒布朗則繼續把生涯推向熟悉極限之外。至少這個聖誕夜，聯盟最長壽的故事縮小成後院裡的一次攻防，和兒子帶走的第一分。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/basketball/articles/c98rrj3zy816o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "LeBron and Bronny James make history as the first father-son duo to play against each other in an NBA game.",
+        "“感觉就像在自家后院。”布朗尼·詹姆斯赛后这样形容那次防守。只是这座后院有圣诞节的洛杉矶观众，还有身穿费城76人球衣、正把他往篮下推的父亲。76人以126比104击败洛杉矶湖人，但这一晚最值得记住的数字是72秒——勒布朗·詹姆斯与布朗尼以对手身份站在同一块场地上的时间。",
+        "## 回到洛杉矶，却穿着客队球衣",
+        "儿子登场之前，詹姆斯的回归已足够有戏。他在湖人效力了八个赛季，去年7月转投76人，签下两年800万美元合同，如今打的是前所未有的第24个NBA赛季。周三他将年满42岁，当天76人客场挑战菲尼克斯；在此之前，球队先留在洛杉矶，周日对阵快船。回到熟悉的球馆，他32分钟砍下24分、12个篮板、6次助攻。",
+        "他还超越奥斯卡·罗伯逊，成为圣诞大战总助攻最多的球员，总抢断也超越拉塞尔·威斯布鲁克。只是比赛早早失去悬念后，全场等待的并不是纪录。湖人球星卢卡·东契奇因伤缺阵，76人的乔尔·恩比德也无法出场，分差拉开、轮换松动，两边教练组才有空间让情感与竞赛同时站在场上。",
+        "## 一次暂停，把父子推向对面",
+        "第四节还剩5分48秒，76人以111比91领先，湖人换下首发，布朗尼登场；同一次暂停，詹姆斯也被换下，父子同场眼看就要擦身而过。76人主帅尼克·纳斯随即叫出暂停，詹姆斯在还剩4分44秒时回来，父子终于成为对手。两人同场1分12秒，詹姆斯在还剩3分32秒时下场，不再回来。",
+        "他们成为NBA历史上第一对在正式比赛中交手的父子，也是美国四大职业联赛历史上第一对父子对手。2024年10月湖人对阵明尼苏达森林狼时，他们已是NBA第一对同队父子。布朗尼是两年前的第55顺位新秀，来自南加州大学，前两个赛季与父亲并肩作战；本赛季是第三季，角色有限，圣诞节前出场8次，场均仅3.4分钟。",
+        "## 布朗尼守住的那一球",
+        "换防后，身高6英尺1英寸的布朗尼对上6英尺9英寸的父亲。詹姆斯背身往里推，转身投出16英尺后仰跳投，球砸在篮筐上弹出。布朗尼6分钟3投全中，包括一记三分球，拿下赛季新高7分与1个篮板。他赛后说：“感觉就像过去几年的训练。能防住他，再为我们两人创造另一个时刻，真的很酷。”",
+        "詹姆斯笑着认下家庭记分牌：“他防住了，1比0，布朗尼领先。”他说这种事连做梦都不敢想，看着儿子在最高水平打自己热爱的比赛最重要，家人也比球场上的一切都重要。看台上有他的母亲、布朗尼的祖母、妹妹与弟弟，一家人还要一起过圣诞节；终场哨响后，父子相拥。",
+        "湖人要到3月才客场挑战费城，这段父子对决的下一章有日期，却还没有剧本。布朗尼得把赛季最佳的短暂演出变成更稳定的出场时间，詹姆斯则继续把职业生涯推向熟悉极限之外。至少这个圣诞夜，联盟最长寿的故事缩小成后院里的一次攻防，和儿子带走的第一分。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/basketball/articles/c98rrj3zy816o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/5837012/"
   },
   {
     "slug": "bears-seal-play-off-spot-as-bills-close-in-on-afc-top-seed",
@@ -875,9 +940,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-26",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/31160152/pexels-photo-31160152/free-photo-of-vibrant-football-match-at-night-stadium.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/718952/pexels-photo-718952.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/american-football/articles/cjlyy29z0vexo",
     "sourceName": "BBC Sport",
@@ -886,8 +951,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Bears seal play-off spot as Bills close in on AFC top seed",
-      "zh-TW": "Bears seal play-off spot as Bills close in on AFC top seed",
-      "zh-CN": "Bears seal play-off spot as Bills close in on AFC top seed"
+      "zh-CN": "芝加哥熊锁定季后赛门票，水牛城比尔逼近美联头号种子",
+      "zh-TW": "芝加哥熊鎖定季後賽門票，水牛城比爾逼近美聯頭號種子"
     },
     "kicker": {
       "en": "LATEST",
@@ -895,24 +960,55 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "The Chicago Bears secure a play-off spot as the Buffalo Bills close in on AFC top seed after victory on Christmas Day.",
-      "zh-TW": "The Chicago Bears secure a play-off spot as the Buffalo Bills close in on AFC top seed after victory on Christmas Day.",
-      "zh-CN": "The Chicago Bears secure a play-off spot as the Buffalo Bills close in on AFC top seed after victory on Christmas Day."
+      "en": "Chicago held off Green Bay to secure its play-off place on Christmas Day, while Josh Allen's late touchdown moved Buffalo within reach of the AFC's No. 1 seed.",
+      "zh-CN": "芝加哥熊在圣诞大战守住绿湾包装工，提前锁定季后赛；乔什・艾伦的致胜传球，则让水牛城比尔离美联头号种子只差一步。",
+      "zh-TW": "芝加哥熊在聖誕大戰守住綠灣包裝工，提前鎖定季後賽；喬許・艾倫的致勝傳球，則讓水牛城比爾離美聯頭號種子只差一步。"
     },
     "body": {
       "en": [
-        "The Chicago Bears secure a play-off spot as the Buffalo Bills close in on AFC top seed after victory on Christmas Day.",
+        "With less than two minutes left at Soldier Field, Jordan Love threw for the two points that would have tied the game, and D'Marco Jackson knocked the ball away from Matthew Golden. The deflection sealed Chicago's 21-19 win over Green Bay, confirmed the Bears' play-off place in a Christmas Day tripleheader that tightened both conference races.",
+        "## Chicago's defense carries a 12-3 team",
+        "Chicago has won nine of its last 10 to reach 12-3, putting it on course for the NFC's second seed and half a game ahead of the 11-3 Detroit Lions in the NFC North. The Bears are in the postseason for a second straight year, Detroit was also assured a play-off place by the result, and pressure rose on the 13-1 San Francisco 49ers at the top of the NFC.",
+        "Caleb Williams completed 17 of 28 passes for 120 yards and one touchdown, Chicago averaged only 3.3 yards per carry, and D'Andre Swift scored two second-half rushing touchdowns. The defense decided it: Dillon Thieneman intercepted Love at the Chicago four early in the second quarter, Cam Lewis picked him off in the third to create a short field at the Green Bay 49 that became a touchdown, and Jeffery Simmons added a sack. Micah Parsons had two sacks, including a forced fumble, for Green Bay, but Love's turnovers cost more.",
+        "At 8-7 and ninth in the NFC, Green Bay sits outside the wildcard places with two games left and elimination close. One protected possession earlier might have changed both the result and its January outlook.",
+        "## Allen decides Denver in the final 70 seconds",
+        "Buffalo's answer came from Josh Allen, who completed 26 of 39 passes for 291 yards and three touchdowns in a 24-20 win at Denver. His 46-yard touchdown to DJ Moore with 1:10 left settled a contest Buffalo had led 10-3 through Dalton Kincaid, before Wil Lutz's third field goal made it 10-9. It also avenged last season's heartbreaking play-off loss in Denver.",
+        "The 13-2 Bills will clinch the AFC's No. 1 seed and a first-round bye if Jacksonville fails to beat Dallas on Sunday, and are one win from the top seed for the first time since 1993. Denver, 11-4 and second in the AFC, can finish no higher than No. 2 but still leads the 9-5 Kansas City Chiefs by one and a half games in the AFC West. Bo Nix threw for 311 yards and one touchdown before Pat Bryant's fumble at the Buffalo 25 ended the final bid.",
+        "## One fourth-down call leaves the Rams on the edge",
+        "Defending Super Bowl champion Seattle beat the Los Angeles Rams 20-13 in the nightcap, turning on Sean McVay's decision to go for fourth-and-one from his own 29 early in the fourth quarter at 10-10. Matthew Stafford, who rarely sneaks and had no tush push behind him, was stuffed; Sam Darnold then found Jaxon Smith-Njigba for a touchdown on the next play. McVay took the blame, and the 8-7 Rams, who began the season as prohibitive Super Bowl favourites, will be out if Minnesota wins on Saturday night.",
+        "Sunday can therefore give Buffalo the bye without another snap, if Jacksonville cannot beat Dallas. Chicago's defining date is January 3, when Detroit visits for a likely NFC North decider. Christmas settled who is in; those games will shape how hard January becomes.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/american-football/articles/cjlyy29z0vexo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "The Chicago Bears secure a play-off spot as the Buffalo Bills close in on AFC top seed after victory on Christmas Day.",
+        "士兵球場剩下不到兩分鐘，喬丹・洛夫傳向馬修・戈爾登，只要完成兩分轉換，綠灣包裝工就能追平；德馬科・傑克森及時把球拍掉，讓芝加哥熊以21比19守住勝利，也鎖定季後賽門票。聖誕節三場大戰從這一球開始，兩聯盟的排序都變得更緊繃。",
+        "## 防守撐起芝加哥的12勝3敗",
+        "芝加哥近10場贏下9場，戰績12勝3敗，朝國聯第二種子前進，並在國聯北區領先11勝3敗的底特律獅半場勝差，連續第二年闖進季後賽。這場勝利也讓底特律確定晉級，同時向13勝1敗的舊金山49人施壓，國聯頭號種子之爭仍未拉開。",
+        "凱萊布・威廉斯28傳17中、推進120碼並傳出1次達陣，熊隊地面進攻平均每次只有3.3碼，德安德烈・史威夫特則在下半場兩度衝球達陣。真正決定勝負的是防守：迪倫・席內曼第二節初在芝加哥4碼線抄截洛夫，卡姆・路易斯第三節再抄截，讓球隊從綠灣49碼線展開短距離進攻並達陣，傑佛瑞・西蒙斯也送出擒殺。邁卡・帕森斯為包裝工完成兩次擒殺、包括一次迫使掉球，仍抵不過洛夫失誤的代價。",
+        "包裝工戰績8勝7敗、排名國聯第九，落在外卡席位之外，只剩兩場比賽，淘汰危機逼近。若早一點守住一次球權，結果與一月前景都可能不同。",
+        "## 艾倫用最後70秒改寫美聯排序",
+        "水牛城比爾靠喬許・艾倫在客場以24比20擊敗丹佛野馬。艾倫39傳26中、推進291碼並傳出3次達陣，最後1分10秒以46碼長傳找到DJ・摩爾完成致勝達陣。此前道爾頓・金凱德達陣讓比爾領先10比3，威爾・魯茨第三記射門則把比分追成9比10。這一勝也替比爾討回上季在丹佛季後賽落敗的一筆帳。",
+        "13勝2敗的比爾只要傑克森維爾美洲虎週日無法擊敗達拉斯牛仔，就能鎖定美聯頭號種子與首輪輪空；這也是他們自1993年以來，第一次距離美聯第一只差一勝。11勝4敗的丹佛排名美聯第二，確定無法升上第一，但在美聯西區仍領先9勝5敗的堪薩斯城酋長1.5場。博・尼克斯傳出311碼與1次達陣，可惜派特・布萊恩特在水牛城25碼線掉球，最後反撲就此終止。",
+        "## 一次四檔強攻，把公羊推到懸崖邊",
+        "衛冕超級盃冠軍西雅圖海鷹在壓軸戰以20比13擊敗洛杉磯公羊，轉折是第四節初雙方10比10時，總教練西恩・麥克維決定在自家29碼線挑戰四檔1碼。很少執行四分衛偷襲、身後也沒有推擠戰術支援的馬修・史塔佛被擋下，山姆・達諾德下一波便傳給賈克森・史密斯—恩吉格巴達陣，麥克維賽後主動承擔責任。季前被視為超級盃大熱門的公羊如今8勝7敗，只要明尼蘇達維京人週六晚獲勝，就會被淘汰。",
+        "因此週日美洲虎若無法擊敗牛仔，比爾不用再上場便能拿下首輪輪空；芝加哥則要在1月3日主場迎戰底特律，那場對決很可能決定國聯北區冠軍。聖誕節決定了誰能進季後賽，這兩個日期將決定一月的路有多難走。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/american-football/articles/cjlyy29z0vexo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "The Chicago Bears secure a play-off spot as the Buffalo Bills close in on AFC top seed after victory on Christmas Day.",
+        "士兵球场剩下不到两分钟，乔丹・洛夫传向马修・戈尔登，只要完成两分转换，绿湾包装工就能追平；德马科・杰克森及时把球拍掉，让芝加哥熊以21比19守住胜利，也锁定季后赛门票。圣诞节三场大战从这一球开始，两联盟的排序都变得更紧绷。",
+        "## 防守撑起芝加哥的12胜3负",
+        "芝加哥近10场赢下9场，战绩12胜3负，朝着国联第二种子的方向前进，并在国联北区领先11胜3负的底特律狮半个胜场，连续第二年闯入季后赛。这场胜利也让底特律确定晋级，同时向13胜1负的旧金山49人施压，国联头号种子之争仍未拉开。",
+        "凯莱布・威廉斯28传17中、推进120码并传出1次达阵，熊队地面进攻平均每次只有3.3码，德安德烈・史威夫特则在下半场两次冲球达阵。真正决定胜负的是防守：迪伦・席内曼第二节初在芝加哥4码线抄截洛夫，卡姆・刘易斯第三节再抄截，让球队从绿湾49码线展开短距离进攻并达阵，杰弗里・西蒙斯也送出擒杀。迈卡・帕森斯为包装工完成两次擒杀、包括一次迫使掉球，仍抵不过洛夫失误的代价。",
+        "包装工战绩8胜7负、排名国联第九，落在外卡席位之外，只剩两场比赛，淘汰危机逼近。若早一点守住一次球权，结果与一月前景都可能不同。",
+        "## 艾伦用最后70秒改写美联排序",
+        "水牛城比尔靠乔什・艾伦在客场以24比20击败丹佛野马。艾伦39传26中、推进291码并传出3次达阵，最后1分10秒以46码长传找到DJ・摩尔完成致胜达阵。此前道尔顿・金凯德达阵让比尔领先10比3，威尔・卢茨第三记任意球则把比分追成9比10。这一胜也替比尔讨回上赛季在丹佛季后赛落败的一笔账。",
+        "13胜2负的比尔只要杰克逊维尔美洲虎周日无法击败达拉斯牛仔，就能锁定美联头号种子与首轮轮空；这也是他们自1993年以来，第一次距离美联第一只差一胜。11胜4负的丹佛排名美联第二，确定无法升上第一，但在美联西区仍领先9胜5负的堪萨斯城酋长1.5个胜场。博・尼克斯传出311码与1次达阵，可惜帕特・布莱恩特在水牛城25码线掉球，最后反扑就此终止。",
+        "## 一次四档强攻，把公羊推到悬崖边",
+        "卫冕超级碗冠军西雅图海鹰在压轴战以20比13击败洛杉矶公羊，转折是第四节初双方10比10时，主教练肖恩・麦克维决定在自家29码线挑战四档1码。很少执行四分卫偷袭、身后也没有推挤战术支援的马修・斯塔福德被挡下，山姆・达诺德下一波便传给贾克森・史密斯-恩吉格巴达阵，麦克维赛后主动承担责任。赛季前被视为超级碗大热门的公羊如今8胜7负，只要明尼苏达维京人周六晚获胜，就会被淘汰。",
+        "因此周日美洲虎若无法击败牛仔，比尔不用再上场便能拿下首轮轮空；芝加哥则要在1月3日主场迎战底特律，那场对决很可能决定国联北区冠军。圣诞节决定了谁能进季后赛，这两个日期将决定一月的路有多难走。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/american-football/articles/cjlyy29z0vexo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/718952/"
   },
   {
     "slug": "every-low-risk-casino-assessed-by-the-gambling-commission-failed-aml",
@@ -920,9 +1016,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-26",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/3657154/pexels-photo-3657154.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/7594581/pexels-photo-7594581.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://casinobeats.com/2026/12/26/every-low-risk-casino-assessed-by-the-gambling-commission-failed-aml-checks-in-2025-26/",
     "sourceName": "CasinoBeats",
@@ -931,8 +1027,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Every low-risk casino assessed by the Gambling Commission failed AML checks in 2025-26",
-      "zh-TW": "Every low-risk casino assessed by the Gambling Commission failed AML checks in 2025-26",
-      "zh-CN": "Every low-risk casino assessed by the Gambling Commission failed AML checks in 2025-26"
+      "zh-TW": "四家低風險賭場全數不合格：英國反洗錢查核戳破風險標籤",
+      "zh-CN": "四家低风险赌场全部不合格：英国反洗钱检查戳破风险标签"
     },
     "kicker": {
       "en": "LATEST",
@@ -940,24 +1036,58 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "All four casino businesses rated low-risk failed their anti-money laundering assessments in 2025-26, pushing the sector's non-compliance rate to 52%. The result raises questions about the risk ratings behind 131 low-risk businesses. The post Every low-risk...",
-      "zh-TW": "All four casino businesses rated low-risk failed their anti-money laundering assessments in 2025-26, pushing the sector's non-compliance rate to 52%. The result raises questions about the risk ratings behind 131 low-risk businesses. The post Every low-risk...",
-      "zh-CN": "All four casino businesses rated low-risk failed their anti-money laundering assessments in 2025-26, pushing the sector's non-compliance rate to 52%. The result raises questions about the risk ratings behind 131 low-risk businesses. The post Every low-risk..."
+      "en": "All four low-risk casino businesses assessed by the UK Gambling Commission in 2025-26 breached anti-money laundering rules, and three of four medium-risk businesses failed too. The results cut against the logic of risk-based supervision, where lower ratings are meant to signal fewer problems.",
+      "zh-TW": "英國博彩委員會2025-26年度評估的四家低風險賭場業者全數違反反洗錢規定，四家中風險業者也有三家未通過。評級愈低、查核結果反而愈差，讓風險導向監管的假設受到質疑。",
+      "zh-CN": "英国博彩委员会2025-26年度评估的四家低风险赌场业者全数违反反洗钱规定，四家中风险业者也有三家未通过。评级越低、查核结果反而越差，让风险导向监管的假设受到质疑。"
     },
     "body": {
       "en": [
-        "All four casino businesses rated low-risk failed their anti-money laundering assessments in 2025-26, pushing the sector's non-compliance rate to 52%. The result raises questions about the risk ratings behind 131 low-risk businesses. The post Every low-risk casino assessed by the Gambling Commission failed AML checks in 2025-26 appeared first on CasinoBeats .",
+        "Four assessed, four failed. Every low-risk casino business examined by the UK Gambling Commission in 2025-26 breached anti-money laundering rules, according to HM Treasury's annual supervision report published on 15 December, covering the 12 months to 5 April 2026. Put to the test, the low-risk label passed nobody.",
+        "## A sector split between pass and fail, with nothing in between",
+        "The wider picture was scarcely reassuring. The Commission carried out 23 supervisory assessments, 16 desk-based and seven on-site. Of those assessed, 52% were non-compliant and 48% compliant, while none received the middle rating of generally compliant. Businesses either passed or breached the rules; the grey area between stayed empty.",
+        "## Medium-risk businesses fared almost as badly",
+        "What makes the pattern harder to explain is how it maps onto the ratings. Three of the four medium-risk businesses assessed also failed, while high-risk businesses fared better. Risk-based supervision is meant to work the other way: scarce inspection resources go where problems are most likely, with a lighter touch where controls look sound. Here the lowest-rated group produced the worst results, raising an obvious question about what the ratings measure.",
+        "The population behind the ratings is not small. The Commission supervises 250 casino businesses for anti-money laundering purposes, comprising 86 high-risk, 33 medium-risk and 131 low-risk, of which 212 are remote operators. The total fell slightly from 257 the previous year, amid a shift towards remote-only licences and away from combined remote and land-based operations. Low-risk businesses form the largest group, so their ratings' credibility shapes supervision across the sector.",
+        "## Monitoring, client risk assessments and due diligence fell short",
+        "The failings sat in basic controls: inadequate ongoing monitoring, inadequate client risk assessments or records, and inadequate enhanced due diligence. Businesses also assessed individual players' risk poorly and checked outside parties inadequately, sometimes leaning too heavily on financial thresholds even when other risk indicators were present. Anti-money laundering controls are meant to follow behaviour and risk signals, not wait for a fixed monetary line to be crossed; thresholds used in place of judgement can let unusual patterns build up beneath them.",
+        "## No business was moved to a higher risk rating",
+        "Despite this, the Commission found no business needing a move to a higher risk rating. Nor were the failures mainly repeat offenders: only one non-compliant casino, 8.3%, had also failed its previous assessment. Breaches are surfacing at businesses not previously flagged, which may mean assessments are uncovering missed gaps, but also invites scrutiny of the signals behind the original ratings and how quickly new evidence changes them.",
+        "Capacity underlies these questions. The team overseeing money laundering and terrorist financing risks amounts to five full-time-equivalent staff. In the same year, eight financial penalties worth more than £13.1 million were issued, a £5 million Grosvenor settlement followed in October, and 494 unlicensed remote gambling businesses were identified. Licensed compliance, enforcement and the unlicensed market all compete for a very small team's attention.",
+        "This was the 14th edition of the Treasury review required under Regulation 51 of the Money Laundering Regulations, and it leaves a direct question. What must the 131 businesses rated low-risk now prove for that rating to stay credible, and can a five-person team test those claims often enough to catch the next failure before an assessment does?",
         "<div class=\"article-callout\">Reference: <a href=\"https://casinobeats.com/2026/12/26/every-low-risk-casino-assessed-by-the-gambling-commission-failed-aml-checks-in-2025-26/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats original report →</a></div>"
       ],
       "zh-TW": [
-        "All four casino businesses rated low-risk failed their anti-money laundering assessments in 2025-26, pushing the sector's non-compliance rate to 52%. The result raises questions about the risk ratings behind 131 low-risk businesses. The post Every low-risk casino assessed by the Gambling Commission failed AML checks in 2025-26 appeared first on CasinoBeats .",
+        "四家受查，四家不合格。英國博彩委員會在2025-26年度評估的低風險賭場業者，全部被發現違反反洗錢規定；數據來自財政部12月15日公布的年度監管報告，涵蓋截至2026年4月5日的12個月。換句話說，「低風險」標籤今年接受檢驗時，沒有一家通過。",
+        "## 合規與不合規兩極分布，中間評級掛零",
+        "整體成績同樣不理想。報告期間共進行23次監管評估，其中16次為桌面審查、7次為實地查核；受查業者不合規比率達52%，合規者占48%，且沒有一家落在中間的「大致合規」評級。結果呈現兩極分布，要麼過關，要麼直接被判定違規，中間地帶完全空白。",
+        "## 中風險四家有三家失敗，高風險反而較佳",
+        "更難解釋的是風險等級與結果的關係。四家受查的中風險業者中，三家同樣未通過反洗錢查核；高風險業者的表現反而較好。風險導向監管的原意，是把有限資源優先投向問題最可能出現之處，對低風險業者採取較輕的監督強度。但這次評級最低的一群失敗率最高，監督假設與實際結果出現明顯落差，也讓人追問評級究竟在量測什麼。",
+        "這些評級背後的人口並不小。委員會就反洗錢監管250家賭場業者，其中86家列為高風險、33家為中風險、131家為低風險，250家中有212家為遠端營運商。總數較前一年的257家略減，結構持續轉向只持遠端牌照，而非同時經營遠端與實體業務。低風險業者是其中最大的一群，其評級是否可信，會直接影響整個產業的監督資源分配。",
+        "## 持續監控、客戶風險評估與盡職調查同時失守",
+        "查核缺失集中在幾個基本環節：持續監控不足、客戶風險評估或紀錄不充分、加強盡職調查做得不夠。業者對個別玩家的風險判斷普遍薄弱，對外部關係方的查核也不足；有些業者即使已出現其他風險指標，仍過度依賴財務門檻決定是否深入檢查。反洗錢控制應跟隨行為與風險訊號，而不是等金額跨過固定線才行動；門檻若取代判斷，異常模式便可能在門檻以下長期累積。",
+        "## 沒有一家業者因此被調高風險等級",
+        "即使結果如此，委員會仍未認定有任何業者需要調高風險等級。失敗者也多半不是重犯：不合規賭場中只有一家、即8.3%，在前一次評估同樣不合格。換言之，違規出現在先前未被標記的業者身上，而非已知問題業者。這可能代表查核揭露了過去未被看見的缺口，但也令人質疑原有評級依據什麼訊號建立，新證據又能多快反映到評級上。",
+        "人力是所有問題背後的限制。負責洗錢與恐怖主義融資風險監督的團隊，規模僅相當於五名全職人員。同年度委員會開出八筆財務罰款，總額超過1,310萬英鎊；10月其後又有Grosvenor一筆500萬英鎊的和解金額。報告期間還識別出494家未持牌遠端博弈業者。持牌業者的合規缺口、執法案件與未持牌市場，同時在爭奪這個小團隊的注意力。",
+        "這份依《洗錢法規》第51條進行、已來到第14版的財政部年度檢討，留下一個直接的問題：131家被列為低風險的業者，如今要證明什麼，才能讓這個評級繼續成立？而五名全職人力，又能否以足夠頻率檢驗這些說法，在下一次評估揭露失敗之前，先抓到標籤已經失真的業者？",
         "<div class=\"article-callout\">參考資料：<a href=\"https://casinobeats.com/2026/12/26/every-low-risk-casino-assessed-by-the-gambling-commission-failed-aml-checks-in-2025-26/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "All four casino businesses rated low-risk failed their anti-money laundering assessments in 2025-26, pushing the sector's non-compliance rate to 52%. The result raises questions about the risk ratings behind 131 low-risk businesses. The post Every low-risk casino assessed by the Gambling Commission failed AML checks in 2025-26 appeared first on CasinoBeats .",
+        "四家受查，四家不合格。英国博彩委员会在2025-26年度评估的低风险赌场业者，全部被发现违反反洗钱规定；数据来自财政部12月15日公布的年度监管报告，涵盖截至2026年4月5日的12个月。换句话说，“低风险”标签今年接受检验时，没有一家通过。",
+        "## 合规与不合规两极分布，中间评级挂零",
+        "整体成绩同样不理想。报告期间共进行23次监管评估，其中16次为桌面审查、7次为实地查核；受查业者不合规比率达52%，合规者占48%，且没有一家落在中间的“大致合规”评级。结果呈现两极分布，要么过关，要么直接被判定违规，中间地带完全空白。",
+        "## 中风险四家有三家失败，高风险反而较佳",
+        "更难解释的是风险等级与结果的关系。四家受查的中风险业者中，三家同样未通过反洗钱查核；高风险业者的表现反而较好。风险导向监管的原意，是把有限资源优先投向问题最可能出现之处，对低风险业者采取较轻的监督强度。但这次评级最低的一群失败率最高，监督假设与实际结果出现明显落差，也让人追问评级究竟在量测什么。",
+        "这些评级背后的人口并不小。委员会就反洗钱监管250家赌场业者，其中86家列为高风险、33家为中风险、131家为低风险，250家中有212家为远程运营商。总数较前一年的257家略减，结构持续转向只持远程牌照，而非同时经营远程与实体业务。低风险业者是其中最大的一群，其评级是否可信，会直接影响整个行业的监督资源分配。",
+        "## 持续监控、客户风险评估与尽职调查同时失守",
+        "查核缺失集中在几个基本环节：持续监控不足、客户风险评估或记录不充分、加强尽职调查做得不够。业者对个别玩家的风险判断普遍薄弱，对外部关系方的查核也不足；有些业者即使已出现其他风险指标，仍过度依赖财务门槛决定是否深入检查。反洗钱控制应跟随行为与风险信号，而不是等金额跨过固定线才行动；门槛若取代判断，异常模式便可能在门槛以下长期累积。",
+        "## 没有一家业者因此被调高风险等级",
+        "即使结果如此，委员会仍未认定有任何业者需要调高风险等级。失败者也多半不是重犯：不合规赌场中只有一家、即8.3%，在前一次评估同样不合格。换言之，违规出现在先前未被标记的业者身上，而非已知问题业者。这可能代表查核揭露了过去未被看见的缺口，但也令人质疑原有评级依据什么信号建立，新证据又能多快反映到评级上。",
+        "人力是所有问题背后的限制。负责洗钱与恐怖主义融资风险监督的团队，规模仅相当于五名全职人员。同年度委员会开出八笔财务罚款，总额超过1,310万英镑；10月其后又有Grosvenor一笔500万英镑的和解金额。报告期间还识别出494家未持牌远程博弈业者。持牌业者的合规缺口、执法案件与未持牌市场，同时在争夺这个小团队的注意力。",
+        "这份依《洗钱法规》第51条进行、已来到第14版的财政部年度检讨，留下一个直接的问题：131家被列为低风险的业者，如今要证明什么，才能让这个评级继续成立？而五名全职人力，又能否以足够频率检验这些说法，在下一次评估揭露失败之前，先抓到标签已经失真的业者？",
         "<div class=\"article-callout\">参考资料：<a href=\"https://casinobeats.com/2026/12/26/every-low-risk-casino-assessed-by-the-gambling-commission-failed-aml-checks-in-2025-26/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/7594581/"
   },
   {
     "slug": "unlicensed-gambling-companies-banned-from-sponsoring-british-sport",
