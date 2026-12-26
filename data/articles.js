@@ -785,9 +785,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-26",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/24643920/pexels-photo-24643920.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/10287251/pexels-photo-10287251.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://sbcnews.co.uk/featurednews/2026/12/26/unlicensed-gambling-companies-banned-from-sponsoring-british-sport/",
     "sourceName": "SBC News",
@@ -796,8 +796,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Unlicensed gambling companies banned from sponsoring British sport",
-      "zh-TW": "Unlicensed gambling companies banned from sponsoring British sport",
-      "zh-CN": "Unlicensed gambling companies banned from sponsoring British sport"
+      "zh-CN": "2027年8月起，英国球场看不到无牌博彩招牌：袖口、场边与冠名权全关",
+      "zh-TW": "2027年8月起，英國球場看不到無牌博弈招牌：袖口、場邊與命名權全關"
     },
     "kicker": {
       "en": "LATEST",
@@ -805,24 +805,64 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "A long awaited ban on unlicensed gambling companies partnering with British sports clubs will come into effect in 2027. The Department of Digital, Culture, Media and Sport (DCMS), which has been consulting on a possible ban for much of 2026, confirmed the ban...",
-      "zh-TW": "A long awaited ban on unlicensed gambling companies partnering with British sports clubs will come into effect in 2027. The Department of Digital, Culture, Media and Sport (DCMS), which has been consulting on a possible ban for much of 2026, confirmed the ban...",
-      "zh-CN": "A long awaited ban on unlicensed gambling companies partnering with British sports clubs will come into effect in 2027. The Department of Digital, Culture, Media and Sport (DCMS), which has been consulting on a possible ban for much of 2026, confirmed the ban..."
+      "en": "Britain will bar unlicensed gambling firms from sponsoring sports clubs and buying physical advertising from August 2027, closing a loophole that let offshore brands borrow the Premier League's shop window while keeping British customers locked out.",
+      "zh-CN": "英国确定自2027年8月起禁止无牌博彩公司赞助体育俱乐部与投放实体广告，堵上境外品牌一边把英国玩家挡在门外、一边借英超橱窗打知名度的漏洞；现有合约也不豁免。",
+      "zh-TW": "英國確定自2027年8月起禁止無牌博弈公司贊助體育球會與投放實體廣告，堵上境外品牌一邊把英國玩家擋在門外、一邊借英超櫥窗打知名度的漏洞；現有合約也不豁免。"
     },
     "body": {
       "en": [
-        "A long awaited ban on unlicensed gambling companies partnering with British sports clubs will come into effect in 2027. The Department of Digital, Culture, Media and Sport (DCMS), which has been consulting on a possible ban for much of 2026, confirmed the ban on Boxing Day (26 December). The ban will come into effect from […]",
+        "Boxing Day brought British gambling a deadline. The Department for Culture, Media and Sport confirmed on 26 December that companies without a Gambling Commission licence will be barred from sponsoring British sports clubs and from all physical advertising from August 2027, before the 2027/28 season. Existing contracts get no exemption; breaching the ban will be a criminal offence under secondary legislation.",
+        "This is not a tidy-up at the margins. Ten of the Premier League's 20 clubs are partnered with an unlicensed gambling company this season. Front-of-shirt deals were already banned by the league ahead of 2026/27, so offshore brands retreated to sleeves and pitchside boards. The new ban targets those fallback positions.",
+        "## Locked out of the website, welcome on the shirt",
+        "The loophole always sounded absurd while remaining lawful. An unlicensed operator may advertise and sponsor freely provided its platform is not accessible to British residents. Chelsea partner 8xbet even redirected UK visitors to the GamCare support website as proof it was not serving them.",
+        "For clubs, the money was real. For offshore brands, the Premier League's global reach was the cheapest shop window in world sport: no British customers allowed, yet a name beamed worldwide each week. DCMS concluded the arrangement raised awareness of illegal gambling, and that geo-blocking is porous, with some sites reachable by VPN. Culture Secretary Lisa Nandy called the firms \"irresponsible and unaccountable\", saying they should not use big clubs to polish their image while failing licensed standards.",
+        "## August 2027: sleeves, hoardings and naming rights go together",
+        "The scope is deliberately wide: kit sponsorship including sleeves, pitchside and in-stadium advertising, and naming rights are all covered for advertising in Great Britain, wherever the teams come from. An Illegal Gambling Taskforce was set up in January, consultation from February found overwhelming support, and the Gambling Commission receives £26 million in ring-fenced funding to fight the black market.",
+        "Two details matter. Brands under licensed white-label arrangements may still sponsor, so a licensed shell remains available. Digital Replacement Technology, which swaps boards by country for broadcast audiences, sits outside the ban. Those seams will shape the 2027 sponsorship reshuffle.",
+        "## Beyond sport: music, arts and events are in scope too",
+        "DCMS has also tried to stop displacement: the ban covers all sectors, not just sport, so brands expelled from stadiums cannot simply reappear at music festivals and arts events. Close every physical route at once, and there is no next stage to borrow.",
+        "Gambling Minister Vicky Foxcroft framed it from the punter's side: fans deserve confidence that protections exist, from safeguards against harm and financial crime to being paid out on a win. Sponsorship, she argues, is a key route drawing vulnerable consumers to the illegal market.",
+        "## Licensed firms applaud, but the social feed stays open",
+        "The loudest applause came from licensed firms, usually the government's sparring partner. Entain, owner of Ladbrokes and Coral, campaigned all year; chief executive Stella David wrote to the heads of Burnley, Bournemouth, Fulham, Everton, Sunderland and Wolves urging them to scrap unlicensed partnerships, and approached Premier League chief executive Richard Masters among others. David welcomed the move while warning unlicensed brands are \"flooding social media\" with ads aimed at UK consumers. Betting and Gaming Council chief executive Grainne Hurst was blunter: illegal operators \"have no place in British sport\".",
+        "Further online restrictions will follow \"when parliamentary time allows\" — in London, usually a queue. Earlier this month the government rejected a Lords call to ban all gambling advertising, while its November budget raised gambling taxes a third time. The logic is consistent enough: the licensed market may stay and pay more; the unlicensed market loses even the right to be seen. From August 2027 the hoardings will show it. The phone screen is still waiting.",
         "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/featurednews/2026/12/26/unlicensed-gambling-companies-banned-from-sponsoring-british-sport/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
       ],
       "zh-TW": [
-        "A long awaited ban on unlicensed gambling companies partnering with British sports clubs will come into effect in 2027. The Department of Digital, Culture, Media and Sport (DCMS), which has been consulting on a possible ban for much of 2026, confirmed the ban on Boxing Day (26 December). The ban will come into effect from […]",
+        "節禮日早上，英國政府送出一張清場令。文化、媒體與體育部（DCMS）12月26日確認，沒有英國博弈委員會牌照的公司，自2027年8月起不得贊助英國體育球會，也不得投放任何實體廣告。時間點在2027/28賽季開踢之前，現有合約不豁免，違規屬刑事罪行，將以次級立法落實。",
+        "這不是小修小補。本季英超20支球隊裡，有10支與無牌博弈公司存在合作。球衣正面贊助早已在2026/27賽季前被英超自行禁止，境外品牌於是退到袖口與場邊廣告板繼續露臉；禁令正是衝著這些「退路」而來。",
+        "## 網站進不來，招牌卻掛得上",
+        "漏洞聽起來荒謬，卻完全合法。依現行法律，無牌博弈公司只要確保平台不讓英國居民使用，就可公開打廣告、簽贊助。切爾西的合作夥伴8xbet甚至把英國訪客導向博弈危害支援機構GamCare的網站，證明自己「不服務英國人」。",
+        "對球會來說，這是實打實的收入；對境外品牌來說，英超轉播就是最便宜的世界級櫥窗——在英國賣不了產品，卻讓全世界球迷每週看見自己的名字。DCMS認為這實際上在替非法博弈抬高知名度，且地理封鎖不可靠，部分平台用VPN就進得去。文化大臣Lisa Nandy稱這些公司「不負責任、無人問責」，不該借大球會美化形象，卻達不到持牌業者的要求。",
+        "## 2027年8月：袖口、場邊與命名權一起關",
+        "禁令範圍刻意寫得很寬：球衣贊助（含袖口）、場邊與球場內廣告、場館與賽事命名權全數禁止，適用於英國境內的廣告與贊助，不論參賽隊伍來自哪裡。政府1月成立非法博弈專責小組，2月展開諮詢，結果壓倒性支持；博弈委員會同時獲得2,600萬英鎊專款打擊黑市。",
+        "兩個細節值得先看清楚：透過持牌白牌安排營運的品牌仍可贊助，「有牌的殼」還留著；按國家切換畫面的數位替換技術（DRT）不在禁令之內，境外觀眾看到的廣告板可以與英國現場不同。這兩條縫隙決定2027年夏天後市場如何洗牌。",
+        "## 不只球場：音樂、藝術與活動也納入",
+        "DCMS這次學乖了：禁令擴及英國所有產業，不限體育。理由很直白——只封球場，被趕走的品牌轉身就會去贊助音樂節與藝術活動，換個舞台繼續借光。把實體曝光管道一次關上，才不會變成打地鼠。",
+        "博弈事務大臣Vicky Foxcroft把話說在消費者那邊：下注時應有信心保護到位，從防範危害與金融犯罪，到「贏了拿得到錢」。贊助正是無牌業者把脆弱消費者引向非法市場的關鍵通道。",
+        "## 持牌業者拍手，但社群那扇門還開著",
+        "反應最熱烈的，是平常與政府對著幹的持牌業者。Entain（Ladbrokes與Coral母公司）今年多次施壓，執行長Stella David寫信給伯恩利、伯恩茅斯、富勒姆、埃弗頓、桑德蘭與狼隊負責人，要求終止與無牌公司的合作。禁令公布後她表示歡迎，但提醒無牌品牌正「淹沒社群媒體」鎖定英國消費者。投注與博弈理事會（BGC）執行長Grainne Hurst更短：「非法業者在英國體育界沒有立足之地。」",
+        "線上廣告的進一步限制，政府只說會在「議會議程允許時」推出——在倫敦，這通常意味著還要等。本月稍早政府才拒絕上議院全面禁止博弈廣告的呼籲，11月又第三度調高博弈稅。邏輯其實一致：持牌市場可以留下來、但要多繳稅；無牌市場連露臉資格都沒有。2027年8月後，球場廣告板先給答案，手機螢幕還在排隊。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/featurednews/2026/12/26/unlicensed-gambling-companies-banned-from-sponsoring-british-sport/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "A long awaited ban on unlicensed gambling companies partnering with British sports clubs will come into effect in 2027. The Department of Digital, Culture, Media and Sport (DCMS), which has been consulting on a possible ban for much of 2026, confirmed the ban on Boxing Day (26 December). The ban will come into effect from […]",
+        "节礼日早上，英国政府送出一张清场令。文化、媒体与体育部（DCMS）12月26日确认，没有英国博彩委员会牌照的公司，自2027年8月起不得赞助英国体育俱乐部，也不得投放任何实体广告。时间点在2027/28赛季开踢之前，现有合约不豁免，违规属刑事罪行，将以次级立法落实。",
+        "本季英超20支球队里，有10支与无牌博彩公司存在合作。球衣正面赞助早已在2026/27赛季前被英超自行禁止，境外品牌于是退到袖口与场边广告板继续露脸；禁令正是冲着这些“退路”而来。",
+        "## 网站进不来，招牌却挂得上",
+        "漏洞听起来荒谬，却完全合法。依现行法律，无牌博彩公司只要确保平台不让英国居民使用，就可公开打广告、签赞助。切尔西的合作伙伴8xbet甚至把英国访客导向博彩危害支援机构GamCare的网站，证明自己“不服务英国人”。",
+        "对俱乐部来说，这是实打实的收入；对境外品牌来说，英超转播就是最便宜的世界级橱窗——在英国卖不了产品，却让全世界球迷每周看见自己的名字。DCMS认为这实际上在替非法博彩抬高知名度，且地理封锁不可靠，部分平台用VPN就进得去。文化大臣Lisa Nandy称这些公司“不负责任、无人问责”，不该借大俱乐部美化形象，却达不到持牌业者的要求。",
+        "## 2027年8月：袖口、场边与冠名权一起关",
+        "禁令范围刻意写得很宽：球衣赞助（含袖口）、场边与球场内广告、场馆与赛事冠名权全数禁止，适用于英国境内的广告与赞助，不论参赛队伍来自哪里。政府1月成立非法博彩专责小组，2月展开咨询，结果压倒性支持；博彩委员会同时获得2600万英镑专款打击黑市。",
+        "两个细节值得先看清楚：通过持牌白牌安排营运的品牌仍可赞助，“有牌的壳”还留着；按国家切换画面的数字替换技术（DRT）不在禁令之内，境外观众看到的广告板可以与英国现场不同。这两条缝隙决定2027年夏天后市场如何洗牌。",
+        "## 不只球场：音乐、艺术与活动也纳入",
+        "DCMS这次学乖了：禁令扩及英国所有产业，不限体育。理由很直白——只封球场，被赶走的品牌转身就会去赞助音乐节与艺术活动，换个舞台继续借光。把实体曝光管道一次关上，才不会变成打地鼠。",
+        "博彩事务大臣Vicky Foxcroft把话说在消费者那边：投注时应有信心保护到位，从防范危害与金融犯罪，到“赢了拿得到钱”。赞助正是无牌业者把脆弱消费者引向非法市场的关键通道。",
+        "## 持牌业者拍手，但社交媒体那扇门还开着",
+        "反应最热烈的，是平常与政府对着干的持牌业者。Entain（Ladbrokes与Coral母公司）今年多次施压，首席执行官Stella David写信给伯恩利、伯恩茅斯、富勒姆、埃弗顿、桑德兰与狼队负责人，要求终止与无牌公司的合作。禁令公布后她表示欢迎，但提醒无牌品牌正“淹没社交媒体”锁定英国消费者。投注与博彩理事会（BGC）首席执行官Grainne Hurst更短：“非法业者在英国体育界没有立足之地。”",
+        "线上广告的进一步限制，政府只说会在“议会议程允许时”推出——在伦敦，这通常意味着还要等。本月稍早政府才拒绝上议院全面禁止博彩广告的呼吁，11月又第三度调高博彩税。逻辑其实一致：持牌市场可以留下来、但要多缴税；无牌市场连露脸资格都没有。2027年8月后，球场广告板先给答案，手机屏幕还在排队。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/featurednews/2026/12/26/unlicensed-gambling-companies-banned-from-sponsoring-british-sport/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/10287251/"
   },
   {
     "slug": "the-26-best-sports-photos-of-2026-and-the-stories-behind-them",
@@ -1122,9 +1162,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-24",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/24709179/pexels-photo-24709179.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/8899560/pexels-photo-8899560.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo",
     "sourceName": "BBC Sport",
@@ -1132,9 +1172,9 @@ window.ARTICLES_DATA = [
       "sports-betting"
     ],
     "title": {
-      "en": "Take on BBC Sport's Christmas crossword",
-      "zh-TW": "Take on BBC Sport's Christmas crossword",
-      "zh-CN": "Take on BBC Sport's Christmas crossword"
+      "en": "All I want for Christmas is 29 across: the festive sports crossword",
+      "zh-CN": "圣诞愿望是29横格：30道答案的体育填字游戏，考你这一年的记忆",
+      "zh-TW": "聖誕願望是29橫格：30道答案的體育填字遊戲，考你這一年的記憶"
     },
     "kicker": {
       "en": "LATEST",
@@ -1142,24 +1182,64 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.",
-      "zh-TW": "All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.",
-      "zh-CN": "All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get."
+      "en": "Thirty answers, one grid and a wish list reduced to a single crossword entry: the Christmas sports crossword turns a year of results, names and venues into the quietest contest of the festive calendar.",
+      "zh-CN": "30道答案、一张格子、一个把愿望清单缩小成单一横格的笑话：圣诞体育填字游戏把这一年的赛果、名字与场馆，变成假期日历里最安静的一场比赛。",
+      "zh-TW": "30道答案、一張格子、一個把願望清單縮小成單一橫格的笑話：聖誕體育填字遊戲把這一年的賽果、名字與場館，變成假期行事曆裡最安靜的一場比賽。"
     },
     "body": {
       "en": [
-        "All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.",
+        "\"All I want for Christmas is... 29 across.\" The line takes the most unavoidable festive love song of the season and bends it into a crossword solver's confession. Published on 24 December, this Christmas sports crossword holds 30 answers, offers no prize and keeps no leaderboard. The only opponent is a set of letters that refuse to show up on demand.",
+        "In a week stuffed with Boxing Day fixtures, replays and year-in-review specials, that quietness feels luxurious. Matches end; highlights are buried by the next clip. A grid asks you to sit down and fish a year of watching out of memory, one square at a time.",
+        "## The 29-across joke is a wish list shrunk to one entry",
+        "Good crossword billing usually starts by laughing at itself. Swapping the object of a Christmas wish from a person to a single across entry works not because the clue is fearsome, but because it honestly describes the solver's condition. By late December, what keeps you awake is rarely the presents. It is the name that is two letters from complete and will not come.",
+        "Thirty answers is a well-judged size. Not the weekend newspaper monster that eats an afternoon, nor a three-minute filler: roughly one hot drink, whether a family calls out answers around a table or one person duels their own recall on a sofa.",
+        "## It tests a year of sporting memory, not raw knowledge",
+        "A sports crossword has one built-in advantage: its material renews itself every year. Champions, dark horses, transfers, injuries, stoppage-time winners and famous upsets are talked to death in the moment, then return in December as clues. You believe you remember the whole season's plot, right up until a clue asks you to spell the surname that mattered for exactly one week.",
+        "That separates it from a quiz. A quiz asks whether you know something; a crossword asks whether you can retrieve it under the constraint of letters. Length narrows the field, crossing entries feed in hints, and memory is coaxed out square by square. Often you do not recall the answer — you recognise the letter pattern.",
+        "## Fill the short ones first and let the crossings rescue you",
+        "Experienced solvers work against instinct: never start by chewing on clue one. Scan the whole set, drop in the shortest and surest answers, and let their letters become foundations for everything else. When an across entry will not move, switch direction. The crossing letters are often more honest than the clue itself.",
+        "Use a pencil. Half the pleasure is rubbing out a name written with total confidence and replacing it with the one that fits: a seasonal substitution, made by hand. Looking something up is not cheating, exactly; it merely relegates you from the memory division to the open-book division, and you will know.",
+        "## Before Boxing Day, another contest on the sofa",
+        "The timing, the day before Christmas Eve, is shrewd. The Boxing Day programme has not kicked off, the awards shows and retrospectives have already blurred together, and the grid fills that precise gap of wanting sport without wanting another match. It needs no broadcast rights and no stadium, only a year of stories still lodged somewhere in your head.",
+        "So what is 29 across? Until you fill it in, it is the most present entry in the grid: written into the billing, cast as the Christmas wish, glanced at first by everyone who opens the puzzle. Once the letters finally land, the answer will probably be perfectly ordinary. That is the small magic of a crossword. It lets an ordinary word spend a while as a Christmas present, right up to the moment you remember it.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.",
+        "「我聖誕節想要的只有……29橫格。」這句話把一首人人會哼的聖誕情歌，硬生生扭成填字遊戲玩家的告白。12月24日上線的這張聖誕體育填字遊戲，總共30道答案，沒有獎金、沒有排行榜，唯一的對手是格子裡那些遲遲不肯現身的字母。",
+        "在一個塞滿節禮日賽程、重播與年度回顧的星期裡，這種安靜的競賽反而顯得奢侈。比賽會結束，精華片段會被下一段蓋過；一張填字格子卻要求你坐下來，把這一年看過的東西，一格一格從記憶裡撈回來。",
+        "## 29橫格這個梗，笑點在願望被縮小了",
+        "好的填字遊戲標語通常先自我解嘲。把聖誕願望從一個人換成一個橫格答案，笑點不在於謎面多難，而在於它誠實承認了玩家的狀態：到了12月底，真正讓人睡不著的不是禮物，而是那個只差兩個字母、偏偏想不起來的名字。",
+        "30道答案的規模也拿捏得剛好。它不像報紙週末版那種需要查資料、耗掉整個下午的大格子，也不是三分鐘填完的消遣。30格大概是一杯熱飲的時間：一家人圍著桌子輪流喊答案，或一個人在沙發上與自己的記憶單挑，都剛剛好。",
+        "## 考的不是知識量，是這一年的體育記憶",
+        "體育填字遊戲有個先天優勢：它的素材庫每年自動更新。冠軍、黑馬、轉會、傷退、絕殺、爆冷——這些在當下被討論到爛掉的名字，到了年底就變成格子裡的線索。你以為自己記得整季的劇情，直到謎面要求你拼出那個只在某一週出現過的姓氏。",
+        "這也是它與一般問答遊戲的差別。問答考的是「知不知道」，填字考的是「能不能在字母的限制下想起來」。答案長度先把範圍切小，交叉的直格再逐一給提示，記憶就這樣被一格一格逼出來。很多時候你不是想起了答案，而是先認出了那個字母組合的形狀。",
+        "## 先填短的，再讓交叉字母救你",
+        "老玩家的順序通常與直覺相反：不要從第一題開始硬啃。先掃一遍所有謎面，把最短、最有把握的答案填進去，讓它們的字母成為其他格子的地基。卡住時換方向——橫格想不出來就去做直格，交叉點常常比謎面本身更誠實。",
+        "還有一個不成文的規矩：用鉛筆。聖誕填字遊戲的樂趣一半來自塗改，把信誓旦旦寫下的名字擦掉、換上另一個，才是節日版的「換人調整」。真要查資料也不是作弊，只是把比賽從記憶組降級到開卷組——自己心裡有數就好。",
+        "## 節禮日之前，沙發上的另一場比賽",
+        "把時間點放在聖誕夜前一天，其實很聰明。節禮日的賽程還沒開踢，年度頒獎與回顧專題已經看膩，這張格子剛好填補那段「想看體育、又不想再看一場比賽」的空檔。它不需要轉播權，不需要球場，只需要這一年的故事還留在你腦子裡。",
+        "所以，29橫格到底是什麼？在你填出來之前，它是整張格子最有存在感的一格——被寫進標語、被當成願望、被所有人先看了一眼。等你真的把字母填滿，答案多半平凡無奇。填字遊戲的魔法就在這裡：它讓一個普通的詞，在被想起來之前，先當了一回聖誕禮物。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.",
+        "“我圣诞节想要的只有……29横格。”这句话把一首人人会哼的圣诞情歌，硬生生扭成填字游戏玩家的告白。12月24日上线的这张圣诞体育填字游戏，总共30道答案，没有奖金、没有排行榜，唯一的对手是格子里那些迟迟不肯现身的字母。",
+        "在一个塞满节礼日赛程、重播与年度回顾的星期里，这种安静的竞赛反而显得奢侈。比赛会结束，集锦片段会被下一段盖过；一张填字格子却要求你坐下来，把这一年看过的东西，一格一格从记忆里捞回来。",
+        "## 29横格这个梗，笑点在愿望被缩小了",
+        "好的填字游戏标语通常先自我解嘲。把圣诞愿望从一个人换成一个横格答案，笑点不在于谜面多难，而在于它诚实承认了玩家的状态：到了12月底，真正让人睡不着的不是礼物，而是那个只差两个字母、偏偏想不起来的名字。",
+        "30道答案的规模也拿捏得刚好。它不像报纸周末版那种需要查资料、耗掉整个下午的大格子，也不是三分钟填完的消遣。30格大概是一杯热饮的时间：一家人围着桌子轮流喊答案，或一个人在沙发上与自己的记忆单挑，都刚刚好。",
+        "## 考的不是知识量，是这一年的体育记忆",
+        "体育填字游戏有个先天优势：它的素材库每年自动更新。冠军、黑马、转会、伤退、绝杀、爆冷——这些在当下被讨论到烂掉的名字，到了年底就变成格子里的线索。你以为自己记得整季的剧情，直到谜面要求你拼出那个只在某一周出现过的姓氏。",
+        "这也是它与一般问答游戏的差别。问答考的是“知不知道”，填字考的是“能不能在字母的限制下想起来”。答案长度先把范围切小，交叉的竖格再逐一给提示，记忆就这样被一格一格逼出来。很多时候你不是想起了答案，而是先认出了那个字母组合的形状。",
+        "## 先填短的，再让交叉字母救你",
+        "老玩家的顺序通常与直觉相反：不要从第一题开始硬啃。先扫一遍所有谜面，把最短、最有把握的答案填进去，让它们的字母成为其他格子的地基。卡住时换方向——横格想不出来就去做竖格，交叉点常常比谜面本身更诚实。",
+        "还有一个不成文的规矩：用铅笔。圣诞填字游戏的乐趣一半来自涂改，把信誓旦旦写下的名字擦掉、换上另一个，才是节日版的“换人调整”。真要查资料也不是作弊，只是把比赛从记忆组降级到开卷组——自己心里有数就好。",
+        "## 节礼日之前，沙发上的另一场比赛",
+        "把时间点放在圣诞夜前一天，其实很聪明。节礼日的赛程还没开踢，年度颁奖与回顾专题已经看腻，这张格子刚好填补那段“想看体育、又不想再看一场比赛”的空档。它不需要转播权，不需要球场，只需要这一年的故事还留在你脑子里。",
+        "所以，29横格到底是什么？在你填出来之前，它是整张格子最有存在感的一格——被写进标语、被当成愿望、被所有人先看了一眼。等你真的把字母填满，答案多半平凡无奇。填字游戏的魔法就在这里：它让一个普通的词，在被想起来之前，先当了一回圣诞礼物。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/8899560/"
   },
   {
     "slug": "gambling-stocks-in-2026-what-drove-the-sell-off",
