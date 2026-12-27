@@ -780,6 +780,276 @@ window.ARTICLES_DATA = [
     "imageCredit": "https://www.pexels.com/photo/person-using-a-blue-calculator-5900186/"
   },
   {
+    "slug": "the-basketball-player-who-has-a-whole-tribe-watching-him",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-27",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/9072321/pexels-photo-9072321.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/basketball/articles/cq8e0erdlez2o",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "The basketball player who has a whole tribe watching him",
+      "zh-TW": "The basketball player who has a whole tribe watching him",
+      "zh-CN": "The basketball player who has a whole tribe watching him"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "RaeQuan Battle was the first member of his tribe to play college basketball and, now a pro, is trying to help other Native Americans make the rare move into elite sport.",
+      "zh-TW": "RaeQuan Battle was the first member of his tribe to play college basketball and, now a pro, is trying to help other Native Americans make the rare move into elite sport.",
+      "zh-CN": "RaeQuan Battle was the first member of his tribe to play college basketball and, now a pro, is trying to help other Native Americans make the rare move into elite sport."
+    },
+    "body": {
+      "en": [
+        "RaeQuan Battle was the first member of his tribe to play college basketball and, now a pro, is trying to help other Native Americans make the rare move into elite sport.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/basketball/articles/cq8e0erdlez2o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "RaeQuan Battle was the first member of his tribe to play college basketball and, now a pro, is trying to help other Native Americans make the rare move into elite sport.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/basketball/articles/cq8e0erdlez2o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "RaeQuan Battle was the first member of his tribe to play college basketball and, now a pro, is trying to help other Native Americans make the rare move into elite sport.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/basketball/articles/cq8e0erdlez2o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "she-s-world-class-greaves-stock-continues-to-rise",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-27",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/23391604/pexels-photo-23391604.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "'She's world class' - Greaves' stock continues to rise",
+      "zh-TW": "'She's world class' - Greaves' stock continues to rise",
+      "zh-CN": "'She's world class' - Greaves' stock continues to rise"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.",
+      "zh-TW": "Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.",
+      "zh-CN": "Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey."
+    },
+    "body": {
+      "en": [
+        "Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "spelpaus-attack-and-christmas-day-failure-lock-all-swedish-players-o",
+    "category": "slots-games",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-27",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/36663499/pexels-photo-36663499.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1400&h=800",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://casinobeats.com/2026/12/27/spelpaus-attack-and-christmas-day-failure-lock-all-swedish-players-out-of-licensed-gambling/",
+    "sourceName": "CasinoBeats",
+    "tags": [
+      "slots-games"
+    ],
+    "title": {
+      "en": "Spelpaus attack and Christmas Day failure lock all Swedish players out of licensed gambling",
+      "zh-TW": "Spelpaus attack and Christmas Day failure lock all Swedish players out of licensed gambling",
+      "zh-CN": "Spelpaus attack and Christmas Day failure lock all Swedish players out of licensed gambling"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "A DDoS attack on Sweden's national self-exclusion register, followed by a second outage, blocked logins across licensed operators over Christmas. Because the law bans gambling without a completed register check, one outage at a central system stopped play for...",
+      "zh-TW": "A DDoS attack on Sweden's national self-exclusion register, followed by a second outage, blocked logins across licensed operators over Christmas. Because the law bans gambling without a completed register check, one outage at a central system stopped play for...",
+      "zh-CN": "A DDoS attack on Sweden's national self-exclusion register, followed by a second outage, blocked logins across licensed operators over Christmas. Because the law bans gambling without a completed register check, one outage at a central system stopped play for..."
+    },
+    "body": {
+      "en": [
+        "A DDoS attack on Sweden's national self-exclusion register, followed by a second outage, blocked logins across licensed operators over Christmas. Because the law bans gambling without a completed register check, one outage at a central system stopped play for every customer during peak holiday trading. The post Spelpaus attack and Christmas Day failure lock all Swedish players out of licensed gambling appeared first on CasinoBeats .",
+        "<div class=\"article-callout\">Reference: <a href=\"https://casinobeats.com/2026/12/27/spelpaus-attack-and-christmas-day-failure-lock-all-swedish-players-out-of-licensed-gambling/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats original report →</a></div>"
+      ],
+      "zh-TW": [
+        "A DDoS attack on Sweden's national self-exclusion register, followed by a second outage, blocked logins across licensed operators over Christmas. Because the law bans gambling without a completed register check, one outage at a central system stopped play for every customer during peak holiday trading. The post Spelpaus attack and Christmas Day failure lock all Swedish players out of licensed gambling appeared first on CasinoBeats .",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://casinobeats.com/2026/12/27/spelpaus-attack-and-christmas-day-failure-lock-all-swedish-players-out-of-licensed-gambling/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "A DDoS attack on Sweden's national self-exclusion register, followed by a second outage, blocked logins across licensed operators over Christmas. Because the law bans gambling without a completed register check, one outage at a central system stopped play for every customer during peak holiday trading. The post Spelpaus attack and Christmas Day failure lock all Swedish players out of licensed gambling appeared first on CasinoBeats .",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://casinobeats.com/2026/12/27/spelpaus-attack-and-christmas-day-failure-lock-all-swedish-players-out-of-licensed-gambling/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "another-huge-mistake-even-maresca-says-donnarumma-may-need-rest",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-26",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
+      "zh-TW": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
+      "zh-CN": "Another 'huge mistake' - even Maresca says Donnarumma may need rest"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle.",
+      "zh-TW": "Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle.",
+      "zh-CN": "Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle."
+    },
+    "body": {
+      "en": [
+        "Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/articles/cv366e94dpn1o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/articles/cv366e94dpn1o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/articles/cv366e94dpn1o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "uk-confirms-august-2027-ban-on-unlicensed-gambling-sponsorship",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-26",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/7821937/pexels-photo-7821937.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/uk-confirms-august-2027-ban-on-unlicensed-gambling-sponsorship/",
+    "sourceName": "iGaming Business",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "UK confirms August 2027 ban on unlicensed gambling sponsorship",
+      "zh-TW": "UK confirms August 2027 ban on unlicensed gambling sponsorship",
+      "zh-CN": "UK confirms August 2027 ban on unlicensed gambling sponsorship"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Existing deals will not be exempt, and the ban will cover all sectors, not only sport. Clubs with offshore gambling sponsors have until next August to find new partners.",
+      "zh-TW": "Existing deals will not be exempt, and the ban will cover all sectors, not only sport. Clubs with offshore gambling sponsors have until next August to find new partners.",
+      "zh-CN": "Existing deals will not be exempt, and the ban will cover all sectors, not only sport. Clubs with offshore gambling sponsors have until next August to find new partners."
+    },
+    "body": {
+      "en": [
+        "Existing deals will not be exempt, and the ban will cover all sectors, not only sport. Clubs with offshore gambling sponsors have until next August to find new partners.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/legal-compliance/uk-confirms-august-2027-ban-on-unlicensed-gambling-sponsorship/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Existing deals will not be exempt, and the ban will cover all sectors, not only sport. Clubs with offshore gambling sponsors have until next August to find new partners.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/legal-compliance/uk-confirms-august-2027-ban-on-unlicensed-gambling-sponsorship/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Existing deals will not be exempt, and the ban will cover all sectors, not only sport. Clubs with offshore gambling sponsors have until next August to find new partners.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/legal-compliance/uk-confirms-august-2027-ban-on-unlicensed-gambling-sponsorship/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "is-ai-swinging-the-pendulum-back-to-gambling-s-suppliers",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-26",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/10543158/pexels-photo-10543158.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://igamingbusiness.com/strategy/interview-leave-as-draft-is-ai-swinging-the-pendulum-back-to-gamblings-suppliers/",
+    "sourceName": "iGaming Business",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Is AI swinging the pendulum back to gambling’s suppliers?",
+      "zh-TW": "Is AI swinging the pendulum back to gambling’s suppliers?",
+      "zh-CN": "Is AI swinging the pendulum back to gambling’s suppliers?"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Peel Hunt's Ivor Jones on why AI could shift power back to suppliers, and what would prove him wrong.",
+      "zh-TW": "Peel Hunt's Ivor Jones on why AI could shift power back to suppliers, and what would prove him wrong.",
+      "zh-CN": "Peel Hunt's Ivor Jones on why AI could shift power back to suppliers, and what would prove him wrong."
+    },
+    "body": {
+      "en": [
+        "Peel Hunt's Ivor Jones on why AI could shift power back to suppliers, and what would prove him wrong.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/strategy/interview-leave-as-draft-is-ai-swinging-the-pendulum-back-to-gamblings-suppliers/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Peel Hunt's Ivor Jones on why AI could shift power back to suppliers, and what would prove him wrong.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/strategy/interview-leave-as-draft-is-ai-swinging-the-pendulum-back-to-gamblings-suppliers/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Peel Hunt's Ivor Jones on why AI could shift power back to suppliers, and what would prove him wrong.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/strategy/interview-leave-as-draft-is-ai-swinging-the-pendulum-back-to-gamblings-suppliers/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
     "slug": "doku-spares-donnarumma-s-blushes-as-man-city-beat-newcastle",
     "category": "sports-betting",
     "featured": false,
