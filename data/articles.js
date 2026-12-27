@@ -785,9 +785,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-26",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/29719231/pexels-photo-29719231.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo",
     "sourceName": "BBC Sport",
@@ -796,8 +796,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
-      "zh-TW": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
-      "zh-CN": "Doku spares Donnarumma's blushes as Man City beat Newcastle"
+      "zh-CN": "多库两分钟内回应墨菲吊射　曼城2比1险胜纽卡斯尔",
+      "zh-TW": "多庫兩分鐘內回應墨菲吊射　曼城2比1險勝紐卡索"
     },
     "kicker": {
       "en": "LATEST",
@@ -805,24 +805,55 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Jeremy Doku's brilliant curling effort cancels out another Gianluigi Donnarumma howler, as Manchester City defeat Newcastle United 2-1 to win back-to-back games in the Premier League for the first time since October.",
-      "zh-TW": "Jeremy Doku's brilliant curling effort cancels out another Gianluigi Donnarumma howler, as Manchester City defeat Newcastle United 2-1 to win back-to-back games in the Premier League for the first time since October.",
-      "zh-CN": "Jeremy Doku's brilliant curling effort cancels out another Gianluigi Donnarumma howler, as Manchester City defeat Newcastle United 2-1 to win back-to-back games in the Premier League for the first time since October."
+      "en": "Jeremy Doku struck about two minutes after Jacob Murphy lobbed Gianluigi Donnarumma, sealing Manchester City's 2-1 Boxing Day win at Newcastle and cutting Arsenal's lead to three points.",
+      "zh-CN": "墨菲抓住多纳鲁马手抛球失误吊射扳平后，多库约两分钟后以弧线球再次超出，曼城在节礼日客场2比1击败纽卡斯尔，将与阿森纳的差距缩小到3分。",
+      "zh-TW": "墨菲把握多納魯馬手拋球失誤吊射扳平後，多庫約兩分鐘後以弧線球再度超前，曼城在節禮日客場2比1擊敗紐卡索，將與兵工廠的差距縮小至3分。"
     },
     "body": {
       "en": [
-        "Jeremy Doku's brilliant curling effort cancels out another Gianluigi Donnarumma howler, as Manchester City defeat Newcastle United 2-1 to win back-to-back games in the Premier League for the first time since October.",
+        "The match turned twice in roughly three minutes. At 41 minutes Newcastle were level after Jacob Murphy lobbed a stranded Gianluigi Donnarumma; by 44 minutes Jeremy Doku had curled Manchester City back in front. Everything after that was about whether City could protect what Doku had restored, and for almost an entire half at St James' Park, under eight minutes of added time at the end, they just about did.",
+        "## Haaland's opener sets the terms",
+        "Erling Haaland had given City the lead they were trying to defend in the 17th minute, running onto Josko Gvardiol's through ball and finishing low past Lukas Hornicek. It was his eighth goal in seven matches in all competitions, the sort of return that makes a single clear opening feel like enough. For a while it looked that way, because City could play the game in front of them rather than chase it.",
+        "Newcastle, though, were not an obliging host. They came into Boxing Day top of the form table, and even while trailing they kept enough pressure on City to make the next mistake matter. That context is important for what followed: Murphy's equaliser was not a freak moment in a quiet match, but the reward for a side still pushing, still close enough that one loose decision near City's box could change the score.",
+        "## Murphy's lob, Doku's two-minute reply",
+        "The loose decision came from Donnarumma. Collecting the ball after a Newcastle free kick, he tried to launch a quick throw toward Doku on the left and instead threw it straight to Murphy, about 25 yards out. With the goalkeeper stranded, Murphy lifted the ball over him with the outside of his boot. It was a finish that needed composure as much as opportunism, and suddenly Newcastle had the momentum the crowd had been waiting for.",
+        "They held it for about 125 seconds. Doku, the player Donnarumma had been trying to find, cut in from the left and curled his shot from the edge of the box into the far side. It was his first Premier League goal since October, and its timing mattered more than its beauty. Instead of going in level and letting Newcastle build on the equaliser, City reached half-time ahead, with the error answered rather than allowed to define the afternoon.",
+        "## A second half of survival",
+        "The second half tested that lead from both directions. Antoine Semenyo had chances for City that were smothered and put wide, the openings that might have settled the match early. At the other end Matias Fernandez-Pardo saw an effort deflect wide, then forced Donnarumma into a full-stretch save around the 77th minute. Joe Willock blasted narrowly past, and each miss kept City's margin intact without ever making it comfortable.",
+        "There was still time for one more swing in City's favour to be denied. Rayan Cherki's late shot was turned by Hornicek onto the inside of the post, a save that kept Newcastle alive through eight minutes of added time. City survived them, completing back-to-back Premier League wins for the first time since October and a first away league win since October as well. For Enzo Maresca, the result was less about control than about withstanding the part of the match Newcastle owned.",
+        "City stay second, three points behind Arsenal ahead of Arsenal's match against Crystal Palace on December 27. That gap makes an away win of this kind carry weight beyond the day. City travel to Everton on Tuesday, December 29, while Newcastle host Nottingham Forest on Wednesday, December 30.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Jeremy Doku's brilliant curling effort cancels out another Gianluigi Donnarumma howler, as Manchester City defeat Newcastle United 2-1 to win back-to-back games in the Premier League for the first time since October.",
+        "比賽在短短約三分鐘內兩度轉向。第41分鐘，墨菲吊射越過位置靠前的多納魯馬，紐卡索追成平手；到了第44分鐘，多庫已經以弧線球讓曼城再度領先。此後將近整個下半場，包括最後長達8分鐘的補時，曼城要做的只剩守住多庫搶回來的優勢，而他們在聖詹姆士公園球場勉強做到了。",
+        "## 哈蘭德17分鐘先開紀錄",
+        "曼城原本守護的領先來自哈蘭德。第17分鐘，他接應格瓦迪奧爾的直塞球，低射越過霍尼切克破門。這是哈蘭德各項賽事近7場比賽的第8個進球，這種效率讓一次清楚的機會看起來就足以決定比賽。接下來一段時間也確實如此，曼城能按照自己的節奏處理球權，不必急著追趕比分。",
+        "但紐卡索並不是好應付的主隊。他們在節禮日賽前位居近況榜首位，即使落後仍持續向曼城施壓，讓下一次失誤變得足以改變戰局。這正是隨後進球的背景：墨菲扳平並非沉悶比賽中的偶然插曲，而是主隊一直留在比賽裡、距離曼城禁區夠近，終於等到一次錯誤決策的結果。",
+        "## 墨菲吊射得手，多庫兩分鐘後回應",
+        "錯誤來自多納魯馬。他在紐卡索自由球後接住皮球，試圖快速手拋找左路的多庫，卻直接把球拋給約25碼外的墨菲。門將位置已經離開球門，墨菲用外腳背把球吊過他的頭頂。這腳射門既需要把握機會，也需要冷靜，紐卡索就此拿到全場一直等待的氣勢，曼城的領先瞬間消失。",
+        "不過這股氣勢只維持約125秒。原本是多納魯馬手拋目標的多庫，從左路內切，在禁區邊緣起腳，皮球劃出弧線飛入遠側。這是多庫自10月以來首個英超進球，而進球時機比角度本身更重要。曼城不必帶著平局回到更衣室，也沒有讓紐卡索藉扳平球繼續擴大優勢，失誤很快得到回應，沒有成為整場比賽的定義。",
+        "## 下半場在壓力下守住一球",
+        "下半場從兩個方向考驗著這份領先。塞門約曾為曼城製造機會，一次被及時封堵，另一次射偏，那些原本可能提早結束懸念的攻勢都沒有轉化成進球。另一端，費南德斯-帕爾多先有一腳射門折射偏出，約第77分鐘又迫使多納魯馬全力伸展撲救。威洛克的勁射也僅僅擦過門外，每一次錯失都讓曼城保住差距，卻從未讓他們真正安心。",
+        "比賽尾聲，曼城也差點擴大比分。謝爾基的射門被霍尼切克擋到門柱內側，這次撲救讓紐卡索在8分鐘補時裡仍保有希望。曼城最終撐了過去，自10月以來首次在英超取得連勝，也拿下10月後首場英超客場勝利。對主帥馬雷斯卡而言，這場勝利的重點不在完全掌控比賽，而在頂住紐卡索最強勢的那段時間。",
+        "曼城維持第二名，在兵工廠12月27日對水晶宮之前，落後榜首3分。差距拉近到這個程度，每一場這樣的客場勝利都不只是當天的3分。曼城將在12月29日週二作客艾佛頓，紐卡索則於12月30日週三主場迎戰諾丁漢森林，需要把這場有內容卻沒分數的表現，轉化為下一場的實際收穫。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Jeremy Doku's brilliant curling effort cancels out another Gianluigi Donnarumma howler, as Manchester City defeat Newcastle United 2-1 to win back-to-back games in the Premier League for the first time since October.",
+        "比赛在短短约三分钟内两次转向。第41分钟，墨菲吊射越过位置靠前的多纳鲁马，纽卡斯尔追成平局；到了第44分钟，多库已经以弧线球让曼城再次领先。此后将近整个下半场，包括最后长达8分钟的补时，曼城要做的只剩守住多库抢回来的优势，而他们在圣詹姆斯公园球场勉强做到了。",
+        "## 哈兰德17分钟首开纪录",
+        "曼城原本守护的领先来自哈兰德。第17分钟，他接应格瓦迪奥尔的直塞球，低射越过霍尼切克破门。这是哈兰德各项赛事近7场比赛的第8个进球，这种效率让一次清晰的机会看起来就足以决定比赛。接下来一段时间也确实如此，曼城能按照自己的节奏处理球权，不必急着追赶比分。",
+        "但纽卡斯尔并不是好应付的主队。他们在节礼日赛前位居近期状态榜首位，即使落后仍持续向曼城施压，让下一次失误变得足以改变战局。这正是随后进球的背景：墨菲扳平并非沉闷比赛中的偶然插曲，而是主队一直留在比赛里、距离曼城禁区够近，终于等到一次错误决策的结果。",
+        "## 墨菲吊射得手，多库两分钟后回应",
+        "错误来自多纳鲁马。他在纽卡斯尔任意球后接住皮球，试图快速手抛找左路的多库，却直接把球抛给约25码外的墨菲。门将位置已经离开球门，墨菲用外脚背把球吊过他的头顶。这脚射门既需要把握机会，也需要冷静，纽卡斯尔就此拿到全场一直等待的气势，曼城的领先瞬间消失。",
+        "不过这股气势只维持约125秒。原本是多纳鲁马手抛目标的多库，从左路内切，在禁区边缘起脚，皮球划出弧线飞入远侧。这是多库自10月以来首个英超进球，而进球时机比角度本身更重要。曼城不必带着平局回到更衣室，也没有让纽卡斯尔借扳平球继续扩大优势，失误很快得到回应，没有成为整场比赛的定义。",
+        "## 下半场在压力下守住一球",
+        "下半场从两个方向考验着这份领先。塞门约曾为曼城制造机会，一次被及时封堵，另一次射偏，那些原本可能提早结束悬念的攻势都没有转化成进球。另一端，费尔南德斯-帕尔多先有一脚射门折射偏出，约第77分钟又迫使多纳鲁马全力伸展扑救。威洛克的劲射也仅仅擦过门外，每一次错失都让曼城保住差距，却从未让他们真正安心。",
+        "比赛尾声，曼城也差点扩大比分。谢尔基的射门被霍尼切克挡到门柱内侧，这次扑救让纽卡斯尔在8分钟补时里仍保有希望。曼城最终撑了过去，自10月以来首次在英超取得连胜，也拿下10月后首场英超客场胜利。对主帅马雷斯卡而言，这场胜利的重点不在完全掌控比赛，而在顶住纽卡斯尔最强势的那段时间。",
+        "曼城保持第二名，在阿森纳12月27日对阵水晶宫之前，落后榜首3分。差距拉近到这个程度，每一场这样的客场胜利都不只是当天的3分。曼城将在12月29日周二客场挑战埃弗顿，纽卡斯尔则于12月30日周三主场迎战诺丁汉森林，需要把这场有内容却没分数的表现，转化为下一场的实际收获。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/29719231/"
   },
   {
     "slug": "contentious-hull-equaliser-earns-draw-with-liverpool",
@@ -830,9 +861,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-26",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/17408748/pexels-photo-17408748.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/32108803/pexels-photo-32108803.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo",
     "sourceName": "BBC Sport",
@@ -841,8 +872,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Contentious Hull equaliser earns draw with Liverpool",
-      "zh-TW": "Contentious Hull equaliser earns draw with Liverpool",
-      "zh-CN": "Contentious Hull equaliser earns draw with Liverpool"
+      "zh-CN": "戈麦斯被迫离场一分钟，赫尔城趁势追平利物浦",
+      "zh-TW": "戈梅斯被迫離場一分鐘，赫爾城趁勢追平利物浦"
     },
     "kicker": {
       "en": "LATEST",
@@ -850,24 +881,52 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily forced to defend with ten men due to play being stopped for a foul on Joe Gomez.",
-      "zh-TW": "Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily forced to defend with ten men due to play being stopped for a foul on Joe Gomez.",
-      "zh-CN": "Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily forced to defend with ten men due to play being stopped for a foul on Joe Gomez."
+      "en": "Joe Gomez watched from the touchline as John Egan equalised for Hull, after the fouled Liverpool captain was ordered off for a minute despite not asking for treatment.",
+      "zh-CN": "利物浦队长戈麦斯明明是被犯规的一方，却被要求离场一分钟；他站在场边时，伊根为赫尔城攻入追平球，双方1比1握手言和。",
+      "zh-TW": "利物浦隊長戈梅斯明明是被犯規的一方，卻被要求離場一分鐘；他站在場邊時，伊根為赫爾城攻入追平球，雙方1比1握手言和。"
     },
     "body": {
       "en": [
-        "Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily forced to defend with ten men due to play being stopped for a foul on Joe Gomez.",
+        "Joe Gomez was standing on the touchline, watching, when Hull City equalised against Liverpool. The Liverpool captain had not asked for treatment. He had been caught on the ankle after clearing the danger, the referee had stopped play, and the rules then required the fouled player to leave the field. For one minute, Liverpool defended with ten men. That minute was enough.",
+        "## The one-minute rule that punished the fouled player",
+        "The sequence began around the hour mark at the MKM Stadium on Boxing Day. Gomez intercepted and cleared, took a knock to the ankle, and referee Darren England halted the game. No physio came on, yet under the current procedure Gomez still had to wait off the pitch for a minimum of one minute after the restart. Sorba Thomas swung in a deep cross, John Egan ran off Jacquet and half-volleyed into the roof of the net past Alisson in the 60th minute. Egan admitted afterwards he had not even realised Gomez was off.",
+        "Gomez put the paradox plainly: \"I was fouled, 100%, I didn't ask for treatment but then the referee stopped the game and said I had to go off the field.\" At full time, manager Iraola, Alisson and Gomez confronted the referee. Their anger targeted a rule hard to explain to the team it disadvantages: the fouled player disappears, the team that committed the foul keeps eleven men, and the next attack faces a defence missing its organiser.",
+        "## Mac Allister's header, and the chances Liverpool wasted",
+        "Until then, this had looked like a dominant favourite slowly tightening its grip. Liverpool had 68.5% of possession and outshot Hull 21 to 11, seven on target to three. Isak missed a close chance from Ngumoha's low cross after about seven minutes and later headed over. The breakthrough came in first-half stoppage time, when Alexis Mac Allister met Dominik Szoboszlai's near-post corner and headed past Tzolakis at 45+1 minutes.",
+        "Hull, though, were never merely hanging on. Gourna-Douath curled an effort against the post, and moments after the equaliser another Gourna-Douath shot grazed Egan and went wide, nearly turning a contentious draw into a famous win. They did it without seven-goal top scorer McBurnie, and after Mendy limped off with a hamstring problem early in the second half. For a club back after nine years, resilience is becoming an identity.",
+        "## Hull's unbeaten home run is no accident",
+        "The draw kept Hull unbeaten at home in the Premier League: nine matches at the MKM Stadium, three wins and six draws. Hull defend their box, stay in games, and wait for one loose minute. On Saturday that minute was handed to them by the rulebook, but they still had to produce the cross, the run and the finish. Liverpool, fourth on 30 points from 17 matches, left feeling two points had been confiscated rather than dropped.",
+        "So what would a fairer rule look like? The waiting period discourages theatrical stoppages, a reasonable aim. But when no treatment is requested or given, forcing the fouled player off creates its own injustice. One fix is simple: if no physio enters and the player is ready, restart with him on the pitch. Another is to let the referee waive the minute when the stoppage followed a foul. A rule meant to protect the game's flow should not decide its scoreline. Gomez did nothing wrong on Boxing Day; the minute he spent watching proved the point better than any protest.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily forced to defend with ten men due to play being stopped for a foul on Joe Gomez.",
+        "戈梅斯站在場邊，看著赫爾城攻入追平球。他沒有要求治療，也不是自己倒地拖延；他是在解圍後腳踝被踢中，裁判吹停比賽，接著依規定要求這位被犯規的利物浦隊長離場。利物浦就這樣在少打一人的情況下防守，而赫爾城只需要那一分鐘。",
+        "## 被犯規的人離場：一分鐘規則的荒謬一幕",
+        "事情發生在節禮日（12月26日）MKM球場比賽約一小時。戈梅斯攔截並清走危險，腳踝挨了一下，裁判達倫・英格蘭吹停比賽。沒有隊醫進場為他治療，但依現行程序，比賽恢復後他仍須在場外等滿至少一分鐘。就在這段時間，索巴・湯瑪斯送出深遠傳中，約翰・伊根擺脫雅凱的盯防，凌空半抽射把球轟入球門上角，越過阿利松，第60分鐘追成1比1。伊根賽後坦言，他當時甚至不知道戈梅斯不在場上。",
+        "戈梅斯把矛盾說得很直接：「我百分之百是被犯規，我沒有要求治療，但裁判吹停比賽，說我必須離場。」終場哨響後，利物浦主帥伊拉奧拉、阿利松與戈梅斯都上前找裁判理論。他們憤怒的不只是一次判決，而是這條規則難以向吃虧的一方解釋：被犯規的球員消失，犯規的一方維持十一人，下一波攻勢面對的，是一條少了指揮者的防線。",
+        "## 麥卡利斯特的頭槌，與利物浦浪費的機會",
+        "在此之前，比賽像是強隊逐步收緊控制的熟悉劇本。利物浦控球率68.5%，射門21比11領先，射正7比3。伊薩克開賽約7分鐘接應恩古莫哈的低平傳中，近距離機會未能把握，之後又頭槌頂高。僵局直到上半場補時才打破：麥卡利斯特接應索博斯萊開出的近柱角球，頭槌攻破佐拉基斯把守的大門，第45+1分鐘為利物浦先開紀錄。",
+        "但赫爾城從來不是只在苦撐。古爾納-杜阿特的弧線球曾擊中門柱；伊根追平後不久，他的射門又擦過伊根偏出，差點把一場爭議和局變成經典勝利。更難得的是，赫爾城缺少攻入7球的隊內頭號射手麥克伯尼，門迪也在下半場初段因大腿後側不適退下。對一支睽違九年重返頂級聯賽的球隊來說，韌性正逐漸變成他們的標誌，而非偶然。",
+        "## 九場主場不敗，赫爾城靠的不只是運氣",
+        "這場和局讓赫爾城延續本季英超主場不敗：MKM球場九戰三勝六和。這個數字也解釋了，為何利物浦的數據優勢始終換不來安心感。赫爾城守住禁區、咬住比分，等待對手鬆懈的一分鐘。週六那一分鐘是規則送上的，但傳中、跑位與射門仍要他們自己完成。利物浦17戰30分排第四，離場時感覺不像丟掉兩分，更像兩分被沒收。",
+        "那麼，更公平的規則應該長什麼樣？等待期原本是為了遏止球員誇張倒地、停下比賽後又立刻生龍活虎，這個出發點合理；但當球員沒有要求、也沒有接受治療時，強迫被犯規者離場，反而製造了另一種不公平。一個簡單的修正是：若隊醫沒有進場、球員也準備好繼續，比賽就讓他留在場上恢復；另一個做法，是當停賽源於犯規時，容許裁判免除這一分鐘。無論哪種，一條旨在維護比賽流暢的規則，都不該決定比分。節禮日這天，戈梅斯什麼都沒做錯；他在場邊站著的那一分鐘，已經比任何抗議都更能說明問題。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily forced to defend with ten men due to play being stopped for a foul on Joe Gomez.",
+        "戈麦斯站在场边，看着赫尔城攻入追平球。他没有要求治疗，也不是自己倒地拖延；他是在解围后脚踝被踢中，裁判吹停比赛，接着按规定要求这位被犯规的利物浦队长离场。利物浦就这样在少打一人的情况下防守，而赫尔城只需要那一分钟。",
+        "## 被犯规的人离场：一分钟规则的荒谬一幕",
+        "事情发生在节礼日（12月26日）MKM球场比赛约一小时。戈麦斯拦截并清走危险，脚踝挨了一下，裁判达伦・英格兰吹停比赛。没有队医进场为他治疗，但按现行程序，比赛恢复后他仍须在场外等满至少一分钟。就在这段时间，索巴・托马斯送出深远传中，约翰・伊根摆脱雅凯的盯防，凌空半抽射把球轰入球门上角，越过阿利松，第60分钟追成1比1。伊根赛后坦言，他当时甚至不知道戈麦斯不在场上。",
+        "戈麦斯把矛盾说得很直接：“我百分之百是被犯规，我没有要求治疗，但裁判吹停比赛，说我必须离场。”终场哨响后，利物浦主帅伊拉奥拉、阿利松与戈麦斯都上前找裁判理论。他们愤怒的不只是一次判罚，而是这条规则难以向吃亏的一方解释：被犯规的球员消失，犯规的一方保持十一人，下一波攻势面对的，是一条少了指挥者的防线。",
+        "## 麦卡利斯特的头球，与利物浦浪费的机会",
+        "在此之前，比赛像是强队逐步收紧控制的熟悉剧本。利物浦控球率68.5%，射门21比11领先，射正7比3。伊萨克开场约7分钟接应恩古莫哈的低平传中，近距离机会未能把握，之后又头球顶高。僵局直到上半场补时才打破：麦卡利斯特接应索博斯洛伊开出的近门柱角球，头球攻破佐拉基斯把守的大门，第45+1分钟为利物浦先开纪录。",
+        "但赫尔城从来不是只在苦撑。古尔纳-杜阿特的弧线球曾击中门柱；伊根追平后不久，他的射门又擦过伊根偏出，差点把一场争议平局变成经典胜利。更难得的是，赫尔城缺少攻入7球的队内头号射手麦克伯尼，门迪也在下半场初段因大腿后侧不适退下。对一支时隔九年重返顶级联赛的球队来说，韧性正逐渐变成他们的标志，而非偶然。",
+        "## 九场主场不败，赫尔城靠的不只是运气",
+        "这场平局让赫尔城延续本赛季英超主场不败：MKM球场九战三胜六平。这个数字也解释了，为何利物浦的数据优势始终换不来安心感。赫尔城守住禁区、咬住比分，等待对手松懈的一分钟。周六那一分钟是规则送上的，但传中、跑位与射门仍要他们自己完成。利物浦17战30分排第四，离场时感觉不像丢掉两分，更像两分被没收。",
+        "那么，更公平的规则应该长什么样？等待期原本是为了遏制球员夸张倒地、停下比赛后又立刻生龙活虎，这个出发点合理；但当球员没有要求、也没有接受治疗时，强迫被犯规者离场，反而制造了另一种不公平。一个简单的修正是：若队医没有进场、球员也准备好继续，比赛就让他留在场上恢复；另一个做法，是当停赛源于犯规时，允许裁判免除这一分钟。无论哪种，一条旨在维护比赛流畅的规则，都不该决定比分。节礼日这天，戈麦斯什么都没做错；他在场边站着的那一分钟，已经比任何抗议都更能说明问题。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/32108803/"
   },
   {
     "slug": "hinshelwood-stars-as-brighton-dominate-struggling-fulham",
@@ -875,9 +934,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-26",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/6248959/pexels-photo-6248959.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/31543187/pexels-photo-31543187.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo",
     "sourceName": "BBC Sport",
@@ -886,8 +945,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Hinshelwood stars as Brighton dominate struggling Fulham",
-      "zh-TW": "Hinshelwood stars as Brighton dominate struggling Fulham",
-      "zh-CN": "Hinshelwood stars as Brighton dominate struggling Fulham"
+      "zh-CN": "欣谢尔伍德梅开二度，布莱顿客场四球大胜低迷富勒姆",
+      "zh-TW": "欣謝爾伍德梅開二度，布萊頓客場四球大勝低迷富勒姆"
     },
     "kicker": {
       "en": "LATEST",
@@ -895,24 +954,49 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Jack Hinshelwood scores twice as Brighton dispatch Fulham 4-0 at Craven Cottage to move up to second in the Premier League.",
-      "zh-TW": "Jack Hinshelwood scores twice as Brighton dispatch Fulham 4-0 at Craven Cottage to move up to second in the Premier League.",
-      "zh-CN": "Jack Hinshelwood scores twice as Brighton dispatch Fulham 4-0 at Craven Cottage to move up to second in the Premier League."
+      "en": "Hinshelwood scored twice as Brighton won 4-0 at Fulham on Boxing Day, briefly rising to second while the hosts stayed above the relegation zone only on goal difference.",
+      "zh-CN": "欣谢尔伍德在节礼日梅开二度，布莱顿客场4比0大胜富勒姆，一度升上第二；主队则只靠净胜球留在降级区之外。",
+      "zh-TW": "欣謝爾伍德在節禮日梅開二度，布萊頓客場4比0大勝富勒姆，一度升上第二；主隊則只靠得失球差留在降級區之外。"
     },
     "body": {
       "en": [
-        "Jack Hinshelwood scores twice as Brighton dispatch Fulham 4-0 at Craven Cottage to move up to second in the Premier League.",
+        "At full time at Craven Cottage, the contrast between the two clubs could hardly have been sharper. Fulham manager Arbeloa walked towards the Hammersmith End to apologise and was booed by supporters who had just watched a 4-0 home defeat. Brighton, meanwhile, left west London provisionally second in the Premier League on 33 points, four behind Arsenal. One side was looking up at the title race; the other was looking over its shoulder at the relegation zone.",
+        "## Hinshelwood's two arrivals settled the argument",
+        "Brighton needed only six minutes to expose the gap. Kostoulas sent a low cross into the area, De Cuyper let the ball run with a dummy, and Hinshelwood arrived unmarked near the penalty spot to slot home. It was Brighton's 17th first-half league goal of the season, the highest total in the competition, and it set the pattern for an afternoon in which the visitors repeatedly found space that Fulham could not close.",
+        "Fulham reached half-time only 1-0 down, and Arbeloa tried to change the mood by bringing on Cairney and Palacios at the restart. Instead, Brighton scored again within five minutes. The hosts failed to clear a delivery involving Struijk and De Cuyper, and Hinshelwood stretched to hook the loose ball into the roof of the net for his fifth goal of the season. Seven minutes later Boscagli stood a cross up to the back post, where Kostoulas produced an acrobatic volley that beat Leno despite the goalkeeper getting something on it. It was Kostoulas's third goal in four games.",
+        "## Fulham's winless slide leaves no cushion",
+        "For Fulham, the damage was not only the scoreline. Their winless run stretched on, this was a fourth defeat in their last five home league games, and only goal difference now keeps them out of the relegation zone. Leno did save an effort from Gross, but that moment merely delayed the fourth goal. Ayari, who had replaced Kostoulas in the 71st minute, swept home from six yards in the 90th minute to complete a miserable Boxing Day for the hosts and underline how little resistance remained by the end.",
+        "## Brighton's statement numbers at Craven Cottage",
+        "The statistics matched the eye test. Brighton had 64% possession, outshot Fulham 21-4 and finished with an expected-goals figure of 3.5 against 0.31. This was their first Premier League win at Craven Cottage and their first away victory in any competition since early November. It was also their second 4-0 league win in six days, following the home victory over Ipswich. Later in the evening Manchester City won at Newcastle to move into second, so Brighton ended the day third, a point behind City, but that did little to blunt the statement.",
+        "The next tests arrive quickly and point in opposite directions. Brighton travel to Tottenham on Tuesday, December 29, with a chance to show that this control travels against stronger resistance. Fulham host leaders Arsenal on Wednesday, December 30, knowing that another heavy defeat could drag them into the bottom three. Boxing Day did not decide either season, but it made the distance between these two clubs impossible to ignore.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Jack Hinshelwood scores twice as Brighton dispatch Fulham 4-0 at Craven Cottage to move up to second in the Premier League.",
+        "終場哨響時，克拉文農舍球場呈現出兩支球隊最鮮明的對比。富勒姆主帥阿爾貝洛亞走向漢默史密斯看台向球迷致歉，迎接他的卻是噓聲；主隊剛在主場以0比4慘敗。另一邊，布萊頓帶著三分離開西倫敦，當下以33分暫居英超第二，只落後兵工廠4分。一支球隊抬頭望向爭冠集團，另一支球隊卻只能回頭盯著降級區，節禮日的這一場比賽把距離拉得格外清楚。",
+        "## 欣謝爾伍德兩度後上，六分鐘就打開缺口",
+        "布萊頓只花了六分鐘便撕開防線。科斯圖拉斯在禁區內送出低平傳中，德庫珀巧妙一漏，欣謝爾伍德在無人看管下於點球點附近跟進推射入網。這是布萊頓本季第17個英超上半場進球，為全聯賽最多，也定下了整場比賽的基調：客隊不斷找到空檔，富勒姆卻始終補不上位置。半場結束時比分只是0比1，主隊看似仍有喘息空間，實際上主動權早已不在他們手中。",
+        "阿爾貝洛亞在下半場開始時換上凱爾尼與帕拉西奧斯，試圖扭轉氣氛，結果五分鐘後再失一球。富勒姆未能解圍斯特魯伊克與德庫珀參與的傳中，欣謝爾伍德伸腳把落點球勾進球門上層，攻入個人本季第5球。第57分鐘，博斯卡利把球吊向遠柱，科斯圖拉斯以高難度凌空抽射破門，門將萊諾雖碰到球仍無法阻止；這也是科斯圖拉斯近四場比賽的第3個進球，比賽懸念就此大致消失。",
+        "## 富勒姆不勝走勢延續，只剩得失球差護身",
+        "對富勒姆而言，傷害不只在比分。他們的不勝走勢繼續延長，近五場聯賽主場已輸掉四場，如今只靠得失球差留在降級區之外。萊諾曾撲出格羅斯的射門，短暫延緩了第四球到來，但第71分鐘替補科斯圖拉斯上場的阿亞里，在第90分鐘於小禁區附近掃射破門，把主隊的節禮日徹底推向谷底。球迷把不滿指向阿爾貝洛亞，並非只因一場大敗，而是因為球隊看不到止跌的跡象。",
+        "## 控球與射門全面壓制，布萊頓寫下客場里程碑",
+        "數據同樣毫不留情。布萊頓控球率達64%，射門以21比4大幅領先，預期進球值更是3.5比0.31。這是他們隊史首次在英超客場擊敗富勒姆，也是自11月初以來各項賽事首場客場勝利；加上六天前主場4比0擊敗伊普斯威奇，這已是他們六天內第二場聯賽四球大勝。當晚曼城在客場擊敗紐卡斯爾後升上第二，布萊頓最終以1分之差排在第三，但這並未削弱這場勝利的分量。",
+        "接下來的考驗很快到來，而且方向完全相反。布萊頓將在12月29日星期二作客托特納姆熱刺，要證明這種控制力面對更強抵抗時依然成立；富勒姆則在12月30日星期三主場迎戰榜首兵工廠，若再吞大敗，隨時可能跌入降級區。節禮日還不足以決定任何一隊的賽季結局，卻已讓兩支球隊之間的差距變得無可迴避。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Jack Hinshelwood scores twice as Brighton dispatch Fulham 4-0 at Craven Cottage to move up to second in the Premier League.",
+        "终场哨响时，克拉文农舍球场呈现出两支球队最鲜明的对比。富勒姆主帅阿韦洛亚走向汉默史密斯看台向球迷致歉，迎接他的却是嘘声；主队刚在主场以0比4惨败。另一边，布莱顿带着三分离开西伦敦，当下以33分暂居英超第二，只落后阿森纳4分。一支球队抬头望向争冠集团，另一支球队却只能回头盯着降级区，节礼日的这一场比赛把距离拉得格外清楚。",
+        "## 欣谢尔伍德两度后上，六分钟就打开缺口",
+        "布莱顿只花了六分钟便撕开防线。科斯图拉斯在禁区内送出低平传中，德库珀巧妙一漏，欣谢尔伍德在无人看管下于点球点附近跟进推射入网。这是布莱顿本季第17个英超上半场进球，为全联赛最多，也定下了整场比赛的基调：客队不断找到空档，富勒姆却始终补不上位置。半场结束时比分只是0比1，主队看似仍有喘息空间，实际上主动权早已不在他们手中。",
+        "阿韦洛亚在下半场开始时换上凯尔尼与帕拉西奥斯，试图扭转气氛，结果五分钟后再失一球。富勒姆未能解围斯特鲁伊克与德库珀参与的传中，欣谢尔伍德伸脚把落点球勾进球门上层，攻入个人本季第5球。第57分钟，博斯卡利把球吊向远柱，科斯图拉斯以高难度凌空抽射破门，门将莱诺虽碰到球仍无法阻止；这也是科斯图拉斯近四场比赛的第3个进球，比赛悬念就此大致消失。",
+        "## 富勒姆不胜走势延续，只剩净胜球护身",
+        "对富勒姆而言，伤害不只在比分。他们的不胜走势继续延长，近五场联赛主场已输掉四场，如今只靠净胜球留在降级区之外。莱诺曾扑出格罗斯的射门，短暂延缓了第四球到来，但第71分钟替补科斯图拉斯上场的阿亚里，在第90分钟于小禁区附近扫射破门，把主队的节礼日彻底推向谷底。球迷把不满指向阿韦洛亚，并非只因一场大败，而是因为球队看不到止跌的迹象。",
+        "## 控球与射门全面压制，布莱顿写下客场里程碑",
+        "数据同样毫不留情。布莱顿控球率达64%，射门以21比4大幅领先，预期进球值更是3.5比0.31。这是他们队史首次在英超客场击败富勒姆，也是自11月初以来各项赛事首场客场胜利；加上六天前主场4比0击败伊普斯威奇，这已是他们六天内第二场联赛四球大胜。当晚曼城在客场击败纽卡斯尔后升上第二，布莱顿最终以1分之差排在第三，但这并未削弱这场胜利的分量。",
+        "接下来的考验很快到来，而且方向完全相反。布莱顿将在12月29日星期二客场挑战托特纳姆热刺，要证明这种控制力面对更强抵抗时依然成立；富勒姆则在12月30日星期三主场迎战榜首阿森纳，若再吞大败，随时可能跌入降级区。节礼日还不足以决定任何一队的赛季结局，却已让两支球队之间的差距变得无可回避。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/31543187/"
   },
   {
     "slug": "todd-haushalter-evolution-you-cannot-just-jam-a-great-brand-onto-any",
@@ -920,9 +1004,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-26",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/10543158/pexels-photo-10543158.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/4792367/pexels-photo-4792367.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://focusgn.com/evolution-hasbro-live-casino-games",
     "sourceName": "Focus Gaming News",
@@ -930,9 +1014,9 @@ window.ARTICLES_DATA = [
       "online-casino"
     ],
     "title": {
-      "en": "Todd Haushalter, Evolution: ‘You cannot just jam a great brand onto any game’",
-      "zh-TW": "Todd Haushalter, Evolution: ‘You cannot just jam a great brand onto any game’",
-      "zh-CN": "Todd Haushalter, Evolution: ‘You cannot just jam a great brand onto any game’"
+      "en": "Todd Haushalter, Evolution: 'You cannot just jam a great brand onto any game'",
+      "zh-TW": "Evolution 的 Todd Haushalter：「不能把好品牌硬塞進任何遊戲」",
+      "zh-CN": "Evolution 的 Todd Haushalter：“不能把好品牌硬塞进任何游戏”"
     },
     "kicker": {
       "en": "LATEST",
@@ -940,24 +1024,55 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "How Evolution decides which part of a Hasbro game to keep, from Game Night’s five Bonuses to the rent mechanic in Property Tycoon. Key takeaways: Evolution holds an exclusive licensing partnership with Hasbro and is behind the live game show Game Night and...",
-      "zh-TW": "How Evolution decides which part of a Hasbro game to keep, from Game Night’s five Bonuses to the rent mechanic in Property Tycoon. Key takeaways: Evolution holds an exclusive licensing partnership with Hasbro and is behind the live game show Game Night and...",
-      "zh-CN": "How Evolution decides which part of a Hasbro game to keep, from Game Night’s five Bonuses to the rent mechanic in Property Tycoon. Key takeaways: Evolution holds an exclusive licensing partnership with Hasbro and is behind the live game show Game Night and..."
+      "en": "Evolution's Todd Haushalter explains why Mr Potato Head was cut from Game Night, and why a famous brand only works when the original game's central idea survives the adaptation.",
+      "zh-TW": "Evolution 首席產品長 Todd Haushalter 談蛋頭先生為何被《Game Night》捨棄，以及知名品牌為何必須先守住原作的核心玩法，才值得搬上真人娛樂。",
+      "zh-CN": "Evolution 首席产品官 Todd Haushalter 谈蛋头先生为何被《Game Night》放弃，以及知名品牌为何必须先守住原作的核心玩法，才值得搬上真人娱乐。"
     },
     "body": {
       "en": [
-        "How Evolution decides which part of a Hasbro game to keep, from Game Night’s five Bonuses to the rent mechanic in Property Tycoon. Key takeaways: Evolution holds an exclusive licensing partnership with Hasbro and is behind the live game show Game Night and the upcoming Property Tycoon. Game Night combines five Bonuses: Rock, Paper, Scissors,...",
+        "Mr Potato Head nearly reached Game Night. He has hands, so Evolution tried hard to fit him into the Rock Paper Scissors Bonus — then stopped. It was a square peg in a round hole: he is about being built up in strange, funny ways, and that could not survive alongside Rock Paper Scissors. Cutting a familiar face rather than distorting it is where this story starts.",
+        "## A contract of trust, not a logo licence",
+        "Evolution's exclusive licensing partnership with Hasbro has produced the live game show Game Night, with Property Tycoon, set in the MONOPOLY world, still to come. Chief Product Officer Todd Haushalter's rule is plain: identify the central element of the original game and preserve it, even if that means giving up a good idea. It is \"almost a contract of trust with the player\" — on sitting down, they must feel, \"Yes, this feels like BATTLESHIP.\" Hence ships, coordinates and a board, sinking worth more than hitting, and a bigger ship worth more than a smaller one.",
+        "MONOPOLY's centre is contested: rolling dice and moving, buying property and collecting rent, or the railroads? The lesson from MONOPOLY Live, Roulette and Roll 'Em, Haushalter says, is that you cannot just jam a great brand onto any game and expect the brand to do the heavy lifting. Roll 'Em has an audience, but a smaller one. MONOPOLY Live works best because it feels like headquarters, with Mr Monopoly in the studio as the boss, an elevator, a run around the board and the wheel. Roulette marries the traditional wheel players know to MONOPOLY's playfulness.",
+        "## Five Bonuses that refuse to play alike",
+        "Game Night's five Bonuses — Rock Paper Scissors, Snakes and Ladders, BATTLESHIP, CONNECT 4 and HUNGRY HUNGRY HIPPOS — mix two traditional games with three Hasbro titles, deliberately very different. Evolution could have made ten; variety within five was the point. Real money makes shared moments hard, because the same result feels different depending on each player's bets. So in all five, players compete, everyone participating gets a prize but not the same prize, and host and chat carry the room — the host careful not to celebrate one result over others.",
+        "## Rent that stays on the table in Property Tycoon",
+        "Property Tycoon does not recreate the MONOPOLY board. It builds on a rent-collection mechanic Evolution has never had before: bet on properties, collect rent whenever the wheel lands on them, and the bets remain until a market crash clears them. A houses-and-hotels Bonus is being explored too. The pitch is personal: \"Who is the property tycoon? You are.\" Contrast MONOPOLY slots, where reels and symbols have little to do with the board yet the brand works. Some properties allow that freedom; BATTLESHIP, with its specific mechanics, does not.",
+        "## What makes an IP worth licensing",
+        "Haushalter's IP test starts with global appeal in player markets, but recognition alone is not enough: chess is recognised everywhere, yet might not work. A brand needs curiosity, fun and nostalgia, appeal for those who never played the original, and no polarising edge — a country music artist, loved by some and a turn-off for others, is his example. With Hasbro come close collaboration, guidelines and no-go zones; sometimes protecting a legacy means not using a character at all, as with Mr Potato Head.",
+        "The next branded game's test is not fame. It is whether players can point to what made the original itself, find it intact at the new game's centre, and feel the brand honoured rather than borrowed. If a favourite character must be bent to fit, leave him in the toy box.",
         "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/evolution-hasbro-live-casino-games\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
       ],
       "zh-TW": [
-        "How Evolution decides which part of a Hasbro game to keep, from Game Night’s five Bonuses to the rent mechanic in Property Tycoon. Key takeaways: Evolution holds an exclusive licensing partnership with Hasbro and is behind the live game show Game Night and the upcoming Property Tycoon. Game Night combines five Bonuses: Rock, Paper, Scissors,...",
+        "蛋頭先生差一點就進了《Game Night》。他有手，Evolution 很認真地想把他放進「剪刀石頭布」獎勵環節，最後卻喊停。硬塞就像把方形栓子敲進圓孔：這角色的魅力在於拼裝成奇怪又好笑的模樣，無法與剪刀石頭布同時保留。寧可捨棄熟悉的臉，也不扭曲它——故事就從這裡開始。",
+        "## 一份信任契約，不是貼上標誌的授權",
+        "Evolution 與孩之寶的獨家授權合作，已推出真人遊戲節目《Game Night》，以大富翁（MONOPOLY）世界為背景的《Property Tycoon》即將登場。首席產品長 Todd Haushalter 的原則很直白：找出原作核心並守住，哪怕必須放棄好點子。這「幾乎是與玩家的一份信任契約」：玩家一坐下，必須覺得「對，這就是《戰艦》該有的感覺」。所以要有艦艇、座標與棋盤，擊沉的價值高於命中，大艦又高於小艦。",
+        "大富翁的核心卻有爭議：是擲骰子走棋盤、買地收租，還是那幾條鐵路？Haushalter 說，從《MONOPOLY Live》、輪盤版到《Roll 'Em》學到的教訓是，不能把好品牌硬塞進任何遊戲，指望品牌扛起一切。《Roll 'Em》有受眾，只是規模較小；《MONOPOLY Live》效果最好，因為有總部氛圍——大富翁先生坐鎮攝影棚當老闆，有電梯、繞著棋盤跑的橋段與轉盤。輪盤版則把玩家熟悉的傳統輪盤，與大富翁的玩心結合。",
+        "## 五個獎勵環節，各玩各的",
+        "《Game Night》的五個獎勵環節——剪刀石頭布、蛇梯棋、《戰艦》、《四子棋》和《饑餓的河馬》——混合兩個傳統遊戲與三款孩之寶作品，刻意讓彼此非常不同。Evolution 本可做十個獎勵環節，重點卻是在五個之內做出變化。社交設計同樣經過盤算：真金玩法下，同一結果因下注不同，感受完全各異。所以五個環節都讓玩家彼此競爭，人人有獎但獎品不同，主持人與聊天室帶動氣氛，而主持人也不能只為某一種結果歡呼。",
+        "## 《Property Tycoon》裡留在桌上的租金",
+        "《Property Tycoon》不重現大富翁棋盤，而是用一套 Evolution 從未有過的收租機制：玩家在物業上下注，轉盤停在該處便收租，注碼會留在桌上，直到市場崩盤才被清走；蓋房子、蓋旅館的獎勵環節也在探索中。它的訴求很個人：「誰是地產大亨？就是你。」這與大富翁老虎機成對照——轉軸與圖案和桌遊關係不大，品牌卻仍成立。有些 IP 有這種創作自由，機制具體的《戰艦》就沒有。",
+        "## 什麼樣的 IP 才值得授權",
+        "Haushalter 挑 IP，先看它在玩家市場的全球吸引力，但知名度並不足夠：西洋棋全世界都認識，卻未必做得成。品牌要能勾起好奇、樂趣與懷舊，吸引從未玩過原作的人，也不能太兩極化——他舉鄉村音樂歌手為例，有人愛得要命，有人敬而遠之。與孩之寶合作意味著密切協作、明確規範與禁區；有時守護傳承，恰恰是同意根本不用某個角色，蛋頭先生正是如此。",
+        "所以下一款品牌遊戲的考驗，不在名字有多響亮，而在玩家能否指出原作之所以是原作的核心，並在新作中心原封不動地找到它，感覺品牌被尊重而非借用。若受歡迎的角色非得扭曲才能塞進去，答案很清楚：把他留在玩具箱裡。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/evolution-hasbro-live-casino-games\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "How Evolution decides which part of a Hasbro game to keep, from Game Night’s five Bonuses to the rent mechanic in Property Tycoon. Key takeaways: Evolution holds an exclusive licensing partnership with Hasbro and is behind the live game show Game Night and the upcoming Property Tycoon. Game Night combines five Bonuses: Rock, Paper, Scissors,...",
+        "蛋头先生差一点就进了《Game Night》。他有手，Evolution 很认真地想把他放进“石头剪刀布”奖励环节，最后却喊停。硬塞就像把方形栓子敲进圆孔：这角色的魅力在于拼装成奇怪又好笑的模样，无法与石头剪刀布同时保留。宁可放弃熟悉的脸，也不扭曲它——故事就从这里开始。",
+        "## 一份信任契约，不是贴上标志的授权",
+        "Evolution 与孩之宝的独家授权合作，已推出真人游戏节目《Game Night》，以大富翁（MONOPOLY）世界为背景的《Property Tycoon》即将登场。首席产品官 Todd Haushalter 的原则很直白：找出原作核心并守住，哪怕必须放弃好点子。这“几乎是与玩家的一份信任契约”：玩家一坐下，必须觉得“对，这就是《战舰》该有的感觉”。所以要有舰艇、坐标与棋盘，击沉的价值高于命中，大舰又高于小舰。",
+        "大富翁的核心却有争议：是掷骰子走棋盘、买地收租，还是那几条铁路？Haushalter 说，从《MONOPOLY Live》、轮盘版到《Roll 'Em》学到的教训是，不能把好品牌硬塞进任何游戏，指望品牌扛起一切。《Roll 'Em》有受众，只是规模较小；《MONOPOLY Live》效果最好，因为有总部氛围——大富翁先生坐镇演播室当老板，有电梯、绕着棋盘跑的桥段与转盘。轮盘版则把玩家熟悉的传统轮盘，与大富翁的玩心结合。",
+        "## 五个奖励环节，各玩各的",
+        "《Game Night》的五个奖励环节——石头剪刀布、蛇梯棋、《战舰》、《四子棋》和《饥饿的河马》——混合两个传统游戏与三款孩之宝作品，刻意让彼此非常不同。Evolution 本可做十个奖励环节，重点却是在五个之内做出变化。社交设计同样经过盘算：真金玩法下，同一结果因下注不同，感受完全各异。所以五个环节都让玩家彼此竞争，人人有奖但奖品不同，主持人与聊天室带动气氛，而主持人也不能只为某一种结果欢呼。",
+        "## 《Property Tycoon》里留在桌上的租金",
+        "《Property Tycoon》不重现大富翁棋盘，而是用一套 Evolution 从未有过的收租机制：玩家在物业上下注，转盘停在该处便收租，注码会留在桌上，直到市场崩盘才被清走；盖房子、盖酒店的奖励环节也在探索中。它的诉求很个人：“谁是地产大亨？就是你。”这与大富翁老虎机成对照——转轴与图案和桌游关系不大，品牌却仍成立。有些 IP 有这种创作自由，机制具体的《战舰》就没有。",
+        "## 什么样的 IP 才值得授权",
+        "Haushalter 挑 IP，先看它在玩家市场的全球吸引力，但知名度并不足够：国际象棋全世界都认识，却未必做得成。品牌要能勾起好奇、乐趣与怀旧，吸引从未玩过原作的人，也不能太两极化——他举乡村音乐歌手为例，有人爱得要命，有人敬而远之。与孩之宝合作意味着密切协作、明确规范与禁区；有时守护传承，恰恰是同意根本不用某个角色，蛋头先生正是如此。",
+        "所以下一款品牌游戏的考验，不在名字有多响亮，而在玩家能否指出原作之所以是原作的核心，并在新作中心原封不动地找到它，感觉品牌被尊重而非借用。若受欢迎的角色非得扭曲才能塞进去，答案很清楚：把他留在玩具箱里。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/evolution-hasbro-live-casino-games\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/4792367/"
   },
   {
     "slug": "why-donnarumma-is-struggling-and-what-man-city-should-do",
