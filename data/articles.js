@@ -780,6 +780,186 @@ window.ARTICLES_DATA = [
     "imageCredit": "https://www.pexels.com/photo/person-using-a-blue-calculator-5900186/"
   },
   {
+    "slug": "doku-spares-donnarumma-s-blushes-as-man-city-beat-newcastle",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-26",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
+      "zh-TW": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
+      "zh-CN": "Doku spares Donnarumma's blushes as Man City beat Newcastle"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Jeremy Doku's brilliant curling effort cancels out another Gianluigi Donnarumma howler, as Manchester City defeat Newcastle United 2-1 to win back-to-back games in the Premier League for the first time since October.",
+      "zh-TW": "Jeremy Doku's brilliant curling effort cancels out another Gianluigi Donnarumma howler, as Manchester City defeat Newcastle United 2-1 to win back-to-back games in the Premier League for the first time since October.",
+      "zh-CN": "Jeremy Doku's brilliant curling effort cancels out another Gianluigi Donnarumma howler, as Manchester City defeat Newcastle United 2-1 to win back-to-back games in the Premier League for the first time since October."
+    },
+    "body": {
+      "en": [
+        "Jeremy Doku's brilliant curling effort cancels out another Gianluigi Donnarumma howler, as Manchester City defeat Newcastle United 2-1 to win back-to-back games in the Premier League for the first time since October.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Jeremy Doku's brilliant curling effort cancels out another Gianluigi Donnarumma howler, as Manchester City defeat Newcastle United 2-1 to win back-to-back games in the Premier League for the first time since October.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Jeremy Doku's brilliant curling effort cancels out another Gianluigi Donnarumma howler, as Manchester City defeat Newcastle United 2-1 to win back-to-back games in the Premier League for the first time since October.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "contentious-hull-equaliser-earns-draw-with-liverpool",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-26",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/17408748/pexels-photo-17408748.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Contentious Hull equaliser earns draw with Liverpool",
+      "zh-TW": "Contentious Hull equaliser earns draw with Liverpool",
+      "zh-CN": "Contentious Hull equaliser earns draw with Liverpool"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily forced to defend with ten men due to play being stopped for a foul on Joe Gomez.",
+      "zh-TW": "Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily forced to defend with ten men due to play being stopped for a foul on Joe Gomez.",
+      "zh-CN": "Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily forced to defend with ten men due to play being stopped for a foul on Joe Gomez."
+    },
+    "body": {
+      "en": [
+        "Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily forced to defend with ten men due to play being stopped for a foul on Joe Gomez.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily forced to defend with ten men due to play being stopped for a foul on Joe Gomez.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily forced to defend with ten men due to play being stopped for a foul on Joe Gomez.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "hinshelwood-stars-as-brighton-dominate-struggling-fulham",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-26",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/6248959/pexels-photo-6248959.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Hinshelwood stars as Brighton dominate struggling Fulham",
+      "zh-TW": "Hinshelwood stars as Brighton dominate struggling Fulham",
+      "zh-CN": "Hinshelwood stars as Brighton dominate struggling Fulham"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Jack Hinshelwood scores twice as Brighton dispatch Fulham 4-0 at Craven Cottage to move up to second in the Premier League.",
+      "zh-TW": "Jack Hinshelwood scores twice as Brighton dispatch Fulham 4-0 at Craven Cottage to move up to second in the Premier League.",
+      "zh-CN": "Jack Hinshelwood scores twice as Brighton dispatch Fulham 4-0 at Craven Cottage to move up to second in the Premier League."
+    },
+    "body": {
+      "en": [
+        "Jack Hinshelwood scores twice as Brighton dispatch Fulham 4-0 at Craven Cottage to move up to second in the Premier League.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Jack Hinshelwood scores twice as Brighton dispatch Fulham 4-0 at Craven Cottage to move up to second in the Premier League.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Jack Hinshelwood scores twice as Brighton dispatch Fulham 4-0 at Craven Cottage to move up to second in the Premier League.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "todd-haushalter-evolution-you-cannot-just-jam-a-great-brand-onto-any",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-26",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/10543158/pexels-photo-10543158.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://focusgn.com/evolution-hasbro-live-casino-games",
+    "sourceName": "Focus Gaming News",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Todd Haushalter, Evolution: ‘You cannot just jam a great brand onto any game’",
+      "zh-TW": "Todd Haushalter, Evolution: ‘You cannot just jam a great brand onto any game’",
+      "zh-CN": "Todd Haushalter, Evolution: ‘You cannot just jam a great brand onto any game’"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "How Evolution decides which part of a Hasbro game to keep, from Game Night’s five Bonuses to the rent mechanic in Property Tycoon. Key takeaways: Evolution holds an exclusive licensing partnership with Hasbro and is behind the live game show Game Night and...",
+      "zh-TW": "How Evolution decides which part of a Hasbro game to keep, from Game Night’s five Bonuses to the rent mechanic in Property Tycoon. Key takeaways: Evolution holds an exclusive licensing partnership with Hasbro and is behind the live game show Game Night and...",
+      "zh-CN": "How Evolution decides which part of a Hasbro game to keep, from Game Night’s five Bonuses to the rent mechanic in Property Tycoon. Key takeaways: Evolution holds an exclusive licensing partnership with Hasbro and is behind the live game show Game Night and..."
+    },
+    "body": {
+      "en": [
+        "How Evolution decides which part of a Hasbro game to keep, from Game Night’s five Bonuses to the rent mechanic in Property Tycoon. Key takeaways: Evolution holds an exclusive licensing partnership with Hasbro and is behind the live game show Game Night and the upcoming Property Tycoon. Game Night combines five Bonuses: Rock, Paper, Scissors,...",
+        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/evolution-hasbro-live-casino-games\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "How Evolution decides which part of a Hasbro game to keep, from Game Night’s five Bonuses to the rent mechanic in Property Tycoon. Key takeaways: Evolution holds an exclusive licensing partnership with Hasbro and is behind the live game show Game Night and the upcoming Property Tycoon. Game Night combines five Bonuses: Rock, Paper, Scissors,...",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/evolution-hasbro-live-casino-games\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "How Evolution decides which part of a Hasbro game to keep, from Game Night’s five Bonuses to the rent mechanic in Property Tycoon. Key takeaways: Evolution holds an exclusive licensing partnership with Hasbro and is behind the live game show Game Night and the upcoming Property Tycoon. Game Night combines five Bonuses: Rock, Paper, Scissors,...",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/evolution-hasbro-live-casino-games\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
     "slug": "why-donnarumma-is-struggling-and-what-man-city-should-do",
     "category": "sports-betting",
     "featured": false,
