@@ -785,9 +785,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-27",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/9072321/pexels-photo-9072321.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/974516/pexels-photo-974516.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/basketball/articles/cq8e0erdlez2o",
     "sourceName": "BBC Sport",
@@ -796,8 +796,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "The basketball player who has a whole tribe watching him",
-      "zh-TW": "The basketball player who has a whole tribe watching him",
-      "zh-CN": "The basketball player who has a whole tribe watching him"
+      "zh-TW": "全族都在看他打球：Tulalip保留區走出的RaeQuan Battle",
+      "zh-CN": "全族都在看他打球：Tulalip保留区走出的RaeQuan Battle"
     },
     "kicker": {
       "en": "LATEST",
@@ -805,24 +805,55 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "RaeQuan Battle was the first member of his tribe to play college basketball and, now a pro, is trying to help other Native Americans make the rare move into elite sport.",
-      "zh-TW": "RaeQuan Battle was the first member of his tribe to play college basketball and, now a pro, is trying to help other Native Americans make the rare move into elite sport.",
-      "zh-CN": "RaeQuan Battle was the first member of his tribe to play college basketball and, now a pro, is trying to help other Native Americans make the rare move into elite sport."
+      "en": "RaeQuan Battle was the first member of the Tulalip Tribes to earn an NCAA Division I basketball scholarship. Now scoring freely in Italy's Serie A, the 25-year-old is building an academy back home so he is not the last.",
+      "zh-TW": "RaeQuan Battle是Tulalip部落第一位拿到NCAA一級籃球獎學金的人。如今他在義大利甲級聯賽穩定得分，也在家鄉創辦學院，希望自己不會是最後一個。",
+      "zh-CN": "RaeQuan Battle是Tulalip部落第一位拿到NCAA一级篮球奖学金的人。如今他在意大利甲级联赛稳定得分，也在家乡创办学院，希望自己不会是最后一个。"
     },
     "body": {
       "en": [
-        "RaeQuan Battle was the first member of his tribe to play college basketball and, now a pro, is trying to help other Native Americans make the rare move into elite sport.",
+        "About 40 miles north of Seattle, on 22,000 acres of fishing-community land, a basketball game is never quite just a basketball game. When RaeQuan Battle plays, the Tulalip reservation plays with him, following a career that has taken the 25-year-old through three universities, the NBA G League, England and now Italy. He is not simply a guard chasing points in Europe. He is proof, visible every weekend, that a kid from Tulalip can belong on those courts.",
+        "That weight has a family history. Battle's grandfather, Hank Williams, once turned down the chance to play Major League Baseball and stayed on the farm. Two generations later, the talent is still there, but so, finally, is a path out and back again.",
+        "## The scholarship a tribe had waited for",
+        "Seven years ago Battle became the first member of his tribe to earn an NCAA Division I basketball scholarship, a milestone that says as much about the system as about him. The 2020 census counted 9.6 million people in the United States identifying as Native American, 2.9% of the population, yet Native athletes make up less than 0.5% of NCAA student-athletes. In 2025-26 there were 2,281 across the three divisions, up 21% in a decade, out of roughly 550,000 in total. The numbers are moving, but from a very small base, so every Battle carries an outsized share of attention.",
+        "The ambition started early. At eight, Battle was taken by his mother at Christmas to a tournament on another reservation and came home with the MVP award; from that point, basketball was the plan. At Marysville-Pilchuck High School he left with the school scoring record of 1,667 career points and a single-game record of 43, numbers that still frame how the next Tulalip kid measures himself.",
+        "## From 1,667 school points to fourth in Serie A",
+        "His professional route has been anything but straight. After three universities and the NBA G League, Battle spent six months this year with the Leicester Riders in England, leading the league in scoring and twice being named player of the month. A seven-game stop at Vanoli Cremona followed, then APU Udine in Serie A, where he averages 18.5 points a game and stood fourth on the scoring chart heading into 2027. For a player whose career kept restarting, that consistency in one of Europe's strongest leagues is his clearest statement yet.",
+        "Battle does not hide where he comes from. His arm tattoos are tied to Lushootseed, the tribe's language; he travels with the tribal flag and records music. On a reservation where poverty was 16.1% in 2024 and life expectancy sits around 70, against roughly 80 nearby, that visibility is a counter-argument, delivered in person, about what a Tulalip life can include.",
+        "## A flag in the bag, an academy back home",
+        "That is why the most important team Battle runs may not be the one paying him. Back in Tulalip he founded the Battle Academy, an AAU programme whose players are mostly Native kids from the reservation, aimed at getting more of them into elite sport. Scholarships, exposure and belief are what he had to assemble almost alone; the academy tries to make them ordinary for the next group.",
+        "So the whole tribe keeps watching, but the point of the watching has changed. It began as pride in the first one through the door. If the academy works, it becomes something better: a room full of kids who no longer need to be first, because Battle already was.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/basketball/articles/cq8e0erdlez2o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "RaeQuan Battle was the first member of his tribe to play college basketball and, now a pro, is trying to help other Native Americans make the rare move into elite sport.",
+        "西雅圖以北約40英里，22,000英畝的土地上住著以漁業為生的Tulalip原住民保留區。在這裡，籃球賽從來不只是一場籃球賽。25歲的RaeQuan Battle上場時，彷彿整個部落都跟著上場：親戚、鄰居，還有聽著他的名字長大的孩子，盯著他從三所大學、NBA G League，一路打到英格蘭，再打到義大利。他不只是一個在歐洲追逐得分的後衛；他每個週末都在證明，Tulalip的孩子可以站在那些球場上，而且站得理所當然。",
+        "這份重量有家族的源頭。Battle的祖父Hank Williams當年曾有機會打大聯盟棒球，卻選擇留在農場。兩代人之後，這個家庭面對的選擇已經不同：天賦還在，而一條走出去、再走回來的路，終於也出現了。",
+        "## 七年前那張獎學金，部落等了很久",
+        "七年前，Battle成為部落史上第一位拿到NCAA一級籃球獎學金的人。這個里程碑說明的不只是他的能力，也說明了整個體系的落差。2020年人口普查顯示，全美有960萬人自認原住民，占人口2.9%；但在NCAA學生運動員之中，原住民占比不到0.5%。2025-26賽季，三個級別合計有2,281名原住民學生運動員，十年來增加了21%，然而總人數約55萬。數字確實在往上走，只是起點太低，也因此每一個Battle，都要承載不成比例的目光。",
+        "他的志向很早就定下來了。8歲那年聖誕節，母親帶他去另一座保留區參加比賽，他抱回最有價值球員獎，從此籃球成了計畫本身。在Marysville-Pilchuck高中，他留下生涯1,667分的校史紀錄與單場43分的校史紀錄；直到今天，Tulalip的下一個孩子衡量自己時，用的還是這兩把尺。",
+        "## 從1,667分到義大利得分榜第四",
+        "他的職業路走得一點都不直。打過三所大學與NBA G League之後，他今年先在英格蘭Leicester Riders待了六個月，領先聯盟得分，兩度獲選單月最佳球員；接著在義大利Vanoli Cremona打了7場，再轉到義甲APU Udine，場均18.5分，進2027年前高居聯盟得分榜第四。對一個生涯不斷重新開始的球員來說，能在歐洲最強聯賽之一打出這種穩定輸出，是迄今最清楚的一次自我證明。",
+        "而他從不掩飾自己從哪裡來。手臂上的刺青與部落的Lushootseed語言有關，他隨身帶著部落旗幟，也錄音樂。在一座2024年貧困率16.1%、預期壽命約70歲、周邊地區卻約80歲的保留區裡，這種現身不是形象經營，而是一個親自到場的反駁：Tulalip的人生，可以包含更多可能。",
+        "## 行李裡的旗幟，家鄉的學院",
+        "也因此，Battle經營的最重要一支球隊，可能不是付他薪水的那支。他在Tulalip創辦了Battle Academy，一個AAU計畫，學員多半是保留區的原住民孩子，目標寫得很直白：讓更多原住民走進菁英運動。獎學金、曝光與信心，是他當年幾乎靠自己湊齊的東西；這座學院，是他想把這些東西變成下一批孩子日常的嘗試。",
+        "所以全族還在看他打球，只是看的意義已經變了。起初是為第一個推開門的人驕傲；如果學院做得起來，它會變成更好的事：一屋子不必再當第一個的孩子，因為Battle已經當過了。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/basketball/articles/cq8e0erdlez2o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "RaeQuan Battle was the first member of his tribe to play college basketball and, now a pro, is trying to help other Native Americans make the rare move into elite sport.",
+        "西雅图以北约40英里，22,000英亩的土地上住着以渔业为生的Tulalip原住民保留区。在这里，篮球赛从来不只是一场篮球赛。25岁的RaeQuan Battle上场时，仿佛整个部落都跟着上场：亲戚、邻居，还有听着他的名字长大的孩子，盯着他从三所大学、NBA G League，一路打到英格兰，再打到意大利。他不只是一个在欧洲追逐得分的后卫；他每个周末都在证明，Tulalip的孩子可以站在那些球场上，而且站得理所当然。",
+        "这份重量有家族的源头。Battle的祖父Hank Williams当年曾有机会打大联盟棒球，却选择留在农场。两代人之后，这个家庭面对的选择已经不同：天赋还在，而一条走出去、再走回来的路，终于也出现了。",
+        "## 七年前那张奖学金，部落等了很久",
+        "七年前，Battle成为部落史上第一位拿到NCAA一级篮球奖学金的人。这个里程碑说明的不只是他的能力，也说明了整个体系的落差。2020年人口普查显示，全美有960万人自认原住民，占人口2.9%；但在NCAA学生运动员之中，原住民占比不到0.5%。2025-26赛季，三个级别合计有2,281名原住民学生运动员，十年来增加了21%，然而总人数约55万。数字确实在往上走，只是起点太低，也因此每一个Battle，都要承载不成比例的目光。",
+        "他的志向很早就定下来了。8岁那年圣诞节，母亲带他去另一座保留区参加比赛，他抱回最有价值球员奖，从此篮球成了计划本身。在Marysville-Pilchuck高中，他留下生涯1,667分的校史纪录与单场43分的校史纪录；直到今天，Tulalip的下一个孩子衡量自己时，用的还是这两把尺。",
+        "## 从1,667分到意大利得分榜第四",
+        "他的职业路走得一点都不直。打过三所大学与NBA G League之后，他今年先在英格兰Leicester Riders待了六个月，领跑联赛得分，两度当选月最佳球员；接着在意大利Vanoli Cremona打了7场，再转到意甲APU Udine，场均18.5分，进入2027年前高居联赛得分榜第四。对一个生涯不断重新开始的球员来说，能在欧洲最强联赛之一打出这种稳定输出，是迄今最清楚的一次自我证明。",
+        "而他从不掩饰自己从哪里来。手臂上的文身与部落的Lushootseed语言有关，他随身带着部落旗帜，也录音乐。在一座2024年贫困率16.1%、预期寿命约70岁、周边地区却约80岁的保留区里，这种现身不是形象经营，而是一个亲自到场的反驳：Tulalip的人生，可以包含更多可能。",
+        "## 行李里的旗帜，家乡的学院",
+        "也因此，Battle经营的最重要一支球队，可能不是付他薪水的那支。他在Tulalip创办了Battle Academy，一个AAU计划，学员多半是保留区的原住民孩子，目标写得很直白：让更多原住民走进精英体育。奖学金、曝光与信心，是他当年几乎靠自己凑齐的东西；这座学院，是他想把这些东西变成下一批孩子日常的尝试。",
+        "所以全族还在看他打球，只是看的意义已经变了。起初是为第一个推开门的人骄傲；如果学院做得起来，它会变成更好的事：一屋子不必再当第一个的孩子，因为Battle已经当过了。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/basketball/articles/cq8e0erdlez2o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/974516/"
   },
   {
     "slug": "she-s-world-class-greaves-stock-continues-to-rise",
@@ -830,9 +861,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-27",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/23391604/pexels-photo-23391604.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/12150231/pexels-photo-12150231.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o",
     "sourceName": "BBC Sport",
@@ -841,8 +872,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "'She's world class' - Greaves' stock continues to rise",
-      "zh-TW": "'She's world class' - Greaves' stock continues to rise",
-      "zh-CN": "'She's world class' - Greaves' stock continues to rise"
+      "zh-TW": "「她是世界級的」：Greaves世界排名衝上64，門檻就在眼前",
+      "zh-CN": "“她是世界级的”：Greaves世界排名冲上64，门槛就在眼前"
     },
     "kicker": {
       "en": "LATEST",
@@ -850,24 +881,52 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.",
-      "zh-TW": "Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.",
-      "zh-CN": "Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey."
+      "en": "Beau Greaves arrived at the PDC World Championship ranked 73rd. Two wins later she is provisionally 64th, level with the best run by a woman at the event, and one win from the last 16.",
+      "zh-TW": "Beau Greaves開賽時世界排名73，兩場勝利後暫定升至64，追平女性在世錦賽的最佳紀錄，距離16強只差一勝。",
+      "zh-CN": "Beau Greaves开赛时世界排名73，两场胜利后暂定升至64，追平女性在世锦赛的最佳纪录，距离16强只差一胜。"
     },
     "body": {
       "en": [
-        "Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.",
+        "Seventy-three to sixty-four. Nine places do not sound like much until you know what sits between them. Beau Greaves, 22, from Doncaster, began the PDC World Championship ranked 73rd in the world. Two matches later she is provisionally 64th, guaranteed £35,000 in prize money, and standing exactly on the line that decides what kind of professional life she is allowed to lead next season.",
+        "The two wins were not soft ones. In the first round Greaves beat eighth seed James Wade 3-0, a result that alone would have made her tournament. In the second she trailed Germany's former semi-finalist Gabriel Clemens 0-2, then won three sets in a row for 3-2, averaging 97.88 with six 180s and finishing on double two after missing two match darts. She is only the second woman to reach the third round here, after Fallon Sherrock in 2020, equalling the best run a woman has managed at the championship.",
+        "## What the number 64 actually buys",
+        "Sixty-four is the most valuable number in darts that nobody puts on a poster. Finish inside the top 64 and a player is guaranteed entry to Players Championship and European Tour events, the weekly circuit where ranking money is earned and the road to the televised majors and the next World Championship runs. Greaves has collected £136,750 since winning her tour card, every pound earned the hard way rather than through a protected door. The top 64 is that door.",
+        "But the door swings both ways. End the championship inside the top 64 and the rules bar her from the secondary tours, including the Women's Series she has dominated like few players have dominated anything: 63 wins from 100 events since 2022, the women's number one every year since 2023, three Women's World Matchplay titles and three women's world titles. Staying in the 64 means leaving the circuit where she is the standard for the one where she is still the challenger.",
+        "## The champion who already broke the ceiling once",
+        "That trade is less frightening for Greaves than for most, because she has already done the supposedly impossible part. In April she became the first woman to win a ranking title on the PDC's main tour, taking a Players Championship event outright. Commentator Wayne Mardle calls her \"world class\" and believes she can reach the top 16 within two or three years. A 97.88 average from 0-2 down against a former semi-finalist makes that sound less like praise and more like arithmetic.",
+        "## Monday's test: Drayton, then possibly Aspinall and Littler",
+        "Next, in the early hours of Monday Taipei time, comes Jack Drayton, a 20-year-old qualifier from Fleetwood who gave up life as a scratch golfer for darts. Drayton arrived unranked and, after two wins, sits provisionally 105th. Greaves starts as favourite, but the bracket beyond is unforgiving: the winner could meet ninth seed Nathan Aspinall in the last 16, with two-time defending champion and world number one Luke Littler a possible quarter-final opponent.",
+        "That is the real meaning of 64. It is not a ranking to defend; it is an invitation to keep playing the best players in the world until the number stops looking like a ceiling. Greaves has two wins, £35,000 banked and one more match before the draw turns brutal. For a player who has spent four years winning almost everything in the women's game, Monday is where the next career starts.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.",
+        "從73到64。九個名次聽起來不多，直到你知道中間隔著什麼。來自Doncaster、22歲的Beau Greaves，PDC世界飛鏢錦標賽開賽時世界排名73；兩場比賽之後，她暫定升至64，保證獎金35,000英鎊，正好站在那條決定她下個賽季能過什麼樣職業生活的線上。",
+        "這兩場勝利都不是撿來的。首輪她3比0擊敗第8種子James Wade，光這一場就足以定義她的整個賽事。第二輪她0比2落後德國前四強選手Gabriel Clemens，隨後連拿三盤逆轉3比2，平均97.88、投出6次180，錯失兩支賽鏢之後以雙2結鏢。她成為繼2020年的Fallon Sherrock之後，第二位打進第三輪的女性，追平女性在世錦賽的最佳紀錄。",
+        "## 64這個數字，到底買得到什麼",
+        "64是飛鏢界最值錢、卻沒人會印在海報上的數字。留在前64，球員就保證能打Players Championship與European Tour，那是每週累積排名獎金的巡迴賽場，也是通往電視大賽與下一屆世錦賽的路。Greaves拿到巡迴卡以來累計獎金136,750英鎊，每一鎊都是靠資格賽與苦拚賺來的，沒有受保護的門可走。前64，就是那扇門。",
+        "但這扇門是雙向的。如果Greaves最終留在前64，依規定她就不能再打次級巡迴賽，包括她主宰多年的女子系列賽。那種主宰程度很少有人能比：2022年以來她打了100站女子系列賽、贏下63站，2023年起每年都是女子排名第一，還拿過三屆女子World Matchplay冠軍，外加三屆女子世界冠軍。留在64之內，意味著離開那個以她為標準的賽場，換到一個她仍是挑戰者的賽場。",
+        "## 她早就把天花板打破過一次",
+        "對多數人來說這筆交換令人卻步，對Greaves卻沒那麼可怕，因為最不可能的那一步她已經做到了。今年4月，她成為第一位贏得PDC主巡迴排名賽冠軍的女性，拿下一站Players Championship。評論員Wayne Mardle稱她「world class」，認為她兩三年內可以打進前16。在淘汰壓力下0比2落後前四強選手還能打出97.88的平均，這種證據讓那句預測聽起來不像讚美，更像算術。",
+        "## 週一凌晨：先過Drayton，再望Aspinall與Littler",
+        "台北時間週一凌晨，第三輪對手是Jack Drayton，20歲，來自Fleetwood的資格賽選手，曾是差點為零的業餘高爾夫球員，放棄高爾夫專攻飛鏢。他開賽時沒有世界排名，兩勝之後暫定105。Greaves被看好過關，但籤表往後毫不留情：勝者16強可能碰上第9種子Nathan Aspinall，八強更可能對上衛冕兩屆冠軍、世界第一Luke Littler。",
+        "這才是64真正的意義。它不是一個要守住的排名，而是一張邀請函，讓她繼續跟世界最好的選手打，直到這個數字不再像天花板。兩場勝利、35,000英鎊入袋，籤表變得殘酷之前還剩一場。對一個四年來幾乎贏遍女子賽場的選手來說，週一凌晨就是下一段生涯的起點。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.",
+        "从73到64。九个名次听起来不多，直到你知道中间隔着什么。来自Doncaster、22岁的Beau Greaves，PDC世界飞镖锦标赛开赛时世界排名73；两场比赛之后，她暂定升至64，保证奖金35,000英镑，正好站在那条决定她下个赛季能过什么样职业生活的线上。",
+        "这两场胜利都不是捡来的。首轮她3比0击败8号种子James Wade，光这一场就足以定义她的整个赛事。第二轮她0比2落后德国前四强选手Gabriel Clemens，随后连拿三盘逆转3比2，平均97.88、投出6次180，错失两支赛镖之后以双2结镖。她成为继2020年的Fallon Sherrock之后，第二位打进第三轮的女性，追平女性在世锦赛的最佳纪录。",
+        "## 64这个数字，到底买得到什么",
+        "64是飞镖界最值钱、却没人会印在海报上的数字。留在前64，选手就保证能打Players Championship与European Tour，那是每周累积排名奖金的巡回赛场，也是通往电视大赛与下一届世锦赛的路。Greaves拿到巡回卡以来累计奖金136,750英镑，每一镑都是靠资格赛与苦拼赚来的，没有受保护的门可走。前64，就是那扇门。",
+        "但这扇门是双向的。如果Greaves最终留在前64，按规定她就不能再打次级巡回赛，包括她主宰多年的女子系列赛。那种主宰程度很少有人能比：2022年以来她打了100站女子系列赛、赢下63站，2023年起每年都是女子排名第一，还拿过三届女子World Matchplay冠军，外加三届女子世界冠军。留在64之内，意味着离开那个以她为标准的赛场，换到一个她仍是挑战者的赛场。",
+        "## 她早就把天花板打破过一次",
+        "对多数人来说这笔交换令人却步，对Greaves却没那么可怕，因为最不可能的那一步她已经做到了。今年4月，她成为第一位赢得PDC主巡回排名赛冠军的女性，拿下一站Players Championship。评论员Wayne Mardle称她“world class”，认为她两三年内可以打进前16。在淘汰压力下0比2落后前四强选手还能打出97.88的平均，这种证据让那句预测听起来不像赞美，更像算术。",
+        "## 周一凌晨：先过Drayton，再望Aspinall与Littler",
+        "台北时间周一凌晨，第三轮对手是Jack Drayton，20岁，来自Fleetwood的资格赛选手，曾是差点为零的业余高尔夫球手，放弃高尔夫专攻飞镖。他开赛时没有世界排名，两胜之后暂定105。Greaves被看好过关，但签表往后毫不留情：胜者16强可能碰上9号种子Nathan Aspinall，八强更可能对上卫冕两届冠军、世界第一Luke Littler。",
+        "这才是64真正的意义。它不是一个要守住的排名，而是一张邀请函，让她继续跟世界最好的选手打，直到这个数字不再像天花板。两场胜利、35,000英镑入袋，签表变得残酷之前还剩一场。对一个四年来几乎赢遍女子赛场的选手来说，周一凌晨就是下一段生涯的起点。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/12150231/"
   },
   {
     "slug": "spelpaus-attack-and-christmas-day-failure-lock-all-swedish-players-o",
@@ -875,9 +934,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-27",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/36663499/pexels-photo-36663499.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1400&h=800",
+    "image": "https://images.pexels.com/photos/4508751/pexels-photo-4508751.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://casinobeats.com/2026/12/27/spelpaus-attack-and-christmas-day-failure-lock-all-swedish-players-out-of-licensed-gambling/",
     "sourceName": "CasinoBeats",
@@ -886,8 +945,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Spelpaus attack and Christmas Day failure lock all Swedish players out of licensed gambling",
-      "zh-TW": "Spelpaus attack and Christmas Day failure lock all Swedish players out of licensed gambling",
-      "zh-CN": "Spelpaus attack and Christmas Day failure lock all Swedish players out of licensed gambling"
+      "zh-CN": "自我排除系统遭攻击，瑞典玩家圣诞假期全被挡在合法运营商门外",
+      "zh-TW": "自我排除系統遭攻擊，瑞典玩家聖誕假期全被鎖在合法業者門外"
     },
     "kicker": {
       "en": "LATEST",
@@ -895,24 +954,49 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "A DDoS attack on Sweden's national self-exclusion register, followed by a second outage, blocked logins across licensed operators over Christmas. Because the law bans gambling without a completed register check, one outage at a central system stopped play for...",
-      "zh-TW": "A DDoS attack on Sweden's national self-exclusion register, followed by a second outage, blocked logins across licensed operators over Christmas. Because the law bans gambling without a completed register check, one outage at a central system stopped play for...",
-      "zh-CN": "A DDoS attack on Sweden's national self-exclusion register, followed by a second outage, blocked logins across licensed operators over Christmas. Because the law bans gambling without a completed register check, one outage at a central system stopped play for..."
+      "en": "Repeated denial-of-service attacks on Sweden's Spelpaus self-exclusion register over Christmas locked even players who never excluded themselves out of Svenska Spel, ATG and Bingolotto, with no fix time given.",
+      "zh-CN": "瑞典全国自我排除登记系统 Spelpaus 圣诞假期遭重复阻断服务攻击，Svenska Spel、ATG 与 Bingolotto 登录受阻，连从未登记自我排除的玩家也无法下注，监管机关尚未给出修复时间。",
+      "zh-TW": "瑞典全國自我排除登記系統 Spelpaus 聖誕假期遭重複阻斷服務攻擊，Svenska Spel、ATG 與 Bingolotto 登入受阻，連從未登記自我排除的玩家也無法下注，監管機關尚未給出修復時間。"
     },
     "body": {
       "en": [
-        "A DDoS attack on Sweden's national self-exclusion register, followed by a second outage, blocked logins across licensed operators over Christmas. Because the law bans gambling without a completed register check, one outage at a central system stopped play for every customer during peak holiday trading. The post Spelpaus attack and Christmas Day failure lock all Swedish players out of licensed gambling appeared first on CasinoBeats .",
+        "The strangest part of Sweden's Christmas gambling outage is who it caught. Spelpaus exists to keep a specific group of people away from betting: those who have voluntarily excluded themselves. Yet when the national register came under repeated denial-of-service attacks over the holiday, the players locked out of licensed sites included everyone else as well. Customers of Svenska Spel, ATG and Bingolotto found themselves unable to log in or bet, not because they had asked to be stopped, but because the system that proves they had not asked could no longer answer.",
+        "## One register, and no legal way around it",
+        "That is the design working exactly as written, which is precisely the problem. Swedish gambling law bars operators from letting anyone bet before a Spelpaus check is completed, and the check must run at every login. Since 1 August 2026, the regulation known as SIFS 2026:3 has required operators to run those checks through dedicated connection data issued by the regulator, Spelinspektionen, and a check only counts as complete when it shows whether the player is self-excluded. When the register does not respond, there is no lawful fallback, no manual override and no grace period. The gate stays shut for the excluded and the never-excluded alike.",
+        "## Two failures in the busiest week of the year",
+        "The trouble began on 23 December, when an attack hit Tripnet, which runs systems for Folkspel, the organisation behind Bingolotto. There is so far no sign that personal data was accessed. Then, on Christmas morning, a second failure left Svenska Spel customers struggling to log in, while ATG advised players who were signed in but unable to bet to log out and back in again. The timing could hardly have been worse: the Christmas holiday is peak trading season, and every hour of downtime fell on the days operators count on most.",
+        "## A 4.9 billion krona market waiting on one response",
+        "The sums at stake are not small. Commercial online gambling and betting in Sweden turned over more than 4.9 billion kronor in the second quarter alone, while the number of people registered as self-excluded at the end of that quarter had eased by 0.7% on the previous one. Throughout the outage, existing exclusions remained in force across online casinos and slots, online betting, online bingo and online lotteries, so the protective side of the system held. What failed was the other half of its job: letting everyone else through.",
+        "## The single point of failure other countries are watching",
+        "Sweden is not alone in building gambling protection around one central register; Britain's GAMSTOP and the Netherlands' CRUKS rest on the same idea. Centralisation makes exclusion total and hard to evade, but it also means a single technical failure, or a single determined attacker, can close an entire licensed market at its busiest moment. The questions now are practical ones: how resilient the register's suppliers really are, whether operators should be compensated for losses they had no power to prevent, and what a lawful degraded mode might look like without weakening protection. Spelinspektionen's update on 26 December confirmed the holiday problems stemmed from repeated denial-of-service attacks that could affect both registration and login, said incidents were being handled as they occurred, and did not rule out further trouble. What it did not offer was a time for a full fix, leaving Sweden's licensed market open only as reliably as one attacked system allows.",
         "<div class=\"article-callout\">Reference: <a href=\"https://casinobeats.com/2026/12/27/spelpaus-attack-and-christmas-day-failure-lock-all-swedish-players-out-of-licensed-gambling/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats original report →</a></div>"
       ],
       "zh-TW": [
-        "A DDoS attack on Sweden's national self-exclusion register, followed by a second outage, blocked logins across licensed operators over Christmas. Because the law bans gambling without a completed register check, one outage at a central system stopped play for every customer during peak holiday trading. The post Spelpaus attack and Christmas Day failure lock all Swedish players out of licensed gambling appeared first on CasinoBeats .",
+        "這場聖誕假期的停擺，最諷刺的地方在於被擋下來的人是誰。Spelpaus 的存在，是為了讓一群特定的人遠離投注：那些主動登記自我排除的玩家。然而當這套瑞典全國登記系統在假期遭重複阻斷服務攻擊，被鎖在合法業者門外的，卻包括所有其他人。Svenska Spel、ATG 與 Bingolotto 的客戶登不進去、也下不了注，不是因為他們要求被擋，而是因為那套證明「他們沒有要求被擋」的系統，已經無法回應。",
+        "## 一套登記系統，沒有合法的繞道",
+        "這其實是制度照著條文運作的結果，而問題正出在這裡。瑞典博弈法禁止業者在完成 Spelpaus 查核之前讓任何人下注，而且每次登入都必須查核。自2026年8月1日起，法規 SIFS 2026:3 更要求業者使用監管機關 Spelinspektionen 核發的專屬連線資料進行查核，查核必須顯示玩家是否已自我排除，才算完成。當系統不回應，就沒有合法的備案、沒有人工放行、也沒有寬限期。閘門對已排除的人關著，對從未排除的人也一樣關著。",
+        "## 一年最忙的一週，兩度故障",
+        "麻煩始於12月23日，一次攻擊打中 Tripnet——這家公司為 Bingolotto 背後的組織 Folkspel 營運系統；目前沒有跡象顯示個資遭到存取。到了聖誕節上午，第二度故障讓 Svenska Spel 客戶登入困難，ATG 則建議已登入卻不能下注的玩家先登出、再重新登入。時機幾乎不可能更差：聖誕假期正是交易高峰，停擺的每一個小時，都落在業者一年最倚重的幾天。",
+        "## 49億克朗的市場，等一個系統回應",
+        "牽涉的金額並不小。瑞典商業線上博弈與投注光是第二季營業額就逾49億瑞典克朗；同一季末，登記自我排除的人數較前一季微降0.7%。故障期間，已登記的排除持續有效，涵蓋線上賭場與老虎機、線上投注、線上賓果與線上樂透，制度的保護面守住了。失靈的是它的另一半工作：讓其他所有人順利通過。",
+        "## 中央登記的代價，其他國家也在看",
+        "把博弈保護押在一套中央登記系統上，瑞典並不孤單，英國的 GAMSTOP、荷蘭的 CRUKS 都是同樣的思路。集中化讓排除徹底、難以規避，但也意味著一次技術故障，或一個夠執著的攻擊者，就能在最忙的時刻關掉整個合法市場。接下來的問題都很實際：登記系統供應商的韌性到底夠不夠、業者蒙受自己無力避免的損失是否該獲補償，以及在不削弱保護的前提下，合法的降級運作模式該長什麼樣子。Spelinspektionen 12月26日的更新證實，假期技術問題源於重複阻斷服務攻擊，可能影響登記與登入，稱問題是邊發生邊處理，也不排除再出狀況。唯獨沒有給出的，是完全修復的時間——瑞典合法市場能開到什麼程度，暫時只能看一套正被攻擊的系統臉色。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://casinobeats.com/2026/12/27/spelpaus-attack-and-christmas-day-failure-lock-all-swedish-players-out-of-licensed-gambling/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "A DDoS attack on Sweden's national self-exclusion register, followed by a second outage, blocked logins across licensed operators over Christmas. Because the law bans gambling without a completed register check, one outage at a central system stopped play for every customer during peak holiday trading. The post Spelpaus attack and Christmas Day failure lock all Swedish players out of licensed gambling appeared first on CasinoBeats .",
+        "这场圣诞假期的停摆，最讽刺的地方在于被挡下来的人是谁。Spelpaus 的存在，是为了让一群特定的人远离投注：那些主动登记自我排除的玩家。然而当这套瑞典全国登记系统在假期遭重复阻断服务攻击，被挡在合法运营商门外的，却包括所有其他人。Svenska Spel、ATG 与 Bingolotto 的客户登不进去、也下不了注，不是因为他们要求被挡，而是因为那套证明“他们没有要求被挡”的系统，已经无法回应。",
+        "## 一套登记系统，没有合法的绕道",
+        "这其实是制度照着条文运作的结果，而问题正出在这里。瑞典博弈法禁止运营商在完成 Spelpaus 查核之前让任何人下注，而且每次登录都必须查核。自2026年8月1日起，法规 SIFS 2026:3 更要求运营商使用监管机关 Spelinspektionen 核发的专属连线资料进行查核，查核必须显示玩家是否已自我排除，才算完成。当系统不回应，就没有合法的备选方案、没有人工放行、也没有宽限期。闸门对已排除的人关着，对从未排除的人也一样关着。",
+        "## 一年最忙的一周，两度故障",
+        "麻烦始于12月23日，一次攻击打中 Tripnet——这家公司为 Bingolotto 背后的组织 Folkspel 运营系统；目前没有迹象显示个人信息遭到访问。到了圣诞节上午，第二度故障让 Svenska Spel 客户登录困难，ATG 则建议已登录却不能下注的玩家先退出、再重新登录。时机几乎不可能更差：圣诞假期正是交易高峰，停摆的每一个小时，都落在运营商一年最倚重的几天。",
+        "## 49亿克朗的市场，等一个系统回应",
+        "牵涉的金额并不小。瑞典商业在线博弈与投注光是第二季度营业额就超过49亿瑞典克朗；同一季末，登记自我排除的人数较前一季微降0.7%。故障期间，已登记的排除持续有效，涵盖在线赌场与老虎机、在线投注、在线宾果与在线彩票，制度的保护面守住了。失灵的是它的另一半工作：让其他所有人顺利通过。",
+        "## 中央登记的代价，其他国家也在看",
+        "把博弈保护押在一套中央登记系统上，瑞典并不孤单，英国的 GAMSTOP、荷兰的 CRUKS 都是同样的思路。集中化让排除彻底、难以规避，但也意味着一次技术故障，或一个足够执着的攻击者，就能在最忙的时刻关掉整个合法市场。接下来的问题都很实际：登记系统供应商的韧性到底够不够、运营商蒙受自己无力避免的损失是否该获补偿，以及在不削弱保护的前提下，合法的降级运作模式该长什么样子。Spelinspektionen 12月26日的更新证实，假期技术问题源于重复阻断服务攻击，可能影响登记与登录，称问题是边发生边处理，也不排除再出状况。唯独没有给出的，是完全修复的时间——瑞典合法市场能开到什么程度，暂时只能看一套正被攻击的系统脸色。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://casinobeats.com/2026/12/27/spelpaus-attack-and-christmas-day-failure-lock-all-swedish-players-out-of-licensed-gambling/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/4508751/"
   },
   {
     "slug": "another-huge-mistake-even-maresca-says-donnarumma-may-need-rest",
@@ -920,9 +1004,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-26",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/262506/pexels-photo-262506.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o",
     "sourceName": "BBC Sport",
@@ -931,8 +1015,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
-      "zh-TW": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
-      "zh-CN": "Another 'huge mistake' - even Maresca says Donnarumma may need rest"
+      "zh-CN": "又一次致命失误，连马雷斯卡都松口：多纳鲁马可能需要休息",
+      "zh-TW": "又一次致命失誤，連馬雷斯卡都鬆口：多納魯馬可能需要休息"
     },
     "kicker": {
       "en": "LATEST",
@@ -940,24 +1024,43 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle.",
-      "zh-TW": "Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle.",
-      "zh-CN": "Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle."
+      "en": "Donnarumma's latest error at Newcastle was his league-high fourth leading directly to a goal this season, and even Enzo Maresca, who backed him before kick-off, now says the ever-present goalkeeper may need a rest.",
+      "zh-CN": "多纳鲁马对纽卡斯尔再度送出导致失球的失误，本季英超已4次居首；赛前还力挺他的马雷斯卡赛后松口，坦言可能得让这位从未轮休的门将喘口气。",
+      "zh-TW": "多納魯馬對紐卡索再度送出導致失球的失誤，本季英超已4次居首；賽前還力挺他的馬雷斯卡賽後鬆口，坦言可能得讓這位從未輪休的門將喘口氣。"
     },
     "body": {
       "en": [
-        "Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle.",
+        "Before kick-off at Newcastle, Enzo Maresca was publicly backing his goalkeeper. After it, the Manchester City manager was choosing his words very differently. “We probably need to consider giving him a rest,” Maresca said of Gianluigi Donnarumma. “We cannot keep giving away stupid goals like this. Scoring is hard enough; conceding like that hurts.” The distance between those two positions is one match, and one more error that turned a lead into a problem City had to solve all over again.",
+        "## The 41st minute that changed the conversation",
+        "City were ahead through Erling Haaland when, in the 41st minute, Donnarumma threw the ball straight to Jacob Murphy, who lobbed it back over him for the equaliser. Just 125 seconds later Jeremy Doku curled City back in front, and the goalkeeper dropped to his knees in relief. Maresca admitted he did not even celebrate Doku's goal because he was still angry. Donnarumma did make an important second-half save from Matias Fernandez-Pardo to protect the 2-1 win, and Maresca acknowledged it: “In the second half he made one very good save. That is where Gigio is right now.” Brilliance and blunder in the same afternoon is exactly the pattern that has become impossible to ignore.",
+        "## Four errors, and a manager running out of patience",
+        "The numbers explain the shift in tone. Donnarumma has now made four errors leading directly to goals in the Premier League this season, more than any other player, and six across all competitions. Only last weekend, a passing mistake against Hull also cost City a goal. Asked whether the Italian might be dropped, Maresca did not hide behind the usual formulas: “Yes. This has happened too many times. We have to think about changing something. But tonight is not the time; let us enjoy the win and think tomorrow.” For a manager who had defended his goalkeeper hours earlier, that is as close to a warning as it gets. Four league errors leading to goals is not a rough patch that better luck will quietly fix; it is a pattern opponents can plan for, pressing the first pass and waiting for the hurried throw. Every week Maresca keeps faith without a break, he also spends a little of the authority he needs if the next mistake comes in a bigger match.",
+        "## Rest or dropped: the signal matters",
+        "Maresca was careful to add that he had not decided Donnarumma would miss the next match. “I do not know if it is rest or being dropped,” he said. “Haaland has rested, every player has rested; only Gigio has never rested. Everyone assumes goalkeepers do not get tired, but when mistakes keep coming, a mental break might matter. He wanted to play it quickly and the pass was completely wrong. It is not one mistake; it has to stop.” That framing is the real decision. A rest says the club is protecting its first choice; being dropped says the place is open. Pundits Wayne Rooney and Glenn Murray both argued Donnarumma should be taken out for a spell, and the alternative is no rookie: 34-year-old Argentina international Geronimo Rulli is waiting behind him. City travel to Everton on Tuesday, and the team sheet that night will tell everyone which word Maresca meant. That is why the wording matters as much as the selection. If Rulli starts at Everton and Donnarumma returns after a short break, the club has managed a workload problem. If the change drags on without explanation, every future error will be read as evidence the manager no longer trusts his goalkeeper, and the debate restarts from zero.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/articles/cv366e94dpn1o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle.",
+        "作客紐卡索開賽前，曼城主帥馬雷斯卡還公開力挺自家門將；終場哨響後，他的用詞完全不同了。談到多納魯馬，他說：「大概需要考慮讓他休息，不能一直這樣送出愚蠢的失球；得分本來就難，這樣失球很傷。」從力挺到鬆口，距離只有一場比賽，和又一次把領先變成難題、逼全隊重新解題的失誤。",
+        "## 第41分鐘，改變了整場對話",
+        "當時曼城靠哈蘭德的進球領先，第41分鐘多納魯馬卻把球直接丟給 Jacob Murphy，對方吊射破門追平。125秒後 Jeremy Doku 弧線球再度超前，多納魯馬跪倒在地，如釋重負；馬雷斯卡坦承自己當下根本沒慶祝，因為還在生氣。下半場多納魯馬撲出 Matias Fernandez-Pardo 的射門，保住2比1勝果，馬雷斯卡也給了肯定：「下半場他有一次很好的撲救，這就是 Gigio 現在的狀況。」同一天下午既有神撲又有大錯，正是這個模式已經無法再被忽視。",
+        "## 4次失誤，教練的耐心見底",
+        "數字說明了語氣轉變的原因。多納魯馬本季英超已有4次失誤直接導致失球，為聯盟最多，各項賽事合計6次；就在上週末對赫爾城一役，他的傳球失誤也曾釀成失球。被問到是否會棄用他，馬雷斯卡沒有躲在制式回答後面：「是的，這種事發生太多次了，必須想想改變什麼；但今晚不是時候，先享受勝利，明天再想。」對一位幾小時前還在護航門將的教練來說，這幾乎就是警告了。英超4次失誤直接導致失球，已經不是運氣差就能輕輕帶過的低潮，而是一個對手可以針對佈置的模式：壓迫他的第一腳傳球、等他倉促出手。每多撐一週不休息，馬雷斯卡就多消耗一點自己的權威；等下一次失誤發生在更大的比賽，屆時再調整，代價只會更高。",
+        "## 休息還是棄用，差別在訊號",
+        "馬雷斯卡隨即澄清，他沒說下一場就不讓多納魯馬上：「我不知道是休息還是棄用。哈蘭德休息過、所有球員都休息過，只有 Gigio 從沒休息。大家總覺得門將不會累，但失誤時，心理上休息一下可能很重要。他想快速發球，傳球完全錯了；不只一次失誤，必須避免。」這正是決策的核心：休息，是球隊在保護一號門將；棄用，則是宣告位置開放競爭。評論員 Wayne Rooney 與 Glenn Murray 都認為該讓他休息一陣，而替補席上坐的也不是新人，是34歲的阿根廷國門 Geronimo Rulli。曼城週二作客艾佛頓，那晚的首發名單，會告訴所有人馬雷斯卡說的到底是哪一個詞。這也是為什麼用詞和選人一樣重要。如果魯利在艾佛頓首發、多納魯馬短暫休息後回歸，球隊處理的是一個負荷問題；如果更換拖著不說清楚，往後每一次失誤都會被解讀成教練已不再信任門將，爭論只會從頭再來。門將位置最怕的不是輪換，而是所有人都不知道標準在哪裡——包括站在門前的人自己。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/articles/cv366e94dpn1o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle.",
+        "客战纽卡斯尔开赛前，曼城主帅马雷斯卡还公开力挺自家门将；终场哨响后，他的用词完全不同了。谈到多纳鲁马，他说：“大概需要考虑让他休息，不能一直这样送出愚蠢的失球；得分本来就难，这样失球很伤。”从力挺到松口，距离只有一场比赛，和又一次把领先变成难题、逼全队重新解题的失误。",
+        "## 第41分钟，改变了整场对话",
+        "当时曼城靠哈兰德的进球领先，第41分钟多纳鲁马却把球直接丢给 Jacob Murphy，对方吊射破门追平。125秒后 Jeremy Doku 弧线球再度超前，多纳鲁马跪倒在地，如释重负；马雷斯卡坦承自己当下根本没庆祝，因为还在生气。下半场多纳鲁马扑出 Matias Fernandez-Pardo 的射门，保住2比1胜果，马雷斯卡也给了肯定：“下半场他有一次很好的扑救，这就是 Gigio 现在的状况。”同一天下午既有神扑又有大错，正是这个模式已经无法再被忽视。",
+        "## 4次失误，教练的耐心见底",
+        "数字说明了语气转变的原因。多纳鲁马本季英超已有4次失误直接导致失球，为联盟最多，各项赛事合计6次；就在上周末对赫尔城一役，他的传球失误也曾酿成失球。被问到是否会弃用他，马雷斯卡没有躲在制式回答后面：“是的，这种事发生太多次了，必须想想改变什么；但今晚不是时候，先享受胜利，明天再想。”对一位几小时前还在维护门将的教练来说，这几乎就是警告了。英超4次失误直接导致失球，已经不是运气差就能轻轻带过的低潮，而是一个对手可以针对布置的模式：压迫他的第一脚传球、等他仓促出手。每多撑一周不休息，马雷斯卡就多消耗一点自己的权威；等下一次失误发生在更大的比赛，届时再调整，代价只会更高。",
+        "## 休息还是弃用，差别在信号",
+        "马雷斯卡随即澄清，他没说下一场就不让多纳鲁马上：“我不知道是休息还是弃用。哈兰德休息过、所有球员都休息过，只有 Gigio 从没休息。大家总觉得门将不会累，但失误时，心理上休息一下可能很重要。他想快速发球，传球完全错了；不只一次失误，必须避免。”这正是决策的核心：休息，是球队在保护一号门将；弃用，则是宣告位置开放竞争。评论员 Wayne Rooney 与 Glenn Murray 都认为该让他休息一阵，而替补席上坐的也不是新人，是34岁的阿根廷国门 Geronimo Rulli。曼城周二客战埃弗顿，那晚的首发名单，会告诉所有人马雷斯卡说的到底是哪一个词。这也是为什么用词和选人一样重要。如果鲁利在埃弗顿首发、多纳鲁马短暂休息后回归，球队处理的是一个负荷问题；如果更换拖着不说清楚，往后每一次失误都会被解读成教练已不再信任门将，争论只会从头再来。门将位置最怕的不是轮换，而是所有人都不知道标准在哪里——包括站在门前的人自己。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/articles/cv366e94dpn1o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/262506/"
   },
   {
     "slug": "uk-confirms-august-2027-ban-on-unlicensed-gambling-sponsorship",
@@ -965,9 +1068,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-26",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/7821937/pexels-photo-7821937.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/33276897/pexels-photo-33276897.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://igamingbusiness.com/legal-compliance/uk-confirms-august-2027-ban-on-unlicensed-gambling-sponsorship/",
     "sourceName": "iGaming Business",
@@ -976,8 +1079,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "UK confirms August 2027 ban on unlicensed gambling sponsorship",
-      "zh-TW": "UK confirms August 2027 ban on unlicensed gambling sponsorship",
-      "zh-CN": "UK confirms August 2027 ban on unlicensed gambling sponsorship"
+      "zh-TW": "英國確認2027年8月起禁無牌博弈贊助，現有合約不豁免",
+      "zh-CN": "英国确认2027年8月起禁无牌博彩赞助，现有合同不豁免"
     },
     "kicker": {
       "en": "LATEST",
@@ -985,24 +1088,46 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Existing deals will not be exempt, and the ban will cover all sectors, not only sport. Clubs with offshore gambling sponsors have until next August to find new partners.",
-      "zh-TW": "Existing deals will not be exempt, and the ban will cover all sectors, not only sport. Clubs with offshore gambling sponsors have until next August to find new partners.",
-      "zh-CN": "Existing deals will not be exempt, and the ban will cover all sectors, not only sport. Clubs with offshore gambling sponsors have until next August to find new partners."
+      "en": "Britain will bar unlicensed gambling firms from sponsoring sport and advertising in venues from August 2027, with no exemption for existing deals and clubs told to find new partners before the 2027/28 season.",
+      "zh-TW": "英國將自2027年8月起禁止無牌博弈公司贊助運動與在場館打廣告，現有合約不豁免，球會須在2027/28賽季前另找夥伴。",
+      "zh-CN": "英国将自2027年8月起禁止无牌博彩公司赞助体育与在场馆打广告，现有合同不豁免，俱乐部须在2027/28赛季前另找伙伴。"
     },
     "body": {
       "en": [
-        "Existing deals will not be exempt, and the ban will cover all sectors, not only sport. Clubs with offshore gambling sponsors have until next August to find new partners.",
+        "August 2027 is a deadline with no cushion. The UK government has confirmed that, from that month, gambling companies without a Gambling Commission licence will be barred from sponsoring sport or advertising in venues in Great Britain. Its consultation response, published on 26 December, states plainly that existing contracts will not be exempt. Ministers rejected a second option that would have let current deals run until August 2028, so clubs tied to offshore gambling sponsors must end those agreements and find new partners before the 2027/28 football season. For clubs, that means renegotiating sponsorship income and exposure well before a ball is kicked, not simply swapping a logo on a shirt.",
+        "## Geoblocking cannot stop a VPN, and that loophole started this",
+        "The present rules leave an obvious gap: an unlicensed operator can legally sponsor British sport provided its website is geoblocked to UK users. The government says consumers can still get around that block with a VPN, that the problem is growing in football, and that money-laundering risks involving clubs and agents have already been flagged in the national risk assessment. Gambling minister Vicky Foxcroft argues that high-profile sponsorship creates an impression of legitimacy and raises the risk of consumers being steered, unknowingly, towards the illegal gambling market. When the consultation opened in July, an estimated 40% of Premier League clubs had sponsorship deals with unlicensed operators, a scale that is hard to dismiss as a handful of exceptions.",
+        "## Shirts, pitchside boards and naming rights, with two exceptions",
+        "The ban is drawn widely. Shirt sponsorship, pitchside advertising, venue branding and naming rights are all covered, and it applies to events in Great Britain regardless of where the competing teams come from. It also extends beyond sport to every other industry, venue and event, so unlicensed brands cannot simply move to a different stage. Two exceptions survive. Digital replacement technology may show different pitchside advertising to overseas audiences, allowing an unlicensed brand to appear abroad so long as viewers in Great Britain cannot see it. White-label arrangements also remain possible: brands operating under a Gambling Commission licence may still sponsor, although the government says it will keep that route under review.",
+        "## A football minority objected; ministers call the costs manageable",
+        "The consultation ran from July to September and drew 47 responses, from 19 individuals and 28 organisations, with football the only sport to take part. Most respondents backed the ban. A minority from football opposed it, calling the measure disproportionate and the evidence linking sponsorship to harm thin. The government accepts that clubs may face transition costs, but describes them as proportionate and manageable, and points out that the plan was first announced in February 2026, so the industry was not caught without warning. In effect, ministers treat the intervening period as preparation time, not as a reason to stretch contracts further.",
+        "One channel, however, remains untouched. Online advertising sits outside this ban, and the government says only that it will legislate separately when parliamentary time allows. When that bill arrives, and how far it reaches, is still undecided. Unlicensed brands on shirts and in stadiums now have an exit date; the advertisements on a screen do not, and that gap is where this policy will be judged next.",
         "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/legal-compliance/uk-confirms-august-2027-ban-on-unlicensed-gambling-sponsorship/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
       ],
       "zh-TW": [
-        "Existing deals will not be exempt, and the ban will cover all sectors, not only sport. Clubs with offshore gambling sponsors have until next August to find new partners.",
+        "2027年8月是一條沒有緩衝的死線。英國政府確認，自該月起，沒有英國博彩委員會牌照的博弈公司，不得在大不列顛贊助運動，也不得在場館打廣告；12月26日公布的諮詢回應更明言，現有合約不獲豁免。政府否決了讓現有合約跑到2028年8月的第二方案，意味著與離岸博弈贊助商有約的球會，必須在2027/28足球賽季前結束合約，另找合作夥伴，時間表不會再往後挪。對球會而言，這不只是換一個胸前標誌，而是要在新賽季開打前，把贊助收入與曝光安排一併重新談妥。",
+        "## 地理封鎖擋不住VPN，漏洞成了禁令起點",
+        "現行規則留下一個明顯漏洞：無牌業者只要把網站對英國用戶地理封鎖，就能合法贊助英國運動。政府指出，消費者仍可用VPN繞過封鎖，這個問題在足球界日益嚴重，球會與經紀人涉及洗錢的風險，也曾被國家風險評估點名。博弈事務大臣Vicky Foxcroft直言，高曝光贊助會營造合法的印象，增加消費者在不知情下被導向非法博弈市場的風險。當諮詢在7月展開時，估計約四成英超球會與無牌業者簽有贊助合約，規模已不是零星個案。換句話說，封鎖的是網站入口，不是品牌在英國觀眾眼前的存在感，政府正是要切斷這條間接通道。",
+        "## 球衣、場邊與命名權全納入，兩個例外保留",
+        "禁令範圍相當廣：球衣贊助、場邊廣告、場館品牌與命名權都在內，適用於大不列顛境內的所有賽事，不論參賽隊伍來自何處。政府還把禁令擴及運動以外的所有產業、場館與活動，防止無牌品牌只是換個舞台繼續曝光。兩個例外則被保留下來。其一是數位替換技術，場邊廣告可對海外觀眾換成不同內容，無牌品牌仍可在海外畫面出現，前提是大不列顛觀眾看不到。其二是白牌安排，在博彩委員會牌照下運作的品牌仍可贊助，政府表示會持續檢視這類安排。兩項例外劃出的界線也很清楚：判斷標準不在品牌來自哪裡，而在英國觀眾是否看得到、以及背後是否有牌照把關。",
+        "## 足球界少數反對，政府稱轉換成本可管理",
+        "諮詢由7月進行至9月，共收到47份回應，包括19名個人與28個組織，足球是唯一參與的運動項目。多數回應支持禁令，足球界則有少數反對，認為措施不成比例，且贊助與危害之間的證據薄弱。政府承認球會可能面對轉換成本，但形容整體影響「合比例且可管理」，並強調計畫早在2026年2月已首次宣布，業界並非毫無通知。換言之，政府把這段時間視為足夠的準備期，而不是再延長合約的理由。",
+        "不過，禁令並未處理所有曝光管道。線上廣告不在本次範圍之內，政府只表示將在國會時間允許時另行立法，何時提出、涵蓋多廣，至今仍未定案。場館與球衣上的無牌品牌有了退場日期，螢幕上的廣告卻還沒有，這將是這項政策下一步最受注目的缺口。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/legal-compliance/uk-confirms-august-2027-ban-on-unlicensed-gambling-sponsorship/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Existing deals will not be exempt, and the ban will cover all sectors, not only sport. Clubs with offshore gambling sponsors have until next August to find new partners.",
+        "2027年8月是一条没有缓冲的死线。英国政府确认，自该月起，没有英国博彩委员会执照的博彩公司，不得在大不列颠赞助体育，也不得在场馆打广告；12月26日公布的咨询回应更明言，现有合同不获豁免。政府否决了让现有合同跑到2028年8月的第二方案，意味着与离岸博彩赞助商有约的俱乐部，必须在2027/28足球赛季前结束合同，另找合作伙伴，时间表不会再往后挪。对俱乐部而言，这不只是换一个胸前标志，而是要在新赛季开打前，把赞助收入与曝光安排一并重新谈妥。",
+        "## 地理封锁挡不住VPN，漏洞成了禁令起点",
+        "现行规则留下一个明显漏洞：无牌运营商只要把网站对英国用户地理封锁，就能合法赞助英国体育。政府指出，消费者仍可用VPN绕过封锁，这个问题在足球界日益严重，俱乐部与经纪人涉及洗钱的风险，也曾被国家风险评估点名。博彩事务大臣Vicky Foxcroft直言，高曝光赞助会营造合法的印象，增加消费者在不知情下被导向非法博彩市场的风险。当咨询在7月展开时，估计约四成英超俱乐部与无牌运营商签有赞助合同，规模已不是零星个案。换句话说，封锁的是网站入口，不是品牌在英国观众眼前的存在感，政府正是要切断这条间接通道。",
+        "## 球衣、场边与命名权全纳入，两个例外保留",
+        "禁令范围相当广：球衣赞助、场边广告、场馆品牌与命名权都在内，适用于大不列颠境内的所有赛事，不论参赛队伍来自何处。政府还把禁令扩大到体育以外的所有产业、场馆与活动，防止无牌品牌只是换个舞台继续曝光。两个例外则被保留下来。其一是数字替换技术，场边广告可对海外观众换成不同内容，无牌品牌仍可在海外画面出现，前提是大不列颠观众看不到。其二是白牌安排，在博彩委员会执照下运营的品牌仍可赞助，政府表示会持续审视这类安排。两项例外划出的界线也很清楚：判断标准不在品牌来自哪里，而在英国观众是否看得到、以及背后是否有执照把关。",
+        "## 足球界少数反对，政府称转换成本可管理",
+        "咨询由7月进行至9月，共收到47份回应，包括19名个人与28个组织，足球是唯一参与的体育项目。多数回应支持禁令，足球界则有少数反对，认为措施不成比例，且赞助与危害之间的证据薄弱。政府承认俱乐部可能面对转换成本，但形容整体影响“合比例且可管理”，并强调计划早在2026年2月已首次宣布，行业并非毫无通知。换言之，政府把这段时间视为足够的准备期，而不是再延长合同的理由。",
+        "不过，禁令并未处理所有曝光渠道。线上广告不在本次范围之内，政府只表示将在议会时间允许时另行立法，何时提出、涵盖多广，至今仍未定案。场馆与球衣上的无牌品牌有了退场日期，屏幕上的广告却还没有，这将是这项政策下一步最受关注的缺口。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/legal-compliance/uk-confirms-august-2027-ban-on-unlicensed-gambling-sponsorship/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/33276897/"
   },
   {
     "slug": "is-ai-swinging-the-pendulum-back-to-gambling-s-suppliers",
@@ -1010,9 +1135,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-26",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/10543158/pexels-photo-10543158.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://igamingbusiness.com/strategy/interview-leave-as-draft-is-ai-swinging-the-pendulum-back-to-gamblings-suppliers/",
     "sourceName": "iGaming Business",
@@ -1021,8 +1146,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Is AI swinging the pendulum back to gambling’s suppliers?",
-      "zh-TW": "Is AI swinging the pendulum back to gambling’s suppliers?",
-      "zh-CN": "Is AI swinging the pendulum back to gambling’s suppliers?"
+      "zh-TW": "AI會把權力擺回供應商嗎？自有技術論述面臨十年來最大挑戰",
+      "zh-CN": "AI会把权力摆回供应商吗？自有技术论述面临十年来最大挑战"
     },
     "kicker": {
       "en": "LATEST",
@@ -1030,24 +1155,46 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Peel Hunt's Ivor Jones on why AI could shift power back to suppliers, and what would prove him wrong.",
-      "zh-TW": "Peel Hunt's Ivor Jones on why AI could shift power back to suppliers, and what would prove him wrong.",
-      "zh-CN": "Peel Hunt's Ivor Jones on why AI could shift power back to suppliers, and what would prove him wrong."
+      "en": "For a decade operators argued owning their technology was cheaper and better. Peel Hunt analyst Ivor Jones thinks AI could swing power back to suppliers, though not everyone in the industry agrees.",
+      "zh-TW": "十年來業者主張自有技術更便宜、更有優勢，分析師Ivor Jones卻認為AI可能把權力擺回供應商，業界對此意見分歧。",
+      "zh-CN": "十年来运营商主张自有技术更便宜、更有优势，分析师Ivor Jones却认为AI可能把权力摆回供应商，行业对此意见分歧。"
     },
     "body": {
       "en": [
-        "Peel Hunt's Ivor Jones on why AI could shift power back to suppliers, and what would prove him wrong.",
+        "For a decade, operators have repeated the same line: owning your own technology is cheaper, and it gives you an edge. Peel Hunt analyst Ivor Jones, who has followed leisure stocks since the late 1990s, disagrees. AI, he believes, will shake that doctrine, and power may swing back to suppliers. Will operators still carry the full cost and pace when technology must be rebuilt, not patched?",
+        "## From turnkey platforms to bringing it all in-house",
+        "This tug of war has happened before. 32Red once ran on the Microgaming platform and operated more like a marketing company. Turnkey pioneers Chartwell, Cryptologic, Microgaming and Orbis lost pricing power after Playtech brought royalty competition into the market. Consolidation then let big groups pull platforms and studios in-house, citing product control and the supplier share saved. Does that justification survive AI?",
+        "## Technical debt means rebuilding, and compliance cannot be hurried",
+        "His central point is technical debt: AI asks not for repairs but a rebuild. It is not about using AI tools to do old things faster, he says, but doing fundamentally different things — which may push operators to suppliers already equipped. Content is the clearest case. Studios such as 888's Section8 saved royalties and promoted their own games, but that arithmetic changes if a third party offers far greater choice at far lower cost. Visible features are copied quickly too; a clever bet slip or cash-out function never held its advantage for long. Nor can AI hurry approval: a slot built in two weeks still needs testing laboratories and licensing in each market, global suppliers usually enter markets first, and fragmented regulation creates complexity bringing no advantage, only risk — a burden suppliers are built to absorb.",
+        "## The counter-argument: building your own has never looked easier",
+        "The pushback is real. Rob Altamirano, chief executive of GamingPlatforms.net, says operators want their own stack precisely to stop paying suppliers a share of gross gaming revenue, while operating costs rise and technology gets cheaper. Systems specialist Chris Dempsey adds that operators want control of everything customer-related, and building in-house is more realistic than ever. Ian Tibot, co-founder of BettingProduct.ai, backs Jones: in the consolidation era operators called themselves technology companies, but if AI lets a feature be copied overnight, that rationale weakens, because no in-house team can specialise in everything at this speed. Jones accepts the desire for control, yet expects more work to move to nimbler specialists. Compliance is the exception: doing it better earns nothing extra, but a third party that fails to protect you can cost the company, huge fines, even the licence.",
+        "Jones admits he may be wrong: if operators use AI to cut costs and pull more operations in-house, his thesis fails. If AI agents can handle risk, marketing, finance and player accounts, a rival could build a competitor in the back office and spend the savings on bonuses; whether that lifts profits or squeezes margins, he genuinely does not know. What remains is brand. Stake size, frequency and payout form player profiles that separate lottery, slot and accumulator backers, and one brand cannot stretch across all of them. Winners will use AI to build a completely different business, not a better version of the old one, with differentiation in marketing, brand and capturing attention. For his generation, raised on television and three national newspapers, he jokes, that is a challenge: now he does not know where the consumer is. Who can still find the customer is the question.",
         "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/strategy/interview-leave-as-draft-is-ai-swinging-the-pendulum-back-to-gamblings-suppliers/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
       ],
       "zh-TW": [
-        "Peel Hunt's Ivor Jones on why AI could shift power back to suppliers, and what would prove him wrong.",
+        "十年來，博弈業者反覆說著同一句話：自有技術更便宜，也更有優勢。Peel Hunt分析師Ivor Jones卻提出相反的判斷。自1990年代末追蹤休閒股的他認為，AI將動搖這論述，權力可能擺回供應商。核心問題是：技術需要重建而非修補時，業者還願不願意自己扛下成本與速度壓力。",
+        "## 從整包平台到收回自家，權力擺過一次",
+        "這場拉鋸並非首次。32Red曾跑在Microgaming平台上，更像行銷公司；整包平台先驅Chartwell、Cryptologic、Microgaming與Orbis，則在Playtech帶來權利金競爭後逐漸失去定價權。之後整併讓大集團把平台與工作室收回自家，理由是掌控產品、省下分成。AI改變開發性質後，這理由還站得住嗎？",
+        "## 技術債要重建，內容與合規更難加速",
+        "Jones把關鍵放在技術債上：AI要求的不是修補，而是重建。這不是用AI工具把舊事做快，而是做根本不同的事，業者可能改找已有能力的供應商。內容最明顯：888的Section8等自家工作室曾省下權利金、主推自家遊戲；但第三方若能以低得多的成本給大得多的選擇，自建是否划算就要重算。看得見的功能也很快被抄走，他形容聰明的投注單或兌現功能，優勢從來維持不久。AI更加速不了的部分還包括審批：一款老虎機兩週做完，仍要通過測試實驗室與各市場牌照；全球供應商通常比業者更早進市場，也更能承擔法規碎片化的繁瑣複雜——只帶來風險、不帶來優勢的工作。",
+        "## 反方說自建從未如此現實，合規卻不能外包",
+        "反方聲音並不弱。GamingPlatforms.net執行長Rob Altamirano認為，業者想擁有自家技術棧，是為了停止向供應商支付GGR分成，並指出營運成本在漲、技術卻在變便宜。系統專家Chris Dempsey也認為業者想掌控一切顧客相關事務，今天自建比以往都現實。BettingProduct.ai共同創辦人Ian Tibot則支持Jones：整併年代業者高喊「我們是科技公司」，若AI讓功能一夜可抄，這理由就弱了，自家團隊不可能事事專精，速度太快。Jones接受業者想掌控，但預期更多技術活動會交給更便宜、敏捷的專家；唯獨合規本身不能外包，他警告合規做得更好不會多賺錢，但交給第三方而對方沒保護你，可能賠掉公司、巨額罰款甚至牌照。",
+        "Jones也坦承自己可能判斷錯誤：若業者用AI降低營運成本、把更多營運收回自家，他就錯了。若AI代理能處理風險、行銷、財務與玩家帳戶，對手可在後台建出對手、把錢花在獎金上，結果是更賺錢還是競爭壓低獲利，他說真的不知道。最後剩下品牌：注額、頻率與派彩組成的玩家輪廓區分樂透、老虎機與串關玩家，一個品牌硬撐所有輪廓行不通。贏家會是用AI建立完全不同的生意、而非舊生意的更好版本的公司，差異化落在行銷、品牌與抓住注意力的能力。他自嘲這對他那一代靠電視與三家全國報紙學行銷的人是挑戰：「現在，我不知道消費者在哪裡。」誰還能找到顧客，才是這場擺盪最後要回答的問題。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/strategy/interview-leave-as-draft-is-ai-swinging-the-pendulum-back-to-gamblings-suppliers/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Peel Hunt's Ivor Jones on why AI could shift power back to suppliers, and what would prove him wrong.",
+        "十年来，博彩运营商反复说着同一句话：自有技术更便宜，也更有优势。Peel Hunt分析师Ivor Jones却提出相反的判断。自1990年代末追踪休闲股的他认为，AI将动摇这论述，权力可能摆回供应商。核心问题是：技术需要重建而非修补时，运营商还愿不愿意自己扛下成本与速度压力。",
+        "## 从整包平台到收回自家，权力摆过一次",
+        "这场拉锯并非首次。32Red曾跑在Microgaming平台上，更像营销公司；整包平台先驱Chartwell、Cryptologic、Microgaming与Orbis，则在Playtech带来权利金竞争后逐渐失去定价权。之后整合让大集团把平台与工作室收回自家，理由是掌控产品、省下分成。AI改变开发性质后，这理由还站得住吗？",
+        "## 技术债要重建，内容与合规更难加速",
+        "Jones把关键放在技术债上：AI要求的不是修补，而是重建。这不是用AI工具把旧事做快，而是做根本不同的事，运营商可能改找已有能力的供应商。内容最明显：888的Section8等自家工作室曾省下权利金、主推自家游戏；但第三方若能以低得多的成本给大得多的选择，自建是否划算就要重算。看得见的功能也很快被抄走，他形容聪明的投注单或兑现功能，优势从来维持不久。AI更加速不了的部分还包括审批：一款老虎机两周做完，仍要通过测试实验室与各市场执照；全球供应商通常比运营商更早进市场，也更能承担法规碎片化的繁琐复杂——只带来风险、不带来优势的工作。",
+        "## 反方说自建从未如此现实，合规却不能外包",
+        "反方声音并不弱。GamingPlatforms.net首席执行官Rob Altamirano认为，运营商想拥有自家技术栈，是为了停止向供应商支付GGR分成，并指出运营成本在涨、技术却在变便宜。系统专家Chris Dempsey也认为运营商想掌控一切顾客相关事务，今天自建比以往都现实。BettingProduct.ai联合创始人Ian Tibot则支持Jones：整合年代运营商高喊“我们是科技公司”，若AI让功能一夜可抄，这理由就弱了，自家团队不可能事事专精，速度太快。Jones接受运营商想掌控，但预期更多技术活动会交给更便宜、敏捷的专家；唯独合规本身不能外包，他警告合规做得更好不会多赚钱，但交给第三方而对方没保护你，可能赔掉公司、巨额罚款甚至执照。",
+        "Jones也坦承自己可能判断错误：若运营商用AI降低运营成本、把更多运营收回自家，他就错了。若AI代理能处理风险、营销、财务与玩家账户，对手可在后台建出对手、把钱花在奖金上，结果是更赚钱还是竞争压低利润，他说真的不知道。最后剩下品牌：注额、频率与派彩组成的玩家轮廓区分乐透、老虎机与串关玩家，一个品牌硬撑所有轮廓行不通。赢家会是用AI建立完全不同的生意、而非旧生意的更好版本的公司，差异化落在营销、品牌与抓住注意力的能力。他自嘲这对他那一代靠电视与三家全国报纸学营销的人是挑战：“现在，我不知道消费者在哪里。”谁还能找到顾客，才是这场摆荡最后要回答的问题。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/strategy/interview-leave-as-draft-is-ai-swinging-the-pendulum-back-to-gamblings-suppliers/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/8386440/"
   },
   {
     "slug": "doku-spares-donnarumma-s-blushes-as-man-city-beat-newcastle",
