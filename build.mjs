@@ -43,6 +43,33 @@ function loadBrowserData() {
 const { CONFIG, AFFILIATES, ARTICLES, LEGAL, ADS_CONFIG } = loadBrowserData();
 const SITE_URL = (CONFIG.siteUrl || "https://betoryn.blog").replace(/\/+$/, "");
 
+// Brand entity: one stable organization identity across homepages, the
+// about page and every article's publisher, so search engines can tie
+// the brand name (and the bare domain) to this site.
+const ORG_ID = `${SITE_URL}/#organization`;
+function organizationSchema(lang) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "NewsMediaOrganization",
+    "@id": ORG_ID,
+    name: CONFIG.brandName,
+    alternateName: ["betoryn.blog", "Betoryn"],
+    url: `${SITE_URL}/zh-tw/`,
+    logo: {
+      "@type": "ImageObject",
+      url: `${SITE_URL}/assets/images/Szrap7FOVoeIylFdkgVFHrzULg.png`
+    },
+    email: "hello@betoryn.blog",
+    description: t(CONFIG.tagline, lang.code),
+    inLanguage: ["en", "zh-Hant", "zh-Hans"],
+    contactPoint: {
+      "@type": "ContactPoint",
+      email: "hello@betoryn.blog",
+      contactType: "editorial"
+    }
+  };
+}
+
 // Reading time is derived from the actual body length, never hand-set:
 // ~400 CJK chars/min or ~200 English words/min, whichever language is longer.
 for (const art of ARTICLES) {
@@ -719,8 +746,10 @@ function buildHome(lang) {
     "@context": "https://schema.org",
     "@type": "WebSite",
     name: CONFIG.brandName,
+    alternateName: ["betoryn.blog", "Betoryn"],
     url: `${SITE_URL}/${lang.slug}/`,
     inLanguage: lang.htmlLang,
+    publisher: { "@id": ORG_ID },
     potentialAction: {
       "@type": "SearchAction",
       target: `${SITE_URL}/${lang.slug}/search/?q={search_term_string}`,
@@ -733,7 +762,7 @@ function buildHome(lang) {
     routeSuffix: "",
     title: `${CONFIG.brandName} — ${t(CONFIG.tagline, lang.code)}`,
     description: t(CONFIG.tagline, lang.code),
-    jsonLd: websiteSchema,
+    jsonLd: [websiteSchema, organizationSchema(lang)],
     mainHtml
   });
 }
@@ -890,8 +919,11 @@ function buildArticle(lang, art) {
     inLanguage: lang.htmlLang,
     author: { "@type": String(art.author || "").startsWith("BETORYN") ? "Organization" : "Person", name: authorName(art, lang.code) },
     publisher: {
-      "@type": "Organization",
+      "@type": "NewsMediaOrganization",
+      "@id": ORG_ID,
       name: CONFIG.brandName,
+      alternateName: ["betoryn.blog", "Betoryn"],
+      url: `${SITE_URL}/zh-tw/`,
       logo: {
         "@type": "ImageObject",
         url: `${SITE_URL}/assets/images/Szrap7FOVoeIylFdkgVFHrzULg.png`
@@ -1067,6 +1099,20 @@ function buildInfo(lang, slug, titleObj) {
     routeSuffix: `${slug}/`,
     title: `${title} — ${CONFIG.brandName}`,
     description: sections && sections[0] ? sections[0].p : t(CONFIG.ui.rgNotice, lang.code),
+    jsonLd:
+      slug === "about"
+        ? [
+            organizationSchema(lang),
+            {
+              "@context": "https://schema.org",
+              "@type": "AboutPage",
+              name: `${title} — ${CONFIG.brandName}`,
+              url: `${SITE_URL}/${lang.slug}/about/`,
+              inLanguage: lang.htmlLang,
+              mainEntity: { "@id": ORG_ID }
+            }
+          ]
+        : undefined,
     mainHtml
   });
 }
