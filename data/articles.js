@@ -785,9 +785,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-27",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/5246966/pexels-photo-5246966.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno",
     "sourceName": "BBC Sport",
@@ -796,8 +796,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Disasi header earns Palace deserved draw against Arsenal",
-      "zh-TW": "Disasi header earns Palace deserved draw against Arsenal",
-      "zh-CN": "Disasi header earns Palace deserved draw against Arsenal"
+      "zh-CN": "迪萨西头球救主 水晶宫1-1逼平榜首阿森纳",
+      "zh-TW": "Disasi 頭球救主 水晶宮 1-1 逼和榜首阿森納"
     },
     "kicker": {
       "en": "LATEST",
@@ -805,24 +805,49 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Arsenal are held to a frustrating draw by struggling Crystal Palace at Selhurst Park, meaning their advantage at the top of the Premier League is down to four points.",
-      "zh-TW": "Arsenal are held to a frustrating draw by struggling Crystal Palace at Selhurst Park, meaning their advantage at the top of the Premier League is down to four points.",
-      "zh-CN": "Arsenal are held to a frustrating draw by struggling Crystal Palace at Selhurst Park, meaning their advantage at the top of the Premier League is down to four points."
+      "en": "Axel Disasi headed in an 80th-minute equaliser as second-bottom Crystal Palace held Premier League leaders Arsenal 1-1 at Selhurst Park, cutting the gap at the top to four points.",
+      "zh-CN": "英超第17轮，水晶宫靠迪萨西第80分钟的头球在主场1-1逼平榜首阿森纳，榜首差距缩小到4分。",
+      "zh-TW": "英超第17輪，水晶宮靠 Disasi 第80分鐘的頭球，在主場 1-1 逼和榜首阿森納，讓榜首差距縮小到4分。"
     },
     "body": {
       "en": [
-        "Arsenal are held to a frustrating draw by struggling Crystal Palace at Selhurst Park, meaning their advantage at the top of the Premier League is down to four points.",
+        "The ball hung in the Selhurst Park air for a fraction longer than Arsenal wanted. Daichi Kamada swung in the free-kick, Axel Disasi rose above William Saliba, and his header looped beyond David Raya. In the 80th minute, a match Arsenal had spent most of the evening trying to unlock was level again at 1-1, and the league leaders were left protecting a point rather than celebrating three.",
+        "## Havertz finally broke through, then VAR held its breath",
+        "For 71 minutes this had been an exercise in frustration for Arsenal. The first half finished goalless, and for all their control of territory, the clear opening would not come. When it finally arrived, it was scruffy rather than sweeping: Martin Ødegaard played the ball in, Kai Havertz got a touch and then drove a low shot into the net. Even then there was a pause, as VAR checked for offside and a possible handball. No conclusive evidence showed the ball had touched an arm, the goal stood, and Havertz had scored again after also finding the net against Manchester United last weekend.",
+        "That should have been the moment the leaders managed the game home. Instead, the lead lasted nine minutes. Arsenal have now conceded in seven straight matches, and this equaliser fitted the pattern: not a collapse, not a siege, but one set piece defended a fraction too loosely at exactly the wrong time. Disasi, the centre-back on loan from Chelsea, chose a fine moment for his first Premier League goal of the season.",
+        "## Six shots, one on target, one very large point",
+        "The numbers underline how thin Palace's margin was. Arsenal's expected goals figure was 1.49 to Palace's 0.44, and the hosts managed only six shots all evening, with the header their sole effort on target. Read one way, that makes the draw look fortunate. Read another, it explains why Palace, sitting second-bottom and struggling for any foothold, will treat this as a point earned through discipline rather than luck. They survived long stretches without the ball, kept the score at 0-0 deep into the second half, and when their one clear set-piece chance arrived, they took it.",
+        "There was a symmetry to the setting, too. On the final day of last season, Arsenal lifted their first Premier League trophy in 22 years at this same ground. This time Selhurst Park gave them a reminder of how quickly a title race can tighten: no trophy, no cushion, just a late header and a long look at the table.",
+        "## Four points clear, and feeling every one of them",
+        "Arsenal remain top with 38 points, but Manchester City, on 34, are now only four behind. That is still a lead worth having, yet the recent run gives it a fragile feel: two wins from nine matches in all competitions, with six draws and one defeat. Draws keep a team unbeaten and still drain momentum, and this was another evening when Arsenal did enough to lead without doing enough to finish the job. Palace will remember the header; Arsenal will remember the nine minutes after they scored. With the gap down to four, the title race has stopped waiting for permission to become uncomfortable.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Arsenal are held to a frustrating draw by struggling Crystal Palace at Selhurst Park, meaning their advantage at the top of the Premier League is down to four points.",
+        "第80分鐘，Kamada 開出的自由球吊進禁區，Disasi 在 Saliba 身前躍起，頭球越過 Raya 的指尖落入網內。Selhurst Park 瞬間沸騰，阿森納球員則站在原地，看著那顆他們花了大半個晚上才撬開的比分，重新回到 1-1。榜首球隊最後十分鐘要守的，不再是勝利，而是一分。",
+        "## 71分鐘才等到的進球，還要先過 VAR 這一關",
+        "這場英超第17輪的對決，半場以 0-0 收場。阿森納長時間掌控局面，卻始終差臨門一腳，直到第71分鐘才打破僵局：Ødegaard 送出傳球，Havertz 觸球後起腳低射破門。進球後還不能馬上慶祝，VAR 介入檢查越位與手球疑慮，最終沒有確鑿證據顯示皮球碰到手臂，進球成立。Havertz 上週末對曼聯才剛進球，連續兩場建功，狀態正往上走。對一支久攻不下的球隊來說，這種帶點混亂的進球往往比漂亮配合更解渴，因為它證明持續施壓終究能換來回報。",
+        "照理說，領先之後的劇本應該是榜首球隊收緊節奏、把比賽拖完。但阿森納的領先只撐了九分鐘。這已經是他們連續第7場失球，問題不在整場崩盤，而是關鍵時刻總有一次防守鬆動。由切爾西外借到水晶宮的中衛 Disasi，把握住這次定位球機會，攻入本季英超首球，也把主隊從敗局邊緣拉了回來。定位球防守的細節就是這樣殘酷：整場組織再嚴密，一次起跳時機落後、一次盯人交代不清，就足以改寫結局。",
+        "## 全場只射正一次，水晶宮把那一次用在刀口上",
+        "數據面貌很能說明這場平局的形狀：阿森納預期進球 1.49，水晶宮只有 0.44；主隊全場6次射門，唯一射正就是 Disasi 那記頭球。單看數字，這一分帶著運氣成分；但換個角度，排名倒數第二、近況掙扎的水晶宮，能把 0-0 守到第71分鐘，再靠一次定位球兌現全場最好的機會，這正是保級球隊最需要的生存方式——先活下來，再等那一個瞬間。對倒數第二的球隊而言，這一分不只是積分欄多一個數字，更是全隊相信自己還能跟榜首掰手腕的證據。",
+        "場地本身也添了對照。去年最後一輪，阿森納正是在 Selhurst Park 舉起22年來首座英超冠軍獎盃；這一次回到同一座球場，他們帶走的卻是被追平的懊惱。同一個地方，一次是加冕，一次是提醒：榜首的位置，從來不會自己守住。",
+        "## 領先只剩4分，爭冠壓力先到了",
+        "阿森納仍以38分排在榜首，但曼城34分緊追在後，差距縮小到4分。四分依然是領先，只是阿森納近況讓這份領先顯得單薄：各項賽事近9場只贏2場，其餘6和1負。和局不傷不敗紀錄，卻一點一滴消耗氣勢，這場正是縮影——做得夠多去領先，卻不夠多去終結比賽。水晶宮會記住那記頭球，阿森納記住的，恐怕是進球後的那九分鐘。榜首差距縮到4分，爭冠的壓力已經不用等別人施加，自己就先到了。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Arsenal are held to a frustrating draw by struggling Crystal Palace at Selhurst Park, meaning their advantage at the top of the Premier League is down to four points.",
+        "第80分钟，镰田大地开出的任意球吊进禁区，迪萨西在萨利巴身前跃起，头球越过拉亚的指尖落入网内。塞尔赫斯特公园瞬间沸腾，阿森纳球员则站在原地，看着那个他们花了大半个晚上才撬开的比分，重新回到1-1。榜首球队最后十分钟要守的，不再是胜利，而是一分。",
+        "## 71分钟才等到的进球，还要先过VAR这一关",
+        "这场英超第17轮的对决，半场以0-0收场。阿森纳长时间掌控局面，却始终差临门一脚，直到第71分钟才打破僵局：厄德高送出传球，哈弗茨触球后起脚低射破门。进球后还不能马上庆祝，VAR介入检查越位与手球疑虑，最终没有确凿证据显示皮球碰到手臂，进球成立。哈弗茨上周末对曼联才刚进球，连续两场建功，状态正往上走。对一支久攻不下的球队来说，这种带点混乱的进球往往比漂亮配合更解渴，因为它证明持续施压终究能换来回报。",
+        "照理说，领先之后的剧本应该是榜首球队收紧节奏、把比赛拖完。但阿森纳的领先只撑了九分钟。这已经是他们连续第7场丢球，问题不在整场崩盘，而是关键时刻总有一次防守松动。由切尔西租借到水晶宫的中卫迪萨西，把握住这次定位球机会，打进本赛季英超首球，也把主队从败局边缘拉了回来。定位球防守的细节就是这样残酷：整场组织再严密，一次起跳时机落后、一次盯人交代不清，就足以改写结局。",
+        "## 全场只射正一次，水晶宫把那一次用在刀刃上",
+        "数据面貌很能说明这场平局的形状：阿森纳预期进球1.49，水晶宫只有0.44；主队全场6次射门，唯一射正就是迪萨西那记头球。单看数字，这一分带着运气成分；但换个角度，排名倒数第二、近况挣扎的水晶宫，能把0-0守到第71分钟，再靠一次定位球兑现全场最好的机会，这正是保级球队最需要的生存方式——先活下来，再等那一个瞬间。对倒数第二的球队而言，这一分不只是积分栏多一个数字，更是全队相信自己还能跟榜首掰手腕的证据。",
+        "场地本身也添了对照。去年最后一轮，阿森纳正是在塞尔赫斯特公园举起22年来首座英超冠军奖杯；这一次回到同一座球场，他们带走的却是被追平的懊恼。同一个地方，一次是加冕，一次是提醒：榜首的位置，从来不会自己守住。",
+        "## 领先只剩4分，争冠压力先到了",
+        "阿森纳仍以38分排在榜首，但曼城34分紧追在后，差距缩小到4分。四分依然是领先，只是阿森纳近况让这份领先显得单薄：各项赛事近9场只赢2场，其余6平1负。平局不伤不败纪录，却一点一滴消耗气势，这场正是缩影——做得够多去领先，却不够多去终结比赛。水晶宫会记住那记头球，阿森纳记住的，恐怕是进球后的那九分钟。榜首差距缩到4分，争冠的压力已经不用等别人施加，自己就先到了。争冠球队最怕的不是输掉一场硬仗，而是这种明明握在手里、却从指缝漏掉的两分。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/5246966/"
   },
   {
     "slug": "rashford-scores-stunner-as-man-utd-beat-forest",
@@ -830,9 +855,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-27",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/31160152/pexels-photo-31160152/free-photo-of-vibrant-football-match-at-night-stadium.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/30666150/pexels-photo-30666150.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo",
     "sourceName": "BBC Sport",
@@ -841,8 +866,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Rashford scores stunner as Man Utd beat Forest",
-      "zh-TW": "Rashford scores stunner as Man Utd beat Forest",
-      "zh-CN": "Rashford scores stunner as Man Utd beat Forest"
+      "zh-CN": "756天后再次为曼联破门 拉什福德世界波助球队2比0击败诺丁汉森林逃离降级区",
+      "zh-TW": "756天後再為曼聯破門 拉什福德世界波助球隊2比0擊退森林逃離降級區"
     },
     "kicker": {
       "en": "LATEST",
@@ -850,24 +875,52 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Manchester United climb out of the relegation zone after picking up just their third win of the season at the expense of Nottingham Forest at Old Trafford.",
-      "zh-TW": "Manchester United climb out of the relegation zone after picking up just their third win of the season at the expense of Nottingham Forest at Old Trafford.",
-      "zh-CN": "Manchester United climb out of the relegation zone after picking up just their third win of the season at the expense of Nottingham Forest at Old Trafford."
+      "en": "Marcus Rashford scored his first Manchester United goal since December 2024 with a stunning strike in a 2-0 win over Nottingham Forest, lifting Mauricio Pochettino's side to 17th and out of the relegation zone with their first league clean sheet of the season.",
+      "zh-CN": "拉什福德自2024年12月以来首次为曼联进球，一记禁区左角劲射锁定2比0胜局；波切蒂诺的球队升至第17名、脱离降级区，并拿下本赛季首场联赛零封。",
+      "zh-TW": "拉什福德自2024年12月以來首度為曼聯進球，一記禁區左角勁射鎖定2比0勝局；波切蒂諾的球隊升上第17名、脫離降級區，並拿下本季首場聯賽零封。"
     },
     "body": {
       "en": [
-        "Manchester United climb out of the relegation zone after picking up just their third win of the season at the expense of Nottingham Forest at Old Trafford.",
+        "The last time Marcus Rashford scored for Manchester United, the calendar read 1 December 2024 and he scored twice against Everton. Seven hundred and fifty-six days later, after loans at Aston Villa and Barcelona and a return this summer, he finally did it again — with a finish worth the wait. Four minutes after Youri Tielemans broke the deadlock, Rashford took Bruno Fernandes's short-corner layoff near the left corner of the box and drove a 20-yard shot in off the inside of the post. The 2-0 win over Nottingham Forest was only United's third league victory of the season, but it lifted Mauricio Pochettino's side to 17th, out of the relegation zone, with a first league clean sheet of the campaign.",
+        "## Four minutes, two goals born from short corners",
+        "For 45 minutes this looked like another afternoon of United frustration. Dan Ndoye forced Senne Lammens into a save inside four minutes, Rashford was denied by Matz Sels, and Mason Mount's 37th-minute effort was ruled out for offside. Forest were compact, United anxious, and half-time arrived goalless.",
+        "The breakthrough, two minutes after the restart, owed as much to persistence as design. Fernandes worked a short corner, Mount's shot was blocked and deflected to Tielemans, who finished from a tight angle on 47 minutes. Forest had barely regrouped when Fernandes went short again and rolled the ball back to Rashford, who struck it first time with the conviction of a player who had waited more than two years for this moment. That both goals came from short corners says something about where United are: short on fluency in open play, but able to manufacture pressure when they slow the game down and work an angle.",
+        "## A 756-day wait ends at the left corner of the box",
+        "It was Rashford's 139th United goal, a number that underlines how central he once was and how strange the intervening years have been. Loans to Villa and Barcelona never quite resolved his future, and his return this summer came with an obvious question: could he still decide matches at Old Trafford?",
+        "One strike does not answer that, and this was no triumphant homecoming. What it offers is evidence: clean technique, an instant decision, and warm applause when he was substituted on 88 minutes from a crowd that has not always been patient with him. Tielemans, withdrawn at the same time, was named player of the match; his goal settled United before Rashford's gave the afternoon its image.",
+        "## Seventeenth, a first clean sheet, and survival first",
+        "Forest's best spell came just after the hour, which is why the clean sheet matters as much as the goals. Liam Delap's header was pushed away by Lammens, and Noussair Mazraoui cleared Morgan Gibbs-White's follow-up off the line. Had either gone in, United's fragile confidence would have been tested at 2-1 with half an hour left. Instead they saw it out — for a side that has leaked goals all season, perhaps the most encouraging part of the result.",
+        "None of this transforms United's season. Seventeenth is still a relegation fight, and three league wins by late December is still a crisis by any historical measure. But survival campaigns are built on afternoons like this: a set-piece breakthrough, a moment of individual quality, a goalkeeper and defender protecting the box. Sunderland visit on 30 December, the real test of whether this was a turning point or a reprieve. For now, United are out of the bottom three and Rashford is a United goalscorer again. Given where both started the day, that is enough.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Manchester United climb out of the relegation zone after picking up just their third win of the season at the expense of Nottingham Forest at Old Trafford.",
+        "拉什福德上一次為曼聯進球，是2024年12月1日對埃弗頓梅開二度。756天之後，中間經歷外借阿斯頓維拉與巴塞隆納、今夏才重返老特拉福德的他，終於再次為曼聯破門，而且選了一種配得上這段等待的方式。第47分鐘蒂勒曼斯先打破僵局，四分鐘後，布魯諾・費爾南德斯開出短角球回傳，拉什福德在禁區左角附近迎球勁射，皮球擊中門柱內側彈入網內。這場2比0擊退諾丁漢森林的勝利，只是曼聯本季第三場聯賽勝仗，卻讓波切蒂諾的球隊升上第17名、脫離降級區，並拿下本季首場聯賽零封。",
+        "## 四分鐘，兩顆角球衍生的進球",
+        "上半場的走勢，一度像是曼聯本季熟悉的劇本重演。開場僅4分鐘，恩多耶的射門就被拉門斯撲出；拉什福德的射門被塞爾斯擋下；第37分鐘芒特好不容易把球送進網內，卻因越位被吹掉。森林防線收得緊，曼聯越踢越急，半場結束時比分仍是0比0，主場球迷的不安寫在臉上。",
+        "僵局在下半場開打兩分鐘後被打破，靠的與其說是精妙設計，不如說是持續施壓。費爾南德斯與隊友配合短角球，芒特的射門被擋下、折射落到蒂勒曼斯腳下，後者在小角度冷靜破門。森林還沒站穩，費爾南德斯再次選擇短角球，把球回傳給禁區左角的拉什福德。這一次沒有繁複的組織，只有一個等待了兩年多的人，毫不猶豫地起腳。兩顆進球都來自短角球套路，某種程度上也說明了曼聯現在的處境：運動戰的流暢度還沒找回來，但把節奏放慢、把角度做出來時，他們仍有辦法製造威脅。",
+        "## 756天的等待，在禁區左角結束",
+        "這是拉什福德曼聯生涯的第139顆進球。這個數字提醒人們，他曾經是這支球隊多麼核心的人物，也讓中間這幾年的漂泊顯得格外突兀。外借維拉、再到巴塞隆納，他的未來始終沒有真正定下來；今夏歸隊時，所有人都在問同一個問題：他還能不能在老特拉福德決定比賽？",
+        "一顆進球回答不了這個問題，把這場球寫成英雄凱旋也不恰當。它能提供的，是證據：觸球乾淨、決策果斷，而第88分鐘他被換下場時，全場送上的掌聲，說明球迷願意再給他一次機會——這群球迷過去對他並不總是這麼有耐心。同時間被換下的蒂勒曼斯獲選全場最佳，實至名歸；他的進球先穩住了曼聯，拉什福德的那一腳，才讓這個下午有了畫面。",
+        "## 第17名與本季首場零封：先活下來再說",
+        "森林最有威脅的一段攻勢出現在第62到64分鐘，這也是零封和進球同樣重要的原因。德拉普的頭球被拉門斯撲出，吉布斯-懷特的補射又被馬茲拉維在門線上解圍。只要其中一球進了，曼聯脆弱的信心就得在2比1的比分下再撐半小時。結果他們守住了。對一支整季都在漏球的球隊來說，這種收尾能力，可能是這場勝利最值得高興的部分。",
+        "當然，這一切還談不上扭轉賽季。第17名依然是保級戰，12月底只有三場聯賽勝利，用任何歷史標準看都是危機，一個好半場也修不好把球隊拖進降級區的那些問題。但保級之路本來就是由這樣的下午堆起來的：一顆定位球打破僵局、一次個人能力的閃光、門將與後衛在關鍵時刻守住禁區。12月30日桑德蘭作客老特拉福德，那才是檢驗這究竟是轉捩點還是短暫喘息的真正考場。至少今晚，曼聯離開了降級區，拉什福德重新成為曼聯的進球者。以兩者開賽前的位置來說，這已經夠了。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Manchester United climb out of the relegation zone after picking up just their third win of the season at the expense of Nottingham Forest at Old Trafford.",
+        "拉什福德上一次为曼联进球，是2024年12月1日对阵埃弗顿梅开二度。756天之后，中间经历租借阿斯顿维拉与巴塞罗那、今夏才重返老特拉福德的他，终于再次为曼联破门，而且选择了一种配得上这段等待的方式。第47分钟蒂勒曼斯先打破僵局，四分钟后，布鲁诺·费尔南德斯开出短角球回传，拉什福德在禁区左角附近迎球劲射，皮球击中门柱内侧弹入网内。这场2比0击败诺丁汉森林的胜利，只是曼联本赛季第三场联赛胜利，却让波切蒂诺的球队升至第17名、脱离降级区，并拿下本赛季首场联赛零封。",
+        "## 四分钟，两粒角球衍生的进球",
+        "上半场的走势，一度像是曼联本赛季熟悉的剧本重演。开场仅4分钟，恩多耶的射门就被拉门斯扑出；拉什福德的射门被塞尔斯挡下；第37分钟芒特好不容易把球送进网内，却因越位被吹掉。森林防线收得很紧，曼联越踢越急，半场结束时比分仍是0比0，主场球迷的不安写在脸上。",
+        "僵局在下半场开打两分钟后被打破，靠的与其说是精妙设计，不如说是持续施压。费尔南德斯与队友配合短角球，芒特的射门被挡下、折射落到蒂勒曼斯脚下，后者在小角度冷静破门。森林还没站稳，费尔南德斯再次选择短角球，把球回传给禁区左角的拉什福德。这一次没有繁复的组织，只有一个等待了两年多的人，毫不犹豫地起脚。两粒进球都来自短角球套路，某种程度上也说明了曼联现在的处境：运动战的流畅度还没找回来，但把节奏放慢、把角度做出来时，他们仍有办法制造威胁。",
+        "## 756天的等待，在禁区左角结束",
+        "这是拉什福德曼联生涯的第139粒进球。这个数字提醒人们，他曾经是这支球队多么核心的人物，也让中间这几年的漂泊显得格外突兀。租借维拉、再到巴塞罗那，他的未来始终没有真正定下来；今夏归队时，所有人都在问同一个问题：他还能不能在老特拉福德决定比赛？",
+        "一粒进球回答不了这个问题，把这场比赛写成英雄凯旋也不恰当。它能提供的，是证据：触球干净、决策果断，而第88分钟他被换下场时，全场送上的掌声，说明球迷愿意再给他一次机会——这群球迷过去对他并不总是这么有耐心。同一时间被换下的蒂勒曼斯当选全场最佳，实至名归；他的进球先稳住了曼联，拉什福德的那一脚，才让这个下午有了画面。",
+        "## 第17名与本赛季首场零封：先活下来再说",
+        "森林最有威胁的一段攻势出现在第62到64分钟，这也是零封和进球同样重要的原因。德拉普的头球被拉门斯扑出，吉布斯-怀特的补射又被马兹拉维在门线上解围。只要其中一球进了，曼联脆弱的信心就得在2比1的比分下再撑半小时。结果他们守住了。对一支整季都在漏球的球队来说，这种收尾能力，可能是这场胜利最值得高兴的部分。",
+        "当然，这一切还谈不上扭转赛季。第17名依然是保级战，12月底只有三场联赛胜利，用任何历史标准看都是危机，一个好半场也修不好把球队拖进降级区的那些问题。但保级之路本来就是由这样的下午堆起来的：一粒定位球打破僵局、一次个人能力的闪光、门将与后卫在关键时刻守住禁区。12月30日桑德兰做客老特拉福德，那才是检验这究竟是转折点还是短暂喘息的真正考场。至少今晚，曼联离开了降级区，拉什福德重新成为曼联的进球者。以两者开赛前的位置来说，这已经够了。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/30666150/"
   },
   {
     "slug": "joao-pedro-scores-hat-trick-as-chelsea-win-at-coventry",
@@ -875,9 +928,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-27",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/7821937/pexels-photo-7821937.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/3999307/pexels-photo-3999307.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo",
     "sourceName": "BBC Sport",
@@ -886,8 +939,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Joao Pedro scores hat-trick as Chelsea win at Coventry",
-      "zh-TW": "Joao Pedro scores hat-trick as Chelsea win at Coventry",
-      "zh-CN": "Joao Pedro scores hat-trick as Chelsea win at Coventry"
+      "zh-TW": "若昂・佩德羅帽子戲法閃耀考文垂，切爾西3比1帶走三分",
+      "zh-CN": "若昂·佩德罗帽子戏法闪耀考文垂，切尔西3比1带走三分"
     },
     "kicker": {
       "en": "LATEST",
@@ -895,24 +948,52 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Joao Pedro's hat-trick fires Chelsea to a deserved win at Coventry to close the gap on the Premier League's top four.",
-      "zh-TW": "Joao Pedro's hat-trick fires Chelsea to a deserved win at Coventry to close the gap on the Premier League's top four.",
-      "zh-CN": "Joao Pedro's hat-trick fires Chelsea to a deserved win at Coventry to close the gap on the Premier League's top four."
+      "en": "Joao Pedro marked his first start since October with a hat-trick inside 62 minutes, before a knee problem cut his night short in Chelsea's 3-1 win at Coventry.",
+      "zh-TW": "若昂・佩德羅自10月以來首次先發，62分鐘內完成帽子戲法，卻在四分鐘後因膝部不適退場；切爾西客場3比1擊敗考文垂。",
+      "zh-CN": "若昂·佩德罗自10月以来首次首发，62分钟内完成帽子戏法，却在四分钟后因膝部不适退场；切尔西客场3比1击败考文垂。"
     },
     "body": {
       "en": [
-        "Joao Pedro's hat-trick fires Chelsea to a deserved win at Coventry to close the gap on the Premier League's top four.",
+        "Seven minutes, 56 minutes, 62 minutes. Three timestamps tell almost the whole story. Joao Pedro needed less than an hour at Coventry to complete a hat-trick, then came off four minutes later with a knee problem. Chelsea took a 3-1 win, but the striker they had only just got back left with a fresh fitness question.",
+        "This was Premier League matchweek 17, before a record crowd of 31,729 at the Coventry Building Society Arena. Chelsea led 1-0 at half-time and had around 72 per cent possession, yet the numbers were closer than the score: 13 shots to 11, four on target each. The difference was the final touch in the box. Pedro scored three times; Coventry replied only in the 76th minute.",
+        "## Gusto, Palmer, Rogers: three supply lines, one finisher",
+        "Pedro was starting for the first time since October after around two months out injured, and Chelsea had no intention of easing him back. On seven minutes Cole Palmer shifted play right, Malo Gusto crossed, and Pedro steered the ball home. Palmer dragged the block across, Gusto delivered into danger, Pedro arrived on time. For a returning forward, an early goal sharpens every run that follows.",
+        "The second-half goals came down different routes. In the 56th minute Palmer combined with Morgan Rogers on the edge of the area and squared for Pedro to finish close in. Six minutes later Rogers slid a pass through and Pedro drove low into the far corner, shouting \"I'm back\" to the cameras. A cross, a combination, a ball in behind: three providers, three methods, one finisher. Chelsea fed him from everywhere, and he converted everything.",
+        "## From 56 to 62: Coventry's resistance dismantled",
+        "Two goals in six minutes dismantled Coventry's resistance. Frank Lampard, a Chelsea legend, watched his former club stretch 1-0 into 3-0. Worse, this was the second straight home game in which Coventry conceded a hat-trick, after losing 6-0 to Aston Villa when Nicolas Jackson took the match ball. Two home games, two hat-tricks points not to luck but to a defence that loses marking and cover once pulled around. Coventry are 16th with 16 points, near the relegation zone; the manner of conceding should worry them most.",
+        "The hosts did reply. Substitute Ephron Mason-Clark turned in Brandon Thomas-Asante's pass in the 76th minute, and a VAR check overturned the offside call to make it 3-1. Too late to change the result, it at least showed Coventry could threaten at three down. What Lampard needs is resilience at 1-0 down, not a consolation once settled.",
+        "## Four minutes after the hat-trick: the knee question",
+        "Four minutes after his hat-trick, Pedro was replaced by Danny Welbeck with knee discomfort; head coach Xabi Alonso said it would be checked in the coming days. It was his eighth league goal this season and second Chelsea hat-trick, after March's at Aston Villa, making him the first Chelsea player with two away Premier League hat-tricks in one calendar year. Eighth-placed Chelsea narrowed the gap to the top four, answered the Villa defeat, and visit Ipswich on 30 December. If the knee is only a knock, they have their finisher back for the busiest stretch. If not, this comeback came at a price.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Joao Pedro's hat-trick fires Chelsea to a deserved win at Coventry to close the gap on the Premier League's top four.",
+        "第7分鐘、第56分鐘、第62分鐘——三個時間點，幾乎說完了這場比賽的故事。若昂・佩德羅（Joao Pedro）在考文垂主場不到一小時完成帽子戲法，卻在第66分鐘因膝部不適被換下。切爾西以3比1帶走三分，但剛找回來的射手，身體狀況立刻又被打上問號。",
+        "英超第17輪，Coventry Building Society Arena湧入31,729名觀眾，寫下球場紀錄。半場切爾西1比0領先，控球率約72%，射門13比11、射正各4次，優勢不算懸殊。真正拉開兩隊的，是禁區內最後一下的處理：佩德羅三次破門，主隊第76分鐘才追回一球。",
+        "## Gusto、Palmer、Rogers：三條供應線餵同一個人",
+        "佩德羅自10月以來首次先發，此前因傷缺陣約兩個月，復出首戰便直接先發。第7分鐘，Cole Palmer把球分到右路，Malo Gusto傳中，佩德羅跟進推射破門。Palmer拉開防守重心，Gusto把球送進危險區域，佩德羅準時出現在正確位置。對剛傷癒的射手，早期進球不只帶來領先，也讓之後每次跑位多一分篤定。",
+        "下半場兩球來自另外兩條供應線。第56分鐘，Palmer在禁區邊緣與Morgan Rogers配合後橫傳，佩德羅近距離破門；第62分鐘，Rogers直塞撕開防線，佩德羅低射遠角得手，對鏡頭喊出「I'm back」。右路傳中、中路配合、直塞身後，三種製造方式、三名助攻者，終結者始終是同一個。這是切爾西此戰最值得留意的圖像：不依賴單一通道，而是從各處把球送到佩德羅腳下，他也全數兌現。",
+        "## 56到62分鐘，考文垂的抵抗被拆掉",
+        "六分鐘連丟兩球，考文垂的抵抗被拆掉。主帥Frank Lampard是切爾西傳奇，這晚站在對面，看舊東家把比分擴大到3比0。更刺眼的是，這已是考文垂連續第二個主場被對手上演帽子戲法，上一場0比6不敵阿斯頓維拉，Nicolas Jackson同樣帶走比賽用球。兩個主場、兩個帽子戲法，指向的不是運氣，而是防線被拉扯後盯人與補位同時失序。考文垂第16名、僅16分，貼近降級區。",
+        "主隊並非毫無回應。第76分鐘，替補上場的Ephron Mason-Clark接Brandon Thomas-Asante傳球破門，VAR推翻越位判定後進球成立，比分1比3。這球太晚，未能改變結果。Lampard真正需要的，是0比1時守住甚至扳平的韌性，而不是定局後才找到進球。",
+        "## 帽子戲法之後四分鐘：膝蓋的問號",
+        "帽子戲法四分鐘後，佩德羅被Danny Welbeck換下，原因是膝部不適，主帥Xabi Alonso表示未來幾天檢查。這是他本季英超第8球、切爾西生涯第二個帽子戲法，第一個在今年3月對維拉的客場；他更成為切爾西史上首位同一年兩個客場英超帽子戲法的球員。切爾西第8名，此勝縮小與前四差距，也洗去上一場不敵維拉的陰霾，12月30日客場對伊普斯維奇。若只是短暫不適，藍軍等於找回最可靠的終結點；若再休養，代價便格外沉重。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Joao Pedro's hat-trick fires Chelsea to a deserved win at Coventry to close the gap on the Premier League's top four.",
+        "第7分钟、第56分钟、第62分钟——三个时间点，几乎说完了这场比赛的故事。若昂·佩德罗（Joao Pedro）在考文垂主场不到一小时完成帽子戏法，却在第66分钟因膝部不适被换下。切尔西以3比1带走三分，但刚找回来的射手，身体状况立刻又被打上问号。",
+        "英超第17轮，Coventry Building Society Arena涌入31,729名观众，写下球场纪录。半场切尔西1比0领先，控球率约72%，射门13比11、射正各4次，优势不算悬殊。真正拉开两队的，是禁区内最后一下的处理：佩德罗三次破门，主队第76分钟才追回一球。",
+        "## Gusto、Palmer、Rogers：三条供应线喂同一个人",
+        "佩德罗自10月以来首次首发，此前因伤缺阵约两个月，复出首战便直接首发。第7分钟，Cole Palmer把球分到右路，Malo Gusto传中，佩德罗跟进推射破门。Palmer拉开防守重心，Gusto把球送进危险区域，佩德罗准时出现在正确位置。对刚伤愈的射手，早期进球不只带来领先，也让之后每次跑位多一分笃定。",
+        "下半场两球来自另外两条供应线。第56分钟，Palmer在禁区边缘与Morgan Rogers配合后横传，佩德罗近距离破门；第62分钟，Rogers直塞撕开防线，佩德罗低射远角得手，对镜头喊出“I'm back”。右路传中、中路配合、直塞身后，三种制造方式、三名助攻者，终结者始终是同一个。这是切尔西此战最值得留意的图景：不依赖单一通道，而是从各处把球送到佩德罗脚下，他也全部兑现。",
+        "## 56到62分钟，考文垂的抵抗被拆掉",
+        "六分钟连丢两球，考文垂的抵抗被拆掉。主帅Frank Lampard是切尔西传奇，这晚站在对面，看老东家把比分扩大到3比0。更刺眼的是，这已是考文垂连续第二个主场被对手上演帽子戏法，上一场0比6不敌阿斯顿维拉，Nicolas Jackson同样带走比赛用球。两个主场、两个帽子戏法，指向的不是运气，而是防线被拉扯后盯人与补位同时失序。考文垂第16名、仅16分，贴近降级区。",
+        "主队并非毫无回应。第76分钟，替补登场的Ephron Mason-Clark接Brandon Thomas-Asante传球破门，VAR推翻越位判定后进球成立，比分1比3。这球太晚，未能改变结果。Lampard真正需要的，是0比1时守住甚至扳平的韧性，而不是定局后才找到进球。",
+        "## 帽子戏法之后四分钟：膝盖的问号",
+        "帽子戏法四分钟后，佩德罗被Danny Welbeck换下，原因是膝部不适，主帅Xabi Alonso表示未来几天检查。这是他本赛季英超第8球、切尔西生涯第二个帽子戏法，第一个在今年3月对维拉的客场；他更成为切尔西史上首位同一年两个客场英超帽子戏法的球员。切尔西第8名，此胜缩小与前四差距，也洗去上一场不敌维拉的阴霾，12月30日客场对伊普斯维奇。若只是短暂不适，蓝军等于找回最可靠的终结点；若再休养，代价便格外沉重。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/3999307/"
   },
   {
     "slug": "the-basketball-player-who-has-a-whole-tribe-watching-him",
