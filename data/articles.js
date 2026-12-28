@@ -780,6 +780,231 @@ window.ARTICLES_DATA = [
     "imageCredit": "https://www.pexels.com/photo/person-using-a-blue-calculator-5900186/"
   },
   {
+    "slug": "solitics-who-manages-the-ai-workforce",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-28",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/13179775/pexels-photo-13179775.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/features/2026/12/28/solitics-manage-ai-work/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Solitics: Who manages the AI workforce?",
+      "zh-TW": "Solitics: Who manages the AI workforce?",
+      "zh-CN": "Solitics: Who manages the AI workforce?"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Gambling operators must establish how they manage and supervise AI agents as the technology takes on responsibilities traditionally held by CRM employees, according to Dudi Morad, VP Technology at Solitics. While operators have used artificial intelligence to...",
+      "zh-TW": "Gambling operators must establish how they manage and supervise AI agents as the technology takes on responsibilities traditionally held by CRM employees, according to Dudi Morad, VP Technology at Solitics. While operators have used artificial intelligence to...",
+      "zh-CN": "Gambling operators must establish how they manage and supervise AI agents as the technology takes on responsibilities traditionally held by CRM employees, according to Dudi Morad, VP Technology at Solitics. While operators have used artificial intelligence to..."
+    },
+    "body": {
+      "en": [
+        "Gambling operators must establish how they manage and supervise AI agents as the technology takes on responsibilities traditionally held by CRM employees, according to Dudi Morad, VP Technology at Solitics. While operators have used artificial intelligence to analyse player behaviour and recommend marketing campaigns, AI agents are now capable of creating player segments, preparing promotions […]",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/features/2026/12/28/solitics-manage-ai-work/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Gambling operators must establish how they manage and supervise AI agents as the technology takes on responsibilities traditionally held by CRM employees, according to Dudi Morad, VP Technology at Solitics. While operators have used artificial intelligence to analyse player behaviour and recommend marketing campaigns, AI agents are now capable of creating player segments, preparing promotions […]",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/features/2026/12/28/solitics-manage-ai-work/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Gambling operators must establish how they manage and supervise AI agents as the technology takes on responsibilities traditionally held by CRM employees, according to Dudi Morad, VP Technology at Solitics. While operators have used artificial intelligence to analyse player behaviour and recommend marketing campaigns, AI agents are now capable of creating player segments, preparing promotions […]",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/features/2026/12/28/solitics-manage-ai-work/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "mcnulty-s-premier-league-half-term-report-how-have-teams-fared-so-fa",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-28",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c64gg9rz24pxo",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "McNulty's Premier League half-term report: How have teams fared so far?",
+      "zh-TW": "McNulty's Premier League half-term report: How have teams fared so far?",
+      "zh-CN": "McNulty's Premier League half-term report: How have teams fared so far?"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "BBC Sport chief football writer Phil McNulty gives his verdict on every Premier League team so far this season.",
+      "zh-TW": "BBC Sport chief football writer Phil McNulty gives his verdict on every Premier League team so far this season.",
+      "zh-CN": "BBC Sport chief football writer Phil McNulty gives his verdict on every Premier League team so far this season."
+    },
+    "body": {
+      "en": [
+        "BBC Sport chief football writer Phil McNulty gives his verdict on every Premier League team so far this season.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/c64gg9rz24pxo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "BBC Sport chief football writer Phil McNulty gives his verdict on every Premier League team so far this season.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/c64gg9rz24pxo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "BBC Sport chief football writer Phil McNulty gives his verdict on every Premier League team so far this season.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/c64gg9rz24pxo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "england-call-up-spinner-leach-for-third-test",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-28",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/7821761/pexels-photo-7821761.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/cricket/articles/crkggxpkk2l2o",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "England call up spinner Leach for third Test",
+      "zh-TW": "England call up spinner Leach for third Test",
+      "zh-CN": "England call up spinner Leach for third Test"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "England add Jack Leach to their squad for the third Test against South Africa, less than a week after the spinner travelled home with the England Lions.",
+      "zh-TW": "England add Jack Leach to their squad for the third Test against South Africa, less than a week after the spinner travelled home with the England Lions.",
+      "zh-CN": "England add Jack Leach to their squad for the third Test against South Africa, less than a week after the spinner travelled home with the England Lions."
+    },
+    "body": {
+      "en": [
+        "England add Jack Leach to their squad for the third Test against South Africa, less than a week after the spinner travelled home with the England Lions.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/cricket/articles/crkggxpkk2l2o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "England add Jack Leach to their squad for the third Test against South Africa, less than a week after the spinner travelled home with the England Lions.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/crkggxpkk2l2o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "England add Jack Leach to their squad for the third Test against South Africa, less than a week after the spinner travelled home with the England Lions.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/crkggxpkk2l2o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "bragg-leaves-nasdaq-for-otcqb-as-shares-slip-below-us-1-00-and-reven",
+    "category": "slots-games",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-28",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/23391604/pexels-photo-23391604.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://casinobeats.com/2026/12/28/bragg-leaves-nasdaq-for-otcqb-as-shares-slip-below-us1-00-and-revenue-falls-23/",
+    "sourceName": "CasinoBeats",
+    "tags": [
+      "slots-games"
+    ],
+    "title": {
+      "en": "Bragg leaves Nasdaq for OTCQB as shares slip below US$1.00 and revenue falls 23%",
+      "zh-TW": "Bragg leaves Nasdaq for OTCQB as shares slip below US$1.00 and revenue falls 23%",
+      "zh-CN": "Bragg leaves Nasdaq for OTCQB as shares slip below US$1.00 and revenue falls 23%"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Bragg Gaming Group has moved its US trading from Nasdaq to the OTCQB and plans to stop SEC reporting, citing compliance costs. The exit comes as its share price sits below Nasdaq's minimum, revenue falls and a loan led by its chair nears completion. The post...",
+      "zh-TW": "Bragg Gaming Group has moved its US trading from Nasdaq to the OTCQB and plans to stop SEC reporting, citing compliance costs. The exit comes as its share price sits below Nasdaq's minimum, revenue falls and a loan led by its chair nears completion. The post...",
+      "zh-CN": "Bragg Gaming Group has moved its US trading from Nasdaq to the OTCQB and plans to stop SEC reporting, citing compliance costs. The exit comes as its share price sits below Nasdaq's minimum, revenue falls and a loan led by its chair nears completion. The post..."
+    },
+    "body": {
+      "en": [
+        "Bragg Gaming Group has moved its US trading from Nasdaq to the OTCQB and plans to stop SEC reporting, citing compliance costs. The exit comes as its share price sits below Nasdaq's minimum, revenue falls and a loan led by its chair nears completion. The post Bragg leaves Nasdaq for OTCQB as shares slip below US$1.00 and revenue falls 23% appeared first on CasinoBeats .",
+        "<div class=\"article-callout\">Reference: <a href=\"https://casinobeats.com/2026/12/28/bragg-leaves-nasdaq-for-otcqb-as-shares-slip-below-us1-00-and-revenue-falls-23/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Bragg Gaming Group has moved its US trading from Nasdaq to the OTCQB and plans to stop SEC reporting, citing compliance costs. The exit comes as its share price sits below Nasdaq's minimum, revenue falls and a loan led by its chair nears completion. The post Bragg leaves Nasdaq for OTCQB as shares slip below US$1.00 and revenue falls 23% appeared first on CasinoBeats .",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://casinobeats.com/2026/12/28/bragg-leaves-nasdaq-for-otcqb-as-shares-slip-below-us1-00-and-revenue-falls-23/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Bragg Gaming Group has moved its US trading from Nasdaq to the OTCQB and plans to stop SEC reporting, citing compliance costs. The exit comes as its share price sits below Nasdaq's minimum, revenue falls and a loan led by its chair nears completion. The post Bragg leaves Nasdaq for OTCQB as shares slip below US$1.00 and revenue falls 23% appeared first on CasinoBeats .",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://casinobeats.com/2026/12/28/bragg-leaves-nasdaq-for-otcqb-as-shares-slip-below-us1-00-and-revenue-falls-23/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "greaves-makes-history-with-win-to-reach-last-16",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-27",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/14317218/pexels-photo-14317218.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Greaves makes history with win to reach last 16",
+      "zh-TW": "Greaves makes history with win to reach last 16",
+      "zh-CN": "Greaves makes history with win to reach last 16"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.",
+      "zh-TW": "Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.",
+      "zh-CN": "Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton."
+    },
+    "body": {
+      "en": [
+        "Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
     "slug": "disasi-header-earns-palace-deserved-draw-against-arsenal",
     "category": "sports-betting",
     "featured": false,
