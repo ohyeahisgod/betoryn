@@ -780,6 +780,456 @@ window.ARTICLES_DATA = [
     "imageCredit": "https://www.pexels.com/photo/person-using-a-blue-calculator-5900186/"
   },
   {
+    "slug": "paddy-power-hits-4m-bullseye-at-world-darts-for-prostate-cancer-uk",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-29",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/10543158/pexels-photo-10543158.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/12/29/paddy-power-wdc-bullseye/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Paddy Power hits £4m bullseye at World Darts for Prostate Cancer UK",
+      "zh-TW": "Paddy Power hits £4m bullseye at World Darts for Prostate Cancer UK",
+      "zh-CN": "Paddy Power hits £4m bullseye at World Darts for Prostate Cancer UK"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Paddy Power has raised £4m for Prostate Cancer UK through its ‘Big 180’ campaign held at the PDC World Darts Championship at Alexandra Palace. On Monday, Paddy Power declared ‘bullseye’ as the £4m fundraising target was reached due to Ross Smith hitting a 180...",
+      "zh-TW": "Paddy Power has raised £4m for Prostate Cancer UK through its ‘Big 180’ campaign held at the PDC World Darts Championship at Alexandra Palace. On Monday, Paddy Power declared ‘bullseye’ as the £4m fundraising target was reached due to Ross Smith hitting a 180...",
+      "zh-CN": "Paddy Power has raised £4m for Prostate Cancer UK through its ‘Big 180’ campaign held at the PDC World Darts Championship at Alexandra Palace. On Monday, Paddy Power declared ‘bullseye’ as the £4m fundraising target was reached due to Ross Smith hitting a 180..."
+    },
+    "body": {
+      "en": [
+        "Paddy Power has raised £4m for Prostate Cancer UK through its ‘Big 180’ campaign held at the PDC World Darts Championship at Alexandra Palace. On Monday, Paddy Power declared ‘bullseye’ as the £4m fundraising target was reached due to Ross Smith hitting a 180 score in his third-round encounter versus Niels Zonneveld. The BIG 180’ […]",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/sportsbook/2026/12/29/paddy-power-wdc-bullseye/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Paddy Power has raised £4m for Prostate Cancer UK through its ‘Big 180’ campaign held at the PDC World Darts Championship at Alexandra Palace. On Monday, Paddy Power declared ‘bullseye’ as the £4m fundraising target was reached due to Ross Smith hitting a 180 score in his third-round encounter versus Niels Zonneveld. The BIG 180’ […]",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/sportsbook/2026/12/29/paddy-power-wdc-bullseye/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Paddy Power has raised £4m for Prostate Cancer UK through its ‘Big 180’ campaign held at the PDC World Darts Championship at Alexandra Palace. On Monday, Paddy Power declared ‘bullseye’ as the £4m fundraising target was reached due to Ross Smith hitting a 180 score in his third-round encounter versus Niels Zonneveld. The BIG 180’ […]",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/sportsbook/2026/12/29/paddy-power-wdc-bullseye/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "view-from-the-top-the-leading-voices-in-european-igaming-in-2026",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-29",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/7594190/pexels-photo-7594190.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/features/interviews/2026/12/29/european-gaming-interviews/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "View from the Top: the leading voices in European iGaming in 2026",
+      "zh-TW": "View from the Top: the leading voices in European iGaming in 2026",
+      "zh-CN": "View from the Top: the leading voices in European iGaming in 2026"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "The past 12 months have marked a period of consolidation for European gambling firms, particularly in the Central and Eastern Europe (CEE) region. Local leadership believes this consolidation is just the start of a much longer and wide ranging process....",
+      "zh-TW": "The past 12 months have marked a period of consolidation for European gambling firms, particularly in the Central and Eastern Europe (CEE) region. Local leadership believes this consolidation is just the start of a much longer and wide ranging process....",
+      "zh-CN": "The past 12 months have marked a period of consolidation for European gambling firms, particularly in the Central and Eastern Europe (CEE) region. Local leadership believes this consolidation is just the start of a much longer and wide ranging process...."
+    },
+    "body": {
+      "en": [
+        "The past 12 months have marked a period of consolidation for European gambling firms, particularly in the Central and Eastern Europe (CEE) region. Local leadership believes this consolidation is just the start of a much longer and wide ranging process. Changes to tax and stricter regulations have led to M&A, market exits and entries, and […]",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/features/interviews/2026/12/29/european-gaming-interviews/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "The past 12 months have marked a period of consolidation for European gambling firms, particularly in the Central and Eastern Europe (CEE) region. Local leadership believes this consolidation is just the start of a much longer and wide ranging process. Changes to tax and stricter regulations have led to M&A, market exits and entries, and […]",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/features/interviews/2026/12/29/european-gaming-interviews/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "The past 12 months have marked a period of consolidation for European gambling firms, particularly in the Central and Eastern Europe (CEE) region. Local leadership believes this consolidation is just the start of a much longer and wide ranging process. Changes to tax and stricter regulations have led to M&A, market exits and entries, and […]",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/features/interviews/2026/12/29/european-gaming-interviews/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "one-for-gambling-s-history-books-looking-back-on-a-year-of-change-in",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-29",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/3657154/pexels-photo-3657154.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/featurednews/2026/12/29/gambling-chages-2026/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "One for gambling’s history books? Looking back on a year of change in 2026",
+      "zh-TW": "One for gambling’s history books? Looking back on a year of change in 2026",
+      "zh-CN": "One for gambling’s history books? Looking back on a year of change in 2026"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "It has been without a doubt one of the most active years yet for political and regulatory changes around gambling. Some were welcomed and some, well, not so much. We look at what caught the eyes of global gambling throughout 2026, listing all countries with...",
+      "zh-TW": "It has been without a doubt one of the most active years yet for political and regulatory changes around gambling. Some were welcomed and some, well, not so much. We look at what caught the eyes of global gambling throughout 2026, listing all countries with...",
+      "zh-CN": "It has been without a doubt one of the most active years yet for political and regulatory changes around gambling. Some were welcomed and some, well, not so much. We look at what caught the eyes of global gambling throughout 2026, listing all countries with..."
+    },
+    "body": {
+      "en": [
+        "It has been without a doubt one of the most active years yet for political and regulatory changes around gambling. Some were welcomed and some, well, not so much. We look at what caught the eyes of global gambling throughout 2026, listing all countries with major regulatory developments in alphabetical order. And you already know […]",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/featurednews/2026/12/29/gambling-chages-2026/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "It has been without a doubt one of the most active years yet for political and regulatory changes around gambling. Some were welcomed and some, well, not so much. We look at what caught the eyes of global gambling throughout 2026, listing all countries with major regulatory developments in alphabetical order. And you already know […]",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/featurednews/2026/12/29/gambling-chages-2026/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "It has been without a doubt one of the most active years yet for political and regulatory changes around gambling. Some were welcomed and some, well, not so much. We look at what caught the eyes of global gambling throughout 2026, listing all countries with major regulatory developments in alphabetical order. And you already know […]",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/featurednews/2026/12/29/gambling-chages-2026/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "pogba-urges-legends-to-stop-killing-man-utd-in-media",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-29",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Pogba urges legends to stop 'killing' Man Utd in media",
+      "zh-TW": "Pogba urges legends to stop 'killing' Man Utd in media",
+      "zh-CN": "Pogba urges legends to stop 'killing' Man Utd in media"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Former Manchester United midfielder Paul Pogba urges ex-players to stop \"killing\" the current squad in the media amid the club's struggles this season.",
+      "zh-TW": "Former Manchester United midfielder Paul Pogba urges ex-players to stop \"killing\" the current squad in the media amid the club's struggles this season.",
+      "zh-CN": "Former Manchester United midfielder Paul Pogba urges ex-players to stop \"killing\" the current squad in the media amid the club's struggles this season."
+    },
+    "body": {
+      "en": [
+        "Former Manchester United midfielder Paul Pogba urges ex-players to stop \"killing\" the current squad in the media amid the club's struggles this season.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Former Manchester United midfielder Paul Pogba urges ex-players to stop \"killing\" the current squad in the media amid the club's struggles this season.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Former Manchester United midfielder Paul Pogba urges ex-players to stop \"killing\" the current squad in the media amid the club's struggles this season.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "konate-on-liverpool-exit-and-wanting-to-become-best-in-the-world",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-29",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/7594177/pexels-photo-7594177.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Konate on Liverpool exit and wanting to become best in the world",
+      "zh-TW": "Konate on Liverpool exit and wanting to become best in the world",
+      "zh-CN": "Konate on Liverpool exit and wanting to become best in the world"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Ibrahima Konate says his Liverpool departure was \"not what the fans think\" as he aims to become the best centre-back in the world at Real Madrid.",
+      "zh-TW": "Ibrahima Konate says his Liverpool departure was \"not what the fans think\" as he aims to become the best centre-back in the world at Real Madrid.",
+      "zh-CN": "Ibrahima Konate says his Liverpool departure was \"not what the fans think\" as he aims to become the best centre-back in the world at Real Madrid."
+    },
+    "body": {
+      "en": [
+        "Ibrahima Konate says his Liverpool departure was \"not what the fans think\" as he aims to become the best centre-back in the world at Real Madrid.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Ibrahima Konate says his Liverpool departure was \"not what the fans think\" as he aims to become the best centre-back in the world at Real Madrid.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Ibrahima Konate says his Liverpool departure was \"not what the fans think\" as he aims to become the best centre-back in the world at Real Madrid.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "the-potential-striker-signings-that-could-save-a-club-s-season",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-29",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/36663499/pexels-photo-36663499.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1400&h=800",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "The potential striker signings that could save a club's season",
+      "zh-TW": "The potential striker signings that could save a club's season",
+      "zh-CN": "The potential striker signings that could save a club's season"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "BBC Sport looks at some of the strikers who could be available this January.",
+      "zh-TW": "BBC Sport looks at some of the strikers who could be available this January.",
+      "zh-CN": "BBC Sport looks at some of the strikers who could be available this January."
+    },
+    "body": {
+      "en": [
+        "BBC Sport looks at some of the strikers who could be available this January.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "BBC Sport looks at some of the strikers who could be available this January.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "BBC Sport looks at some of the strikers who could be available this January.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "churchill-downs-sets-first-price-in-casino-sale-as-clairvest-pays-us",
+    "category": "slots-games",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-29",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/23391604/pexels-photo-23391604.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://casinobeats.com/2026/12/29/churchill-downs-sets-first-price-in-casino-sale-as-clairvest-pays-us940m-for-two-resorts/",
+    "sourceName": "CasinoBeats",
+    "tags": [
+      "slots-games"
+    ],
+    "title": {
+      "en": "Churchill Downs sets first price in casino sale as Clairvest pays US$940m for two resorts",
+      "zh-TW": "Churchill Downs sets first price in casino sale as Clairvest pays US$940m for two resorts",
+      "zh-CN": "Churchill Downs sets first price in casino sale as Clairvest pays US$940m for two resorts"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Churchill Downs has agreed to sell del Lago and Terre Haute to Clairvest-managed funds for US$940m in cash, the first deals from its nine-casino sale. The price gives a benchmark for the seven regional properties still on the market, including Presque Isle in...",
+      "zh-TW": "Churchill Downs has agreed to sell del Lago and Terre Haute to Clairvest-managed funds for US$940m in cash, the first deals from its nine-casino sale. The price gives a benchmark for the seven regional properties still on the market, including Presque Isle in...",
+      "zh-CN": "Churchill Downs has agreed to sell del Lago and Terre Haute to Clairvest-managed funds for US$940m in cash, the first deals from its nine-casino sale. The price gives a benchmark for the seven regional properties still on the market, including Presque Isle in..."
+    },
+    "body": {
+      "en": [
+        "Churchill Downs has agreed to sell del Lago and Terre Haute to Clairvest-managed funds for US$940m in cash, the first deals from its nine-casino sale. The price gives a benchmark for the seven regional properties still on the market, including Presque Isle in Pennsylvania and Oxford in Maine. The post Churchill Downs sets first price in casino sale as Clairvest pays US$940m for two resorts appeared first on CasinoBeats .",
+        "<div class=\"article-callout\">Reference: <a href=\"https://casinobeats.com/2026/12/29/churchill-downs-sets-first-price-in-casino-sale-as-clairvest-pays-us940m-for-two-resorts/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Churchill Downs has agreed to sell del Lago and Terre Haute to Clairvest-managed funds for US$940m in cash, the first deals from its nine-casino sale. The price gives a benchmark for the seven regional properties still on the market, including Presque Isle in Pennsylvania and Oxford in Maine. The post Churchill Downs sets first price in casino sale as Clairvest pays US$940m for two resorts appeared first on CasinoBeats .",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://casinobeats.com/2026/12/29/churchill-downs-sets-first-price-in-casino-sale-as-clairvest-pays-us940m-for-two-resorts/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Churchill Downs has agreed to sell del Lago and Terre Haute to Clairvest-managed funds for US$940m in cash, the first deals from its nine-casino sale. The price gives a benchmark for the seven regional properties still on the market, including Presque Isle in Pennsylvania and Oxford in Maine. The post Churchill Downs sets first price in casino sale as Clairvest pays US$940m for two resorts appeared first on CasinoBeats .",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://casinobeats.com/2026/12/29/churchill-downs-sets-first-price-in-casino-sale-as-clairvest-pays-us940m-for-two-resorts/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "aia-ceo-peter-kesitilwe-2027-is-the-year-to-turn-knowledge-sharing-i",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-29",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/5833747/pexels-photo-5833747.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/aia-ceo-peter-kesitilwe-turning-knowledge-sharing-into-action/",
+    "sourceName": "iGaming Business",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "AiA CEO Peter Kesitilwe: 2027 is the year to turn knowledge sharing into action",
+      "zh-TW": "AiA CEO Peter Kesitilwe: 2027 is the year to turn knowledge sharing into action",
+      "zh-CN": "AiA CEO Peter Kesitilwe: 2027 is the year to turn knowledge sharing into action"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Peter Kesitilwe, CEO of the African iGaming Alliance (AiA), explains how 2027 offers an opportunity for the body to turn the knowledge it’s gathered into tangible action.",
+      "zh-TW": "Peter Kesitilwe, CEO of the African iGaming Alliance (AiA), explains how 2027 offers an opportunity for the body to turn the knowledge it’s gathered into tangible action.",
+      "zh-CN": "Peter Kesitilwe, CEO of the African iGaming Alliance (AiA), explains how 2027 offers an opportunity for the body to turn the knowledge it’s gathered into tangible action."
+    },
+    "body": {
+      "en": [
+        "Peter Kesitilwe, CEO of the African iGaming Alliance (AiA), explains how 2027 offers an opportunity for the body to turn the knowledge it’s gathered into tangible action.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/legal-compliance/aia-ceo-peter-kesitilwe-turning-knowledge-sharing-into-action/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Peter Kesitilwe, CEO of the African iGaming Alliance (AiA), explains how 2027 offers an opportunity for the body to turn the knowledge it’s gathered into tangible action.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/legal-compliance/aia-ceo-peter-kesitilwe-turning-knowledge-sharing-into-action/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Peter Kesitilwe, CEO of the African iGaming Alliance (AiA), explains how 2027 offers an opportunity for the body to turn the knowledge it’s gathered into tangible action.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/legal-compliance/aia-ceo-peter-kesitilwe-turning-knowledge-sharing-into-action/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "asia-s-gambling-industry-in-2026-progress-with-the-handbrake-on",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-28",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/11742808/pexels-photo-11742808.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://igamingbusiness.com/casino-games/asias-gambling-industry-in-2026-progress-with-the-handbrake-on/",
+    "sourceName": "iGaming Business",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Asia’s gambling industry in 2026: Progress with the handbrake on",
+      "zh-TW": "Asia’s gambling industry in 2026: Progress with the handbrake on",
+      "zh-CN": "Asia’s gambling industry in 2026: Progress with the handbrake on"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "From the Philippines' regulatory reset to Macau's evolving casino model and India's prohibition of online money games, Asia's gambling landscape continued to shift in 2026.",
+      "zh-TW": "From the Philippines' regulatory reset to Macau's evolving casino model and India's prohibition of online money games, Asia's gambling landscape continued to shift in 2026.",
+      "zh-CN": "From the Philippines' regulatory reset to Macau's evolving casino model and India's prohibition of online money games, Asia's gambling landscape continued to shift in 2026."
+    },
+    "body": {
+      "en": [
+        "From the Philippines' regulatory reset to Macau's evolving casino model and India's prohibition of online money games, Asia's gambling landscape continued to shift in 2026.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/casino-games/asias-gambling-industry-in-2026-progress-with-the-handbrake-on/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
+      ],
+      "zh-TW": [
+        "From the Philippines' regulatory reset to Macau's evolving casino model and India's prohibition of online money games, Asia's gambling landscape continued to shift in 2026.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/casino-games/asias-gambling-industry-in-2026-progress-with-the-handbrake-on/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "From the Philippines' regulatory reset to Macau's evolving casino model and India's prohibition of online money games, Asia's gambling landscape continued to shift in 2026.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/casino-games/asias-gambling-industry-in-2026-progress-with-the-handbrake-on/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "allwyn-s-national-lottery-paid-out-961-million-in-million-pound-priz",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-28",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/9072321/pexels-photo-9072321.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://igamingbusiness.com/lottery/allwyns-national-lottery-paid-out-961-million-in-million-pound-prizes-in-2026/",
+    "sourceName": "iGaming Business",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Allwyn’s National Lottery paid out £961 million in million-pound prizes in 2026",
+      "zh-TW": "Allwyn’s National Lottery paid out £961 million in million-pound prizes in 2026",
+      "zh-CN": "Allwyn’s National Lottery paid out £961 million in million-pound prizes in 2026"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "422 players won a million pounds or more, while total prize payouts passed £4 billion across all games.",
+      "zh-TW": "422 players won a million pounds or more, while total prize payouts passed £4 billion across all games.",
+      "zh-CN": "422 players won a million pounds or more, while total prize payouts passed £4 billion across all games."
+    },
+    "body": {
+      "en": [
+        "422 players won a million pounds or more, while total prize payouts passed £4 billion across all games.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/lottery/allwyns-national-lottery-paid-out-961-million-in-million-pound-prizes-in-2026/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
+      ],
+      "zh-TW": [
+        "422 players won a million pounds or more, while total prize payouts passed £4 billion across all games.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/lottery/allwyns-national-lottery-paid-out-961-million-in-million-pound-prizes-in-2026/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "422 players won a million pounds or more, while total prize payouts passed £4 billion across all games.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/lottery/allwyns-national-lottery-paid-out-961-million-in-million-pound-prizes-in-2026/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
     "slug": "stokesian-sonny-shows-he-can-handle-the-heat",
     "category": "sports-betting",
     "featured": false,
