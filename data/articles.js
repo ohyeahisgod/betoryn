@@ -785,9 +785,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-28",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/31723742/pexels-photo-31723742.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo",
     "sourceName": "BBC Sport",
@@ -796,8 +796,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Stokesian Sonny shows he can handle the heat",
-      "zh-TW": "Stokesian Sonny shows he can handle the heat",
-      "zh-CN": "Stokesian Sonny shows he can handle the heat"
+      "zh-TW": "熱浪裡跑不完的十局：貝克撐起英格蘭在森圖里昂的苦戰",
+      "zh-CN": "热浪里跑不完的十局：贝克撑起英格兰在森图里昂的苦战"
     },
     "kicker": {
       "en": "LATEST",
@@ -805,24 +805,55 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "As England toiled on day three of the second Test against South Africa, Sonny Baker showed he can handle the heat, writes Stephan Shemilt.",
-      "zh-TW": "As England toiled on day three of the second Test against South Africa, Sonny Baker showed he can handle the heat, writes Stephan Shemilt.",
-      "zh-CN": "As England toiled on day three of the second Test against South Africa, Sonny Baker showed he can handle the heat, writes Stephan Shemilt."
+      "en": "England spent day three at Centurion chasing the game, but 23-year-old Sonny Baker kept charging in and removed both Temba Bavuma and David Bedingham.",
+      "zh-TW": "英格蘭在森圖里昂的第三天大多時間只能追趕比賽，23歲的索尼・貝克卻一再衝回投球區，先後解決巴武馬與貝丁厄姆。",
+      "zh-CN": "英格兰在森图里昂的第三天大多时间只能追赶比赛，23岁的索尼·贝克却一再冲回投球区，先后解决巴武马与贝丁厄姆。"
     },
     "body": {
       "en": [
-        "As England toiled on day three of the second Test against South Africa, Sonny Baker showed he can handle the heat, writes Stephan Shemilt.",
+        "By the time the shadows lengthened at Centurion Park, England had spent another long day chasing the scoreboard. South Africa closed day three of the second Test on 405 for nine in their second innings, a lead of 385, with Marco Jansen unbeaten on 50. Yet the image that stayed was Sonny Baker turning at the top of his mark, again, and running in as if the match had only just begun.",
+        "## Ten overs either side of lunch",
+        "Baker is 23 and playing only his third Test, but England leaned on him like a senior bowler. His spell stretched to ten overs across the lunch interval, and only Ollie Robinson bowled more overs on day three. He was called on more often than Gus Atkinson and Jofra Archer, finishing with two for 98 from 22 overs. Those figures look expensive in isolation. On a day when David Bedingham made 182, they understated how often Baker created discomfort.",
+        "The clearest evidence was his pace. Baker's average speed across the five overs after lunch was 87.8mph, higher than before the break. Only late in the evening did a spell dip below an 83mph average. Test fast bowling is usually a story of gradual decline: shorter spells, safer lengths, tired legs protected. Baker went the other way.",
+        "## Bavuma first, then the man on 182",
+        "Before lunch Baker dived for a caught-and-bowled chance from South Africa captain Temba Bavuma, only for the replay to judge that the ball had brushed the ground. Baker carried no frustration into the afternoon: shortly after the resumption he found Bavuma's edge, breaking a partnership that had taken South Africa to 200 for two at lunch and a lead of 180.",
+        "Later he removed the central figure. Bedingham's 182 came from 218 balls with 30 fours, a career-best score that turned England's 20-run first-innings advantage — 267 against 247 — into a distant memory. With the old ball, Baker drew the edge through to Jordan Cox. He was still hostile near the close, too: Jansen needed treatment after being struck by a yorker, and number eleven Dane Paterson was knocked flat by a bouncer.",
+        "## Why Somerset kept believing",
+        "Assistant coach Marcus Trescothick first encountered Baker at Somerset, and his assessment has centred on two things: he swings the new ball, and he keeps coming through the hard days. Day three tested the second quality more than the first. Broken footholes pushed Baker wider on the crease, changing his angle and repeatedly troubling Bavuma. It was an accidental adjustment, but he recognised its value and stayed with it.",
+        "That adaptability matters for selection. England added spinner Jack Leach to the squad on Monday, a strong hint that a spinner will play in the likely series decider at Newlands in Cape Town. Someone from the pace group would then be vulnerable, and Baker might once have looked the obvious omission. After Centurion, dropping the bowler who carried the heaviest load would be a much harder call.",
+        "None of this rescues England's position. Even if the last wicket falls immediately, they will need at least 386, comfortably the highest successful fourth-innings chase at this ground and their highest in an overseas Test. Baker's effort may still end in defeat. But defeats can reveal a cricketer, and on a merciless Monday England learned that their youngest quick does not shrink when the day turns against him. He asks for the ball again.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "As England toiled on day three of the second Test against South Africa, Sonny Baker showed he can handle the heat, writes Stephan Shemilt.",
+        "森圖里昂的影子越拉越長時，英格蘭守備員已經在場上追了整整一天的比分。南非在第二場測試賽第三天結束時，第二局打到405分、失去9個三柱門，領先擴大到385分。但這一天最鮮明的畫面不是一記邊界球，而是索尼・貝克一次又一次走回助跑起點，像比賽才剛開始那樣衝向投球線。",
+        "## 跨過午休的十局",
+        "貝克只有23歲，這也只是他生涯第三場測試賽，英格蘭卻把他當成資深投手在使用。他有一段投球橫跨午休前後，整整十局；第三天全隊只有奧利・羅賓森投得比他更多。身為快速投球群裡最年輕的一員，他被叫上場的次數甚至多過阿特金森與阿徹，最後22局失98分、拿下2個三柱門。單看數字並不便宜，但當貝丁厄姆一人攻下182分、南非整天不停累積分數時，這組數據其實低估了他製造壓力的程度。",
+        "最有說服力的是球速。貝克午休後五局的平均球速來到每小時87.8英里，比午休前五局還快；直到傍晚雲層聚攏，他才有一段投球的平均速度跌破83英里。測試賽的快速投手通常是逐漸衰減的故事：投球段變短、落點變保守、隊長開始保護疲憊的雙腿。貝克卻反著走，這也是他的這一天不只是「耐力好」而已的原因。",
+        "## 先解決巴武馬，再送走182分的人",
+        "他的第一個三柱門還附帶一段小插曲。午休前，貝克飛身撲接南非隊長巴武馬打回來的球，原以為是投手自接出局，重播卻判定球曾擦過地面。換成別人，這股懊惱可能會跟著帶進下午；貝克卻在復賽後不久就讓巴武馬打出邊緣球被接殺，拆掉那段把南非帶到午休時200分失2門、領先180分的合作。",
+        "之後他又解決了整局的核心人物。貝丁厄姆以218球攻下182分，包含30記四分球，是個人測試賽生涯最高分，也把英格蘭第一局267分對247分的那點領先徹底沖走。在第二顆新球到期之前，貝克用舊球引出他的邊緣球，由守門員喬丹・考克斯接下。接近收尾時他依然帶著火氣：揚森被一記約克球擊中後需要治療，排在第十一棒的派特森更被短球放倒在地。",
+        "## 薩默塞特早就看見的東西",
+        "助理教練特雷斯科西克最早在薩默塞特接觸貝克，他對這名年輕投手的評價一直圍繞兩點：新球會擺動，而且苦日子裡他不會停下來。第三天考驗的正是後者。被踩壞的落腳處把貝克逼到投球區更外側，出手角度因此改變，反而屢屢讓巴武馬難受。這是被場地逼出來的調整，但他看懂了它的價值，順勢用下去，而不是跟場地硬碰硬。",
+        "這種適應力會影響接下來的選人。英格蘭週一把旋轉投手傑克・利奇加入名單，強烈暗示開普敦紐蘭茲那場很可能成為系列賽決勝戰的比賽會派上旋轉投手，快速投球群就得有人讓位。過去貝克或許是最容易被犧牲的那個，但在森圖里昂之後，要把扛起最重工作量的人拿掉，已經是難得多的決定。",
+        "這些都改變不了英格蘭的處境。就算最後一個三柱門立刻倒下，他們仍需要至少386分，遠超這座球場的第四局追分紀錄。貝克的努力最後仍可能以敗仗收場。但敗仗也能看清一個球員：在這個毫不留情的週一，英格蘭確認了他們最年輕的快速投手不會在局勢逆風時縮起來。他只會再把球要回來。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "As England toiled on day three of the second Test against South Africa, Sonny Baker showed he can handle the heat, writes Stephan Shemilt.",
+        "森图里昂的影子越拉越长时，英格兰守备员已经在场上追了整整一天的比分。南非在第二场测试赛第三天结束时，第二局打到405分、失去9个三柱门，领先扩大到385分。但这一天最鲜明的画面不是一记边界球，而是索尼·贝克一次又一次走回助跑起点，像比赛才刚开始那样冲向投球线。",
+        "## 跨过午休的十局",
+        "贝克只有23岁，这也只是他生涯第三场测试赛，英格兰却把他当成资深投手在使用。他有一段投球横跨午休前后，整整十局；第三天全队只有奥利·罗宾森投得比他更多。身为快速投球群里最年轻的一员，他被叫上场的次数甚至多过阿特金森与阿彻，最后22局失98分、拿下2个三柱门。单看数字并不便宜，但当贝丁厄姆一人攻下182分、南非整天不停累积分数时，这组数据其实低估了他制造压力的程度。",
+        "最有说服力的是球速。贝克午休后五局的平均球速来到每小时87.8英里，比午休前五局还快；直到傍晚云层聚拢，他才有一段投球的平均速度跌破83英里。测试赛的快速投手通常是逐渐衰减的故事：投球段变短、落点变保守、队长开始保护疲惫的双腿。贝克却反着走，这也是他的这一天不只是“耐力好”而已的原因。",
+        "## 先解决巴武马，再送走182分的人",
+        "他的第一个三柱门还附带一段小插曲。午休前，贝克飞身扑接南非队长巴武马打回来的球，原以为是投手自接出局，重播却判定球曾擦过地面。换成别人，这股懊恼可能会跟着带进下午；贝克却在复赛后不久就让巴武马打出边缘球被接杀，拆掉那段把南非带到午休时200分失2门、领先180分的合作。",
+        "之后他又解决了整局的核心人物。贝丁厄姆以218球攻下182分，包含30记四分球，是个人测试赛生涯最高分，也把英格兰第一局267分对247分的那点领先彻底冲走。在第二颗新球到期之前，贝克用旧球引出他的边缘球，由守门员乔丹·考克斯接下。接近收尾时他依然带着火气：扬森被一记约克球击中后需要治疗，排在第十一棒的派特森更被短球放倒在地。",
+        "## 萨默塞特早就看见的东西",
+        "助理教练特雷斯科西克最早在萨默塞特接触贝克，他对这名年轻投手的评价一直围绕两点：新球会摆动，而且苦日子里他不会停下来。第三天考验的正是后者。被踩坏的落脚处把贝克逼到投球区更外侧，出手角度因此改变，反而屡屡让巴武马难受。这是被场地逼出来的调整，但他看懂了它的价值，顺势用下去，而不是跟场地硬碰硬。",
+        "这种适应力会影响接下来的选人。英格兰周一把旋转投手杰克·利奇加入名单，强烈暗示开普敦纽兰兹那场很可能成为系列赛决胜战的比赛会派上旋转投手，快速投球群就得有人让位。过去贝克或许是最容易被牺牲的那个，但在森图里昂之后，要把扛起最重工作量的人拿掉，已经是难得多的决定。",
+        "这些都改变不了英格兰的处境。就算最后一个三柱门立刻倒下，他们仍需要至少386分，远超这座球场的第四局追分纪录。贝克的努力最后仍可能以败仗收场。但败仗也能看清一个球员：在这个毫不留情的周一，英格兰确认了他们最年轻的快速投手不会在局势逆风时缩起来。他只会再把球要回来。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/31723742/"
   },
   {
     "slug": "second-seed-van-veen-out-after-superb-gurney-comeback",
@@ -830,9 +861,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-28",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/7594190/pexels-photo-7594190.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/33654802/pexels-photo-33654802.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o",
     "sourceName": "BBC Sport",
@@ -841,8 +872,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Second seed Van Veen out after superb Gurney comeback",
-      "zh-TW": "Second seed Van Veen out after superb Gurney comeback",
-      "zh-CN": "Second seed Van Veen out after superb Gurney comeback"
+      "zh-TW": "1比3落後連拿三盤：葛尼把第二種子范芬送出世錦賽",
+      "zh-CN": "1比3落后连拿三盘：格尼把第二种子范芬送出世锦赛"
     },
     "kicker": {
       "en": "LATEST",
@@ -850,24 +881,61 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Second seed Gian van Veen is out of the PDC World Championship after a stunning comeback by 31st seed Daryl Gurney.",
-      "zh-TW": "Second seed Gian van Veen is out of the PDC World Championship after a stunning comeback by 31st seed Daryl Gurney.",
-      "zh-CN": "Second seed Gian van Veen is out of the PDC World Championship after a stunning comeback by 31st seed Daryl Gurney."
+      "en": "Daryl Gurney won nine of the last ten legs to beat Gian van Veen 4-3 at Alexandra Palace and reach the World Championship last 16.",
+      "zh-TW": "達里爾・葛尼在亞歷山德拉宮贏下最後十局中的九局，以4比3逆轉吉安・范芬，挺進世界飛鏢錦標賽16強。",
+      "zh-CN": "达里尔·格尼在亚历山德拉宫赢下最后十局中的九局，以4比3逆转吉安·范芬，挺进世界飞镖锦标赛16强。"
     },
     "body": {
       "en": [
-        "Second seed Gian van Veen is out of the PDC World Championship after a stunning comeback by 31st seed Daryl Gurney.",
+        "The second seed is out. Gian van Veen, last season's runner-up and a player who had not dropped a set in this World Championship, led Daryl Gurney 3-1 at Alexandra Palace on Monday night and still lost 4-3. The 31st seed won nine of the final ten legs, a run so abrupt it felt less like a comeback than a takeover.",
+        "## A 3-1 lead that never looked safe",
+        "Gurney took a scrappy opening set 3-1, the first set Van Veen had lost after straight-sets wins over Fred Krueger and Henry Coates. The Dutchman responded like a favourite: 3-1 in the second, a clean sweep in the third, then a 110 checkout to close the fourth and move within one set of the last 16.",
+        "Underneath, the warning signs were there. Gurney had taken out 161 on the bull in that fourth set, keeping him close even as he lost it. Van Veen was scoring heavily — he would finish with nine 180s to Gurney's two — but his doubling was unreliable at the moments that decide sets. That split between scoring and finishing became the whole story of the night.",
+        "## 164 on the bull, and the match flipped",
+        "Gurney trimmed the deficit by taking the fifth set 3-1, then produced the shot of the match in the sixth: a 164 checkout on the bull to break throw, on his way to a 3-0 set that levelled the contest at 3-3. In set play, momentum is not an abstraction: one more bad set would end Van Veen's tournament, while Gurney had nothing left to protect.",
+        "Van Veen never recovered his finishing. He ended having hit only 11 of 39 attempts at a double, a 28.21 per cent checkout rate against Gurney's 41.18. The averages, 94.83 against 96.36, showed this was no rout — just a match decided in the pressure legs. In the decider Gurney broke immediately with a 104 checkout, held, then sealed the upset with a 110 finish, the same number Van Veen had used to go 3-1 up.",
+        "## What the numbers say about the upset",
+        "A pattern is forming around Gurney, too. In the second round he came from two sets down to beat Mensur Suljovic 3-2. A player who has survived that once carries a different belief into the next crisis, and at 3-1 down against the world number two, he played like someone who had rehearsed the situation.",
+        "A pattern is forming around Gurney, too. In the second round he had already come from two sets down to beat Mensur Suljovic 3-2. A player who has survived that once in a tournament carries a different belief into the next crisis, and at 3-1 down against the world number two, he played like someone who had rehearsed the situation.",
+        "## Anderson is no soft landing",
+        "The reward is a last-16 meeting on Wednesday with Gary Anderson, the two-time world champion who beat Justin Hood 4-1 earlier on Monday, reeling off 12 straight legs after losing the opening set. It is Gurney's first appearance in the fourth round since 2024, against an opponent in ruthless form.",
+        "But that is Wednesday's problem. Monday belonged to a 31st seed who refused to accept the script at 3-1 down, and to a favourite who learned how quickly a World Championship can turn when the doubles stop going in. Van Veen leaves in the third round, beaten not over the whole match, but in ten legs that Gurney owned completely.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Second seed Gian van Veen is out of the PDC World Championship after a stunning comeback by 31st seed Daryl Gurney.",
+        "第二種子出局了。上一屆亞軍吉安・范芬在本屆世界飛鏢錦標賽原本一盤未失，週一晚在亞歷山德拉宮一度以3比1領先達里爾・葛尼，最後卻以3比4落敗。第31種子葛尼贏下最後十局中的九局，收尾的氣勢之猛，讓這場比賽看起來不像逆轉，更像直接接管。",
+        "## 3比1領先，卻從沒真正安全",
+        "葛尼先以3比1拿下有些混亂的第一盤，這是范芬繼直落三盤擊敗克魯格與科茨之後，本屆輸掉的第一盤。荷蘭人隨即打出熱門選手該有的回應：第二盤3比1、第三盤橫掃，第四盤再以110分結鏢收下，3比1領先，距離16強只差一盤。只看比分，局面似乎已經回到他手裡。",
+        "但底下的警訊早就出現。葛尼在第四盤曾以紅心完成161分結鏢，就算輸掉那一盤，也始終咬在附近。范芬的得分火力很兇，全場投出9次180分，葛尼只有2次；問題是決定盤數走向的關鍵時刻，他的雙倍區命中並不穩定。得分與結鏢之間的落差，最後成了整晚的主軸。",
+        "## 紅心164分，比賽就此翻面",
+        "葛尼先以3比1拿下第五盤縮小差距，接著在第六盤投出全場最關鍵的一鏢：以紅心完成164分結鏢破發，並以3比0橫掃該盤，把總比分追成3比3。在盤制比賽裡，氣勢不是抽象的東西。剛被破發又被橫掃的人走回台前時很清楚，再輸一盤就回家；他的對手卻已經沒有什麼好守的。",
+        "范芬的結鏢手感再也沒有回來。全場他39次瞄準雙倍區只命中11次，結鏢率28.21%，葛尼則是41.18%。平均分同樣說明問題，94.83對96.36：差距小到證明這不是一場屠殺，又大到看得出誰處理好了壓力局。決勝盤葛尼立刻以104分結鏢破發，守住發鏢局後再以110分收尾——正是范芬先前拿來取得3比1領先的那個數字。",
+        "## 數據怎麼解釋這場冷門",
+        "這不是熱門選手單純手軟。范芬的9次180分證明他的得分能力長時間都在，消失的是每一局的最後一鏢。葛尼剛好相反，他把最大的結鏢都留給破發時刻：161分續命、164分追平、104分搶下決勝盤主導權。在七盤四勝的比賽裡，這些鏢的重量是雙倍的，而這位北愛爾蘭選手幾乎全部投進了。",
+        "葛尼身上也正在形成一種模式。第二輪他就曾在落後兩盤的情況下以3比2逆轉蘇爾約維奇。在同一屆賽事裡死裡逃生過一次的選手，下一次危機來臨時心態完全不同；當他以1比3落後給世界第二時，打法看起來不像在祈禱奇蹟，倒像早就排練過這個場面。",
+        "## 下一站安德森，沒有輕鬆的獎勵",
+        "他的獎勵是週三16強戰對上兩屆世界冠軍蓋瑞・安德森。安德森週一稍早以4比1擊敗賈斯汀・胡德，輸掉第一盤後連拿12局，狀態冷酷。這是葛尼自2024年以來第一次打進第四輪，而對手正處於最不留情的狀態。",
+        "但那是週三的問題。週一屬於一位在1比3落後時拒絕接受劇本的第31種子，也屬於一位熱門選手——他學到的是，當雙倍區不再進鏢，世錦賽的風向可以在十局之內徹底改變。范芬來到倫敦時是被看好挑戰冠軍的人，離開時卻停在第三輪；他不是整場被壓制，而是在葛尼完全掌控的那十局裡輸掉了比賽。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Second seed Gian van Veen is out of the PDC World Championship after a stunning comeback by 31st seed Daryl Gurney.",
+        "第二种子出局了。上一届亚军吉安·范芬在本届世界飞镖锦标赛原本一盘未失，周一晚在亚历山德拉宫一度以3比1领先达里尔·格尼，最后却以3比4落败。第31种子格尼赢下最后十局中的九局，收尾的气势之猛，让这场比赛看起来不像逆转，更像直接接管。",
+        "## 3比1领先，却从没真正安全",
+        "格尼先以3比1拿下有些混乱的第一盘，这是范芬继直落三盘击败克鲁格与科茨之后，本届输掉的第一盘。荷兰人随即打出热门选手该有的回应：第二盘3比1、第三盘横扫，第四盘再以110分结镖收下，3比1领先，距离16强只差一盘。只看比分，局面似乎已经回到他手里。",
+        "但底下的警讯早就出现。格尼在第四盘曾以红心完成161分结镖，就算输掉那一盘，也始终咬在附近。范芬的得分火力很凶，全场投出9次180分，格尼只有2次；问题是决定盘数走向的关键时刻，他的双倍区命中并不稳定。得分与结镖之间的落差，最后成了整晚的主轴。",
+        "## 红心164分，比赛就此翻面",
+        "格尼先以3比1拿下第五盘缩小差距，接着在第六盘投出全场最关键的一镖：以红心完成164分结镖破发，并以3比0横扫该盘，把总比分追成3比3。在盘制比赛里，气势不是抽象的东西。刚被破发又被横扫的人走回台前时很清楚，再输一盘就回家；他的对手却已经没有什么好守的。",
+        "范芬的结镖手感再也没有回来。全场他39次瞄准双倍区只命中11次，结镖率28.21%，格尼则是41.18%。平均分同样说明问题，94.83对96.36：差距小到证明这不是一场屠杀，又大到看得出谁处理好了压力局。决胜盘格尼立刻以104分结镖破发，守住发镖局后再以110分收尾——正是范芬先前拿来取得3比1领先的那个数字。",
+        "## 数据怎么解释这场冷门",
+        "这不是热门选手单纯手软。范芬的9次180分证明他的得分能力长时间都在，消失的是每一局的最后一镖。格尼刚好相反，他把最大的结镖都留给破发时刻：161分续命、164分追平、104分抢下决胜盘主导权。在七盘四胜的比赛里，这些镖的重量是双倍的，而这位北爱尔兰选手几乎全部投进了。",
+        "格尼身上也正在形成一种模式。第二轮他就曾在落后两盘的情况下以3比2逆转苏尔约维奇。在同一届赛事里死里逃生过一次的选手，下一次危机来临时心态完全不同；当他以1比3落后给世界第二时，打法看起来不像在祈祷奇迹，倒像早就排练过这个场面。",
+        "## 下一站安德森，没有轻松的奖励",
+        "他的奖励是周三16强战对上两届世界冠军加里·安德森。安德森周一稍早以4比1击败贾斯汀·胡德，输掉第一盘后连拿12局，状态冷酷。这是格尼自2024年以来第一次打进第四轮，而对手正处于最不留情的状态。",
+        "但那是周三的问题。周一属于一位在1比3落后时拒绝接受剧本的第31种子，也属于一位热门选手——他学到的是，当双倍区不再进镖，世锦赛的风向可以在十局之内彻底改变。范芬来到伦敦时是被看好挑战冠军的人，离开时却停在第三轮；他不是整场被压制，而是在格尼完全掌控的那十局里输掉了比赛。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/33654802/"
   },
   {
     "slug": "horner-in-the-running-to-be-ferrari-team-boss",
@@ -875,9 +943,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-28",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/5900186/pexels-photo-5900186.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/13857977/pexels-photo-13857977.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/formula1/articles/cqd00j2734pxo",
     "sourceName": "BBC Sport",
@@ -886,8 +954,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Horner in the running to be Ferrari team boss",
-      "zh-TW": "Horner in the running to be Ferrari team boss",
-      "zh-CN": "Horner in the running to be Ferrari team boss"
+      "zh-CN": "红牛功勋掌舵法拉利？霍纳成领队空缺热门人选",
+      "zh-TW": "紅牛功勳掌舵法拉利？霍納成領隊空缺熱門人選"
     },
     "kicker": {
       "en": "LATEST",
@@ -895,24 +963,52 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Ferrari approach Red Bull Racing's former team principal Christian Horner about their vacant role.",
-      "zh-TW": "Ferrari approach Red Bull Racing's former team principal Christian Horner about their vacant role.",
-      "zh-CN": "Ferrari approach Red Bull Racing's former team principal Christian Horner about their vacant role."
+      "en": "Ferrari have approached former Red Bull principal Christian Horner about the vacant team boss role, but control, reporting lines and contract terms remain unresolved.",
+      "zh-CN": "法拉利已接触红牛前领队克里斯蒂安·霍纳，邀他考虑接掌车队；只是权力范围、汇报层级与合同条件，仍是谈判桌上最难跨过的门槛。",
+      "zh-TW": "法拉利已接觸紅牛前領隊克里斯蒂安・霍納，邀他考慮接掌車隊；只是權力範圍、匯報層級與合約條件，仍是談判桌上最難跨過的門檻。"
     },
     "body": {
       "en": [
-        "Ferrari approach Red Bull Racing's former team principal Christian Horner about their vacant role.",
+        "Could the man who built Red Bull into a dynasty really end up running Ferrari? Ferrari have approached Christian Horner about their vacant team principal role, and the 53-year-old is interested in returning to Formula 1 — but only if the job comes with the level of control he believes it requires. No agreement has been reached, and the sticking points say as much about Ferrari as they do about Horner.",
+        "## A vacancy Vasseur left behind",
+        "Ferrari have been without a permanent team principal since Fred Vasseur resigned on 14 December, eight days after the season finale in Abu Dhabi, citing personal reasons. Chief executive Benedetto Vigna has taken interim charge while the team weighs internal and external candidates. With the 2027 car due on 17 February and the season starting in March, an appointment by early February is the practical deadline.",
+        "Vasseur's four seasons frame the challenge. Ferrari finished second in the constructors' championship in 2026 with 545 points, yet that was 191 points behind champions Mercedes, with only two wins — Lewis Hamilton in Barcelona and Charles Leclerc at Silverstone. Second place flattered a team that faded late in the year. Ferrari have not won a constructors' title since 2008 or a drivers' crown since Kimi Raikkonen in 2007, so whoever arrives inherits expectation first and patience second.",
+        "## Why Horner, and why now",
+        "Horner's appeal is obvious on paper. He ran Red Bull from its first season in 2005 until he was sacked in July 2025, overseeing eight drivers' championships and six constructors' titles across the Sebastian Vettel and Max Verstappen eras. Other linked names — Antonello Coletta, Jerome d'Ambrosio, Massimo Rivola — carry nothing close to that record. Chairman John Elkann is understood to be seriously considering Horner, with vice-chairman Piero Ferrari supportive.",
+        "That fit is the heart of the talks. Ferrari's structure has the team principal reporting to Vigna, with Elkann in overall charge. Horner is pushing to report directly to Elkann, bypassing the corporate side altogether — the kind of autonomy he accumulated at Red Bull. Vigna is understood to oppose the appointment, so the reporting line decides whose authority Horner would answer to when racing meets company politics.",
+        "## Money is not the main argument",
+        "Salary, notably, is not described as the major obstacle. Horner would take a cut from the roughly £8 million he earned at Red Bull, with Ferrari considering a package in the region of £5 million to £6.7 million plus a significant bonus for delivering a first world championship in 20 years. Contract length is also open. The pattern is telling: both sides can price the job, but they have not yet agreed on what the job is.",
+        "Ferrari need a leader who can close a 191-point gap and manage Hamilton and Leclerc without internal friction. Horner offers the track record and the hard edge, but he also arrives with a demand for control that Ferrari's leadership has historically been reluctant to grant any one person. If Elkann decides the drought justifies that gamble, Maranello gets its most consequential appointment in years. If not, safer options await — and February approaches.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/formula1/articles/cqd00j2734pxo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Ferrari approach Red Bull Racing's former team principal Christian Horner about their vacant role.",
+        "把紅牛打造成王朝的那個人，真的可能轉身去掌舵法拉利嗎？這個曾經難以想像的畫面，如今已是進行中的談判。法拉利已接觸克里斯蒂安・霍納，探詢他接任車隊領隊空缺的意願；這位五十三歲的英國人也確實想重返一級方程式，前提是這個職位必須附帶他認為必要的掌控權。雙方尚未達成協議，而卡關的環節，透露的不只是霍納的條件，更是法拉利自身的權力結構。",
+        "## 瓦瑟爾留下的空缺",
+        "自從弗雷德・瓦瑟爾在十二月十四日、也就是阿布達比收官戰八天後以個人理由請辭，法拉利便沒有正式領隊，暫由執行長貝內德托・維尼亞代理，車隊同時評估內部與外部人選。時間壓力不至於迫在眉睫，卻也沒有多少揮霍空間：二○二七年新車預定二月十七日亮相，新賽季三月開跑，法拉利不可能帶著領隊懸缺進入新球季，實務上最遲二月初就得定案。",
+        "瓦瑟爾四年的成績，正是繼任者要面對的現實。法拉利二○二六年以五百四十五分拿下車隊年度第二，卻落後冠軍梅賽德斯一百九十一分，全季僅有兩勝，分別是路易斯・漢米爾頓在巴塞隆納、夏爾・勒克萊爾在銀石奪下。換句話說，第二名多少掩蓋了車隊下半季逐漸掉隊的事實。法拉利上一次車隊冠軍已是二○○八年，車手冠軍更要回溯到二○○七年的基米・萊科寧，誰接手，迎接他的先是期待，其次才是耐心。",
+        "## 為何是霍納，為何是現在",
+        "霍納的吸引力寫在履歷上。他從二○○五年紅牛首個賽季一路掌舵，直到二○二五年七月被解職，期間帶隊拿下八座車手冠軍與六座車隊冠軍，橫跨塞巴斯蒂安・維特爾與馬克斯・維斯塔潘兩個時代。其他被點名的人選——耐力賽部門主管安東內洛・科萊塔、副領隊傑羅姆・德安布羅西奧、前體育總監馬西莫・里沃拉——資歷都難以相比。主席約翰・埃爾坎認真考慮霍納，副主席皮耶羅・法拉利也表態支持，即便高層對他能否融入法拉利體系仍有保留。",
+        "而「融入」正是談判核心。法拉利現行架構下，領隊向維尼亞匯報，埃爾坎總攬全局；霍納卻希望直接向埃爾坎負責，繞過企業端，正是他在紅牛逐步累積的那種自主權。維尼亞據傳反對這項任命，讓匯報層級不再只是組織圖上的線條：當賽事決策與公司政治正面衝突時，霍納究竟要向誰交代，將決定他真正的權限邊界。",
+        "## 薪水反而不是主要爭點",
+        "值得注意的是，薪資並非主要障礙。霍納勢必得接受減薪，低於他在紅牛約八百萬英鎊的年薪，法拉利考慮的方案約在五百萬至六百七十萬英鎊之間，外加若能終結二十年冠軍荒的豐厚獎金。合約年限同樣未定，討論中的選項包括先簽較短的初始約、再附延長機制。這個格局很說明問題：雙方都算得出這份工作的價碼，卻還沒談妥這份工作究竟是什麼。",
+        "所以，這不只是一個大名鼎鼎的名字填補空缺。法拉利需要一位能縮小一百九十一分差距、同時駕馭漢米爾頓與勒克萊爾兩位明星車手的領袖，避免賽季在內耗中瓦解。霍納帶來冠軍資歷與強硬作風，卻也要求法拉利高層歷來不願交給任何單一個人的控制權。若埃爾坎認為冠軍荒值得這場豪賭，馬拉內羅將迎來多年來最具份量的一次任命；若否，搜尋只能回到更安全、卻也更平凡的名單，而時鐘正一格格走向二月。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/formula1/articles/cqd00j2734pxo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Ferrari approach Red Bull Racing's former team principal Christian Horner about their vacant role.",
+        "把红牛打造成王朝的那个人，真的可能转身去掌舵法拉利吗？这个曾经难以想象的画面，如今已是进行中的谈判。法拉利已接触克里斯蒂安·霍纳，探询他接任车队领队空缺的意愿；这位五十三岁的英国人也确实想重返一级方程式，前提是这个职位必须附带他认为必要的掌控权。双方尚未达成协议，而卡关的环节，透露的不只是霍纳的条件，更是法拉利自身的权力结构。",
+        "## 瓦塞尔留下的空缺",
+        "自从弗雷德·瓦塞尔在十二月十四日、也就是阿布扎比收官战八天后以个人理由辞职，法拉利便没有正式领队，暂由首席执行官贝内德托·维尼亚代理，车队同时评估内部与外部人选。时间压力不至于迫在眉睫，却也没有多少挥霍空间：二零二七年新车预定二月十七日亮相，新赛季三月开跑，法拉利不可能带着领队悬缺进入新赛季，实务上最迟二月初就得定案。",
+        "瓦塞尔四年的成绩，正是继任者要面对的现实。法拉利二零二六年以五百四十五分拿下车队年度第二，却落后冠军梅赛德斯一百九十一分，全季仅有两胜，分别是刘易斯·汉密尔顿在巴塞罗那、夏尔·勒克莱尔在银石夺下。换句话说，第二名多少掩盖了车队下半赛季逐渐掉队的事实。法拉利上一次车队冠军已是二零零八年，车手冠军更要回溯到二零零七年的基米·莱科宁，谁接手，迎接他的先是期待，其次才是耐心。",
+        "## 为何是霍纳，为何是现在",
+        "霍纳的吸引力写在履历上。他从二零零五年红牛首个赛季一路掌舵，直到二零二五年七月被解职，期间带队拿下八座车手冠军与六座车队冠军，横跨塞巴斯蒂安·维特尔与马克斯·维斯塔潘两个时代。其他被点名的人选——耐力赛部门主管安东内洛·科莱塔、副领队杰罗姆·德安布罗西奥、前体育总监马西莫·里沃拉——资历都难以相比。主席约翰·埃尔坎认真考虑霍纳，副主席皮耶罗·法拉利也表态支持，即便高层对他能否融入法拉利体系仍有保留。",
+        "而“融入”正是谈判核心。法拉利现行架构下，领队向维尼亚汇报，埃尔坎总揽全局；霍纳却希望直接向埃尔坎负责，绕过企业端，正是他在红牛逐步累积的那种自主权。维尼亚据传反对这项任命，让汇报层级不再只是组织图上的线条：当赛事决策与公司政治正面冲突时，霍纳究竟要向谁交代，将决定他真正的权限边界。",
+        "## 薪水反而不是主要争点",
+        "值得注意的是，薪资并非主要障碍。霍纳势必得接受降薪，低于他在红牛约八百万英镑的年薪，法拉利考虑的方案约在五百万至六百七十万英镑之间，外加若能终结二十年冠军荒的丰厚奖金。合同年限同样未定，讨论中的选项包括先签较短的初始合同、再附延长机制。这个格局很说明问题：双方都算得出这份工作的价码，却还没谈妥这份工作究竟是什么。",
+        "所以，这不只是一个大名鼎鼎的名字填补空缺。法拉利需要一位能缩小一百九十一分差距、同时驾驭汉密尔顿与勒克莱尔两位明星车手的领袖，避免赛季在内耗中瓦解。霍纳带来冠军资历与强硬作风，却也要求法拉利高层历来不愿交给任何单一个人的控制权。若埃尔坎认为冠军荒值得这场豪赌，马拉内罗将迎来多年来最具分量的一次任命；若否，搜寻只能回到更安全、却也更平凡的名单，而时钟正一格格走向二月。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/formula1/articles/cqd00j2734pxo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/13857977/"
   },
   {
     "slug": "commshub-helps-an-igaming-operator-save-12k-a-month-on-player-verifi",
@@ -920,9 +1016,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-28",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/8412720/pexels-photo-8412720.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/4921407/pexels-photo-4921407.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://focusgn.com/commshub-helps-an-igaming-operator-save-12k-a-month-on-player-verification",
     "sourceName": "Focus Gaming News",
@@ -931,8 +1027,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "CommsHub helps an iGaming operator save $12K a month on player verification",
-      "zh-TW": "CommsHub helps an iGaming operator save $12K a month on player verification",
-      "zh-CN": "CommsHub helps an iGaming operator save $12K a month on player verification"
+      "zh-CN": "每月省下1.2万美元：玩家电话验证改走闪呼",
+      "zh-TW": "每月省下1.2萬美元：玩家電話驗證改走閃電來電"
     },
     "kicker": {
       "en": "LATEST",
@@ -940,24 +1036,52 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "CommsHub, a single platform for SMS, messengers and flash calls, has shared a new case study. An iGaming operator cut its player verification costs by $12,000 a month without a drop in conversion rates. Press release.- The operator has players in more than 20...",
-      "zh-TW": "CommsHub, a single platform for SMS, messengers and flash calls, has shared a new case study. An iGaming operator cut its player verification costs by $12,000 a month without a drop in conversion rates. Press release.- The operator has players in more than 20...",
-      "zh-CN": "CommsHub, a single platform for SMS, messengers and flash calls, has shared a new case study. An iGaming operator cut its player verification costs by $12,000 a month without a drop in conversion rates. Press release.- The operator has players in more than 20..."
+      "en": "An operator with players in more than 20 countries cut phone-verification spending by $12,000 a month by routing checks market by market, rather than sending every code by SMS.",
+      "zh-CN": "一家玩家分布二十多国的运营商，不再把所有验证码都交给短信，改按市场逐一挑选通道，每月省下一万二千美元，转化率据称未受影响。",
+      "zh-TW": "一家玩家分布二十多國的營運商，不再把所有驗證碼都交給簡訊，改依市場逐一挑選通道，每月省下一萬二千美元，轉換率據稱未受影響。"
     },
     "body": {
       "en": [
-        "CommsHub, a single platform for SMS, messengers and flash calls, has shared a new case study. An iGaming operator cut its player verification costs by $12,000 a month without a drop in conversion rates. Press release.- The operator has players in more than 20 countries and previously relied on SMS alone to verify phone numbers....",
+        "Twelve thousand dollars a month is a lot to pay for phone numbers. That is the saving one iGaming operator says it found in player verification, without conversion rates falling, after it stopped sending every check by SMS. The operator, whose players span more than 20 countries, had relied on text messages alone to verify phone numbers. The case, shared by CommsHub, shows a cost most players never see — and how much of it is routing, not technology.",
+        "## Where the SMS bill piles up",
+        "In many of the operator's markets, a single SMS costs $0.22 to $0.25. That sounds trivial until volume and failed deliveries enter: when a code does not arrive, some players request another, multiplying the charge, while others abandon sign-up. The operator was therefore paying twice for the same weakness — once for extra messages, and again in lost registrations. Across 20-plus countries, that compounds into five figures a month.",
+        "Flash calls attack that arithmetic differently: the check runs through an incoming call, which the player confirms against the number shown. In some regions, an SMS can cost up to ten times as much as a flash call, so the saving does not depend on squeezing a few percent from a supplier; it comes from using a fundamentally cheaper channel where local pricing allows it.",
+        "## Routing by market, not by habit",
+        "The interesting part of the case is that SMS was not abolished. Channels were chosen market by market, weighing price against delivery quality: flash calls where they are cheaper and arrive reliably, SMS where it performs better, and SMS again as an automatic fallback if a flash call fails. That matters because verification sits at the worst place for failure — the moment a new player decides whether to finish registering.",
+        "The numbers given are stark. The operator spent $6,000 on flash calls for a volume of checks that would have cost an estimated $18,000 by SMS, a $12,000 monthly difference that annualises to $144,000. Conversion, the vendor says, did not drop. The lesson: compare each channel's price and delivery, country by country, before buying anything new.",
+        "## A vendor case, read with care",
+        "Some caution is due. This is a single, unnamed operator in a case study published by the company selling the platform; there is no registration volume, no baseline conversion rate, and the $18,000 comparison is an estimate of what the same volume would have cost, not an audited before-and-after bill. Messaging apps feature in the platform pitch but not in the savings figures, which rest entirely on flash calls against SMS. Where SMS is already cheap, expect no such ratio.",
+        "Still, phone verification is a step players tolerate rather than value; paying premium prices everywhere by default is habit, not strategy. The operators most likely to benefit are those spread across many countries, where price gaps between channels are widest. Whether the saving is $12,000 a month or a fraction of it, the audit itself — channel by channel, country by country — is the part worth copying.",
         "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/commshub-helps-an-igaming-operator-save-12k-a-month-on-player-verification\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
       ],
       "zh-TW": [
-        "CommsHub, a single platform for SMS, messengers and flash calls, has shared a new case study. An iGaming operator cut its player verification costs by $12,000 a month without a drop in conversion rates. Press release.- The operator has players in more than 20 countries and previously relied on SMS alone to verify phone numbers....",
+        "每月一萬二千美元，只為了確認玩家的電話號碼，這筆錢花得並不小。一家線上博弈營運商表示，它在玩家驗證上省下了這個數目，而且轉換率沒有下滑，方法是不再把每一次驗證都交給簡訊。這家營運商的玩家分布在二十多個國家，過去只靠簡訊驗證電話號碼。這個由整合簡訊、通訊軟體與閃電來電的平台 CommsHub 分享的案例，讓人看見一筆玩家從未察覺的成本，也看見其中有多少其實源於通道選擇，而非技術本身。",
+        "## 簡訊帳單是怎麼堆起來的",
+        "在該營運商的許多市場，一則簡訊要價零點二二至零點二五美元。單看金額微不足道，但把註冊量、傳送失敗與重複索取算進來，帳就變了：驗證碼沒收到時，有些玩家會再要一次，費用跟著翻倍，另一些人則乾脆放棄註冊。換句話說，營運商為同一個弱點付了兩次錢——一次是多發的簡訊，一次是流失的註冊。橫跨二十多國之後，每則幾毛錢的單價，累積成每月五位數美元的支出項目。",
+        "閃電來電從另一端拆解這道算術。它不以簡訊傳送驗證碼，而是向玩家手機撥出一通來電，由玩家核對來電顯示的號碼完成驗證。在某些地區，一則簡訊的價格可達閃電來電的十倍，因此省下的錢不是靠向供應商擠出幾個百分點，而是改用本質上更便宜的通道，前提是當地價格結構允許。",
+        "## 依市場選通道，而非依習慣",
+        "這個案例有意思的地方在於，簡訊並沒有被淘汰。通道是逐一市場挑選的，衡量標準是價格與送達品質：在閃電來電較便宜且送達可靠的市場用閃電來電，在簡訊表現較好的市場保留簡訊，閃電來電失敗時再自動由簡訊接手。這種混合設計至關重要，因為驗證正卡在最不能出錯的位置——新玩家決定要不要完成註冊的那一刻。一個更便宜、卻把玩家擋在門外的通道，根本稱不上節省。",
+        "公布的數字相當醒目。該營運商花了六千美元在閃電來電上，完成的驗證量若改用簡訊，估計要一萬八千美元，單月差距一萬二千美元，換算全年達十四萬四千美元。廠商表示，轉換率並未下降。對跨多國經營的營運商而言，真正的啟示在此：第一步不是採購新工具，而是逐國比較每個通道的收費與送達表現，再讓通道分配跟著證據走。",
+        "## 廠商案例，要帶著保留讀",
+        "不過，保留態度仍有必要。這是單一未具名營運商的案例，由販售該平台的公司自行發布；沒有註冊量、沒有轉換率的基準數字，一萬八千美元的對照也是「同等驗證量改用簡訊」的估算，而非經稽核的前後帳單。通訊軟體出現在平台的訴求裡，卻沒有出現在省錢數字中，整筆節省完全來自閃電來電對簡訊的價差。玩家若集中在簡訊本就便宜、或閃電來電送達不穩的市場，不該期待同樣的比例。",
+        "這些保留並不抹去案例的核心。電話驗證是玩家勉為其難接受、而非珍視的例行步驟，在每個市場都預設支付高價簡訊，是一種習慣，不是一種策略。最可能受惠的，是版圖橫跨多國、通道價差最大的營運商。無論省下的是每月一萬二千美元還是其中一小部分，值得複製的其實是那次盤點本身——逐通道、逐國家，把帳算清楚。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/commshub-helps-an-igaming-operator-save-12k-a-month-on-player-verification\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "CommsHub, a single platform for SMS, messengers and flash calls, has shared a new case study. An iGaming operator cut its player verification costs by $12,000 a month without a drop in conversion rates. Press release.- The operator has players in more than 20 countries and previously relied on SMS alone to verify phone numbers....",
+        "每月一万二千美元，只为了确认玩家的电话号码，这笔钱花得并不小。一家在线博彩运营商表示，它在玩家验证上省下了这个数目，而且转化率没有下滑，方法是不再把每一次验证都交给短信。这家运营商的玩家分布在二十多个国家，过去只靠短信验证电话号码。这个由整合短信、即时通讯软件与闪呼的平台 CommsHub 分享的案例，让人看见一笔玩家从未察觉的成本，也看见其中有多少其实源于通道选择，而非技术本身。",
+        "## 短信账单是怎么堆起来的",
+        "在该运营商的许多市场，一条短信要价零点二二至零点二五美元。单看金额微不足道，但把注册量、发送失败与重复索取算进来，账就变了：验证码没收到时，有些玩家会再要一次，费用跟着翻倍，另一些人则干脆放弃注册。换句话说，运营商为同一个弱点付了两次钱——一次是多发的短信，一次是流失的注册。横跨二十多国之后，每条几毛钱的单价，累积成每月五位数美元的支出项目。",
+        "闪呼从另一端拆解这道算术。它不以短信发送验证码，而是向玩家手机拨出一通来电，由玩家核对来电显示的号码完成验证。在某些地区，一条短信的价格可达闪呼的十倍，因此省下的钱不是靠向供应商挤出几个百分点，而是改用本质上更便宜的通道，前提是当地价格结构允许。",
+        "## 按市场选通道，而非按习惯",
+        "这个案例有意思的地方在于，短信并没有被淘汰。通道是逐一市场挑选的，衡量标准是价格与送达质量：在闪呼较便宜且送达可靠的市场用闪呼，在短信表现较好的市场保留短信，闪呼失败时再自动由短信接手。这种混合设计至关重要，因为验证正卡在最不能出错的位置——新玩家决定要不要完成注册的那一刻。一个更便宜、却把玩家挡在门外的通道，根本称不上节省。",
+        "公布的数字相当醒目。该运营商花了六千美元在闪呼上，完成的验证量若改用短信，估计要一万八千美元，单月差距一万二千美元，换算全年达十四万四千美元。厂商表示，转化率并未下降。对跨多国经营的运营商而言，真正的启示在此：第一步不是采购新工具，而是逐国比较每个通道的收费与送达表现，再让通道分配跟着证据走。",
+        "## 厂商案例，要带着保留读",
+        "不过，保留态度仍有必要。这是单一未具名运营商的案例，由销售该平台的公司自行发布；没有注册量、没有转化率的基准数字，一万八千美元的对照也是“同等验证量改用短信”的估算，而非经审计的前后账单。即时通讯软件出现在平台的诉求里，却没有出现在省钱数字中，整笔节省完全来自闪呼对短信的价差。玩家若集中在短信本就便宜、或闪呼送达不稳的市场，不该期待同样的比例。",
+        "这些保留并不抹去案例的核心。电话验证是玩家勉为其难接受、而非珍视的例行步骤，在每个市场都默认支付高价短信，是一种习惯，不是一种策略。最可能受益的，是版图横跨多国、通道价差最大的运营商。无论省下的是每月一万二千美元还是其中一小部分，值得复制的其实是那次盘点本身——逐通道、逐国家，把账算清楚。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/commshub-helps-an-igaming-operator-save-12k-a-month-on-player-verification\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/4921407/"
   },
   {
     "slug": "frogo-launches-standalone-device-fingerprint-powered-by-300-signals",
@@ -965,9 +1089,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-28",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/9072321/pexels-photo-9072321.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/3779434/pexels-photo-3779434.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://focusgn.com/frogo-launches-standalone-device-fingerprint-powered-by-300-signals",
     "sourceName": "Focus Gaming News",
@@ -976,8 +1100,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Frogo launches standalone Device Fingerprint powered by 300+ signals",
-      "zh-TW": "Frogo launches standalone Device Fingerprint powered by 300+ signals",
-      "zh-CN": "Frogo launches standalone Device Fingerprint powered by 300+ signals"
+      "zh-TW": "換帳號、掛 VPN 也難躲？Frogo 把裝置指紋拆出來單賣",
+      "zh-CN": "换账号、挂 VPN 也难躲？Frogo 把设备指纹拆出来单卖"
     },
     "kicker": {
       "en": "LATEST",
@@ -985,24 +1109,55 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "New accounts, different IP addresses, VPNs and altered browser settings can make returning fraudsters look like entirely new players. Even advanced fraud prevention systems can struggle to link these accounts without device-level data. Press release.- To help...",
-      "zh-TW": "New accounts, different IP addresses, VPNs and altered browser settings can make returning fraudsters look like entirely new players. Even advanced fraud prevention systems can struggle to link these accounts without device-level data. Press release.- To help...",
-      "zh-CN": "New accounts, different IP addresses, VPNs and altered browser settings can make returning fraudsters look like entirely new players. Even advanced fraud prevention systems can struggle to link these accounts without device-level data. Press release.- To help..."
+      "en": "Frogo is selling its device fingerprinting as a standalone module, using more than 300 signals to link returning fraudsters who change accounts, IP addresses or browser settings.",
+      "zh-TW": "防詐平台 Frogo 把裝置指紋技術獨立成模組，用 300 多個訊號辨識換帳號、換 IP 或改瀏覽器設定後回來的詐欺玩家。",
+      "zh-CN": "防欺诈平台 Frogo 把设备指纹技术独立成模块，用 300 多个信号识别换账号、换 IP 或改浏览器设置后回来的欺诈玩家。"
     },
     "body": {
       "en": [
-        "New accounts, different IP addresses, VPNs and altered browser settings can make returning fraudsters look like entirely new players. Even advanced fraud prevention systems can struggle to link these accounts without device-level data. Press release.- To help operators address this challenge, fraud prevention platform Frogo has made its Device Fingerprint technology available as a standalone...",
+        "The account is new, the IP address has changed and a VPN is doing the rest. On paper, the person registering looks like a first-time player. In practice, an operator may be looking at someone it has already caught, excluded or watched abuse a bonus — only with the obvious identifiers stripped away. That gap between a fresh account and a familiar device is where Frogo is now selling a narrower product.",
+        "## Three hundred signals, one persistent device ID",
+        "Frogo has made its Device Fingerprint technology available as a standalone module rather than only as part of its wider fraud-prevention platform. Built in-house, it analyses more than 300 signals, spanning device characteristics, network data and behavioural patterns, and combines them into a persistent device ID. The company puts typical response times at 0.5 to 1.5 seconds in its own benchmarks.",
+        "The logic is cumulative. Any single signal may be shared by thousands of legitimate users; the claim is that together they form a pattern stable enough to recognise the same device when account, IP or browser settings change. That could surface multi-accounting, bonus abuse and payment fraud earlier, before a promotional balance is withdrawn.",
+        "## Why selling the fingerprint on its own matters",
+        "The standalone part is commercially interesting too. Fraud tools are often bought as suites, forcing buyers to replace trusted systems or pay for layers they do not need. A lightweight JavaScript integration at registration, deposit and bonus-claim stages adds device checks without rebuilding the risk stack. Frogo offers free tests on a company's own traffic and pitches the module beyond gaming: account takeover in financial services, fake e-commerce registrations and fraudulent advertising conversions.",
+        "Device identity is now a general internet problem: wherever pretending to be new can harvest a reward, the device becomes evidence. Gaming is simply where the incentive is unusually direct — a welcome bonus has cash value, and an excluded player has reason to test the door again.",
+        "## The hard part is not spotting a device, but judging it",
+        "None of this makes a fingerprint a verdict. Households share devices; players replace phones, travel, use VPNs for ordinary privacy or buy second-hand hardware with a history attached. Signals drift as software and connections change. Tune a system aggressively and it flags innocents; tune it cautiously and more abuse gets through.",
+        "That trade-off is where buyers should press hardest. Frogo's announcement gives a signal count and a speed range, but no independently verified false-positive rate, no account of shared-device performance, and no detail on data retention or how a wrongly flagged customer can appeal. Three hundred signals sounds comprehensive; it does not by itself prove accuracy.",
+        "Device fingerprinting will keep spreading because account names are cheap and IP addresses are easy to change. Frogo's move is to unbundle one layer of that defence and sell it to anyone who wants the check without the suite. Whether it earns its place will depend less on the elegance of recognising a returning device than on the discipline of the operator using it: treating the fingerprint as a lead for review, not as automatic proof that the person behind the screen is the fraudster from last time.",
         "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/frogo-launches-standalone-device-fingerprint-powered-by-300-signals\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
       ],
       "zh-TW": [
-        "New accounts, different IP addresses, VPNs and altered browser settings can make returning fraudsters look like entirely new players. Even advanced fraud prevention systems can struggle to link these accounts without device-level data. Press release.- To help operators address this challenge, fraud prevention platform Frogo has made its Device Fingerprint technology available as a standalone...",
+        "帳號是新的，IP 換過了，再掛上 VPN，從資料上看，註冊的人就像第一次上門的玩家。但營運商面對的，可能正是先前已被抓到、被排除，或曾濫用優惠的那個人，只是把最容易辨認的痕跡都洗掉了。Frogo 這次推出的產品，瞄準的就是「新帳號、舊裝置」之間的落差。",
+        "## 三百多個訊號，拼出一個持續存在的裝置編號",
+        "防詐平台 Frogo 把原本的 Device Fingerprint 裝置指紋技術拆出來，成為可單獨購買的模組。這套由內部開發的技術會分析 300 多個訊號，涵蓋裝置特性、網路資料與行為模式，再組合成一個持續存在的裝置 ID。依 Frogo 自己的基準測試，指紋結果通常在 0.5 至 1.5 秒內就能取得。",
+        "它的邏輯不是靠單一線索一錘定音。螢幕設定、網路特徵或操作習慣，任何一項都可能與成千上萬名正常使用者重疊；廠商的主張是，當足夠多的訊號疊在一起，就能形成相對穩定的組合，即使帳號名稱、IP 位址或瀏覽器設定改變，仍有機會認出同一台裝置。對營運商而言，這有助於更早發現多重帳號、優惠濫用與付款詐欺，趕在存款配對或促銷餘額被提走之前攔下。",
+        "## 為什麼「拆出來單賣」本身值得注意",
+        "獨立販售的商業意義不亞於技術本身。防詐工具常以整套方案出售，只缺一層的營運商往往得更換系統，或為不需要的功能付費。Frogo 以輕量 JavaScript 腳本接入，可在註冊、存款與領取優惠時檢查，不必重建風控架構；廠商也開放用自家流量免費測試，並把模組推向金融帳號盜用、電商假註冊與廣告詐欺轉換等場景。",
+        "裝置身分早已是整個網路的共同問題：只要假裝成新人就能領到獎勵，裝置就會變成證據。博弈只是誘因特別直接——迎新優惠有現金價值，被排除的玩家也有理由再敲一次門。",
+        "## 難的不是認出裝置，而是判斷裝置背後的人",
+        "但指紋終究不是判決。家人會共用平板與筆電，伴侶可能用同一台電腦；玩家會換手機、會旅行、會基於一般隱私理由使用 VPN，也可能買到一台帶著前任使用者歷史的二手裝置。軟體更新與連線環境改變時，行為與網路訊號同樣會漂移。系統調得越積極，越能抓到鐵了心回來的人，也越容易誤傷無辜者；調得保守，漏掉的濫用就更多。",
+        "這正是買方最該追問的地方。Frogo 公布了訊號數量與速度，卻沒有經獨立驗證的誤判率、共用裝置下的表現，也未交代資料保留多久、被誤判者如何申訴。300 多個訊號聽起來全面，數量本身卻不證明準確；該問的是這個 ID 多常出錯，出錯時螢幕另一端的人要付出什麼代價。",
+        "帳號名稱太便宜，IP 位址太容易換，裝置指紋只會越來越普及。Frogo 的一步，是把這層防線拆下來，賣給只想要檢查功能、不想買整套方案的人。它能不能站穩，關鍵不在認出舊裝置的技術有多漂亮，而在營運商使用它的紀律：把指紋當成需要複查的線索，而不是自動證明螢幕前的人就是上次那名詐欺者。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/frogo-launches-standalone-device-fingerprint-powered-by-300-signals\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "New accounts, different IP addresses, VPNs and altered browser settings can make returning fraudsters look like entirely new players. Even advanced fraud prevention systems can struggle to link these accounts without device-level data. Press release.- To help operators address this challenge, fraud prevention platform Frogo has made its Device Fingerprint technology available as a standalone...",
+        "账号是新的，IP 换过了，再挂上 VPN，从数据上看，注册的人就像第一次上门的玩家。但运营商面对的，可能正是先前已被抓到、被排除，或曾滥用优惠的那个人，只是把最容易辨认的痕迹都洗掉了。Frogo 这次推出的产品，瞄准的就是“新账号、旧设备”之间的落差。",
+        "## 三百多个信号，拼出一个持续存在的设备编号",
+        "防欺诈平台 Frogo 把原来的 Device Fingerprint 设备指纹技术拆出来，成为可单独购买的模块。这套由内部开发的技术会分析 300 多个信号，涵盖设备特性、网络数据与行为模式，再组合成一个持续存在的设备 ID。按 Frogo 自己的基准测试，指纹结果通常在 0.5 至 1.5 秒内就能取得。",
+        "它的逻辑不是靠单一线索一锤定音。屏幕设置、网络特征或操作习惯，任何一项都可能与成千上万名正常用户重叠；厂商的主张是，当足够多的信号叠在一起，就能形成相对稳定的组合，即使账号名称、IP 地址或浏览器设置改变，仍有机会认出同一台设备。对运营商而言，这有助于更早发现多重账号、优惠滥用与支付欺诈，赶在存款配对或促销余额被提走之前拦下。",
+        "## 为什么“拆出来单卖”本身值得注意",
+        "独立销售的商业意义不亚于技术本身。防欺诈工具常以整套方案出售，只缺一层的运营商往往得更换系统，或为不需要的功能付费。Frogo 以轻量 JavaScript 脚本接入，可在注册、存款与领取优惠时检查，不必重建风控架构；厂商也开放用自家流量免费测试，并把模块推向金融账号盗用、电商假注册与广告欺诈转化等场景。",
+        "设备身份早已是整个互联网的共同问题：只要假装成新人就能领到奖励，设备就会变成证据。博彩只是诱因特别直接——迎新优惠有现金价值，被排除的玩家也有理由再敲一次门。",
+        "## 难的不是认出设备，而是判断设备背后的人",
+        "但指纹终究不是判决。家人会共用平板与笔记本电脑，伴侣可能用同一台电脑；玩家会换手机、会旅行、会基于一般隐私理由使用 VPN，也可能买到一台带着前任用户历史的二手设备。软件更新与连接环境改变时，行为与网络信号同样会漂移。系统调得越积极，越能抓到铁了心回来的人，也越容易误伤无辜者；调得保守，漏掉的滥用就更多。",
+        "这正是买方最该追问的地方。Frogo 公布了信号数量与速度，却没有经独立验证的误判率、共用设备下的表现，也未交代数据保留多久、被误判者如何申诉。300 多个信号听起来全面，数量本身却不证明准确；该问的是这个 ID 多常出错，出错时屏幕另一端的人要付出什么代价。",
+        "账号名称太便宜，IP 地址太容易换，设备指纹只会越来越普及。Frogo 的一步，是把这层防线拆下来，卖给只想要检查功能、不想买整套方案的人。它能不能站稳，关键不在认出旧设备的技术有多漂亮，而在运营商使用它的纪律：把指纹当成需要复查的线索，而不是自动证明屏幕前的人就是上次那名欺诈者。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/frogo-launches-standalone-device-fingerprint-powered-by-300-signals\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/3779434/"
   },
   {
     "slug": "karin-gauselmann-paul-gauselmann-s-closest-adviser-and-wife-dies-at-",
@@ -1010,9 +1165,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-28",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/12705128/pexels-photo-12705128.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/1590882/pexels-photo-1590882.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://focusgn.com/karin-gauselmann-dies-merkur-group",
     "sourceName": "Focus Gaming News",
@@ -1021,8 +1176,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Karin Gauselmann, Paul Gauselmann’s closest adviser and wife, dies at 91",
-      "zh-TW": "Karin Gauselmann, Paul Gauselmann’s closest adviser and wife, dies at 91",
-      "zh-CN": "Karin Gauselmann, Paul Gauselmann’s closest adviser and wife, dies at 91"
+      "zh-TW": "夫妻相繼離世：Merkur 家族 Karin Gauselmann 享年 91 歲辭世",
+      "zh-CN": "夫妻相继离世：Merkur 家族 Karin Gauselmann 享年 91 岁辞世"
     },
     "kicker": {
       "en": "LATEST",
@@ -1030,24 +1185,58 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "She sat on the supervisory board of what was then Gauselmann AG, as the business grew from 15 employees to around 15,000. Key takeaways: Karin Gauselmann died on 27 December at the age of 91, a few months after her husband, Paul Gauselmann. She was Paul...",
-      "zh-TW": "She sat on the supervisory board of what was then Gauselmann AG, as the business grew from 15 employees to around 15,000. Key takeaways: Karin Gauselmann died on 27 December at the age of 91, a few months after her husband, Paul Gauselmann. She was Paul...",
-      "zh-CN": "She sat on the supervisory board of what was then Gauselmann AG, as the business grew from 15 employees to around 15,000. Key takeaways: Karin Gauselmann died on 27 December at the age of 91, a few months after her husband, Paul Gauselmann. She was Paul..."
+      "en": "Karin Gauselmann, wife and closest adviser of Merkur founder Paul Gauselmann, has died aged 91, a few months after her husband. She accompanied the business from 15 employees to around 15,000.",
+      "zh-TW": "Merkur 創辦人 Paul Gauselmann 的妻子、也是他最親近的顧問 Karin Gauselmann 辭世，享年 91 歲，距丈夫離世僅數月。她陪伴這家企業從 15 名員工成長到約 15,000 人。",
+      "zh-CN": "Merkur 创始人 Paul Gauselmann 的妻子、也是他最亲近的顾问 Karin Gauselmann 辞世，享年 91 岁，距丈夫离世仅数月。她陪伴这家企业从 15 名员工成长到约 15,000 人。"
     },
     "body": {
       "en": [
-        "She sat on the supervisory board of what was then Gauselmann AG, as the business grew from 15 employees to around 15,000. Key takeaways: Karin Gauselmann died on 27 December at the age of 91, a few months after her husband, Paul Gauselmann. She was Paul Gauselmann’s closest confidante and most important adviser, and he...",
+        "Within a few months, the Merkur Group has lost both of the people at the centre of its founding story. Karin Gauselmann died on 27 December at the age of 91, shortly after her husband Paul, the entrepreneur who built the business. Their marriage lasted almost six decades; the company she accompanied grew, in that span, from 15 employees to around 15,000.",
+        "## A Berlin childhood, and an unexpected family thread",
+        "Karin Bahlow was born in Berlin on 2 April 1935 and grew up in Frohnau. War, post-war deprivation and the sudden death of her father, a bank clerk, in 1947 shaped her early life. Her mother, an accountant, raised two children alone — an example of independence her daughter carried into adult life.",
+        "Improbably, there was already a jukebox in the family history. Her great-grandfather Paul Ehrlich invented the Ariston jukebox in the late 19th century, using perforated discs to transform mechanical music. That his great-granddaughter would marry a man who built an international corporation from jukeboxes is a coincidence no novelist would dare underline.",
+        "After training as an industrial clerk, Karin spent a year as an au pair in England and worked for firms including AEG and Stiftung Warentest. In 1967 she was about to join Röhm & Haas in Darmstadt when a skiing holiday in Hintertux, Austria, changed the plan: she met Paul Gauselmann, then installing and refurbishing jukeboxes.",
+        "## From 15 employees to a group of 15,000",
+        "Learning that the widowed Paul was raising three sons — Peter, Michael and Armin — alone, she gave up the Darmstadt job, moved to Espelkamp and married him in Berlin on 1 December 1967. Their son Karsten was born in 1969. When he reached nursery age, Karin trained as a master of home economics and opened vocational training to young women; one former trainee worked for her until the end.",
+        "Her business role was never merely ceremonial. Paul called her his closest confidante and most important adviser, saying he could not have pursued his entrepreneurial path without her. Major decisions were discussed at home as well as in management bodies, and she was known for probing questions and contradicting him. She sat on the supervisory board of Gauselmann AG and, until shortly before her death, on the advisory board of the Gauselmann Family Foundation, Merkur's sole owner.",
+        "## Espelkamp, the foundation and Benkhausen Castle",
+        "Espelkamp became the centre of her public life. Chairing the Paul and Karin Gauselmann Foundation's board of trustees, she directed the group's success back into the region — schools, youth centres, sports clubs, charities and people in difficulty. She championed the Espelkamp Women's Culture Days and the Lübbecke animal shelter, and in 2015 the town made her an honorary citizen.",
+        "She also helped give Benkhausen Castle a second life. Acquired in 2010 and saved from decay, it became a regional social and cultural hub, and she worked to fill its restored rooms with events and visitors. She stayed close to the castle, and to four sons, nine grandchildren and seven great-grandchildren, to the end.",
+        "Karin Gauselmann now rests in Espelkamp alongside her husband. For Merkur, it closes a chapter that began with 15 employees, when a Berliner gave up a Darmstadt job for a small town and three young boys. The group bears the family name in its ownership; the judgement, humour and steadiness behind its growth were, by Paul's own account, substantially hers.",
         "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/karin-gauselmann-dies-merkur-group\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
       ],
       "zh-TW": [
-        "She sat on the supervisory board of what was then Gauselmann AG, as the business grew from 15 employees to around 15,000. Key takeaways: Karin Gauselmann died on 27 December at the age of 91, a few months after her husband, Paul Gauselmann. She was Paul Gauselmann’s closest confidante and most important adviser, and he...",
+        "數月之內，Merkur 集團失去了其創業故事核心的兩個人。Karin Gauselmann 於 12 月 27 日辭世，享年 91 歲，距丈夫、集團創辦人 Paul Gauselmann 離世僅數月。兩人的婚姻維持了近六十年；這段歲月裡，她陪伴的企業從 15 名員工成長到約 15,000 人。",
+        "## 柏林的童年，與一條意外的家族線索",
+        "Karin Bahlow 於 1935 年 4 月 2 日生於柏林，在 Frohnau 區長大。戰爭、戰後匱乏，以及 1947 年身為銀行職員的父親驟逝，塑造了她的早年；任會計師的母親獨自扶養兩個孩子，這份自立成為她成年後行事的底色。",
+        "奇妙的是，家族史裡早已有一台點唱機。曾祖父 Paul Ehrlich 在 19 世紀末發明 Ariston 點唱機，以打孔圓盤改變機械音樂的播放。他的曾孫女日後嫁給靠點唱機打下國際集團根基的男人，這樣的巧合，連小說家都不敢下得這麼重。",
+        "完成工業事務員訓練後，Karin 到英格蘭當了一年互惠生，也曾在 AEG、Stiftung Warentest 等機構任職。1967 年，她正準備到 Darmstadt 的 Röhm & Haas 就職，卻在奧地利 Hintertux 的滑雪假期遇見 Paul Gauselmann——當時他經營安裝與翻新點唱機的年輕事業。",
+        "## 從 15 名員工，到約 15,000 人的集團",
+        "得知喪偶的 Paul 獨自扶養三個兒子 Peter、Michael 與 Armin 後，她放棄 Darmstadt 的工作，搬到 Espelkamp，1967 年 12 月 1 日在柏林與他結婚。兒子 Karsten 於 1969 年出生；孩子入托後，Karin 進修成為家政師傅，為年輕女性開設職業培訓，一位昔日學員更為她工作到最後。",
+        "她在企業裡的角色從不只是象徵。Paul 稱她為最親近的知己與最重要的顧問，表示沒有她，自己無法走完創業之路。重大決定在家中與管理會議上同樣攤開討論，她以追問、敢於反駁著稱。她曾任 Gauselmann AG 監事會成員，直到辭世前不久，仍在 Merkur 唯一股東 Gauselmann 家族基金會的顧問委員會任職。",
+        "## Espelkamp、基金會與 Benkhausen 城堡",
+        "Espelkamp 成為她公共生活的中心。身為 Paul 與 Karin Gauselmann 基金會受託人董事會主席，她讓集團的成功回流地方，惠及學校、青少年中心、體育俱樂部、慈善組織與處境困難者。她關注 Espelkamp 女性文化日與 Lübbecke 動物收容所，2015 年獲 Espelkamp 榮譽市民身分。",
+        "她也為 Benkhausen 城堡帶來第二春。莊園 2010 年被收購、免於傾頹，成為地區社會與文化據點，她致力讓修復後的空間充滿活動與訪客。她與城堡、四個兒子、九名孫輩與七名曾孫輩的聯繫，都維持到最後。",
+        "Karin Gauselmann 如今安息於 Espelkamp，與丈夫相伴。對 Merkur 而言，這是篇章的落幕：故事始於 15 名員工，一位柏林女子放棄 Darmstadt 的工作，走向小鎮與三個男孩。集團的所有權留著家族名字；陪伴它成長的判斷、幽默與沉穩，依 Paul 自己的說法，很大一部分來自她。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/karin-gauselmann-dies-merkur-group\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "She sat on the supervisory board of what was then Gauselmann AG, as the business grew from 15 employees to around 15,000. Key takeaways: Karin Gauselmann died on 27 December at the age of 91, a few months after her husband, Paul Gauselmann. She was Paul Gauselmann’s closest confidante and most important adviser, and he...",
+        "数月之内，Merkur 集团失去了其创业故事核心的两个人。Karin Gauselmann 于 12 月 27 日辞世，享年 91 岁，距丈夫、集团创始人 Paul Gauselmann 离世仅数月。两人的婚姻维持了近六十年；这段岁月里，她陪伴的企业从 15 名员工成长到约 15,000 人。",
+        "## 柏林的童年，与一条意外的家族线索",
+        "Karin Bahlow 于 1935 年 4 月 2 日生于柏林，在 Frohnau 区长大。战争、战后匮乏，以及 1947 年身为银行职员的父亲骤逝，塑造了她的早年；任会计师的母亲独自抚养两个孩子，这份自立成为她成年后行事的底色。",
+        "奇妙的是，家族史里早已有一台点唱机。曾祖父 Paul Ehrlich 在 19 世纪末发明 Ariston 点唱机，以打孔圆盘改变机械音乐的播放。他的曾孙女日后嫁给靠点唱机打下国际集团根基的男人，这样的巧合，连小说家都不敢下得这么重。",
+        "完成工业事务员培训后，Karin 到英格兰当了一年互惠生，也曾在 AEG、Stiftung Warentest 等机构任职。1967 年，她正准备到 Darmstadt 的 Röhm & Haas 就职，却在奥地利 Hintertux 的滑雪假期遇见 Paul Gauselmann——当时他经营安装与翻新点唱机的年轻事业。",
+        "## 从 15 名员工，到约 15,000 人的集团",
+        "得知丧偶的 Paul 独自抚养三个儿子 Peter、Michael 与 Armin 后，她放弃 Darmstadt 的工作，搬到 Espelkamp，1967 年 12 月 1 日在柏林与他结婚。儿子 Karsten 于 1969 年出生；孩子入托后，Karin 进修成为家政师傅，为年轻女性开设职业培训，一位昔日学员更为她工作到最后。",
+        "她在企业里的角色从不只是象征。Paul 称她为最亲近的知己与最重要的顾问，表示没有她，自己无法走完创业之路。重大决定在家中与管理会议上同样摊开讨论，她以追问、敢于反驳著称。她曾任 Gauselmann AG 监事会成员，直到辞世前不久，仍在 Merkur 唯一股东 Gauselmann 家族基金会的顾问委员会任职。",
+        "## Espelkamp、基金会与 Benkhausen 城堡",
+        "Espelkamp 成为她公共生活的中心。身为 Paul 与 Karin Gauselmann 基金会受托人董事会主席，她让集团的成功回流地方，惠及学校、青少年中心、体育俱乐部、慈善组织与处境困难者。她关注 Espelkamp 女性文化日与 Lübbecke 动物收容所，2015 年获 Espelkamp 荣誉市民身份。",
+        "她也为 Benkhausen 城堡带来第二春。庄园 2010 年被收购、免于倾颓，成为地区社会与文化据点，她致力让修复后的空间充满活动与访客。她与城堡、四个儿子、九名孙辈与七名曾孙辈的联系，都维持到最后。",
+        "Karin Gauselmann 如今安息于 Espelkamp，与丈夫相伴。对 Merkur 而言，这是篇章的落幕：故事始于 15 名员工，一位柏林女子放弃 Darmstadt 的工作，走向小镇与三个男孩。集团的所有权留着家族名字；陪伴它成长的判断、幽默与沉稳，按 Paul 自己的说法，很大一部分来自她。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/karin-gauselmann-dies-merkur-group\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/1590882/"
   },
   {
     "slug": "solitics-who-manages-the-ai-workforce",
