@@ -785,9 +785,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-29",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/10543158/pexels-photo-10543158.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/33289326/pexels-photo-33289326.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/12/29/paddy-power-wdc-bullseye/",
     "sourceName": "SBC News",
@@ -796,8 +796,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Paddy Power hits £4m bullseye at World Darts for Prostate Cancer UK",
-      "zh-TW": "Paddy Power hits £4m bullseye at World Darts for Prostate Cancer UK",
-      "zh-CN": "Paddy Power hits £4m bullseye at World Darts for Prostate Cancer UK"
+      "zh-TW": "羅斯・史密斯一記180達標 Paddy Power 飛鏢慈善累計捐出400萬英鎊",
+      "zh-CN": "罗斯·史密斯一记180达标 Paddy Power 飞镖慈善累计捐出400万英镑"
     },
     "kicker": {
       "en": "LATEST",
@@ -805,24 +805,49 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Paddy Power has raised £4m for Prostate Cancer UK through its ‘Big 180’ campaign held at the PDC World Darts Championship at Alexandra Palace. On Monday, Paddy Power declared ‘bullseye’ as the £4m fundraising target was reached due to Ross Smith hitting a 180...",
-      "zh-TW": "Paddy Power has raised £4m for Prostate Cancer UK through its ‘Big 180’ campaign held at the PDC World Darts Championship at Alexandra Palace. On Monday, Paddy Power declared ‘bullseye’ as the £4m fundraising target was reached due to Ross Smith hitting a 180...",
-      "zh-CN": "Paddy Power has raised £4m for Prostate Cancer UK through its ‘Big 180’ campaign held at the PDC World Darts Championship at Alexandra Palace. On Monday, Paddy Power declared ‘bullseye’ as the £4m fundraising target was reached due to Ross Smith hitting a 180..."
+      "en": "Ross Smith's Monday maximum at Alexandra Palace took the Big 180 campaign to £4m for Prostate Cancer UK, with a week of the World Championship still to play.",
+      "zh-TW": "週一在亞歷山德拉宮，羅斯・史密斯的一記180讓「Big 180」累計捐款衝上400萬英鎊，世錦賽還剩一週，每記滿分仍繼續加碼。",
+      "zh-CN": "周一在亚历山德拉宫，罗斯·史密斯的一记180让“Big 180”累计捐款冲上400万英镑，世锦赛还剩一周，每记满分仍继续加码。"
     },
     "body": {
       "en": [
-        "Paddy Power has raised £4m for Prostate Cancer UK through its ‘Big 180’ campaign held at the PDC World Darts Championship at Alexandra Palace. On Monday, Paddy Power declared ‘bullseye’ as the £4m fundraising target was reached due to Ross Smith hitting a 180 score in his third-round encounter versus Niels Zonneveld. The BIG 180’ […]",
+        "Monday at Alexandra Palace, the loudest cheer of Ross Smith's third-round match against Niels Zonneveld was not only for the leg he was trying to win. When his three darts landed for a 180, the maximum did double duty: it also carried Paddy Power's Big 180 campaign to £4 million raised for Prostate Cancer UK. The bookmaker marked the moment with a word darts rarely uses for a treble-20 visit — “bullseye”.",
+        "## A thousand pounds every time the treble 20s land",
+        "The mechanics are deliberately simple enough to follow from the back row. For every maximum score at the PDC World Darts Championship, Paddy Power donates £1,000 to the charity. The campaign has run since the bookmaker became headline sponsor of the championship in 2023 and is now in its fourth year, sitting at the centre of its festive calendar. That simplicity is the design: no ticket stub, no text code, no separate appeal interrupting the match. The scoreboard the crowd is already watching becomes the fundraising counter, and each 180 is instantly legible as both a sporting swing and another £1,000.",
+        "## Littler's 240 maximums, and the men chasing him",
+        "Defending champion Luke Littler is the campaign's largest individual contributor by a wide margin. He has registered 240 maximums since the partnership began, generating £240,000 on his own. Former world champion Luke Humphries is second with 125, and three-time world champion Michael van Gerwen third with 121. Put together, the three names account for well over £480,000 of the total — a reminder that a per-event donation model rewards exactly what elite darts already produces in volume. The better the standard on stage, the faster the money moves.",
+        "## Half a million risk checks beside the money",
+        "The 2026 edition leans harder on awareness than on the cash total alone, targeting how little many British men know about their prostate cancer risk. Sir Chris Hoy, Stephen Fry, Piers Morgan and Danny Dyer have been enlisted to encourage men to assess that risk. More than half a million men have used Prostate Cancer UK's online risk checker since the campaign began, and about 400,000 of them reportedly went on to book an appointment with their GP. Paddy Power marketing director Leah Spears called the £4 million “a result worth celebrating”, while stressing that getting half a million men to check their risk is just as important.",
+        "## TRANSFORM, Hearn's verdict, and a week still to run",
+        "The funds support the charity's research programmes, including the TRANSFORM trial, which aims to establish the most accurate, safe and cost-effective ways of detecting prostate cancer and could pave the way for a national screening programme. Chief executive Laura Kerby said every pound helps catch the disease earlier, when it is easier to treat. Matchroom Sport president Barry Hearn, who has spoken publicly about acting on his own prostate health, went further: across 700 event dates a year, he called Big 180 the best charitable project alongside a sporting event in his 53 years promoting sport, adding that everybody in the building knew about the 180. With a week of championship darts remaining, the £1,000-per-maximum donations continue — so the £4 million Smith unlocked on Monday is a milestone on the way to a larger final number, not the finish line.",
         "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/sportsbook/2026/12/29/paddy-power-wdc-bullseye/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
       ],
       "zh-TW": [
-        "Paddy Power has raised £4m for Prostate Cancer UK through its ‘Big 180’ campaign held at the PDC World Darts Championship at Alexandra Palace. On Monday, Paddy Power declared ‘bullseye’ as the £4m fundraising target was reached due to Ross Smith hitting a 180 score in his third-round encounter versus Niels Zonneveld. The BIG 180’ […]",
+        "週一的亞歷山德拉宮，羅斯・史密斯在世錦賽第三輪對上尼爾斯・佐內維爾德，他投出一記180時，全場的歡呼不只是為了那一局。這記滿分同時把 Paddy Power 的「Big 180」慈善活動推過400萬英鎊大關，全數捐給英國前列腺癌慈善組織 Prostate Cancer UK。主辦方用了一個飛鏢場上很少聽到的詞來形容這一刻：正中紅心。",
+        "## 三支鏢全進20分三倍區，慈善帳戶就多一千英鎊",
+        "這套機制刻意簡單到坐在最後一排也看得懂：PDC 世界飛鏢錦標賽期間，每出現一次180滿分，Paddy Power 就捐出1,000英鎊。活動自2023年該品牌成為世錦賽冠名贊助商起跑，今年進入第四年，也是其年末檔期的核心。設計的巧妙在於不需要另外募款、不打斷比賽——觀眾本來就在盯著的計分板，直接變成募款進度條；每一記180既是場上局勢的轉折，也是帳戶裡多出來的一千英鎊，兩件事在同一秒發生。",
+        "## 利特勒240記滿分領跑，後面兩位前冠軍緊追",
+        "衛冕冠軍盧克・利特勒是這項活動至今最大的個人貢獻者：合作以來他累計投出240記滿分，單人就帶來24萬英鎊捐款。前世界冠軍盧克・漢弗里斯以125記排第二，三屆世界冠軍麥可・范格文121記居第三。三人合計貢獻超過48萬英鎊。這也點出按次捐款模式的特性：它獎勵的正是頂級飛鏢本來就大量產出的東西——場上水準越高、滿分越密集，捐款累積的速度就越快，慈善與競技在這裡是同一個方向。",
+        "## 五十萬人查了風險，這數字和金額一樣重要",
+        "2026年這一屆的重心不只在金額，更在提醒英國男性正視自己對前列腺癌風險的認識不足。活動找來克里斯・霍伊爵士、史蒂芬・弗萊、皮爾斯・摩根與丹尼・戴爾助陣，鼓勵男性評估自身風險。活動開辦至今，已有超過五十萬名男性使用該慈善組織的線上風險檢測工具，其中約四十萬人據報進一步預約了家庭醫師。Paddy Power 行銷總監莉亞・斯皮爾斯形容400萬英鎊是「值得慶祝的成績」，同時強調讓五十萬人檢視自身風險同樣重要。",
+        "## 錢往哪裡去：TRANSFORM 試驗與剩下的一週賽程",
+        "這筆資金將支持該組織的研究計畫，包括名為 TRANSFORM 的重要試驗，目標是找出最準確、安全且具成本效益的前列腺癌檢測方法，為未來的全國篩檢計畫鋪路。執行長蘿拉・柯比表示，每一英鎊都有助於更早發現癌症、在更容易治療的階段介入。Matchroom Sport 總裁巴里・赫恩曾公開談自己處理前列腺健康的做法，他給的評價更高：一年辦700個賽事日，這是他53年推廣體育以來見過與賽事結合得最好的慈善專案，而且「場館裡每個人都知道180這件事」。世錦賽還剩一週，每記滿分1,000英鎊的捐款繼續累計——史密斯週一解鎖的400萬英鎊是里程碑，不是終點。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/sportsbook/2026/12/29/paddy-power-wdc-bullseye/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Paddy Power has raised £4m for Prostate Cancer UK through its ‘Big 180’ campaign held at the PDC World Darts Championship at Alexandra Palace. On Monday, Paddy Power declared ‘bullseye’ as the £4m fundraising target was reached due to Ross Smith hitting a 180 score in his third-round encounter versus Niels Zonneveld. The BIG 180’ […]",
+        "周一的亚历山德拉宫，罗斯·史密斯在世锦赛第三轮对阵尼尔斯·佐内维尔德，他打出一记180时，全场的欢呼不只是为了那一局。这记满分同时把 Paddy Power 的“Big 180”慈善活动推过400万英镑大关，全部捐给英国前列腺癌慈善机构 Prostate Cancer UK。主办方用了一个飞镖场上很少听到的词来形容这一刻：正中靶心。",
+        "## 三支镖全进20分区三倍环，慈善账户就多一千英镑",
+        "这套机制刻意简单到坐在最后一排也看得懂：PDC 世界飞镖锦标赛期间，每出现一次180满分，Paddy Power 就捐出1000英镑。活动自2023年该品牌成为世锦赛冠名赞助商起跑，今年进入第四年，也是其年末档期的核心。设计的巧妙在于不需要另外募捐、不打断比赛——观众本来就盯着的记分牌，直接变成募捐进度条；每一记180既是场上局势的转折，也是账户里多出来的一千英镑，两件事在同一秒发生。",
+        "## 利特勒240记满分领跑，后面两位前冠军紧追",
+        "卫冕冠军卢克·利特勒是这项活动迄今最大的个人贡献者：合作以来他累计打出240记满分，单人就带来24万英镑捐款。前世界冠军卢克·汉弗里斯以125记排第二，三届世界冠军迈克尔·范格文121记居第三。三人合计贡献超过48万英镑。这也点出按次捐款模式的特点：它奖励的正是顶级飞镖本来就大量产出的东西——场上水平越高、满分越密集，捐款累积的速度就越快，慈善与竞技在这里是同一个方向。",
+        "## 五十万人查了风险，这个数字和金额一样重要",
+        "2026年这一届的重心不只在金额，更在提醒英国男性正视自己对前列腺癌风险的认识不足。活动请来克里斯·霍伊爵士、斯蒂芬·弗莱、皮尔斯·摩根与丹尼·戴尔助阵，鼓励男性评估自身风险。活动开办至今，已有超过五十万名男性使用该慈善机构的在线风险检测工具，其中约四十万人据报进一步预约了家庭医生。Paddy Power 市场总监莉娅·斯皮尔斯形容400万英镑是“值得庆祝的成绩”，同时强调让五十万人检视自身风险同样重要。",
+        "## 钱往哪里去：TRANSFORM 试验与剩下的一周赛程",
+        "这笔资金将支持该机构的研究项目，包括名为 TRANSFORM 的重要试验，目标是找出最准确、安全且具成本效益的前列腺癌检测方法，为未来的全国筛查计划铺路。首席执行官劳拉·柯比表示，每一英镑都有助于更早发现癌症、在更容易治疗的阶段介入。Matchroom Sport 总裁巴里·赫恩曾公开谈自己处理前列腺健康的做法，他给的评价更高：一年办700个赛事日，这是他53年推广体育以来见过与赛事结合得最好的慈善项目，而且“场馆里每个人都知道180这件事”。世锦赛还剩一周，每记满分1000英镑的捐款继续累积——史密斯周一解锁的400万英镑是里程碑，不是终点。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/sportsbook/2026/12/29/paddy-power-wdc-bullseye/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/33289326/"
   },
   {
     "slug": "view-from-the-top-the-leading-voices-in-european-igaming-in-2026",
@@ -830,9 +855,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-29",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/7594190/pexels-photo-7594190.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/5256825/pexels-photo-5256825.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://sbcnews.co.uk/features/interviews/2026/12/29/european-gaming-interviews/",
     "sourceName": "SBC News",
@@ -841,8 +866,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "View from the Top: the leading voices in European iGaming in 2026",
-      "zh-TW": "View from the Top: the leading voices in European iGaming in 2026",
-      "zh-CN": "View from the Top: the leading voices in European iGaming in 2026"
+      "zh-TW": "歐洲 iGaming 三位掌舵者：中東歐整併未止，芬蘭開放倒數",
+      "zh-CN": "欧洲 iGaming 三位掌舵者：中东欧整合未止，芬兰开放倒数"
     },
     "kicker": {
       "en": "LATEST",
@@ -850,24 +875,52 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "The past 12 months have marked a period of consolidation for European gambling firms, particularly in the Central and Eastern Europe (CEE) region. Local leadership believes this consolidation is just the start of a much longer and wide ranging process....",
-      "zh-TW": "The past 12 months have marked a period of consolidation for European gambling firms, particularly in the Central and Eastern Europe (CEE) region. Local leadership believes this consolidation is just the start of a much longer and wide ranging process....",
-      "zh-CN": "The past 12 months have marked a period of consolidation for European gambling firms, particularly in the Central and Eastern Europe (CEE) region. Local leadership believes this consolidation is just the start of a much longer and wide ranging process...."
+      "en": "Consolidation defined Central and Eastern Europe in 2026, while Finland prepared to end its monopoly. Three executives explain what comes next for their groups.",
+      "zh-TW": "2026 年中東歐博弈業以整併為主軸，北歐的芬蘭卻準備告別壟斷。三位高層各自談擴張、收購與走向國際的下一步。",
+      "zh-CN": "2026 年中东欧博弈业以整合为主轴，北欧的芬兰却准备告别垄断。三位高层各自谈扩张、收购与走向国际的下一步。"
     },
     "body": {
       "en": [
-        "The past 12 months have marked a period of consolidation for European gambling firms, particularly in the Central and Eastern Europe (CEE) region. Local leadership believes this consolidation is just the start of a much longer and wide ranging process. Changes to tax and stricter regulations have led to M&A, market exits and entries, and […]",
+        "One part of Europe spent 2026 buying scale; another spent it counting down to competition. Across Central and Eastern Europe, gambling groups consolidated as tax changes and tighter regulation pushed companies toward mergers, market exits, new entries and sharper strategies — a wave local leaders see as the start of a longer, wider reshaping, not its end. In the Nordics, the defining date is still ahead: Finland's market opens in July 2027. Three executives, three vantage points, one shared question — how big, and how international, must a European operator now be?",
+        "## Dieter John and Fortuna Entertainment Group's employer engine",
+        "Central and Eastern Europe became a hive of activity through the 2020s, as operators established in Western and Southern Europe pushed east. Fortuna Entertainment Group (FEG) is one of the region's homegrown stalwarts, not a late arrival. Chief executive Dieter John traced its path from its founding days in the Czech Republic to expansion into the Baltic markets through mergers and acquisitions in 2026 — consolidation as the region's default growth language.",
+        "John's ambition reaches beyond deal-making: he wants FEG to become the best international employer of choice, arguing a vision only matters if the organisation has a strong engine behind it. In a year of transactions, the point lands. Buying businesses is one thing; keeping the people who run them, across borders and newly acquired brands, is another. Talent retention may decide which groups capture the value they paid for.",
+        "## Albert Simsensohn, Super Technologies and the MaxBet bet",
+        "FEG is not the region's only heavyweight. Super Technologies, behind Superbet, also carries considerable weight in Central and Eastern Europe, despite a bruising year elsewhere: it had been a major player in Brazil before the government there pulled the rug in September 2026. Its response was to deepen at home, acquiring Romanian operator MaxBet in February 2026.",
+        "Deputy chief executive Albert Simsensohn framed the deal as fit and timing. MaxBet has operated in Romania for over twenty years, built a strong casino-focused brand and earned a loyal following through product and service; that longevity and local knowledge make it a natural fit. It mirrors the regional pattern: when regulation tightens, trusted local brands become the assets everyone wants and nobody can build quickly.",
+        "## Olli Sarekoski prepares Veikkaus for life after monopoly",
+        "Finland is the mirror image. In July 2027 the world changes for Veikkaus, the state-owned company holding a monopoly on betting, gaming and lotteries: from that summer it will share betting and gaming with new competitors, keeping lotteries to itself. Rather than resisting, Veikkaus has welcomed and actively encouraged the change — unusual for an incumbent losing exclusive rights.",
+        "Chief executive Olli Sarekoski's ambitions go beyond defending home turf: Veikkaus is preparing to compete in Finland next year and internationally. He is candid that matching the international giants' competitiveness and efficiency is hard, but sees Veikkaus becoming more international, more digital and a company with growth. Together, the three voices describe one continent at different altitudes — consolidation in the east, a monopoly opening in the north, and leaders betting that scale, local roots and digital reach decide who thrives in 2027.",
         "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/features/interviews/2026/12/29/european-gaming-interviews/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
       ],
       "zh-TW": [
-        "The past 12 months have marked a period of consolidation for European gambling firms, particularly in the Central and Eastern Europe (CEE) region. Local leadership believes this consolidation is just the start of a much longer and wide ranging process. Changes to tax and stricter regulations have led to M&A, market exits and entries, and […]",
+        "歐洲的一端在 2026 年忙著買下規模，另一端則在倒數迎接競爭。中東歐博弈集團在稅制變動與監管趨嚴下加速整併，併購、退出、進軍新市場與策略重整接連發生；當地領導層認為這只是更長、更廣重塑的開端，而非結束。北歐的關鍵日期還在前方：芬蘭市場 2027 年 7 月開放。三位高層、三個位置，共同面對一個問題——歐洲營運商如今要多大的規模、多國際化，才站得穩？",
+        "## Dieter John 與 Fortuna Entertainment Group 的「人才引擎」",
+        "2020 年代以來，中東歐成為博弈業最忙碌的戰場之一，西歐與南歐業者紛紛東進。Fortuna Entertainment Group（FEG）是該區域土生土長的老牌勢力，而非遲到的外來者。執行長 Dieter John 回顧集團自捷克創立，一路走到 2026 年透過併購擴張至波羅的海市場的歷程——整併已成該區域成長的共同語言。",
+        "John 的企圖心不止於交易：他希望把 FEG 打造成國際人才首選的雇主，並強調願景要落實，組織須有一具強而有力的引擎。在併購頻繁的一年，這句話格外有份量。買下事業是一回事，留住跨國界、跨品牌運作的人才是另一回事；誰留得住人，誰才可能兌現併購付出的價格。",
+        "## Albert Simsensohn、Super Technologies 與 MaxBet 這一步棋",
+        "FEG 並非該區域唯一的重量級玩家。Superbet 背後的 Super Technologies 在中東歐同樣舉足輕重，儘管它在外地度過艱難一年：它曾是巴西主要玩家，直到 2026 年 9 月巴西政府出手叫停。Super 的回應是在本土深耕，於 2026 年 2 月收購羅馬尼亞營運商 MaxBet。",
+        "副執行長 Albert Simsensohn 把交易形容為時機與契合度的選擇。MaxBet 在羅馬尼亞經營逾二十年，建立以賭場產品為核心的強勢品牌，憑產品與服務贏得忠實玩家；這份長期累積與在地知識，使它成為集團的天然拼圖。這正是區域縮影：監管收緊時，擁有信任與客群的在地老品牌人人想要，卻最難從零打造。",
+        "## Olli Sarekoski 帶 Veikkaus 迎接壟斷結束之後",
+        "芬蘭是鏡像的另一面。2027 年 7 月，獨占投注、遊戲與彩券的國營 Veikkaus 將迎來巨變：自明年夏天起，投注與遊戲須與新競爭者共享，彩券仍由它專營。Veikkaus 並未抗拒，反而歡迎甚至積極推動——對即將失去專營權的既有業者而言，姿態並不尋常。",
+        "執行長 Olli Sarekoski 的企圖心不止守住本土：Veikkaus 正準備明年在芬蘭迎戰對手，同時走向國際。他坦言在競爭力與效率上追上國際巨頭並不容易，但看見公司正變得更國際化、更數位化，並持續成長。三個聲音描繪同一片大陸的不同高度——東邊整併未止，北邊壟斷將開，領導團隊都在下注：規模、在地根基與數位觸及，將決定誰在 2027 年脫穎而出。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/features/interviews/2026/12/29/european-gaming-interviews/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "The past 12 months have marked a period of consolidation for European gambling firms, particularly in the Central and Eastern Europe (CEE) region. Local leadership believes this consolidation is just the start of a much longer and wide ranging process. Changes to tax and stricter regulations have led to M&A, market exits and entries, and […]",
+        "欧洲的一端在 2026 年忙着买下规模，另一端则在倒数迎接竞争。中东欧博弈集团在税制变动与监管趋严下加速整合，并购、退出、进军新市场与策略重整接连发生；当地领导层认为这只是更长、更广重塑的开端，而非结束。北欧的关键日期还在前方：芬兰市场 2027 年 7 月开放。三位高层、三个位置，共同面对一个问题——欧洲运营商如今要多大的规模、多国际化，才站得稳？",
+        "## Dieter John 与 Fortuna Entertainment Group 的“人才引擎”",
+        "2020 年代以来，中东欧成为博弈业最忙碌的战场之一，西欧与南欧业者纷纷东进。Fortuna Entertainment Group（FEG）是该区域土生土长的老牌势力，而非迟到的外来者。首席执行官 Dieter John 回顾集团自捷克创立，一路走到 2026 年通过并购扩张至波罗的海市场的历程——整合已成该区域成长的共同语言。",
+        "John 的企图心不止于交易：他希望把 FEG 打造成国际人才首选的雇主，并强调愿景要落实，组织须有一具强而有力的引擎。在并购频繁的一年，这句话格外有分量。买下事业是一回事，留住跨国界、跨品牌运作的人才是另一回事；谁留得住人，谁才可能兑现并购付出的价格。",
+        "## Albert Simsensohn、Super Technologies 与 MaxBet 这一步棋",
+        "FEG 并非该区域唯一的重量级玩家。Superbet 背后的 Super Technologies 在中东欧同样举足轻重，尽管它在外地度过艰难一年：它曾是巴西主要玩家，直到 2026 年 9 月巴西政府出手叫停。Super 的回应是在本土深耕，于 2026 年 2 月收购罗马尼亚运营商 MaxBet。",
+        "副首席执行官 Albert Simsensohn 把交易形容为时机与契合度的选择。MaxBet 在罗马尼亚经营逾二十年，建立以赌场产品为核心的强势品牌，凭产品与服务赢得忠实玩家；这份长期积累与在地知识，使它成为集团的天然拼图。这正是区域缩影：监管收紧时，拥有信任与客群的在地老品牌人人想要，却最难从零打造。",
+        "## Olli Sarekoski 带 Veikkaus 迎接垄断结束之后",
+        "芬兰是镜像的另一面。2027 年 7 月，独占投注、游戏与彩票的国营 Veikkaus 将迎来巨变：自明年夏天起，投注与游戏须与新竞争者共享，彩票仍由它专营。Veikkaus 并未抗拒，反而欢迎甚至积极推动——对即将失去专营权的既有业者而言，姿态并不寻常。",
+        "首席执行官 Olli Sarekoski 的企图心不止守住本土：Veikkaus 正准备明年在芬兰迎战对手，同时走向国际。他坦言在竞争力与效率上追上国际巨头并不容易，但看见公司正变得更国际化、更数字化，并持续成长。三个声音描绘同一片大陆的不同高度——东边整合未止，北边垄断将开，领导团队都在下注：规模、在地根基与数字触及，将决定谁在 2027 年脱颖而出。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/features/interviews/2026/12/29/european-gaming-interviews/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/5256825/"
   },
   {
     "slug": "one-for-gambling-s-history-books-looking-back-on-a-year-of-change-in",
@@ -875,9 +928,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-29",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/3657154/pexels-photo-3657154.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/8828605/pexels-photo-8828605.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://sbcnews.co.uk/featurednews/2026/12/29/gambling-chages-2026/",
     "sourceName": "SBC News",
@@ -886,8 +939,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "One for gambling’s history books? Looking back on a year of change in 2026",
-      "zh-TW": "One for gambling’s history books? Looking back on a year of change in 2026",
-      "zh-CN": "One for gambling’s history books? Looking back on a year of change in 2026"
+      "zh-TW": "寫進博弈史的一年（上）：從奧地利到芬蘭，2026 法規大轉向",
+      "zh-CN": "写进博弈史的一年（上）：从奥地利到芬兰，2026 法规大转向"
     },
     "kicker": {
       "en": "LATEST",
@@ -895,24 +948,67 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "It has been without a doubt one of the most active years yet for political and regulatory changes around gambling. Some were welcomed and some, well, not so much. We look at what caught the eyes of global gambling throughout 2026, listing all countries with...",
-      "zh-TW": "It has been without a doubt one of the most active years yet for political and regulatory changes around gambling. Some were welcomed and some, well, not so much. We look at what caught the eyes of global gambling throughout 2026, listing all countries with...",
-      "zh-CN": "It has been without a doubt one of the most active years yet for political and regulatory changes around gambling. Some were welcomed and some, well, not so much. We look at what caught the eyes of global gambling throughout 2026, listing all countries with..."
+      "en": "Was 2026 the most turbulent regulatory year gambling has seen? Part one of our country-by-country tour runs from Austria's licensed market to Finland's opening monopoly.",
+      "zh-TW": "2026 年會是博弈法規史上最動盪的一年嗎？本篇為上集，依國名字母順序從奧地利的持牌市場，一路看到芬蘭壟斷開放。",
+      "zh-CN": "2026 年会是博弈法规史上最动荡的一年吗？本篇为上集，依国名字母顺序从奥地利的持牌市场，一路看到芬兰垄断开放。"
     },
     "body": {
       "en": [
-        "It has been without a doubt one of the most active years yet for political and regulatory changes around gambling. Some were welcomed and some, well, not so much. We look at what caught the eyes of global gambling throughout 2026, listing all countries with major regulatory developments in alphabetical order. And you already know […]",
+        "How many times can one industry's rulebook be rewritten in a year? 2026 has a strong claim to be gambling's most active year yet for political and regulatory change — some welcomed, some anything but. This is part one of an alphabetical country tour, from Austria opening its online market to Finland breaking a monopoly. The letter B does heavy lifting.",
+        "## Austria ends Win2Day's 16-year online reign",
+        "Austria decided in 2026 to end state-owned Win2Day's 16-year online reign in favour of a licensed market. Reports had circulated since 2025; provisions were fast-tracked in late 2026 and cleared their final parliamentary hurdle in December. Licence applications open 1 January 2027, with launch set for 1 October. Entry is demanding: applicants must settle Austrian tax liabilities and lawsuits, while the regulator reviews at least seven years of historical infringements, operator by operator.",
+        "## Australia's advertising crackdown under Albanese",
+        "Prime Minister Anthony Albanese's Labor government introduced Australia's most wide-reaching gambling reforms in years, aimed at protecting the public from gambling harm. Marketing took the brunt: ads during live sports broadcasts are banned through most of the day, sports sponsorships end, and online ads require users verified as over 18, among other measures. The effects already reach beyond gambling, particularly to Big Tech.",
+        "## Brazil: from regulated launch to Lula's ban",
+        "Brazil delivered the starkest reversal. The sector had celebrated when President Lula ratified online betting and iGaming regulation the previous year; under two years after launch, in September 2026 and shortly before his re-election, he signed an Emergency Ordinance banning online gambling. The market waits on Congress ruling whether the ban is constitutional, expected in early 2027. Options under discussion include extending the ban to June, or refunding operators in full if it is prolonged indefinitely.",
+        "## Bulgaria's near-total marketing ban under Radev",
+        "After April's elections, former president and now prime minister Rumen Radev and his Progressive Bulgaria party moved early against gambling, pushing through a ban covering almost all promotion. Affiliates nearly vanished but survived after policymakers accepted that hiding what is legal does little for player protection. Standalone ads will disappear from billboards, public spaces and online; taxes and land-based rules changed too.",
+        "## Canada's Alberta becomes the second regulated province",
+        "Not everything contracted. After Ontario opened in 2022, Alberta became Canada's second regulated online gambling province this year, with more than 20 operators arriving on day one, including European heavyweights — proof the map can still expand.",
+        "## Estonia freezes its march to a 4% iGaming tax",
+        "Estonia planned to cut its iGaming tax 0.5 points a year from 6% to 4% by decade's end. The first cut, to 5.5% in early 2026, arrived — then only two new licence applications followed by June, both pending. In November the Financial Committee froze the rate at 5.5%. Because amendments need six months to bite, tax dips to 5% in early 2027 before returning to 5.5% in July.",
+        "## Finland's Veikkaus monopoly prepares to shatter",
+        "Part one ends in Finland, where Veikkaus's monopoly break-up is on schedule. President Alexander Stubb approved the regulated betting and gaming bill at the start of 2026, and progress toward July 2027 continues. Close to 40 operators are already licensed; Veikkaus itself supports the transition and holds a licence for its competitive offer. From A to F, 2026 rewrote rules in every direction — part two is no quieter.",
         "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/featurednews/2026/12/29/gambling-chages-2026/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
       ],
       "zh-TW": [
-        "It has been without a doubt one of the most active years yet for political and regulatory changes around gambling. Some were welcomed and some, well, not so much. We look at what caught the eyes of global gambling throughout 2026, listing all countries with major regulatory developments in alphabetical order. And you already know […]",
+        "一個產業的規則，一年能被改寫多少次？2026 年很有資格角逐博弈史上政治與法規變動最頻繁的一年——有些改變受歡迎，有些完全相反。本篇是上集，依國名字母順序走訪：從奧地利開放線上市場，到芬蘭打破壟斷。字母 B 在這一年扛下不少戲份。",
+        "## 奧地利終結 Win2Day 十六年線上專營",
+        "奧地利 2026 年決定結束國營 Win2Day 長達 16 年的線上專營，改採持牌市場。消息自 2025 年流傳，法案下半年加速推進，12 月跨過最後一道國會門檻。牌照自 2027 年 1 月 1 日開放申請，市場預定 10 月 1 日上線。門檻不低：申請者須清償欠稅與訴訟，監管機關還逐家審查至少七年的歷史違規紀錄。",
+        "## 澳洲在 Albanese 治下收緊廣告",
+        "總理 Anthony Albanese 的工黨政府推出澳洲多年來最全面的博弈改革，目標是保護民眾免於博弈傷害。行銷首當其衝：一天大部分時段禁止體育直播廣告，體育贊助終止，線上廣告須確認使用者滿 18 歲，另有多項配套。影響已波及博弈業以外，特別是大型科技企業。",
+        "## 巴西：從合法上線到 Lula 禁令",
+        "巴西上演最戲劇化的逆轉。產業曾為總統 Lula 前一年批准線上投注與 iGaming 法規歡慶；上線不到兩年，2026 年 9 月、他連任前不久，Lula 簽署緊急命令全面禁止線上博弈。市場等待國會裁定禁令是否合憲，預計 2027 年初有答案。討論中的選項包括延長禁令至 6 月，或若無限期延長則全額退還業者投資。",
+        "## 保加利亞在 Radev 主政下幾乎全面禁廣告",
+        "4 月選舉後，前總統、現任總理 Rumen Radev 與「進步保加利亞」黨迅速出手，推動幾乎涵蓋所有宣傳的行銷禁令。聯盟行銷業者一度瀕臨滅絕，最終存活——決策者意識到藏起合法事物無助玩家保護。看板、公共空間與網路將不再出現獨立博弈廣告；稅制與實體業者規則也同步調整。",
+        "## 加拿大 Alberta 成為第二個受監管省份",
+        "今年並非只有收縮。繼 Ontario 2022 年開放後，Alberta 成為加拿大第二個受監管線上博弈省份，首日逾 20 家業者進駐，包括歐洲重量級品牌——版圖仍能擴張。",
+        "## 愛沙尼亞凍結邁向 4% 稅率的計畫",
+        "愛沙尼亞原計畫 iGaming 稅率自 6% 每年降 0.5 個百分點，十年內降至 4%。2026 年初如期降至 5.5%，但到 6 月僅兩件新牌照申請且仍在審核。11 月財政委員會凍結稅率於 5.5%。因修正需六個月生效，2027 年上半年稅率先降至 5%，7 月再回到 5.5%。",
+        "## 芬蘭 Veikkaus 壟斷準備瓦解",
+        "上集終站芬蘭，Veikkaus 壟斷瓦解按計畫推進。總統 Alexander Stubb 2026 年初批准受監管投注與遊戲法案，邁向 2027 年 7 月上線進度持續。近 40 家業者已取得牌照，Veikkaus 本身也支持轉型並取得競爭業務牌照。從 A 到 F，2026 年朝每個方向改寫規則——下集同樣不平靜。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/featurednews/2026/12/29/gambling-chages-2026/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "It has been without a doubt one of the most active years yet for political and regulatory changes around gambling. Some were welcomed and some, well, not so much. We look at what caught the eyes of global gambling throughout 2026, listing all countries with major regulatory developments in alphabetical order. And you already know […]",
+        "一个产业的规则，一年能被改写多少次？2026 年很有资格角逐博弈史上政治与法规变动最频繁的一年——有些改变受欢迎，有些完全相反。本篇是上集，依国名字母顺序走访：从奥地利开放线上市场，到芬兰打破垄断。字母 B 在这一年扛下不少戏份。",
+        "## 奥地利终结 Win2Day 十六年线上专营",
+        "奥地利 2026 年决定结束国营 Win2Day 长达 16 年的线上专营，改采持牌市场。消息自 2025 年流传，法案下半年加速推进，12 月跨过最后一道国会门槛。牌照自 2027 年 1 月 1 日开放申请，市场预定 10 月 1 日上线。门槛不低：申请者须清偿欠税与诉讼，监管机关还逐家审查至少七年的历史违规纪录。",
+        "## 澳大利亚在 Albanese 治下收紧广告",
+        "总理 Anthony Albanese 的工党政府推出澳大利亚多年来最全面的博弈改革，目标是保护民众免于博弈伤害。营销首当其冲：一天大部分时段禁止体育直播广告，体育赞助终止，线上广告须确认使用者满 18 岁，另有多项配套。影响已波及博弈业以外，特别是大型科技企业。",
+        "## 巴西：从合法上线到 Lula 禁令",
+        "巴西上演最戏剧化的逆转。产业曾为总统 Lula 前一年批准线上投注与 iGaming 法规欢庆；上线不到两年，2026 年 9 月、他连任前不久，Lula 签署紧急命令全面禁止线上博弈。市场等待国会裁定禁令是否合宪，预计 2027 年初有答案。讨论中的选项包括延长禁令至 6 月，或若无限期延长则全额退还业者投资。",
+        "## 保加利亚在 Radev 主政下几乎全面禁广告",
+        "4 月选举后，前总统、现任总理 Rumen Radev 与“进步保加利亚”党迅速出手，推动几乎涵盖所有宣传的营销禁令。联盟营销业者一度濒临灭绝，最终存活——决策者意识到藏起合法事物无助玩家保护。看板、公共空间与网络将不再出现独立博弈广告；税制与实体业者规则也同步调整。",
+        "## 加拿大 Alberta 成为第二个受监管省份",
+        "今年并非只有收缩。继 Ontario 2022 年开放后，Alberta 成为加拿大第二个受监管线上博弈省份，首日逾 20 家业者进驻，包括欧洲重量级品牌——版图仍能扩张。",
+        "## 爱沙尼亚冻结迈向 4% 税率的计划",
+        "爱沙尼亚原计划 iGaming 税率自 6% 每年降 0.5 个百分点，十年内降至 4%。2026 年初如期降至 5.5%，但到 6 月仅两件新牌照申请且仍在审核。11 月财政委员会冻结税率于 5.5%。因修正需六个月生效，2027 年上半年税率先降至 5%，7 月再回到 5.5%。",
+        "## 芬兰 Veikkaus 垄断准备瓦解",
+        "上集终站芬兰，Veikkaus 垄断瓦解按计划推进。总统 Alexander Stubb 2026 年初批准受监管投注与游戏法案，迈向 2027 年 7 月上线进度持续。近 40 家业者已取得牌照，Veikkaus 本身也支持转型并取得竞争业务牌照。从 A 到 F，2026 年朝每个方向改写规则——下集同样不平静。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/featurednews/2026/12/29/gambling-chages-2026/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/8828605/"
   },
   {
     "slug": "pogba-urges-legends-to-stop-killing-man-utd-in-media",
@@ -920,9 +1016,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-29",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/27040245/pexels-photo-27040245.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o",
     "sourceName": "BBC Sport",
@@ -931,8 +1027,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Pogba urges legends to stop 'killing' Man Utd in media",
-      "zh-TW": "Pogba urges legends to stop 'killing' Man Utd in media",
-      "zh-CN": "Pogba urges legends to stop 'killing' Man Utd in media"
+      "zh-TW": "博格巴在杜拜喊話名宿：別再於媒體上「殺死」曼聯球員",
+      "zh-CN": "博格巴在迪拜喊话名宿：别再在媒体上“杀死”曼联球员"
     },
     "kicker": {
       "en": "LATEST",
@@ -940,24 +1036,52 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Former Manchester United midfielder Paul Pogba urges ex-players to stop \"killing\" the current squad in the media amid the club's struggles this season.",
-      "zh-TW": "Former Manchester United midfielder Paul Pogba urges ex-players to stop \"killing\" the current squad in the media amid the club's struggles this season.",
-      "zh-CN": "Former Manchester United midfielder Paul Pogba urges ex-players to stop \"killing\" the current squad in the media amid the club's struggles this season."
+      "en": "Paul Pogba told fellow Manchester United greats in Dubai that their public criticism is crushing a squad sitting 17th, but Patrice Evra pushed back and called the current generation soft.",
+      "zh-TW": "博格巴在杜拜向曼聯名宿喊話，批評只會壓垮排在第17名的現役球員；艾夫拉卻反駁，稱這一代球員太軟弱。",
+      "zh-CN": "博格巴在迪拜向曼联名宿喊话，批评只会压垮排在第17名的现役球员；埃夫拉却反驳，称这一代球员太软弱。"
     },
     "body": {
       "en": [
-        "Former Manchester United midfielder Paul Pogba urges ex-players to stop \"killing\" the current squad in the media amid the club's struggles this season.",
+        "\"When we see you guys talking about the club and killing the players, it killed us.\" Paul Pogba chose a stage in Dubai, and a conversation with Patrice Evra, to say what many current Manchester United players probably cannot say for themselves. The 33-year-old, currently a free agent, was not defending results. He was defending the people still trying to produce them, at a club that spent Christmas bottom of the Premier League.",
+        "## Keane's \"circus\" and Neville's standards",
+        "The criticism Pogba had in mind is easy to identify. In October, former captain Roy Keane described United as a \"circus\". Gary Neville said he had \"no time\" for the players and attacked their lack of standards. Those verdicts land differently when they come from men whose names are woven into the club's history, and Pogba, who played for United in two spells between 2011-12 and 2016-22, spoke from experience. \"We respect you, we see you as legends,\" he said at the World Sports Summit. That respect, in his telling, is exactly why the words wound.",
+        "His argument was not that the squad should escape scrutiny. It was that scrutiny has stopped being useful when it only repeats that the players are not good enough. \"It's not only the players, the players give their best. If they cannot make it, they cannot make it. Let's not be hard on the players and try to find a solution,\" Pogba said. He added that the current group are trying to continue the legacy the legends left, and concluded: \"By killing them, it's not worth it.\"",
+        "## Evra and the \"soft generation\"",
+        "Evra, sitting alongside him, was having none of it. The former defender was part of the last United side to win the Premier League, in 2012-13, and he defended the ex-players who have spoken out. \"We're not killing them, they're killing us,\" he joked, before turning serious. \"I think the problem is the new generation is a soft generation and that's the truth. Ferguson used to kill us when even we drew a game.\"",
+        "That is the generational fault line running through this debate. For Evra, harsh words are part of the job at a club where, as he put it, countless people would dream to be in the players' place. He admitted he does not like talking about United because he will talk against his club, and that former players speak because they are frustrated. He even agreed with Pogba that legends should lead by example, before conceding that, given a microphone, he will speak with his heart and \"burst some people\".",
+        "## Seventeenth, and Sunderland on Wednesday",
+        "Both men are describing the same collapse from opposite ends. United's poor form led the club to sack Michael Carrick and replace him with Mauricio Pochettino in November. Sunday's 2-0 win over Nottingham Forest lifted them from bottom to 17th, one point above the relegation zone, with 14 points from 17 league matches. Fifteenth-placed Sunderland visit on Wednesday, and another slip would drag the argument back to the studio within hours.",
+        "That fixture is where Pogba's plea will be tested. A win will not silence Keane or Neville, nor should one result. But it would give a fragile squad the one thing criticism cannot provide: evidence that effort can still change the table. Until then, United's past and present will keep talking past each other, one side demanding standards, the other asking for room to breathe.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Former Manchester United midfielder Paul Pogba urges ex-players to stop \"killing\" the current squad in the media amid the club's struggles this season.",
+        "「當我們看到你們談論這家球會、殺死球員時，那真的殺死了我們。」博格巴選在杜拜的舞台上、與艾夫拉對談時，說出了許多曼聯現役球員大概無法親口說的話。這位目前是自由身的33歲中場，捍衛的不是成績，而是仍在努力踢出成績的人——這支球隊在聖誕節時還排在英超榜尾。",
+        "## 基恩說的「馬戲團」與尼維爾的標準",
+        "博格巴所指的批評並不難辨認。今年10月，前隊長基恩形容曼聯像個「馬戲團」；加利尼維爾則說自己對這批球員「沒時間」，並抨擊他們缺乏標準。當這些評語出自名字已與球會歷史交織的人之口，分量自然不同。曾在2011-12及2016-22兩度效力曼聯的博格巴，是以過來人身分發言。他在世界體育峰會上說：「我們尊重你們，把你們視為傳奇。」在他看來，正是這份尊重，讓那些話格外傷人。",
+        "他的論點並非球員應免於檢視，而是當批評只剩下重複「你們不夠好」時，便已失去作用。博格巴說：「問題不只在球員，球員已經盡力了。如果他們做不到，就是做不到。不要對球員太苛刻，試著找解決方法。」他補充，現役球員正努力延續名宿留下的傳承，並總結：「殺死他們，不值得。」",
+        "## 艾夫拉眼中的「軟弱一代」",
+        "坐在他身旁的艾夫拉完全不買帳。這位前後衛是曼聯上一支英超冠軍隊的成員，那已是2012-13球季。他為曾公開批評的前球員辯護，先開玩笑說：「不是我們殺死他們，是他們殺死我們。」隨即認真起來：「我認為問題是新一代是軟弱的一代，這是事實。費格遜在我們連打和一場時都會痛罵我們。」",
+        "這正是整場爭論的世代分界線。對艾夫拉而言，嚴厲言詞是這份工作的一部分——正如他所說，無數人夢想站在這些球員的位置上。他坦承自己不喜歡談曼聯，因為一開口就會說自己球會的不是，而前球員發聲是出於挫敗感。他甚至同意博格巴所說名宿應以身作則，但隨即承認，只要給他麥克風，他就會憑著真心說話，「痛罵一些人」。",
+        "## 第17名，以及週三的桑德蘭",
+        "兩人其實從相反方向描述同一場崩盤。曼聯的低迷表現令球會在11月辭退卡域克，改由普捷天奴接手。週日2比0擊敗諾定咸森林後，球隊由榜尾升上第17名，僅高出降班區1分，17場聯賽只得14分。週三，排第15名的桑德蘭將作客奧脫福；再有閃失，爭論幾小時內便會回到攝影棚。",
+        "這場比賽正是博格巴呼籲的試金石。贏球不會令基恩或尼維爾收聲，一場勝仗也不應如此。但它能給這支脆弱的球隊一樣批評給不了的東西：努力仍能改變排名的證據。在那之前，曼聯的過去與現在仍會各說各話——一方要求標準，另一方只求喘息的空間。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Former Manchester United midfielder Paul Pogba urges ex-players to stop \"killing\" the current squad in the media amid the club's struggles this season.",
+        "“当我们看到你们谈论这家俱乐部、杀死球员时，那真的杀死了我们。”博格巴选在迪拜的舞台上、与埃夫拉对谈时，说出了许多曼联现役球员大概无法亲口说的话。这位目前是自由身的33岁中场，捍卫的不是成绩，而是仍在努力踢出成绩的人——这支球队在圣诞节时还排在英超榜尾。",
+        "## 基恩说的“马戏团”与内维尔的标准",
+        "博格巴所指的批评并不难辨认。今年10月，前队长基恩形容曼联像个“马戏团”；加里·内维尔则说自己对这批球员“没时间”，并抨击他们缺乏标准。当这些评语出自名字已与俱乐部历史交织的人之口，分量自然不同。曾在2011-12及2016-22两度效力曼联的博格巴，是以过来人身份发言。他在世界体育峰会上说：“我们尊重你们，把你们视为传奇。”在他看来，正是这份尊重，让那些话格外伤人。",
+        "他的论点并非球员应免于检视，而是当批评只剩下重复“你们不够好”时，便已失去作用。博格巴说：“问题不只在球员，球员已经尽力了。如果他们做不到，就是做不到。不要对球员太苛刻，试着找解决方法。”他补充，现役球员正努力延续名宿留下的传承，并总结：“杀死他们，不值得。”",
+        "## 埃夫拉眼中的“软弱一代”",
+        "坐在他身旁的埃夫拉完全不买账。这位前后卫是曼联上一支英超冠军队的成员，那已是2012-13赛季。他为曾公开批评的前球员辩护，先开玩笑说：“不是我们杀死他们，是他们杀死我们。”随即认真起来：“我认为问题是新一代是软弱的一代，这是事实。弗格森在我们连打平一场时都会痛骂我们。”",
+        "这正是整场争论的世代分界线。对埃夫拉而言，严厉言词是这份工作的一部分——正如他所说，无数人梦想站在这些球员的位置上。他坦承自己不喜欢谈曼联，因为一开口就会说自己俱乐部的不是，而前球员发声是出于挫败感。他甚至同意博格巴所说名宿应以身作则，但随即承认，只要给他麦克风，他就会凭着真心说话，“痛骂一些人”。",
+        "## 第17名，以及周三的桑德兰",
+        "两人其实从相反方向描述同一场崩盘。曼联的低迷表现令俱乐部在11月辞退卡里克，改由波切蒂诺接手。周日2比0击败诺丁汉森林后，球队由榜尾升上第17名，仅高出降级区1分，17场联赛只得14分。周三，排第15名的桑德兰将作客老特拉福德；再有闪失，争论几小时内便会回到演播室。",
+        "这场比赛正是博格巴呼吁的试金石。赢球不会令基恩或内维尔收声，一场胜仗也不应如此。但它能给这支脆弱的球队一样批评给不了的东西：努力仍能改变排名的证据。在那之前，曼联的过去与现在仍会各说各话——一方要求标准，另一方只求喘息的空间。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/27040245/"
   },
   {
     "slug": "konate-on-liverpool-exit-and-wanting-to-become-best-in-the-world",
@@ -965,9 +1089,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-29",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/7594177/pexels-photo-7594177.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/46798/the-ball-stadion-football-the-pitch-46798.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o",
     "sourceName": "BBC Sport",
@@ -976,8 +1100,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Konate on Liverpool exit and wanting to become best in the world",
-      "zh-TW": "Konate on Liverpool exit and wanting to become best in the world",
-      "zh-CN": "Konate on Liverpool exit and wanting to become best in the world"
+      "zh-TW": "柯納特談離開利物浦：事情不是球迷想的那樣",
+      "zh-CN": "科纳特谈离开利物浦：事情不是球迷想的那样"
     },
     "kicker": {
       "en": "LATEST",
@@ -985,24 +1109,55 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Ibrahima Konate says his Liverpool departure was \"not what the fans think\" as he aims to become the best centre-back in the world at Real Madrid.",
-      "zh-TW": "Ibrahima Konate says his Liverpool departure was \"not what the fans think\" as he aims to become the best centre-back in the world at Real Madrid.",
-      "zh-CN": "Ibrahima Konate says his Liverpool departure was \"not what the fans think\" as he aims to become the best centre-back in the world at Real Madrid."
+      "en": "Ibrahima Konate says his Liverpool departure was \"not what the fans think\", as the Real Madrid defender targets becoming the best centre-back in the world.",
+      "zh-TW": "柯納特表示，離開利物浦的經過「不是球迷想的那樣」；如今效力皇家馬德里的他，目標是成為世界最佳中堅。",
+      "zh-CN": "科纳特表示，离开利物浦的经过“不是球迷想的那样”；如今效力皇家马德里的他，目标是成为世界最佳中卫。"
     },
     "body": {
       "en": [
-        "Ibrahima Konate says his Liverpool departure was \"not what the fans think\" as he aims to become the best centre-back in the world at Real Madrid.",
+        "\"It's not what the fans think.\" Ibrahima Konate offered that sentence, and then offered no more. Asked whether playing for Real Madrid had been his dream, the defender paused over the part supporters most want explained: how a player who spent five years at Liverpool walked away for nothing in June. His answer was a door left ajar, not opened.",
+        "\"I don't know if I can speak about what really happened with Liverpool,\" he said in Dubai. \"What I can say is that it's not what the fans think but my dream came true as well. At the end of the day, I'm more than happy. The time will come to talk about it later.\" The 27-year-old signed a four-year deal in Madrid after his Liverpool contract expired, and hopes to win something special this season.",
+        "## Five years, 183 games, four trophies",
+        "The record explains why the exit stung. Konate joined Liverpool from RB Leipzig in 2021 for £35m and made 183 appearances in all competitions, winning the Premier League, the FA Cup and the League Cup twice. Liverpool and the player held lengthy contract talks from November 2023, but never agreed terms. When a defender of that standing leaves for free, supporters fill the silence with their own version. Konate is asking them, for now, to leave it unfinished.",
+        "His message to those supporters was warm, not defensive. \"With Liverpool fans I have a special story. And they know how much I love them,\" he said. He still follows their games, counts good friends at the club, and called Liverpool a family with amazing fans. Even in Dubai, he keeps meeting supporters whose only question is why he left. \"That shows me that they love me and I love them,\" he added.",
+        "## A final season carrying grief",
+        "Some context he did share, and it deserves plain handling. Konate's final season at Anfield was played against loss: team-mate Diogo Jota died in the summer of 2025, and Konate's father passed away in France in January. He offered to return early from compassionate leave because Liverpool were short of defenders through injury. He offered none of it as an excuse, and judged his own form bluntly.",
+        "\"Last season wasn't an easy season. Many things happened and people really don't realise this,\" he said. \"My first six months I was not that great. The second part of the season I was better but I put the standard very high and people expect a lot from me. To be honest, I was not at my best and I was not consistent.\"",
+        "## Fourteen starts from eighteen in Madrid",
+        "Spain has given him the platform he wanted. Playing regularly under Jose Mourinho, Konate has started and completed 90 minutes in 14 of Real Madrid's 18 La Liga matches this season, plus four Champions League appearances. For a player who believes he has not reached his prime, those numbers matter as trust: his new club keeps picking him for full matches.",
+        "His ambition is unhedged. \"I know I can reach something way bigger than where I am right now,\" he said. \"My personal objective is just to be the best in the world in my position and I know I can.\" Madrid is a dream for many kids, he noted, and he made it happen, while acknowledging its standards are very high. The unanswered Liverpool question will follow him longer. The answer he controls is being written in white.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Ibrahima Konate says his Liverpool departure was \"not what the fans think\" as he aims to become the best centre-back in the world at Real Madrid.",
+        "「事情不是球迷想的那樣。」柯納特拋下這句話，然後小心地不再多說。當被問到效力皇家馬德里是否他的夢想時，這位後衛在球迷最想知道答案的那一段停了下來：一個在利物浦待了五年的球員，為何在6月免費離隊？他的回答像一扇半掩的門，沒有推開。",
+        "他在杜拜說：「我不知道自己能否談利物浦真正發生了什麼。我能說的是，事情不是球迷想的那樣，但我的夢想也成真了。到頭來，我非常開心。將來會有談的時候。」這位27歲後衛在與利物浦的合約屆滿後，與馬德里簽下四年合約；他強調自己在那裡很開心，希望季末能贏得一些特別的東西。",
+        "## 五年、183場、四座獎盃",
+        "單看紀錄，便明白這次離隊為何刺痛球迷。柯納特2021年以3,500萬英鎊由RB萊比錫加盟利物浦，各項賽事上陣183場，贏得英超、足總盃及兩次聯賽盃。利物浦與他自2023年11月起就續約進行漫長談判，始終未能達成協議。當一名如此分量的後衛免費離隊，球迷自然會以自己的版本填補沉默。柯納特如今請求的，是暫時不要把那個版本寫完。",
+        "他給球迷的訊息溫暖而不帶防衛：「我與利物浦球迷有段特別的故事，他們知道我多愛他們。」他仍會看利物浦的比賽，在球會有很多好友，並形容利物浦是個擁有出色球迷的大家庭。他說，即使在杜拜，他也不斷遇上利物浦球迷，他們唯一的問題就是為何離隊。「那讓我知道他們愛我，我也愛他們。」他補充，並劃清社交媒體與現實生活的界線。",
+        "## 帶著悲傷踢完的最後一季",
+        "有些背景，他選擇了分享，而那值得平實地述說。柯納特在晏菲路的最後一季，是在失去中度過的：隊友迪奧高祖達於2025年夏天離世，他的父親則於1月在法國逝世。當時利物浦後防因傷兵短缺，他主動提出提早結束恩恤假歸隊。他沒有把任何一件事當作藉口，對自己表現的評價也毫不留情。",
+        "他說：「上季並不容易。發生了很多事，人們真的沒有意識到。頭六個月我踢得不算好，季後半段好一點，但我把標準定得很高，人們對我期望很大。老實說，我不在最佳狀態，也不夠穩定。」好一場、壞一場，中間幾乎沒有過渡——這是他對結束利物浦生涯那一年的自我判語。",
+        "## 馬德里18場聯賽，14場打足全場",
+        "西班牙至今給了他想要的舞台。在摩連奴麾下，他是常規主力，本季皇家馬德里18場西甲中，他14場正選並打足90分鐘，另在歐聯上陣4場。對一名相信自己尚未到達巔峰的球員而言，這些數字作為信任的證明，比作為統計更重要：新球會不斷讓他踢完整場比賽。",
+        "他的野心說得毫不含糊：「我知道自己能達到遠高於現在的成就。我的個人目標就是成為我這個位置的世界最佳，而我知道我能做到。」他提到，馬德里是許多孩子的夢想，而他為自己實現了，同時承認那裡的標準與期望都很高。那個未答的利物浦問題，還會跟隨他一段時間。而他能控制的答案，正穿著白衣、一場90分鐘地寫下去。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Ibrahima Konate says his Liverpool departure was \"not what the fans think\" as he aims to become the best centre-back in the world at Real Madrid.",
+        "“事情不是球迷想的那样。”科纳特抛下这句话，然后小心地不再多说。当被问到效力皇家马德里是否他的梦想时，这位后卫在球迷最想知道答案的那一段停了下来：一个在利物浦待了五年的球员，为何在6月免费离队？他的回答像一扇半掩的门，没有推开。",
+        "他在迪拜说：“我不知道自己能否谈利物浦真正发生了什么。我能说的是，事情不是球迷想的那样，但我的梦想也成真了。到头来，我非常开心。将来会有谈的时候。”这位27岁后卫在与利物浦的合同届满后，与马德里签下四年合同；他强调自己在那里很开心，希望季末能赢得一些特别的东西。",
+        "## 五年、183场、四座奖杯",
+        "单看纪录，便明白这次离队为何刺痛球迷。科纳特2021年以3,500万英镑由RB莱比锡加盟利物浦，各项赛事上阵183场，赢得英超、足总杯及两次联赛杯。利物浦与他自2023年11月起就续约进行漫长谈判，始终未能达成协议。当一名如此分量的后卫免费离队，球迷自然会以自己的版本填补沉默。科纳特如今请求的，是暂时不要把那个版本写完。",
+        "他给球迷的信息温暖而不带防卫：“我与利物浦球迷有段特别的故事，他们知道我多爱他们。”他仍会看利物浦的比赛，在俱乐部有很多好友，并形容利物浦是个拥有出色球迷的大家庭。他说，即使在迪拜，他也不断遇上利物浦球迷，他们唯一的问题就是为何离队。“那让我知道他们爱我，我也爱他们。”他补充，并划清社交媒体与现实生活的界线。",
+        "## 带着悲伤踢完的最后一季",
+        "有些背景，他选择了分享，而那值得平实地述说。科纳特在安菲尔德的最后一季，是在失去中度过的：队友迪奥戈·若塔于2025年夏天离世，他的父亲则于1月在法国逝世。当时利物浦后防因伤病短缺，他主动提出提早结束恩恤假归队。他没有把任何一件事当作借口，对自己表现的评价也毫不留情。",
+        "他说：“上季并不容易。发生了很多事，人们真的没有意识到。头六个月我踢得不算好，季后半段好一点，但我把标准定得很高，人们对我期望很大。老实说，我不在最佳状态，也不够稳定。”好一场、坏一场，中间几乎没有过渡——这是他对结束利物浦生涯那一年的自我判语。",
+        "## 马德里18场联赛，14场打满全场",
+        "西班牙至今给了他想要的舞台。在穆里尼奥麾下，他是常规主力，本季皇家马德里18场西甲中，他14场首发并打满90分钟，另在欧冠上阵4场。对一名相信自己尚未到达巅峰的球员而言，这些数字作为信任的证明，比作为统计更重要：新俱乐部不断让他踢完整场比赛。",
+        "他的野心说得毫不含糊：“我知道自己能达到远高于现在的成就。我的个人目标就是成为我这个位置的世界最佳，而我知道我能做到。”他提到，马德里是许多孩子的梦想，而他为自己实现了，同时承认那里的标准与期望都很高。那个未答的利物浦问题，还会跟随他一段时间。而他能控制的答案，正穿着白衣、一场90分钟地写下去。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/46798/"
   },
   {
     "slug": "the-potential-striker-signings-that-could-save-a-club-s-season",
@@ -1010,9 +1165,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-29",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/36663499/pexels-photo-36663499.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1400&h=800",
+    "image": "https://images.pexels.com/photos/29680573/pexels-photo-29680573.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo",
     "sourceName": "BBC Sport",
@@ -1021,8 +1176,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "The potential striker signings that could save a club's season",
-      "zh-TW": "The potential striker signings that could save a club's season",
-      "zh-CN": "The potential striker signings that could save a club's season"
+      "zh-CN": "一月能救赛季的前锋：马特塔、托尼到奥斯梅恩的市场盘点",
+      "zh-TW": "一月能救球季的前鋒：馬特塔、東尼到奧斯梅恩的市場盤點"
     },
     "kicker": {
       "en": "LATEST",
@@ -1030,24 +1185,52 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "BBC Sport looks at some of the strikers who could be available this January.",
-      "zh-TW": "BBC Sport looks at some of the strikers who could be available this January.",
-      "zh-CN": "BBC Sport looks at some of the strikers who could be available this January."
+      "en": "Only four Premier League clubs have a striker past seven league goals, so January's market splits into proven scorers, a release clause, in-form gambles and long shots.",
+      "zh-CN": "英超只有四支球队拥有联赛进球突破七球的前锋，一月市场因此分成即战力、解约金选项、状态火热的赌注与长线梦想四类。",
+      "zh-TW": "英超只有四支球隊擁有聯賽進球突破七球的前鋒，一月市場因此分成即戰力、解約金選項、狀態火熱的賭注與長線夢想四類。"
     },
     "body": {
       "en": [
-        "BBC Sport looks at some of the strikers who could be available this January.",
+        "Only four Premier League clubs — Manchester City, Aston Villa, Leeds United and Chelsea — have a striker who has cleared seven league goals this season. Everyone else is shopping with some urgency: Manchester United want a number nine, Liverpool and Arsenal could use a more prolific one, and Tottenham and Everton are short up front in a more basic sense. The realistic January names sort into types, each with a different price of risk.",
+        "## Mateta, Toney and Watkins: goals already proven in England",
+        "The safest category is the forward who has already scored in this league. Jean-Philippe Mateta, 29, has 47 Premier League goals in three and a half years for Crystal Palace, is at peak age and is almost out of contract, his deal ending in the summer. He also looks unsettled — he tried to get his contract ruled invalid last summer — and Manchester United and Barcelona are said to be interested. Palace must weigh a fee now against losing him for nothing.",
+        "Ivan Toney and Ollie Watkins offer the same certainty from further away. Toney, 30, scored 36 goals in 83 Premier League games for Brentford, finishing third in the charts with 20 in 2022-23, and is the top scorer in Saudi Arabia this season with 20 league goals. Watkins, another England international in Saudi Arabia, has been linked with Manchester United, Arsenal, Everton and Tottenham. His obstacle is arithmetic: returning before summer 2028 would mean a large tax bill on his Saudi earnings.",
+        "## Fernandez and the £29m clause that simplifies everything",
+        "Roberto Fernandez is the neat option. The 24-year-old Espanyol striker made his Spain debut this year, has nine La Liga goals in 17 games this season, and reportedly has a release clause of about £29m. A clause removes the haggling that kills most January moves: the buyer needs the player's agreement, not Espanyol's. Several Premier League clubs, most recently Everton, have been linked — and at that price, competition could arrive quickly.",
+        "## Pavlidis and Ebnoutalib: buying the hot streak",
+        "The form picks ask a club to trust another league's numbers. Greece striker Vangelis Pavlidis, 28, scored 80 goals for AZ Alkmaar before joining Benfica in 2024 and has kept scoring in Portugal; Tottenham have been linked. Younes Ebnoutalib is the steeper curve: the 23-year-old Eintracht Frankfurt forward has 14 goals in 22 Bundesliga games and is now a Germany international, having played in Italy's third tier in 2023-24 and Germany's fourth division a year later. Tottenham and Newcastle have been linked, with about £40m thought possible.",
+        "## Osimhen and Wood: the dream and the sticking plaster",
+        "At the extremes sit Victor Osimhen and Chris Wood. Osimhen, 27, could change a season outright, but he is out with a knee injury at Galatasaray, who say he is not for sale despite links to Bayern Munich and Manchester United. Wood is the opposite: 35, third choice at Nottingham Forest behind Liam Delap and Igor Jesus after years as their main striker, yet two seasons removed from a 20-goal Premier League campaign. Everton, with only Thierno Barry up front, are interested. Between the dream and the sticking plaster is where most January business happens.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "BBC Sport looks at some of the strikers who could be available this January.",
+        "英超目前只有曼城、阿斯頓維拉、利茲聯與切爾西四支球隊，擁有一名聯賽進球突破七球的前鋒。其他球隊都在為鋒線焦慮：曼聯想要正印九號，利物浦與阿森納需要產量更高的中鋒，熱刺與埃弗頓則是人手本身短缺。一月很少給出乾淨的答案，可能成行的名字大致分成四類，每類要付的風險價格都不同。",
+        "## 馬特塔、東尼、沃特金斯：在英格蘭證明過的進球",
+        "最穩妥的一類，是已經在英超進過球的人。29 歲的法國前鋒馬特塔，過去三年半為水晶宮攻入 47 個英超進球，正值巔峰，合約將在夏天到期。他看起來也不安於現狀——去年夏天曾試圖讓合約被判定無效——曼聯與巴塞隆納都被指有意。宮殿要在「現在收轉會費」與「夏天免費放人」之間抉擇，正是這種拉鋸讓一月交易成為可能。",
+        "東尼與沃特金斯提供同樣的確定性，只是人離得更遠。30 歲的東尼為布倫特福德在 83 場英超攻入 36 球，2022-23 賽季以 20 球成為聯賽第三射手，本季在沙烏地聯賽以 20 球領跑射手榜。另一名在沙烏地踢球的英格蘭國腳沃特金斯，與曼聯、阿森納、埃弗頓、熱刺都傳出連結。他的障礙在算術不在足球：若在 2028 年夏天前回英格蘭，沙烏地收入將面臨可觀稅單，買家須砸重金才能成事。",
+        "## 費南德斯與 2,900 萬英鎊解約金",
+        "費南德斯是市場上最俐落的選項。這名 24 歲的西班牙人前鋒今年完成國家隊首秀，本季西甲 17 場攻入 9 球，據報解約金約 2,900 萬英鎊。解約金免去了多數一月交易死在其中的討價還價：付清條款的球隊不需要西班牙人同意，只需說服球員。多支英超球隊與他連結，最近是埃弗頓；這個價位許多球隊負擔得起，也意味競爭可能來得很快。",
+        "## 帕夫利季斯與埃布努塔利布：買下發燙的狀態",
+        "狀態型人選要求球隊信任另一個聯賽的數字。28 歲的希臘前鋒帕夫利季斯在阿爾克馬爾攻入 80 球後，2024 年轉投本菲卡，在葡萄牙延續效率；熱刺被指有意，以他的年齡，前往更大的聯賽是自然的下一步。埃布努塔利布的曲線更陡：23 歲的他本季為法蘭克福德甲 22 場攻入 14 球，已成德國國腳，而 2023-24 賽季他還在義大利第三級、隔年踢德國第四級。熱刺與紐卡索都被連結，轉會費被認為約 4,000 萬英鎊。一個是巔峰期射手，另一個的崛起快到沒人說得準會停在哪。",
+        "## 奧斯梅恩與伍德：夢想與應急貼布",
+        "光譜兩端是奧斯梅恩與伍德。27 歲的奧斯梅恩能一舉改變球季，但他目前在加拉塔薩雷因膝傷缺陣，球隊表明他是非賣品，儘管拜仁與曼聯都被連結。伍德完全相反：35 歲，多年擔任森林主力後如今排第三順位，在德拉普與伊戈爾・熱蘇斯之後，但兩個賽季前他還交出單季 20 個英超進球。鋒線只有巴里一人的埃弗頓對他有興趣——這是短期止血，不是宣示雄心。夢想與應急貼布之間，才是多數一月交易的落點；各隊選哪一類，也洩露了他們到底有多急。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "BBC Sport looks at some of the strikers who could be available this January.",
+        "英超目前只有曼城、阿斯顿维拉、利兹联与切尔西四支球队，拥有一名联赛进球突破七球的前锋。其他球队都在为锋线焦虑：曼联想要正印九号，利物浦与阿森纳需要产量更高的中锋，热刺与埃弗顿则是人手本身短缺。一月很少给出干净的答案，可能成行的名字大致分成四类，每类要付的风险价格都不同。",
+        "## 马特塔、托尼、沃特金斯：在英格兰证明过的进球",
+        "最稳妥的一类，是已经在英超进过球的人。29 岁的法国前锋马特塔，过去三年半为水晶宫攻入 47 个英超进球，正值巅峰，合同将在夏天到期。他看起来也不安于现状——去年夏天曾试图让合同被判定无效——曼联与巴塞罗那都被指有意。宫殿要在“现在收转会费”与“夏天免费放人”之间抉择，正是这种拉锯让一月交易成为可能。",
+        "托尼与沃特金斯提供同样的确定性，只是人离得更远。30 岁的托尼为布伦特福德在 83 场英超攻入 36 球，2022-23 赛季以 20 球成为联赛第三射手，本季在沙特联赛以 20 球领跑射手榜。另一名在沙特踢球的英格兰国脚沃特金斯，与曼联、阿森纳、埃弗顿、热刺都传出联系。他的障碍在算术不在足球：若在 2028 年夏天前回英格兰，沙特收入将面临可观税单，买家须砸重金才能成事。",
+        "## 费尔南德斯与 2,900 万英镑解约金",
+        "费尔南德斯是市场上最利落的选项。这名 24 岁的西班牙人前锋今年完成国家队首秀，本季西甲 17 场攻入 9 球，据报解约金约 2,900 万英镑。解约金免去了多数一月交易死在其中的讨价还价：付清条款的球队不需要西班牙人同意，只需说服球员。多支英超球队与他联系，最近是埃弗顿；这个价位许多球队负担得起，也意味着竞争可能来得很快。",
+        "## 帕夫利季斯与埃布努塔利布：买下发烫的状态",
+        "状态型人选要求球队信任另一个联赛的数字。28 岁的希腊前锋帕夫利季斯在阿尔克马尔攻入 80 球后，2024 年转投本菲卡，在葡萄牙延续效率；热刺被指有意，以他的年龄，前往更大的联赛是自然的下一步。埃布努塔利布的曲线更陡：23 岁的他本季为法兰克福德甲 22 场攻入 14 球，已成德国国脚，而 2023-24 赛季他还在意大利第三级、隔年踢德国第四级。热刺与纽卡斯尔都被联系，转会费被认为约 4,000 万英镑。一个是巅峰期射手，另一个的崛起快到没人说得准会停在哪。",
+        "## 奥斯梅恩与伍德：梦想与应急贴布",
+        "光谱两端是奥斯梅恩与伍德。27 岁的奥斯梅恩能一举改变赛季，但他目前在加拉塔萨雷因膝伤缺阵，球队表明他是非卖品，尽管拜仁与曼联都被联系。伍德完全相反：35 岁，多年担任森林主力后如今排第三顺位，在德拉普与伊戈尔·热苏斯之后，但两个赛季前他还交出单季 20 个英超进球。锋线只有巴里一人的埃弗顿对他有兴趣——这是短期止血，不是宣示雄心。梦想与应急贴布之间，才是多数一月交易的落点；各队选哪一类，也泄露了他们到底有多急。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/29680573/"
   },
   {
     "slug": "churchill-downs-sets-first-price-in-casino-sale-as-clairvest-pays-us",
@@ -1055,9 +1238,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-29",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/23391604/pexels-photo-23391604.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/29825629/pexels-photo-29825629.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://casinobeats.com/2026/12/29/churchill-downs-sets-first-price-in-casino-sale-as-clairvest-pays-us940m-for-two-resorts/",
     "sourceName": "CasinoBeats",
@@ -1066,8 +1249,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Churchill Downs sets first price in casino sale as Clairvest pays US$940m for two resorts",
-      "zh-TW": "Churchill Downs sets first price in casino sale as Clairvest pays US$940m for two resorts",
-      "zh-CN": "Churchill Downs sets first price in casino sale as Clairvest pays US$940m for two resorts"
+      "zh-TW": "九家賭場出售首批定價出爐 Clairvest 以9.4億美元買下兩座度假村",
+      "zh-CN": "九家赌场出售首批定价出炉 Clairvest 以9.4亿美元买下两座度假村"
     },
     "kicker": {
       "en": "LATEST",
@@ -1075,24 +1258,49 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Churchill Downs has agreed to sell del Lago and Terre Haute to Clairvest-managed funds for US$940m in cash, the first deals from its nine-casino sale. The price gives a benchmark for the seven regional properties still on the market, including Presque Isle in...",
-      "zh-TW": "Churchill Downs has agreed to sell del Lago and Terre Haute to Clairvest-managed funds for US$940m in cash, the first deals from its nine-casino sale. The price gives a benchmark for the seven regional properties still on the market, including Presque Isle in...",
-      "zh-CN": "Churchill Downs has agreed to sell del Lago and Terre Haute to Clairvest-managed funds for US$940m in cash, the first deals from its nine-casino sale. The price gives a benchmark for the seven regional properties still on the market, including Presque Isle in..."
+      "en": "Del Lago at US$500m and Terre Haute at US$440m give Churchill Downs' nine-casino sale its first price benchmark — about 8.6 times EBITDA — with seven regional properties still on the market.",
+      "zh-TW": "del Lago 以5億美元、Terre Haute 以4.4億美元成交，Churchill Downs 九家賭場出售案有了第一個價格基準，約當 EBITDA 的8.6倍，剩下七家還在待售。",
+      "zh-CN": "del Lago 以5亿美元、Terre Haute 以4.4亿美元成交，Churchill Downs 九家赌场出售案有了第一个价格基准，约当 EBITDA 的8.6倍，剩下七家还在待售。"
     },
     "body": {
       "en": [
-        "Churchill Downs has agreed to sell del Lago and Terre Haute to Clairvest-managed funds for US$940m in cash, the first deals from its nine-casino sale. The price gives a benchmark for the seven regional properties still on the market, including Presque Isle in Pennsylvania and Oxford in Maine. The post Churchill Downs sets first price in casino sale as Clairvest pays US$940m for two resorts appeared first on CasinoBeats .",
+        "The most useful number in Churchill Downs' casino sale is not the US$940 million headline — it is the multiple inside it. Del Lago Resort & Casino in Waterloo, New York, goes for US$500 million and Terre Haute Casino Resort in Indiana for US$440 million, both in cash to private equity funds managed by Clairvest Group, subject to customary purchase price adjustments. These are the first deals from the nine regional properties put up for sale in July 2026, and they set the first real price benchmark for everything still on the shelf.",
+        "## 8.6 times EBITDA, and what that implies for the other seven",
+        "An analyst estimate puts the combined price at about 8.6 times EBITDA. Applying a slightly lower 7.5 to 8.5 times to the rest of the portfolio produces roughly US$2.9 billion to US$3.3 billion in further gross proceeds, before taxes and fees — the range that turns an open-ended disposal into something investors can model. Each transaction stands on its own, with Clairvest buying all the outstanding equity in the entities that own the casinos and neither deal depending on the other, which limits the risk that one regulatory delay stalls both.",
+        "## Clairvest paid more than it did at Northfield Park",
+        "In October 2025 Clairvest agreed to buy the operations of MGM Northfield Park in Ohio for US$546 million, about 6.6 times trailing EBITDA by an adviser's analysis in a US securities filing. The measures are not identical, but the gap suggests buyers are paying more for these assets. Clairvest completed Northfield on 21 April 2026; its Equity Partners VII fund and co-investors put in US$165 million for a majority stake, US$39 million from Clairvest Group itself. The new pair will be its 15th and 16th land-based gaming investments, with direct exposure of about US$100 million, roughly 10% of book value. President Michael Wagman sees scope in spending on the casino floors and the visitor experience.",
+        "## A 2017 Finger Lakes resort and a 2024 Indiana newcomer",
+        "Del Lago, between Rochester and Syracuse, opened in 2017 with a 205-room hotel and about 94,000 square feet of gaming space holding 1,665 slots and 80 live tables, poker included. Terre Haute opened in 2024 with 122 rooms, roughly 56,000 square feet, around 1,000 slots and 38 tables. That the smaller, newer property still fetched US$440 million — close to del Lago despite a floor barely half the size — shows how much of the valuation sits in local market position rather than square footage.",
+        "## Seven names left, and a 2027 finish line for this pair",
+        "Still for sale: Calder in Florida, Hard Rock in Iowa, Oxford in Maine, Ocean Downs in Maryland, Harlow's and Riverwalk in Mississippi, and Presque Isle Downs in Pennsylvania, with no timetable set. The nine properties generate US$280 million to US$300 million of adjusted EBITDA a year, including retail sportsbook and market access income. Proceeds go to general corporate purposes — possibly debt repayment, share buybacks or targeted investment in Churchill Downs Racetrack. Chief executive Bill Carstanjen called the deals an important step in unlocking regional gaming value and redeploying capital. The board has approved both sales, expected to complete in 2027 after regulatory approvals. Until then, 8.6 times is the yardstick for every remaining bid.",
         "<div class=\"article-callout\">Reference: <a href=\"https://casinobeats.com/2026/12/29/churchill-downs-sets-first-price-in-casino-sale-as-clairvest-pays-us940m-for-two-resorts/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats original report →</a></div>"
       ],
       "zh-TW": [
-        "Churchill Downs has agreed to sell del Lago and Terre Haute to Clairvest-managed funds for US$940m in cash, the first deals from its nine-casino sale. The price gives a benchmark for the seven regional properties still on the market, including Presque Isle in Pennsylvania and Oxford in Maine. The post Churchill Downs sets first price in casino sale as Clairvest pays US$940m for two resorts appeared first on CasinoBeats .",
+        "Churchill Downs 這宗賭場出售案裡，最有參考價值的數字不是9.4億美元總價，而是藏在裡面的倍數。紐約州滑鐵盧的 del Lago 度假賭場以5億美元、印第安納州的 Terre Haute 賭場度假村以4.4億美元，現金售予 Clairvest 集團管理的私募股權基金，價格仍可能依慣例調整。這是2026年7月掛牌的九家地區賭場中首批成交的兩家，也替還在架上的資產定下第一個真實價格基準。",
+        "## 8.6倍 EBITDA，推算剩下七家值多少",
+        "分析師估計合計價格約當 EBITDA 的8.6倍；對其餘組合套用略低的7.5至8.5倍，推算還能帶來約29億至33億美元總收益，稅費另計。這個區間讓出售計畫變成可建模的數字。兩宗交易各自獨立，Clairvest 買下持有兩家賭場的實體全部股權，任何一宗都不以另一宗完成為條件。",
+        "## Clairvest 這次出價，比買 Northfield Park 時更高",
+        "2025年10月，Clairvest 同意以5.46億美元買下俄亥俄州 MGM Northfield Park 的營運業務，依美國證券申報文件中的顧問分析，約當過去十二個月 EBITDA 的6.6倍。兩種算法不完全相同，但差距顯示買方為這兩家資產付得更多。Northfield Park 收購已於2026年4月21日完成，其 Equity Partners VII 基金與共同投資人投入1.65億美元取得多數股權，其中3,900萬美元來自集團本身。新買的兩家將是它第15與第16項實體博弈投資，直接曝險約1億美元，約占帳面價值一成。總裁麥可・瓦格曼認為改善空間在賭場樓面與遊客體驗的投入。",
+        "## 一家2017年的五指湖度假村，一家2024年的印第安納新秀",
+        "位於羅徹斯特與雪城之間的 del Lago 於2017年開業，205間客房，博弈樓面約9.4萬平方英尺，有1,665台吃角子老虎與80張真人牌桌，含撲克。Terre Haute 2024年開業，122間客房配約5.6萬平方英尺樓面，約1,000台老虎機與38張牌桌。較小、較新的那家仍賣到4.4億美元，接近 del Lago，儘管樓面只有對方一半多一點——說明估值很大一部分來自在地市場地位，而非坪數。",
+        "## 剩下七個名字，這兩宗預計2027年交割",
+        "仍待售的有佛羅里達州 Calder、愛荷華州 Hard Rock、緬因州 Oxford、馬里蘭州 Ocean Downs、密西西比州 Harlow's 與 Riverwalk、賓夕法尼亞州 Presque Isle Downs，公司未設時程。九家物業合計年產生2.8億至3億美元調整後 EBITDA，含零售運動博彩與市場准入收入。出售所得用於一般公司用途，可能償債、回購股份或投資 Churchill Downs 賽馬場。執行長比爾・卡斯坦延稱這是釋放地區博弈資產價值、重新配置資本的重要一步。董事會已批准兩宗出售，預計2027年取得監管核准後完成。在那之前，8.6倍就是之後每筆出價的對照標尺。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://casinobeats.com/2026/12/29/churchill-downs-sets-first-price-in-casino-sale-as-clairvest-pays-us940m-for-two-resorts/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Churchill Downs has agreed to sell del Lago and Terre Haute to Clairvest-managed funds for US$940m in cash, the first deals from its nine-casino sale. The price gives a benchmark for the seven regional properties still on the market, including Presque Isle in Pennsylvania and Oxford in Maine. The post Churchill Downs sets first price in casino sale as Clairvest pays US$940m for two resorts appeared first on CasinoBeats .",
+        "Churchill Downs 这宗赌场出售案里，最有参考价值的数字不是9.4亿美元总价，而是藏在里面的倍数。纽约州滑铁卢的 del Lago 度假赌场以5亿美元、印第安纳州的 Terre Haute 赌场度假村以4.4亿美元，现金售予 Clairvest 集团管理的私募股权基金，价格仍可能按惯例调整。这是2026年7月挂牌的九家地区赌场中首批成交的两家，也为还在架上的资产定下第一个真实价格基准。",
+        "## 8.6倍 EBITDA，推算剩下七家值多少",
+        "分析师估计合计价格约当 EBITDA 的8.6倍；对其余组合套用略低的7.5至8.5倍，推算还能带来约29亿至33亿美元总收益，税费另计。这让出售计划变成可建模的数字。两宗交易各自独立，Clairvest 买下持有两家赌场的实体全部股权，任何一宗都不以另一宗完成为条件。",
+        "## Clairvest 这次出价，比买 Northfield Park 时更高",
+        "2025年10月，Clairvest 同意以5.46亿美元买下俄亥俄州 MGM Northfield Park 的运营业务，按美国证券申报文件中的顾问分析，约当过去十二个月 EBITDA 的6.6倍。两种算法不完全相同，但差距显示买方为这两家资产付得更多。Northfield Park 收购已于2026年4月21日完成，其 Equity Partners VII 基金与共同投资者投入1.65亿美元取得多数股权，其中3900万美元来自集团本身。新买的两家将是它第15与第16项实体博弈投资，直接风险敞口约1亿美元，约占账面价值一成。总裁迈克尔·瓦格曼认为改善空间在赌场楼面与游客体验的投入。",
+        "## 一家2017年的五指湖度假村，一家2024年的印第安纳新秀",
+        "位于罗切斯特与锡拉丘兹之间的 del Lago 于2017年开业，205间客房，博弈楼面约9.4万平方英尺，有1665台老虎机与80张真人牌桌，含扑克。Terre Haute 2024年开业，122间客房配约5.6万平方英尺楼面，约1000台老虎机与38张牌桌。较小、较新的那家仍卖到4.4亿美元，接近 del Lago，尽管楼面只有对方一半多一点——说明估值很大一部分来自本地市场地位，而非面积。",
+        "## 剩下七个名字，这两宗预计2027年交割",
+        "仍待售的有佛罗里达州 Calder、爱荷华州 Hard Rock、缅因州 Oxford、马里兰州 Ocean Downs、密西西比州 Harlow's 与 Riverwalk、宾夕法尼亚州 Presque Isle Downs，公司未设时程。九家物业合计年产生2.8亿至3亿美元调整后 EBITDA，含零售体育博彩与市场准入收入。出售所得用于一般公司用途，可能偿债、回购股份或投资 Churchill Downs 赛马场。首席执行官比尔·卡斯坦延称这是释放地区博弈资产价值、重新配置资本的重要一步。董事会已批准两宗出售，预计2027年取得监管批准后完成。在那之前，8.6倍就是之后每笔出价的对照标尺。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://casinobeats.com/2026/12/29/churchill-downs-sets-first-price-in-casino-sale-as-clairvest-pays-us940m-for-two-resorts/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/29825629/"
   },
   {
     "slug": "aia-ceo-peter-kesitilwe-2027-is-the-year-to-turn-knowledge-sharing-i",
@@ -1100,9 +1308,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-29",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/5833747/pexels-photo-5833747.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/1368484/pexels-photo-1368484.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://igamingbusiness.com/legal-compliance/aia-ceo-peter-kesitilwe-turning-knowledge-sharing-into-action/",
     "sourceName": "iGaming Business",
@@ -1111,8 +1319,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "AiA CEO Peter Kesitilwe: 2027 is the year to turn knowledge sharing into action",
-      "zh-TW": "AiA CEO Peter Kesitilwe: 2027 is the year to turn knowledge sharing into action",
-      "zh-CN": "AiA CEO Peter Kesitilwe: 2027 is the year to turn knowledge sharing into action"
+      "zh-CN": "AiA 首席执行官 Kesitilwe：2027 年把知识分享变成实际行动",
+      "zh-TW": "AiA 執行長 Kesitilwe：2027 年把知識分享變成實際行動"
     },
     "kicker": {
       "en": "LATEST",
@@ -1120,24 +1328,55 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Peter Kesitilwe, CEO of the African iGaming Alliance (AiA), explains how 2027 offers an opportunity for the body to turn the knowledge it’s gathered into tangible action.",
-      "zh-TW": "Peter Kesitilwe, CEO of the African iGaming Alliance (AiA), explains how 2027 offers an opportunity for the body to turn the knowledge it’s gathered into tangible action.",
-      "zh-CN": "Peter Kesitilwe, CEO of the African iGaming Alliance (AiA), explains how 2027 offers an opportunity for the body to turn the knowledge it’s gathered into tangible action."
+      "en": "African iGaming Alliance chief Peter Kesitilwe says 2027 is when shared knowledge on tax, player protection and illegal gambling must become policy and action.",
+      "zh-CN": "非洲 iGaming 联盟首席执行官 Peter Kesitilwe 认为，2027 年应把税制、玩家保护与非法市场的累积知识，转化为政策与实际行动。",
+      "zh-TW": "非洲 iGaming 聯盟執行長 Peter Kesitilwe 認為，2027 年應把稅制、玩家保護與非法市場的累積知識，轉化為政策與實際行動。"
     },
     "body": {
       "en": [
-        "Peter Kesitilwe, CEO of the African iGaming Alliance (AiA), explains how 2027 offers an opportunity for the body to turn the knowledge it’s gathered into tangible action.",
+        "First build the knowledge, then turn it into policy, and only then act. That three-step sequence is how Peter Kesitilwe, chief executive of the African iGaming Alliance (AiA), frames 2027. Appointed the alliance's first CEO in September 2025, he spent his opening period building its profile and credibility; in November it became an associate member of the Gaming Regulators Africa Forum,. The knowledge gathered so far centres on taxation, player protection and the illegal market. Next year, he says, it must be implemented with regulators, governments and central banks to clean up African markets.",
+        "The timing is not accidental. Kesitilwe points to Brazil's betting ban, in a market long seen as the next major growth opportunity, as likely to divert industry attention towards Africa. Yet he resists the emerging-market label: a young population, internet penetration, mobile-first habits and widespread mobile-money wallets make Africa, in his phrase, a market in transition,.",
+        "## Tax design decides whether licensed operators survive",
+        "Taxation is the first test. Several markets have raised taxes or are weighing increases, and Kesitilwe argues design matters as much as the rate. The AiA is preparing an Africa-wide tax heat map for talks with tax authorities on balancing revenue and sustainability. Taxing 20% to 25% of gross gaming revenue is workable, he says; taxing players is the error, because withholding taxes on deposits and winnings push people offshore, outside the licensed market. Not every wallet deposit is gambling money, he adds, so taxing it makes little sense.",
+        "Senegal is his cautionary example. Licensed operators' fees to LONASE doubled from 15% to 30% at the start of this year; revenue fell well short of expectations as players shifted to unlicensed offerings, and some AiA members pulled out. Senegal is now considering lower rates, a positive sign in his view. His warning is blunt: if taxes are too high, legitimate operators will leave your market.",
+        "## A 77% illegal market sets the real benchmark",
+        "That warning lands harder against the scale of unlicensed play. Kesitilwe cites a Gaming Compliance International study from earlier this year finding that 77% of total online African gaming gross gaming revenue in 2025 came from the unregulated portion. The illegal market also headlined the first Africa Safer Gambling Week, hosted by the AiA in September, and part of the problem, he believes, is that players often cannot tell licensed from unlicensed operators.",
+        "He is realistic about the ceiling: the illegal market will never be closed completely. The achievable goal is channelisation, making tax-paying operators that employ local nationals competitive enough that players stay inside the regulated system. Every measure weakening licensed operators, in this logic, widens the gap regulators want to close.",
+        "## Ethiopia's empty chairs and Lagos's prediction licences",
+        "Two country files show how fast the ground moves. Ethiopia revoked all sports betting licences in December 2025 over illegality and weak oversight, and relaunch plans are in motion. Kesitilwe asks where the players went meanwhile: in a country of 130 million, bringing them back will be very difficult. In Nigeria, Lagos state has granted five prediction-market licences, details scarce, and the AiA is watching that experiment, alongside crypto, in a sector he says evolves almost every other day.",
+        "That pace is why he wants 2027 to be an implementation year, not another round of shared observations. Whether governments accept his tax arithmetic, and whether licensed operators can compete with a 77% illegal market, will decide if the knowledge phase was a foundation or merely a prelude.",
         "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/legal-compliance/aia-ceo-peter-kesitilwe-turning-knowledge-sharing-into-action/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
       ],
       "zh-TW": [
-        "Peter Kesitilwe, CEO of the African iGaming Alliance (AiA), explains how 2027 offers an opportunity for the body to turn the knowledge it’s gathered into tangible action.",
+        "先累積知識，再把知識變成政策，最後才是行動——非洲 iGaming 聯盟（AiA）執行長 Peter Kesitilwe 用這三個步驟描繪 2027 年。他在 2025 年 9 月成為聯盟首任執行長，第一年主要在建立知名度與公信力；今年 11 月，AiA 成為非洲博弈監管機構論壇準會員，他珍視這份認可，因為它來自監管機構本身。聯盟累積的知識集中在稅制、玩家保護與非法市場。他說，明年要與監管機構、政府和中央銀行合作，把這些材料落實，整頓非洲市場。",
+        "時機並非偶然。Kesitilwe 指出，巴西禁止投注後，這個原被視為下一個主要成長機會的市場，可能把業界注意力轉向非洲。但他不願只稱非洲為新興市場：人口年輕、網路普及、以手機為先，加上行動支付錢包廣泛使用，他形容這是一個「轉型中的市場」，許多事情已經在發生。",
+        "## 稅制設計，決定持牌業者能否活下去",
+        "稅制是第一道考驗。多個市場已調高稅率或正在考慮，Kesitilwe 認為設計方式與稅率同樣重要。AiA 正在製作涵蓋全非洲的稅制熱力圖，準備與稅務機關討論，在政府收入與業者可持續經營之間找平衡。他說，按博弈總收入（GGR）課徵 20% 至 25% 可行；向玩家課稅才是錯誤，因為對存款與獎金扣繳，會把人推向離岸與持牌市場之外。錢包存款也未必都用於博弈，對此課稅並不合理。",
+        "塞內加爾是前車之鑑。今年初持牌業者繳給 LONASE 的費用由 15% 倍增至 30%，收入卻遠低於預期，玩家轉向無牌平台，部分 AiA 會員直接退出。如今塞內加爾正考慮調降，他稱這是正面訊號。他的警告很直接：稅太高，合法業者就會離開你的市場。",
+        "## 非法市場佔 77%，才是真正的對手",
+        "這句警告放在非法博弈的規模下更沉重。Kesitilwe 引用 Gaming Compliance International 今年稍早的研究：2025 年非洲線上博弈總收入中，77% 來自未受監管的部分。非法市場也是 AiA 今年 9 月主辦的首屆「非洲更安全博弈週」的核心議題；他認為問題一部分在於，玩家往往分不清持牌與無牌業者。",
+        "他對上限很務實：非法市場永遠不可能完全關閉。可達成的目標是引導玩家留在合法體系——讓繳稅、雇用本地員工的業者足以與非法對手競爭。依這條邏輯，任何削弱持牌業者的措施，都會擴大監管機構想縮小的差距。",
+        "## 衣索比亞的空位，與拉哥斯的預測市場牌照",
+        "兩個案例顯示局勢變得多快。衣索比亞在 2025 年 12 月因非法行為與監管不足，撤銷所有體育投注牌照，目前正籌備重啟。Kesitilwe 問，玩家在此期間去了哪裡？在 1.3 億人口的國家，要把他們帶回來非常困難。奈及利亞拉哥斯州則已發出五張預測市場牌照，細節仍少；AiA 正關注這場實驗，也盯著加密貨幣——他說這行幾乎每隔一天就在演變。",
+        "正因如此，他希望 2027 年是落實的一年，而非又一輪經驗分享。各國政府是否接受他的稅制算術、持牌業者能否與佔 77% 的非法市場競爭，將決定這段累積知識的時期是打地基，還是僅僅是序曲。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/legal-compliance/aia-ceo-peter-kesitilwe-turning-knowledge-sharing-into-action/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Peter Kesitilwe, CEO of the African iGaming Alliance (AiA), explains how 2027 offers an opportunity for the body to turn the knowledge it’s gathered into tangible action.",
+        "先积累知识，再把知识变成政策，最后才是行动——非洲 iGaming 联盟（AiA）首席执行官 Peter Kesitilwe 用这三个步骤描绘 2027 年。他在 2025 年 9 月成为联盟首任首席执行官，第一年主要在建立知名度与公信力；今年 11 月，AiA 成为非洲博彩监管机构论坛准会员，他珍视这份认可，因为它来自监管机构本身。联盟积累的知识集中在税制、玩家保护与非法市场。他说，明年要与监管机构、政府和中央银行合作，把这些材料落实，整顿非洲市场。",
+        "时机并非偶然。Kesitilwe 指出，巴西禁止投注后，这个原被视为下一个主要增长机会的市场，可能把行业注意力转向非洲。但他不愿只称非洲为新兴市场：人口年轻、网络普及、以手机为先，加上移动支付钱包广泛使用，他形容这是一个“转型中的市场”，许多事情已经在发生。",
+        "## 税制设计，决定持牌运营商能否活下去",
+        "税制是第一道考验。多个市场已调高税率或正在考虑，Kesitilwe 认为设计方式与税率同样重要。AiA 正在制作涵盖全非洲的税制热力图，准备与税务机关讨论，在政府收入与运营商可持续经营之间找平衡。他说，按博彩总收入（GGR）征收 20% 至 25% 可行；向玩家征税才是错误，因为对存款与奖金扣缴，会把人推向离岸与持牌市场之外。钱包存款也未必都用于博彩，对此征税并不合理。",
+        "塞内加尔是前车之鉴。今年初持牌运营商缴给 LONASE 的费用由 15% 倍增至 30%，收入却远低于预期，玩家转向无牌平台，部分 AiA 会员直接退出。如今塞内加尔正考虑调降，他称这是正面信号。他的警告很直接：税太高，合法运营商就会离开你的市场。",
+        "## 非法市场占 77%，才是真正的对手",
+        "这句警告放在非法博彩的规模下更沉重。Kesitilwe 引用 Gaming Compliance International 今年稍早的研究：2025 年非洲线上博彩总收入中，77% 来自未受监管的部分。非法市场也是 AiA 今年 9 月主办的首届“非洲更安全博彩周”的核心议题；他认为问题一部分在于，玩家往往分不清持牌与无牌运营商。",
+        "他对上限很务实：非法市场永远不可能完全关闭。可达成的目标是引导玩家留在合法体系——让缴税、雇用本地员工的运营商足以与非法对手竞争。依这条逻辑，任何削弱持牌运营商的措施，都会扩大监管机构想缩小的差距。",
+        "## 埃塞俄比亚的空位，与拉各斯的预测市场牌照",
+        "两个案例显示局势变得多快。埃塞俄比亚在 2025 年 12 月因非法行为与监管不足，撤销所有体育投注牌照，目前正筹备重启。Kesitilwe 问，玩家在此期间去了哪里？在 1.3 亿人口的国家，要把他们带回来非常困难。尼日利亚拉各斯州则已发出五张预测市场牌照，细节仍少；AiA 正关注这场实验，也盯着加密货币——他说这行几乎每隔一天就在演变。",
+        "正因如此，他希望 2027 年是落实的一年，而非又一轮经验分享。各国政府是否接受他的税制算术、持牌运营商能否与占 77% 的非法市场竞争，将决定这段积累知识的时期是打地基，还是仅仅是序曲。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/legal-compliance/aia-ceo-peter-kesitilwe-turning-knowledge-sharing-into-action/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/1368484/"
   },
   {
     "slug": "asia-s-gambling-industry-in-2026-progress-with-the-handbrake-on",
@@ -1145,9 +1384,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-28",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/11742808/pexels-photo-11742808.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/28939970/pexels-photo-28939970.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://igamingbusiness.com/casino-games/asias-gambling-industry-in-2026-progress-with-the-handbrake-on/",
     "sourceName": "iGaming Business",
@@ -1156,8 +1395,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Asia’s gambling industry in 2026: Progress with the handbrake on",
-      "zh-TW": "Asia’s gambling industry in 2026: Progress with the handbrake on",
-      "zh-CN": "Asia’s gambling industry in 2026: Progress with the handbrake on"
+      "zh-CN": "2026 年亚洲博彩业：拉着手刹前进的一年",
+      "zh-TW": "2026 年亞洲博弈業：拉著手煞車前進的一年"
     },
     "kicker": {
       "en": "LATEST",
@@ -1165,24 +1404,64 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "From the Philippines' regulatory reset to Macau's evolving casino model and India's prohibition of online money games, Asia's gambling landscape continued to shift in 2026.",
-      "zh-TW": "From the Philippines' regulatory reset to Macau's evolving casino model and India's prohibition of online money games, Asia's gambling landscape continued to shift in 2026.",
-      "zh-CN": "From the Philippines' regulatory reset to Macau's evolving casino model and India's prohibition of online money games, Asia's gambling landscape continued to shift in 2026."
+      "en": "From the Philippines' regulatory reset and Macau's evolving casino model to India's ban on online money games, Asia moved forward in 2026 without releasing the brake.",
+      "zh-CN": "从菲律宾的监管重置、澳门赌场模式的转变，到印度禁止线上金钱游戏，亚洲博彩业在 2026 年持续前进，却始终没有放开刹车。",
+      "zh-TW": "從菲律賓的監管重置、澳門賭場模式的轉變，到印度禁止線上金錢遊戲，亞洲博弈業在 2026 年持續前進，卻始終沒有放開煞車。"
     },
     "body": {
       "en": [
-        "From the Philippines' regulatory reset to Macau's evolving casino model and India's prohibition of online money games, Asia's gambling landscape continued to shift in 2026.",
+        "Driving with the handbrake on still gets you moving; the engine just works harder and nobody relaxes. That is Keith McDonnell's verdict on Asian gambling in 2026: progress with the handbrake firmly on. McDonnell, who has advised on Asian market entry since 2011, says demand was never the problem. Asia has population, digital adoption and appetite; it lacks enough sustainable, commercially viable regulatory frameworks. Capital, technology and expertise exist, but investment thrives on certainty, and certainty is in short supply.",
+        "For Taiwan and regional readers, the lesson is practical: predictable rules, not player numbers, draw serious operators. Land-based Macau, Singapore, Japan and Vietnam encouraged; online Philippines and India rode rougher.",
+        "## The Philippines: an open door with a queue",
+        "McDonnell calls the Philippines Asia's most compelling regulated online opportunity for international operators, given its framework and industry infrastructure. Attractive is not easy, though: a moratorium on new operator licences and minimum guaranteed fees should accelerate consolidation and mergers, while B2B suppliers can bring proven technology, content and expertise.",
+        "Political risk is the counterweight. Stronger oversight is welcome, he cautions, but heavy restrictions on licensed firms without equally effective action against illegal operators could undermine official goals; sustainability means balancing consumer protection, commercial viability and government revenue. After the POGO ban, Manila, Clark and Cebu anchor a resort-and-tourism push, yet tourism income will not simply replace offshore gaming revenue. He hopes 2027 brings less uncertainty and perhaps reopened PIGO licensing.",
+        "## Macau evolves, Singapore proves predictability",
+        "Macau remains, for McDonnell, the undisputed heavyweight champion of Asian casino gaming. Its 2026 story is evolution, not recovery: mass and premium-mass customers over historic VIP reliance, a healthier model, while restaurants, shopping and entertainment diversification remains a work in progress. Competing for international leisure spending against Singapore, the Philippines and eventually Japan is its harder task.",
+        "Singapore shows deliberate regulation working. Strict rules and commercial success are not mutually exclusive; investors need predictable regulation more than liberal regulation. Marina Bay Sands courts premium visitors with luxury hospitality, business events and entertainment, Resorts World Sentosa blends gaming with family leisure, and both are expanding. But copying resorts is not copying the ecosystem that makes them succeed.",
+        "## India delivered clarity investors did not want",
+        "India contrasts potential with policy most sharply. Huge population, young digital users, sporting enthusiasm and tech talent attract interest, yet prohibition of online money games has fundamentally altered prospects. McDonnell's irony: India delivered regulatory clarity through prohibition, just not the clarity industry or investors hoped for.",
+        "He asks whether prohibition cuts harm or pushes activity unregulated, preferring product-by-product rules, proportionate tax and enforcement. He expects no major 2027 change.",
+        "## Japan, Vietnam, Thailand and the patience test",
+        "Japan and Vietnam top his 2027 watchlist. Osaka's integrated resort progresses towards a planned 2030 opening, with possible further licences, but capital, complexity and timelines demand deep pockets and patience. Vietnam has a growing middle class, tourism appeal, gradually easing domestic casino restrictions and a sports-betting framework whose viability depends on detail. Thailand remains the prospect that fails to materialise; political discussion is not commercial opportunity, so it stays on the watchlist, not the business plan.",
+        "Ahead he expects online-land-based convergence and loyalty over raw acquisition. Never treat Asia as one market, he warns: Manila's formula will not simply work in Tokyo or Bangkok. Patience is a professional qualification; the handbrake may loosen in 2027, with no sudden release.",
         "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/casino-games/asias-gambling-industry-in-2026-progress-with-the-handbrake-on/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
       ],
       "zh-TW": [
-        "From the Philippines' regulatory reset to Macau's evolving casino model and India's prohibition of online money games, Asia's gambling landscape continued to shift in 2026.",
+        "拉著手煞車開車，車子還是會動，只是引擎更吃力，車上的人也放鬆不下來。這是 Keith McDonnell 對 2026 年亞洲博弈業的總結：拉著手煞車前進。自 2011 年起顧問亞洲市場進入的 McDonnell 說，問題不在需求——亞洲有人口、數位普及與意願，缺的是足夠多可持續、商業可行的監管框架。資金、技術與專業都在，但投資需要確定性，而確定性稀缺。",
+        "對台灣與區域讀者，教訓很實際：吸引正規業者的是可預測的規則，不是玩家數量。澳門、新加坡、日本、越南的實體博弈帶來鼓勵，菲律賓與印度線上市場則顛簸得多。",
+        "## 菲律賓：敞開的門，門口排著隊",
+        "McDonnell 稱菲律賓是國際業者在亞洲最具吸引力的受監管線上機會，憑其框架與產業基礎。但吸引力不等於容易：新牌照暫停發放、最低保證費用上路，將加速整合與併購；B2B 供應商則可帶入成熟技術、內容與經驗。",
+        "政治風險是另一面砝碼。加強監管值得歡迎，但若限制持牌業者、對非法業者執法卻跟不上，反而削弱官方目標；可持續性在於平衡消費者保護、商業可行性與政府收入。POGO 禁令後，馬尼拉、克拉克、宿霧支撐度假村與觀光布局，但觀光收入無法簡單取代離岸博弈收入。他希望 2027 年不確定性降低，PIGO 牌照或能重新開放。",
+        "## 澳門在演進，新加坡證明可預測的價值",
+        "在 McDonnell 眼中，澳門仍是亞洲賭場博弈無可爭議的重量級冠軍。它的 2026 年是演進而非復甦：客群由貴賓轉向大眾與高端大眾，模式更健康；餐飲、購物、娛樂多元化仍在進行。與新加坡、菲律賓及未來的日本爭奪國際休閒消費，才是更難的功課。",
+        "新加坡示範了刻意設計的監管。嚴格規則與商業成功並不互斥，投資者更需要可預測、而非寬鬆的監管。濱海灣金沙以奢華住宿、商務活動與娛樂吸引高端旅客，聖淘沙名勝世界結合博弈與家庭休閒，兩者都在擴建。但複製度假村，不等於複製讓它成功的生態系。",
+        "## 印度給了明確性，卻不是投資者想要的",
+        "印度是潛力與政策落差最鮮明的例子。龐大人口、年輕數位族群、體育熱情與科技人才引人注目，線上金錢遊戲禁令卻根本改變前景。McDonnell 的諷刺是：印度確實透過禁令給了監管明確性，只是不是業界與投資者希望的那種。",
+        "他問禁令是減少傷害，還是把活動推向未受監管領域，偏好依產品與風險區分管理。他也不預期印度 2027 年重大轉向。",
+        "## 日本、越南、泰國與耐心考驗",
+        "日本與越南是他 2027 年觀察重點。大阪綜合度假村朝 2030 年開幕推進，未來或有更多牌照，但資金、複雜度與時程要求口袋深、耐心足。越南有成長中的中產階級、觀光吸引力、逐步放寬的本地進賭場限制，體育投注框架能否商業化取決於細節。泰國則屢屢落空；政治討論不是商業機會，因此只在觀察名單，不在商業計畫。",
+        "他預期線上與實體融合、忠誠勝過單純獲客，並提醒切勿把亞洲當單一市場：馬尼拉的公式不會直接適用東京或曼谷。耐心是專業資格；2027 年手煞車或許鬆一點，別期待突然放開。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/casino-games/asias-gambling-industry-in-2026-progress-with-the-handbrake-on/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "From the Philippines' regulatory reset to Macau's evolving casino model and India's prohibition of online money games, Asia's gambling landscape continued to shift in 2026.",
+        "拉着手刹开车，车子还是会动，只是发动机更吃力，车上的人也放松不下来。这是 Keith McDonnell 对 2026 年亚洲博彩业的总结：拉着手刹前进。自 2011 年起顾问亚洲市场进入的 McDonnell 说，问题不在需求——亚洲有人口、数字普及与意愿，缺的是足够多可持续、商业可行的监管框架。资金、技术与专业都在，但投资需要确定性，而确定性稀缺。",
+        "对台湾与区域读者，教训很实际：吸引正规运营商的是可预测的规则，不是玩家数量。澳门、新加坡、日本、越南的实体博彩带来鼓励，菲律宾与印度线上市场则颠簸得多。",
+        "## 菲律宾：敞开的门，门口排着队",
+        "McDonnell 称菲律宾是国际运营商在亚洲最具吸引力的受监管线上机会，凭其框架与产业基础。但吸引力不等于容易：新牌照暂停发放、最低保证费用上路，将加速整合与并购；B2B 供应商则可带入成熟技术、内容与经验。",
+        "政治风险是另一面砝码。加强监管值得欢迎，但若限制持牌运营商、对非法运营商执法却跟不上，反而削弱官方目标；可持续性在于平衡消费者保护、商业可行性与政府收入。POGO 禁令后，马尼拉、克拉克、宿务支撑度假村与旅游布局，但旅游收入无法简单取代离岸博彩收入。他希望 2027 年不确定性降低，PIGO 牌照或能重新开放。",
+        "## 澳门在演进，新加坡证明可预测的价值",
+        "在 McDonnell 眼中，澳门仍是亚洲赌场博彩无可争议的重量级冠军。它的 2026 年是演进而非复苏：客群由贵宾转向大众与高端大众，模式更健康；餐饮、购物、娱乐多元化仍在进行。与新加坡、菲律宾及未来的日本争夺国际休闲消费，才是更难的功课。",
+        "新加坡示范了刻意设计的监管。严格规则与商业成功并不互斥，投资者更需要可预测、而非宽松的监管。滨海湾金沙以奢华住宿、商务活动与娱乐吸引高端旅客，圣淘沙名胜世界结合博彩与家庭休闲，两者都在扩建。但复制度假村，不等于复制让它成功的生态系统。",
+        "## 印度给了明确性，却不是投资者想要的",
+        "印度是潜力与政策落差最鲜明的例子。庞大人口、年轻数字群体、体育热情与科技人才引人注目，线上金钱游戏禁令却根本改变前景。McDonnell 的讽刺是：印度确实通过禁令给了监管明确性，只是不是行业与投资者希望的那种。",
+        "他问禁令是减少伤害，还是把活动推向未受监管领域，偏好依产品与风险区分管理。他也不预期印度 2027 年重大转向。",
+        "## 日本、越南、泰国与耐心考验",
+        "日本与越南是他 2027 年观察重点。大阪综合度假村朝 2030 年开业推进，未来或有更多牌照，但资金、复杂度与时程要求口袋深、耐心足。越南有成长中的中产阶级、旅游吸引力、逐步放宽的本地进赌场限制，体育投注框架能否商业化取决于细节。泰国则屡屡落空；政治讨论不是商业机会，因此只在观察名单，不在商业计划。",
+        "他预期线上与实体融合、忠诚胜过单纯获客，并提醒切勿把亚洲当单一市场：马尼拉的公式不会直接适用于东京或曼谷。耐心是专业资格；2027 年手刹或许松一点，别期待突然放开。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/casino-games/asias-gambling-industry-in-2026-progress-with-the-handbrake-on/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/28939970/"
   },
   {
     "slug": "allwyn-s-national-lottery-paid-out-961-million-in-million-pound-priz",
@@ -1190,9 +1469,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-28",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/9072321/pexels-photo-9072321.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/30427909/pexels-photo-30427909.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://igamingbusiness.com/lottery/allwyns-national-lottery-paid-out-961-million-in-million-pound-prizes-in-2026/",
     "sourceName": "iGaming Business",
@@ -1201,8 +1480,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Allwyn’s National Lottery paid out £961 million in million-pound prizes in 2026",
-      "zh-TW": "Allwyn’s National Lottery paid out £961 million in million-pound prizes in 2026",
-      "zh-CN": "Allwyn’s National Lottery paid out £961 million in million-pound prizes in 2026"
+      "zh-CN": "英国国家彩票 2026 年派发 9.61 亿英镑百万大奖，平均每 20 小时诞生一位百万富翁",
+      "zh-TW": "英國國家彩券 2026 年派發 9.61 億英鎊百萬大獎，平均每 20 小時誕生一位百萬富翁"
     },
     "kicker": {
       "en": "LATEST",
@@ -1211,23 +1490,51 @@ window.ARTICLES_DATA = [
     },
     "excerpt": {
       "en": "422 players won a million pounds or more, while total prize payouts passed £4 billion across all games.",
-      "zh-TW": "422 players won a million pounds or more, while total prize payouts passed £4 billion across all games.",
-      "zh-CN": "422 players won a million pounds or more, while total prize payouts passed £4 billion across all games."
+      "zh-CN": "422 名玩家赢得至少一百万英镑，各游戏总派彩突破 40 亿英镑。",
+      "zh-TW": "422 名玩家贏得至少一百萬英鎊，各遊戲總派彩突破 40 億英鎊。"
     },
     "body": {
       "en": [
-        "422 players won a million pounds or more, while total prize payouts passed £4 billion across all games.",
+        "Every 20 hours, on average, somebody in the United Kingdom became a lottery millionaire in 2026. That is the rhythm behind Allwyn's headline figures for the National Lottery: 422 prizes of £1 million or more, worth a combined £961 million. How the total was counted matters too — the year measured is not quite the calendar year, and the biggest figure contains an estimate.",
+        "## 422 millionaires, and what the counting period covers",
+        "The high-tier totals cover prizes won between 1 January and 14 December. Within that window, the 422 million-pound-plus prizes average out to roughly one every 20 hours. Widen the lens to prizes of £50,000 or more and the count rises to 793 high-tier prizes worth more than £1 billion combined. The £4 billion total is a different kind of number: it combines actual payouts across all games from January to November with December estimated, so it is a full-year projection rather than a final audited sum.",
+        "Allwyn also broke its millionaires down by name, job and star sign. John was the most common name among male winners, followed by Michael, David and Robert, while Rebecca led among women. Building and construction workers topped the professions, ahead of managers and directors, care, social work and charity staff, and professional drivers. Aquarius led the star signs, ahead of Aries and Cancer. As senior winners' advisor Andy Carter noted, none of that makes anyone luckier — it portrays who plays, not a formula for winning.",
+        "## EuroMillions supplied the year's biggest cheques",
+        "The largest wins came from EuroMillions. A single UK ticket won £181 million on 10 March, the third-largest National Lottery prize in UK history. On 21 April, two UK players each took £41.8 million, sharing a £125.5 million jackpot with a winner in France, and another UK ticket won £111.7 million on 25 September. Those three draws alone make up a substantial slice of the £961 million, the nature of jackpot-led prize pools: a few enormous wins sit atop hundreds of merely life-changing ones.",
+        "The year also produced the National Lottery's 8,000th millionaire, Lindsey Barnes, a mother of three from Surrey, who won £1 million with a last-minute Lotto Lucky Dip. The count was still rising as the figures appeared, with ten more millionaires guaranteed in the EuroMillions draw on Tuesday 29 December — outside the 14 December cut-off, and therefore outside the 422.",
+        "## Powerball arrives, and the good-causes ledger",
+        "July brought a structural change: Allwyn launched Powerball in the UK, the first time the US game had been offered outside the United States. In August it offered UK players a £521 million jackpot, paid over 30 years, described by Allwyn as the biggest jackpot ever available through the National Lottery. Whether headline prizes of that scale change who plays, and how often, is what the 2027 figures will show.",
+        "On the other side of the ledger, Allwyn says players raised around £33 million a week for good causes last year. Since the 1994 launch, the National Lottery has raised more than £53 billion, funded more than 700,000 UK projects and paid out more than £100 billion in prizes. Against that history, 2026's 422 new millionaires are one year's entry in a long account — remarkable less for any single cheque than for their steady, roughly 20-hour drumbeat.",
         "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/lottery/allwyns-national-lottery-paid-out-961-million-in-million-pound-prizes-in-2026/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
       ],
       "zh-TW": [
-        "422 players won a million pounds or more, while total prize payouts passed £4 billion across all games.",
+        "2026 年，英國平均每 20 小時就誕生一位彩券百萬富翁。這是國家彩券營運商 Allwyn 年度數字背後的節奏：422 個至少一百萬英鎊的獎項，合計 9.61 億英鎊。總額固然驚人，計算方式也同樣重要——被量測的「這一年」不完全等於曆年，最大的那個數字還包含估算。",
+        "## 422 位百萬富翁，統計期間涵蓋什麼",
+        "高額獎項統計涵蓋 1 月 1 日至 12 月 14 日贏得的獎金，422 個百萬英鎊以上獎項平均約每 20 小時出現一個。門檻放寬到 5 萬英鎊以上，高額獎項共 793 個，合計超過 10 億英鎊。40 億英鎊則是另一種數字：1 月至 11 月各遊戲的實際派彩加上 12 月估算，應理解為全年推估值，而非最終結算總額。",
+        "Allwyn 也依姓名、職業與星座拆解這批得主。男性最常見的名字是 John，其次 Michael、David、Robert；女性以 Rebecca 最多。職業以建築營造業居首，其次是經理與董事、照護與社工及慈善工作者、職業駕駛；星座由水瓶座領先，其後牡羊座、巨蟹座。正如 Allwyn 資深得主顧問 Andy Carter 所說，這些都不會讓人更幸運——排名描繪的是誰在買彩券，不是中獎公式。",
+        "## 歐洲百萬彩券包辦年度最大獎",
+        "年度最大獎來自歐洲百萬彩券。3 月 10 日，一張英國彩券獨得 1.81 億英鎊，為英國國家彩券史上第三大獎。4 月 21 日，兩名英國玩家各得 4,180 萬英鎊，與一名法國得主瓜分 1.255 億英鎊頭獎；9 月 25 日，另一張英國彩券再贏 1.117 億英鎊。光這三期就占 9.61 億英鎊的相當比例，這是頭獎主導獎金池的本質：少數天文數字，疊在數百筆「只是」改變人生的獎金之上。",
+        "這一年也誕生國家彩券史上第 8,000 位百萬富翁：薩里郡三個孩子的母親 Lindsey Barnes，靠最後一刻買的 Lotto Lucky Dip 隨機選號贏得 100 萬英鎊。數字公布時計數還在上升，12 月 29 日星期二的歐洲百萬彩券保證再產生十位百萬富翁——落在 12 月 14 日截止日之後，不在 422 之內。",
+        "## Powerball 登陸英國，與公益金的帳本",
+        "7 月帶來結構性改變：Allwyn 在英國推出 Powerball，這是該美國遊戲首次在美國以外發售。8 月它提供 5.21 億英鎊頭獎、分 30 年支付，Allwyn 稱為國家彩券歷來最大的頭獎。這種量級是否改變買彩券的人群與頻率，要看 2027 年的數字。",
+        "帳本另一邊，Allwyn 表示玩家去年每週為公益事業籌得約 3,300 萬英鎊。自 1994 年發行以來，國家彩券已籌得逾 530 億英鎊、資助英國逾 70 萬個項目、派發逾 1,000 億英鎊獎金。放在這段歷史裡，2026 年的 422 位新百萬富翁只是長帳中的一年——特別之處不在任何一張支票，而在約每 20 小時一筆的穩定節奏。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/lottery/allwyns-national-lottery-paid-out-961-million-in-million-pound-prizes-in-2026/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "422 players won a million pounds or more, while total prize payouts passed £4 billion across all games.",
+        "2026 年，英国平均每 20 小时就诞生一位彩票百万富翁。这是国家彩票运营商 Allwyn 年度数字背后的节奏：422 个至少一百万英镑的奖项，合计 9.61 亿英镑。总额固然惊人，计算方式也同样重要——被量测的“这一年”不完全等于历年，最大的那个数字还包含估算。",
+        "## 422 位百万富翁，统计期间涵盖什么",
+        "高额奖项统计涵盖 1 月 1 日至 12 月 14 日赢得的奖金，422 个百万英镑以上奖项平均约每 20 小时出现一个。门槛放宽到 5 万英镑以上，高额奖项共 793 个，合计超过 10 亿英镑。40 亿英镑则是另一种数字：1 月至 11 月各游戏的实际派彩加上 12 月估算，应理解为全年推估值，而非最终结算总额。",
+        "Allwyn 也依姓名、职业与星座拆解这批得主。男性最常见的名字是 John，其次 Michael、David、Robert；女性以 Rebecca 最多。职业以建筑营造业居首，其次是经理与董事、照护与社工及慈善工作者、职业驾驶；星座由水瓶座领先，其后白羊座、巨蟹座。正如 Allwyn 资深得主顾问 Andy Carter 所说，这些都不会让人更幸运——排名描绘的是谁在买彩票，不是中奖公式。",
+        "## 欧洲百万彩票包办年度最大奖",
+        "年度最大奖来自欧洲百万彩票。3 月 10 日，一张英国彩票独得 1.81 亿英镑，为英国国家彩票史上第三大奖。4 月 21 日，两名英国玩家各得 4,180 万英镑，与一名法国得主瓜分 1.255 亿英镑头奖；9 月 25 日，另一张英国彩票再赢 1.117 亿英镑。光这三期就占 9.61 亿英镑的相当比例，这是头奖主导奖金池的本质：少数天文数字，叠在数百笔“只是”改变人生的奖金之上。",
+        "这一年也诞生国家彩票史上第 8,000 位百万富翁：萨里郡三个孩子的母亲 Lindsey Barnes，靠最后一刻买的 Lotto Lucky Dip 随机选号赢得 100 万英镑。数字公布时计数还在上升，12 月 29 日星期二的欧洲百万彩票保证再产生十位百万富翁——落在 12 月 14 日截止日之后，不在 422 之内。",
+        "## Powerball 登陆英国，与公益金的账本",
+        "7 月带来结构性改变：Allwyn 在英国推出 Powerball，这是该美国游戏首次在美国以外发售。8 月它提供 5.21 亿英镑头奖、分 30 年支付，Allwyn 称为国家彩票历来最大的头奖。这种量级是否改变买彩票的人群与频率，要看 2027 年的数字。",
+        "账本另一边，Allwyn 表示玩家去年每周为公益事业筹得约 3,300 万英镑。自 1994 年发行以来，国家彩票已筹得逾 530 亿英镑、资助英国逾 70 万个项目、派发逾 1,000 亿英镑奖金。放在这段历史里，2026 年的 422 位新百万富翁只是长账中的一年——特别之处不在任何一张支票，而在约每 20 小时一笔的稳定节奏。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/lottery/allwyns-national-lottery-paid-out-961-million-in-million-pound-prizes-in-2026/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/30427909/"
   },
   {
     "slug": "stokesian-sonny-shows-he-can-handle-the-heat",
