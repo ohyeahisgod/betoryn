@@ -780,6 +780,276 @@ window.ARTICLES_DATA = [
     "imageCredit": "https://www.pexels.com/photo/person-using-a-blue-calculator-5900186/"
   },
   {
+    "slug": "stokesian-sonny-shows-he-can-handle-the-heat",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-28",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Stokesian Sonny shows he can handle the heat",
+      "zh-TW": "Stokesian Sonny shows he can handle the heat",
+      "zh-CN": "Stokesian Sonny shows he can handle the heat"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "As England toiled on day three of the second Test against South Africa, Sonny Baker showed he can handle the heat, writes Stephan Shemilt.",
+      "zh-TW": "As England toiled on day three of the second Test against South Africa, Sonny Baker showed he can handle the heat, writes Stephan Shemilt.",
+      "zh-CN": "As England toiled on day three of the second Test against South Africa, Sonny Baker showed he can handle the heat, writes Stephan Shemilt."
+    },
+    "body": {
+      "en": [
+        "As England toiled on day three of the second Test against South Africa, Sonny Baker showed he can handle the heat, writes Stephan Shemilt.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "As England toiled on day three of the second Test against South Africa, Sonny Baker showed he can handle the heat, writes Stephan Shemilt.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "As England toiled on day three of the second Test against South Africa, Sonny Baker showed he can handle the heat, writes Stephan Shemilt.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "second-seed-van-veen-out-after-superb-gurney-comeback",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-28",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/7594190/pexels-photo-7594190.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Second seed Van Veen out after superb Gurney comeback",
+      "zh-TW": "Second seed Van Veen out after superb Gurney comeback",
+      "zh-CN": "Second seed Van Veen out after superb Gurney comeback"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Second seed Gian van Veen is out of the PDC World Championship after a stunning comeback by 31st seed Daryl Gurney.",
+      "zh-TW": "Second seed Gian van Veen is out of the PDC World Championship after a stunning comeback by 31st seed Daryl Gurney.",
+      "zh-CN": "Second seed Gian van Veen is out of the PDC World Championship after a stunning comeback by 31st seed Daryl Gurney."
+    },
+    "body": {
+      "en": [
+        "Second seed Gian van Veen is out of the PDC World Championship after a stunning comeback by 31st seed Daryl Gurney.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Second seed Gian van Veen is out of the PDC World Championship after a stunning comeback by 31st seed Daryl Gurney.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Second seed Gian van Veen is out of the PDC World Championship after a stunning comeback by 31st seed Daryl Gurney.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "horner-in-the-running-to-be-ferrari-team-boss",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-28",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/5900186/pexels-photo-5900186.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/formula1/articles/cqd00j2734pxo",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Horner in the running to be Ferrari team boss",
+      "zh-TW": "Horner in the running to be Ferrari team boss",
+      "zh-CN": "Horner in the running to be Ferrari team boss"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Ferrari approach Red Bull Racing's former team principal Christian Horner about their vacant role.",
+      "zh-TW": "Ferrari approach Red Bull Racing's former team principal Christian Horner about their vacant role.",
+      "zh-CN": "Ferrari approach Red Bull Racing's former team principal Christian Horner about their vacant role."
+    },
+    "body": {
+      "en": [
+        "Ferrari approach Red Bull Racing's former team principal Christian Horner about their vacant role.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/formula1/articles/cqd00j2734pxo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Ferrari approach Red Bull Racing's former team principal Christian Horner about their vacant role.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/formula1/articles/cqd00j2734pxo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Ferrari approach Red Bull Racing's former team principal Christian Horner about their vacant role.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/formula1/articles/cqd00j2734pxo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "commshub-helps-an-igaming-operator-save-12k-a-month-on-player-verifi",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-28",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/8412720/pexels-photo-8412720.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://focusgn.com/commshub-helps-an-igaming-operator-save-12k-a-month-on-player-verification",
+    "sourceName": "Focus Gaming News",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "CommsHub helps an iGaming operator save $12K a month on player verification",
+      "zh-TW": "CommsHub helps an iGaming operator save $12K a month on player verification",
+      "zh-CN": "CommsHub helps an iGaming operator save $12K a month on player verification"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "CommsHub, a single platform for SMS, messengers and flash calls, has shared a new case study. An iGaming operator cut its player verification costs by $12,000 a month without a drop in conversion rates. Press release.- The operator has players in more than 20...",
+      "zh-TW": "CommsHub, a single platform for SMS, messengers and flash calls, has shared a new case study. An iGaming operator cut its player verification costs by $12,000 a month without a drop in conversion rates. Press release.- The operator has players in more than 20...",
+      "zh-CN": "CommsHub, a single platform for SMS, messengers and flash calls, has shared a new case study. An iGaming operator cut its player verification costs by $12,000 a month without a drop in conversion rates. Press release.- The operator has players in more than 20..."
+    },
+    "body": {
+      "en": [
+        "CommsHub, a single platform for SMS, messengers and flash calls, has shared a new case study. An iGaming operator cut its player verification costs by $12,000 a month without a drop in conversion rates. Press release.- The operator has players in more than 20 countries and previously relied on SMS alone to verify phone numbers....",
+        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/commshub-helps-an-igaming-operator-save-12k-a-month-on-player-verification\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "CommsHub, a single platform for SMS, messengers and flash calls, has shared a new case study. An iGaming operator cut its player verification costs by $12,000 a month without a drop in conversion rates. Press release.- The operator has players in more than 20 countries and previously relied on SMS alone to verify phone numbers....",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/commshub-helps-an-igaming-operator-save-12k-a-month-on-player-verification\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "CommsHub, a single platform for SMS, messengers and flash calls, has shared a new case study. An iGaming operator cut its player verification costs by $12,000 a month without a drop in conversion rates. Press release.- The operator has players in more than 20 countries and previously relied on SMS alone to verify phone numbers....",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/commshub-helps-an-igaming-operator-save-12k-a-month-on-player-verification\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "frogo-launches-standalone-device-fingerprint-powered-by-300-signals",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-28",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/9072321/pexels-photo-9072321.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://focusgn.com/frogo-launches-standalone-device-fingerprint-powered-by-300-signals",
+    "sourceName": "Focus Gaming News",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Frogo launches standalone Device Fingerprint powered by 300+ signals",
+      "zh-TW": "Frogo launches standalone Device Fingerprint powered by 300+ signals",
+      "zh-CN": "Frogo launches standalone Device Fingerprint powered by 300+ signals"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "New accounts, different IP addresses, VPNs and altered browser settings can make returning fraudsters look like entirely new players. Even advanced fraud prevention systems can struggle to link these accounts without device-level data. Press release.- To help...",
+      "zh-TW": "New accounts, different IP addresses, VPNs and altered browser settings can make returning fraudsters look like entirely new players. Even advanced fraud prevention systems can struggle to link these accounts without device-level data. Press release.- To help...",
+      "zh-CN": "New accounts, different IP addresses, VPNs and altered browser settings can make returning fraudsters look like entirely new players. Even advanced fraud prevention systems can struggle to link these accounts without device-level data. Press release.- To help..."
+    },
+    "body": {
+      "en": [
+        "New accounts, different IP addresses, VPNs and altered browser settings can make returning fraudsters look like entirely new players. Even advanced fraud prevention systems can struggle to link these accounts without device-level data. Press release.- To help operators address this challenge, fraud prevention platform Frogo has made its Device Fingerprint technology available as a standalone...",
+        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/frogo-launches-standalone-device-fingerprint-powered-by-300-signals\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "New accounts, different IP addresses, VPNs and altered browser settings can make returning fraudsters look like entirely new players. Even advanced fraud prevention systems can struggle to link these accounts without device-level data. Press release.- To help operators address this challenge, fraud prevention platform Frogo has made its Device Fingerprint technology available as a standalone...",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/frogo-launches-standalone-device-fingerprint-powered-by-300-signals\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "New accounts, different IP addresses, VPNs and altered browser settings can make returning fraudsters look like entirely new players. Even advanced fraud prevention systems can struggle to link these accounts without device-level data. Press release.- To help operators address this challenge, fraud prevention platform Frogo has made its Device Fingerprint technology available as a standalone...",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/frogo-launches-standalone-device-fingerprint-powered-by-300-signals\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "karin-gauselmann-paul-gauselmann-s-closest-adviser-and-wife-dies-at-",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-28",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/12705128/pexels-photo-12705128.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://focusgn.com/karin-gauselmann-dies-merkur-group",
+    "sourceName": "Focus Gaming News",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Karin Gauselmann, Paul Gauselmann’s closest adviser and wife, dies at 91",
+      "zh-TW": "Karin Gauselmann, Paul Gauselmann’s closest adviser and wife, dies at 91",
+      "zh-CN": "Karin Gauselmann, Paul Gauselmann’s closest adviser and wife, dies at 91"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "She sat on the supervisory board of what was then Gauselmann AG, as the business grew from 15 employees to around 15,000. Key takeaways: Karin Gauselmann died on 27 December at the age of 91, a few months after her husband, Paul Gauselmann. She was Paul...",
+      "zh-TW": "She sat on the supervisory board of what was then Gauselmann AG, as the business grew from 15 employees to around 15,000. Key takeaways: Karin Gauselmann died on 27 December at the age of 91, a few months after her husband, Paul Gauselmann. She was Paul...",
+      "zh-CN": "She sat on the supervisory board of what was then Gauselmann AG, as the business grew from 15 employees to around 15,000. Key takeaways: Karin Gauselmann died on 27 December at the age of 91, a few months after her husband, Paul Gauselmann. She was Paul..."
+    },
+    "body": {
+      "en": [
+        "She sat on the supervisory board of what was then Gauselmann AG, as the business grew from 15 employees to around 15,000. Key takeaways: Karin Gauselmann died on 27 December at the age of 91, a few months after her husband, Paul Gauselmann. She was Paul Gauselmann’s closest confidante and most important adviser, and he...",
+        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/karin-gauselmann-dies-merkur-group\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "She sat on the supervisory board of what was then Gauselmann AG, as the business grew from 15 employees to around 15,000. Key takeaways: Karin Gauselmann died on 27 December at the age of 91, a few months after her husband, Paul Gauselmann. She was Paul Gauselmann’s closest confidante and most important adviser, and he...",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/karin-gauselmann-dies-merkur-group\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "She sat on the supervisory board of what was then Gauselmann AG, as the business grew from 15 employees to around 15,000. Key takeaways: Karin Gauselmann died on 27 December at the age of 91, a few months after her husband, Paul Gauselmann. She was Paul Gauselmann’s closest confidante and most important adviser, and he...",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/karin-gauselmann-dies-merkur-group\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
     "slug": "solitics-who-manages-the-ai-workforce",
     "category": "sports-betting",
     "featured": false,
