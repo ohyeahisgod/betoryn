@@ -785,9 +785,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-29",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/9072321/pexels-photo-9072321.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/7691709/pexels-photo-7691709.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://sbcnews.co.uk/features/2026/12/29/gambling-industry-ma-2026/",
     "sourceName": "SBC News",
@@ -796,8 +796,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "What were the biggest gambling industry M&A deals of 2026?",
-      "zh-TW": "What were the biggest gambling industry M&A deals of 2026?",
-      "zh-CN": "What were the biggest gambling industry M&A deals of 2026?"
+      "zh-TW": "2026 年博弈業併購盤點：稅負沒讓交易降溫，Genius 12 億美元買 Legend 成焦點",
+      "zh-CN": "2026 年博弈业并购盘点：税负没让交易降温，Genius 12 亿美元买 Legend 成焦点"
     },
     "kicker": {
       "en": "LATEST",
@@ -805,24 +805,49 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "At the start of 2026, I made a prediction that was rather foolish in hindsight. I predicted that given the high tax burdens on the iGaming industry, particularly in Europe, as well as other costs, this year would see a slowdown in M&A activity. Looking back...",
-      "zh-TW": "At the start of 2026, I made a prediction that was rather foolish in hindsight. I predicted that given the high tax burdens on the iGaming industry, particularly in Europe, as well as other costs, this year would see a slowdown in M&A activity. Looking back...",
-      "zh-CN": "At the start of 2026, I made a prediction that was rather foolish in hindsight. I predicted that given the high tax burdens on the iGaming industry, particularly in Europe, as well as other costs, this year would see a slowdown in M&A activity. Looking back..."
+      "en": "Higher taxes were supposed to cool gambling M&A in 2026. Instead, Genius paid $1.2bn for Legend, Bally's Intralot agreed £243.1m for evoke, and prediction markets pulled in IG Group's $1.1bn Underdog deal.",
+      "zh-TW": "年初原以為高稅負會讓博弈業併購降溫，結果恰恰相反：Genius 以 12 億美元買下 Legend，Bally's Intralot 以 2.431 億英鎊收購 evoke，IG Group 更以 11 億美元押注預測市場。",
+      "zh-CN": "年初原以为高税负会让博弈业并购降温，结果恰恰相反：Genius 以 12 亿美元买下 Legend，Bally's Intralot 以 2.431 亿英镑收购 evoke，IG Group 更以 11 亿美元押注预测市场。"
     },
     "body": {
       "en": [
-        "At the start of 2026, I made a prediction that was rather foolish in hindsight. I predicted that given the high tax burdens on the iGaming industry, particularly in Europe, as well as other costs, this year would see a slowdown in M&A activity. Looking back over the year it was clear I was proven […]",
+        "At the start of 2026, the sensible forecast was that M&A would cool: tax burdens on iGaming, particularly in Europe, kept rising, and boards were expected to protect margins rather than write large cheques. Instead deals kept coming, and the name that visibly slowed was Flutter, the sector's most habitual buyer. Pressure did not stop consolidation; it made scale, licences and diversified revenue more valuable as each market got harder to operate in.",
+        "## Genius paid $1.2bn for Legend, then watched its shares fall",
+        "The headline transaction was Genius Sports' $1.2bn acquisition of Legend. On paper, it extended a familiar logic: a data and media business buying deeper access to the audiences and affiliate economics that sit between sports content and betting customers. The market's verdict, however, was harsher than the strategic rationale. Genius shares fell below the level implied by the deal, a signal that investors were asking whether the price assumed growth that a higher-tax, more regulated environment might not deliver. Buyers could explain why an asset was strategically necessary; persuading shareholders the valuation was justified was another matter, in a sector where regulatory change can reprice a market overnight.",
+        "## Bally's Intralot takes evoke, CIRSA is valued at up to €3bn",
+        "If Genius showed the cost of ambition, Bally's Intralot showed the value of established brands. Its £243.1m acquisition of evoke brought William Hill, 888 and Mr Green under one roof, a portfolio spanning sports betting and casino with names that have survived several regulatory cycles. Such deals buy distribution, customer bases and licences that would take years to build organically. A similar logic surrounded CIRSA and Lottomatica, in a transaction that valued CIRSA at €2.8bn to €3bn. Numbers at that level underline how prized regulated, cash-generative European assets remain, even as tax debates intensify. One often-mentioned deal does not belong in this year's list: Banijay and Tipico had already agreed their combination in 2025, so it sits outside the 2026 tally.",
+        "## Matchbook, Betdaq and IG Group chase the prediction-market logic",
+        "The other clear theme was the gravitational pull of prediction markets. Matchbook's acquisition of Betdaq and IG Group's $1.1bn purchase of Underdog were different transactions, but they pointed in the same direction: trading-style products and event contracts are no longer a sideshow to traditional sportsbooks. For an exchange or a trading platform, the appeal is a format that can attract customers who think in prices and probabilities rather than odds, and that may travel across jurisdictions differently from conventional betting. Buying capability looks safer than building it while competitors move, though regulation is still contested market by market, so buyers are paying for a category whose final rules are not settled.",
+        "## Betsson's €64.5m Rhino deal shows the smaller end still works",
+        "Betsson's €64.5m acquisition of Rhino's Canadian business showed targeted purchases still work: buy an existing regulated operation, plug it into a larger platform, and spread technology and compliance costs over more revenue. Taken together, 2026 did not disprove the tax argument so much as redirect it. Higher burdens made standing still more dangerous, made licensed scale more attractive, and pushed buyers toward both old brands and new product categories. The forecast of a quiet year was wrong; the question shareholders will carry into 2027 is whether the prices paid in a busy one were right.",
         "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/features/2026/12/29/gambling-industry-ma-2026/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
       ],
       "zh-TW": [
-        "At the start of 2026, I made a prediction that was rather foolish in hindsight. I predicted that given the high tax burdens on the iGaming industry, particularly in Europe, as well as other costs, this year would see a slowdown in M&A activity. Looking back over the year it was clear I was proven […]",
+        "2026 年初的合理預測是併購會降溫：iGaming 在歐洲等市場的稅負不斷上升，董事會理應先守利潤。結果交易一筆接一筆，反而是向來最積極的 Flutter 放慢腳步。壓力沒有阻止整合，反而讓規模、牌照與多元收入更值錢。",
+        "## Genius 12 億美元買 Legend，股價卻跌破交易價",
+        "年度最受矚目的交易，是 Genius Sports 以 12 億美元收購 Legend。策略上，這是數據與媒體公司買下體育內容與博弈客戶之間的受眾與聯盟行銷管道。但市場評價嚴苛得多，Genius 股價跌破交易價隱含水準，投資人質疑價格預設的成長在高稅負、強監管下能否實現。買方能解釋資產的策略必要性，但要說服股東估值合理是另一回事——監管變化可能一夜之間重新定價一個市場。",
+        "## Bally's Intralot 買下 evoke，CIRSA 估值上看 30 億歐元",
+        "如果 Genius 展現的是野心的代價，Bally's Intralot 展現的則是老牌品牌的價值。它以 2.431 億英鎊收購 evoke，把 William Hill、888 與 Mr Green 納入同一屋簷下，組合涵蓋體育博彩與線上賭場，旗下品牌都歷經多輪監管週期。這類交易買的是通路、客群與牌照，靠有機成長要花許多年。同樣的邏輯也出現在 CIRSA 與 Lottomatica 的交易中，該交易對 CIRSA 的估值達 28 億至 30 億歐元。這樣的數字說明，即使稅務爭論升溫，受監管、能產生現金流的歐洲資產依然搶手。至於常被提及的 Banijay 與 Tipico，兩者早在 2025 年已達成協議，不列入 2026 年的盤點。",
+        "## Matchbook 買 Betdaq、IG Group 11 億美元買 Underdog",
+        "另一個主題是預測市場的引力。Matchbook 收購 Betdaq、IG Group 以 11 億美元買下 Underdog，指向同一方向：交易型產品與事件合約不再是配角，能吸引以價格與機率思考的客戶，跨司法管轄區的適用方式也可能與傳統博彩不同。買下現成能力比從零打造更安全，儘管這類產品的監管仍在各市場攻防，最終規則尚未定案。",
+        "## Betsson 6,450 萬歐元買 Rhino 加拿大業務",
+        "Betsson 以 6,450 萬歐元收購 Rhino 的加拿大業務，顯示精準收購仍管用：買下受監管市場的現有營運，接上更大平台，把技術與合規成本攤到更多收入上。綜觀全年，2026 年並沒有推翻稅負的論點，而是改變了它的方向：更高的負擔讓原地踏步更危險，讓持牌規模更具吸引力，也把買方同時推向老品牌與新品類。年初「清淡一年」的預測落空了；股東帶進 2027 年的問題則是：在忙碌的一年裡付出的價格，到底對不對。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/features/2026/12/29/gambling-industry-ma-2026/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "At the start of 2026, I made a prediction that was rather foolish in hindsight. I predicted that given the high tax burdens on the iGaming industry, particularly in Europe, as well as other costs, this year would see a slowdown in M&A activity. Looking back over the year it was clear I was proven […]",
+        "2026 年初的合理预测是并购会降温：iGaming 在欧洲等市场的税负不断上升，董事会理应先守利润。结果交易一笔接一笔，反而是向来最积极的 Flutter 放慢脚步。压力没有阻止整合，反而让规模、牌照与多元收入更值钱。",
+        "## Genius 12 亿美元买 Legend，股价却跌破交易价",
+        "年度最受瞩目的交易，是 Genius Sports 以 12 亿美元收购 Legend。策略上，这是数据与媒体公司买下体育内容与博弈客户之间的受众与联盟营销管道。但市场评价严苛得多，Genius 股价跌破交易价隐含水准，投资人质疑价格预设的增长在高税负、强监管下能否实现。买方能解释资产的策略必要性，但要说服股东估值合理是另一回事——监管变化可能一夜之间重新定价一个市场。",
+        "## Bally's Intralot 买下 evoke，CIRSA 估值上看 30 亿欧元",
+        "如果 Genius 展现的是野心的代价，Bally's Intralot 展现的则是老牌品牌的价值。它以 2.431 亿英镑收购 evoke，把 William Hill、888 与 Mr Green 纳入同一屋檐下，组合涵盖体育博彩与线上赌场，旗下品牌都历经多轮监管周期。这类交易买的是渠道、客群与牌照，靠有机增长要花许多年。同样的逻辑也出现在 CIRSA 与 Lottomatica 的交易中，该交易对 CIRSA 的估值达 28 亿至 30 亿欧元。这样的数字说明，即使税务争论升温，受监管、能产生现金流的欧洲资产依然抢手。至于常被提及的 Banijay 与 Tipico，两者早在 2025 年已达成协议，不列入 2026 年的盘点。",
+        "## Matchbook 买 Betdaq、IG Group 11 亿美元买 Underdog",
+        "另一个主题是预测市场的引力。Matchbook 收购 Betdaq、IG Group 以 11 亿美元买下 Underdog，指向同一方向：交易型产品与事件合约不再是配角，能吸引以价格与概率思考的客户，跨司法管辖区的适用方式也可能与传统博彩不同。买下现成能力比从零打造更安全，尽管这类产品的监管仍在各市场攻防，最终规则尚未定案。",
+        "## Betsson 6,450 万欧元买 Rhino 加拿大业务",
+        "Betsson 以 6,450 万欧元收购 Rhino 的加拿大业务，显示精准收购仍管用：买下受监管市场的现有运营，接上更大平台，把技术与合规成本摊到更多收入上。综观全年，2026 年并没有推翻税负的论点，而是改变了它的方向：更高的负担让原地踏步更危险，让持牌规模更具吸引力，也把买方同时推向老品牌与新品类。年初“清淡一年”的预测落空了；股东带进 2027 年的问题则是：在忙碌的一年里付出的价格，到底对不对。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/features/2026/12/29/gambling-industry-ma-2026/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/7691709/"
   },
   {
     "slug": "rulli-justifies-donnarumma-call-but-man-city-fail-to-put-pressure-on",
@@ -830,9 +855,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-29",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/37391236/pexels-photo-37391236.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cw2334r01velo",
     "sourceName": "BBC Sport",
@@ -841,8 +866,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Rulli justifies Donnarumma call but Man City fail to put pressure on Arsenal",
-      "zh-TW": "Rulli justifies Donnarumma call but Man City fail to put pressure on Arsenal",
-      "zh-CN": "Rulli justifies Donnarumma call but Man City fail to put pressure on Arsenal"
+      "zh-TW": "魯利零封證明馬雷斯卡換門將有理，曼城 0-0 艾佛頓錯失追近兵工廠",
+      "zh-CN": "鲁利零封证明马雷斯卡换门将有理，曼城 0-0 埃弗顿错失追近阿森纳"
     },
     "kicker": {
       "en": "LATEST",
@@ -850,24 +875,49 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Geronimo Rulli justified Manchester City manager Enzo Maresca's decision to drop number one Gianluigi Donnarumma by keeping a clean sheet in Tuesday's goalless draw at Everton.",
-      "zh-TW": "Geronimo Rulli justified Manchester City manager Enzo Maresca's decision to drop number one Gianluigi Donnarumma by keeping a clean sheet in Tuesday's goalless draw at Everton.",
-      "zh-CN": "Geronimo Rulli justified Manchester City manager Enzo Maresca's decision to drop number one Gianluigi Donnarumma by keeping a clean sheet in Tuesday's goalless draw at Everton."
+      "en": "Geronimo Rulli kept a clean sheet on his Premier League debut as Manchester City drew 0-0 at Everton, but City managed only two shots on target and missed the chance to close on Arsenal.",
+      "zh-TW": "魯利在英超首秀零封對手，證明馬雷斯卡把唐納魯馬放上板凳的決定有理；但曼城全場僅 2 次射正，0-0 戰平艾佛頓，錯失把與兵工廠差距縮小到 1 分的機會。",
+      "zh-CN": "鲁利在英超首秀零封对手，证明马雷斯卡把多纳鲁马放上板凳的决定有理；但曼城全场仅 2 次射正，0-0 战平埃弗顿，错失把与阿森纳差距缩小到 1 分的机会。"
     },
     "body": {
       "en": [
-        "Geronimo Rulli justified Manchester City manager Enzo Maresca's decision to drop number one Gianluigi Donnarumma by keeping a clean sheet in Tuesday's goalless draw at Everton.",
+        "Geronimo Rulli spent Tuesday night at the Hill Dickinson Stadium proving Enzo Maresca's call was right. City's head coach dropped Gianluigi Donnarumma after recent errors, including one against Newcastle on Boxing Day, and handed a Premier League debut to a summer signing from Marseille who had played only three Carabao Cup ties. Rulli kept a clean sheet in a 0-0 draw at Everton. City's problem was at the other end: two shots on target, and two points dropped.",
+        "## A spilled save, then a double stop that settled Rulli's debut",
+        "Rulli's evening could have unravelled in the 28th minute. He spilled a shot, the kind of moment that invites a stadium to turn on a debutant, and Carlos Alcaraz was on to the rebound from close range. Rulli recovered to make a double save, scrambling across his goal to keep the follow-up out, and from there his performance steadied. Everton's best spell kept coming back to him. Kiernan Dewsbury-Hall struck the junction of post and bar, and late on Rulli denied Dewsbury-Hall again when Everton sensed a winner. One visible wobble, then a series of interventions that protected the point: close to the ideal audition.",
+        "## Two shots on target, and Haaland heading wide",
+        "City's attacking numbers told a flatter story. For all their possession, they produced only two efforts on target, and Erling Haaland's clearest opening, a header, drifted wide. Maresca tried to change the shape of the game on 63 minutes with a triple substitution, sending on Ndiaye, Fernandez and Khusanov, but the extra energy never turned into a decisive chance. Everton, organised and stubborn, were content to let City circulate the ball in front of them and defend the penalty area. A side chasing a title cannot keep asking its goalkeeper to be the reason it leaves with something.",
+        "## 35 points, three behind Arsenal, and a game more played",
+        "The table gives the draw its real weight. City sit second on 35 points, three behind leaders Arsenal, and they have played a game more, with Arsenal facing Fulham on Wednesday. A win on Merseyside would have cut the gap to a single point and applied genuine pressure; instead the leaders can extend their advantage before City play again. Everton's point carries a different meaning. They are 13th on 19 points, now eight league matches without a win, but the draw at least ended a losing run and showed a resilience their recent results had lacked.",
+        "## Maresca praises Donnarumma, and the selection question lingers",
+        "Afterwards Maresca praised the man he had left out, saying Donnarumma had been very professional and helped Rulli before the match — a detail that makes the call read as form-based rotation, not a public demotion. Rulli has now given his manager a genuine alternative, and Donnarumma has a route back that does not involve a rift. City's larger concern sits elsewhere. The goalkeeper change delivered exactly what it promised; the forwards did not. If City are to stay with Arsenal through the second half of the season, the next fix has to come in the final third, not between the posts.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/cw2334r01velo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Geronimo Rulli justified Manchester City manager Enzo Maresca's decision to drop number one Gianluigi Donnarumma by keeping a clean sheet in Tuesday's goalless draw at Everton.",
+        "馬雷斯卡在開賽前做了決定，魯利則在週二晚上的 Hill Dickinson Stadium 用表現證明這個決定沒錯。曼城主帥在唐納魯馬近期連續失誤——包括節禮日對紐卡索的一次——之後，把這位一號門將放上板凳，改由夏窗自馬賽加盟、此前只踢過 3 場聯賽盃的魯利迎來英超首秀。魯利在客場 0-0 戰平艾佛頓的比賽中零封對手。曼城真正的問題出在另一端：全場僅 2 次射正，在一場不容許太多這種夜晚的冠軍爭奪中，丟掉了 2 分。",
+        "## 第 28 分鐘脫手，隨後連續撲救穩住首秀",
+        "魯利的夜晚差點在第 28 分鐘崩盤。他撲球脫手——正是那種會讓全場球迷對首秀門將失去耐心的時刻——阿爾卡拉茲隨即在近距離迎上補射。魯利迅速回身連續撲救，橫移封堵補射，從那一刻起表現穩定下來。艾佛頓最好的進攻時段不斷回到他面前：杜斯伯里-霍爾的射門擊中門柱與橫樑交界，比賽尾段艾佛頓嗅到絕殺機會時，又是魯利撲出了杜斯伯里-霍爾的射門。對一位在節慶檔期被推上先發、一號門將就坐在板凳上看著的門將來說，這接近理想的試鏡：一瞬間的晃動，隨後是一連串保住 1 分的撲救。",
+        "## 全場僅 2 次射正，哈蘭德頭球偏出",
+        "曼城的進攻數據則平淡得多。儘管掌握球權，他們全場只有 2 次射正，哈蘭德最清楚的一次機會——一記頭球——也偏出門外。馬雷斯卡在第 63 分鐘一口氣換上恩迪亞耶、費爾南德斯與胡桑諾夫，試圖改變比賽走勢，但多出來的活力始終沒有轉化成決定性的機會。組織嚴密、作風頑強的艾佛頓樂於讓曼城在他們身前倒腳，專心守住禁區。這是那種在控球圖表上看似掌控全局、在真正關鍵處卻毫無鋒芒的客場表現。一支追逐冠軍的球隊，不能一直要求門將——無論是誰——成為他們帶走分數的理由。",
+        "## 35 分排第 2，落後兵工廠 3 分且多踢一場",
+        "積分榜讓這場平局有了真正的重量。曼城以 35 分排第 2，落後榜首兵工廠 3 分，而且多踢一場；兵工廠週三將對富勒姆。若能在默西塞德贏球，曼城原本可以把差距縮小到 1 分，施加真正的壓力；如今領先者有機會在曼城再次出賽前擴大優勢。艾佛頓的 1 分意義不同：他們以 19 分排第 13，聯賽已 8 場不勝，但這場平局至少終止了連敗，也展現了近期成績所欠缺的韌性。對處在這個位置的球隊來說，在主場讓冠軍競爭者吃癟，是可以往上蓋的地基，而不是錯失的機會。",
+        "## 馬雷斯卡稱讚唐納魯馬，門將選擇仍是話題",
+        "賽後，馬雷斯卡特意稱讚被他放在板凳上的人，說唐納魯馬非常職業，賽前還幫助了魯利。這個細節很重要，因為這個決定要成立，必須被看作依狀態輪換，而不是公開降級。魯利如今給了主帥一個真正的替代選項，唐納魯馬也保留了一條不帶裂痕的回歸之路。曼城更大的隱憂在別處：換門將的決定完全兌現了承諾，前鋒群卻沒有。如果曼城想在下半季跟住兵工廠，下一個要修的，是進攻三區，而不是門柱之間。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cw2334r01velo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Geronimo Rulli justified Manchester City manager Enzo Maresca's decision to drop number one Gianluigi Donnarumma by keeping a clean sheet in Tuesday's goalless draw at Everton.",
+        "马雷斯卡在开赛前做了决定，鲁利则在周二晚上的 Hill Dickinson Stadium 用表现证明这个决定没错。曼城主帅在多纳鲁马近期连续失误——包括节礼日对纽卡斯尔的一次——之后，把这位一号门将放上板凳，改由夏窗自马赛加盟、此前只踢过 3 场联赛杯的鲁利迎来英超首秀。鲁利在客场 0-0 战平埃弗顿的比赛中零封对手。曼城真正的问题出在另一端：全场仅 2 次射正，在一场不容许太多这种夜晚的冠军争夺中，丢掉了 2 分。",
+        "## 第 28 分钟脱手，随后连续扑救稳住首秀",
+        "鲁利的夜晚差点在第 28 分钟崩盘。他扑球脱手——正是那种会让全场球迷对首秀门将失去耐心的时刻——阿尔卡拉斯随即在近距离迎上补射。鲁利迅速回身连续扑救，横移封堵补射，从那一刻起表现稳定下来。埃弗顿最好的进攻时段不断回到他面前：迪尤斯伯里-霍尔的射门击中门柱与横梁交界，比赛尾段埃弗顿嗅到绝杀机会时，又是鲁利扑出了迪尤斯伯里-霍尔的射门。对一位在节庆档期被推上首发、一号门将就坐在板凳上看着的门将来说，这接近理想的试镜：一瞬间的晃动，随后是一连串保住 1 分的扑救。",
+        "## 全场仅 2 次射正，哈兰德头球偏出",
+        "曼城的进攻数据则平淡得多。尽管掌握球权，他们全场只有 2 次射正，哈兰德最清楚的一次机会——一记头球——也偏出门外。马雷斯卡在第 63 分钟一口气换上恩迪亚耶、费尔南德斯与胡桑诺夫，试图改变比赛走势，但多出来的活力始终没有转化成决定性的机会。组织严密、作风顽强的埃弗顿乐于让曼城在他们身前倒脚，专心守住禁区。这是那种在控球图表上看似掌控全局、在真正关键处却毫无锋芒的客场表现。一支追逐冠军的球队，不能一直要求门将——无论是谁——成为他们带走分数的理由。",
+        "## 35 分排第 2，落后阿森纳 3 分且多踢一场",
+        "积分榜让这场平局有了真正的重量。曼城以 35 分排第 2，落后榜首阿森纳 3 分，而且多踢一场；阿森纳周三将对富勒姆。若能在默西塞德赢球，曼城原本可以把差距缩小到 1 分，施加真正的压力；如今领先者有机会在曼城再次出赛前扩大优势。埃弗顿的 1 分意义不同：他们以 19 分排第 13，联赛已 8 场不胜，但这场平局至少终止了连败，也展现了近期成绩所欠缺的韧性。对处在这个位置的球队来说，在主场让冠军竞争者吃瘪，是可以往上盖的地基，而不是错失的机会。",
+        "## 马雷斯卡称赞多纳鲁马，门将选择仍是话题",
+        "赛后，马雷斯卡特意称赞被他放在板凳上的人，说多纳鲁马非常职业，赛前还帮助了鲁利。这个细节很重要，因为这个决定要成立，必须被看作依状态轮换，而不是公开降级。鲁利如今给了主帅一个真正的替代选项，多纳鲁马也保留了一条不带裂痕的回归之路。曼城更大的隐忧在别处：换门将的决定完全兑现了承诺，前锋群却没有。如果曼城想在下半季跟住阿森纳，下一个要修的，是进攻三区，而不是门柱之间。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cw2334r01velo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/37391236/"
   },
   {
     "slug": "passports-out-for-farke-why-leeds-fans-are-dreaming-of-europe",
@@ -875,9 +925,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-29",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/7821937/pexels-photo-7821937.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/31160094/pexels-photo-31160094.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo",
     "sourceName": "BBC Sport",
@@ -886,8 +936,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "'Passports out for Farke' - why Leeds fans are dreaming of Europe",
-      "zh-TW": "'Passports out for Farke' - why Leeds fans are dreaming of Europe",
-      "zh-CN": "'Passports out for Farke' - why Leeds fans are dreaming of Europe"
+      "zh-TW": "「為法克拿出護照」：里茲聯球迷開始夢想歐洲賽場",
+      "zh-CN": "“为法克拿出护照”：利兹联球迷开始梦想欧洲赛场"
     },
     "kicker": {
       "en": "LATEST",
@@ -895,24 +945,55 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.",
-      "zh-TW": "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.",
-      "zh-CN": "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002."
+      "en": "Leeds United are fourth in the Premier League after a 5-0 win at Hull City, their best position at this stage of a season since 2002 — and Daniel Farke is still talking about 40 points.",
+      "zh-TW": "里茲聯客場5比0大勝赫爾城後升上英超第4，是2002年以來球季此階段最佳排名；球迷高唱護照歌，法克卻仍只談40分保級。",
+      "zh-CN": "利兹联客场5比0大胜赫尔城后升上英超第4，是2002年以来赛季此阶段最佳排名；球迷高唱护照歌，法克却仍只谈40分保级。"
     },
     "body": {
       "en": [
-        "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.",
+        "There are songs supporters sing when a season turns, and at Hull City on Tuesday the Leeds United end found one with a travel document in it. \"Passports out for Farke\" is not a chant anyone would have predicted a year ago, when Daniel Farke's job was in danger. After a 5-0 win in the Yorkshire derby, it sounded less like a joke and more like a plan being tested out loud.",
+        "## Five goals, and a table that keeps inviting bigger talk",
+        "Dominic Calvert-Lewin opened the scoring from the penalty spot in the fifth minute, his 11th league goal of the season. James Justin and Nico Elvedi made it 3-0 before the break, and substitute Anton Stach scored twice after it. A derby away from home is rarely that orderly: Leeds played like a side that expected the afternoon to belong to them.",
+        "The result took Leeds to 30 points from 18 matches and fourth in the Premier League, their best position at this stage since 2002. They are guaranteed to end 2026 in the top five, even though Wednesday's Aston Villa-Liverpool match will push them out of the top four. This is not a brief September flirtation with the upper half; it is the turn of the year, with almost half the season played.",
+        "## From four defeats and a search for a successor",
+        "The distance travelled is best measured against Farke's recent past. Little more than a year ago, four straight defeats put his job in serious doubt and the club were looking at replacements. He survived, steered Leeds to safety in 14th, and has built something far more convincing on that reprieve.",
+        "The year-on-year comparison underlines it. At this stage last season Leeds were 16th with 20 points and had conceded 32 goals. Now they have 10 more points and have conceded 18 fewer. Fourteen goals against in 18 matches is the fewest Leeds have conceded at this stage of a Premier League season. European talk usually starts with flair; this version starts with a defence that gives the rest of the team room to breathe.",
+        "## Calvert-Lewin and the company he is keeping",
+        "At the other end, Calvert-Lewin is having a calendar year that rewrites how a signing is judged. His 17 Premier League goals in 2026 trail only Erling Haaland's 24. In Leeds history, only Tony Yeboah (22 in 1995), Jimmy Floyd Hasselbaink (20 in 1998) and Mark Viduka (19 in 2003) have scored more in a single year. Calvert-Lewin is now in their paragraph.",
+        "Farke is refusing to sing along. He has spoken about how motivating it is to represent a club of this size, but his target remains 40 points and safety, with 20 matches left. Leeds last played in Europe in December 2002, when Malaga knocked them out of the UEFA Cup, two years after a Champions League semi-final. The gap is long enough that dreaming feels both absurd and overdue.",
+        "Matches against Everton and Manchester City come next, and they will test whether this is a surge or a new level. For now, the passports can stay in the drawer. But nobody at Hull was singing about 40 points.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.",
+        "有些歌，是球季轉向時球迷才唱得出來的。週二在赫爾城的主場，里茲聯的客隊看台找到了一首，歌詞裡還帶著旅行證件。「為法克拿出護照」這句話，一年多前大概沒人敢唱，當時丹尼爾・法克的帥位正搖搖欲墜。如今約克郡德比以5比0收場，這首歌聽起來不像玩笑，反倒像一個被大聲說出口、正在試水溫的計畫。",
+        "## 五個進球，和一張不斷邀人多想一點的積分榜",
+        "多米尼克・卡爾弗特-勒溫在第5分鐘罰入點球，攻進本季聯賽第11球；詹姆斯・賈斯汀與尼科・埃爾維迪在上半場再添兩球，半場已是3比0；替補上場的安東・斯塔赫下半場梅開二度。客場德比很少踢得這麼井然有序，而比分差距和3分一樣重要：里茲聯踢得像一支早就預期這個下午屬於自己的球隊。",
+        "這場勝利讓里茲聯18場累積30分，升上英超第4，是2002年以來球季進行到這個階段的最佳排名。即使週三阿斯頓維拉對利物浦的比賽結束後他們會掉出前4，也確定能以聯賽前5名結束2026年。這句話值得慢慢讀：這不是9月短暫摸到上半區，而是跨年之際、球季近半時站穩的位置。",
+        "## 從四連敗與尋找接替者，到站上第4名",
+        "這段路有多遠，看法克自己的近況最清楚。一年多前，四連敗讓他的位置岌岌可危，球會甚至已在物色可能的替代人選。他撐了下來，帶隊以第14名保級，如今更在那次喘息之上蓋出一支說服力強得多的球隊。教練很少有機會把第二幕寫得這麼有力。",
+        "與去年同期對照，差距更刺眼：上季此時里茲聯排第16名、只有20分、失了32球；今年多了10分，失球少了18個。18場僅失14球，是隊史英超同期最少。歐戰話題通常從華麗進攻談起，這支里茲聯卻是從一條讓全隊都能喘氣的防線開始。",
+        "## 卡爾弗特-勒溫，和他正在靠近的名字",
+        "另一端，卡爾弗特-勒溫正打出足以改寫外界對這筆引援評價的一個自然年。他2026年在英超攻進17球，僅次於埃爾林・哈蘭德的24球；放進里茲聯隊史，單年進球比他多的只有1995年22球的東尼・耶博阿、1998年20球的吉米・弗洛伊德・哈塞爾巴因克，以及2003年19球的馬克・維杜卡。這些名字在球會記憶裡從不安靜，而卡爾弗特-勒溫現在也進了同一個段落。",
+        "法克本人很識趣，沒有跟著唱。他談到代表這家大球會有多激勵人心，但公開目標仍是先拿40分保級，畢竟還剩20場比賽。這是正確的公開說法，也提醒所有人球季能多快翻面。里茲聯上次踢歐洲賽事是2002年12月，在歐洲足總盃被馬拉加淘汰；再往前兩年，他們曾打進歐冠四強。這段空白長到讓夢想顯得既荒謬、又早該重來。",
+        "接下來對埃弗頓與曼城的比賽，會檢驗這究竟是一波衝刺，還是一個新水準。護照暫時可以留在抽屜裡——只是週二在赫爾城，沒有人在唱40分。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.",
+        "有些歌，是赛季转向时球迷才唱得出来的。周二在赫尔城的主场，利兹联的客队看台找到了一首，歌词里还带着旅行证件。“为法克拿出护照”这句话，一年多前大概没人敢唱，当时丹尼尔·法克的帅位正摇摇欲坠。如今约克郡德比以5比0收场，这首歌听起来不像玩笑，反倒像一个被大声说出口、正在试水温的计划。",
+        "## 五个进球，和一张不断邀人多想一点的积分榜",
+        "多米尼克·卡尔弗特-勒温在第5分钟罚入点球，攻进本赛季联赛第11球；詹姆斯·贾斯汀与尼科·埃尔维迪在上半场再添两球，半场已是3比0；替补上场的安东·斯塔赫下半场梅开二度。客场德比很少踢得这么井然有序，而比分差距和3分一样重要：利兹联踢得像一支早就预期这个下午属于自己的球队。",
+        "这场胜利让利兹联18场累积30分，升上英超第4，是2002年以来赛季进行到这个阶段的最佳排名。即使周三阿斯顿维拉对利物浦的比赛结束后他们会掉出前4，也确定能以联赛前5名结束2026年。这句话值得慢慢读：这不是9月短暂摸到上半区，而是跨年之际、赛季近半时站稳的位置。",
+        "## 从四连败与寻找接替者，到站上第4名",
+        "这段路有多远，看法克自己的近况最清楚。一年多前，四连败让他的位置岌岌可危，俱乐部甚至已在物色可能的替代人选。他撑了下来，带队以第14名保级，如今更在那次喘息之上盖出一支说服力强得多的球队。教练很少有机会把第二幕写得这么有力。",
+        "与去年同期对照，差距更刺眼：上赛季此时利兹联排第16名、只有20分、失了32球；今年多了10分，失球少了18个。18场仅失14球，是队史英超同期最少。欧战话题通常从华丽进攻谈起，这支利兹联却是从一条让全队都能喘气的防线开始。",
+        "## 卡尔弗特-勒温，和他正在靠近的名字",
+        "另一端，卡尔弗特-勒温正打出足以改写外界对这笔引援评价的一个自然年。他2026年在英超攻进17球，仅次于埃尔林·哈兰德的24球；放进利兹联队史，单年进球比他多的只有1995年22球的托尼·耶博阿、1998年20球的吉米·弗洛伊德·哈塞尔巴因克，以及2003年19球的马克·维杜卡。这些名字在俱乐部记忆里从不安静，而卡尔弗特-勒温现在也进了同一个段落。",
+        "法克本人很识趣，没有跟着唱。他谈到代表这家大俱乐部有多激励人心，但公开目标仍是先拿40分保级，毕竟还剩20场比赛。这是正确的公开说法，也提醒所有人赛季能多快翻面。利兹联上次踢欧洲赛事是2002年12月，在欧洲联盟杯被马拉加淘汰；再往前两年，他们曾打进欧冠四强。这段空白长到让梦想显得既荒谬、又早该重来。",
+        "接下来对埃弗顿与曼城的比赛，会检验这究竟是一波冲刺，还是一个新水准。护照暂时可以留在抽屉里——只是周二在赫尔城，没有人在唱40分。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/31160094/"
   },
   {
     "slug": "spurs-on-the-up-but-de-zerbi-must-fix-obvious-striker-flaw",
@@ -920,9 +1001,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-29",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/13179775/pexels-photo-13179775.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/12239376/pexels-photo-12239376.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o",
     "sourceName": "BBC Sport",
@@ -931,8 +1012,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Spurs on the up but De Zerbi must fix obvious striker flaw",
-      "zh-TW": "Spurs on the up but De Zerbi must fix obvious striker flaw",
-      "zh-CN": "Spurs on the up but De Zerbi must fix obvious striker flaw"
+      "zh-TW": "熱刺正在回升，但迪澤爾比必須補上那個明顯的射手缺口",
+      "zh-CN": "热刺正在回升，但德泽尔比必须补上那个明显的射手缺口"
     },
     "kicker": {
       "en": "LATEST",
@@ -940,24 +1021,52 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty.",
-      "zh-TW": "Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty.",
-      "zh-CN": "Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty."
+      "en": "Tottenham are unbeaten in seven at home under Roberto de Zerbi, yet 19 goals in 18 league matches tells its own story. January has to bring a striker.",
+      "zh-TW": "熱刺在迪澤爾比帶領下主場七場不敗，但18場英超只進19球說明了一切：一月必須帶來一名可靠射手。",
+      "zh-CN": "热刺在德泽尔比带领下主场七场不败，但18场英超只进19球说明了一切：一月必须带来一名可靠射手。"
     },
     "body": {
       "en": [
-        "Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty.",
+        "Applause from both ends of the ground is a rare verdict, and Roberto de Zerbi received it after Tottenham Hotspur drew 1-1 at home with Brighton. He once led Brighton into Europe, and their supporters have not forgotten; Spurs supporters, meanwhile, can see a team taking shape. That shared warmth says plenty about the manager. It also risks disguising the one problem that could stall everything he is building.",
+        "## Seven unbeaten at home, and still short of goals",
+        "Spurs are unbeaten in seven home matches, their best home run for seven years. Even a recent defeat away to Liverpool might have brought more. The direction of travel is no longer the argument; the argument is about a ceiling. Eighteen Premier League matches have produced 19 goals, a return that turns good performances into draws and narrow defeats, and asks the defence to be near-perfect every week.",
+        "That is why the Brighton draw felt like a summary rather than an accident. Omar Marmoush scored after four minutes, having been left out against Bournemouth on Boxing Day and publicly called out by De Zerbi. The response was immediate and pointed: this is a forward who can be provoked into delivering. But a revival cannot be run on provocation. It needs a penalty-box presence who turns pressure into points on ordinary days, not only on days when a point has to be proved.",
+        "## Solanke's saved chance, Richarlison's exit",
+        "Dominic Solanke came off the bench and saw his chance kept out by Bart Verbruggen's foot. It was the sort of moment that follows a striker in a drought: not a glaring miss, just another door closing. Solanke has two Premier League goals this season, short on confidence and short on luck, and a team chasing momentum cannot keep waiting for both to return at once.",
+        "Richarlison, meanwhile, has been marginalised since the summer and is set to join Trabzonspor in Turkey. Whatever the merits of that decision, it removes another senior option from a squad already thin where it matters most. Tottenham spent around £300m on signings in the summer. For that scale of investment to leave the most decisive position unresolved would be a strange piece of squad building, and January is the last chance to correct it this season.",
+        "De Zerbi spoke afterwards about the journey and the progress, and about remembering where this started. He is right to protect the mood; the improvement is real, and the home crowd's response shows it is being felt. But journeys in this league are measured in goals as much as in patterns of play. A capable striker in January would not be a luxury signing or a statement. It would be the piece that lets all the other progress count.",
+        "That is also why January cannot be about a name alone. Spurs need someone who fits De Zerbi's side immediately and turns half-chances in the box into shots, not another project requiring half a season to settle. Applause buys time; it does not buy goals.",
+        "Without one, Spurs will keep producing afternoons like this: applauded, improved, and still a goal short.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty.",
+        "同時收到兩邊看台的掌聲，是很罕見的判決，而羅貝托・迪澤爾比在熱刺主場1比1戰平布萊頓後得到了它。他曾帶領布萊頓踢進歐洲賽場，對方球迷沒有忘記；熱刺球迷則看見一支球隊正在成形。這份共同的溫暖說明了這位教練的份量，卻也可能掩蓋那個足以讓他一切建設停滯的問題。",
+        "## 主場七場不敗，卻還是缺進球",
+        "熱刺主場七場不敗，是七年來最佳的主場走勢；就連近期客場輸給利物浦一役，本來也可能拿到更多。球隊往哪個方向走，已經不是爭論點；爭論的是天花板在哪裡。18場英超只攻進19球，這樣的產量會把好表現變成平局與一球小負，也等於要求防線每週都接近完美。",
+        "所以對布萊頓的平局像一份總結，不像意外。奧馬爾・馬爾穆什在節禮日對伯恩茅斯被棄用、還被迪澤爾比公開點名後，此役開賽4分鐘就進球。回應即時而尖銳：這是一名前鋒，你激他，他就能交貨。但一場復甦不能靠激將運轉，它需要一個在平凡日子也能把壓力轉成積分的禁區存在，而不只是需要證明自己的日子。",
+        "## 索蘭克被擋出的機會，與理查利森的離開",
+        "多米尼克・索蘭克替補上場後，一次機會被布萊頓門將巴特・費爾布魯亨用腳擋出。那正是進球荒中的射手會遇到的畫面：不是離譜的浪費，只是又一扇門在眼前關上。索蘭克本季英超僅有2球，信心與運氣同時低迷，而一支追趕勢頭的球隊，不能一直等兩者同時回來。",
+        "與此同時，理查利森自夏窗後被邊緣化，將前往土耳其的特拉布宗體育。無論這個決定本身是否合理，它都讓一支在最關鍵位置已經單薄的陣容再少一個資深選項。熱刺夏天投入約3億英鎊引援，若如此規模的投資仍留下最具決定性的位置未解，會是相當奇怪的建隊結果，而一月是本季最後的修正機會。",
+        "迪澤爾比賽後談到這段旅程與進步，也談到要記得起點。他保護球隊氣氛是對的：進步是真的，主場球迷的反應也證明他們感受得到。但在這個聯賽，旅程要用進球來量，不只用踢法。一月簽下一名可靠射手，不是奢侈品，也不是宣示，而是讓其他所有進步都能算數的那一塊拼圖。",
+        "這也是為什麼一月的引援不能只看名氣。熱刺需要的是能立刻融入迪澤爾比體系、把禁區內的半機會變成射門的人，而不是另一個需要半年適應的計畫。主場七場不敗給了球隊底氣，客場對利物浦的表現也顯示上限正在抬高；但若射手位置繼續空轉，這些進步會在積分榜上被平局一點一點吃掉。球迷的掌聲買得到時間，買不到進球。",
+        "沒有這個人，熱刺會繼續踢出這樣的下午：被掌聲肯定、確實進步了，卻還是差一個進球。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty.",
+        "同时收到两边看台的掌声，是很罕见的判决，而罗伯托·德泽尔比在热刺主场1比1战平布莱顿后得到了它。他曾带领布莱顿踢进欧洲赛场，对方球迷没有忘记；热刺球迷则看见一支球队正在成形。这份共同的温暖说明了这位教练的分量，却也可能掩盖那个足以让他一切建设停滞的问题。",
+        "## 主场七场不败，却还是缺进球",
+        "热刺主场七场不败，是七年来最佳的主场走势；就连近期客场输给利物浦一役，本来也可能拿到更多。球队往哪个方向走，已经不是争论点；争论的是天花板在哪里。18场英超只攻进19球，这样的产量会把好表现变成平局与一球小负，也等于要求防线每周都接近完美。",
+        "所以对布莱顿的平局像一份总结，不像意外。奥马尔·马尔穆什在节礼日对伯恩茅斯被弃用、还被德泽尔比公开点名后，此役开场4分钟就进球。回应即时而尖锐：这是一名前锋，你激他，他就能交货。但一场复苏不能靠激将运转，它需要一个在平凡日子也能把压力转成积分的禁区存在，而不只是需要证明自己的日子。",
+        "## 索兰克被挡出的机会，与理查利松的离开",
+        "多米尼克·索兰克替补上场后，一次机会被布莱顿门将巴特·费尔布鲁亨用脚挡出。那正是进球荒中的射手会遇到的画面：不是离谱的浪费，只是又一扇门在眼前关上。索兰克本赛季英超仅有2球，信心与运气同时低迷，而一支追赶势头的球队，不能一直等两者同时回来。",
+        "与此同时，理查利松自夏窗后被边缘化，将前往土耳其的特拉布宗体育。无论这个决定本身是否合理，它都让一支在最关键位置已经单薄的阵容再少一个资深选项。热刺夏天投入约3亿英镑引援，若如此规模的投资仍留下最具决定性的位置未解，会是相当奇怪的建队结果，而一月是本赛季最后的修正机会。",
+        "德泽尔比赛后谈到这段旅程与进步，也谈到要记得起点。他保护球队气氛是对的：进步是真的，主场球迷的反应也证明他们感受得到。但在这个联赛，旅程要用进球来量，不只用踢法。一月签下一名可靠射手，不是奢侈品，也不是宣示，而是让其他所有进步都能算数的那一块拼图。",
+        "这也是为什么一月的引援不能只看名气。热刺需要的是能立刻融入德泽尔比体系、把禁区内的半机会变成射门的人，而不是另一个需要半年适应的计划。主场七场不败给了球队底气，客场对利物浦的表现也显示上限正在抬高；但若射手位置继续空转，这些进步会在积分榜上被平局一点一点吃掉。球迷的掌声买得到时间，买不到进球。",
+        "没有这个人，热刺会继续踢出这样的下午：被掌声肯定、确实进步了，却还是差一个进球。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/12239376/"
   },
   {
     "slug": "frogo-ceo-volodymyr-todurov-you-re-handing-your-best-revenue-to-a-co",
@@ -965,9 +1074,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-29",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/7821761/pexels-photo-7821761.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/7821762/pexels-photo-7821762.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://focusgn.com/frogo-igaming-anti-fraud-platform",
     "sourceName": "Focus Gaming News",
@@ -976,8 +1085,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Frogo CEO Volodymyr Todurov: “You’re handing your best revenue to a competitor”",
-      "zh-TW": "Frogo CEO Volodymyr Todurov: “You’re handing your best revenue to a competitor”",
-      "zh-CN": "Frogo CEO Volodymyr Todurov: “You’re handing your best revenue to a competitor”"
+      "zh-TW": "Frogo 執行長托杜羅夫：誤封好玩家，等於把最好的營收拱手讓給對手",
+      "zh-CN": "Frogo 首席执行官托杜罗夫：误封好玩家，等于把最好的营收拱手让给对手"
     },
     "kicker": {
       "en": "LATEST",
@@ -985,24 +1094,54 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Frogo, the RedCore spin-off turning three, says it spots bots and bonus abuse without cookies or biometric data. Key takeaways: Frogo was born inside the RedCore business group and turns three this year as an independent B2B anti-fraud company. It assumes...",
-      "zh-TW": "Frogo, the RedCore spin-off turning three, says it spots bots and bonus abuse without cookies or biometric data. Key takeaways: Frogo was born inside the RedCore business group and turns three this year as an independent B2B anti-fraud company. It assumes...",
-      "zh-CN": "Frogo, the RedCore spin-off turning three, says it spots bots and bonus abuse without cookies or biometric data. Key takeaways: Frogo was born inside the RedCore business group and turns three this year as an independent B2B anti-fraud company. It assumes..."
+      "en": "Frogo chief executive Volodymyr Todurov argues anti-fraud should start by assuming players are innocent — and that rigid rules hand a site's best revenue to rivals.",
+      "zh-TW": "Frogo 執行長沃洛迪米爾・托杜羅夫主張，反詐應從「先假設玩家無辜」開始；僵硬規則誤封好玩家，等於把最好的營收送給對手。",
+      "zh-CN": "Frogo 首席执行官沃洛迪米尔·托杜罗夫主张，反诈应从“先假设玩家无辜”开始；僵硬规则误封好玩家，等于把最好的营收送给对手。"
     },
     "body": {
       "en": [
-        "Frogo, the RedCore spin-off turning three, says it spots bots and bonus abuse without cookies or biometric data. Key takeaways: Frogo was born inside the RedCore business group and turns three this year as an independent B2B anti-fraud company. It assumes players are innocent and tightens checks only when real risk triggers fire, instead of...",
+        "Most anti-fraud pitches begin with the people a platform keeps out. Volodymyr Todurov begins with the people it wrongly turns away. The chief executive of Frogo, the anti-fraud company spun out of the RedCore group and turning three this year as an independent business, puts it bluntly: block your good players with rigid rules and you are handing your best revenue to a competitor.",
+        "## Start by assuming the player is innocent",
+        "That sentence is the company's philosophy in miniature. Frogo's starting point is that a player is innocent, with checks tightening only when real risk signals fire, rather than static rules treating everyone as a suspect until proven otherwise. The commercial logic is hard to argue with: a false block is not a neutral act. The player does not vanish; they register somewhere else, and the operator has paid to acquire a customer for a rival.",
+        "The technology is built to make that distinction quickly. Device fingerprinting recognises the same device across mirror sites with accuracy of around 99%, without relying on cookies or biometric data. Behavioural signals such as typing rhythm and mouse movement help separate a person from a script, signals are collected in under a second, and data loss is kept below 0.3%. Speed matters here because friction is itself a filter, and it filters out the impatient honest player first.",
+        "## What the machines handle, and what people still decide",
+        "Todurov's case for automation is about noise as much as detection. Artificial intelligence recalculates scoring thresholds automatically and removes around 90% of the daily noise, leaving human reviewers for the complex cases where judgement actually earns its keep. The checks also run before know-your-customer verification, screening for emulators and bot farms so that deepfake documents are stopped before they reach a document queue.",
+        "Asked where the danger now sits, he points to organisation. The biggest threats of 2026, in his telling, are coordinated syndicates, affiliate fraud and industrialised bonus abuse, while internal fraud is the category that most surprises operators. The geography differs too: Europe brings high-end bonus hunters, Latin America brings payment fraud and chargebacks. A single rulebook stretched across both is precisely the kind of rigidity his argument is aimed at.",
+        "## Modular tools, and a wider map",
+        "The product is sold in pieces as well as whole: a standalone device fingerprint for operators who need one layer, or the full platform for those rebuilding their defences. Implementation runs from a few days to two weeks, with response times inside half a second. The company already holds ISO/IEC 27001 and PCI DSS credentials, hosts in AWS Frankfurt and has a SiGMA World Award; the roadmap extends toward fintech, payments and e-commerce, with ISO/IEC 27701 certification in view.",
+        "None of that makes the underlying tension disappear. Every operator wants fraud stopped and good players untouched, and the distance between those two goals is where the money leaks. Todurov's wager is that the industry has been measuring only one side of that leak. Count the players you wrongly blocked, he suggests, and the case for a smarter filter makes itself.",
         "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/frogo-igaming-anti-fraud-platform\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
       ],
       "zh-TW": [
-        "Frogo, the RedCore spin-off turning three, says it spots bots and bonus abuse without cookies or biometric data. Key takeaways: Frogo was born inside the RedCore business group and turns three this year as an independent B2B anti-fraud company. It assumes players are innocent and tightens checks only when real risk triggers fire, instead of...",
+        "多數反詐簡報從「擋下了誰」開始講，沃洛迪米爾・托杜羅夫卻從「誤擋了誰」講起。Frogo 是自 RedCore 集團分拆、今年滿三歲的獨立反詐公司，這位執行長把話說得很直：用僵硬規則封掉好玩家，就是把自己最好的營收拱手讓給對手。",
+        "## 先假設玩家無辜，再談攔截",
+        "這句話濃縮了整間公司的哲學。Frogo 的起點是先假設玩家無辜，只有真正的風險訊號觸發時才收緊檢查，而不是用靜態規則把所有人先當嫌疑人。商業邏輯很難反駁：誤封不是中性動作，被擋下的玩家不會消失，他會去別家註冊，等於業者花錢替對手買了一個客戶。",
+        "技術面是為了快速做出這個區分。裝置指紋能跨鏡像站辨認同一台裝置，準確率約99%，且不靠 cookie，也不靠生物辨識資料。打字節奏、滑鼠軌跡等行為訊號，協助分辨真人與腳本；訊號收集不到1秒，數據遺失低於0.3%。速度在這裡至關重要，因為摩擦本身就是一道篩子，而它最先篩掉的，往往是沒耐心的誠實玩家。",
+        "## 機器處理噪音，人處理複雜個案",
+        "托杜羅夫談自動化，重點不只是偵測，還有噪音。人工智慧會自動重算評分門檻，消除約90%的日常噪音，把人工審核留給真正需要判斷力的複雜個案。檢查也前移到身分驗證之前，先偵測模擬器與機器人農場，讓 deepfake 文件在進入文件審核佇列前就被擋下。",
+        "被問到現在的危險在哪裡，他指向「組織化」。依他的說法，2026年最大的威脅是組織化聯盟、聯盟行銷詐欺與工業化的紅利濫用，而內部詐欺最讓業者意外。地區差異同樣明顯：歐洲是高階紅利獵人，拉丁美洲則是支付詐欺與拒付。一套規則硬套兩個市場，正是他批評的那種僵硬。",
+        "## 模組化工具，與更寬的地圖",
+        "產品可以拆開買，也可以整套上：只需要一層防護的業者可用獨立的裝置指紋，需要重建防線的則用全平台。導入時間從幾天到兩週，回應時間在0.5秒內。公司已取得 ISO/IEC 27001 與 PCI DSS 相關認證，託管於 AWS 法蘭克福，並拿過 SiGMA World Award；路線圖則往金融科技、支付與電子商務擴張，ISO/IEC 27701 認證也在規劃中。",
+        "對讀者而言，這場爭論其實離日常體驗很近：註冊時多等幾秒、驗證時被要求重傳文件，往往就是篩選邏輯在背後運作的痕跡。托杜羅夫想說服業者的，是把這幾秒花在辨認真正的風險上，而不是平均灑在所有人身上。",
+        "這些都不會讓根本的拉扯消失。每家業者都想擋下詐欺、又不誤傷好玩家，而兩個目標之間的距離，正是錢漏掉的地方。托杜羅夫的賭注是：業界一直只量了這道漏口的一邊。把誤封的玩家也算進去，他認為，更聰明的篩選方式自己就會成立。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/frogo-igaming-anti-fraud-platform\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Frogo, the RedCore spin-off turning three, says it spots bots and bonus abuse without cookies or biometric data. Key takeaways: Frogo was born inside the RedCore business group and turns three this year as an independent B2B anti-fraud company. It assumes players are innocent and tightens checks only when real risk triggers fire, instead of...",
+        "多数反诈简报从“挡下了谁”开始讲，沃洛迪米尔·托杜罗夫却从“误挡了谁”讲起。Frogo 是自 RedCore 集团分拆、今年满三岁的独立反诈公司，这位首席执行官把话说得很直：用僵硬规则封掉好玩家，就是把自己最好的营收拱手让给对手。",
+        "## 先假设玩家无辜，再谈拦截",
+        "这句话浓缩了整间公司的哲学。Frogo 的起点是先假设玩家无辜，只有真正的风险信号触发时才收紧检查，而不是用静态规则把所有人先当嫌疑人。商业逻辑很难反驳：误封不是中性动作，被挡下的玩家不会消失，他会去别家注册，等于运营商花钱替对手买了一个客户。",
+        "技术面是为了快速做出这个区分。设备指纹能跨镜像站辨认同一台设备，准确率约99%，且不靠 cookie，也不靠生物识别资料。打字节奏、鼠标轨迹等行为信号，协助分辨真人与脚本；信号收集不到1秒，数据遗失低于0.3%。速度在这里至关重要，因为摩擦本身就是一道筛子，而它最先筛掉的，往往是没耐心的诚实玩家。",
+        "## 机器处理噪音，人处理复杂个案",
+        "托杜罗夫谈自动化，重点不只是侦测，还有噪音。人工智能会自动重算评分门槛，消除约90%的日常噪音，把人工审核留给真正需要判断力的复杂个案。检查也前移到身份验证之前，先侦测模拟器与机器人农场，让 deepfake 文件在进入文件审核队列前就被挡下。",
+        "被问到现在的危险在哪里，他指向“组织化”。依他的说法，2026年最大的威胁是组织化联盟、联盟营销欺诈与工业化的红利滥用，而内部欺诈最让运营商意外。地区差异同样明显：欧洲是高阶红利猎人，拉丁美洲则是支付欺诈与拒付。一套规则硬套两个市场，正是他批评的那种僵硬。",
+        "## 模块化工具，与更宽的地图",
+        "产品可以拆开买，也可以整套上：只需要一层防护的运营商可用独立的设备指纹，需要重建防线的则用全平台。导入时间从几天到两周，响应时间在0.5秒内。公司已取得 ISO/IEC 27001 与 PCI DSS 相关认证，托管于 AWS 法兰克福，并拿过 SiGMA World Award；路线图则往金融科技、支付与电子商务扩张，ISO/IEC 27701 认证也在规划中。",
+        "对读者而言，这场争论其实离日常体验很近：注册时多等几秒、验证时被要求重传文件，往往就是筛选逻辑在背后运作的痕迹。托杜罗夫想说服运营商的，是把这几秒花在辨认真正的风险上，而不是平均洒在所有人身上。",
+        "这些都不会让根本的拉扯消失。每家运营商都想挡下欺诈、又不误伤好玩家，而两个目标之间的距离，正是钱漏掉的地方。托杜罗夫的赌注是：行业一直只量了这道漏口的一边。把误封的玩家也算进去，他认为，更聪明的筛选方式自己就会成立。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/frogo-igaming-anti-fraud-platform\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/7821762/"
   },
   {
     "slug": "jackie-johnson-market-maturation-and-continued-focus-on-gambling-rel",
@@ -1010,9 +1149,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-29",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/31160152/pexels-photo-31160152/free-photo-of-vibrant-football-match-at-night-stadium.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/32207944/pexels-photo-32207944.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://focusgn.com/arizona-gaming-regulation-jackie-johnson",
     "sourceName": "Focus Gaming News",
@@ -1021,8 +1160,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Jackie Johnson: “Market maturation and continued focus on gambling-related harm prevention defined Arizona’s gaming sector in 2026”",
-      "zh-TW": "Jackie Johnson: “Market maturation and continued focus on gambling-related harm prevention defined Arizona’s gaming sector in 2026”",
-      "zh-CN": "Jackie Johnson: “Market maturation and continued focus on gambling-related harm prevention defined Arizona’s gaming sector in 2026”"
+      "zh-CN": "亚利桑那州博彩监管负责人 Jackie Johnson：市场走向成熟，防害工作不能松手",
+      "zh-TW": "亞利桑那博弈廳長 Jackie Johnson：市場走向成熟，防害工作不能鬆手"
     },
     "kicker": {
       "en": "LATEST",
@@ -1030,24 +1169,49 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Arizona Gaming Director Jackie Johnson discusses enforcement against unlicensed gambling platforms, responsible gaming initiatives and the regulatory priorities shaping the market in 2027. Key takeaways: Arizona issued cease-and-desist orders against...",
-      "zh-TW": "Arizona Gaming Director Jackie Johnson discusses enforcement against unlicensed gambling platforms, responsible gaming initiatives and the regulatory priorities shaping the market in 2027. Key takeaways: Arizona issued cease-and-desist orders against...",
-      "zh-CN": "Arizona Gaming Director Jackie Johnson discusses enforcement against unlicensed gambling platforms, responsible gaming initiatives and the regulatory priorities shaping the market in 2027. Key takeaways: Arizona issued cease-and-desist orders against..."
+      "en": "Arizona Gaming Director Jackie Johnson looks back on a 2026 defined by cease-and-desist orders against unlicensed platforms, a maturing legal market five years after launch, and a wider responsible-gaming toolkit.",
+      "zh-CN": "亚利桑那州博彩监管负责人 Jackie Johnson 回顾 2026 年：对无牌平台发出停止令、合法市场上线五年走向成熟，责任博彩工具也同步加厚。",
+      "zh-TW": "亞利桑那州博弈廳廳長 Jackie Johnson 回顧 2026 年：對無牌平台發出停止令、合法市場上線五年走向成熟，責任博弈工具也同步加厚。"
     },
     "body": {
       "en": [
-        "Arizona Gaming Director Jackie Johnson discusses enforcement against unlicensed gambling platforms, responsible gaming initiatives and the regulatory priorities shaping the market in 2027. Key takeaways: Arizona issued cease-and-desist orders against unlicensed gambling offerings, including prediction markets and dual-currency sweepstakes casinos. Five years after the launch of legal event wagering and fantasy sports, Arizona’s regulated gaming...",
+        "The most consequential documents Arizona gaming regulators produced in 2026 were not licences. They were cease-and-desist orders. As unlicensed platforms expanded at speed — sports and election prediction markets on one side, dual-currency sweepstakes casinos on the other — the state moved to draw a line around the market it had spent years building, and Gaming Director Jackie Johnson now describes that enforcement push as the defining regulatory story of the year.",
+        "## Cease-and-desist orders against a fast-moving grey market",
+        "Johnson identifies the rapid growth of unlicensed offerings as the biggest challenge her department faced in 2026. Prediction markets covering sporting events and elections, together with sweepstakes casinos built on a dual-currency model, reached Arizona players without going through the state's licensing process, its consumer protections or its tax and integrity arrangements. The cease-and-desist orders were issued to protect two things at once: the tribal-state gaming compact that underpins much of Arizona's gaming landscape, and the licensed event-wagering ecosystem that operates inside the rules. In Johnson's framing, enforcement was not about defending incumbents for their own sake; it was about keeping the regulated market's promises — oversight, recourse for players, and agreements honoured with tribal partners — from being undercut by operators who carried none of those obligations.",
+        "## Five years on, a legal market growing up",
+        "The enforcement story ran alongside a quieter milestone. Legal event wagering and fantasy sports have now been live in Arizona for five years, and Johnson characterises the regulated sector as moving from launch-phase expansion toward maturity. A maturing market changes the regulator's job: less about standing up new product categories, more about supervision quality, consistent standards and the long-term health of the player base. That shift in emphasis is visible in where the department put its energy during 2026 — not only on who is allowed to operate, but on how gambling-related harm is prevented, spotted and addressed among those who do.",
+        "## A survey, free training and financial counselling",
+        "Three initiatives mark out that harm-prevention agenda. The department ran a statewide gaming survey in 2026 to build a clearer picture of participation and risk across Arizona, and expanded its public education work so that information about safer play reaches people before problems develop rather than after. Free responsible-gaming training was made available to widen the pool of people who can recognise warning signs, and the self-exclusion programme was strengthened by adding free financial counselling, acknowledging that gambling harm rarely stays confined to a betting account — it shows up in household budgets, debts and family finances. Johnson sums up the philosophy behind the package in one line: economic success and consumer protection are not competing priorities. A market that grows by overlooking harm, in her account, is not really succeeding at all.",
+        "## Federal courtrooms will set the 2027 agenda",
+        "Looking ahead, Johnson expects 2027 to be shaped less by state-level decisions than by federal litigation over prediction markets, which could reach the Supreme Court and finally bring legal clarity to a product category that has outrun the rulebook in several states. Technology-driven innovation and responsible gaming will remain focal points, she says, while her department continues modernising its own processes to keep pace with the industry it oversees. For Arizona, the year ahead is therefore a holding pattern with purpose: enforce the boundary at home, deepen the harm-prevention toolkit, and wait for the federal courts to decide where prediction markets legally belong.",
         "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/arizona-gaming-regulation-jackie-johnson\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
       ],
       "zh-TW": [
-        "Arizona Gaming Director Jackie Johnson discusses enforcement against unlicensed gambling platforms, responsible gaming initiatives and the regulatory priorities shaping the market in 2027. Key takeaways: Arizona issued cease-and-desist orders against unlicensed gambling offerings, including prediction markets and dual-currency sweepstakes casinos. Five years after the launch of legal event wagering and fantasy sports, Arizona’s regulated gaming...",
+        "亞利桑那州博弈監管單位在 2026 年發出最有份量的文件，不是新牌照，而是一紙紙停止令。無牌平台擴張的速度快得驚人：一邊是體育與選舉預測市場，一邊是雙貨幣模式的 sweepstakes 賭場，兩者都繞過州政府的發牌程序直接接觸當地玩家。博弈廳廳長 Jackie Johnson 回顧這一年時，把對無牌業者的執法行動，視為定義 2026 年監管工作的主軸。",
+        "## 停止令先行：無牌平台跑得比規則快",
+        "Johnson 直言，無牌博弈產品的快速擴張，是廳方在 2026 年面對的最大挑戰。這些平台沒有經過亞利桑那州的審查，不受當地消費者保護規範約束，也不在稅收與賽事誠信安排之內。州政府發出停止令，要守的是兩條線：一是支撐全州博弈版圖的部落—州博弈協議，二是守規矩運作的持牌賽事投注生態。在她的說法裡，執法不是為了保護既有業者，而是要確保合法市場對玩家的承諾——有監管、出事有申訴管道、與部落夥伴的協議被尊重——不被毫無義務的業者掏空。",
+        "## 上線五年：合法市場從開張走向成熟",
+        "執法之外，2026 年還有一個較安靜的里程碑：亞利桑那州的合法賽事投注與夢幻體育已經上線五年。Johnson 認為，受監管的市場正從開張衝刺期，走向成熟階段。市場成熟之後，監管者的工作重心也跟著改變：少一點推出新產品的忙碌，多一點監督品質、標準一致性，以及玩家族群的長期健康。從廳方今年投入力氣的方向就看得出來——不只管誰可以經營，也管博弈傷害如何預防、如何及早發現。",
+        "## 全州調查、免費培訓，再加上財務諮詢",
+        "這套防害議程有三個具體動作。第一，廳方在 2026 年進行全州博弈調查，先把民眾參與情況與風險樣貌摸清楚；同時擴大公眾教育，讓安全遊玩的資訊在問題發生之前就送到民眾手上。第二，提供免費的責任博弈培訓，讓更多人能辨識失控的警訊。第三，自我排除計畫加入免費財務諮詢——因為博弈傷害很少只停留在投注帳戶裡，它會蔓延到家庭預算、債務與日常開銷。Johnson 用一句話總結這套思維：「經濟成功與消費者保護不是互相競爭的優先事項。」靠忽視傷害換來的成長，在她看來根本稱不上成功。",
+        "## 2027 年的關鍵，可能在聯邦法院",
+        "展望 2027 年，Johnson 預期主導局勢的將不是州層級的決定，而是聯邦層級的預測市場訴訟，案件甚至可能一路打到最高法院，為這個跑在規則前面的產品類別帶來法律上的明確答案。她同時點名，科技創新與責任博弈會是新一年的焦點，廳方也會持續推動內部流程現代化，跟上產業變化的速度。對亞利桑那州而言，2027 年像是一段有目的的等待：在州內守住執法邊界、把防害工具做得更厚，同時等聯邦法院裁定預測市場在法律上究竟該站在哪裡。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/arizona-gaming-regulation-jackie-johnson\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Arizona Gaming Director Jackie Johnson discusses enforcement against unlicensed gambling platforms, responsible gaming initiatives and the regulatory priorities shaping the market in 2027. Key takeaways: Arizona issued cease-and-desist orders against unlicensed gambling offerings, including prediction markets and dual-currency sweepstakes casinos. Five years after the launch of legal event wagering and fantasy sports, Arizona’s regulated gaming...",
+        "亚利桑那州博彩监管部门在 2026 年发出最有分量的文件，不是新牌照，而是一份份停止令。无牌平台扩张的速度快得惊人：一边是体育与选举预测市场，一边是双货币模式的 sweepstakes 赌场，两者都绕过州政府的发牌程序直接接触当地玩家。博彩监管负责人 Jackie Johnson 回顾这一年时，把对无牌运营商的执法行动，视为定义 2026 年监管工作的主线。",
+        "## 停止令先行：无牌平台跑得比规则快",
+        "Johnson 直言，无牌博彩产品的快速扩张，是监管部门在 2026 年面对的最大挑战。这些平台没有经过亚利桑那州的审查，不受当地消费者保护规范约束，也不在税收与赛事诚信安排之内。州政府发出停止令，要守的是两条线：一是支撑全州博彩版图的部落—州博彩协议，二是守规矩运营的持牌赛事投注生态。在她的说法里，执法不是为了保护既有运营商，而是要确保合法市场对玩家的承诺——有监管、出事有申诉渠道、与部落伙伴的协议被尊重——不被毫无义务的运营商掏空。",
+        "## 上线五年：合法市场从开张走向成熟",
+        "执法之外，2026 年还有一个较安静的里程碑：亚利桑那州的合法赛事投注与梦幻体育已经上线五年。Johnson 认为，受监管的市场正从开张冲刺期，走向成熟阶段。市场成熟之后，监管者的工作重心也跟着改变：少一点推出新产品的忙碌，多一点监督质量、标准一致性，以及玩家群体的长期健康。从监管部门今年投入力气的方向就看得出来——不只管谁可以经营，也管博彩伤害如何预防、如何及早发现。",
+        "## 全州调查、免费培训，再加上财务咨询",
+        "这套防害议程有三个具体动作。第一，监管部门在 2026 年进行全州博彩调查，先把民众参与情况与风险样貌摸清楚；同时扩大公众教育，让安全游玩的信息在问题发生之前就送到民众手上。第二，提供免费的责任博彩培训，让更多人能辨识失控的警讯。第三，自我排除计划加入免费财务咨询——因为博彩伤害很少只停留在投注账户里，它会蔓延到家庭预算、债务与日常开销。Johnson 用一句话总结这套思维：“经济成功与消费者保护不是互相竞争的优先事项。”靠忽视伤害换来的增长，在她看来根本称不上成功。",
+        "## 2027 年的关键，可能在联邦法院",
+        "展望 2027 年，Johnson 预计主导局势的将不是州层级的决定，而是联邦层级的预测市场诉讼，案件甚至可能一路打到最高法院，为这个跑在规则前面的产品类别带来法律上的明确答案。她同时点名，科技创新与责任博彩会是新一年的焦点，监管部门也会持续推动内部流程现代化，跟上行业变化的速度。对亚利桑那州而言，2027 年像是一段有目的的等待：在州内守住执法边界、把防害工具做得更厚，同时等联邦法院裁定预测市场在法律上究竟该站在哪里。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/arizona-gaming-regulation-jackie-johnson\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/32207944/"
   },
   {
     "slug": "khalid-ali-ibia-sports-betting-integrity-is-a-global-shared-responsi",
@@ -1055,9 +1219,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-29",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/7594190/pexels-photo-7594190.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/38698665/pexels-photo-38698665.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://focusgn.com/ibia-khalid-ali-betting-integrity",
     "sourceName": "Focus Gaming News",
@@ -1066,8 +1230,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Khalid Ali, IBIA: “Sports betting integrity is a global, shared responsibility”",
-      "zh-TW": "Khalid Ali, IBIA: “Sports betting integrity is a global, shared responsibility”",
-      "zh-CN": "Khalid Ali, IBIA: “Sports betting integrity is a global, shared responsibility”"
+      "zh-CN": "213 则警报背后的信号：IBIA 首席执行官 Khalid Ali 谈全球投注诚信",
+      "zh-TW": "213 則警報背後的訊號：IBIA 執行長 Khalid Ali 談全球投注誠信"
     },
     "kicker": {
       "en": "LATEST",
@@ -1075,24 +1239,49 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "IBIA’s Global MAP reported 213 suspicious betting alerts in the first three quarters of 2026, which Ali describes as intelligence signals rather than proof of manipulation. Key takeaways: Ali says one of the biggest challenges of 2026 was protecting the...",
-      "zh-TW": "IBIA’s Global MAP reported 213 suspicious betting alerts in the first three quarters of 2026, which Ali describes as intelligence signals rather than proof of manipulation. Key takeaways: Ali says one of the biggest challenges of 2026 was protecting the...",
-      "zh-CN": "IBIA’s Global MAP reported 213 suspicious betting alerts in the first three quarters of 2026, which Ali describes as intelligence signals rather than proof of manipulation. Key takeaways: Ali says one of the biggest challenges of 2026 was protecting the..."
+      "en": "IBIA chief executive Khalid Ali reviews a 2026 in which Global MAP flagged 213 suspicious betting alerts across 12 sports, and warns that regulatory uncertainty and illegal operators are the biggest threats to integrity.",
+      "zh-CN": "国际投注诚信协会（IBIA）首席执行官 Khalid Ali 回顾 2026 年：Global MAP 前三季通报 213 则可疑投注警报，监管不确定与非法运营商是诚信的最大威胁。",
+      "zh-TW": "國際投注誠信協會（IBIA）執行長 Khalid Ali 回顧 2026 年：Global MAP 前三季通報 213 則可疑投注警報，監管不確定與非法業者是誠信的最大威脅。"
     },
     "body": {
       "en": [
-        "IBIA’s Global MAP reported 213 suspicious betting alerts in the first three quarters of 2026, which Ali describes as intelligence signals rather than proof of manipulation. Key takeaways: Ali says one of the biggest challenges of 2026 was protecting the integrity of regulated betting markets while regulatory uncertainty and illegal operators threatened their effectiveness. He...",
+        "Two hundred and thirteen. That is how many suspicious betting alerts IBIA's Global MAP monitoring system reported in the first three quarters of 2026, spread across 12 different sports. For Khalid Ali, the association's chief executive, the number matters less as a scorecard than as a reminder of what an alert actually is: an intelligence signal that something deserves a closer look, not proof that a match was manipulated. Keeping that distinction clear, he argues, is where credible integrity work begins.",
+        "## 213 alerts, 12 sports — signals, not verdicts",
+        "Global MAP exists to watch betting patterns across regulated markets and flag activity that looks abnormal, so that sports bodies and regulators can investigate with real information rather than rumour. An alert starts a process; it does not end one. Most flags will have innocent explanations once the underlying sporting context is examined, and Ali is careful to present the 213 figure in that light. The system's value lies in coverage and speed — the more of the regulated market that is monitored, and the faster concerns are shared across borders, the harder it becomes for anyone trying to corrupt a contest to hide inside ordinary betting volume.",
+        "## Regulatory uncertainty and the illegal market",
+        "Asked about the biggest challenge of 2026, Ali points not to any single sport or scandal but to the environment itself: regulatory uncertainty combined with illegal operators threatening the integrity of regulated markets. Brazil is his cautionary example. After a legal market had been open for 21 months, betting was banned again, and an estimated R$25 billion of activity is reckoned to have flowed to unlicensed operators. The deeper loss, in Ali's telling, is visibility: once wagering moves outside the regulated perimeter, monitoring systems can no longer see it, and the early-warning function that alerts provide simply goes dark. A ban does not stop betting; it stops the betting from being watched.",
+        "## A World Cup year tests cross-border cooperation",
+        "The calendar added its own pressure. A World Cup year concentrates enormous betting interest into a short window and across dozens of jurisdictions at once, which Ali says underlined how dependent integrity protection is on cross-border cooperation between operators, sports federations and regulators. At the same time, prediction markets, digital assets and new payment technologies are testing regulatory frameworks that were written for a simpler product landscape. The question running through 2026, in his account, is whether oversight can adapt as fast as the products it is meant to supervise.",
+        "## Mission 2030 and building integrity in from day one",
+        "For 2027, Ali expects more jurisdictions to consider regulating sports prediction markets rather than leaving them in a grey zone, and IBIA will push its Mission 2030 agenda built on monitoring, cooperation and prevention. His closing message is aimed at the newest markets in Africa and the Americas: integrity arrangements should be written into the framework from the very beginning, not bolted on after the first scandal. Sports betting integrity, as he puts it, is a global, shared responsibility — and the 213 alerts are what that responsibility looks like when it is working.",
         "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/ibia-khalid-ali-betting-integrity\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
       ],
       "zh-TW": [
-        "IBIA’s Global MAP reported 213 suspicious betting alerts in the first three quarters of 2026, which Ali describes as intelligence signals rather than proof of manipulation. Key takeaways: Ali says one of the biggest challenges of 2026 was protecting the integrity of regulated betting markets while regulatory uncertainty and illegal operators threatened their effectiveness. He...",
+        "213。這個數字是國際投注誠信協會（IBIA）的 Global MAP 監測系統在 2026 年前三季通報的可疑投注警報總數，橫跨 12 種運動。對 IBIA 執行長 Khalid Ali 而言，這個數字的意義不在於記分，而在於提醒外界警報的本質：它是一個情報訊號，代表某件事值得進一步查證，而不是比賽已被操縱的證明。把這條界線講清楚，他認為是可信的誠信工作的起點。",
+        "## 213 則警報、12 種運動：訊號不是判決",
+        "Global MAP 的任務，是監看受監管市場的投注型態，把看起來異常的活動標記出來，讓體育組織與監管單位能憑真實資訊調查，而不是憑傳聞。多數警報在對照比賽脈絡之後，都會有無辜的解釋，Ali 也刻意用這個角度解讀 213 這個數字。這套系統的價值在覆蓋範圍與速度：受監管市場被監測的比例越高、疑慮跨國分享得越快，想操縱比賽的人就越難躲進正常投注量裡面。這也是為什麼 Ali 談警報數字時總是先談機制、再談數量——沒有後續查證與跨單位協作，再多的警報也只是一疊未讀的訊號。",
+        "## 監管不確定，加上非法業者的威脅",
+        "被問到 2026 年最大的挑戰，Ali 點名的不是某一項運動或某件醜聞，而是整個環境：監管的不確定性，加上非法業者對受監管市場誠信的威脅。巴西是他舉的警示案例：合法市場開放 21 個月後又被禁掉，估計約 250 億巴西雷亞爾的投注活動流向無牌業者。更深層的損失是能見度——投注一旦移出受監管範圍，監測系統就看不見它，警報的預警功能等於熄燈。禁令擋不住投注，只會讓投注變得無人監看。",
+        "## 世界盃年，考驗的是跨境合作",
+        "賽曆也添了壓力。世界盃年把龐大的投注熱度壓縮在短時間內，同時橫跨數十個司法管轄區，Ali 認為這正凸顯誠信保護有多依賴業者、體育總會與監管單位之間的跨境合作。與此同時，預測市場、數位資產與支付科技的演進，正在考驗為較單純產品環境寫下的監管框架。貫穿 2026 年的問題，在他看來只有一個：監管跟不跟得上它要監督的產品變化速度。",
+        "## Mission 2030：誠信要從第一天就寫進框架",
+        "展望 2027 年，Ali 預期會有更多司法管轄區考慮把體育預測市場納入監管，而不是任由它停留在灰色地帶；IBIA 也會推動以監測、合作與預防為核心的 Mission 2030。他最後把話說給非洲與美洲的新興市場：誠信安排應該從一開始就寫進框架，而不是等第一件醜聞爆發後才補上。用他的話說，體育投注誠信是全球共同的責任——而那 213 則警報，正是這份責任運作起來的樣子。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/ibia-khalid-ali-betting-integrity\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "IBIA’s Global MAP reported 213 suspicious betting alerts in the first three quarters of 2026, which Ali describes as intelligence signals rather than proof of manipulation. Key takeaways: Ali says one of the biggest challenges of 2026 was protecting the integrity of regulated betting markets while regulatory uncertainty and illegal operators threatened their effectiveness. He...",
+        "213。这个数字是国际投注诚信协会（IBIA）的 Global MAP 监测系统在 2026 年前三季通报的可疑投注警报总数，横跨 12 种运动。对 IBIA 首席执行官 Khalid Ali 而言，这个数字的意义不在于记分，而在于提醒外界警报的本质：它是一个情报信号，代表某件事值得进一步查证，而不是比赛已被操纵的证明。把这条界线讲清楚，他认为是可信的诚信工作的起点。",
+        "## 213 则警报、12 种运动：信号不是判决",
+        "Global MAP 的任务，是监测受监管市场的投注形态，把看起来异常的活动标记出来，让体育组织与监管单位能凭真实信息调查，而不是凭传闻。多数警报在对照比赛脉络之后，都会有无辜的解释，Ali 也刻意用这个角度解读 213 这个数字。这套系统的价值在覆盖范围与速度：受监管市场被监测的比例越高、疑虑跨国分享得越快，想操纵比赛的人就越难躲进正常投注量里面。这也是为什么 Ali 谈警报数字时总是先谈机制、再谈数量——没有后续查证与跨单位协作，再多的警报也只是一叠未读的信号。",
+        "## 监管不确定，加上非法运营商的威胁",
+        "被问到 2026 年最大的挑战，Ali 点名的不是某一项运动或某件丑闻，而是整个环境：监管的不确定性，加上非法运营商对受监管市场诚信的威胁。巴西是他举的警示案例：合法市场开放 21 个月后又被禁掉，估计约 250 亿巴西雷亚尔的投注活动流向无牌运营商。更深层的损失是能见度——投注一旦移出受监管范围，监测系统就看不见它，警报的预警功能等于熄灯。禁令挡不住投注，只会让投注变得无人监测。",
+        "## 世界杯年，考验的是跨境合作",
+        "赛历也添了压力。世界杯年把庞大的投注热度压缩在短时间内，同时横跨数十个司法管辖区，Ali 认为这正凸显诚信保护有多依赖运营商、体育总会与监管单位之间的跨境合作。与此同时，预测市场、数字资产与支付科技的演进，正在考验为较单纯产品环境写下的监管框架。贯穿 2026 年的问题，在他看来只有一个：监管跟不跟得上它要监督的产品变化速度。",
+        "## Mission 2030：诚信要从第一天就写进框架",
+        "展望 2027 年，Ali 预计会有更多司法管辖区考虑把体育预测市场纳入监管，而不是任由它停留在灰色地带；IBIA 也会推动以监测、合作与预防为核心的 Mission 2030。他最后把话说给非洲与美洲的新兴市场：诚信安排应该从一开始就写进框架，而不是等第一件丑闻爆发后才补上。用他的话说，体育投注诚信是全球共同的责任——而那 213 则警报，正是这份责任运作起来的样子。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/ibia-khalid-ali-betting-integrity\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/38698665/"
   },
   {
     "slug": "paddy-power-hits-4m-bullseye-at-world-darts-for-prostate-cancer-uk",
