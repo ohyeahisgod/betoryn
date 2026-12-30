@@ -785,9 +785,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-30",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/17408748/pexels-photo-17408748.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/330691/pexels-photo-330691.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://sbcnews.co.uk/features/interviews/2026/12/30/gambling-europe-africa-americas/",
     "sourceName": "SBC News",
@@ -796,8 +796,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "View from the Top: pathways to growth in Africa, Europe and the Americas",
-      "zh-TW": "View from the Top: pathways to growth in Africa, Europe and the Americas",
-      "zh-CN": "View from the Top: pathways to growth in Africa, Europe and the Americas"
+      "zh-CN": "三张地图、三种打法：2026 年博弈业在非洲、欧洲与美洲的增长路径",
+      "zh-TW": "三張地圖、三種打法：2026 年博弈業在非洲、歐洲與美洲的成長路徑"
     },
     "kicker": {
       "en": "LATEST",
@@ -805,24 +805,46 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "It would be a lie to say the international gambling industry started 2026 with a sense of optimism. New taxes in key European markets like the UK and the spanner in the works of prediction markets in the US saw to that. It would also be a lie to say that...",
-      "zh-TW": "It would be a lie to say the international gambling industry started 2026 with a sense of optimism. New taxes in key European markets like the UK and the spanner in the works of prediction markets in the US saw to that. It would also be a lie to say that...",
-      "zh-CN": "It would be a lie to say the international gambling industry started 2026 with a sense of optimism. New taxes in key European markets like the UK and the spanner in the works of prediction markets in the US saw to that. It would also be a lie to say that..."
+      "en": "UK tax rises and US prediction markets clouded 2026, yet operators still found growth — by leaning into Africa, returning to Canada, defending Spanish-speaking Latin America, or opening betting shops while rivals closed theirs.",
+      "zh-CN": "英国加税与美国预测市场让 2026 年开局阴霾重重，但运营商仍各自找到增长路：深耕非洲、重返加拿大、守住西语拉美，或在对手关店时逆势开店。",
+      "zh-TW": "英國加稅與美國預測市場讓 2026 年開局陰霾重重，但業者仍各自找到成長路：深耕非洲、重返加拿大、守住西語拉美，或在對手關店時逆勢開店。"
     },
     "body": {
       "en": [
-        "It would be a lie to say the international gambling industry started 2026 with a sense of optimism. New taxes in key European markets like the UK and the spanner in the works of prediction markets in the US saw to that. It would also be a lie to say that everyone was pessimistic. Companies […]",
+        "The same calendar year produced opposite boardroom moods depending on the map on the wall. In Europe, new taxes in markets such as the UK squeezed margins; in the United States, prediction markets disrupted assumptions about where betting demand would go. Yet operators with exposure to Africa stayed confident, and those that had prioritised Spanish-speaking Latin America over an all-in push into Brazil ended the year feeling vindicated. Growth in 2026 was less about riding a single wave than about choosing which coastline to stand on.",
+        "## Africa: Super Group puts its chips on South Africa",
+        "Super Group, the owner of Betway, was notably unshaken when Brazil shut down betting in 2026. While rivals had rushed into South America's largest country when its market launched in 2025, Super Group held back, and instead made Africa its main priority. Betway has operated in South Africa for many years, and chief executive Neal Menashe argues the continent's foundations are now compounding: population growth, mobile-money penetration, smartphone adoption and rising casino engagement. He describes South Africa as probably the most mature market in the region, well regulated, with record casino volumes in the fourth quarter — and Betway, he says, as its top operator. The bet is structural rather than cyclical: payments infrastructure and handsets first, betting volume second.",
+        "## The Americas: Betsson detours to Canada, Codere holds the Spanish line",
+        "Betsson took a different route back across the Atlantic. The European group had withdrawn from the US in 2024, but in 2026 it acquired Rhino Entertainment's Canadian assets. Chief executive Jesper Svensson said the company had always kept its eyes on Canada and maintained small operations there; the deal let it leap into the market quickly and efficiently, with a team and traction already in place. Further south, Codere Online was insulated from President Lula da Silva's shock online-gambling ban in Brazil precisely because its focus is Spanish-speaking markets. It reached profitability in the first quarter and then harvested World Cup demand in June and July, in markets where football carries near-religious weight. Chief executive Aviv Sher framed the year as a survival test — tax increases, advertising bans and consolidation — from which leaner, more efficient operators emerged, with the World Cup, Copa América and the wider sports calendar supplying natural demand.",
+        "## Europe: Jennings Bet opens shops while UK rivals close them",
+        "Europe's story was the grind. In April 2026 the UK's higher Remote Gaming Duty took effect, and large operators such as Betfred and Ladbrokes Coral kept closing betting shops. Jennings Bet moved the other way: in June its estate passed 200 shops for the first time. Chief executive Greg Knight credits consistency and continued investment — opening in the right locations rather than carrying many legacy shops that have fallen by the wayside, even if some closures still happen. It is a reminder that in a taxed, mature market, growth can mean disciplined physical expansion while competitors retrench.",
+        "Put the three maps together and a pattern emerges. In Africa, operators are buying into demographics and mobile payments; in the Americas, they are selecting jurisdictions — Canada over the US, Spanish-speaking markets over Brazil — with unusual care; in Europe, they are defending margin through efficiency or selective investment. None of these paths required optimism about the industry as a whole. They required a view on where regulation, technology and demand would align first — and the discipline to be there before the crowd.",
         "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/features/interviews/2026/12/30/gambling-europe-africa-americas/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
       ],
       "zh-TW": [
-        "It would be a lie to say the international gambling industry started 2026 with a sense of optimism. New taxes in key European markets like the UK and the spanner in the works of prediction markets in the US saw to that. It would also be a lie to say that everyone was pessimistic. Companies […]",
+        "同一個 2026 年，掛在牆上的地圖不同，董事會裡的心情就完全不同。歐洲這邊，英國等主要市場的新稅負壓縮了利潤空間；美國那邊，預測市場打亂了投注需求流向的既有假設。但手上有非洲業務的業者始終篤定，而當初選擇深耕西語拉丁美洲、沒有把籌碼全押巴西的公司，年末回頭看也證明走對了路。2026 年的成長，與其說是乘上一波大浪，不如說是選對要站的海岸線。",
+        "## 非洲：Super Group 把籌碼壓在南非",
+        "Betway 的母公司 Super Group，在巴西於 2026 年關閉投注市場時顯得格外鎮定。2025 年巴西市場開放時，同業蜂擁而入，Super Group 卻按兵不動，轉而把非洲列為首要戰場。Betway 在南非經營多年，執行長 Neal Menashe 認為，這片大陸的基本面正在疊加發酵：人口成長、行動支付滲透、智慧型手機普及，加上賭場參與度上升。他形容南非大概是區域內最成熟的市場，監管完善，第四季賭場量更創下紀錄，而 Betway 是當地領先業者。這下的是一盤結構性的棋：先有支付基礎建設與手機，才有投注量。",
+        "## 美洲：Betsson 繞道加拿大，Codere 守住西語市場",
+        "Betsson 重返大西洋彼岸的路線則不同。這家歐洲集團 2024 年退出美國，2026 年改以收購 Rhino Entertainment 的加拿大資產重新進場。執行長 Jesper Svensson 表示，公司一直盯著加拿大，也在當地保留小規模營運；這筆交易讓它能快速而有效率地躍入市場，而且團隊與業務動能都已就位。再往南，Codere Online 之所以沒被巴西總統魯拉（Lula da Silva）突如其來的線上博弈禁令打亂，正因為它的重心在西語市場。公司第一季就實現獲利，六、七月再收割世界盃帶來的需求——在它的核心市場，足球的份量近乎信仰。執行長 Aviv Sher 把這一年形容為一場生存考驗：加稅、廣告禁令與業者整併接連而來，能撐過來的公司變得更精簡、更有效率，而世界盃、美洲盃與整體賽事曆，正好提供天然的需求引擎。",
+        "## 歐洲：英國對手關店，Jennings Bet 逆勢開店",
+        "歐洲的故事則是硬仗。2026 年 4 月，英國調高後的遠端博弈稅（Remote Gaming Duty）生效，Betfred、Ladbrokes Coral 等大型業者持續關閉投注店。Jennings Bet 卻反其道而行：6 月門市數首度突破 200 家。執行長 Greg Knight 把關鍵歸於一致性與持續投資——在對的地點開新店，而不是背著一堆已經跟不上時代的舊店，儘管偶爾仍會關閉個別門市。這提醒了業界：在一個稅負沉重、市場成熟的環境裡，成長也可以是對手退守時有紀律地擴張實體據點。",
+        "把三張地圖攤開來看，輪廓就清楚了。在非洲，業者買的是人口結構與行動支付；在美洲，他們異常謹慎地挑選司法管轄區——選加拿大不選美國，選西語市場不選巴西；在歐洲，他們靠效率與選擇性投資守住利潤。這三條路都不需要對整個產業抱持樂觀，只需要判斷監管、科技與需求會先在哪裡對齊，並且有紀律地在人群抵達之前先到場。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/features/interviews/2026/12/30/gambling-europe-africa-americas/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "It would be a lie to say the international gambling industry started 2026 with a sense of optimism. New taxes in key European markets like the UK and the spanner in the works of prediction markets in the US saw to that. It would also be a lie to say that everyone was pessimistic. Companies […]",
+        "同一个 2026 年，挂在墙上的地图不同，董事会议室里的心情就完全不同。欧洲这边，英国等主要市场的新税负压缩了利润空间；美国那边，预测市场打乱了投注需求流向的既有假设。但手上有非洲业务的运营商始终笃定，而当初选择深耕西语拉丁美洲、没有把筹码全押巴西的公司，年末回头看也证明走对了路。2026 年的增长，与其说是乘上一波大浪，不如说是选对要站的海岸线。",
+        "## 非洲：Super Group 把筹码压在南非",
+        "Betway 的母公司 Super Group，在巴西于 2026 年关闭投注市场时显得格外镇定。2025 年巴西市场开放时，同行蜂拥而入，Super Group 却按兵不动，转而把非洲列为首要战场。Betway 在南非经营多年，首席执行官 Neal Menashe 认为，这片大陆的基本面正在叠加发酵：人口增长、移动支付渗透、智能手机普及，加上赌场参与度上升。他形容南非大概是区域内最成熟的市场，监管完善，第四季度赌场量更创下纪录，而 Betway 是当地领先运营商。这下的是一盘结构性的棋：先有支付基础设施与手机，才有投注量。",
+        "## 美洲：Betsson 绕道加拿大，Codere 守住西语市场",
+        "Betsson 重返大西洋彼岸的路线则不同。这家欧洲集团 2024 年退出美国，2026 年改以收购 Rhino Entertainment 的加拿大资产重新进场。首席执行官 Jesper Svensson 表示，公司一直盯着加拿大，也在当地保留小规模运营；这笔交易让它能快速而高效地跃入市场，而且团队与业务动能都已就位。再往南，Codere Online 之所以没被巴西总统卢拉（Lula da Silva）突如其来的线上博弈禁令打乱，正因为它的重心在西语市场。公司第一季度就实现盈利，六、七月再收割世界杯带来的需求——在它的核心市场，足球的分量近乎信仰。首席执行官 Aviv Sher 把这一年形容为一场生存考验：加税、广告禁令与运营商整合接连而来，能撑过来的公司变得更精简、更高效，而世界杯、美洲杯与整体赛程，正好提供天然的需求引擎。",
+        "## 欧洲：英国对手关店，Jennings Bet 逆势开店",
+        "欧洲的故事则是硬仗。2026 年 4 月，英国调高后的远程博弈税（Remote Gaming Duty）生效，Betfred、Ladbrokes Coral 等大型运营商持续关闭投注店。Jennings Bet 却反其道而行：6 月门店数首度突破 200 家。首席执行官 Greg Knight 把关键归于一致性与持续投资——在对的地点开新店，而不是背着一堆已经跟不上时代的旧店，尽管偶尔仍会关闭个别门店。这提醒了业界：在一个税负沉重、市场成熟的环境里，增长也可以是对手退守时有纪律地扩张实体据点。",
+        "把三张地图摊开来看，轮廓就清楚了。在非洲，运营商买的是人口结构与移动支付；在美洲，他们异常谨慎地挑选司法管辖区——选加拿大不选美国，选西语市场不选巴西；在欧洲，他们靠效率与选择性投资守住利润。这三条路都不需要对整个产业抱持乐观，只需要判断监管、科技与需求会先在哪里对齐，并且有纪律地在人群抵达之前先到场。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/features/interviews/2026/12/30/gambling-europe-africa-americas/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/330691/"
   },
   {
     "slug": "bet365-posts-profit-slump-in-preparation-for-2026-27-shake-up",
@@ -830,9 +852,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-30",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/7821937/pexels-photo-7821937.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/5942528/pexels-photo-5942528.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/12/30/bet365-revenue-profit-2026/",
     "sourceName": "SBC News",
@@ -841,8 +863,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "bet365 posts profit slump in preparation for 2026/27 shake-up",
-      "zh-TW": "bet365 posts profit slump in preparation for 2026/27 shake-up",
-      "zh-CN": "bet365 posts profit slump in preparation for 2026/27 shake-up"
+      "zh-CN": "bet365 营收创新高、营业利润却归零：新市场成本吃掉 2.28 亿英镑",
+      "zh-TW": "bet365 營收創新高、營業利潤卻歸零：新市場成本吃掉 2.28 億英鎊"
     },
     "kicker": {
       "en": "LATEST",
@@ -850,24 +872,46 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Online betting giant bet365 made record revenue during the 2025/26 financial year, but the cost of launching into new markets has slashed profits. In accounts filed with Companies House for the year ending 29 March 2026, bet365 disclosed revenue of £4.038bn,...",
-      "zh-TW": "Online betting giant bet365 made record revenue during the 2025/26 financial year, but the cost of launching into new markets has slashed profits. In accounts filed with Companies House for the year ending 29 March 2026, bet365 disclosed revenue of £4.038bn,...",
-      "zh-CN": "Online betting giant bet365 made record revenue during the 2025/26 financial year, but the cost of launching into new markets has slashed profits. In accounts filed with Companies House for the year ending 29 March 2026, bet365 disclosed revenue of £4.038bn,..."
+      "en": "bet365 booked record revenue of £4.038bn for the year to 29 March 2026, yet operating profit collapsed from £227.6m to a £400,000 loss as launch costs in newly regulated markets piled up.",
+      "zh-CN": "bet365 截至 2026 年 3 月 29 日的年度营收达 40.38 亿英镑创新高，营业利润却从 2.276 亿英镑崩落为亏损 40 万英镑，新监管市场的开拓成本是主因。",
+      "zh-TW": "bet365 截至 2026 年 3 月 29 日的年度營收達 40.38 億英鎊創新高，營業利潤卻從 2.276 億英鎊崩落為虧損 40 萬英鎊，新監管市場的開拓成本是主因。"
     },
     "body": {
       "en": [
-        "Online betting giant bet365 made record revenue during the 2025/26 financial year, but the cost of launching into new markets has slashed profits. In accounts filed with Companies House for the year ending 29 March 2026, bet365 disclosed revenue of £4.038bn, up from £4.036.2bn the year prior. The firm has attributed this to an increase […]",
+        "Record revenue and almost no profit: that is the arithmetic bet365 has just filed for the year ending 29 March 2026. Revenue reached £4.038bn, a whisker above the previous year's £4.036bn and the highest in the company's history. Yet group operating profit, £227.6m a year earlier, swung to a loss of £400,000. A swing of roughly £228m on flat revenue is not a demand story; it is a cost story, and the accounts are unusually candid about where the money went.",
+        "## Inside the £4.038bn: casino up 19.8%, betting down 5%",
+        "The top line held up because the mix shifted. Online casino revenue rose 19.8% on stronger iGaming activity, more than offsetting a 5% fall in online betting revenue. In other words, bet365 is increasingly a casino business with a famous sportsbook attached, at least in growth terms. The dividend line tells a similar story of a company still generating cash even as reported profit vanished: directors Denise, John and Peter Coates received £327m in total, only slightly below the £342.3m paid the year before. Shareholders were paid; the profit-and-loss account absorbed the expansion bill.",
+        "## New-market launches turned £227.6m of profit into a £400,000 loss",
+        "The bill came from geography. During the reporting period bet365 launched in a string of newly regulated markets, particularly in the US, including Kansas, Maryland and Missouri. The accounts state plainly that entering newly regulated markets in recent years has necessitated higher initial upfront investment, and that launches brought heavier compliance costs. Direct costs reached £1.17bn, while overall operating costs climbed from £3.8bn to just over £4bn — enough, against essentially flat revenue, to erase the operating profit entirely. Profit had already fallen the year before, so this is the second step down in a deliberate investment phase rather than a one-off shock. The tax charge on profit eased only slightly, from £88.85m to £88.16m.",
+        "## UK tax changes and the Brazil ban land in the next financial year",
+        "Timing flatters even these numbers. The reporting period ended just days before the UK's new online gambling tax regime took effect, so the full weight of higher British duties will only show up in the accounts published around December 2027. bet365 already contributed £526.6m to the UK Exchequer as of March 2026, up from £481.5m, and leadership flags potential further tax changes across its global operations as a key challenge. The online betting ban in Brazil, arriving after the reporting period, is named as another major challenge. None of this has changed the strategy: the group says it will keep pursuing licences in locally regulated markets, continuing a long shift away from grey markets — it exited China in 2025 while scaling up in the US — even as a coalition of Canadian lottery corporations suing the operator in December 2026 shows the grey-market past still carries legal risk.",
+        "Read as a whole, the filing is a wager in accounting form. bet365 is spending today's profit to buy regulated positions in markets it expects to matter for a decade, while casino growth funds the ticket. The open question for 2026/27 is whether those new markets mature fast enough to outrun the tax rises now arriving in its home market.",
         "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/sportsbook/2026/12/30/bet365-revenue-profit-2026/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
       ],
       "zh-TW": [
-        "Online betting giant bet365 made record revenue during the 2025/26 financial year, but the cost of launching into new markets has slashed profits. In accounts filed with Companies House for the year ending 29 March 2026, bet365 disclosed revenue of £4.038bn, up from £4.036.2bn the year prior. The firm has attributed this to an increase […]",
+        "營收創新高，利潤卻幾乎歸零——這是 bet365 剛申報的截至 2026 年 3 月 29 日年度帳目。營收來到 40.38 億英鎊，略高於前一年的 40.362 億英鎊，寫下公司史上最高紀錄；但集團營業利潤從前一年的 2.276 億英鎊，轉為虧損 40 萬英鎊。營收幾乎持平，利潤卻擺盪了約 2.28 億英鎊，這不是需求出了問題，而是成本的故事，而帳目對錢花到哪裡去，寫得異常坦白。",
+        "## 40.38 億英鎊的組成：賭場成長 19.8%，投注下滑 5%",
+        "營收撐得住，靠的是產品組合轉移。線上賭場營收在 iGaming 活動升溫下成長 19.8%，足以抵銷線上投注營收 5% 的下滑。換句話說，就成長動能而言，bet365 越來越像一家附帶知名體育投注業務的賭場公司。股息數字也透露出類似訊息：即使帳面利潤消失，公司仍在產生現金——董事 Denise、John 與 Peter Coates 合計領取 3.27 億英鎊股息，只略低於前一年的 3.423 億英鎊。股東照樣領錢，擴張的帳單則由損益表吸收。",
+        "## 新市場開拓把 2.276 億英鎊利潤吃成虧損 40 萬",
+        "帳單來自地理版圖。報告期間內，bet365 在一連串新監管市場開站，尤其在美國，包括堪薩斯、馬里蘭與密蘇里等州。帳目直言，近年進入新監管市場需要更高的前期投入，開站也帶來更重的合規成本。直接成本來到 11.7 億英鎊，整體營運成本從 38 億英鎊攀升至略高於 40 億英鎊——在營收幾乎不動的情況下，足以把營業利潤整碗端走。而且利潤前一年就已下滑，這是刻意投資期裡的第二次下台階，不是單一衝擊。利潤稅負僅小幅下降，從 8,885 萬英鎊降至 8,816 萬英鎊。",
+        "## 英國新稅與巴西禁令，將落在下一個財年",
+        "就連這樣的數字，時機上都還算占了便宜。報告期間結束時，距離英國新的線上博弈稅制生效只剩幾天，因此英國稅負調高的完整重量，要到 2027 年 12 月前後公布的帳目才會顯現。截至 2026 年 3 月，bet365 對英國國庫的貢獻已達 5.266 億英鎊，高於前一年的 4.815 億英鎊，管理層也把全球業務可能面臨的進一步稅制變化列為關鍵挑戰。報告期後到來的巴西線上投注禁令，同樣被點名為重大挑戰。但策略沒有因此改變：集團表示將繼續在當地監管市場追求牌照，延續遠離灰色市場的長期轉向——2025 年退出中國、同時擴大美國布局；不過 2026 年 12 月加拿大多家彩票公司聯手提告，也顯示灰色市場的過去仍帶著法律風險。",
+        "整份帳目讀下來，是一場以會計形式呈現的下注：bet365 用今天的利潤，買下它認為未來十年舉足輕重的監管市場位置，並由賭場成長來支付這張門票。2026/27 年度真正的問題是，這些新市場成熟的速度，能不能跑贏正在其本土市場落地的加稅。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/sportsbook/2026/12/30/bet365-revenue-profit-2026/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Online betting giant bet365 made record revenue during the 2025/26 financial year, but the cost of launching into new markets has slashed profits. In accounts filed with Companies House for the year ending 29 March 2026, bet365 disclosed revenue of £4.038bn, up from £4.036.2bn the year prior. The firm has attributed this to an increase […]",
+        "营收创新高，利润却几乎归零——这是 bet365 刚申报的截至 2026 年 3 月 29 日年度账目。营收来到 40.38 亿英镑，略高于前一年的 40.362 亿英镑，写下公司史上最高纪录；但集团营业利润从前一年的 2.276 亿英镑，转为亏损 40 万英镑。营收几乎持平，利润却摆荡了约 2.28 亿英镑，这不是需求出了问题，而是成本的故事，而账目对钱花到哪里去，写得异常坦白。",
+        "## 40.38 亿英镑的组成：赌场增长 19.8%，投注下滑 5%",
+        "营收撑得住，靠的是产品组合转移。线上赌场营收在 iGaming 活动升温下增长 19.8%，足以抵销线上投注营收 5% 的下滑。换句话说，就增长动能而言，bet365 越来越像一家附带知名体育投注业务的赌场公司。股息数字也透露出类似讯息：即使账面利润消失，公司仍在产生现金——董事 Denise、John 与 Peter Coates 合计领取 3.27 亿英镑股息，只略低于前一年的 3.423 亿英镑。股东照样领钱，扩张的账单则由损益表吸收。",
+        "## 新市场开拓把 2.276 亿英镑利润吃成亏损 40 万",
+        "账单来自地理版图。报告期内，bet365 在一连串新监管市场开站，尤其在美国，包括堪萨斯、马里兰与密苏里等州。账目直言，近年进入新监管市场需要更高的前期投入，开站也带来更重的合规成本。直接成本来到 11.7 亿英镑，整体运营成本从 38 亿英镑攀升至略高于 40 亿英镑——在营收几乎不动的情况下，足以把营业利润整碗端走。而且利润前一年就已下滑，这是刻意投资期里的第二次下台阶，不是单一冲击。利润税负仅小幅下降，从 8,885 万英镑降至 8,816 万英镑。",
+        "## 英国新税与巴西禁令，将落在下一个财年",
+        "就连这样的数字，时机上都还算占了便宜。报告期结束时，距离英国新的线上博弈税制生效只剩几天，因此英国税负调高的完整重量，要到 2027 年 12 月前后公布的账目才会显现。截至 2026 年 3 月，bet365 对英国国库的贡献已达 5.266 亿英镑，高于前一年的 4.815 亿英镑，管理层也把全球业务可能面临的进一步税制变化列为关键挑战。报告期后到来的巴西线上投注禁令，同样被点名为重大挑战。但策略没有因此改变：集团表示将继续在当地监管市场追求牌照，延续远离灰色市场的长期转向——2025 年退出中国、同时扩大美国布局；不过 2026 年 12 月加拿大多家彩票公司联手起诉，也显示灰色市场的过去仍带着法律风险。",
+        "整份账目读下来，是一场以会计形式呈现的下注：bet365 用今天的利润，买下它认为未来十年举足轻重的监管市场位置，并由赌场增长来支付这张门票。2026/27 年度真正的问题是，这些新市场成熟的速度，能不能跑赢正在其本土市场落地的加税。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/sportsbook/2026/12/30/bet365-revenue-profit-2026/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/5942528/"
   },
   {
     "slug": "gambling-s-hopes-and-disappointments-of-2026",
@@ -875,9 +919,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-30",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/7821761/pexels-photo-7821761.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/460672/pexels-photo-460672.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://sbcnews.co.uk/featurednews/2026/12/30/2026-global-gambling-news/",
     "sourceName": "SBC News",
@@ -886,8 +930,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Gambling’s hopes and disappointments of 2026",
-      "zh-TW": "Gambling’s hopes and disappointments of 2026",
-      "zh-CN": "Gambling’s hopes and disappointments of 2026"
+      "zh-CN": "写进博弈史的一年（下）：从直布罗陀预测市场到英国税负风暴",
+      "zh-TW": "寫進博弈史的一年（下）：從直布羅陀預測市場到英國稅負風暴"
     },
     "kicker": {
       "en": "LATEST",
@@ -895,24 +939,49 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Part one of our global gambling regulatory overview looked at some of the biggest stories of the year in countries A to F. In this part two, we bring you the rest of the squad, including our beloved UK – which was all but quiet throughout 2026. Gibraltar...",
-      "zh-TW": "Part one of our global gambling regulatory overview looked at some of the biggest stories of the year in countries A to F. In this part two, we bring you the rest of the squad, including our beloved UK – which was all but quiet throughout 2026. Gibraltar...",
-      "zh-CN": "Part one of our global gambling regulatory overview looked at some of the biggest stories of the year in countries A to F. In this part two, we bring you the rest of the squad, including our beloved UK – which was all but quiet throughout 2026. Gibraltar..."
+      "en": "The second half of the 2026 regulatory map brought a world-first prediction-market framework in Gibraltar, a new Irish regulator, 15 iGaming licences in New Zealand, turmoil in Romania — and a doubling of UK remote gaming duty to 40%.",
+      "zh-CN": "2026 年法规地图的下半场：直布罗陀推出全球首套预测市场国家级框架、爱尔兰新监管者上路、新西兰释放 15 张 iGaming 牌照、罗马尼亚监管风暴未歇，英国远程博弈税更翻倍至 40%。",
+      "zh-TW": "2026 年法規地圖的下半場：直布羅陀推出全球首套預測市場國家級框架、愛爾蘭新監管者上路、紐西蘭釋出 15 張 iGaming 牌照、羅馬尼亞監管風暴未歇，英國遠端博弈稅更翻倍至 40%。"
     },
     "body": {
       "en": [
-        "Part one of our global gambling regulatory overview looked at some of the biggest stories of the year in countries A to F. In this part two, we bring you the rest of the squad, including our beloved UK – which was all but quiet throughout 2026. Gibraltar makes history with prediction markets Love them […]",
+        "If the first half of 2026's regulatory alphabet ran from Austria to Finland, the second half — Gibraltar onwards — is where the year turned stranger. A territory known for licensing bookmakers became the first jurisdiction to build a national framework for prediction markets, while the UK spent the year making itself harder to operate in. Between those poles sat new regulators, licence races and one regulator in open turmoil.",
+        "## Gibraltar: first national prediction-market framework, ADI Predictstreet first in",
+        "Prediction markets spread out from their US base in 2026 even as most regulators stayed hostile — some European countries effectively built an iron curtain against them. The breakthrough came in July, when Gibraltar announced the world's first national framework dedicated to governing and licensing prediction markets. The first platform regulated under it, newcomer ADI Predictstreet, then became FIFA's official prediction-market partner for the 2026 World Cup. A licensing route into an otherwise inhospitable Europe, plus World Cup exposure, could start the vertical's international expansion; 2027 will show whether others follow Gibraltar or harden against it.",
+        "## Ireland's GRAI takes over, Italy redraws its map for 2027",
+        "Ireland chose consolidation. The Gambling Regulatory Authority of Ireland (GRAI), created in 2025 in the country's most comprehensive gambling overhaul, took over online licensing from the Revenue Commissioners in summer 2026 — Ireland's first national betting regulator. Italy, Europe's second-largest gambling market after the UK, reformed by budget: in late December the government approved higher duties, a technical revamp of gaming machines, a mandatory B2B supplier registry and a wider regulator remit. The long-debated land-based overhaul stays unresolved, with Prime Minister Meloni reluctant to add pressure before the December 2027 election.",
+        "## New Zealand's 15 iGaming licences, Romania's year of chaos",
+        "New Zealand is replacing a framework dating to 2003: updated taxes, mandatory safer-gambling mechanisms and 15 iGaming licences, with launch set for July 2027. Entain, Betway, SkyCity and Stake are cleared to apply; sports betting stays with Entain and TAB NZ under the 20-year concession approved in 2025. Romania was the cautionary tale. A 2025 audit of regulator ONJN exposed near-€1bn in missing taxes and its president resigned; successor Vlad Cristian-Soare pushed transparency reforms through much of 2026, only for regulatory figures to be arrested in summer on corruption suspicions and Soare himself abruptly dropped, by his account with no explanation. Valentin-Ioan Tomescu, the third ONJN president in a year, inherits chaos, not stability.",
+        "## The UK: remote gaming duty doubles from 20% to 40%",
+        "No major market had a harder 2026 than the UK. Remote Gaming Duty doubled from 20% to 40% in April, and Machine Games Duty rose to 25% under Prime Minister Andy Burnham. Even the biggest names felt it: Betfred, Flutter and Entain were caught in shop closures and job cuts, alongside the scrapping of the Aim to Permit rule and open political hostility to land-based premises. For an industry that treats Britain as its regulatory reference point, the message was uncomfortable — the reference point itself is moving, and 2027 maps are being redrawn around it.",
         "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/featurednews/2026/12/30/2026-global-gambling-news/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
       ],
       "zh-TW": [
-        "Part one of our global gambling regulatory overview looked at some of the biggest stories of the year in countries A to F. In this part two, we bring you the rest of the squad, including our beloved UK – which was all but quiet throughout 2026. Gibraltar makes history with prediction markets Love them […]",
+        "2026 年法規字母表的上半場從奧地利走到芬蘭，下半場——從直布羅陀開始——才是這一年變得奇特的地方。一個以發放投注業者牌照聞名的地區，成為全球第一個為預測市場建立國家級框架的司法管轄區；產業的歷史故鄉英國，則整年都在讓自己變得更難經營。兩極之間，夾著新監管者、牌照競逐與一個公開動盪的監管機關。",
+        "## 直布羅陀：全球首套預測市場國家框架，ADI Predictstreet 首家上路",
+        "預測市場 2026 年從美國大本營向外擴散，儘管多數監管者仍抱敵意——部分歐洲國家甚至築起近乎鐵幕的防線。突破在 7 月：直布羅陀宣布推出全球第一套專門治理與發牌預測市場的國家級框架。首家受監管平台、新進業者 ADI Predictstreet，隨後成為 FIFA 2026 年世界盃官方預測市場合作夥伴。一條通往原本拒人千里之外的歐洲的發牌之路，加上世界盃曝光，可能開啟這個新品類的國際擴張；2027 年將見分曉，其他地區是跟進還是把防線築得更硬。",
+        "## 愛爾蘭 GRAI 接管發牌，義大利為 2027 年重劃地圖",
+        "愛爾蘭走向整合。愛爾蘭博弈監管局（GRAI）2025 年在該國最全面的博弈改革中誕生，2026 年夏天從稅務機關（Revenue Commissioners）接管線上投注發牌，成為愛爾蘭史上第一個國家級投注監管者。歐洲第二大市場義大利則以預算案改革：12 月底政府批准調高稅負、遊戲機台技術改造、強制 B2B 供應商登記與擴大監管權限。爭論多年的實體產業全面改革仍懸而未決，總理梅洛尼（Meloni）不想在 2027 年 12 月大選前再添壓力。",
+        "## 紐西蘭釋出 15 張 iGaming 牌照，羅馬尼亞的混亂之年",
+        "紐西蘭汰換 2003 年以來的舊框架：更新稅制、強制更安全博弈機制、釋出 15 張 iGaming 牌照，預定 2027 年 7 月開張。Entain、Betway、SkyCity 與 Stake 已獲准申請；體育投注依 2025 年批准的 20 年特許，繼續由 Entain 與 TAB NZ 專營。羅馬尼亞是警世故事：2025 年審計揭露監管機關 ONJN 近 10 億歐元稅款下落不明、主席下台；繼任者 Vlad Cristian-Soare 推動透明改革大半個 2026 年，夏天卻有多名監管高層因涉嫌貪腐被捕，他本人也被突然撤換，依其說法「毫無解釋」。一年內第三任主席 Valentin-Ioan Tomescu 接手的，是混亂而非穩定。",
+        "## 英國：遠端博弈稅從 20% 翻倍至 40%",
+        "沒有主要市場的 2026 年比英國更難熬。遠端博弈稅（Remote Gaming Duty）4 月從 20% 翻倍至 40%，機台博弈稅（Machine Games Duty）也在首相 Andy Burnham 任內升至 25%。連最大牌業者也吃不消：Betfred、Flutter、Entain 都捲入關店與裁員潮，「Aim to Permit」原則被廢，政界對實體博弈場所的敵意毫不掩飾。對把英國視為監管參照點的產業而言，訊息令人不安——參照點本身正在移動，2027 年的地圖正圍繞它重繪。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/featurednews/2026/12/30/2026-global-gambling-news/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Part one of our global gambling regulatory overview looked at some of the biggest stories of the year in countries A to F. In this part two, we bring you the rest of the squad, including our beloved UK – which was all but quiet throughout 2026. Gibraltar makes history with prediction markets Love them […]",
+        "2026 年法规字母表的上半场从奥地利走到芬兰，下半场——从直布罗陀开始——才是这一年变得奇特的地方。一个以发放投注运营商牌照闻名的地区，成为全球第一个为预测市场建立国家级框架的司法管辖区；产业的历史故乡英国，则整年都在让自己变得更难经营。两极之间，夹着新监管者、牌照竞逐与一个公开动荡的监管机构。",
+        "## 直布罗陀：全球首套预测市场国家框架，ADI Predictstreet 首家上路",
+        "预测市场 2026 年从美国大本营向外扩散，尽管多数监管者仍抱敌意——部分欧洲国家甚至筑起近乎铁幕的防线。突破在 7 月：直布罗陀宣布推出全球第一套专门治理与发牌预测市场的国家级框架。首家受监管平台、新进运营商 ADI Predictstreet，随后成为 FIFA 2026 年世界杯官方预测市场合作伙伴。一条通往原本拒人千里之外的欧洲的发牌之路，加上世界杯曝光，可能开启这个新品类的国际扩张；2027 年将见分晓，其他地区是跟进还是把防线筑得更硬。",
+        "## 爱尔兰 GRAI 接管发牌，意大利为 2027 年重划地图",
+        "爱尔兰走向整合。爱尔兰博弈监管局（GRAI）2025 年在该国最全面的博弈改革中诞生，2026 年夏天从税务机关（Revenue Commissioners）接管线上投注发牌，成为爱尔兰史上第一个国家级投注监管者。欧洲第二大市场意大利则以预算案改革：12 月底政府批准调高税负、游戏机台技术改造、强制 B2B 供应商登记与扩大监管权限。争论多年的实体产业全面改革仍悬而未决，总理梅洛尼（Meloni）不想在 2027 年 12 月大选前再添压力。",
+        "## 新西兰释放 15 张 iGaming 牌照，罗马尼亚的混乱之年",
+        "新西兰淘汰 2003 年以来的旧框架：更新税制、强制更安全博弈机制、释放 15 张 iGaming 牌照，预定 2027 年 7 月开张。Entain、Betway、SkyCity 与 Stake 已获准申请；体育投注依 2025 年批准的 20 年特许，继续由 Entain 与 TAB NZ 专营。罗马尼亚是警世故事：2025 年审计揭露监管机构 ONJN 近 10 亿欧元税款下落不明、主席下台；继任者 Vlad Cristian-Soare 推动透明改革大半个 2026 年，夏天却有多名监管高层因涉嫌贪腐被捕，他本人也被突然撤换，依其说法“毫无解释”。一年内第三任主席 Valentin-Ioan Tomescu 接手的，是混乱而非稳定。",
+        "## 英国：远程博弈税从 20% 翻倍至 40%",
+        "没有主要市场的 2026 年比英国更难熬。远程博弈税（Remote Gaming Duty）4 月从 20% 翻倍至 40%，机台博弈税（Machine Games Duty）也在首相 Andy Burnham 任内升至 25%。连最大牌运营商也吃不消：Betfred、Flutter、Entain 都卷入关店与裁员潮，“Aim to Permit”原则被废，政界对实体博弈场所的敌意毫不掩饰。对把英国视为监管参照点的产业而言，讯息令人不安——参照点本身正在移动，2027 年的地图正围绕它重绘。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/featurednews/2026/12/30/2026-global-gambling-news/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/460672/"
   },
   {
     "slug": "england-to-discuss-moving-root-and-brook-up-order",
@@ -920,9 +989,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-30",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/17326030/pexels-photo-17326030.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/cricket/articles/c9gkkmln345po",
     "sourceName": "BBC Sport",
@@ -931,8 +1000,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "England to discuss moving Root and Brook up order",
-      "zh-TW": "England to discuss moving Root and Brook up order",
-      "zh-CN": "England to discuss moving Root and Brook up order"
+      "zh-CN": "英格兰考虑将 Root 与 Brook 上移打序　开普敦决胜战前先看球道",
+      "zh-TW": "英格蘭考慮把 Root 與 Brook 上移打序　開普敦決勝戰前先看球道"
     },
     "kicker": {
       "en": "LATEST",
@@ -940,24 +1009,55 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "England will have a discussion about moving Joe Root and Harry Brook higher in the batting order, according to coach Stephen Fleming.",
-      "zh-TW": "England will have a discussion about moving Joe Root and Harry Brook higher in the batting order, according to coach Stephen Fleming.",
-      "zh-CN": "England will have a discussion about moving Joe Root and Harry Brook higher in the batting order, according to coach Stephen Fleming."
+      "en": "A top-order collapse at Centurion has England weighing whether Joe Root and Harry Brook should each move up one place for the Cape Town decider. Coach Stephen Fleming says the wicket will shape a decision that carries clear gains and clear costs.",
+      "zh-CN": "森图里昂一战打线前端崩盘后，英格兰正衡量是否让 Joe Root 与 Harry Brook 在开普敦决胜战各上移一个棒次。教练 Stephen Fleming 表示，最终决定要先看球道条件。",
+      "zh-TW": "森圖里昂一戰打線前端崩盤後，英格蘭正衡量是否讓 Joe Root 與 Harry Brook 在開普敦決勝戰各上移一個棒次。教練 Stephen Fleming 表示，最終決定要先看球道條件。"
     },
     "body": {
       "en": [
-        "England will have a discussion about moving Joe Root and Harry Brook higher in the batting order, according to coach Stephen Fleming.",
+        "Asked whether Joe Root and Harry Brook might move up England's order for the Cape Town decider against South Africa, the head coach said it had not been discussed \"at too much length at this point, but it will enter discussion\". England would be moving their two best batters because the places above them have stopped holding.",
+        "## Fifteen for three is the argument",
+        "At Centurion, chasing 409, England fell to 15-3 and 64-5 before being bowled out for 217, losing by 191 runs as the series levelled at 1-1. Jamie Smith, the third different number three in as many matches, made nine and a golden duck in his first Test at first drop. Asa Tribe, who batted there in the first Test, is out of the tour after emergency eye surgery, and Jordan Cox kept wicket at seven. Fleming, annoyed by injudicious strokes from Brook, Cox and Dan Lawrence, wants better tactical awareness under pressure.",
+        "Root at three and Brook at four would bring England's most reliable technique and most destructive counter-puncher closer to the new ball. Against Kagiso Rabada and Anrich Nortje, who shared eight wickets in that innings, absorbing a spell matters more than surviving a few balls. Smith or Ollie Pope could then bat lower against an older ball. For a one-off decider, fortifying the top order has clear short-term logic.",
+        "## Root's record points the other way",
+        "The cost sits in Root's numbers: an average of 43.57 in 60 innings at three, against 51.7 in 196 innings at four. England's all-time leading run-scorer has stated his preference for four before; his last long stint at three ended in the Caribbean in 2022, before he stepped down as captain and Ben Stokes moved him down. Now captain again at 36, Root would reopen a settled question exactly when England need his certainty most.",
+        "Brook sharpens the trade. Without a Test hundred since August last year, he is fourth in the world rankings, behind Temba Bavuma and Travis Head, with Root still top. At five he attacks a softened ball; at four he meets pace bowlers still hunting, with little scoreboard protection. If both fall cheaply, England spend their two strongest cards before the innings takes shape, and the middle order thins behind them.",
+        "## The wicket, and the gloves, come first",
+        "Fleming tied the call to Newlands, where the third Test starts on Sunday on a surface expected to turn. \"There will be quite a bit of discussion once we have a look at the wicket,\" he said. \"We have a feeling of what it might be like, so there will be some change. We will pore over everything to get that right.\" A frontline spinner is likely, Liam Patterson-White ahead of Jack Leach, and Sonny Baker should contend despite a sore heel.",
+        "The gloves matter too. Cox has done \"an incredible job\", Fleming said, but Smith is the incumbent, in a fair battle weighing batting and keeping together. Smith as specialist batter and Smith restored as keeper lead to different orders, and James Rew's arrival in Cape Town adds another name. Fleming wants the top order knitted down quickly; the right person for that spot is still being searched for.",
+        "So there are two discussions, not one: whether Root at three best survives Rabada's first spell on Sunday, and what England concede if their captain must cover a position nobody else has made their own. The Cape Town team sheet will show which question won.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/cricket/articles/c9gkkmln345po\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "England will have a discussion about moving Joe Root and Harry Brook higher in the batting order, according to coach Stephen Fleming.",
+        "被問到 Joe Root 與 Harry Brook 是否會在開普敦對南非的決勝戰上移打序時，這位總教練說，兩人的棒次「目前還沒有深入討論，但會進入討論」。英格蘭要移動的是隊上最強的兩名打者，因為他們前面的棒次已撐不住。",
+        "## 15 分掉 3 門，就是最直接的理由",
+        "在森圖里昂追趕 409 分時，英格蘭先掉到 15 分 3 門、再變成 64 分 5 門，最後 217 分全出局，以 191 分落敗，系列扳成 1 比 1。Jamie Smith 是連續三場用過的第三位三號打者，第一次打這個位置只得 9 分與一隻金鴨。第一戰打三號的 Asa Tribe 因緊急眼部手術退出巡迴賽，Jordan Cox 在七號兼任守門員。Fleming 對 Brook 等人不夠謹慎的出棒感到惱火，要求球隊在壓力下更有戰術意識。",
+        "Root 打三號、Brook 打四號，能讓英格蘭技術最可靠的打者與破壞力最強的反擊者更早面對新球。對上在該局合拿八門的 Kagiso Rabada 與 Anrich Nortje，能消化一段攻勢比勉強撐過幾球重要。Smith 或 Ollie Pope 也能往後排，面對變舊的球。一場定勝負先補強打線前端，短期邏輯很清楚。",
+        "## 但 Root 的數據指向另一邊",
+        "代價在 Root 的數據裡：三號 60 局平均 43.57 分，四號 196 局平均 51.7 分。這位英格蘭隊史得分王過去已表明偏好四號；他上一次長期打三號是 2022 年加勒比海巡迴賽，之後卸下隊長，由 Ben Stokes 把他往後挪。如今 36 歲重掌隊長，他若再往前移，等於在英格蘭最需要穩定時，重新打開早已定案的問題。",
+        "Brook 讓交易更尖銳。他自去年八月以來沒有測試賽百分，世界排名第四，排在 Temba Bavuma 與 Travis Head 之後，Root 仍居榜首。打五號時他攻擊變軟的球；打四號時，他更早遇上仍在獵殺的快投手，計分板也給不了多少掩護。若兩人都早早出局，英格蘭便在局勢成形前打完最強的兩張牌。",
+        "## 先看球道，也先決定誰戴手套",
+        "Fleming 把決定綁在紐蘭茲球場：第三戰週日開打，球道預期有利旋球。他說：「等我們看過球道，會有相當多的討論。我們對球道大概的樣子有感覺，所以會有一些改變。我們會仔細研究一切，把事情做對。」英格蘭可能帶進主力旋球手，Liam Patterson-White 順位在 Jack Leach 之前；Sonny Baker 腳跟雖痠痛，仍可競爭上場。",
+        "誰守門也一樣重要。Fleming 說 Cox 做得「不可思議」，但 Smith 是原任守門員，這場競爭要把打擊與守門一起衡量。Smith 當專職打者或回到守門位置，會導向不同打序；James Rew 抵達開普敦也多了一個選項。",
+        "所以這其實是兩個討論：Root 打三號是否最能撐過 Rabada 週日的第一波攻勢；以及若隊長必須補一個沒人站得穩的位置，英格蘭承認了什麼。開普敦的先發名單，會顯示哪個問題勝出。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/c9gkkmln345po\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "England will have a discussion about moving Joe Root and Harry Brook higher in the batting order, according to coach Stephen Fleming.",
+        "被问到 Joe Root 与 Harry Brook 是否会在开普敦对南非的决胜战上移打序时，这位主教练说，两人的棒次“目前还没有深入讨论，但会进入讨论”。英格兰要移动的是队上最强的两名击球手，因为他们前面的棒次已撑不住。",
+        "## 15 分掉 3 门，就是最直接的理由",
+        "在森图里昂追赶 409 分时，英格兰先掉到 15 分 3 门、再变成 64 分 5 门，最后 217 分全出局，以 191 分落败，系列扳成 1 比 1。Jamie Smith 是连续三场用过的第三位三号击球手，第一次打这个位置只得 9 分与一只金鸭。第一战打三号的 Asa Tribe 因紧急眼部手术退出巡回赛，Jordan Cox 在七号兼任守门员。Fleming 对 Brook 等人不谨慎的出棒感到恼火，要求球队在压力下更有战术意识。",
+        "Root 打三号、Brook 打四号，能让英格兰技术最可靠的击球手与破坏力最强的反击者更早面对新球。对上在该局合拿八门的 Kagiso Rabada 与 Anrich Nortje，能消化一段攻势比勉强撑过几球重要。Smith 或 Ollie Pope 也能往后排，面对变旧的球。一场定胜负先补强打线前端，短期逻辑很清楚。",
+        "## 但 Root 的数据指向另一边",
+        "代价在 Root 的数据里：三号 60 局平均 43.57 分，四号 196 局平均 51.7 分。这位英格兰队史得分王过去已表明偏好四号；他上一次长期打三号是 2022 年加勒比海巡回赛，之后卸下队长，由 Ben Stokes 把他往后挪。如今 36 岁重掌队长，他若再往前移，等于在英格兰最需要稳定时，重新打开早已定案的问题。",
+        "Brook 让交易更尖锐。他自去年八月以来没有测试赛百分，世界排名第四，排在 Temba Bavuma 与 Travis Head 之后，Root 仍居榜首。打五号时他攻击变软的球；打四号时，他更早遇上仍在猎杀的快投手，记分牌也给不了多少掩护。若两人都早早出局，英格兰便在局势成形前打完最强的两张牌。",
+        "## 先看球道，也先决定谁戴手套",
+        "Fleming 把决定绑在纽兰兹球场：第三战周日开打，球道预期有利旋球。他说：“等我们看过球道，会有相当多的讨论。我们对球道大概的样子有感觉，所以会有一些改变。我们会仔细研究一切，把事情做对。”英格兰可能带进主力旋球手，Liam Patterson-White 顺位在 Jack Leach 之前；Sonny Baker 脚跟虽酸痛，仍可竞争上场。",
+        "谁守门也一样重要。Fleming 说 Cox 做得“不可思议”，但 Smith 是原任守门员，这场竞争要把打击与守门一起衡量。Smith 当专职击球手或回到守门位置，会导向不同打序；James Rew 抵达开普敦也多了一个选项。",
+        "所以这其实是两个讨论：Root 打三号是否最能撑过 Rabada 周日的第一波攻势；以及若队长必须补一个没人站得稳的位置，英格兰承认了什么。开普敦的首发名单，会显示哪个问题胜出。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/c9gkkmln345po\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/17326030/"
   },
   {
     "slug": "santos-diogenes-missing-after-fatal-boat-accident",
@@ -965,9 +1065,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-30",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/24709179/pexels-photo-24709179.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/20598880/pexels-photo-20598880.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego",
     "sourceName": "BBC Sport",
@@ -976,8 +1076,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Santos' Diogenes missing after fatal boat accident",
-      "zh-TW": "Santos' Diogenes missing after fatal boat accident",
-      "zh-CN": "Santos' Diogenes missing after fatal boat accident"
+      "zh-CN": "桑托斯门将 Diogenes 船难后失踪　里约以东事故已致三人死亡",
+      "zh-TW": "桑托斯門將 Diogenes 船難後失蹤　里約以東事故已釀三死"
     },
     "kicker": {
       "en": "LATEST",
@@ -985,24 +1085,54 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Santos goalkeeper Diogenes Vinicius da Silva is missing after a boating accident east of Rio de Janeiro which has killed three people.",
-      "zh-TW": "Santos goalkeeper Diogenes Vinicius da Silva is missing after a boating accident east of Rio de Janeiro which has killed three people.",
-      "zh-CN": "Santos goalkeeper Diogenes Vinicius da Silva is missing after a boating accident east of Rio de Janeiro which has killed three people."
+      "en": "Santos goalkeeper Diogenes Vinicius da Silva remains unaccounted for after a boating accident at Buzios, east of Rio de Janeiro, in which three people died. Search teams are continuing their work on land, at sea and in the air.",
+      "zh-CN": "桑托斯门将 Diogenes Vinicius da Silva 在里约热内卢以东布济乌斯的船只事故后仍下落不明，事故已造成三人死亡。搜救人员持续在陆地、海面与空中搜寻。",
+      "zh-TW": "桑托斯門將 Diogenes Vinicius da Silva 在里約熱內盧以東布濟烏斯的船隻事故後仍下落不明，事故已造成三人死亡。搜救人員持續在陸地、海面與空中搜尋。"
     },
     "body": {
       "en": [
-        "Santos goalkeeper Diogenes Vinicius da Silva is missing after a boating accident east of Rio de Janeiro which has killed three people.",
+        "Santos goalkeeper Diogenes Vinicius da Silva is missing after a boating accident at Buzios, a coastal town east of Rio de Janeiro, in which three people have died. The 25-year-old remained unaccounted for as search teams continued to look for him on land, at sea and in the air, while police investigated how the accident happened.",
+        "## Two speedboats at Buzios",
+        "The city's fire department was called on Tuesday to an incident involving two speedboats at Buzios. Police later confirmed that three people had died, with Diogenes unaccounted for. In Brazil, those who died were identified as the goalkeeper's mother, his 11-month-old son and the child's nanny. A further 25 people were rescued or treated after the incident.",
+        "Preliminary findings suggest that strong winds and waves capsized one of the boats. Police also confirmed there had been no collision between the two boats. Beyond those early findings, officials have not settled the sequence of events, and the investigation is continuing. What is known is narrow, and it is better kept that way until the authorities say more: three people are dead, 25 others were rescued or treated, and one man has not been found.",
+        "## The club and a team-mate respond",
+        "Santos said in a statement that the club \"is closely monitoring the situation involving a boating accident in Buzios, Rio de Janeiro, and the disappearance of goalkeeper Diogenes Vinicius\". The club added that it is in contact with the relevant authorities and has made itself available to provide full support to the family, while awaiting further official information about the search efforts and other procedures being carried out by the fire department.",
+        "His team-mate Neymar, Brazil's record goalscorer, posted a public appeal for the goalkeeper. \"Come on, big guy … show up, my man, you're strong,\" he wrote, and shared a further message: \"1% chance, 99% faith.\" The words were brief, and they captured the position everyone connected with the club is in — waiting on the search, and on official word, rather than on rumour.",
+        "## A first-choice goalkeeper at 25",
+        "Diogenes joined Santos in October 2020 and was promoted to the first team the following February. He began his career as a centre-back before switching to goalkeeper, a change of position that eventually carried him into the starting side. He emerged as Santos' first-choice goalkeeper last season after an injury to fellow Brazilian Gabriel Brazao, as the club finished seventh in the Brazilian top flight, and he has made 17 appearances for Santos.",
+        "That recent rise is the football context, and for now it is only context. Santos are due to begin their 2027 season against Guarani FC on 10 January, but the club's statement pointed not to fixtures but to the family and to the authorities leading the search. Until there is further official information, the facts stand as they are: a boating accident at Buzios, three lives lost, and a 25-year-old goalkeeper still missing.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Santos goalkeeper Diogenes Vinicius da Silva is missing after a boating accident east of Rio de Janeiro which has killed three people.",
+        "桑托斯門將 Diogenes Vinicius da Silva 在里約熱內盧以東的海濱城鎮布濟烏斯發生船隻事故後失蹤，事故已造成三人死亡。這名 25 歲球員至今下落不明，搜救人員持續在陸地、海面與空中搜尋，警方同時調查事故經過。",
+        "## 布濟烏斯的兩艘快艇",
+        "當地消防部門週二接獲通報，前往處理一起涉及兩艘快艇的事故。警方隨後證實三人死亡，Diogenes 則下落不明。在巴西，三名死者被確認為這名門將的母親、他 11 個月大的兒子，以及照顧孩子的保母。另有 25 人在事故後獲救或接受治療。",
+        "搜救工作由消防部門主導，陸地、海面與空中的人員同時投入；在官方公布新的確認資訊之前，家屬與球會所能做的只有等待。警方對事故原因的調查也仍在進行，強風與海浪翻船只是初步判斷，尚未成為最終結論。",
+        "初步調查顯示，強風與海浪使其中一艘船翻覆。警方也證實，兩艘船之間並未發生碰撞。除這些初步發現外，官方尚未確定事故的完整經過，調查仍在進行。目前能確認的資訊不多，在當局公布更多消息之前，維持這個範圍是合適的：三人死亡，25 人獲救或接受治療，一人尚未尋獲。",
+        "## 球會與隊友的回應",
+        "桑托斯在聲明中表示，球會「正密切關注布濟烏斯船隻事故，以及門將 Diogenes Vinicius 失蹤的情況」。球會補充，已經與相關單位保持聯繫，並願意為家屬提供全力支援，同時等待消防部門搜救工作與其他程序的進一步官方資訊。",
+        "他的隊友、巴西隊史進球紀錄保持人 Neymar 公開為這名門將發聲。他寫道：「來吧，大個子……快出現吧，你很堅強。」他也分享了另一句話：「1% 的機會，99% 的信念。」這些話很短，卻正好說明球會上下此刻的處境——等待搜救，也等待官方消息，而不是等待傳言。",
+        "## 25 歲，剛站穩先發位置",
+        "Diogenes 在 2020 年 10 月加入桑托斯，隔年 2 月升上一隊。他職業生涯起步時踢中後衛，之後改守門將，這次位置轉換最終把他帶進先發陣容。上個賽季，隊友 Gabriel Brazao 受傷後，他成為桑托斯的先發門將，球會在巴西頂級聯賽排名第七；他至今為桑托斯出賽 17 場。",
+        "這段近期的上升只是足球背景，而在目前，它也只能是背景。桑托斯預定 1 月 10 日對 Guarani FC 展開 2027 年賽季，但球會聲明指向的不是賽程，而是家屬，以及主導搜救的單位。在進一步官方資訊公布之前，事實就是現在這樣：布濟烏斯的一起船隻事故，三條生命逝去，一名 25 歲門將仍未尋獲。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Santos goalkeeper Diogenes Vinicius da Silva is missing after a boating accident east of Rio de Janeiro which has killed three people.",
+        "桑托斯门将 Diogenes Vinicius da Silva 在里约热内卢以东的海滨城镇布济乌斯发生船只事故后失踪，事故已造成三人死亡。这名 25 岁球员至今下落不明，搜救人员持续在陆地、海面与空中搜寻，警方同时调查事故经过。",
+        "## 布济乌斯的两艘快艇",
+        "当地消防部门周二接获通报，前往处理一起涉及两艘快艇的事故。警方随后证实三人死亡，Diogenes 则下落不明。在巴西，三名死者被确认是这名门将的母亲、他 11 个月大的儿子，以及照顾孩子的保姆。另有 25 人在事故后获救或接受治疗。",
+        "搜救工作由消防部门主导，陆地、海面与空中的人员同时投入；在官方公布新的确认信息之前，家属与俱乐部所能做的只有等待。警方对事故原因的调查也仍在进行，强风与海浪翻船只是初步判断，尚未成为最终结论。",
+        "初步调查显示，强风与海浪使其中一艘船翻覆。警方也证实，两艘船之间并未发生碰撞。除这些初步发现外，官方尚未确定事故的完整经过，调查仍在进行。目前能确认的信息不多，在当局公布更多消息之前，维持这个范围是合适的：三人死亡，25 人获救或接受治疗，一人尚未寻获。",
+        "## 俱乐部与队友的回应",
+        "桑托斯在声明中表示，俱乐部“正密切关注布济乌斯船只事故，以及门将 Diogenes Vinicius 失踪的情况”。俱乐部补充，已经与相关单位保持联系，并愿意为家属提供全力支持，同时等待消防部门搜救工作与其他程序的进一步官方信息。",
+        "他的队友、巴西队史进球纪录保持人 Neymar 公开为这名门将发声。他写道：“来吧，大个子……快出现吧，你很坚强。”他也分享了另一句话：“1% 的机会，99% 的信念。”这些话很短，却正好说明俱乐部上下此刻的处境——等待搜救，也等待官方消息，而不是等待传言。",
+        "## 25 岁，刚站稳首发位置",
+        "Diogenes 在 2020 年 10 月加入桑托斯，次年 2 月升上一队。他职业生涯起步时踢中后卫，之后改守门将，这次位置转换最终把他带进首发阵容。上个赛季，队友 Gabriel Brazao 受伤后，他成为桑托斯的首发门将，俱乐部在巴西顶级联赛排名第七；他至今为桑托斯出场 17 次。",
+        "这段近期的上升只是足球背景，而在目前，它也只能是背景。桑托斯预定 1 月 10 日对 Guarani FC 展开 2027 年赛季，但俱乐部声明指向的不是赛程，而是家属，以及主导搜救的单位。在进一步官方信息公布之前，事实就是现在这样：布济乌斯的一起船只事故，三条生命逝去，一名 25 岁门将仍未寻获。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/20598880/"
   },
   {
     "slug": "mga-fines-for-first-half-of-2026-already-top-full-year-2025-total-as",
@@ -1010,9 +1140,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-30",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/3657154/pexels-photo-3657154.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/7664714/pexels-photo-7664714.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://casinobeats.com/2026/12/30/mga-fines-for-first-half-of-2026-already-top-full-year-2025-total-as-licences-fall-to-309/",
     "sourceName": "CasinoBeats",
@@ -1021,8 +1151,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "MGA fines for first half of 2026 already top full-year 2025 total as licences fall to 309",
-      "zh-TW": "MGA fines for first half of 2026 already top full-year 2025 total as licences fall to 309",
-      "zh-CN": "MGA fines for first half of 2026 already top full-year 2025 total as licences fall to 309"
+      "zh-TW": "MGA 上半年罰款 24.7 萬歐元已超 2025 全年，牌照降至 309 張",
+      "zh-CN": "MGA 上半年罚款 24.7 万欧元已超 2025 全年，牌照降至 309 张"
     },
     "kicker": {
       "en": "LATEST",
@@ -1030,24 +1160,49 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "The Malta Gaming Authority issued administrative penalties totalling €247,210 between January and June 2026, more than its €162,520 total for all of 2025. The heavier penalty bill comes as the licence base keeps shrinking while jobs and payments to the...",
-      "zh-TW": "The Malta Gaming Authority issued administrative penalties totalling €247,210 between January and June 2026, more than its €162,520 total for all of 2025. The heavier penalty bill comes as the licence base keeps shrinking while jobs and payments to the...",
-      "zh-CN": "The Malta Gaming Authority issued administrative penalties totalling €247,210 between January and June 2026, more than its €162,520 total for all of 2025. The heavier penalty bill comes as the licence base keeps shrinking while jobs and payments to the..."
+      "en": "Malta's regulator issued €247,210 in penalties in the first half of 2026, already above its 2025 total, even as licences slipped to 309 and sector employment and payments kept rising.",
+      "zh-TW": "馬爾他監管機構 2026 年上半年開出 247,210 歐元罰款，已超過 2025 年全年總額；牌照降至 309 張的同時，行業就業與繳付金額卻繼續上升。",
+      "zh-CN": "马耳他监管机构 2026 年上半年开出 247,210 欧元罚款，已超过 2025 年全年总额；牌照降至 309 张的同时，行业就业与缴付金额却继续上升。"
     },
     "body": {
       "en": [
-        "The Malta Gaming Authority issued administrative penalties totalling €247,210 between January and June 2026, more than its €162,520 total for all of 2025. The heavier penalty bill comes as the licence base keeps shrinking while jobs and payments to the regulator rise. The post MGA fines for first half of 2026 already top full-year 2025 total as licences fall to 309 appeared first on CasinoBeats .",
+        "€247,210 in six months, against €162,520 in twelve: that arithmetic frames Malta's latest regulatory scorecard. The Malta Gaming Authority (MGA) issued administrative penalties worth €247,210 between January and June 2026, according to its interim performance report released on 17 December — already more than the €162,520 it imposed across the whole of 2025, when it issued 30 penalties.",
+        "## €247,210 in half a year, against €139,360 a year earlier",
+        "In the first half of 2025 the MGA issued 23 penalties totalling €139,360. The case count has since grown only modestly while the combined value climbed far faster, pointing to larger individual sanctions rather than a broader sweep. Other tools barely moved: warnings rose from 15 to 17, cease-and-desist letters held at 23, and the regulator suspended one licence and cancelled another, having cancelled one a year earlier. Three appeals were pending before the Administrative Review Tribunal on 30 June. Enforcement, in short, is getting heavier at the top end rather than busier overall — breaches are being priced higher, even if the chance of being singled out has not obviously changed.",
+        "## 309 licences, 14,976 jobs and €44.4 million paid in",
+        "Licences in force fell to 309, held by 303 companies, at the end of June 2026, down from 312 a year earlier and 345 in the first half of 2023. New entry slowed: the MGA received 13 applications and granted eight, whereas a year earlier it received 28 and granted the same eight. The funnel is narrowing at the application stage, not the approval stage.",
+        "Yet activity did not shrink with the register. Licensee employment rose to 14,976 full-time equivalents from 14,775, equal to 4.8% of Malta's workforce, while payments to the MGA climbed to €44.4 million from €41.5 million, spanning consumption tax, levies, licence fees and compliance contributions. Fewer licences, more staff and more money flowing in is the signature of consolidation — a smaller field of larger businesses carrying the market, which is how the MGA itself explains the decline, alongside higher regulatory expectations.",
+        "## 171 B2B licences, 131 B2C licences and an October tax change",
+        "The mix matters too. B2B critical supply licences grew from 68 in 2018 to 171 in 2025 while B2C licences fell to 131, and the MGA's chairperson has pointed to new business models as Malta's role as a centre for international B2B gaming companies strengthens. The island is increasingly where suppliers sit rather than where consumer brands are licensed, which changes enforcement: a supplier failure can cascade across many operators at once.",
+        "One caveat applies to the whole dataset: it covers only the period before Malta's revised VAT and gaming tax rules, introduced through Legal Notices 84 and 86 of 2026, took effect on 1 October 2026. Whether the new settings slow licence losses or accelerate consolidation will show in the full-year data in the MGA's annual report for the year ending 31 December 2026. Until then the story is consistent: fewer companies, more people employed through them, more collected from them — and heavier fines when they step out of line.",
         "<div class=\"article-callout\">Reference: <a href=\"https://casinobeats.com/2026/12/30/mga-fines-for-first-half-of-2026-already-top-full-year-2025-total-as-licences-fall-to-309/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats original report →</a></div>"
       ],
       "zh-TW": [
-        "The Malta Gaming Authority issued administrative penalties totalling €247,210 between January and June 2026, more than its €162,520 total for all of 2025. The heavier penalty bill comes as the licence base keeps shrinking while jobs and payments to the regulator rise. The post MGA fines for first half of 2026 already top full-year 2025 total as licences fall to 309 appeared first on CasinoBeats .",
+        "六個月 247,210 歐元，對照十二個月 162,520 歐元——這組對比是馬爾他最新監管成績單的起點。馬爾他博彩管理局（MGA）12 月 17 日公布 2026 年 1 至 6 月中期績效報告，上半年行政罰款總額達 247,210 歐元，已超過 2025 年全年的 162,520 歐元；2025 年全年共開出 30 宗罰款。",
+        "## 半年 247,210 歐元，去年同期只有 139,360 歐元",
+        "2025 年上半年，MGA 開出 23 宗罰款、合計 139,360 歐元。今年案件數量只是溫和增加，金額卻漲得快得多，顯示變重的是單宗處分，而非查處範圍擴大。其他工具幾乎原地踏步：警告由 15 宗增至 17 宗，勒令停止函維持 23 封，另暫停一張牌照、取消一張，去年同期則取消一張；截至 6 月 30 日，行政覆核審裁處有三宗上訴待審。換句話說，執法是在頂端加重，而非整體變忙——違規的代價被重新定價，被點名的機率卻未見明顯改變。",
+        "## 309 張牌照、14,976 個職位與 4,440 萬歐元繳款",
+        "截至 2026 年 6 月底，有效牌照降至 309 張、由 303 家公司持有，低於一年前的 312 張，更低於 2023 年上半年的 345 張。新進場亦放慢：上半年收到 13 宗新牌照申請、批出 8 張，去年同期收到 28 宗、同樣批出 8 張。漏斗收窄在申請端，而非審批端。",
+        "然而名冊變小，活動量沒有跟著縮。持牌商就業由 14,775 個全職等值職位升至 14,976 個，佔馬爾他勞動人口 4.8%；繳付 MGA 的金額由 4,150 萬歐元升至 4,440 萬歐元，來源包括消費稅、徵費、牌照費與合規分擔。牌照更少、人手更多、繳款更高，正是整合的痕跡：由更少、更大的企業扛起市場。MGA 對牌照下降的解釋亦是整合加上監管期望提高，與數字大致吻合。",
+        "## B2B 牌照 171 張、B2C 牌照 131 張，與 10 月新稅制",
+        "組成同樣重要。B2B 關鍵供應牌照由 2018 年 68 張增至 2025 年 171 張，B2C 牌照則降至 131 張；MGA 主席提到新商業模式正在出現，馬爾他作為國際 B2B 博彩企業中心的地位持續加強。這座島愈來愈是供應商的落腳地，而非消費者品牌的發牌地，執法形狀亦隨之改變：供應商出事，影響可能同時波及多家營運商。",
+        "整份數據有一個時間但書：它涵蓋的時期早於修訂後的增值稅與博彩稅規則——該規則經 2026 年第 84 及 86 號法律公告引入，10 月 1 日生效。新稅制會否減緩牌照流失或加速整合，要等截至 2026 年 12 月 31 日財政年度年報的全年數據。在此之前，上半年的故事相當一致：公司更少、僱用的人更多、收取的金額更高，而越界時的罰款亦更重。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://casinobeats.com/2026/12/30/mga-fines-for-first-half-of-2026-already-top-full-year-2025-total-as-licences-fall-to-309/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "The Malta Gaming Authority issued administrative penalties totalling €247,210 between January and June 2026, more than its €162,520 total for all of 2025. The heavier penalty bill comes as the licence base keeps shrinking while jobs and payments to the regulator rise. The post MGA fines for first half of 2026 already top full-year 2025 total as licences fall to 309 appeared first on CasinoBeats .",
+        "六个月 247,210 欧元，对照十二个月 162,520 欧元——这组对比是马耳他最新监管成绩单的起点。马耳他博彩管理局（MGA）12 月 17 日公布 2026 年 1 至 6 月中期绩效报告，上半年行政罚款总额达 247,210 欧元，已超过 2025 年全年的 162,520 欧元；2025 年全年共开出 30 宗罚款。",
+        "## 半年 247,210 欧元，去年同期只有 139,360 欧元",
+        "2025 年上半年，MGA 开出 23 宗罚款、合计 139,360 欧元。今年案件数量只是温和增加，金额却涨得快得多，显示变重的是单宗处分，而非查处范围扩大。其他工具几乎原地踏步：警告由 15 宗增至 17 宗，勒令停止函维持 23 封，另暂停一张牌照、取消一张，去年同期则取消一张；截至 6 月 30 日，行政复核审裁处有三宗上诉待审。换句话说，执法是在顶端加重，而非整体变忙——违规的代价被重新定价，被点名的几率却未见明显改变。",
+        "## 309 张牌照、14,976 个职位与 4,440 万欧元缴款",
+        "截至 2026 年 6 月底，有效牌照降至 309 张、由 303 家公司持有，低于一年前的 312 张，更低于 2023 年上半年的 345 张。新进场亦放慢：上半年收到 13 宗新牌照申请、批出 8 张，去年同期收到 28 宗、同样批出 8 张。漏斗收窄在申请端，而非审批端。",
+        "然而名册变小，活动量没有跟着缩。持牌商就业由 14,775 个全职等值职位升至 14,976 个，占马耳他劳动人口 4.8%；缴付 MGA 的金额由 4,150 万欧元升至 4,440 万欧元，来源包括消费税、征费、牌照费与合规分担。牌照更少、人手更多、缴款更高，正是整合的痕迹：由更少、更大的企业扛起市场。MGA 对牌照下降的解释亦是整合加上监管期望提高，与数字大致吻合。",
+        "## B2B 牌照 171 张、B2C 牌照 131 张，与 10 月新税制",
+        "组成同样重要。B2B 关键供应牌照由 2018 年 68 张增至 2025 年 171 张，B2C 牌照则降至 131 张；MGA 主席提到新商业模式正在出现，马耳他作为国际 B2B 博彩企业中心的地位持续加强。这座岛越来越是供应商的落脚地，而非消费者品牌的发牌地，执法形状亦随之改变：供应商出事，影响可能同时波及多家运营商。",
+        "整份数据有一个时间但书：它涵盖的时期早于修订后的增值税与博彩税规则——该规则经 2026 年第 84 及 86 号法律公告引入，10 月 1 日生效。新税制会否减缓牌照流失或加速整合，要等截至 2026 年 12 月 31 日财政年度年报的全年数据。在此之前，上半年的故事相当一致：公司更少、雇佣的人更多、收取的金额更高，而越界时的罚款亦更重。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://casinobeats.com/2026/12/30/mga-fines-for-first-half-of-2026-already-top-full-year-2025-total-as-licences-fall-to-309/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/7664714/"
   },
   {
     "slug": "be-careful-what-you-wish-for-moyes-warns-everton-fans",
@@ -1055,9 +1210,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-29",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/36663499/pexels-photo-36663499.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1400&h=800",
+    "image": "https://images.pexels.com/photos/34201723/pexels-photo-34201723.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cx2441d42r52o",
     "sourceName": "BBC Sport",
@@ -1066,8 +1221,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "'Be careful what you wish for' - Moyes warns Everton fans",
-      "zh-TW": "'Be careful what you wish for' - Moyes warns Everton fans",
-      "zh-CN": "'Be careful what you wish for' - Moyes warns Everton fans"
+      "zh-CN": "“小心你许的愿”　莫耶斯向埃弗顿球迷的警告为何既有底气又冒险",
+      "zh-TW": "「小心你許的願」　Moyes 向艾佛頓球迷的警告為何既有底氣又冒險"
     },
     "kicker": {
       "en": "LATEST",
@@ -1075,24 +1230,52 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Everton boss David Moyes warns fans to be \"careful what you wish for\" after they voiced their frustration at the club's recent poor run of form.",
-      "zh-TW": "Everton boss David Moyes warns fans to be \"careful what you wish for\" after they voiced their frustration at the club's recent poor run of form.",
-      "zh-CN": "Everton boss David Moyes warns fans to be \"careful what you wish for\" after they voiced their frustration at the club's recent poor run of form."
+      "en": "David Moyes has told frustrated Everton supporters to be careful what they wish for, eight league games without a win into a season that began with European talk. The warning has history behind it; whether it lands is another matter.",
+      "zh-CN": "埃弗顿已八场联赛不胜，David Moyes 却告诉不满的球迷“小心你许的愿”。这句警告背后有他的经历支撑，但球迷会不会买账，是另一回事。",
+      "zh-TW": "艾佛頓已八場聯賽不勝，David Moyes 卻告訴不滿的球迷「小心你許的願」。這句警告背後有他的經歷支撐，但球迷會不會買帳，是另一回事。"
     },
     "body": {
       "en": [
-        "Everton boss David Moyes warns fans to be \"careful what you wish for\" after they voiced their frustration at the club's recent poor run of form.",
+        "David Moyes has spent a sentence managers can use only once. \"Be careful what you wish for\" is not an argument but a reminder of debt: remember who steadied the club, and weigh starting again against standing still. Moyes aimed it at Everton fans after Tuesday's 0-0 draw with Manchester City.",
+        "## Eight without a win changes the conversation",
+        "The numbers explain the temperature. The point ended three straight defeats, but Everton are eight league games without a win, their longest run since April 2024, and winless in the top flight since 6 November. They are 13th, with 19 points from 18 games, six above the relegation zone. Yet they began the season unbeaten in six and sat fifth in October, when Moyes talked openly about Europe. Two wins in 12 since then: that gap is the whole story.",
+        "The anger surfaced on Saturday: thousands of empty seats by the end of the 2-0 home loss to Sunderland, boos from those who stayed, and chants that Moyes would be sacked in the morning. He brushed it off then and turned defiant after City. \"They should look back and see what has happened to some of the other clubs [that he has managed],\" he said. \"Be careful what you wish for.\" Then the familiar line: \"I know my job and you have to win games. Style matters greatly, but not as much as winning.\"",
+        "## The West Ham shadow Moyes is invoking",
+        "The reference needed no spelling out. Moyes won the Europa Conference League with West Ham in June 2023 and left a season later amid unhappiness with the style. His Everton credit is real, too — he returned in January 2025 with the club a point above the relegation zone, finished 23 points clear of it, and took charge of his 600th Everton match on Saturday. One bad winter should not erase that.",
+        "Still, a warning is a risky tool. Fans watching eight winless games in a new stadium meant to signal a fresh start do not feel ungrateful; they feel stuck. Being told to be careful can sound like a lecture and arms critics for the next blank scoresheet. Moyes also carries noise he did not make: a frustrating summer left Thierno Barry, top scorer with six league goals, as the only senior striker, and owners The Friedkin Group were reported in October to be exploring a sale. \"The owners look to be changing. I'm used to it,\" he said.",
+        "## January is where the argument gets settled",
+        "Hence the window matters more than the quote. Everton are among the lowest scorers in the division; against City, Barry started on the bench and Brennan Johnson filled in up front,. Moyes wants additions: \"I wanted to build this club from the moment I came in. We can't do that in one swoop... Hopefully, we can try and get some additions which will help us for the second half of the season.\"",
+        "He is right that rebuilds are not done in one swoop, and that winning outranks style in a slide. The open question is whether telling the stands so buys time or spends it. A win at Leeds United on New Year's Day would quieten doubters faster than any warning. Moyes asked fans to imagine life after him; the quickest reply is to make them stop wanting to.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/cx2441d42r52o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Everton boss David Moyes warns fans to be \"careful what you wish for\" after they voiced their frustration at the club's recent poor run of form.",
+        "有些話，教練只能說一次，David Moyes 已經把他的那一次用掉了。「小心你許的願」不是論證，而是提醒人情債：記得是誰穩住了球隊，並把重新開始的風險放在原地踏步旁邊衡量。Moyes 在週二與曼城 0 比 0 後把這句話送給艾佛頓球迷。引人注意的不是這句話本身，而是氣氛轉變之快，已讓他覺得非說不可。",
+        "## 八場不勝，改變了對話的內容",
+        "數字說明了溫度。那一分結束三連敗，但艾佛頓已八場聯賽不勝，是 2024 年 4 月以來最長的一段，自 11 月 6 日起就沒在頂級聯賽贏過。他們 18 戰 19 分排第 13，只比降級區高六分。然而球隊開季前六場不敗，十月排第五，Moyes 當時還公開談歐戰。此後 12 場只贏兩場——這段落差就是整個故事。",
+        "怒氣上週六已經浮現：主場 0 比 2 輸桑德蘭的終場，成千上萬個空位、留下來的人的噓聲，還有他隔天早上就會被炒的喊聲。當時他輕輕帶過，踢完曼城卻強硬起來。「他們應該回頭看看，我執教過的其他一些球會後來發生了什麼事，」他說，「小心你許的願。」接著是熟悉的那句：「我知道我的工作，你必須贏球。風格很重要，但沒有贏球重要。」",
+        "## 他喚起的，是西漢姆的影子",
+        "這個典故不必明說。Moyes 在 2023 年 6 月帶西漢姆贏得歐洲協會聯賽冠軍，一個賽季後在球迷對風格不滿下離隊。未說出口的續集是：球隊可以得到它要求的改變，然後發現問題從來不只是教練。他在艾佛頓的信用也真實存在——2025 年 1 月接手時球隊只比降級區高一分，最後領先倒數三名 23 分；上週六是他執教艾佛頓的第 600 場。一個糟糕的冬天不該抹去這些。",
+        "但警告仍是危險的工具。在本該象徵新開始的新球場看著八場不勝的球迷，感受不是不知感恩，而是被困住。被叫小心，聽起來像訓話，還給批評者下次進不了球時的台詞。Moyes 也背著不是他製造的噪音：令人挫折的夏季讓攻入六球的頭號射手 Thierno Barry 成為唯一資深前鋒，十月又傳出老闆 The Friedkin Group 探索出售球會。「老闆看起來要換了。我習慣了，」他說。",
+        "## 一月，才是這場爭論的裁決處",
+        "因此一月轉會窗比引言更重要。艾佛頓是聯賽進球最少的球隊之一；對曼城時 Barry 坐替補席，由 Brennan Johnson 客串前鋒，這個選擇本身就說明陣容極限。Moyes 想要補強：「我從進來的那一刻就想打造這支球隊。我們沒辦法一口氣做到……希望我們能帶來一些補強，幫助我們打好下半季。」",
+        "他說得對：重建不能一口氣完成，下滑時贏球比風格重要。未定的問題是，把話說給看台聽，是買到時間還是花掉時間。元旦作客里茲聯若能贏球，比任何警告都更快讓質疑者安靜。Moyes 要球迷想像他之後的日子；最快的回應，是讓他們不再想像。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cx2441d42r52o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Everton boss David Moyes warns fans to be \"careful what you wish for\" after they voiced their frustration at the club's recent poor run of form.",
+        "有些话，教练只能说一次，David Moyes 已经把他的那一次用掉了。“小心你许的愿”不是论证，而是提醒人情债：记得是谁稳住了球队，并把重新开始的风险放在原地踏步旁边衡量。Moyes 在周二与曼城 0 比 0 后把这句话送给埃弗顿球迷。引人注意的不是这句话本身，而是气氛转变之快，已让他觉得非说不可。",
+        "## 八场不胜，改变了对话的内容",
+        "数字说明了温度。那一分结束三连败，但埃弗顿已八场联赛不胜，是 2024 年 4 月以来最长的一段，自 11 月 6 日起就没在顶级联赛赢过。他们 18 战 19 分排第 13，只比降级区高六分。然而球队开季前六场不败，十月排第五，Moyes 当时还公开谈欧战。此后 12 场只赢两场——这段落差就是整个故事。",
+        "怒气上周六已经浮现：主场 0 比 2 输桑德兰的终场，成千上万个空位、留下来的人的嘘声，还有他第二天早上就会被炒的喊声。当时他轻轻带过，踢完曼城却强硬起来。“他们应该回头看看，我执教过的其他一些俱乐部后来发生了什么事，”他说，“小心你许的愿。”接着是熟悉的那句：“我知道我的工作，你必须赢球。风格很重要，但没有赢球重要。”",
+        "## 他唤起的，是西汉姆的影子",
+        "这个典故不必明说。Moyes 在 2023 年 6 月带西汉姆赢得欧洲协会联赛冠军，一个赛季后在球迷对风格不满下离队。未说出口的续集是：球队可以得到它要求的改变，然后发现问题从来不只是教练。他在埃弗顿的信用也真实存在——2025 年 1 月接手时球队只比降级区高一分，最后领先倒数三名 23 分；上周六是他执教埃弗顿的第 600 场。一个糟糕的冬天不该抹去这些。",
+        "但警告仍是危险的工具。在本该象征新开始的新球场看着八场不胜的球迷，感受不是不知感恩，而是被困住。被叫小心，听起来像训话，还给批评者下次进不了球时的台词。Moyes 也背着不是他制造的噪音：令人挫折的夏季让攻入六球的头号射手 Thierno Barry 成为唯一资深前锋，十月又传出老板 The Friedkin Group 探索出售俱乐部。“老板看起来要换了。我习惯了，”他说。",
+        "## 一月，才是这场争论的裁决处",
+        "因此一月转会窗比引言更重要。埃弗顿是联赛进球最少的球队之一；对曼城时 Barry 坐替补席，由 Brennan Johnson 客串前锋，这个选择本身就说明阵容极限。Moyes 想要补强：“我从进来的那一刻就想打造这支球队。我们没办法一口气做到……希望我们能带来一些补强，帮助我们打好下半季。”",
+        "他说得对：重建不能一口气完成，下滑时赢球比风格重要。未定的问题是，把话说给看台听，是买到时间还是花掉时间。元旦客场挑战利兹联若能赢球，比任何警告都更快让质疑者安静。Moyes 要球迷想像他之后的日子；最快的回应，是让他们不再想像。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cx2441d42r52o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/34201723/"
   },
   {
     "slug": "brazilian-top-lawyer-betting-ban-was-a-political-decision-and-could-",
@@ -1100,9 +1283,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-29",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/8412720/pexels-photo-8412720.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/15898974/pexels-photo-15898974.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://igamingbusiness.com/legal-compliance/brazilian-top-lawyer-betting-ban-was-a-political-decision-and-could-expire-in-congress/",
     "sourceName": "iGaming Business",
@@ -1111,8 +1294,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Brazilian top lawyer: Betting ban was a political decision and could expire in congress",
-      "zh-TW": "Brazilian top lawyer: Betting ban was a political decision and could expire in congress",
-      "zh-CN": "Brazilian top lawyer: Betting ban was a political decision and could expire in congress"
+      "zh-TW": "巴西律師：博彩禁令是政治決定，可能在國會失效",
+      "zh-CN": "巴西律师：博彩禁令是政治决定，可能在国会失效"
     },
     "kicker": {
       "en": "LATEST",
@@ -1120,24 +1303,49 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "The end of the regulated market in Brazil did not stem from noncompliance with the rules. Instead it opened the door to the illegal market, says local legal expert.",
-      "zh-TW": "The end of the regulated market in Brazil did not stem from noncompliance with the rules. Instead it opened the door to the illegal market, says local legal expert.",
-      "zh-CN": "The end of the regulated market in Brazil did not stem from noncompliance with the rules. Instead it opened the door to the illegal market, says local legal expert."
+      "en": "A leading Brazilian gaming lawyer argues the betting ban was a political choice rather than a response to noncompliance, and that the measure may lapse in Congress by March 2027.",
+      "zh-TW": "巴西一位頂尖博彩律師認為，博彩禁令是政治選擇而非對違規的回應，相關臨時措施更可能在 2027 年 3 月前於國會失效。",
+      "zh-CN": "巴西一位顶尖博彩律师认为，博彩禁令是政治选择而非对违规的回应，相关临时措施更可能在 2027 年 3 月前于国会失效。"
     },
     "body": {
       "en": [
-        "The end of the regulated market in Brazil did not stem from noncompliance with the rules. Instead it opened the door to the illegal market, says local legal expert.",
+        "Can a government spend years building a regulated betting market, collect licence fees for it, then switch it off overnight — and expect demand to disappear with the licences? That question sits at the centre of Udo Seckelmann's assessment of Brazil's betting ban. Seckelmann, a partner in the gambling and crypto practice at Bichara e Motta Advogados, is blunt: the end of the regulated market did not stem from operators breaking the rules, and its main effect has been to open the door wider to the illegal market.",
+        "## A year of compliance investment, then an overnight shutdown",
+        "His starting point is how far regulation travelled in 2026. Brazil moved from little or no oversight to a fairly rigorous regime covering licensing, anti-money-laundering and match-fixing controls, bettor protection, responsible gambling and advertising rules. Operators invested heavily to adapt, though compliance levels varied. That unevenness, he argues, called for enforcement, not abolition: no country has resolved every negative externality of betting in under two years of regulated operation, and the sanctions already in law were the proper tool for what remained.",
+        "He concedes one sector failure — communication. The industry never made its progress concrete enough for government and society: that licensed firms could protect consumers, reduce problem gambling, squeeze the illegal market and contribute tax revenue; coordinated engagement was also lacking. But that is a presentational shortfall, not a legal justification. The ban was a political decision to shut down an activity the state itself had just regulated, when the better path was refining the rules rather than eliminating the formal market.",
+        "## 4 March 2027: the deadline by which the ban could lapse",
+        "The legal mechanics may undo the politics. The ban came through a Provisional Measure needing congressional approval to survive. Seckelmann sees a concrete possibility it expires: the joint review committee has not been installed, the deliberation deadline runs to 4 March 2027, and a new Congress, mostly in opposition, takes office in February and is likely to resist more strongly. He does not rule out a negotiated alternative text or a fast-tracked bill with stricter controls that preserves the activity; a ban of this magnitude is hard to pass given its economic, tax and social impacts.",
+        "## BRL 30 million licence fees, the courts, and Bill 2,234/2022",
+        "The courts are the second front. The measure's constitutionality is already challenged before the Supreme Federal Court through Direct Actions of Unconstitutionality. Licensed operators may also seek a pro rata refund of the BRL 30 million (about $6 million) licence fee for the unused authorisation period, plus material damages and lost profits, if they prove the losses and their causal link to the decision. The measure tries to waive refund and indemnity obligations, but that does not settle the issue, which can be tested including under state civil liability.",
+        "For 2027 he expects a decisive year in which the ban struggles in Congress and the courts, because demand will not vanish — only the environment offering it will change, with illegal operators growing without tax, oversight or consumer protection. He is less certain about Bill 2,234/2022, which would legalise land-based casinos, bingo halls and jogo do bicho despite political resistance and its potential for investment, tourism, jobs and tax. The contradiction is debating new verticals while extinguishing a market that just completed a lengthy regulatory process. Brazil needs coherent sector policy, not isolated decisions taken for momentary political convenience.",
         "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/legal-compliance/brazilian-top-lawyer-betting-ban-was-a-political-decision-and-could-expire-in-congress/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
       ],
       "zh-TW": [
-        "The end of the regulated market in Brazil did not stem from noncompliance with the rules. Instead it opened the door to the illegal market, says local legal expert.",
+        "政府花數年建立受監管的博彩市場、收了牌照費，然後一夜關掉——需求會跟著牌照一起消失嗎？這是烏多・塞克爾曼（Udo Seckelmann）評估巴西博彩禁令的核心問題。這位 Bichara e Motta Advogados 律師事務所博彩與加密貨幣部門合夥人直言：受監管市場的終結並非源於營運商違規，其主要效果反而是為非法市場打開更大的門。",
+        "## 一整年的合規投資，換來一夜關閉",
+        "他的起點是 2026 年監管走過的路。巴西由幾乎沒有監督，進入涵蓋牌照、反洗錢與假球防控、投注者保護、負責任博弈及廣告規則的頗為嚴格制度；營運商投入大量資源適應，儘管合規水平參差。在他看來，參差需要的是執法而非廢除：沒有國家能在受監管運作不足兩年內解決博彩所有負面外部性，法律已有的制裁才是處理餘下問題的工具。",
+        "他承認行業有一項失敗——溝通。行業從未把進展向政府與社會講得夠具體：持牌公司能保護消費者、減少問題博弈、擠壓非法市場並貢獻稅收；協調對話亦不足。但這是表達欠缺，不是法律理據。禁令是政治決定，關閉國家自己剛完成監管的活動；正確做法本應修訂規則，而非消滅正式市場、為非法營運商騰出空間。",
+        "## 2027 年 3 月 4 日：禁令可能失效的期限",
+        "法律程序或會拆解政治決定。禁令以臨時措施頒布，須獲國會批准才能存續。塞克爾曼認為它確有可能到期失效：負責審議的聯合委員會尚未成立，審議期限至 2027 年 3 月 4 日，以反對派為主的新國會 2 月就任，抵抗很可能更強。他不排除協商替代文本，或快速通過施加更嚴管控但保留活動的法案；考慮經濟、稅收與社會影響，如此規模的禁令不易通過。",
+        "## 3,000 萬雷亞爾牌照費、法院挑戰與第 2,234/2022 號法案",
+        "法院是第二戰線。臨時措施的合憲性已透過違憲直接訴訟在聯邦最高法院受挑戰。持牌營運商亦可按比例索回 3,000 萬雷亞爾（約 600 萬美元）牌照費中未使用的授權期部分，另加實質損害與利潤損失，前提是證明損失及與政府決定的因果關係。措施明文試圖免除退款與賠償義務，但這不代表定案，問題可交法院裁決，包括按國家民事責任主張。",
+        "他預期 2027 年是決定性一年，禁令在國會與法院都難以站穩，因為需求不會消失——改變的只是提供活動的環境，非法市場將在無稅收、無監督、無消費者保護下增長。擬合法化實體賭場、賓果廳與 jogo do bicho 的第 2,234/2022 號法案則較不確定：它面對政治阻力，儘管有投資、旅遊、就業與稅收潛力。矛盾在於一邊討論新垂直領域，一邊消滅剛走完漫長監管程序的市場。巴西需要連貫的行業政策，而非按一時政治方便作出的孤立決定。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/legal-compliance/brazilian-top-lawyer-betting-ban-was-a-political-decision-and-could-expire-in-congress/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "The end of the regulated market in Brazil did not stem from noncompliance with the rules. Instead it opened the door to the illegal market, says local legal expert.",
+        "政府花数年建立受监管的博彩市场、收了牌照费，然后一夜关掉——需求会跟着牌照一起消失吗？这是乌多・塞克尔曼（Udo Seckelmann）评估巴西博彩禁令的核心问题。这位 Bichara e Motta Advogados 律师事务所博彩与加密货币部门合伙人直言：受监管市场的终结并非源于运营商违规，其主要效果反而是为非法市场打开更大的门。",
+        "## 一整年的合规投资，换来一夜关闭",
+        "他的起点是 2026 年监管走过的路。巴西由几乎没有监督，进入涵盖牌照、反洗钱与假球防控、投注者保护、负责任博弈及广告规则的颇为严格制度；运营商投入大量资源适应，尽管合规水平参差。在他看来，参差需要的是执法而非废除：没有国家能在受监管运作不足两年内解决博彩所有负面外部性，法律已有的制裁才是处理余下问题的工具。",
+        "他承认行业有一项失败——沟通。行业从未把进展向政府与社会讲得够具体：持牌公司能保护消费者、减少问题博弈、挤压非法市场并贡献税收；协调对话亦不足。但这是表达欠缺，不是法律理据。禁令是政治决定，关闭国家自己刚完成监管的活动；正确做法本应修订规则，而非消灭正式市场、为非法运营商腾出空间。",
+        "## 2027 年 3 月 4 日：禁令可能失效的期限",
+        "法律程序或会拆解政治决定。禁令以临时措施颁布，须获国会批准才能存续。塞克尔曼认为它确有可能到期失效：负责审议的联合委员会尚未成立，审议期限至 2027 年 3 月 4 日，以反对派为主的新国会 2 月就任，抵抗很可能更强。他不排除协商替代文本，或快速通过施加更严管控但保留活动的法案；考虑经济、税收与社会影响，如此规模的禁令不易通过。",
+        "## 3,000 万雷亚尔牌照费、法院挑战与第 2,234/2022 号法案",
+        "法院是第二战线。临时措施的合宪性已通过违宪直接诉讼在联邦最高法院受挑战。持牌运营商亦可按比例索回 3,000 万雷亚尔（约 600 万美元）牌照费中未使用的授权期部分，另加实质损害与利润损失，前提是证明损失及与政府决定的因果关系。措施明文试图免除退款与赔偿义务，但这不代表定案，问题可交法院裁决，包括按国家民事责任主张。",
+        "他预期 2027 年是决定性一年，禁令在国会与法院都难以站稳，因为需求不会消失——改变的只是提供活动的环境，非法市场将在无税收、无监督、无消费者保护下增长。拟合法化实体赌场、宾果厅与 jogo do bicho 的第 2,234/2022 号法案则较不确定：它面对政治阻力，尽管有投资、旅游、就业与税收潜力。矛盾在于一边讨论新垂直领域，一边消灭刚走完漫长监管程序的市场。巴西需要连贯的行业政策，而非按一时政治方便作出的孤立决定。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/legal-compliance/brazilian-top-lawyer-betting-ban-was-a-political-decision-and-could-expire-in-congress/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/15898974/"
   },
   {
     "slug": "2026-year-in-review-the-year-that-prediction-markets-went-mainstream",
@@ -1145,9 +1353,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-29",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/5833747/pexels-photo-5833747.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/38375328/pexels-photo-38375328.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://igamingbusiness.com/prediction-markets/2026-year-in-review-prediction-markets/",
     "sourceName": "iGaming Business",
@@ -1156,8 +1364,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "2026 Year In Review: The year that prediction markets went mainstream",
-      "zh-TW": "2026 Year In Review: The year that prediction markets went mainstream",
-      "zh-CN": "2026 Year In Review: The year that prediction markets went mainstream"
+      "zh-TW": "2026 年回顧：預測市場走向主流的一年",
+      "zh-CN": "2026 年回顾：预测市场走向主流的一年"
     },
     "kicker": {
       "en": "LATEST",
@@ -1165,24 +1373,52 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "A frenzied year in the prediction market space has set the stage for a potential showdown in 2027 before the Supreme Court.",
-      "zh-TW": "A frenzied year in the prediction market space has set the stage for a potential showdown in 2027 before the Supreme Court.",
-      "zh-CN": "A frenzied year in the prediction market space has set the stage for a potential showdown in 2027 before the Supreme Court."
+      "en": "Prediction markets surged past $200 billion in notional volume in 2026, split US appellate courts, and set up a possible Supreme Court showdown in 2027.",
+      "zh-TW": "預測市場 2026 年名義成交量衝破 2,000 億美元，美國上訴法院意見分裂，並為 2027 年可能的最高法院對決埋下伏線。",
+      "zh-CN": "预测市场 2026 年名义成交量冲破 2,000 亿美元，美国上诉法院意见分裂，并为 2027 年可能的最高法院对决埋下伏线。"
     },
     "body": {
       "en": [
-        "A frenzied year in the prediction market space has set the stage for a potential showdown in 2027 before the Supreme Court.",
+        "By December 2026, sheer scale had settled whether prediction markets were a fad. What remained unsettled — and will define 2027 — is who regulates them. A frenzied year took the asset class mainstream, split America's appellate courts, produced its first criminal insider-trading trial and put a Supreme Court showdown on the calendar.",
+        "## End of 2025: $40 billion. December 2026: past $200 billion",
+        "By the end of 2025, prediction-market volume had cleared $40 billion and numerous US sportsbooks planned platforms across most of the country. Growth continued through early 2026 and accelerated into the fourth quarter. With the FIFA World Cup back in North America for the first time in three decades, markets passed the prior year's figure with months to spare; by December notional volume topped $200 billion, raising whether annual forecasts of $1 trillion might be eclipsed sooner than 2030.",
+        "Mainstream also meant celebrity. Within 48 hours of a Novig partnership, Sydney Sweeney's “Just Sports” advertisement drew 22 million Instagram hits; Novig announced it days after Polymarket teased signing LeBron James at the start of Labor Day weekend. Polymarket signed many athletes in an arms race with Kalshi, whose campaigns featured Lionel Messi, Canelo Alvarez and Pete Sampras. Crypto, ETFs and sports now trade on one platform, a combination once considered unattainable. Citizens' analyst note argued sports success accelerates the move into larger markets rather than distracting from it.",
+        "## April and August: the Third and Ninth Circuits pull apart",
+        "In April the Third Circuit held swaps are protected under federal law and shielded from state regulation, affirming a ruling that blocked New Jersey's gaming enforcement division from stopping Kalshi listing sports event contracts. In August the Ninth Circuit unanimously went the other way: Nevada could enforce state gambling laws against Kalshi, sports contracts are not swaps under the Commodity Exchange Act, Kalshi's injunction was quashed and federal derivatives law likely does not preempt state law. The Fourth and Sixth Circuits later sided with state regulators, and at least 14 states filed litigation in 2026, notably California and New York.",
+        "Such a circuit split can send a case to the Supreme Court. On 8 January the justices discuss prediction-market challenges behind closed doors, which could lead to certiorari. Meanwhile the Commodity Futures Trading Commission has issued final sports-event contract rules and asserts exclusive jurisdiction; chairman Michael Selig called the rule a durable, transparent framework for identifying contracts Congress directed it to scrutinise. The American Gaming Association criticised treating sports gambling as an economic hedging instrument.",
+        "## December's insider-trading verdict, and June 2027's trial",
+        "Shortly before Christmas a Manhattan jury convicted special forces soldier Gannon Van Dyke of wire fraud but acquitted him of the most serious charges in the first criminal insider-trading case on a prediction platform. He made about $409,000 on Polymarket linked to Venezuelan president Nicolas Maduro's removal, after serving on the 3 January mission that captured Maduro. Deputy US Attorney Sean S. Buckley said market integrity requires a level playing field; defence lawyer Mark Geragos said jurors saw a mistake and valued his 18 years of service.",
+        "Next comes a June 2027 trial of former Google engineer Michele Spagnuolo, accused of stealing confidential information for trades on the 2025 “Year in Search” market leader. By then the Supreme Court might, at long odds, have decided the sports-contracts case, shaping US betting for decades. Volume says prediction markets have arrived; the court calendar decides on whose terms they stay.",
         "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/prediction-markets/2026-year-in-review-prediction-markets/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
       ],
       "zh-TW": [
-        "A frenzied year in the prediction market space has set the stage for a potential showdown in 2027 before the Supreme Court.",
+        "到了 2026 年 12 月，規模本身已終結「預測市場是否曇花一現」的爭論。尚未定案、並將定義 2027 年的，是誰有權監管它們。這一年它走向主流、令上訴法院分裂，並把最高法院對決排上日程。",
+        "## 2025 年底 400 億美元，2026 年 12 月衝破 2,000 億",
+        "2025 年底，預測市場成交量已突破 400 億美元，多家美國體育博彩公司計劃在全國大部分地區推出平台。增長延續至 2026 年初，第四季更加速。世界盃三十年來首次重返北美，市場提前數月超越前一年數字；到 12 月名義成交量逾 2,000 億美元，令人追問每年 1 兆美元的預測會否早於 2030 年達成。",
+        "「主流」也意味名人效應。Novig 宣布合作後 48 小時，席德妮・史威尼（Sydney Sweeney）的「Just Sports」廣告在 Instagram 錄得 2,200 萬次點擊；數天前，Polymarket 剛在勞動節週末預告簽下勒布朗・詹姆斯。Polymarket 年內簽下多名運動員，與 Kalshi 軍備競賽，後者宣傳請來梅西、卡內洛・阿爾瓦雷斯與桑普拉斯。加密貨幣、ETF 與體育如今可在同一平台交易，曾被視為不可能的組合已成日常。",
+        "## 4 月與 8 月：第三與第九巡迴法院走向相反",
+        "4 月，第三巡迴法院裁定掉期合約受聯邦法保護、免於州監管，維持阻止新澤西州博彩執法部門禁止 Kalshi 上架體育合約的裁決。8 月，第九巡迴法院一致走向相反：內華達州可對 Kalshi 執行州博彩法，體育合約不屬《商品交易法》的掉期合約，禁制令被撤銷，聯邦衍生品法很可能不凌駕州法。其後第四、第六巡迴法院站在州監管者一方，2026 年至少 14 州提起訴訟，以加州、紐約最受注目。",
+        "這種巡迴分裂正是案件送上最高法院的典型路徑。1 月 8 日，大法官將閉門討論預測市場的法律挑戰，可能批准調卷受理。商品期貨交易委員會（CFTC）則已發布體育賽事合約最終規則並主張專屬管轄，主席塞利格稱其為識別國會指示審查合約的持久透明框架；美國博彩協會批評把體育博彩當作經濟避險工具。",
+        "## 12 月內線交易判決，與 2027 年 6 月下一場審判",
+        "聖誕前，曼哈頓陪審團裁定特種部隊士兵甘農・范戴克（Gannon Van Dyke）電匯欺詐成立、最嚴重指控不成立，這是首宗預測平台內線交易刑事案。他曾參與 1 月 3 日擒獲委內瑞拉總統馬杜羅的行動，並在 Polymarket 就其被罷黜獲利約 409,000 美元。副檢察官巴克利稱市場誠信需要公平環境；辯護律師格拉戈斯說陪審員認為他只是犯錯，並感激其 18 年軍旅生涯。",
+        "下一場是 2027 年 6 月前 Google 工程師斯帕紐洛（Michele Spagnuolo）的審判，他被指竊取機密資訊交易 2025 年「年度搜尋」榜首市場。到那時，最高法院亦有機會裁決體育合約案，影響美國博彩未來數十年。成交量證明預測市場已經到來；法院日程將決定它們以誰的條件留下。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/prediction-markets/2026-year-in-review-prediction-markets/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "A frenzied year in the prediction market space has set the stage for a potential showdown in 2027 before the Supreme Court.",
+        "到了 2026 年 12 月，规模本身已终结“预测市场是否昙花一现”的争论。尚未定案、并将定义 2027 年的，是谁有权监管它们。这一年它走向主流、令上诉法院分裂，并把最高法院对决排上日程。",
+        "## 2025 年底 400 亿美元，2026 年 12 月冲破 2,000 亿",
+        "2025 年底，预测市场成交量已突破 400 亿美元，多家美国体育博彩公司计划在全国大部分地区推出平台。增长延续至 2026 年初，第四季更加速。世界杯三十年来首次重返北美，市场提前数月超越前一年数字；到 12 月名义成交量逾 2,000 亿美元，令人追问每年 1 万亿美元的预测会否早于 2030 年达成。",
+        "“主流”也意味着名人效应。Novig 宣布合作后 48 小时，悉尼・斯威尼（Sydney Sweeney）的“Just Sports”广告在 Instagram 录得 2,200 万次点击；数天前，Polymarket 刚在劳动节周末预告签下勒布朗・詹姆斯。Polymarket 年内签下多名运动员，与 Kalshi 军备竞赛，后者宣传请来梅西、卡内洛・阿尔瓦雷斯与桑普拉斯。加密货币、ETF 与体育如今可在同一平台交易，曾被视为不可能的组合已成日常。",
+        "## 4 月与 8 月：第三与第九巡回法院走向相反",
+        "4 月，第三巡回法院裁定掉期合约受联邦法保护、免于州监管，维持阻止新泽西州博彩执法部门禁止 Kalshi 上架体育合约的裁决。8 月，第九巡回法院一致走向相反：内华达州可对 Kalshi 执行州博彩法，体育合约不属《商品交易法》的掉期合约，禁制令被撤销，联邦衍生品法很可能不凌驾州法。其后第四、第六巡回法院站在州监管者一方，2026 年至少 14 州提起诉讼，以加州、纽约最受注目。",
+        "这种巡回分裂正是案件送上最高法院的典型路径。1 月 8 日，大法官将闭门讨论预测市场的法律挑战，可能批准调卷受理。商品期货交易委员会（CFTC）则已发布体育赛事合约最终规则并主张专属管辖，主席塞利格称其为识别国会指示审查合约的持久透明框架；美国博彩协会批评把体育博彩当作经济避险工具。",
+        "## 12 月内线交易判决，与 2027 年 6 月下一场审判",
+        "圣诞前，曼哈顿陪审团裁定特种部队士兵甘农・范戴克（Gannon Van Dyke）电汇欺诈成立、最严重指控不成立，这是首宗预测平台内线交易刑事案。他曾参与 1 月 3 日擒获委内瑞拉总统马杜罗的行动，并在 Polymarket 就其被罢黜获利约 409,000 美元。副检察官巴克利称市场诚信需要公平环境；辩护律师格拉戈斯说陪审员认为他只是犯错，并感激其 18 年军旅生涯。",
+        "下一场是 2027 年 6 月前 Google 工程师斯帕纽洛（Michele Spagnuolo）的审判，他被指窃取机密信息交易 2025 年“年度搜索”榜首市场。到那时，最高法院亦有机会裁决体育合约案，影响美国博彩未来数十年。成交量证明预测市场已经到来；法院日程将决定它们以谁的条件留下。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/prediction-markets/2026-year-in-review-prediction-markets/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/38375328/"
   },
   {
     "slug": "what-were-the-biggest-gambling-industry-m-a-deals-of-2026",
