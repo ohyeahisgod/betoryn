@@ -780,6 +780,411 @@ window.ARTICLES_DATA = [
     "imageCredit": "https://www.pexels.com/photo/person-using-a-blue-calculator-5900186/"
   },
   {
+    "slug": "view-from-the-top-pathways-to-growth-in-africa-europe-and-the-americ",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-30",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/17408748/pexels-photo-17408748.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/features/interviews/2026/12/30/gambling-europe-africa-americas/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "View from the Top: pathways to growth in Africa, Europe and the Americas",
+      "zh-TW": "View from the Top: pathways to growth in Africa, Europe and the Americas",
+      "zh-CN": "View from the Top: pathways to growth in Africa, Europe and the Americas"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "It would be a lie to say the international gambling industry started 2026 with a sense of optimism. New taxes in key European markets like the UK and the spanner in the works of prediction markets in the US saw to that. It would also be a lie to say that...",
+      "zh-TW": "It would be a lie to say the international gambling industry started 2026 with a sense of optimism. New taxes in key European markets like the UK and the spanner in the works of prediction markets in the US saw to that. It would also be a lie to say that...",
+      "zh-CN": "It would be a lie to say the international gambling industry started 2026 with a sense of optimism. New taxes in key European markets like the UK and the spanner in the works of prediction markets in the US saw to that. It would also be a lie to say that..."
+    },
+    "body": {
+      "en": [
+        "It would be a lie to say the international gambling industry started 2026 with a sense of optimism. New taxes in key European markets like the UK and the spanner in the works of prediction markets in the US saw to that. It would also be a lie to say that everyone was pessimistic. Companies […]",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/features/interviews/2026/12/30/gambling-europe-africa-americas/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "It would be a lie to say the international gambling industry started 2026 with a sense of optimism. New taxes in key European markets like the UK and the spanner in the works of prediction markets in the US saw to that. It would also be a lie to say that everyone was pessimistic. Companies […]",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/features/interviews/2026/12/30/gambling-europe-africa-americas/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "It would be a lie to say the international gambling industry started 2026 with a sense of optimism. New taxes in key European markets like the UK and the spanner in the works of prediction markets in the US saw to that. It would also be a lie to say that everyone was pessimistic. Companies […]",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/features/interviews/2026/12/30/gambling-europe-africa-americas/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "bet365-posts-profit-slump-in-preparation-for-2026-27-shake-up",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-30",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/7821937/pexels-photo-7821937.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/sportsbook/2026/12/30/bet365-revenue-profit-2026/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "bet365 posts profit slump in preparation for 2026/27 shake-up",
+      "zh-TW": "bet365 posts profit slump in preparation for 2026/27 shake-up",
+      "zh-CN": "bet365 posts profit slump in preparation for 2026/27 shake-up"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Online betting giant bet365 made record revenue during the 2025/26 financial year, but the cost of launching into new markets has slashed profits. In accounts filed with Companies House for the year ending 29 March 2026, bet365 disclosed revenue of £4.038bn,...",
+      "zh-TW": "Online betting giant bet365 made record revenue during the 2025/26 financial year, but the cost of launching into new markets has slashed profits. In accounts filed with Companies House for the year ending 29 March 2026, bet365 disclosed revenue of £4.038bn,...",
+      "zh-CN": "Online betting giant bet365 made record revenue during the 2025/26 financial year, but the cost of launching into new markets has slashed profits. In accounts filed with Companies House for the year ending 29 March 2026, bet365 disclosed revenue of £4.038bn,..."
+    },
+    "body": {
+      "en": [
+        "Online betting giant bet365 made record revenue during the 2025/26 financial year, but the cost of launching into new markets has slashed profits. In accounts filed with Companies House for the year ending 29 March 2026, bet365 disclosed revenue of £4.038bn, up from £4.036.2bn the year prior. The firm has attributed this to an increase […]",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/sportsbook/2026/12/30/bet365-revenue-profit-2026/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Online betting giant bet365 made record revenue during the 2025/26 financial year, but the cost of launching into new markets has slashed profits. In accounts filed with Companies House for the year ending 29 March 2026, bet365 disclosed revenue of £4.038bn, up from £4.036.2bn the year prior. The firm has attributed this to an increase […]",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/sportsbook/2026/12/30/bet365-revenue-profit-2026/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Online betting giant bet365 made record revenue during the 2025/26 financial year, but the cost of launching into new markets has slashed profits. In accounts filed with Companies House for the year ending 29 March 2026, bet365 disclosed revenue of £4.038bn, up from £4.036.2bn the year prior. The firm has attributed this to an increase […]",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/sportsbook/2026/12/30/bet365-revenue-profit-2026/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "gambling-s-hopes-and-disappointments-of-2026",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-30",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/7821761/pexels-photo-7821761.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/featurednews/2026/12/30/2026-global-gambling-news/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Gambling’s hopes and disappointments of 2026",
+      "zh-TW": "Gambling’s hopes and disappointments of 2026",
+      "zh-CN": "Gambling’s hopes and disappointments of 2026"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Part one of our global gambling regulatory overview looked at some of the biggest stories of the year in countries A to F. In this part two, we bring you the rest of the squad, including our beloved UK – which was all but quiet throughout 2026. Gibraltar...",
+      "zh-TW": "Part one of our global gambling regulatory overview looked at some of the biggest stories of the year in countries A to F. In this part two, we bring you the rest of the squad, including our beloved UK – which was all but quiet throughout 2026. Gibraltar...",
+      "zh-CN": "Part one of our global gambling regulatory overview looked at some of the biggest stories of the year in countries A to F. In this part two, we bring you the rest of the squad, including our beloved UK – which was all but quiet throughout 2026. Gibraltar..."
+    },
+    "body": {
+      "en": [
+        "Part one of our global gambling regulatory overview looked at some of the biggest stories of the year in countries A to F. In this part two, we bring you the rest of the squad, including our beloved UK – which was all but quiet throughout 2026. Gibraltar makes history with prediction markets Love them […]",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/featurednews/2026/12/30/2026-global-gambling-news/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Part one of our global gambling regulatory overview looked at some of the biggest stories of the year in countries A to F. In this part two, we bring you the rest of the squad, including our beloved UK – which was all but quiet throughout 2026. Gibraltar makes history with prediction markets Love them […]",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/featurednews/2026/12/30/2026-global-gambling-news/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Part one of our global gambling regulatory overview looked at some of the biggest stories of the year in countries A to F. In this part two, we bring you the rest of the squad, including our beloved UK – which was all but quiet throughout 2026. Gibraltar makes history with prediction markets Love them […]",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/featurednews/2026/12/30/2026-global-gambling-news/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "england-to-discuss-moving-root-and-brook-up-order",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-30",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/cricket/articles/c9gkkmln345po",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "England to discuss moving Root and Brook up order",
+      "zh-TW": "England to discuss moving Root and Brook up order",
+      "zh-CN": "England to discuss moving Root and Brook up order"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "England will have a discussion about moving Joe Root and Harry Brook higher in the batting order, according to coach Stephen Fleming.",
+      "zh-TW": "England will have a discussion about moving Joe Root and Harry Brook higher in the batting order, according to coach Stephen Fleming.",
+      "zh-CN": "England will have a discussion about moving Joe Root and Harry Brook higher in the batting order, according to coach Stephen Fleming."
+    },
+    "body": {
+      "en": [
+        "England will have a discussion about moving Joe Root and Harry Brook higher in the batting order, according to coach Stephen Fleming.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/cricket/articles/c9gkkmln345po\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "England will have a discussion about moving Joe Root and Harry Brook higher in the batting order, according to coach Stephen Fleming.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/c9gkkmln345po\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "England will have a discussion about moving Joe Root and Harry Brook higher in the batting order, according to coach Stephen Fleming.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/c9gkkmln345po\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "santos-diogenes-missing-after-fatal-boat-accident",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-30",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/24709179/pexels-photo-24709179.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Santos' Diogenes missing after fatal boat accident",
+      "zh-TW": "Santos' Diogenes missing after fatal boat accident",
+      "zh-CN": "Santos' Diogenes missing after fatal boat accident"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Santos goalkeeper Diogenes Vinicius da Silva is missing after a boating accident east of Rio de Janeiro which has killed three people.",
+      "zh-TW": "Santos goalkeeper Diogenes Vinicius da Silva is missing after a boating accident east of Rio de Janeiro which has killed three people.",
+      "zh-CN": "Santos goalkeeper Diogenes Vinicius da Silva is missing after a boating accident east of Rio de Janeiro which has killed three people."
+    },
+    "body": {
+      "en": [
+        "Santos goalkeeper Diogenes Vinicius da Silva is missing after a boating accident east of Rio de Janeiro which has killed three people.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Santos goalkeeper Diogenes Vinicius da Silva is missing after a boating accident east of Rio de Janeiro which has killed three people.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Santos goalkeeper Diogenes Vinicius da Silva is missing after a boating accident east of Rio de Janeiro which has killed three people.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "mga-fines-for-first-half-of-2026-already-top-full-year-2025-total-as",
+    "category": "slots-games",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-30",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/3657154/pexels-photo-3657154.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://casinobeats.com/2026/12/30/mga-fines-for-first-half-of-2026-already-top-full-year-2025-total-as-licences-fall-to-309/",
+    "sourceName": "CasinoBeats",
+    "tags": [
+      "slots-games"
+    ],
+    "title": {
+      "en": "MGA fines for first half of 2026 already top full-year 2025 total as licences fall to 309",
+      "zh-TW": "MGA fines for first half of 2026 already top full-year 2025 total as licences fall to 309",
+      "zh-CN": "MGA fines for first half of 2026 already top full-year 2025 total as licences fall to 309"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "The Malta Gaming Authority issued administrative penalties totalling €247,210 between January and June 2026, more than its €162,520 total for all of 2025. The heavier penalty bill comes as the licence base keeps shrinking while jobs and payments to the...",
+      "zh-TW": "The Malta Gaming Authority issued administrative penalties totalling €247,210 between January and June 2026, more than its €162,520 total for all of 2025. The heavier penalty bill comes as the licence base keeps shrinking while jobs and payments to the...",
+      "zh-CN": "The Malta Gaming Authority issued administrative penalties totalling €247,210 between January and June 2026, more than its €162,520 total for all of 2025. The heavier penalty bill comes as the licence base keeps shrinking while jobs and payments to the..."
+    },
+    "body": {
+      "en": [
+        "The Malta Gaming Authority issued administrative penalties totalling €247,210 between January and June 2026, more than its €162,520 total for all of 2025. The heavier penalty bill comes as the licence base keeps shrinking while jobs and payments to the regulator rise. The post MGA fines for first half of 2026 already top full-year 2025 total as licences fall to 309 appeared first on CasinoBeats .",
+        "<div class=\"article-callout\">Reference: <a href=\"https://casinobeats.com/2026/12/30/mga-fines-for-first-half-of-2026-already-top-full-year-2025-total-as-licences-fall-to-309/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats original report →</a></div>"
+      ],
+      "zh-TW": [
+        "The Malta Gaming Authority issued administrative penalties totalling €247,210 between January and June 2026, more than its €162,520 total for all of 2025. The heavier penalty bill comes as the licence base keeps shrinking while jobs and payments to the regulator rise. The post MGA fines for first half of 2026 already top full-year 2025 total as licences fall to 309 appeared first on CasinoBeats .",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://casinobeats.com/2026/12/30/mga-fines-for-first-half-of-2026-already-top-full-year-2025-total-as-licences-fall-to-309/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "The Malta Gaming Authority issued administrative penalties totalling €247,210 between January and June 2026, more than its €162,520 total for all of 2025. The heavier penalty bill comes as the licence base keeps shrinking while jobs and payments to the regulator rise. The post MGA fines for first half of 2026 already top full-year 2025 total as licences fall to 309 appeared first on CasinoBeats .",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://casinobeats.com/2026/12/30/mga-fines-for-first-half-of-2026-already-top-full-year-2025-total-as-licences-fall-to-309/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "be-careful-what-you-wish-for-moyes-warns-everton-fans",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-29",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/36663499/pexels-photo-36663499.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1400&h=800",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cx2441d42r52o",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "'Be careful what you wish for' - Moyes warns Everton fans",
+      "zh-TW": "'Be careful what you wish for' - Moyes warns Everton fans",
+      "zh-CN": "'Be careful what you wish for' - Moyes warns Everton fans"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Everton boss David Moyes warns fans to be \"careful what you wish for\" after they voiced their frustration at the club's recent poor run of form.",
+      "zh-TW": "Everton boss David Moyes warns fans to be \"careful what you wish for\" after they voiced their frustration at the club's recent poor run of form.",
+      "zh-CN": "Everton boss David Moyes warns fans to be \"careful what you wish for\" after they voiced their frustration at the club's recent poor run of form."
+    },
+    "body": {
+      "en": [
+        "Everton boss David Moyes warns fans to be \"careful what you wish for\" after they voiced their frustration at the club's recent poor run of form.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/cx2441d42r52o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Everton boss David Moyes warns fans to be \"careful what you wish for\" after they voiced their frustration at the club's recent poor run of form.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cx2441d42r52o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Everton boss David Moyes warns fans to be \"careful what you wish for\" after they voiced their frustration at the club's recent poor run of form.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cx2441d42r52o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "brazilian-top-lawyer-betting-ban-was-a-political-decision-and-could-",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-29",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/8412720/pexels-photo-8412720.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/brazilian-top-lawyer-betting-ban-was-a-political-decision-and-could-expire-in-congress/",
+    "sourceName": "iGaming Business",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Brazilian top lawyer: Betting ban was a political decision and could expire in congress",
+      "zh-TW": "Brazilian top lawyer: Betting ban was a political decision and could expire in congress",
+      "zh-CN": "Brazilian top lawyer: Betting ban was a political decision and could expire in congress"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "The end of the regulated market in Brazil did not stem from noncompliance with the rules. Instead it opened the door to the illegal market, says local legal expert.",
+      "zh-TW": "The end of the regulated market in Brazil did not stem from noncompliance with the rules. Instead it opened the door to the illegal market, says local legal expert.",
+      "zh-CN": "The end of the regulated market in Brazil did not stem from noncompliance with the rules. Instead it opened the door to the illegal market, says local legal expert."
+    },
+    "body": {
+      "en": [
+        "The end of the regulated market in Brazil did not stem from noncompliance with the rules. Instead it opened the door to the illegal market, says local legal expert.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/legal-compliance/brazilian-top-lawyer-betting-ban-was-a-political-decision-and-could-expire-in-congress/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
+      ],
+      "zh-TW": [
+        "The end of the regulated market in Brazil did not stem from noncompliance with the rules. Instead it opened the door to the illegal market, says local legal expert.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/legal-compliance/brazilian-top-lawyer-betting-ban-was-a-political-decision-and-could-expire-in-congress/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "The end of the regulated market in Brazil did not stem from noncompliance with the rules. Instead it opened the door to the illegal market, says local legal expert.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/legal-compliance/brazilian-top-lawyer-betting-ban-was-a-political-decision-and-could-expire-in-congress/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "2026-year-in-review-the-year-that-prediction-markets-went-mainstream",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-29",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/5833747/pexels-photo-5833747.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://igamingbusiness.com/prediction-markets/2026-year-in-review-prediction-markets/",
+    "sourceName": "iGaming Business",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "2026 Year In Review: The year that prediction markets went mainstream",
+      "zh-TW": "2026 Year In Review: The year that prediction markets went mainstream",
+      "zh-CN": "2026 Year In Review: The year that prediction markets went mainstream"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "A frenzied year in the prediction market space has set the stage for a potential showdown in 2027 before the Supreme Court.",
+      "zh-TW": "A frenzied year in the prediction market space has set the stage for a potential showdown in 2027 before the Supreme Court.",
+      "zh-CN": "A frenzied year in the prediction market space has set the stage for a potential showdown in 2027 before the Supreme Court."
+    },
+    "body": {
+      "en": [
+        "A frenzied year in the prediction market space has set the stage for a potential showdown in 2027 before the Supreme Court.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/prediction-markets/2026-year-in-review-prediction-markets/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
+      ],
+      "zh-TW": [
+        "A frenzied year in the prediction market space has set the stage for a potential showdown in 2027 before the Supreme Court.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/prediction-markets/2026-year-in-review-prediction-markets/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "A frenzied year in the prediction market space has set the stage for a potential showdown in 2027 before the Supreme Court.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/prediction-markets/2026-year-in-review-prediction-markets/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
     "slug": "what-were-the-biggest-gambling-industry-m-a-deals-of-2026",
     "category": "sports-betting",
     "featured": false,
