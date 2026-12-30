@@ -780,6 +780,321 @@ window.ARTICLES_DATA = [
     "imageCredit": "https://www.pexels.com/photo/person-using-a-blue-calculator-5900186/"
   },
   {
+    "slug": "what-were-the-biggest-gambling-industry-m-a-deals-of-2026",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-29",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/9072321/pexels-photo-9072321.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/features/2026/12/29/gambling-industry-ma-2026/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "What were the biggest gambling industry M&A deals of 2026?",
+      "zh-TW": "What were the biggest gambling industry M&A deals of 2026?",
+      "zh-CN": "What were the biggest gambling industry M&A deals of 2026?"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "At the start of 2026, I made a prediction that was rather foolish in hindsight. I predicted that given the high tax burdens on the iGaming industry, particularly in Europe, as well as other costs, this year would see a slowdown in M&A activity. Looking back...",
+      "zh-TW": "At the start of 2026, I made a prediction that was rather foolish in hindsight. I predicted that given the high tax burdens on the iGaming industry, particularly in Europe, as well as other costs, this year would see a slowdown in M&A activity. Looking back...",
+      "zh-CN": "At the start of 2026, I made a prediction that was rather foolish in hindsight. I predicted that given the high tax burdens on the iGaming industry, particularly in Europe, as well as other costs, this year would see a slowdown in M&A activity. Looking back..."
+    },
+    "body": {
+      "en": [
+        "At the start of 2026, I made a prediction that was rather foolish in hindsight. I predicted that given the high tax burdens on the iGaming industry, particularly in Europe, as well as other costs, this year would see a slowdown in M&A activity. Looking back over the year it was clear I was proven […]",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/features/2026/12/29/gambling-industry-ma-2026/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "At the start of 2026, I made a prediction that was rather foolish in hindsight. I predicted that given the high tax burdens on the iGaming industry, particularly in Europe, as well as other costs, this year would see a slowdown in M&A activity. Looking back over the year it was clear I was proven […]",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/features/2026/12/29/gambling-industry-ma-2026/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "At the start of 2026, I made a prediction that was rather foolish in hindsight. I predicted that given the high tax burdens on the iGaming industry, particularly in Europe, as well as other costs, this year would see a slowdown in M&A activity. Looking back over the year it was clear I was proven […]",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/features/2026/12/29/gambling-industry-ma-2026/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "rulli-justifies-donnarumma-call-but-man-city-fail-to-put-pressure-on",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-29",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cw2334r01velo",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Rulli justifies Donnarumma call but Man City fail to put pressure on Arsenal",
+      "zh-TW": "Rulli justifies Donnarumma call but Man City fail to put pressure on Arsenal",
+      "zh-CN": "Rulli justifies Donnarumma call but Man City fail to put pressure on Arsenal"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Geronimo Rulli justified Manchester City manager Enzo Maresca's decision to drop number one Gianluigi Donnarumma by keeping a clean sheet in Tuesday's goalless draw at Everton.",
+      "zh-TW": "Geronimo Rulli justified Manchester City manager Enzo Maresca's decision to drop number one Gianluigi Donnarumma by keeping a clean sheet in Tuesday's goalless draw at Everton.",
+      "zh-CN": "Geronimo Rulli justified Manchester City manager Enzo Maresca's decision to drop number one Gianluigi Donnarumma by keeping a clean sheet in Tuesday's goalless draw at Everton."
+    },
+    "body": {
+      "en": [
+        "Geronimo Rulli justified Manchester City manager Enzo Maresca's decision to drop number one Gianluigi Donnarumma by keeping a clean sheet in Tuesday's goalless draw at Everton.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/cw2334r01velo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Geronimo Rulli justified Manchester City manager Enzo Maresca's decision to drop number one Gianluigi Donnarumma by keeping a clean sheet in Tuesday's goalless draw at Everton.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cw2334r01velo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Geronimo Rulli justified Manchester City manager Enzo Maresca's decision to drop number one Gianluigi Donnarumma by keeping a clean sheet in Tuesday's goalless draw at Everton.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cw2334r01velo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "passports-out-for-farke-why-leeds-fans-are-dreaming-of-europe",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-29",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/7821937/pexels-photo-7821937.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "'Passports out for Farke' - why Leeds fans are dreaming of Europe",
+      "zh-TW": "'Passports out for Farke' - why Leeds fans are dreaming of Europe",
+      "zh-CN": "'Passports out for Farke' - why Leeds fans are dreaming of Europe"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.",
+      "zh-TW": "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.",
+      "zh-CN": "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002."
+    },
+    "body": {
+      "en": [
+        "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "spurs-on-the-up-but-de-zerbi-must-fix-obvious-striker-flaw",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-29",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/13179775/pexels-photo-13179775.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Spurs on the up but De Zerbi must fix obvious striker flaw",
+      "zh-TW": "Spurs on the up but De Zerbi must fix obvious striker flaw",
+      "zh-CN": "Spurs on the up but De Zerbi must fix obvious striker flaw"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty.",
+      "zh-TW": "Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty.",
+      "zh-CN": "Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty."
+    },
+    "body": {
+      "en": [
+        "Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "frogo-ceo-volodymyr-todurov-you-re-handing-your-best-revenue-to-a-co",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-29",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/7821761/pexels-photo-7821761.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://focusgn.com/frogo-igaming-anti-fraud-platform",
+    "sourceName": "Focus Gaming News",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Frogo CEO Volodymyr Todurov: “You’re handing your best revenue to a competitor”",
+      "zh-TW": "Frogo CEO Volodymyr Todurov: “You’re handing your best revenue to a competitor”",
+      "zh-CN": "Frogo CEO Volodymyr Todurov: “You’re handing your best revenue to a competitor”"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Frogo, the RedCore spin-off turning three, says it spots bots and bonus abuse without cookies or biometric data. Key takeaways: Frogo was born inside the RedCore business group and turns three this year as an independent B2B anti-fraud company. It assumes...",
+      "zh-TW": "Frogo, the RedCore spin-off turning three, says it spots bots and bonus abuse without cookies or biometric data. Key takeaways: Frogo was born inside the RedCore business group and turns three this year as an independent B2B anti-fraud company. It assumes...",
+      "zh-CN": "Frogo, the RedCore spin-off turning three, says it spots bots and bonus abuse without cookies or biometric data. Key takeaways: Frogo was born inside the RedCore business group and turns three this year as an independent B2B anti-fraud company. It assumes..."
+    },
+    "body": {
+      "en": [
+        "Frogo, the RedCore spin-off turning three, says it spots bots and bonus abuse without cookies or biometric data. Key takeaways: Frogo was born inside the RedCore business group and turns three this year as an independent B2B anti-fraud company. It assumes players are innocent and tightens checks only when real risk triggers fire, instead of...",
+        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/frogo-igaming-anti-fraud-platform\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Frogo, the RedCore spin-off turning three, says it spots bots and bonus abuse without cookies or biometric data. Key takeaways: Frogo was born inside the RedCore business group and turns three this year as an independent B2B anti-fraud company. It assumes players are innocent and tightens checks only when real risk triggers fire, instead of...",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/frogo-igaming-anti-fraud-platform\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Frogo, the RedCore spin-off turning three, says it spots bots and bonus abuse without cookies or biometric data. Key takeaways: Frogo was born inside the RedCore business group and turns three this year as an independent B2B anti-fraud company. It assumes players are innocent and tightens checks only when real risk triggers fire, instead of...",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/frogo-igaming-anti-fraud-platform\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "jackie-johnson-market-maturation-and-continued-focus-on-gambling-rel",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-29",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/31160152/pexels-photo-31160152/free-photo-of-vibrant-football-match-at-night-stadium.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://focusgn.com/arizona-gaming-regulation-jackie-johnson",
+    "sourceName": "Focus Gaming News",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Jackie Johnson: “Market maturation and continued focus on gambling-related harm prevention defined Arizona’s gaming sector in 2026”",
+      "zh-TW": "Jackie Johnson: “Market maturation and continued focus on gambling-related harm prevention defined Arizona’s gaming sector in 2026”",
+      "zh-CN": "Jackie Johnson: “Market maturation and continued focus on gambling-related harm prevention defined Arizona’s gaming sector in 2026”"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Arizona Gaming Director Jackie Johnson discusses enforcement against unlicensed gambling platforms, responsible gaming initiatives and the regulatory priorities shaping the market in 2027. Key takeaways: Arizona issued cease-and-desist orders against...",
+      "zh-TW": "Arizona Gaming Director Jackie Johnson discusses enforcement against unlicensed gambling platforms, responsible gaming initiatives and the regulatory priorities shaping the market in 2027. Key takeaways: Arizona issued cease-and-desist orders against...",
+      "zh-CN": "Arizona Gaming Director Jackie Johnson discusses enforcement against unlicensed gambling platforms, responsible gaming initiatives and the regulatory priorities shaping the market in 2027. Key takeaways: Arizona issued cease-and-desist orders against..."
+    },
+    "body": {
+      "en": [
+        "Arizona Gaming Director Jackie Johnson discusses enforcement against unlicensed gambling platforms, responsible gaming initiatives and the regulatory priorities shaping the market in 2027. Key takeaways: Arizona issued cease-and-desist orders against unlicensed gambling offerings, including prediction markets and dual-currency sweepstakes casinos. Five years after the launch of legal event wagering and fantasy sports, Arizona’s regulated gaming...",
+        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/arizona-gaming-regulation-jackie-johnson\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Arizona Gaming Director Jackie Johnson discusses enforcement against unlicensed gambling platforms, responsible gaming initiatives and the regulatory priorities shaping the market in 2027. Key takeaways: Arizona issued cease-and-desist orders against unlicensed gambling offerings, including prediction markets and dual-currency sweepstakes casinos. Five years after the launch of legal event wagering and fantasy sports, Arizona’s regulated gaming...",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/arizona-gaming-regulation-jackie-johnson\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Arizona Gaming Director Jackie Johnson discusses enforcement against unlicensed gambling platforms, responsible gaming initiatives and the regulatory priorities shaping the market in 2027. Key takeaways: Arizona issued cease-and-desist orders against unlicensed gambling offerings, including prediction markets and dual-currency sweepstakes casinos. Five years after the launch of legal event wagering and fantasy sports, Arizona’s regulated gaming...",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/arizona-gaming-regulation-jackie-johnson\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "khalid-ali-ibia-sports-betting-integrity-is-a-global-shared-responsi",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-29",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/7594190/pexels-photo-7594190.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://focusgn.com/ibia-khalid-ali-betting-integrity",
+    "sourceName": "Focus Gaming News",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Khalid Ali, IBIA: “Sports betting integrity is a global, shared responsibility”",
+      "zh-TW": "Khalid Ali, IBIA: “Sports betting integrity is a global, shared responsibility”",
+      "zh-CN": "Khalid Ali, IBIA: “Sports betting integrity is a global, shared responsibility”"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "IBIA’s Global MAP reported 213 suspicious betting alerts in the first three quarters of 2026, which Ali describes as intelligence signals rather than proof of manipulation. Key takeaways: Ali says one of the biggest challenges of 2026 was protecting the...",
+      "zh-TW": "IBIA’s Global MAP reported 213 suspicious betting alerts in the first three quarters of 2026, which Ali describes as intelligence signals rather than proof of manipulation. Key takeaways: Ali says one of the biggest challenges of 2026 was protecting the...",
+      "zh-CN": "IBIA’s Global MAP reported 213 suspicious betting alerts in the first three quarters of 2026, which Ali describes as intelligence signals rather than proof of manipulation. Key takeaways: Ali says one of the biggest challenges of 2026 was protecting the..."
+    },
+    "body": {
+      "en": [
+        "IBIA’s Global MAP reported 213 suspicious betting alerts in the first three quarters of 2026, which Ali describes as intelligence signals rather than proof of manipulation. Key takeaways: Ali says one of the biggest challenges of 2026 was protecting the integrity of regulated betting markets while regulatory uncertainty and illegal operators threatened their effectiveness. He...",
+        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/ibia-khalid-ali-betting-integrity\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "IBIA’s Global MAP reported 213 suspicious betting alerts in the first three quarters of 2026, which Ali describes as intelligence signals rather than proof of manipulation. Key takeaways: Ali says one of the biggest challenges of 2026 was protecting the integrity of regulated betting markets while regulatory uncertainty and illegal operators threatened their effectiveness. He...",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/ibia-khalid-ali-betting-integrity\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "IBIA’s Global MAP reported 213 suspicious betting alerts in the first three quarters of 2026, which Ali describes as intelligence signals rather than proof of manipulation. Key takeaways: Ali says one of the biggest challenges of 2026 was protecting the integrity of regulated betting markets while regulatory uncertainty and illegal operators threatened their effectiveness. He...",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/ibia-khalid-ali-betting-integrity\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
     "slug": "paddy-power-hits-4m-bullseye-at-world-darts-for-prostate-cancer-uk",
     "category": "sports-betting",
     "featured": false,
