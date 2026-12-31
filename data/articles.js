@@ -780,6 +780,276 @@ window.ARTICLES_DATA = [
     "imageCredit": "https://www.pexels.com/photo/person-using-a-blue-calculator-5900186/"
   },
   {
+    "slug": "view-from-the-top-talking-prediction-markets-with-major-players",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-31",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/10543158/pexels-photo-10543158.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/features/interviews/2026/12/31/prediction-markets-interviews/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "View from the Top: talking prediction markets with major players",
+      "zh-TW": "View from the Top: talking prediction markets with major players",
+      "zh-CN": "View from the Top: talking prediction markets with major players"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Looking back on 2026 in betting and gaming without mentioning prediction markets would be an impossibility. In fact, it would be a disservice – like them or not, the impact the novel and ever controversial products have had on the sector is undeniable. In our...",
+      "zh-TW": "Looking back on 2026 in betting and gaming without mentioning prediction markets would be an impossibility. In fact, it would be a disservice – like them or not, the impact the novel and ever controversial products have had on the sector is undeniable. In our...",
+      "zh-CN": "Looking back on 2026 in betting and gaming without mentioning prediction markets would be an impossibility. In fact, it would be a disservice – like them or not, the impact the novel and ever controversial products have had on the sector is undeniable. In our..."
+    },
+    "body": {
+      "en": [
+        "Looking back on 2026 in betting and gaming without mentioning prediction markets would be an impossibility. In fact, it would be a disservice – like them or not, the impact the novel and ever controversial products have had on the sector is undeniable. In our third and final review of SBC News’ CEO interviews over […]",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/features/interviews/2026/12/31/prediction-markets-interviews/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Looking back on 2026 in betting and gaming without mentioning prediction markets would be an impossibility. In fact, it would be a disservice – like them or not, the impact the novel and ever controversial products have had on the sector is undeniable. In our third and final review of SBC News’ CEO interviews over […]",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/features/interviews/2026/12/31/prediction-markets-interviews/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Looking back on 2026 in betting and gaming without mentioning prediction markets would be an impossibility. In fact, it would be a disservice – like them or not, the impact the novel and ever controversial products have had on the sector is undeniable. In our third and final review of SBC News’ CEO interviews over […]",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/features/interviews/2026/12/31/prediction-markets-interviews/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "betfred-closures-farage-s-by-election-bally-s-buys-evoke-sbc-s-bigge",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-31",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/24643920/pexels-photo-24643920.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/features/2026/12/31/sbc-news-stories-of-2026/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Betfred closures, Farage’s by-election, Bally’s buys evoke: SBC’s biggest stories of the year – part two",
+      "zh-TW": "Betfred closures, Farage’s by-election, Bally’s buys evoke: SBC’s biggest stories of the year – part two",
+      "zh-CN": "Betfred closures, Farage’s by-election, Bally’s buys evoke: SBC’s biggest stories of the year – part two"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Another year comes to an end and it’s been a busy one for gambling companies, though in many cases not for reasons it would like. We’ve seen more regulatory changes and tax increases. We’ve also seen companies cut their losses in certain markets and make...",
+      "zh-TW": "Another year comes to an end and it’s been a busy one for gambling companies, though in many cases not for reasons it would like. We’ve seen more regulatory changes and tax increases. We’ve also seen companies cut their losses in certain markets and make...",
+      "zh-CN": "Another year comes to an end and it’s been a busy one for gambling companies, though in many cases not for reasons it would like. We’ve seen more regulatory changes and tax increases. We’ve also seen companies cut their losses in certain markets and make..."
+    },
+    "body": {
+      "en": [
+        "Another year comes to an end and it’s been a busy one for gambling companies, though in many cases not for reasons it would like. We’ve seen more regulatory changes and tax increases. We’ve also seen companies cut their losses in certain markets and make tough decisions. Looking back over the 365 days that were […]",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/features/2026/12/31/sbc-news-stories-of-2026/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Another year comes to an end and it’s been a busy one for gambling companies, though in many cases not for reasons it would like. We’ve seen more regulatory changes and tax increases. We’ve also seen companies cut their losses in certain markets and make tough decisions. Looking back over the 365 days that were […]",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/features/2026/12/31/sbc-news-stories-of-2026/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Another year comes to an end and it’s been a busy one for gambling companies, though in many cases not for reasons it would like. We’ve seen more regulatory changes and tax increases. We’ve also seen companies cut their losses in certain markets and make tough decisions. Looking back over the 365 days that were […]",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/features/2026/12/31/sbc-news-stories-of-2026/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "arsenal-s-dowman-signs-first-professional-contract",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-31",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Arsenal's Dowman signs first professional contract",
+      "zh-TW": "Arsenal's Dowman signs first professional contract",
+      "zh-CN": "Arsenal's Dowman signs first professional contract"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Max Dowman signs his first professional contract at Arsenal with the deal running until 2029.",
+      "zh-TW": "Max Dowman signs his first professional contract at Arsenal with the deal running until 2029.",
+      "zh-CN": "Max Dowman signs his first professional contract at Arsenal with the deal running until 2029."
+    },
+    "body": {
+      "en": [
+        "Max Dowman signs his first professional contract at Arsenal with the deal running until 2029.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Max Dowman signs his first professional contract at Arsenal with the deal running until 2029.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Max Dowman signs his first professional contract at Arsenal with the deal running until 2029.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "man-utd-have-clicked-under-pochettino-mainoo",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-31",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/31160152/pexels-photo-31160152/free-photo-of-vibrant-football-match-at-night-stadium.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Man Utd have clicked under Pochettino - Mainoo",
+      "zh-TW": "Man Utd have clicked under Pochettino - Mainoo",
+      "zh-CN": "Man Utd have clicked under Pochettino - Mainoo"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "It has taken 10 games, but Kobbie Mainoo feels head coach Mauricio Pochettino's methods have finally \"clicked\".",
+      "zh-TW": "It has taken 10 games, but Kobbie Mainoo feels head coach Mauricio Pochettino's methods have finally \"clicked\".",
+      "zh-CN": "It has taken 10 games, but Kobbie Mainoo feels head coach Mauricio Pochettino's methods have finally \"clicked\"."
+    },
+    "body": {
+      "en": [
+        "It has taken 10 games, but Kobbie Mainoo feels head coach Mauricio Pochettino's methods have finally \"clicked\".",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "It has taken 10 games, but Kobbie Mainoo feels head coach Mauricio Pochettino's methods have finally \"clicked\".",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "It has taken 10 games, but Kobbie Mainoo feels head coach Mauricio Pochettino's methods have finally \"clicked\".",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "tribe-could-have-lost-some-sight-in-right-eye-without-christmas-oper",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-31",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/7821761/pexels-photo-7821761.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Tribe could have lost some sight in right eye without Christmas operation",
+      "zh-TW": "Tribe could have lost some sight in right eye without Christmas operation",
+      "zh-CN": "Tribe could have lost some sight in right eye without Christmas operation"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "England batter Asa Tribe reveals he could have lost some sight in his right eye if he had not undergone emergency surgery on Christmas Eve.",
+      "zh-TW": "England batter Asa Tribe reveals he could have lost some sight in his right eye if he had not undergone emergency surgery on Christmas Eve.",
+      "zh-CN": "England batter Asa Tribe reveals he could have lost some sight in his right eye if he had not undergone emergency surgery on Christmas Eve."
+    },
+    "body": {
+      "en": [
+        "England batter Asa Tribe reveals he could have lost some sight in his right eye if he had not undergone emergency surgery on Christmas Eve.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "England batter Asa Tribe reveals he could have lost some sight in his right eye if he had not undergone emergency surgery on Christmas Eve.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "England batter Asa Tribe reveals he could have lost some sight in his right eye if he had not undergone emergency surgery on Christmas Eve.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "bet365-swings-to-operating-loss-as-gaming-growth-meets-40-uk-duty",
+    "category": "slots-games",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-31",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/23391604/pexels-photo-23391604.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://casinobeats.com/2026/12/31/bet365-swings-to-operating-loss-as-gaming-growth-meets-40-uk-duty/",
+    "sourceName": "CasinoBeats",
+    "tags": [
+      "slots-games"
+    ],
+    "title": {
+      "en": "Bet365 swings to operating loss as gaming growth meets 40% UK duty",
+      "zh-TW": "Bet365 swings to operating loss as gaming growth meets 40% UK duty",
+      "zh-CN": "Bet365 swings to operating loss as gaming growth meets 40% UK duty"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Record sales did not protect Bet365 Group's operating line, which expansion and compliance costs erased, leaving investment income behind its pre-tax result. The year closed days before UK remote gaming duty almost doubled, and the division hit by that rise...",
+      "zh-TW": "Record sales did not protect Bet365 Group's operating line, which expansion and compliance costs erased, leaving investment income behind its pre-tax result. The year closed days before UK remote gaming duty almost doubled, and the division hit by that rise...",
+      "zh-CN": "Record sales did not protect Bet365 Group's operating line, which expansion and compliance costs erased, leaving investment income behind its pre-tax result. The year closed days before UK remote gaming duty almost doubled, and the division hit by that rise..."
+    },
+    "body": {
+      "en": [
+        "Record sales did not protect Bet365 Group's operating line, which expansion and compliance costs erased, leaving investment income behind its pre-tax result. The year closed days before UK remote gaming duty almost doubled, and the division hit by that rise is the one now driving the group's growth. The post Bet365 swings to operating loss as gaming growth meets 40% UK duty appeared first on CasinoBeats .",
+        "<div class=\"article-callout\">Reference: <a href=\"https://casinobeats.com/2026/12/31/bet365-swings-to-operating-loss-as-gaming-growth-meets-40-uk-duty/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Record sales did not protect Bet365 Group's operating line, which expansion and compliance costs erased, leaving investment income behind its pre-tax result. The year closed days before UK remote gaming duty almost doubled, and the division hit by that rise is the one now driving the group's growth. The post Bet365 swings to operating loss as gaming growth meets 40% UK duty appeared first on CasinoBeats .",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://casinobeats.com/2026/12/31/bet365-swings-to-operating-loss-as-gaming-growth-meets-40-uk-duty/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Record sales did not protect Bet365 Group's operating line, which expansion and compliance costs erased, leaving investment income behind its pre-tax result. The year closed days before UK remote gaming duty almost doubled, and the division hit by that rise is the one now driving the group's growth. The post Bet365 swings to operating loss as gaming growth meets 40% UK duty appeared first on CasinoBeats .",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://casinobeats.com/2026/12/31/bet365-swings-to-operating-loss-as-gaming-growth-meets-40-uk-duty/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
     "slug": "why-man-utd-s-january-agenda-hangs-on-rashford-s-future",
     "category": "sports-betting",
     "featured": false,
@@ -851,6 +1121,51 @@ window.ARTICLES_DATA = [
       ]
     },
     "imageCredit": "https://www.pexels.com/photo/29661258/"
+  },
+  {
+    "slug": "these-are-the-stories-that-gripped-our-readers-in-2026",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-30",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/36663499/pexels-photo-36663499.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1400&h=800",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://igamingbusiness.com/casino/stories-that-shaped-gambling-2026/",
+    "sourceName": "iGaming Business",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "These are the stories that gripped our readers in 2026",
+      "zh-TW": "These are the stories that gripped our readers in 2026",
+      "zh-CN": "These are the stories that gripped our readers in 2026"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Brazil's regulated betting market was thrown into turmoil, while UK operators continued to grapple with an increasingly challenging tax environment. Readers were also drawn to our coverage of job cuts across the industry, Genting's operations in Singapore...",
+      "zh-TW": "Brazil's regulated betting market was thrown into turmoil, while UK operators continued to grapple with an increasingly challenging tax environment. Readers were also drawn to our coverage of job cuts across the industry, Genting's operations in Singapore...",
+      "zh-CN": "Brazil's regulated betting market was thrown into turmoil, while UK operators continued to grapple with an increasingly challenging tax environment. Readers were also drawn to our coverage of job cuts across the industry, Genting's operations in Singapore..."
+    },
+    "body": {
+      "en": [
+        "Brazil's regulated betting market was thrown into turmoil, while UK operators continued to grapple with an increasingly challenging tax environment. Readers were also drawn to our coverage of job cuts across the industry, Genting's operations in Singapore and, of course, a certain major acquisition.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/casino/stories-that-shaped-gambling-2026/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Brazil's regulated betting market was thrown into turmoil, while UK operators continued to grapple with an increasingly challenging tax environment. Readers were also drawn to our coverage of job cuts across the industry, Genting's operations in Singapore and, of course, a certain major acquisition.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/casino/stories-that-shaped-gambling-2026/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Brazil's regulated betting market was thrown into turmoil, while UK operators continued to grapple with an increasingly challenging tax environment. Readers were also drawn to our coverage of job cuts across the industry, Genting's operations in Singapore and, of course, a certain major acquisition.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/casino/stories-that-shaped-gambling-2026/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
+      ]
+    }
   },
   {
     "slug": "flutter-banijay-kaizen-the-biggest-appointments-of-2026",
