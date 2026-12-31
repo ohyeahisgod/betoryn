@@ -785,9 +785,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-31",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/29661258/pexels-photo-29661258.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo",
     "sourceName": "BBC Sport",
@@ -796,8 +796,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Why Man Utd's January agenda hangs on Rashford's future",
-      "zh-TW": "Why Man Utd's January agenda hangs on Rashford's future",
-      "zh-CN": "Why Man Utd's January agenda hangs on Rashford's future"
+      "zh-CN": "拉什福德去留未定，曼联一月补强全卡在他身上",
+      "zh-TW": "拉什福德去留未定，曼聯一月補強全卡在他身上"
     },
     "kicker": {
       "en": "LATEST",
@@ -805,24 +805,52 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy.",
-      "zh-TW": "Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy.",
-      "zh-CN": "Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy."
+      "en": "Two goals and three assists in four games have turned Marcus Rashford from a January question mark into the player Manchester United's whole window now revolves around, even as Bayern Munich circle and Mauricio Pochettino insists he stays.",
+      "zh-CN": "4场2球3助攻，拉什福德从一月转会窗的问号，变成曼联整个冬季计划的轴心；拜仁慕尼黑在旁观望，波切蒂诺则坚持他会留下。",
+      "zh-TW": "4場2球3助攻，拉什福德從一月轉會窗的問號，變成曼聯整個冬季計畫的軸心；拜仁慕尼黑在旁觀望，波切蒂諾則堅持他會留下。"
     },
     "body": {
       "en": [
-        "Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy.",
+        "Two goals, three assists, four appearances. Since Marcus Rashford was restored against Crystal Palace on 13 December, Manchester United have scored seven goals and he has had a hand in five of them. For a team bottom of the table at Christmas, that is not merely good form. It is the difference between a January spent firefighting and one spent building — and why almost every decision United make this month runs through one player first.",
+        "## The goals that changed the conversation",
+        "The sequence matters. Rashford scored in the 2-0 win over Nottingham Forest on 27 December, his first United goal since December 2024, then scored and assisted in the 2-0 defeat of Sunderland three days later. Those results lifted United to 15th, four points clear of relegation, with their first back-to-back league wins this season. A hip injury had kept him out for around two months before his return, and before that came loans at Aston Villa and Barcelona, where he won a league title in Spain and produced 28 goal contributions. United are not guessing what a fit, trusted Rashford can do. They are watching it in the very weeks his future was supposed to be decided.",
+        "Manager Mauricio Pochettino, appointed in November, has been blunt: Rashford stays, he is not thinking any differently, and the January strategy is unchanged. Notably, that strategy does not begin with replacing Rashford. It begins with a striker and a centre-back, both expected to hit the ground running. Together, those positions show how Pochettino reads his squad: the spine needs immediate help, and the attack's most productive player is already in the building.",
+        "## Bayern, Kane and a salary that travels badly",
+        "The complication is that other clubs can read the same numbers. Bayern Munich's interest has been reported while Harry Kane is injured and expected out until March, a gap that makes an in-form forward unusually valuable right now. No formal contact has been reported, and any deal faces two hefty obstacles. Rashford's contract runs to 2028 with an option, and he is United's highest earner at a reported £325,000 a week, a salary few clubs absorb comfortably mid-season. United would want more than €30 million and, crucially, a replacement secured first.",
+        "That condition is where the window ties itself in knots. A replacement who can cover five goal involvements in four games is no January bargain, and chasing one would consume the money and attention earmarked for the striker and centre-back Pochettino actually wants. Selling Rashford would not simplify United's month; it would swap two targeted signings for one urgent, expensive problem, for a side still only four points above the drop.",
+        "## A striker and a centre-back, whoever stays",
+        "Smaller uncertainties sit around the edges. Amad Diallo has featured in only two of six matches since the defeat at Newcastle on 2 December and has attracted outside interest, while Joshua Zirkzee's future has also been mentioned as unsettled. Either departure thins the attacking rotation and raises the cost of losing Rashford on top. Squad planning is cumulative: each exit makes the next harder to justify.",
+        "So the decision point is narrower than the speculation suggests. If Rashford stays, United can spend January on the two positions their manager has named, with their form player leading the line. If he goes, the window becomes a rescue operation first and a rebuild second. Pochettino has said which version he wants. The coming weeks will show whether the club can hold that line if Bayern come asking.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy.",
+        "2個進球、3次助攻、4次出場。自從12月13日對水晶宮一戰重返陣容以來，曼聯全隊一共攻入7球，其中5球與拉什福德直接有關。對一支聖誕節時還在積分榜墊底的球隊來說，這不只是一段及時回勇的狀態，而是讓一月轉會窗從「救火」變成「建設」的分界線。也正因如此，曼聯這個月的幾乎每個決定，都得先繞回同一個人身上：拉什福德到底留不留。",
+        "## 兩場2比0，把風向打了回來",
+        "時間順序很關鍵。12月27日，拉什福德在2比0擊敗諾丁漢森林的比賽中進球，那是他自2024年12月以來首個曼聯進球；三天後對桑德蘭，他再進一球並送出一次助攻，球隊同樣以2比0取勝。兩連勝把曼聯拉升到第15位，領先降級區4分，也是他們本季第一次在聯賽連續贏球。在此之前，髖部傷勢讓他缺席了約兩個月，更早則是先後租借到阿斯頓維拉與巴塞隆納——在西班牙他拿下聯賽冠軍，個人參與了28個進球。換句話說，曼聯不需要猜測一個健康、被信任的拉什福德能做到什麼，因為答案正好在決定他去留的這幾週裡，一場一場踢給所有人看。",
+        "11月上任的主帥波切蒂諾態度很直接：拉什福德會留下，他沒有其他想法，一月的補強策略也不變。值得注意的是，這套策略的起點並不是尋找拉什福德的替代者，而是一名前鋒與一名中後衛，而且兩人都必須是能即插即用的即戰力。把這兩個位置放在一起看，就能讀出波切蒂諾對陣容的判斷：球隊的中軸需要立刻補強，而進攻端最有產量的球員，已經在隊裡了。",
+        "## 拜仁與凱恩的傷，還有一份不好搬的薪水",
+        "麻煩在於，其他球隊也看得懂同一組數字。拜仁慕尼黑對拉什福德的興趣已被披露，而他們的主力前鋒凱恩正因傷預計缺席到3月，這個空缺讓一名狀態正熱、證明過自己的前鋒在此刻格外有價值。不過目前尚未傳出正式接觸，任何交易也得先跨過兩道高門檻。拉什福德的合約到2028年，還附帶續約選項；他是曼聯隊內最高薪球員，週薪約32.5萬英鎊，這種薪資結構在季中很少有球隊能輕鬆接手。曼聯這邊的底線同樣清楚：轉會費要超過3,000萬歐元，而且必須先找到替代者，才會放人。",
+        "最後這個條件，正是整個轉會窗打結的地方。一名能補上「4場參與5球」產量的替代者，不會是1月市場上的便宜貨；追逐這樣的人選，會吃掉原本留給前鋒與中後衛的預算和精力。賣掉拉什福德並不會讓曼聯的1月變簡單，反而是把兩筆有針對性的引援，換成一個更急迫、更昂貴的問題——而這支球隊距離降級區，也只有4分。",
+        "## 前鋒與中後衛：誰走都得先補這兩處",
+        "陣容邊緣還有一些較小的不確定性。迪亞洛自12月2日輸給紐卡索聯以來，6場比賽只踢了2場，並吸引了其他球隊的興趣；齊爾克澤的未來也被提及尚未明朗。兩人任何一人離隊，都會讓進攻輪換更薄，也讓「再失去拉什福德」的代價變得更高。陣容規劃就是這樣累積的：每多一個人走，下一個人離開的理由就更難成立。",
+        "所以真正的抉擇點，比傳聞呈現的要窄得多。拉什福德留下，曼聯就能把1月用在主帥已經點名的兩個位置上，由狀態最好的球員領銜進攻；他若離開，這個轉會窗就得先變成救援行動，重建只能排第二。波切蒂諾已經說清楚他想要哪一個版本。接下來幾週要看的，是當拜仁這種級別的球隊真的上門時，曼聯守不守得住這條線。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy.",
+        "2个进球、3次助攻、4次出场。自从12月13日对水晶宫一战重返阵容以来，曼联全队一共攻入7球，其中5球与拉什福德直接有关。对一支圣诞节时还在积分榜垫底的球队来说，这不只是一段及时回勇的状态，而是让一月转会窗从“救火”变成“建设”的分界线。也正因如此，曼联这个月的几乎每个决定，都得先绕回同一个人身上：拉什福德到底留不留。",
+        "## 两场2比0，把风向打了回来",
+        "时间顺序很关键。12月27日，拉什福德在2比0击败诺丁汉森林的比赛中进球，那是他自2024年12月以来首个曼联进球；三天后对桑德兰，他再进一球并送出一次助攻，球队同样以2比0取胜。两连胜把曼联拉升到第15位，领先降级区4分，也是他们本季第一次在联赛连续赢球。在此之前，髋部伤势让他缺席了约两个月，更早则是先后租借到阿斯顿维拉与巴塞罗那——在西班牙他拿下联赛冠军，个人参与了28个进球。换句话说，曼联不需要猜测一个健康、被信任的拉什福德能做到什么，因为答案正好在决定他去留的这几周里，一场一场踢给所有人看。",
+        "11月上任的主帅波切蒂诺态度很直接：拉什福德会留下，他没有其他想法，一月的补强策略也不变。值得注意的是，这套策略的起点并不是寻找拉什福德的替代者，而是一名前锋与一名中后卫，而且两人都必须是能即插即用的即战力。把这两个位置放在一起看，就能读出波切蒂诺对阵容的判断：球队的中轴需要立刻补强，而进攻端最有产量的球员，已经在队里了。",
+        "## 拜仁与凯恩的伤，还有一份不好搬的薪水",
+        "麻烦在于，其他球队也看得懂同一组数字。拜仁慕尼黑对拉什福德的兴趣已被披露，而他们的主力前锋凯恩正因伤预计缺席到3月，这个空缺让一名状态正热、证明过自己的前锋在此刻格外有价值。不过目前尚未传出正式接触，任何交易也得先跨过两道高门槛。拉什福德的合同到2028年，还附带续约选项；他是曼联队内最高薪球员，周薪约32.5万英镑，这种薪资结构在季中很少有球队能轻松接手。曼联这边的底线同样清楚：转会费要超过3000万欧元，而且必须先找到替代者，才会放人。",
+        "最后这个条件，正是整个转会窗打结的地方。一名能补上“4场参与5球”产量的替代者，不会是1月市场上的便宜货；追逐这样的人选，会吃掉原本留给前锋与中后卫的预算和精力。卖掉拉什福德并不会让曼联的1月变简单，反而是把两笔有针对性的引援，换成一个更急迫、更昂贵的问题——而这支球队距离降级区，也只有4分。",
+        "## 前锋与中后卫：谁走都得先补这两处",
+        "阵容边缘还有一些较小的不确定性。迪亚洛自12月2日输给纽卡斯尔联以来，6场比赛只踢了2场，并吸引了其他球队的兴趣；齐尔克泽的未来也被提及尚未明朗。两人任何一人离队，都会让进攻轮换更薄，也让“再失去拉什福德”的代价变得更高。阵容规划就是这样累积的：每多一个人走，下一个人离开的理由就更难成立。",
+        "所以真正的抉择点，比传闻呈现的要窄得多。拉什福德留下，曼联就能把1月用在主帅已经点名的两个位置上，由状态最好的球员领衔进攻；他若离开，这个转会窗就得先变成救援行动，重建只能排第二。波切蒂诺已经说清楚他想要哪一个版本。接下来几周要看的，是当拜仁这种级别的球队真的上门时，曼联守不守得住这条线。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/29661258/"
   },
   {
     "slug": "flutter-banijay-kaizen-the-biggest-appointments-of-2026",
@@ -830,9 +858,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-30",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/24643920/pexels-photo-24643920.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/7433844/pexels-photo-7433844.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://sbcnews.co.uk/features/2026/12/30/biggest-appointments-of-2026/",
     "sourceName": "SBC News",
@@ -841,8 +869,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Flutter, Banijay, Kaizen: the biggest appointments of 2026",
-      "zh-TW": "Flutter, Banijay, Kaizen: the biggest appointments of 2026",
-      "zh-CN": "Flutter, Banijay, Kaizen: the biggest appointments of 2026"
+      "zh-TW": "五張椅子換人坐：2026 年博彩業最受矚目的高層人事",
+      "zh-CN": "五张椅子换人坐：2026 年博彩业最受瞩目的高层人事"
     },
     "kicker": {
       "en": "LATEST",
@@ -850,24 +878,61 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "This year has not only seen a whole host of regulatory changes, but also plenty at the top of the industry’s biggest businesses. From Flutter Entertainment and Kaizen Gaming, to Aristocrat and Rank Group, SBC News looks at the most high-profile C-suite...",
-      "zh-TW": "This year has not only seen a whole host of regulatory changes, but also plenty at the top of the industry’s biggest businesses. From Flutter Entertainment and Kaizen Gaming, to Aristocrat and Rank Group, SBC News looks at the most high-profile C-suite...",
-      "zh-CN": "This year has not only seen a whole host of regulatory changes, but also plenty at the top of the industry’s biggest businesses. From Flutter Entertainment and Kaizen Gaming, to Aristocrat and Rank Group, SBC News looks at the most high-profile C-suite..."
+      "en": "From Flutter's new group chief executive to a 90-day tenure at Banijay Gaming, 2026 reshuffled the top jobs at some of gambling's biggest operators — often under tax, market and share-price pressure.",
+      "zh-TW": "從 Flutter 新任集團執行長，到 Banijay Gaming 只坐了 90 天的前任，2026 年多家博彩龍頭高層大洗牌，背後多是稅制、市場與股價壓力。",
+      "zh-CN": "从 Flutter 新任集团首席执行官，到 Banijay Gaming 只坐了 90 天的前任，2026 年多家博彩龙头高层大洗牌，背后多是税制、市场与股价压力。"
     },
     "body": {
       "en": [
-        "This year has not only seen a whole host of regulatory changes, but also plenty at the top of the industry’s biggest businesses. From Flutter Entertainment and Kaizen Gaming, to Aristocrat and Rank Group, SBC News looks at the most high-profile C-suite changes of 2026. Dan Taylor becomes Flutter CEO Dan Taylor’s appointment as Group […]",
+        "Chief executive changes are usually sold as continuity. In gambling in 2026 they more often read as a response to pressure: a falling share price, a heavier tax bill, a founder stepping back, or a predecessor who barely unpacked.",
+        "## Flutter hands the group to Dan Taylor",
+        "The biggest chair was Flutter's. Dan Taylor became group chief executive on 1 October 2026, succeeding Peter Jackson after more than eight years. It was his second promotion of the year: in May he became president and chief executive of Flutter International, after FanDuel chief executive Amy Howe departed and was replaced by Christian Genetski. Taylor came through Paddy Power Betfair and joined the group executive team in 2020 to run the international division.",
+        "He inherits scale with a bruised valuation: Flutter's New York shares were down 67% in the year to date when the change was announced, despite FanDuel, Sky Bet, Paddy Power and Sisal. The squeeze is two-sided — US prediction-market competition and higher UK gambling taxes. The fourth quarter is his first full quarter; the full-year report is the first test of whether the market believes the story again.",
+        "## An heir at Aristocrat, a finance chief at Rank",
+        "Aristocrat chose the orderly route. In November Dafne Guisard was named chief executive-elect of the A$38.5bn group, stepping up from chief commercial officer of its EMMA business. Subject to approvals she starts in April 2027, succeeding Trevor Croker, who retires after nine years and oversaw the US$1bn NeoGames acquisition in 2024. Guisard was Entain's chief operating officer from January 2025 to February 2026, after Kraft Heinz and AB InBev — a consumer background for a supplier judged increasingly on content and distribution.",
+        "Rank promoted from finance. Richard Harris became permanent chief executive in July, having been interim since January, when John O'Reilly retired after roughly eight years. Harris, chief financial officer since May 2022 and previously at Marks & Spencer, Foxtons and Laird, has an unusually concrete brief: underlying operating profit of at least £68m in 2025/26 and a £100m medium-term target, across Grosvenor, Mecca and Spain's Enracha, while UK tax rises — including on machine games — squeeze its venues.",
+        "## Kaizen's founder passes the baton",
+        "At Kaizen Gaming, Aris Dimarakis replaces co-founder George Daskalakis as chief executive on 1 February 2027; Daskalakis becomes chairman on 1 April 2027. The business grew from a 20-person Greek start-up into more than 20 markets and a valuation above US$10bn. Dimarakis built the platform as chief technology officer, became chief operating officer in 2021 and deputy chief executive in June 2024.",
+        "His timing is awkward. A Philippines licence from regulator PAGCOR opens an Asian front, but Brazil — where Kaizen is the largest operator — is uncertain after a provisional online-betting ban. A founder handing over amid regulatory turbulence signals confidence in the bench, or a need for an operator over a builder. Dimarakis is both.",
+        "## Ninety days at Banijay Gaming",
+        "The year's shortest tenure was at Banijay Gaming. Julien Brun took over at the end of November after Antoine Jouteau left by mutual agreement 90 days in, having started in September. Brun also remains Betclic chief executive, a job he took in January 2026 from founder Béraud, having been at Betclic since its 2017 French relaunch; he previously worked at FDJ and Kindred.",
+        "One executive running both is a statement about weight: Betclic, Tipico, Admiral and JOA lead in France, Germany, Austria, Portugal and Poland, and Betclic is the engine. Whether that concentration is clarity or overstretch is a 2027 question. The chairs have moved; the pressures that moved them have not.",
         "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/features/2026/12/30/biggest-appointments-of-2026/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
       ],
       "zh-TW": [
-        "This year has not only seen a whole host of regulatory changes, but also plenty at the top of the industry’s biggest businesses. From Flutter Entertainment and Kaizen Gaming, to Aristocrat and Rank Group, SBC News looks at the most high-profile C-suite changes of 2026. Dan Taylor becomes Flutter CEO Dan Taylor’s appointment as Group […]",
+        "執行長換人，官方說法多半是「延續」。2026 年博彩業異動卻更像回應壓力：股價跌、稅負重、創辦人退居二線，或前任沒坐熱就走。",
+        "## Flutter 把集團交給 Dan Taylor",
+        "最大的一張椅子在 Flutter。Taylor 10 月 1 日接任集團執行長，接替任職逾八年的 Jackson。這是他今年第二次升遷：5 月先任 Flutter 國際 總裁兼執行長，當時 FanDuel 執行長 Howe 離職、由 Genetski 接任。Taylor 出身 Paddy Power，2020 年進高層管國際業務。",
+        "他接下估值受挫的龐大集團：公布時 Flutter 紐約股價今年跌 67%，旗下雖有 FanDuel、Sky Bet、Paddy Power、Sisal。美國預測市場競爭與英國博彩稅調升兩面夾擊，第四季是他首個完整季度，全年財報是市場是否重新買單的首場考驗。",
+        "## Aristocrat 的接班人、Rank 的財務長",
+        "Aristocrat 走秩序路線。11 月 Guisard 獲任市值 385 億澳元集團候任執行長，此前是 EMMA 商務長，待核准後 2027 年 4 月上任，接替任職九年、主導 2024 年 10 億美元收購 NeoGames 的 Croker。她曾任 Entain 營運長（2025 年 1 月至 2026 年 2 月）及 Kraft Heinz、AB InBev，消費品牌背景適合以內容與通路被評斷的供應商。",
+        "Rank 提拔財務長。Harris 7 月正式接任執行長，自 1 月代理，O'Reilly 當時任職約八年退休。Harris 2022 年 5 月起任財務長，曾任職 M&S、Foxtons、Laird。任務：2025/26 基礎營業利潤至少 6,800 萬英鎊、中期 1 億英鎊，靠 Grosvenor、Mecca、Enracha，同時英國含機台遊戲稅的稅負擠壓據點。",
+        "## Kaizen 創辦人交棒",
+        "Dimarakis 2027 年 2 月 1 日接替共同創辦人 Daskalakis 任 Kaizen 執行長，後者 4 月 1 日轉董事長。公司從 20 人希臘新創成長為 20 多個市場、估值逾 100 億美元。Dimarakis 任技術長時打造平台，2021 年升營運長，2024 年 6 月任副執行長。",
+        "時機不輕鬆：菲律賓 PAGCOR 牌照開亞洲戰線，但 Kaizen 是最大營運商的巴西因線上博彩臨時禁令不明朗。創辦人此時交棒，要嘛信任梯隊，要嘛需要營運者而非建造者——他兩者皆是。",
+        "## Banijay Gaming 的九十天",
+        "今年最短任期在 Banijay Gaming。Brun 11 月底接任，前任 Jouteau 9 月上任 90 天便雙方同意離開。Brun 兼任 Betclic 執行長，自 2017 年其法國重推便在公司，2026 年 1 月接替創辦人 Béraud，早期任職 FDJ、Kindred。",
+        "一人兼兩職說明重心：Betclic、Tipico、Admiral、JOA 在法、德、奧、葡、波蘭領先，Betclic 是引擎。集中是清晰還是過勞，是 2027 年的問題。椅子換了人，壓力還在。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/features/2026/12/30/biggest-appointments-of-2026/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "This year has not only seen a whole host of regulatory changes, but also plenty at the top of the industry’s biggest businesses. From Flutter Entertainment and Kaizen Gaming, to Aristocrat and Rank Group, SBC News looks at the most high-profile C-suite changes of 2026. Dan Taylor becomes Flutter CEO Dan Taylor’s appointment as Group […]",
+        "首席执行官换人，官方说法多半是“延续”。2026 年博彩业异动却更像回应压力：股价跌、税负重、创始人退居二线，或前任没坐热就走。",
+        "## Flutter 把集团交给 Dan Taylor",
+        "最大的一张椅子在 Flutter。Taylor 10 月 1 日接任集团首席执行官，接替任职逾八年的 Jackson。这是他今年第二次晋升：5 月先任 Flutter 国际 总裁兼首席执行官，当时 FanDuel 首席执行官 Howe 离职、由 Genetski 接任。Taylor 出身 Paddy Power，2020 年进高层管国际业务。",
+        "他接下估值受挫的庞大集团：公布时 Flutter 纽约股价今年跌 67%，旗下虽有 FanDuel、Sky Bet、Paddy Power、Sisal。美国预测市场竞争与英国博彩税上调两面夹击，第四季度是他首个完整季度，全年财报是市场是否重新买单的首场考验。",
+        "## Aristocrat 的接班人、Rank 的财务长",
+        "Aristocrat 走秩序路线。11 月 Guisard 获任市值 385 亿澳元集团候任首席执行官，此前是 EMMA 商务长，待批准后 2027 年 4 月上任，接替任职九年、主导 2024 年 10 亿美元收购 NeoGames 的 Croker。她曾任 Entain 运营长（2025 年 1 月至 2026 年 2 月）及 Kraft Heinz、AB InBev，消费背景适合以内容被评断的供应商。",
+        "Rank 提拔财务长。Harris 7 月正式接任首席执行官，自 1 月代理，O'Reilly 当时任职约八年退休。Harris 2022 年 5 月起任财务长，曾任职 M&S、Foxtons、Laird。任务：2025/26 基础营业利润至少 6,800 万英镑、中期 1 亿英镑，靠 Grosvenor、Mecca、Enracha，同时英国含机台游戏税的税负挤压据点。",
+        "## Kaizen 创始人交棒",
+        "Dimarakis 2027 年 2 月 1 日接替联合创始人 Daskalakis 任 Kaizen 首席执行官，后者 4 月 1 日转董事长。公司从 20 人希腊初创成长为 20 多个市场、估值逾 100 亿美元。Dimarakis 任技术长时打造平台，2021 年升运营长，2024 年 6 月任副首席执行官。",
+        "时机不轻松：菲律宾 PAGCOR 牌照开亚洲战线，但 Kaizen 是最大运营商的巴西因线上博彩临时禁令不明朗。创始人此时交棒，要么信任梯队，要么需要运营者而非建造者——他两者皆是。",
+        "## Banijay Gaming 的九十天",
+        "今年最短任期在 Banijay Gaming。Brun 11 月底接任，前任 Jouteau 9 月上任 90 天便双方同意离开。Brun 兼任 Betclic 首席执行官，自 2017 年其法国重推便在公司，2026 年 1 月接替创始人 Béraud，早期任职 FDJ、Kindred。",
+        "一人兼两职说明重心：Betclic、Tipico、Admiral、JOA 在法、德、奥、葡、波兰领先，Betclic 是引擎。集中是清晰还是过劳，是 2027 年的问题。椅子换人，压力还在。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/features/2026/12/30/biggest-appointments-of-2026/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/7433844/"
   },
   {
     "slug": "mbes-for-weston-stoecker-and-norris-in-new-year-honours",
@@ -875,9 +940,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-30",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/14317218/pexels-photo-14317218.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/13699281/pexels-photo-13699281.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/articles/cre33l4leyvyo",
     "sourceName": "BBC Sport",
@@ -886,8 +951,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "MBEs for Weston, Stoecker and Norris in New Year Honours",
-      "zh-TW": "MBEs for Weston, Stoecker and Norris in New Year Honours",
-      "zh-CN": "MBEs for Weston, Stoecker and Norris in New Year Honours"
+      "zh-TW": "Weston、Stoecker 與 Norris 獲新年榮譽 MBE：冰道與賽道同登榜",
+      "zh-CN": "Weston、Stoecker 与 Norris 获新年荣誉 MBE：冰道与赛道同登榜"
     },
     "kicker": {
       "en": "LATEST",
@@ -895,24 +960,61 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Winter Olympic gold medallists Matt Weston and Tabby Stoecker plus Formula One driver Lando Norris are awarded MBEs in the New Year Honours list.",
-      "zh-TW": "Winter Olympic gold medallists Matt Weston and Tabby Stoecker plus Formula One driver Lando Norris are awarded MBEs in the New Year Honours list.",
-      "zh-CN": "Winter Olympic gold medallists Matt Weston and Tabby Stoecker plus Formula One driver Lando Norris are awarded MBEs in the New Year Honours list."
+      "en": "Skeleton champions Matt Weston and Tabitha Stoecker and Formula 1 title-winner Lando Norris are among the sporting names recognised in the New Year Honours, capping a year of gold medals and a two-point championship.",
+      "zh-TW": "雪車冠軍 Matt Weston、Tabitha Stoecker 與 F1 冠軍 Lando Norris 同列新年榮譽榜，為金牌與兩分險勝的冠軍年畫下句點。",
+      "zh-CN": "雪车冠军 Matt Weston、Tabitha Stoecker 与 F1 冠军 Lando Norris 同列新年荣誉榜，为金牌与两分险胜的冠军年画下句点。"
     },
     "body": {
       "en": [
-        "Winter Olympic gold medallists Matt Weston and Tabby Stoecker plus Formula One driver Lando Norris are awarded MBEs in the New Year Honours list.",
+        "Three athletes, two very different kinds of speed, one honour. Matt Weston and Tabitha Stoecker, who raced headfirst down an ice track to Olympic gold, and Lando Norris, who won a Formula 1 championship by two points, have all been appointed MBEs in the New Year Honours. Their routes there could hardly differ more.",
+        "## Weston: two golds, then a third honour",
+        "Weston and Stoecker won the mixed team skeleton title at the Milano Cortina Winter Olympics in February 2026. Weston had already taken the men's individual gold, becoming the first Briton to win two gold medals at a single Winter Olympics. Only he and Lizzy Yarnold have won multiple Winter Olympic golds for Britain. He also finished third in the BBC Sports Personality of the Year vote.",
+        "The MBE completes a sequence Weston himself finds hard to credit. He has said that when he started in skeleton, he would not have believed he would become a double Olympic champion, finish in the top three of that vote and receive an MBE. It is a fair summary of a sport that rarely puts its athletes on honours lists: skeleton success is measured in hundredths of a second, in a discipline most viewers meet once every four years.",
+        "## Stoecker nearly missed the letter",
+        "Stoecker's year after the gold medal took an unexpectedly public turn. She won the 2026 series of Strictly Come Dancing and is set to appear on Gladiators next year — a move from the ice track to Saturday-night television that few winter athletes manage. She almost missed the honour itself: living temporarily in London, she initially did not see the letter, and only found it when she returned home.",
+        "That detail says something about how honours land. For a team gold medallist whose partner took the individual headlines, the MBE is recognition in her own name, not as half of a pair. The television profile may fade; the letters after her name will not.",
+        "## Norris: a champion preparing to chase again",
+        "Norris receives his MBE for services to motorsport and charity. He won the 2025 Formula 1 drivers' championship by two points from Max Verstappen, becoming the 11th Briton to take the title, as McLaren completed a drivers' and constructors' double for the first time since 1998. He has spoken of his pride in the honour and of wanting an impact beyond racing.",
+        "His timing is unusual: the honour arrives while he prepares to try to regain the title from 2026 champion Kimi Antonelli of Mercedes in 2027. Most sporting MBEs read as a full stop. Norris's reads more like a comma — recognition for a championship already won, with the harder task of winning it back still ahead.",
+        "## A wider sporting list",
+        "The three headline names sit within a broad sporting list. Fara Williams, England women's most-capped footballer with 172 appearances, and cricketer Jonny Bairstow, a 2019 World Cup winner, receive OBEs, as do football figures Clyde Best and Chris Hughton. Cricketer Chris Woakes, who retired in September 2025, is appointed MBE, as are snowboard cross athletes Charlotte Bankes and Huw Nightingale. Dame Sarah Storey, winner of 19 Paralympic gold medals, is made a Dame Grand Cross for services to active transport.",
+        "Together, the list mixes career-closing honours with mid-career ones. Weston and Stoecker are recognised at the peak of a breakthrough year, Norris between title fights, and Storey for work beyond the velodrome. That range is the point of the New Year list at its best: not just medals counted, but what athletes did with the platform the medals gave them.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/articles/cre33l4leyvyo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Winter Olympic gold medallists Matt Weston and Tabby Stoecker plus Formula One driver Lando Norris are awarded MBEs in the New Year Honours list.",
+        "三名運動員、兩種截然不同的速度、同一個榮譽。在冰道上俯衝奪金的 Weston 與 Stoecker，以及以兩分之差拿下 F1 冠軍的 Norris，同獲新年榮譽 MBE。他們登上同一張榜的路，幾乎沒有相似之處。",
+        "## Weston：兩面金牌之後的第三份肯定",
+        "Weston 與 Stoecker 在 2026 年 2 月米蘭科爾蒂納冬奧贏得混合團體雪車金牌；Weston 更早已拿下男子個人金牌，成為首位在單屆冬奧奪兩金的英國人。英國史上只有他與 Lizzy Yarnold 拿過多面冬奧金牌。他也在 BBC 年度體壇風雲人物票選排第三。",
+        "MBE 為這串成就補上最後一筆。Weston 表示，剛接觸雪車時，他不會相信自己能成為雙料奧運冠軍、擠進該票選前三，還獲頒 MBE。雪車的勝負以百分之一秒計，多數觀眾四年才看一次，這樣的運動員很少出現在榮譽榜上。",
+        "## Stoecker 差點錯過通知信",
+        "Stoecker 奪金後的一年走向意想不到的公眾舞台：她贏得 2026 年《Strictly Come Dancing》，明年還將登上《Gladiators》，從冰道走進週六晚間電視，這是少數冬季運動員能做到的轉身。她甚至差點錯過榮譽本身——暫住倫敦期間沒看到通知信，回家才發現。",
+        "這個細節點出榮譽的意義。當搭檔拿下個人項目頭條，MBE 是以她自己的名字給予肯定，而非「其中一半」。電視曝光會淡去，名字後的字母不會。",
+        "## Norris：準備再追冠軍的冠軍",
+        "Norris 因對賽車運動與慈善的貢獻獲 MBE。他以兩分之差擊敗 Verstappen，贏得 2025 年 F1 車手冠軍，成為第 11 位英國 F1 冠軍，McLaren 也自 1998 年以來首度包辦車手與車隊雙冠。他表示對榮譽感到自豪，也希望影響力超越賽道。",
+        "時機很特別：榮譽到來時，他正準備在 2027 年向 2026 年冠軍、Mercedes 的 Kimi Antonelli 奪回王座。多數體育 MBE 像句點，他的更像逗號——肯定已贏得的冠軍，而更難的奪回之戰還在前方。",
+        "## 更廣的體育名單",
+        "三人之外名單同樣豐富：英格蘭女足出賽紀錄保持者（172 場）Fara Williams 與 2019 年世界盃冠軍板球員 Jonny Bairstow 獲 OBE，足球界 Clyde Best、Chris Hughton 亦然；2025 年 9 月退休的板球員 Chris Woakes、雪板障礙追逐選手 Charlotte Bankes 與 Huw Nightingale 獲 MBE；19 面帕運金牌得主 Sarah Storey 則因推廣主動交通獲大十字女爵士勳章。",
+        "這張榜混合了生涯收官與巔峰中途的肯定：Weston 與 Stoecker 在突破之年登頂，Norris 在兩場冠軍戰之間，Storey 則因賽場外的工作受肯定。這正是新年名單最有價值之處——不只數獎牌，也看運動員如何使用獎牌帶來的舞台。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/articles/cre33l4leyvyo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Winter Olympic gold medallists Matt Weston and Tabby Stoecker plus Formula One driver Lando Norris are awarded MBEs in the New Year Honours list.",
+        "三名运动员、两种截然不同的速度、同一个荣誉。在冰道上俯冲夺金的 Weston 与 Stoecker，以及以两分之差拿下 F1 冠军的 Norris，同获新年荣誉 MBE。他们登上同一张榜的路，几乎没有相似之处。",
+        "## Weston：两面金牌之后的第三份肯定",
+        "Weston 与 Stoecker 在 2026 年 2 月米兰科尔蒂纳冬奥赢得混合团体雪车金牌；Weston 更早已拿下男子个人金牌，成为首位在单届冬奥夺两金的英国人。英国史上只有他与 Lizzy Yarnold 拿过多面冬奥金牌。他也在 BBC 年度体坛风云人物票选排第三。",
+        "MBE 为这串成就补上最后一笔。Weston 表示，刚接触雪车时，他不会相信自己能成为双料奥运冠军、挤进该票选前三，还获颁 MBE。雪车的胜负以百分之一秒计，多数观众四年才看一次，这样的运动员很少出现在荣誉榜上。",
+        "## Stoecker 差点错过通知信",
+        "Stoecker 夺金后的一年走向意想不到的公众舞台：她赢得 2026 年《Strictly Come Dancing》，明年还将登上《Gladiators》，从冰道走进周六晚间电视，这是少数冬季运动员能做到的转身。她甚至差点错过荣誉本身——暂住伦敦期间没看到通知信，回家才发现。",
+        "这个细节道出荣誉的意义。当搭档拿下个人项目头条，MBE 是以她自己的名字给予肯定，而非“其中一半”。电视曝光会淡去，名字后的字母不会。",
+        "## Norris：准备再追冠军的冠军",
+        "Norris 因对赛车运动与慈善的贡献获 MBE。他以两分之差击败 Verstappen，赢得 2025 年 F1 车手冠军，成为第 11 位英国 F1 冠军，McLaren 也自 1998 年以来首度包办车手与车队双冠。他表示对荣誉感到自豪，也希望影响力超越赛道。",
+        "时机很特别：荣誉到来时，他正准备在 2027 年向 2026 年冠军、Mercedes 的 Kimi Antonelli 夺回王座。多数体育 MBE 像句点，他的更像逗号——肯定已赢得的冠军，而更难的夺回之战还在前方。",
+        "## 更广的体育名单",
+        "三人之外名单同样丰富：英格兰女足出赛纪录保持者（172 场）Fara Williams 与 2019 年世界杯冠军板球运动员 Jonny Bairstow 获 OBE，足球界 Clyde Best、Chris Hughton 亦然；2025 年 9 月退役的板球运动员 Chris Woakes、雪板障碍追逐选手 Charlotte Bankes 与 Huw Nightingale 获 MBE；19 面残奥金牌得主 Sarah Storey 则因推广主动交通获大十字女爵士勋章。",
+        "这张榜混合了生涯收官与巅峰中途的肯定：Weston 与 Stoecker 在突破之年登顶，Norris 在两场冠军战之间，Storey 则因赛场外的工作受肯定。这正是新年名单最有价值之处——不只数奖牌，也看运动员如何使用奖牌带来的舞台。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/articles/cre33l4leyvyo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/13699281/"
   },
   {
     "slug": "he-s-a-player-i-love-arteta-rules-out-lewis-skelly-move",
@@ -920,9 +1022,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-30",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/24709179/pexels-photo-24709179.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/35324577/pexels-photo-35324577.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cx4gg2mj93lvo",
     "sourceName": "BBC Sport",
@@ -931,8 +1033,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "'He's a player I love' - Arteta rules out Lewis-Skelly move",
-      "zh-TW": "'He's a player I love' - Arteta rules out Lewis-Skelly move",
-      "zh-CN": "'He's a player I love' - Arteta rules out Lewis-Skelly move"
+      "zh-CN": "“他是我很喜欢的球员”阿尔特塔排除刘易斯-斯凯利一月离队",
+      "zh-TW": "「他是我很喜歡的球員」阿爾特塔排除路易斯-斯凱利一月離隊"
     },
     "kicker": {
       "en": "LATEST",
@@ -940,24 +1042,52 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Mikel Arteta says leaving Myles Lewis-Skelly out of the Arsenal matchday squad has been \"extremely painful\" - but he is still a player he \"loves\".",
-      "zh-TW": "Mikel Arteta says leaving Myles Lewis-Skelly out of the Arsenal matchday squad has been \"extremely painful\" - but he is still a player he \"loves\".",
-      "zh-CN": "Mikel Arteta says leaving Myles Lewis-Skelly out of the Arsenal matchday squad has been \"extremely painful\" - but he is still a player he \"loves\"."
+      "en": "Arsenal fans chanted Myles Lewis-Skelly's name at Fulham while he sat out another matchday squad. Mikel Arteta calls leaving him out extremely painful, rules out a January move, and promises a massive contribution is coming.",
+      "zh-CN": "刘易斯-斯凯利在富勒姆一战再次无缘大名单，看台上却响起他的名字。阿尔特塔坦言把他排除在外“极其痛苦”，排除一月离队，并承诺他将迎来重要贡献。",
+      "zh-TW": "路易斯-斯凱利在富勒姆一戰再次無緣大名單，看台上卻響起他的名字。阿爾特塔坦言把他排除在外「極其痛苦」，排除一月離隊，並承諾他將迎來重要貢獻。"
     },
     "body": {
       "en": [
-        "Mikel Arteta says leaving Myles Lewis-Skelly out of the Arsenal matchday squad has been \"extremely painful\" - but he is still a player he \"loves\".",
+        "The loudest support Myles Lewis-Skelly received this week came from people who cannot pick him. Arsenal fans chanted his name during Wednesday's 2-1 win at Fulham, a match for which the 20-year-old had not even made the squad. It was a chant with a question inside it, and Mikel Arteta heard both parts: he loved the support, fans should criticise him rather than the player, and Lewis-Skelly is a player he loves. Then he ruled out a January move for someone who lately barely plays.",
+        "## One minute since Madrid",
+        "The numbers behind the chant are stark. Lewis-Skelly has played one minute since being substituted at half-time in the 4-2 Champions League defeat by Real Madrid on 9 December: a stoppage-time cameo against Bournemouth on 13 December. Since then he has been omitted against Manchester United, Crystal Palace and Fulham. Cristhian Mosquera has also missed the last three squads, and the pair share a striking history: both started last season's Champions League final, lost to Paris Saint-Germain on penalties. From a European final to outside the 20 within months is not gentle rotation. It is the sharp end of a squad deep enough to leave finalists at home.",
+        "That depth is the paradox Arteta must now manage in public. Arsenal head into 2027 six points clear of Manchester City, exactly the position a deep squad is meant to buy. But every matchday place that protects a title run also takes minutes from a Hale End graduate and England international who plays in midfield or at left-back. Success and sentiment pull opposite ways, and the Fulham chant showed which one supporters fear losing.",
+        "## Loved, rated — and still left out",
+        "Arteta's defence was unusually personal. Leaving Lewis-Skelly out is extremely painful, he said; the youngster has done nothing wrong, the issue is competition and squad profile, and responsibility sits more with the manager. He praised the player's attitude, said he was grateful for it, and insisted he will play, will be involved, and has a massive contribution coming. It is about as strong an endorsement as a manager can give someone he keeps not selecting.",
+        "Which is why it needs minutes behind it. Praise protects a player's standing in the dressing room and the stands, but not his development, England place or market. Lewis-Skelly has felt that squeeze already: he dropped out of England favour before returning, and played in November's 3-2 Nations League win over Spain. A 20-year-old international outside his club squad is living on borrowed momentum, however warm the words.",
+        "## The homegrown asset Arsenal may not keep forever",
+        "A longer shadow hangs over this than one month's team sheets. Lewis-Skelly was linked with Manchester United and Chelsea in the summer, and chief executive Richard Garlick has hinted Arsenal could cash in on a homegrown player in the summer if the right opportunity arose. That is modern squad arithmetic: academy graduates are both a club's soul and its cleanest profit. Ruling out a January move settles the immediate question, not what Lewis-Skelly is to this Arsenal — a future starter being protected, or an asset being kept warm.",
+        "For now, the promise is involvement and a massive contribution to come, and the Fulham chant suggested supporters are ready to believe it. The test is simpler than the rhetoric: is the player Arteta loves in the next squad, and when a tight match needs changing, does he get more than a minute to change it?",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/cx4gg2mj93lvo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Mikel Arteta says leaving Myles Lewis-Skelly out of the Arsenal matchday squad has been \"extremely painful\" - but he is still a player he \"loves\".",
+        "路易斯-斯凱利這週得到最響亮的支持，來自一群無權決定他上場的人。週三阿森納2比1擊敗富勒姆的比賽中，看台上的球迷高喊他的名字，而這名20歲小將甚至沒有進入比賽大名單。那陣歌聲裡藏著一個問題，阿爾特塔兩部分都聽見了。他說他喜歡這樣的支持，球迷要批評就批評他、不要針對球員，還說路易斯-斯凱利是他很喜歡的球員。然後，他排除了這名近期幾乎踢不上球的年輕人在1月離隊的可能。",
+        "## 自馬德里之夜後，只踢了1分鐘",
+        "歌聲背後的數字相當刺眼。12月9日歐冠2比4不敵皇家馬德里的比賽中，路易斯-斯凱利半場被換下；從那之後，他只在12月13日對伯恩茅斯時於傷停補時階段替補登場，累計1分鐘。接下來對曼聯、水晶宮與富勒姆，他連大名單都進不了。被冷落的不只他一人：莫斯克拉同樣連續三場無緣名單，而兩人有一段醒目的共同經歷——他們都是上季歐冠決賽的先發球員，那場決賽阿森納在點球大戰輸給巴黎聖日耳曼。幾個月內從歐洲決賽先發變成大名單外的人，這不是溫和的輪換，而是陣容深度堆到連決賽球員都能留在家裡的直接結果。",
+        "這份深度，正是阿爾特塔現在必須公開處理的矛盾。阿森納帶著領先曼城6分的優勢進入2027年，這正是深厚陣容理應買到的位置；但大名單裡每一個保護爭冠之路的名額，也同時從一名黑爾恩德青訓出身、能踢中場與左後衛的英格蘭國腳身上，拿走他的出場時間。成績與情感正往相反方向拉扯，而富勒姆客場看台上的球迷，已經表明他們擔心的是哪一邊。",
+        "## 被喜歡、被肯定——然後繼續缺席",
+        "阿爾特塔對這名球員的維護，帶著少見的個人情感。他說，把路易斯-斯凱利排除在名單外「極其痛苦」；年輕人沒有做錯任何事，問題在於競爭與陣容結構，責任更多在他這個主帥身上。他稱讚路易斯-斯凱利的態度，說自己心懷感謝，並強調球員會上場、會參與其中，而且即將迎來「巨大的貢獻」。對於一名自己不斷不選用的球員，這幾乎是主帥能給出的最強公開背書。",
+        "正因如此，這份背書需要出場時間來兌現。讚美能保護球員在更衣室與看台上的地位，卻保護不了他的成長、他的英格蘭國家隊位置，以及他的市場價值。路易斯-斯凱利已經感受過這種擠壓：他一度跌出英格蘭隊的青睞，之後才重新入選，並在11月3比2擊敗西班牙的歐洲國家聯賽中出場。一名20歲國腳若連俱樂部大名單都進不了，無論身邊的話說得多溫暖，他靠的都是正在消耗的勢頭。",
+        "## 青訓資產，阿森納未必永遠留得住",
+        "這件事的陰影，比一個月的名單更長。去年夏天，路易斯-斯凱利曾與曼聯、切爾西傳出聯繫；執行長加利克也曾暗示，若出現合適機會，阿森納可能在夏天出售一名青訓球員套現。這是現代陣容經營的冰冷算術：青訓畢業生既是俱樂部的靈魂，也是最乾淨的利潤來源。阿爾特塔排除1月離隊，解決了眼前的問題，卻沒有回答路易斯-斯凱利對這支阿森納究竟是什麼——是被保護的未來先發，還是被保溫的資產。",
+        "目前擺在桌上的承諾，是參與機會與即將到來的巨大貢獻。富勒姆的歌聲顯示，球迷準備好相信這句話。而檢驗方式比言辭簡單得多：下一份大名單公布時，這名阿爾特塔口中喜歡的球員在不在裡面？下一場僵持的比賽需要改變時，他得到的，會不會不只1分鐘？",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cx4gg2mj93lvo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Mikel Arteta says leaving Myles Lewis-Skelly out of the Arsenal matchday squad has been \"extremely painful\" - but he is still a player he \"loves\".",
+        "刘易斯-斯凯利这周得到最响亮的支持，来自一群无权决定他上场的人。周三阿森纳2比1击败富勒姆的比赛中，看台上的球迷高喊他的名字，而这名20岁小将甚至没有进入比赛大名单。那阵歌声里藏着一个问题，阿尔特塔两部分都听见了。他说他喜欢这样的支持，球迷要批评就批评他、不要针对球员，还说刘易斯-斯凯利是他很喜欢的球员。然后，他排除了这名近期几乎踢不上球的年轻人在1月离队的可能。",
+        "## 自马德里之夜后，只踢了1分钟",
+        "歌声背后的数字相当刺眼。12月9日欧冠2比4不敌皇家马德里的比赛中，刘易斯-斯凯利半场被换下；从那之后，他只在12月13日对伯恩茅斯时于伤停补时阶段替补登场，累计1分钟。接下来对曼联、水晶宫与富勒姆，他连大名单都进不了。被冷落的不只他一人：莫斯克拉同样连续三场无缘名单，而两人有一段醒目的共同经历——他们都是上季欧冠决赛的首发球员，那场决赛阿森纳在点球大战输给巴黎圣日耳曼。几个月内从欧洲决赛首发变成大名单外的人，这不是温和的轮换，而是阵容深度堆到连决赛球员都能留在家里的直接结果。",
+        "这份深度，正是阿尔特塔现在必须公开处理的矛盾。阿森纳带着领先曼城6分的优势进入2027年，这正是深厚阵容理应买到的位置；但大名单里每一个保护争冠之路的名额，也同时从一名黑尔恩德青训出身、能踢中场与左后卫的英格兰国脚身上，拿走他的出场时间。成绩与情感正往相反方向拉扯，而富勒姆客场看台上的球迷，已经表明他们担心的是哪一边。",
+        "## 被喜欢、被肯定——然后继续缺席",
+        "阿尔特塔对这名球员的维护，带着少见的个人情感。他说，把刘易斯-斯凯利排除在名单外“极其痛苦”；年轻人没有做错任何事，问题在于竞争与阵容结构，责任更多在他这个主帅身上。他称赞刘易斯-斯凯利的态度，说自己心怀感谢，并强调球员会上场、会参与其中，而且即将迎来“巨大的贡献”。对于一名自己不断不选用的球员，这几乎是主帅能给出的最强公开背书。",
+        "正因如此，这份背书需要出场时间来兑现。赞美能保护球员在更衣室与看台上的地位，却保护不了他的成长、他的英格兰国家队位置，以及他的市场价值。刘易斯-斯凯利已经感受过这种挤压：他一度跌出英格兰队的青睐，之后才重新入选，并在11月3比2击败西班牙的欧洲国家联赛中出场。一名20岁国脚若连俱乐部大名单都进不了，无论身边的话说得多温暖，他靠的都是正在消耗的势头。",
+        "## 青训资产，阿森纳未必永远留得住",
+        "这件事的阴影，比一个月的名单更长。去年夏天，刘易斯-斯凯利曾与曼联、切尔西传出联系；首席执行官加利克也曾暗示，若出现合适机会，阿森纳可能在夏天出售一名青训球员套现。这是现代阵容经营的冰冷算术：青训毕业生既是俱乐部的灵魂，也是最干净的利润来源。阿尔特塔排除1月离队，解决了眼前的问题，却没有回答刘易斯-斯凯利对这支阿森纳究竟是什么——是被保护的未来首发，还是被保温的资产。",
+        "目前摆在桌上的承诺，是参与机会与即将到来的巨大贡献。富勒姆的歌声显示，球迷准备好相信这句话。而检验方式比言辞简单得多：下一份大名单公布时，这名阿尔特塔口中喜欢的球员在不在里面？下一场僵持的比赛需要改变时，他得到的，会不会不只1分钟？",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cx4gg2mj93lvo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/35324577/"
   },
   {
     "slug": "martha-brincat-mga-good-regulation-is-not-necessarily-more-regulatio",
@@ -965,9 +1095,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-30",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/17408748/pexels-photo-17408748.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/8386434/pexels-photo-8386434.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://focusgn.com/martha-brincat-mga-gaming-outlook",
     "sourceName": "Focus Gaming News",
@@ -975,9 +1105,9 @@ window.ARTICLES_DATA = [
       "online-casino"
     ],
     "title": {
-      "en": "Martha Brincat, MGA: “Good regulation is not necessarily more regulation”",
-      "zh-TW": "Martha Brincat, MGA: “Good regulation is not necessarily more regulation”",
-      "zh-CN": "Martha Brincat, MGA: “Good regulation is not necessarily more regulation”"
+      "en": "Martha Brincat, MGA: \"Good regulation is not necessarily more regulation\"",
+      "zh-TW": "MGA 法規長 Brincat：好的監管不等於更多的監管",
+      "zh-CN": "MGA 法规长 Brincat：好的监管不等于更多的监管"
     },
     "kicker": {
       "en": "LATEST",
@@ -985,24 +1115,49 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "The Malta Gaming Authority’s Chief Regulatory Officer reviews a year shaped by AI and prediction markets, and explains what the EU’s new anti-money laundering framework will mean for operators in 2027. Key takeaways: Martha Brincat, chief regulatory officer...",
-      "zh-TW": "The Malta Gaming Authority’s Chief Regulatory Officer reviews a year shaped by AI and prediction markets, and explains what the EU’s new anti-money laundering framework will mean for operators in 2027. Key takeaways: Martha Brincat, chief regulatory officer...",
-      "zh-CN": "The Malta Gaming Authority’s Chief Regulatory Officer reviews a year shaped by AI and prediction markets, and explains what the EU’s new anti-money laundering framework will mean for operators in 2027. Key takeaways: Martha Brincat, chief regulatory officer..."
+      "en": "Malta's chief regulatory officer on fragmented rulebooks, AI accountability, prediction markets and the July 2027 AML deadline — and why simplifying rules need not mean weakening safeguards.",
+      "zh-TW": "馬爾他博弈管理局法規長談跨國法規碎片化、AI 問責、預測市場與 2027 年 7 月反洗錢新規上路：簡化規定，不必以削弱保障為代價。",
+      "zh-CN": "马耳他博弈管理局法规长谈跨国法规碎片化、AI 问责、预测市场与 2027 年 7 月反洗钱新规上路：简化规定，不必以削弱保障为代价。"
     },
     "body": {
       "en": [
-        "The Malta Gaming Authority’s Chief Regulatory Officer reviews a year shaped by AI and prediction markets, and explains what the EU’s new anti-money laundering framework will mean for operators in 2027. Key takeaways: Martha Brincat, chief regulatory officer at the Malta Gaming Authority (MGA), said the biggest challenge in 2026 was navigating an increasingly fragmented...",
+        "\"Good regulation is not necessarily more regulation.\" Martha Brincat, chief regulatory officer at the Malta Gaming Authority (MGA), offers that line as a test for the year ahead rather than a slogan. Behind it sits a 2026 in which operators answered to fragmented rulebooks across markets, while artificial intelligence and prediction markets forced regulators to decide what existing licences already cover. Her answers return to one instinct: clearer rules, applied proportionately, safeguards intact.",
+        "## What made 2026 hard to regulate — and why isn't more regulation the answer?",
+        "Brincat names the fragmented international regulatory landscape as the biggest challenge of 2026. A multi-market operator no longer answers to one rulebook but to several, each with its own expectations, while unregulated gambling keeps pulling attention back to consumer protection and whether oversight is actually effective. No single authority can solve that alone, she argues: player-protection and anti-money-laundering risks cross borders, so cooperation and alignment between regulators matter as much as any domestic rule change. Good regulation, in her framing, is clear, proportionate and effective. That means revisiting existing requirements and simplifying them where they add burden without adding protection, without weakening safeguards in the process. A predictable environment for operators and high standards for players are not competing goals; predictability is what makes high standards enforceable, because firms can plan compliance instead of guessing at shifting expectations.",
+        "## Who stays accountable when AI flags a player?",
+        "Artificial intelligence, alongside prediction markets, defined much of 2026 in Brincat's account. AI can improve efficiency, sharpen player protection and detect risk earlier, but it raises hard questions about accountability, transparency and human oversight: when a model flags a customer, or clears one, someone still has to answer for that decision. Malta's response so far is guidance rather than a new rulebook — a voluntary AI Gaming Charter developed with the Malta Digital Innovation Authority, giving the sector gaming-specific direction. The charter approach fits her wider philosophy: set expectations early, in language the industry can actually apply, instead of waiting for a failure and then legislating in haste.",
+        "## Do prediction markets need a new licence category in Malta?",
+        "Not necessarily, she argues. How prediction markets should be classified is still debated internationally, but Malta's framework is game-neutral and technology-neutral, and certain products already fit within existing licence categories. The MGA's focus is therefore on understanding the products, assessing their risks and issuing additional guidance where needed, rather than writing fresh rules product by product. It is the same instinct as the AI charter: supervise the risk in front of you before legislating for the label. For operators watching other jurisdictions argue over definitions, Malta is signalling that the first question is not what a product is called, but what risks it creates for players and for market integrity.",
+        "## What changes when the EU AML Regulation applies in July 2027?",
+        "The fixed date on the calendar is July 2027, when the EU AML Regulation becomes applicable, with AMLA working for consistency across member states. For gaming operators it touches customer due diligence, risk management and day-to-day compliance. Brincat welcomes standardisation, but warns against a one-size-fits-all approach that ignores gaming's specific characteristics and risks; a casino floor and an online sportsbook do not generate identical money-laundering exposure, and rules that pretend otherwise tend to miss the real risk. The MGA is engaging with the Financial Intelligence Analysis Unit and consulting operators so the transition is supported and proportionate. Innovation, in her closing formulation, should be tested under supervision — and consumer protection and market integrity should never be treated as secondary. That, ultimately, is what \"not necessarily more\" means in practice: fewer, clearer obligations, enforced where the risk actually sits.",
         "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/martha-brincat-mga-gaming-outlook\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
       ],
       "zh-TW": [
-        "The Malta Gaming Authority’s Chief Regulatory Officer reviews a year shaped by AI and prediction markets, and explains what the EU’s new anti-money laundering framework will mean for operators in 2027. Key takeaways: Martha Brincat, chief regulatory officer at the Malta Gaming Authority (MGA), said the biggest challenge in 2026 was navigating an increasingly fragmented...",
+        "「好的監管，不必然是更多的監管。」馬爾他博弈管理局（MGA）法規長 Martha Brincat 把這句話當成迎接新一年的檢驗標準，而不是口號。回望 2026 年，跨市場營運的業者面對的是各國碎片化的法規，人工智慧與預測市場又逼著各地監管者回答同一個問題：現有牌照到底涵蓋了什麼、又漏了什麼。她的答案始終回到同一個方向——規則要更清楚、執行要合乎比例，而保障玩家的底線不能退。",
+        "## 2026 年最難管的是什麼？為什麼答案不是加更多規定？",
+        "Brincat 認為，2026 年最大的挑戰是國際監管版圖的碎片化。跨多個市場的業者不再只面對一套規則，而是好幾套各有期待的制度；與此同時，未受監管的博弈持續把焦點拉回消費者保護，以及監管到底有沒有效。她直言，這不是任何單一機關能獨自解決的問題：玩家保護與防制洗錢的風險都會跨越國界，監管者之間的合作與對齊，和國內修法同等重要。在她的定義裡，好的監管是清楚、合乎比例且有效的——也就是回頭檢視既有要求，把只增加負擔、卻沒有增加保護的規定簡化掉，但簡化不能以削弱保障為代價。給業者可預期的環境，與維持高標準，兩者並不衝突；正因為可預期，高標準才執行得下去，業者能規劃合規，而不是猜測監管的下一步。",
+        "## 當 AI 標記了一名玩家，誰來負責？",
+        "在 Brincat 看來，人工智慧與預測市場是定義 2026 年的兩大主題。AI 能提升效率、強化玩家保護、更早偵測風險，但也帶來問責、透明度與人工監督的難題：當模型標記一名客戶、或放行一名客戶時，總得有人為那個決定負責。馬爾他目前的回應是先給指引、而不是先寫新法——MGA 與馬爾他數位創新局共同推出自願性的 AI 博弈憲章，為產業提供專為博弈情境設計的方向。這種做法呼應她的一貫哲學：及早把期待講清楚，用業者真正能落實的語言，而不是等出事之後再倉促立法。",
+        "## 預測市場在馬爾他需要一張新的牌照類別嗎？",
+        "她認為不必然。預測市場該如何分類，國際間仍在爭論，但馬爾他的框架對遊戲類型與技術都保持中立，某些產品其實已經落在既有牌照類別之內。因此 MGA 的重點是先理解產品、評估風險，必要時再發布補充指引，而不是為每一種新產品量身訂做一套新規則。這與 AI 憲章是同一個邏輯：先監管眼前真實存在的風險，再談要不要為標籤立法。對看著其他司法管轄區爭論定義的業者來說，馬爾他傳遞的訊號很清楚——第一個問題不是產品叫什麼名字，而是它對玩家與市場誠信帶來什麼風險。",
+        "## 2027 年 7 月歐盟反洗錢新規上路，會改變什麼？",
+        "行事曆上已有一個確定日期：2027 年 7 月，歐盟《反洗錢條例》正式適用，歐盟反洗錢局（AMLA）將推動各會員國做法一致。對博弈業者而言，這牽動客戶盡職調查、風險管理與日常合規。Brincat 歡迎標準化，但提醒不能一體適用、忽略博弈產業自身的特性與風險；實體賭場與線上體育博彩的洗錢曝險並不相同，假裝兩者一樣的規則，往往反而漏掉真正的風險。MGA 正與金融情報分析單位保持溝通，也向業者諮詢，目標是讓轉換過程有支援、合乎比例。她的結語是：創新應該在監管之下測試，而消費者保護與市場誠信永遠不該被當成次要事項。所謂「不必然更多」，就是義務更少、更清楚，執行在風險所在之處。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/martha-brincat-mga-gaming-outlook\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "The Malta Gaming Authority’s Chief Regulatory Officer reviews a year shaped by AI and prediction markets, and explains what the EU’s new anti-money laundering framework will mean for operators in 2027. Key takeaways: Martha Brincat, chief regulatory officer at the Malta Gaming Authority (MGA), said the biggest challenge in 2026 was navigating an increasingly fragmented...",
+        "“好的监管，不必然是更多的监管。”马耳他博弈管理局（MGA）法规长 Martha Brincat 把这句话当成迎接新一年的检验标准，而不是口号。回望 2026 年，跨市场运营的业者面对的是各国碎片化的法规，人工智能与预测市场又逼着各地监管者回答同一个问题：现有牌照到底涵盖了什么、又漏了什么。她的答案始终回到同一个方向——规则要更清楚、执行要合乎比例，而保障玩家的底线不能退。",
+        "## 2026 年最难管的是什么？为什么答案不是加更多规定？",
+        "Brincat 认为，2026 年最大的挑战是国际监管版图的碎片化。跨多个市场的业者不再只面对一套规则，而是好几套各有期待的制度；与此同时，未受监管的博弈持续把焦点拉回消费者保护，以及监管到底有没有效。她直言，这不是任何单一机关能独自解决的问题：玩家保护与防制洗钱的风险都会跨越国界，监管者之间的合作与对齐，和国内修法同等重要。在她的定义里，好的监管是清楚、合乎比例且有效的——也就是回头检视既有要求，把只增加负担、却没有增加保护的规定简化掉，但简化不能以削弱保障为代价。给业者可预期的环境，与维持高标准，两者并不冲突；正因为可预期，高标准才执行得下去，业者能规划合规，而不是猜测监管的下一步。",
+        "## 当 AI 标记了一名玩家，谁来负责？",
+        "在 Brincat 看来，人工智能与预测市场是定义 2026 年的两大主题。AI 能提升效率、强化玩家保护、更早侦测风险，但也带来问责、透明度与人工监督的难题：当模型标记一名客户、或放行一名客户时，总得有人为那个决定负责。马耳他目前的回应是先给指引、而不是先写新法——MGA 与马耳他数字创新局共同推出自愿性的 AI 博弈宪章，为产业提供专为博弈情境设计的方向。这种做法呼应她的一贯哲学：及早把期待讲清楚，用业者真正能落实的语言，而不是等出事之后再仓促立法。",
+        "## 预测市场在马耳他需要一张新的牌照类别吗？",
+        "她认为不必然。预测市场该如何分类，国际间仍在争论，但马耳他的框架对游戏类型与技术都保持中立，某些产品其实已经落在既有牌照类别之内。因此 MGA 的重点是先理解产品、评估风险，必要时再发布补充指引，而不是为每一种新产品量身订做一套新规则。这与 AI 宪章是同一个逻辑：先监管眼前真实存在的风险，再谈要不要为标签立法。对看着其他司法管辖区争论定义的业者来说，马耳他传递的信号很清楚——第一个问题不是产品叫什么名字，而是它对玩家与市场诚信带来什么风险。",
+        "## 2027 年 7 月欧盟反洗钱新规上路，会改变什么？",
+        "行事历上已有一个确定日期：2027 年 7 月，欧盟《反洗钱条例》正式适用，欧盟反洗钱局（AMLA）将推动各成员国做法一致。对博弈业者而言，这牵动客户尽职调查、风险管理与日常合规。Brincat 欢迎标准化，但提醒不能一体适用、忽略博弈产业自身的特性与风险；实体赌场与在线体育博彩的洗钱曝险并不相同，假装两者一样的规则，往往反而漏掉真正的风险。MGA 正与金融情报分析单位保持沟通，也向业者咨询，目标是让转换过程有支持、合乎比例。她的结语是：创新应该在监管之下测试，而消费者保护与市场诚信永远不该被当成次要事项。所谓“不必然更多”，就是义务更少、更清楚，执行在风险所在之处。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/martha-brincat-mga-gaming-outlook\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/8386434/"
   },
   {
     "slug": "from-a-party-with-busta-rhymes-to-formula-1-how-did-melbet-partners-",
@@ -1010,9 +1165,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-30",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/5900186/pexels-photo-5900186.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/29817508/pexels-photo-29817508.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://focusgn.com/from-a-party-with-busta-rhymes-to-formula-1-how-did-melbet-partners-affiliates-anniversary-year-go",
     "sourceName": "Focus Gaming News",
@@ -1020,9 +1175,9 @@ window.ARTICLES_DATA = [
       "online-casino"
     ],
     "title": {
-      "en": "From a party with Busta Rhymes to Formula 1: how did MelBet Partners & Affiliates’ anniversary year go?",
-      "zh-TW": "From a party with Busta Rhymes to Formula 1: how did MelBet Partners & Affiliates’ anniversary year go?",
-      "zh-CN": "From a party with Busta Rhymes to Formula 1: how did MelBet Partners & Affiliates’ anniversary year go?"
+      "en": "From a party with Busta Rhymes to Formula 1: how did MelBet Partners & Affiliates' anniversary year go?",
+      "zh-TW": "從 Busta Rhymes 派對到 F1：MelBet 合作夥伴計畫的週年年做了什麼",
+      "zh-CN": "从 Busta Rhymes 派对到 F1：MelBet 合作伙伴计划的周年年做了什么"
     },
     "kicker": {
       "en": "LATEST",
@@ -1030,24 +1185,64 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "A year ago, MelBet Partners & Affiliates promised to celebrate MelBet’s 15th anniversary with its partners all year long. Back then, no one could have imagined how much would happen over the next 12 months. 2026 is coming to an end, so let’s take stock. Did...",
-      "zh-TW": "A year ago, MelBet Partners & Affiliates promised to celebrate MelBet’s 15th anniversary with its partners all year long. Back then, no one could have imagined how much would happen over the next 12 months. 2026 is coming to an end, so let’s take stock. Did...",
-      "zh-CN": "A year ago, MelBet Partners & Affiliates promised to celebrate MelBet’s 15th anniversary with its partners all year long. Back then, no one could have imagined how much would happen over the next 12 months. 2026 is coming to an end, so let’s take stock. Did..."
+      "en": "MelBet marked 15 years in 2026 with a partner-programme campaign built around experiences — a Turin stadium, an Abu Dhabi Grand Prix weekend and a livestreamed final. It is a case study in how affiliate marketing now sells belonging as much as commission.",
+      "zh-TW": "MelBet 2026 年迎來 15 週年，其合作夥伴計畫以體驗為主軸：杜林球場、阿布達比大獎賽週末與直播決賽。這是聯盟行銷如何販售歸屬感、而不只是佣金的案例。",
+      "zh-CN": "MelBet 2026 年迎来 15 周年，其合作伙伴计划以体验为主轴：都灵球场、阿布扎比大奖赛周末与直播决赛。这是联盟营销如何贩售归属感、而不只是佣金的案例。"
     },
     "body": {
       "en": [
-        "A year ago, MelBet Partners & Affiliates promised to celebrate MelBet’s 15th anniversary with its partners all year long. Back then, no one could have imagined how much would happen over the next 12 months. 2026 is coming to an end, so let’s take stock. Did the MelBet Partners & Affiliates team live up to...",
+        "A private party, a drone show and a rapper: that was how MelBet chose to open its 15th anniversary year. The operator, founded in 2011, used 2026 less as a birthday than as a marketing platform for MelBet Partners & Affiliates, its affiliate programme. Read neutrally, it shows how partner programmes now compete: not only on commission, but on experiences affiliates cannot buy.",
+        "## February: a party launches a nine-month contest",
+        "The campaign began on 12 February with a private party featuring Busta Rhymes and a drone show, where the company launched Beyond Limits, a contest running for nine months across three stages. Entry was open regardless of an affiliate's geography or team size — a deliberate signal to smaller partners that the prizes were not reserved for the largest traffic sources.",
+        "## Stage one: Turin, and a stadium to play in",
+        "The first stage, the Juventus Experience, took 30 winners to Turin for a museum visit, a ride on the team bus, personalised jerseys and a match played at Allianz Stadium. The choice was not random: MelBet is an official regional partner of Juventus for the Middle East, North Africa and Africa, a deal the company renewed. For affiliates, the message linked the partner programme directly to a sponsorship asset they could touch, rather than a logo on a shirt.",
+        "## Stage two: Abu Dhabi under lights",
+        "The second stage moved to Formula 1. Thirty winners attended the Abu Dhabi Grand Prix from 4 to 6 December, watching qualifying and the season finale from a VIP lounge at Yas Marina. If Turin sold football heritage, Abu Dhabi sold glamour and scarcity — a finale weekend is the one date in the calendar that needs no explanation to an international affiliate base.",
+        "## The final: a quiz, a draw and three headline prizes",
+        "The third stage was a livestreamed grand final built around a quiz and prizes. A separate draw was open to partners holding at least 500 MelCoins, the programme's internal currency. Three overall winners took the headline prizes: a Porsche Taycan, a private jet experience and a Ducati Panigale V2 motorcycle. The structure is worth noting: a points threshold kept the draw tied to activity within the programme, not just to showing up.",
+        "## The conference circuit, Barcelona to Bangkok",
+        "Between the set pieces, the company worked the affiliate conference circuit — around eleven events, from iGB Affiliate in Barcelona and SiGMA Eurasia and Affiliate World Global in Dubai, through SiGMA Africa in Cape Town, BiS SiGMA South America in São Paulo, MAC in Yerevan, iGB L!VE in London, Affiliate World Europe in Budapest, SBC Summit in Lisbon and SiGMA World in Rome, to Affiliate World Asia in Bangkok. The stated focus was Tier 2 and Tier 3 markets, and chief marketing officer Anastasiia Shcherbyna gave six presentations across the year.",
+        "There were side projects too: a collaboration with mixed martial artist Kamaru Usman, including training sessions with Rashad Evans and Henry Cejudo; a private FIFA tournament in Warsaw; and NECTAR, a social initiative supporting beekeepers and biodiversity in Côte d'Ivoire. The company also says it collected nine industry awards during the year, including affiliate company and programme of the year honours.",
+        "## What the year actually demonstrates",
+        "Strip away the staging and the strategy is plain. Affiliate retention used to rest on revenue share and payment speed. Programmes like this one add status, travel and community — assets that are harder for a rival to match with a slightly better rate, and that bind partners to one operator's ecosystem, down to its internal points. Whether that loyalty survives a better offer elsewhere is the open question. As a demonstration of where partner marketing has moved, it was thorough.",
         "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/from-a-party-with-busta-rhymes-to-formula-1-how-did-melbet-partners-affiliates-anniversary-year-go\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
       ],
       "zh-TW": [
-        "A year ago, MelBet Partners & Affiliates promised to celebrate MelBet’s 15th anniversary with its partners all year long. Back then, no one could have imagined how much would happen over the next 12 months. 2026 is coming to an end, so let’s take stock. Did the MelBet Partners & Affiliates team live up to...",
+        "私人派對、無人機秀、一位饒舌歌手——這是 MelBet 為 15 週年揭幕的方式。這家 2011 年成立的營運商，把 2026 年當作其聯盟計畫 MelBet Partners & Affiliates 的行銷平台，而不只是生日。中立地看，計畫如今競爭的不只是佣金，還有夥伴買不到的體驗。",
+        "## 2 月：派對啟動九個月競賽",
+        "活動 2 月 12 日以 Busta Rhymes 演出的私人派對與無人機秀開場，公司同時推出為期九個月、三個階段的 Beyond Limits 競賽。參賽不限地區與團隊規模——刻意向小型夥伴傳達：獎品不是只留給最大流量來源。",
+        "## 第一站：杜林，進球場踢一場",
+        "第一階段 Juventus Experience 帶 30 名贏家到杜林：參觀博物館、搭球隊巴士、獲個人化球衣，並在安聯球場踢一場比賽。選址並非隨機：MelBet 是 Juventus 在中東、北非與非洲的官方區域合作夥伴，合約並已續簽。對夥伴而言，這把計畫直接連結到能親身觸及的贊助資產，而非球衣上的一個標誌。",
+        "## 第二站：阿布達比的燈光下",
+        "第二階段轉向 F1。30 名贏家於 12 月 4 至 6 日出席阿布達比大獎賽，在亞斯碼頭的 VIP 包廂看排位賽與賽季最終戰。若杜林賣的是足球底蘊，阿布達比賣的是魅力與稀缺——最終戰週末，是國際夥伴無需解釋的日期。",
+        "## 決賽：問答、抽獎與三項大獎",
+        "第三階段是直播的總決賽，以問答與獎品為主；另一項抽獎開放給持有至少 500 MelCoins（計畫內部點數）的夥伴。三名總贏家抱走大獎：Porsche Taycan、私人飛機體驗與 Ducati Panigale V2 電單車。結構值得注意：點數門檻讓抽獎綁定計畫內的實際活動，而非僅僅到場。",
+        "## 會議巡迴：巴塞隆納到曼谷",
+        "大型活動之間，公司跑遍聯盟會議巡迴，約 11 場：巴塞隆納 iGB Affiliate、杜拜 SiGMA Eurasia 與 Affiliate World Global、開普敦 SiGMA Africa、聖保羅 BiS SiGMA South America、葉里溫 MAC、倫敦 iGB L!VE、布達佩斯 Affiliate World Europe、里斯本 SBC Summit、羅馬 SiGMA World，直到曼谷 Affiliate World Asia。公司稱重點放在二、三線市場，行銷長 Anastasiia Shcherbyna 全年做了六場演講。",
+        "另有支線項目：與綜合格鬥選手 Kamaru Usman 合作，包括與 Rashad Evans、Henry Cejudo 的訓練；華沙一場私人 FIFA 電競賽；以及支持象牙海岸養蜂人與生物多樣性的社會倡議 NECTAR。公司並表示全年獲得九項業界獎項，包括年度聯盟公司與年度計畫等榮譽。",
+        "## 這一年真正說明了什麼",
+        "去掉舞台效果，策略很清楚。聯盟夥伴的留存過去靠分潤與付款速度；這類計畫加上地位、旅行與社群——對手難以用略高佣金複製的資產，並把夥伴綁進單一營運商的生態，連內部點數也不例外。這份忠誠能否抵擋別處更好的條件，仍是未解問題。作為行銷走向的展示，它至少徹底。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/from-a-party-with-busta-rhymes-to-formula-1-how-did-melbet-partners-affiliates-anniversary-year-go\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "A year ago, MelBet Partners & Affiliates promised to celebrate MelBet’s 15th anniversary with its partners all year long. Back then, no one could have imagined how much would happen over the next 12 months. 2026 is coming to an end, so let’s take stock. Did the MelBet Partners & Affiliates team live up to...",
+        "私人派对、无人机秀、一位说唱歌手——这是 MelBet 为 15 周年揭幕的方式。这家 2011 年成立的运营商，把 2026 年当作其联盟计划 MelBet Partners & Affiliates 的营销平台，而不只是生日。中立地看，计划如今竞争的不只是佣金，还有伙伴买不到的体验。",
+        "## 2 月：派对启动九个月竞赛",
+        "活动 2 月 12 日以 Busta Rhymes 演出的私人派对与无人机秀开场，公司同时推出为期九个月、三个阶段的 Beyond Limits 竞赛。参赛不限地区与团队规模——刻意向小型伙伴传达：奖品不是只留给最大流量来源。",
+        "## 第一站：都灵，进球场踢一场",
+        "第一阶段 Juventus Experience 带 30 名赢家到都灵：参观博物馆、搭球队巴士、获个性化球衣，并在安联球场踢一场比赛。选址并非随机：MelBet 是 Juventus 在中东、北非与非洲的官方区域合作伙伴，合约并已续签。对伙伴而言，这把计划直接连结到能亲身触及的赞助资产，而非球衣上的一个标志。",
+        "## 第二站：阿布扎比的灯光下",
+        "第二阶段转向 F1。30 名赢家于 12 月 4 至 6 日出席阿布扎比大奖赛，在亚斯码头的 VIP 包厢看排位赛与赛季最终战。若都灵卖的是足球底蕴，阿布扎比卖的是魅力与稀缺——最终战周末，是国际伙伴无需解释的日期。",
+        "## 决赛：问答、抽奖与三项大奖",
+        "第三阶段是直播的总决赛，以问答与奖品为主；另一项抽奖开放给持有至少 500 MelCoins（计划内部点数）的伙伴。三名总赢家抱走大奖：Porsche Taycan、私人飞机体验与 Ducati Panigale V2 摩托车。结构值得注意：点数门槛让抽奖绑定计划内的实际活动，而非仅仅到场。",
+        "## 会议巡回：巴塞罗那到曼谷",
+        "大型活动之间，公司跑遍联盟会议巡回，约 11 场：巴塞罗那 iGB Affiliate、迪拜 SiGMA Eurasia 与 Affiliate World Global、开普敦 SiGMA Africa、圣保罗 BiS SiGMA South America、埃里温 MAC、伦敦 iGB L!VE、布达佩斯 Affiliate World Europe、里斯本 SBC Summit、罗马 SiGMA World，直到曼谷 Affiliate World Asia。公司称重点放在二、三线市场，营销长 Anastasiia Shcherbyna 全年做了六场演讲。",
+        "另有支线项目：与综合格斗选手 Kamaru Usman 合作，包括与 Rashad Evans、Henry Cejudo 的训练；华沙一场私人 FIFA 电竞比赛；以及支持科特迪瓦养蜂人与生物多样性的社会倡议 NECTAR。公司并表示全年获得九项业界奖项，包括年度联盟公司与年度计划等荣誉。",
+        "## 这一年真正说明了什么",
+        "去掉舞台效果，策略很清楚。联盟伙伴的留存过去靠分润与付款速度；这类计划加上地位、旅行与社群——对手难以用略高佣金复制的资产，并把伙伴绑进单一运营商的生态，连内部点数也不例外。这份忠诚能否抵挡别处更好的条件，仍是未解问题。作为营销走向的展示，它至少彻底。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/from-a-party-with-busta-rhymes-to-formula-1-how-did-melbet-partners-affiliates-anniversary-year-go\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/29817508/"
   },
   {
     "slug": "pauline-hot-anj-worldwide-the-defining-challenge-of-the-year-for-the",
@@ -1055,9 +1250,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-30",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/23391604/pexels-photo-23391604.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/1308940/pexels-photo-1308940.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://focusgn.com/anj-pauline-hot-prediction-markets",
     "sourceName": "Focus Gaming News",
@@ -1065,9 +1260,9 @@ window.ARTICLES_DATA = [
       "online-casino"
     ],
     "title": {
-      "en": "Pauline Hot, ANJ: “Worldwide, the defining challenge of the year for the gambling industry was undoubtedly the rapid growth of prediction markets”",
-      "zh-TW": "Pauline Hot, ANJ: “Worldwide, the defining challenge of the year for the gambling industry was undoubtedly the rapid growth of prediction markets”",
-      "zh-CN": "Pauline Hot, ANJ: “Worldwide, the defining challenge of the year for the gambling industry was undoubtedly the rapid growth of prediction markets”"
+      "en": "Pauline Hot, ANJ: \"Worldwide, the defining challenge of the year for the gambling industry was undoubtedly the rapid growth of prediction markets\"",
+      "zh-TW": "ANJ 局長 Pauline Hot：預測市場的爆發是今年博弈業最大的挑戰",
+      "zh-CN": "ANJ 局长 Pauline Hot：预测市场的爆发是今年博弈业最大的挑战"
     },
     "kicker": {
       "en": "LATEST",
@@ -1075,24 +1270,49 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "The ANJ Director General says prediction markets expose players to the same risks as other gambling, and that its algorithm identified 600,000 excessive gamblers online. Key takeaways: Pauline Hot, director general of France’s Autorité nationale des jeux...",
-      "zh-TW": "The ANJ Director General says prediction markets expose players to the same risks as other gambling, and that its algorithm identified 600,000 excessive gamblers online. Key takeaways: Pauline Hot, director general of France’s Autorité nationale des jeux...",
-      "zh-CN": "The ANJ Director General says prediction markets expose players to the same risks as other gambling, and that its algorithm identified 600,000 excessive gamblers online. Key takeaways: Pauline Hot, director general of France’s Autorité nationale des jeux..."
+      "en": "France's regulator counted 600,000 excessive online gamblers with a new algorithm, blocked Polymarket in July, and now heads into a 2027–2029 strategic plan under pressure from prediction markets and a World Cup betting surge.",
+      "zh-TW": "法國監管機關用新演算法算出 60 萬名線上過度博弈者，7 月封鎖 Polymarket；面對預測市場與世界盃帶動的投注潮，2027–2029 年戰略計畫成為下一步的關鍵決定。",
+      "zh-CN": "法国监管机关用新算法算出 60 万名在线过度博弈者，7 月封锁 Polymarket；面对预测市场与世界杯带动的投注潮，2027–2029 年战略计划成为下一步的关键决定。"
     },
     "body": {
       "en": [
-        "The ANJ Director General says prediction markets expose players to the same risks as other gambling, and that its algorithm identified 600,000 excessive gamblers online. Key takeaways: Pauline Hot, director general of France’s Autorité nationale des jeux (ANJ), says the defining challenge of the year for the gambling industry was the rapid growth of prediction...",
+        "600,000. That is the number France's gambling regulator put on excessive online gambling in 2026 — the count from an algorithm the Autorité nationale des jeux (ANJ) made public in May to identify at-risk players. For Pauline Hot, the ANJ's director general, the figure is a tool as much as a warning: an objective assessment of how much harm is actually occurring, and a lever for cooling excessive gambling down. It also frames her verdict on the year. Worldwide, she says, the defining challenge for the gambling industry was undoubtedly the rapid growth of prediction markets.",
+        "## 600,000 excessive gamblers, counted rather than guessed",
+        "The algorithm matters because arguments about gambling harm usually run on estimates. By identifying 600,000 excessive gamblers online, the ANJ gave itself a measurable baseline: players who can be identified can be supported, and operators' duty of care can be judged against something more concrete than good intentions. Hot presents the tool as central to cooling excessive gambling — not a statistical exercise, but the starting point for intervention. In a year when betting became more visible and more normalised, having a number also changes the politics: harm that is counted is harder to wave away, for regulators and licensed operators alike.",
+        "## Prediction markets: gambling in all but name, says Paris",
+        "Prediction markets began in the United States and are now an international question, Europe included, and Hot's position is blunt: in essential respects they are gambling, carrying the same addiction risks. Election contracts add a manipulation risk, because a market on an outcome can become a lever on the outcome itself; sports contracts threaten the integrity of the events they price. The pressure lands on regulators and licensed operators at once — one side policing products that claim not to be betting, the other competing against them without the same obligations. France has acted on that view: the ANJ blocked Polymarket in July 2026, making it inaccessible in France, as part of its fight against the illegal market. The same boundary problem runs through JONUMs — games with monetisable digital objects — whose experimental regulation began in 2026, blending technology, video games and gambling-inspired mechanics into products that sit awkwardly between categories.",
+        "## A World Cup year, when betting felt normal",
+        "France's 2026 was shaped by the World Cup. More matches and even cooling breaks in play fed sports-betting growth, and with growth came normalisation: betting woven into the rhythm of watching football, advertising pressure strong, and the impact landing hardest on young adults through social media. That is the environment the 600,000 figure has to be read against. A tournament summer does not just produce turnover; it recruits. The ANJ's challenge is that the same digital channels that make betting frictionless also make excessive gambling easier to hide — which is precisely why an identification algorithm, rather than self-declaration, sits at the centre of its response.",
+        "## 2027–2029: the strategic plan is the decision",
+        "The ANJ enters 2027 after a governance change in 2026, with a new strategic plan for 2027–2029 to settle. The agenda Hot lays out is long: technological digitalisation and gambling-adjacent products, player protection, offline player identification at retail outlets, shifting economic competition, and the continuing fight against the illegal market. Underneath it sits a social tension she names plainly — excessive gambling is rising while purchasing power is shrinking, which turns harm into debt risk for households with the least room to absorb it. How the plan ranks those pressures will say what kind of regulator France wants: one that acts on its 600,000 count, or one that watches it grow.",
         "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/anj-pauline-hot-prediction-markets\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
       ],
       "zh-TW": [
-        "The ANJ Director General says prediction markets expose players to the same risks as other gambling, and that its algorithm identified 600,000 excessive gamblers online. Key takeaways: Pauline Hot, director general of France’s Autorité nationale des jeux (ANJ), says the defining challenge of the year for the gambling industry was the rapid growth of prediction...",
+        "600,000——這是法國博弈監管機關在 2026 年為「線上過度博弈」算出的數字。法國國家博弈管理局（ANJ）今年 5 月公開一套用來辨識並支援高風險玩家的演算法，算出的過度博弈者正是 60 萬人。對 ANJ 局長 Pauline Hot 而言，這個數字既是警告、也是工具：它讓傷害的規模有了客觀評估，也成為替過度博弈降溫的著力點。而她對這一年的定調同樣直接：放眼全球，博弈業今年最具決定性的挑戰，無疑是預測市場的快速成長。",
+        "## 60 萬名過度博弈者：是算出來的，不是猜的",
+        "這套演算法重要，是因為關於博弈傷害的爭論通常只能靠估計。辨識出 60 萬名線上過度博弈者，等於給 ANJ 一條可量測的基準線：能被辨識的玩家，才能被支援；業者的照護義務，也才能用比「善意」更具體的標準來檢驗。Hot 把這套工具視為替過度博弈降溫的關鍵，而不是一場統計練習。在投注變得更可見、更日常化的一年裡，有了數字，政治上的意義也不同：被算出來的傷害，無論對監管者還是持牌業者，都更難被輕輕帶過。",
+        "## 預測市場：巴黎的立場是「本質上就是博弈」",
+        "預測市場從美國起步，如今已是包括歐洲在內的國際議題，而 Hot 的立場毫不含糊：就本質而言，它們就是博弈，帶著相同的成癮風險。選舉合約多了一層操縱風險——押注結果的市場，可能反過來成為影響結果的槓桿；體育合約則威脅賽事本身的誠信。壓力同時落在監管者與持牌業者身上：一邊要管制自稱「不是投注」的產品，另一邊要在義務不對等的情況下與之競爭。法國已經用行動表態：ANJ 在 2026 年 7 月封鎖 Polymarket，使其在法國境內無法存取，這是打擊非法市場的一環。同樣的邊界難題也出現在 JONUMs 身上——這類帶有可變現數位物件的遊戲，實驗性監管已於 2026 年啟動，把科技、電玩與博弈式機制揉在一起，產品定位在各類別之間顯得尷尬。",
+        "## 世界盃之年：投注變成日常",
+        "法國的 2026 年由世界盃定調。更多比賽、甚至比賽中的補水暫停，都推升了體育投注的成長；成長帶來的是日常化——投注被織進看球的節奏裡，廣告壓力強勁，衝擊最深的是透過社群媒體接觸投注的年輕成人。60 萬這個數字，必須放在這樣的環境裡讀。一個大賽夏天產生的不只是流水，它還在招募新玩家。ANJ 面對的難題是：讓投注變得無摩擦的數位管道，也讓過度博弈更容易被藏起來——這正是為什麼辨識演算法、而不是靠玩家自我申報，會成為其回應的核心。",
+        "## 2027–2029 年戰略計畫，就是那個決定",
+        "ANJ 在 2026 年經歷治理層變動後進入 2027 年，眼前要定案的是 2027–2029 年的新戰略計畫。Hot 列出的議程很長：科技數位化與博弈周邊產品、玩家保護、實體零售點的線下玩家身分識別、經濟競爭格局的變化，以及持續打擊非法市場。底層還有一股她直言的社會張力——過度博弈在上升，購買力卻在縮水，傷害因此轉化為最無力承受的家庭的債務風險。這份計畫如何排序這些壓力，將說明法國想要什麼樣的監管者：是算出 60 萬、並依這個數字行動的那種，還是看著數字繼續長大的那種。計畫公布之時，就是值得細讀的決定。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/anj-pauline-hot-prediction-markets\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "The ANJ Director General says prediction markets expose players to the same risks as other gambling, and that its algorithm identified 600,000 excessive gamblers online. Key takeaways: Pauline Hot, director general of France’s Autorité nationale des jeux (ANJ), says the defining challenge of the year for the gambling industry was the rapid growth of prediction...",
+        "600,000——这是法国博弈监管机关在 2026 年为“在线过度博弈”算出的数字。法国国家博弈管理局（ANJ）今年 5 月公开一套用来识别并支持高风险玩家的算法，算出的过度博弈者正是 60 万人。对 ANJ 局长 Pauline Hot 而言，这个数字既是警告、也是工具：它让伤害的规模有了客观评估，也成为替过度博弈降温的着力点。而她对这一年的定调同样直接：放眼全球，博弈业今年最具决定性的挑战，无疑是预测市场的快速成长。",
+        "## 60 万名过度博弈者：是算出来的，不是猜的",
+        "这套算法重要，是因为关于博弈伤害的争论通常只能靠估计。识别出 60 万名在线过度博弈者，等于给 ANJ 一条可量测的基准线：能被识别的玩家，才能被支持；业者的照护义务，也才能用比“善意”更具体的标准来检验。Hot 把这套工具视为替过度博弈降温的关键，而不是一场统计练习。在投注变得更可见、更日常化的一年里，有了数字，政治上的意义也不同：被算出来的伤害，无论对监管者还是持牌业者，都更难被轻轻带过。",
+        "## 预测市场：巴黎的立场是“本质上就是博弈”",
+        "预测市场从美国起步，如今已是包括欧洲在内的国际议题，而 Hot 的立场毫不含糊：就本质而言，它们就是博弈，带着相同的成瘾风险。选举合约多了一层操纵风险——押注结果的市场，可能反过来成为影响结果的杠杆；体育合约则威胁赛事本身的诚信。压力同时落在监管者与持牌业者身上：一边要管制自称“不是投注”的产品，另一边要在义务不对等的情况下与之竞争。法国已经用行动表态：ANJ 在 2026 年 7 月封锁 Polymarket，使其在法国境内无法存取，这是打击非法市场的一环。同样的边界难题也出现在 JONUMs 身上——这类带有可变现数字物件的游戏，实验性监管已于 2026 年启动，把科技、电玩与博弈式机制揉在一起，产品定位在各类别之间显得尴尬。",
+        "## 世界杯之年：投注变成日常",
+        "法国的 2026 年由世界杯定调。更多比赛、甚至比赛中的补水暂停，都推升了体育投注的成长；成长带来的是日常化——投注被织进看球的节奏里，广告压力强劲，冲击最深的是透过社交媒体接触投注的年轻成人。60 万这个数字，必须放在这样的环境里读。一个大赛夏天产生的不只是流水，它还在招募新玩家。ANJ 面对的难题是：让投注变得无摩擦的数字管道，也让过度博弈更容易被藏起来——这正是为什么识别算法、而不是靠玩家自我申报，会成为其回应的核心。",
+        "## 2027–2029 年战略计划，就是那个决定",
+        "ANJ 在 2026 年经历治理层变动后进入 2027 年，眼前要定案的是 2027–2029 年的新战略计划。Hot 列出的议程很长：科技数字化与博弈周边产品、玩家保护、实体零售点的线下玩家身份识别、经济竞争格局的变化，以及持续打击非法市场。底层还有一股她直言的社会张力——过度博弈在上升，购买力却在缩水，伤害因此转化为最无力承受的家庭的债务风险。这份计划如何排序这些压力，将说明法国想要什么样的监管者：是算出 60 万、并依这个数字行动的那种，还是看着数字继续长大的那种。计划公布之时，就是值得细读的决定。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/anj-pauline-hot-prediction-markets\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/1308940/"
   },
   {
     "slug": "view-from-the-top-pathways-to-growth-in-africa-europe-and-the-americ",
