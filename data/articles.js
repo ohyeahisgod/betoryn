@@ -785,9 +785,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-31",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/10543158/pexels-photo-10543158.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/5831260/pexels-photo-5831260.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://sbcnews.co.uk/features/interviews/2026/12/31/prediction-markets-interviews/",
     "sourceName": "SBC News",
@@ -796,8 +796,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "View from the Top: talking prediction markets with major players",
-      "zh-TW": "View from the Top: talking prediction markets with major players",
-      "zh-CN": "View from the Top: talking prediction markets with major players"
+      "zh-CN": "三家运营商、三种打法：预测市场这一年，玩家自己怎么说",
+      "zh-TW": "三家業者、三種打法：預測市場這一年，玩家自己怎麼說"
     },
     "kicker": {
       "en": "LATEST",
@@ -805,24 +805,52 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Looking back on 2026 in betting and gaming without mentioning prediction markets would be an impossibility. In fact, it would be a disservice – like them or not, the impact the novel and ever controversial products have had on the sector is undeniable. In our...",
-      "zh-TW": "Looking back on 2026 in betting and gaming without mentioning prediction markets would be an impossibility. In fact, it would be a disservice – like them or not, the impact the novel and ever controversial products have had on the sector is undeniable. In our...",
-      "zh-CN": "Looking back on 2026 in betting and gaming without mentioning prediction markets would be an impossibility. In fact, it would be a disservice – like them or not, the impact the novel and ever controversial products have had on the sector is undeniable. In our..."
+      "en": "Allwyn is building one platform, ADI Predictstreet leaned on a World Cup partnership, and Matchbook is leaning into its exchange roots. Three very different answers to the same prediction-market question.",
+      "zh-CN": "Allwyn 想用单一平台整合所有产品，ADI Predictstreet 靠世界杯合作打响名号，Matchbook 则守住交易所老本行。面对同一个预测市场问题，三家给出完全不同的答案。",
+      "zh-TW": "Allwyn 想用單一平台整合所有產品，ADI Predictstreet 靠世界盃合作打響名號，Matchbook 則守住交易所老本行。面對同一個預測市場問題，三家給出完全不同的答案。"
     },
     "body": {
       "en": [
-        "Looking back on 2026 in betting and gaming without mentioning prediction markets would be an impossibility. In fact, it would be a disservice – like them or not, the impact the novel and ever controversial products have had on the sector is undeniable. In our third and final review of SBC News’ CEO interviews over […]",
+        "Try to summarise betting and gaming in 2026 without prediction markets, and the exercise collapses. The products remain controversial and their legal status unresolved, yet their impact is now impossible to wave away. The United States was the main battleground, with fierce regulatory fights over event contracts. Europe opened as a new front, asking familiar questions: is this trading or betting, and who should supervise it?",
+        "Kalshi and Polymarket set the pace, and controversy kept the category in the headlines. Traditional groups could not simply watch: Flutter and Allwyn both entered in 2025. What stands out is how differently newer entrants describe their plans — some talk platforms, some partnerships, some defending a niche held for years.",
+        "## Allwyn: one brand, one tech, no standing still",
+        "Allwyn is priming prediction markets and fantasy sports alongside its historic lotteries, sports betting and gaming, under an ambition summed up as “one brand, one tech”. Group CEO Robert Chvatal framed expansion as necessity: “As long as a regulatory regime remains unclear or uncertain we would not be well advised to stay still and do nothing.” If rules are still being written, a large operator would rather be present and learning than arrive after rivals claim the ground.",
+        "Digital CEO Kresimir Spajic emphasised building over buying. “Lots of people talk about one tech, but no one really has one tech. People have acquired companies and brought them in. We decided we needed to create that one platform – sports betting, lottery, casino, gamification.” For Allwyn, prediction markets are not a side bet; they must sit inside a single platform and customer relationship.",
+        "## ADI Predictstreet: a World Cup shortcut to recognition",
+        "ADI Predictstreet took the opposite route: visibility first. It partnered with the FIFA World Cup shortly after launching in 2026 and became the first prediction-market platform licensed under Gibraltar’s new framework. CEO Dimitrios Psarrakis was candid: “Our strategic partnership with FIFA was the catalyst of our branding strategy... We immediately gained global recognition and brand awareness that boosted our approach to prediction markets.” Where trust is contested, a World Cup association and a licence do similar work, signalling this is meant to be taken seriously.",
+        "## Matchbook: the underdog exchange grows back home",
+        "Matchbook’s story is quieter. A heritage UK and Irish betting exchange, it debuted in prediction markets in December 2025, then acquired Betdaq, another UK and Ireland exchange, in October 2026. CEO Ronan McDonagh described a shrinking pie but rising share: “While the overall piece of the pie is shrinking, our market share has increased quite a lot... We’ve been doing a lot of interesting stuff with bookmakers on the track in the UK and Ireland, they feed volume to us, and the product has just got better.”",
+        "“We have a very sustainable exchange to work with... We’ve been the underdog for so long, but recent partnerships have certainly brought me into another world of brand exposure, which would otherwise be very hard for us to capture.” Together, the three voices show prediction markets in 2026 were at least three stories: big groups building platforms, new brands buying recognition, and old exchanges finding the newest product in gambling resembles what they did all along.",
         "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/features/interviews/2026/12/31/prediction-markets-interviews/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
       ],
       "zh-TW": [
-        "Looking back on 2026 in betting and gaming without mentioning prediction markets would be an impossibility. In fact, it would be a disservice – like them or not, the impact the novel and ever controversial products have had on the sector is undeniable. In our third and final review of SBC News’ CEO interviews over […]",
+        "回顧 2026 年博弈產業，不談預測市場幾乎談不完整。這類產品爭議未停，法律上算交易還是投注也未有定論，但影響已大到無法忽視。美國是主戰場，事件合約誰能做、條件如何訂，監管攻防激烈；歐洲成為新戰線，問題似曾相識：這是交易還是博弈，該由誰管？",
+        "Kalshi 與 Polymarket 定下節奏，爭議也讓品類始終站在版面上。傳統集團無法旁觀，Flutter 與 Allwyn 都在 2025 年進場。值得注意的是，新進業者說法各異：有人談平台，有人談合作，也有人談守住多年利基。",
+        "## Allwyn：一個品牌、一套技術，不能原地不動",
+        "Allwyn 正把預測市場與夢幻體育，放在歷史悠久的彩券、體育博彩與遊戲業務旁布局，野心濃縮為「一個品牌、一套技術」。集團執行長 Robert Chvatal 把擴張說成必要之舉：「只要監管制度仍不明朗或不確定，我們就不該原地不動、什麼都不做。」規則還在寫時，大型業者寧可先在場內學習卡位，也不願等對手佔好地盤才到。",
+        "數位長 Kresimir Spajic 強調自己蓋、不是買現成。「很多人談一套技術，但沒人真的有一套技術。大家都是收購公司再併進來。我們決定必須打造那個單一平台——體育博彩、彩券、賭場、遊戲化。」對 Allwyn 而言，預測市場不是邊緣副產品，必須住進同一平台與同一段客戶關係。",
+        "## ADI Predictstreet：靠世界盃走捷徑打響名號",
+        "ADI Predictstreet 走相反路線：先求被看見。2026 年推出不久便與 FIFA 世界盃合作，也成為直布羅陀新框架下第一家取得牌照的預測市場平台。執行長 Dimitrios Psarrakis 直言：「我們與 FIFA 的策略合作是品牌策略的催化劑……我們立刻獲得全球知名度與品牌意識，這推動了我們做預測市場的方式。」在信任受質疑的品類裡，世界盃聯名與牌照做的是同一件事：宣告自己是認真的。",
+        "## Matchbook：老牌交易所回到主場擴張",
+        "Matchbook 的故事安靜許多。這家英愛老牌投注交易所 2025 年 12 月推出預測市場產品，2026 年 10 月收購另一家英愛交易所 Betdaq，擴大主場觸角。執行長 Ronan McDonagh 描述整體變小、自家份額變大：「整塊餅在縮小，但我們的市佔率增加了很多……我們與英國、愛爾蘭賽馬場的莊家做了不少有意思的合作，他們為我們帶來交易量，產品也確實變好了。」",
+        "「我們有一家非常可持續的交易所可以經營……我們當了太久的弱勢一方，但近期的合作確實把我帶進另一個品牌曝光的世界，那是我們原本很難自己爭取到的。」三種聲音放在一起便清楚了：2026 年預測市場至少是三個故事——大集團蓋平台、新品牌買知名度、老交易所發現最新產品其實很像自己一直在做的事。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/features/interviews/2026/12/31/prediction-markets-interviews/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Looking back on 2026 in betting and gaming without mentioning prediction markets would be an impossibility. In fact, it would be a disservice – like them or not, the impact the novel and ever controversial products have had on the sector is undeniable. In our third and final review of SBC News’ CEO interviews over […]",
+        "回顾 2026 年博弈产业，不谈预测市场几乎谈不完整。这类产品争议未停，法律上算交易还是投注也未有定论，但影响已大到无法忽视。美国是主战场，事件合约谁能做、条件如何定，监管攻防激烈；欧洲成为新战线，问题似曾相识：这是交易还是博弈，该由谁管？",
+        "Kalshi 与 Polymarket 定下节奏，争议也让品类始终站在版面上。传统集团无法旁观，Flutter 与 Allwyn 都在 2025 年进场。值得注意的是，新进运营商说法各异：有人谈平台，有人谈合作，也有人谈守住多年利基。",
+        "## Allwyn：一个品牌、一套技术，不能原地不动",
+        "Allwyn 正把预测市场与梦幻体育，放在历史悠久的彩票、体育博彩与游戏业务旁布局，野心浓缩为“一个品牌、一套技术”。集团首席执行官 Robert Chvatal 把扩张说成必要之举：“只要监管制度仍不明朗或不确定，我们就不该原地不动、什么都不做。”规则还在写时，大型运营商宁可先在场内学习卡位，也不愿等对手占好地盘才到。",
+        "数字业务负责人 Kresimir Spajic 强调自己建、不是买现成。“很多人谈一套技术，但没人真的一套技术。大家都是收购公司再并进来。我们决定必须打造那个单一平台——体育博彩、彩票、赌场、游戏化。”对 Allwyn 而言，预测市场不是边缘副产品，必须住进同一平台与同一段客户关系。",
+        "## ADI Predictstreet：靠世界杯走捷径打响名号",
+        "ADI Predictstreet 走相反路线：先求被看见。2026 年推出不久便与 FIFA 世界杯合作，也成为直布罗陀新框架下第一家取得牌照的预测市场平台。首席执行官 Dimitrios Psarrakis 直言：“我们与 FIFA 的战略合作是品牌战略的催化剂……我们立刻获得全球知名度与品牌意识，这推动了我们做预测市场的方式。”在信任受质疑的品类里，世界杯联名与牌照做的是同一件事：宣告自己是认真的。",
+        "## Matchbook：老牌交易所回到主场扩张",
+        "Matchbook 的故事安静许多。这家英爱老牌投注交易所 2025 年 12 月推出预测市场产品，2026 年 10 月收购另一家英爱交易所 Betdaq，扩大主场触角。首席执行官 Ronan McDonagh 描述整体变小、自家份额变大：“整块饼在缩小，但我们的市占率增加了很多……我们与英国、爱尔兰赛马场的庄家做了不少有意思的合作，他们为我们带来交易量，产品也确实变好了。”",
+        "“我们有一家非常可持续的交易所可以经营……我们当了太久的弱势一方，但近期的合作确实把我带进另一个品牌曝光的世界，那是我们原本很难自己争取到的。”三种声音放在一起便清楚了：2026 年预测市场至少是三个故事——大集团建平台、新品牌买知名度、老交易所发现最新产品其实很像自己一直在做的事。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/features/interviews/2026/12/31/prediction-markets-interviews/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/5831260/"
   },
   {
     "slug": "betfred-closures-farage-s-by-election-bally-s-buys-evoke-sbc-s-bigge",
@@ -830,9 +858,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-31",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/24643920/pexels-photo-24643920.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/20112276/pexels-photo-20112276.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://sbcnews.co.uk/features/2026/12/31/sbc-news-stories-of-2026/",
     "sourceName": "SBC News",
@@ -840,9 +868,9 @@ window.ARTICLES_DATA = [
       "sports-betting"
     ],
     "title": {
-      "en": "Betfred closures, Farage’s by-election, Bally’s buys evoke: SBC’s biggest stories of the year – part two",
-      "zh-TW": "Betfred closures, Farage’s by-election, Bally’s buys evoke: SBC’s biggest stories of the year – part two",
-      "zh-CN": "Betfred closures, Farage’s by-election, Bally’s buys evoke: SBC’s biggest stories of the year – part two"
+      "en": "Betfred closures, Farage's by-election, Bally's buys evoke: the biggest stories of the year – part two",
+      "zh-CN": "关店、补选与并购：2026 年博弈业最受关注的时刻（下）",
+      "zh-TW": "關店、補選與併購：2026 年博弈業最受關注的時刻（下）"
     },
     "kicker": {
       "en": "LATEST",
@@ -850,24 +878,49 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Another year comes to an end and it’s been a busy one for gambling companies, though in many cases not for reasons it would like. We’ve seen more regulatory changes and tax increases. We’ve also seen companies cut their losses in certain markets and make...",
-      "zh-TW": "Another year comes to an end and it’s been a busy one for gambling companies, though in many cases not for reasons it would like. We’ve seen more regulatory changes and tax increases. We’ve also seen companies cut their losses in certain markets and make...",
-      "zh-CN": "Another year comes to an end and it’s been a busy one for gambling companies, though in many cases not for reasons it would like. We’ve seen more regulatory changes and tax increases. We’ve also seen companies cut their losses in certain markets and make..."
+      "en": "Shop closures, a by-election priced at 1/80, a hedge fund shutting its doors and a £243m takeover completing on New Year's Day: the second half of a bruising year for gambling, retold by theme.",
+      "zh-CN": "门店接连关闭、赔率低到 1/80 的补选、一家对冲基金熄灯，还有一宗在元旦完成交割的 2.43 亿英镑收购：博弈业艰难一年下半场的几个关键场景。",
+      "zh-TW": "門市接連關閉、賠率低到 1/80 的補選、一家對沖基金熄燈，還有一宗在元旦完成交割的 2.43 億英鎊收購：博弈業艱難一年下半場的幾個關鍵場景。"
     },
     "body": {
       "en": [
-        "Another year comes to an end and it’s been a busy one for gambling companies, though in many cases not for reasons it would like. We’ve seen more regulatory changes and tax increases. We’ve also seen companies cut their losses in certain markets and make tough decisions. Looking back over the 365 days that were […]",
+        "2026 was relentless for gambling companies: regulatory change, tax increases, groups cutting losses in markets they once chased, and hard decisions that could no longer wait. This second part of our year in review is less a list of headlines than the same pressures repeating — on the high street, at the ballot box, in boardrooms and in courts.",
+        "## The high street keeps retreating",
+        "Betfred gave the starkest image. In November it announced 73 more UK shop closures, 365 jobs at risk and an estate shrinking to 1,021, four months after an initial 132 closures. CEO Joanne Whittaker blamed tax hikes, with another redundancy round to follow. Ireland echoed it: in June Betfred announced a “temporary pause” online in the Republic, less than two years after entry and ahead of the Gambling Regulatory Authority of Ireland taking over licensing on July 1, while Paddy Power closed shops and Entain explored selling its Irish Ladbrokes assets.",
+        "## Ballot boxes, training grounds and marketing lines",
+        "August’s Clacton by-election made Nigel Farage overwhelming favourite, as short as 1/80, to retain his seat against 34 candidates after his shock summer resignation. Count Binface was his closest challenger in betting markets, it was one of only three UK by-elections in 2026 to trade over £1m, and Farage kept the seat. On the eve of the World Cup, Kylian Mbappé and senior French players demanded the French Football Federation intervene after Betclic used training-camp photos in a promotion without notifying them, as regulator ANJ warned operators over marketing restraint. Both were arguments about where betting ends and everything around it begins.",
+        "## Boardroom exits and a New Year’s Day takeover",
+        "In April, Eminence Capital — then Entain’s third-largest shareholder with 6.5% of the Ladbrokes Coral owner — said it would shut after 27 years of prolonged underperformance. The $7bn New York hedge fund was founded by Ricky Sandler, then an Entain non-executive director; Entain shares dipped immediately and Sandler left the board. Evoke fared worse. In May former William Hill CEO Ralph Topping criticised it amid takeover talks and a software glitch that credited William Hill and 888 Casino players huge jackpots, warning against treating customers as “wallets with legs”. Evoke froze accounts, demanded funds back and offered just 11% goodwill retention. Its future ends the year settled on paper: Bally’s Intralot agreed a £243m takeover, completing New Year’s Day 2027.",
+        "## Liquidity, affordability checks and a data fight",
+        "Quieter stories may matter longer. Flutter planned PokerStars as its primary UK poker product, launching as “PokerStars on Betfair” on August 13, then Sky Bet and Paddy Power later in the year, to unify liquidity, expand pools and boost cross-selling, following integrations into FanDuel in the US and Sisal and Snai in Italy. The UK Gambling Commission confirmed staged Financial Risk Assessments from July, starting with the largest operators checking £5,000 net deposits within 24 hours — long-awaited and heavily criticised. In April Altenar filed multi-million-pound antitrust suits in New Jersey and London’s High Court, accusing Sportradar of abusing exclusive NBA, NHL and MLB data partnerships; Sportradar called the claims meritless and vowed to defend its model. The dispute continues, like much else from a year when tax, regulation, data and consolidation tightened at once.",
         "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/features/2026/12/31/sbc-news-stories-of-2026/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
       ],
       "zh-TW": [
-        "Another year comes to an end and it’s been a busy one for gambling companies, though in many cases not for reasons it would like. We’ve seen more regulatory changes and tax increases. We’ve also seen companies cut their losses in certain markets and make tough decisions. Looking back over the 365 days that were […]",
+        "2026 年對博弈公司格外難熬：法規變動、加稅、集團在曾積極搶進的市場認賠撤退，過去能拖的決定今年再也拖不下去。年度回顧下半場與其說是一串新聞，不如說是同一組壓力在商店街、投票箱、董事會與法庭重複出現。",
+        "## 商店街持續撤退",
+        "Betfred 的畫面最刺眼。11 月它宣布再關 73 家英國門市，365 個工作崗位面臨風險，總數縮至 1,021 家，距首輪關閉 132 家僅四個月。執行長 Joanne Whittaker 歸咎加稅，後續還有另一輪裁員。愛爾蘭亦然：6 月 Betfred 宣布「暫時停止」共和國線上業務，進場不到兩年，且正值愛爾蘭博弈監管局 7 月 1 日接管發牌之前；同時 Paddy Power 關門市，Entain 評估出售愛爾蘭 Ladbrokes 資產。",
+        "## 投票箱、訓練場與行銷紅線",
+        "8 月克拉克頓補選，Nigel Farage 夏季震撼辭職後面對 34 名候選人，仍以低至 1/80 成為保席壓倒性熱門；Count Binface 是投注市場中最接近的挑戰者，該選舉為 2026 年英國僅三場交易額逾 100 萬英鎊的補選之一，Farage 最終守住席位。世界盃前夕，Kylian Mbappé 與多名法國資深球員要求法國足協介入，因 Betclic 未經通知把訓練營照片用於宣傳，而監管機構 ANJ 正警告業者行銷克制。兩件事談的都是同一條界線：投注在哪結束，周邊從哪開始。",
+        "## 董事會地震與元旦交割的收購",
+        "4 月，持有 Ladbrokes Coral 母公司 Entain 6.5%、當時第三大股東 Eminence Capital 宣布因長期績效不佳，營運 27 年後熄燈。這家 70 億美元紐約對沖基金由當時 Entain 非執行董事 Ricky Sandler 創辦；消息後 Entain 股價立刻下跌，Sandler 退出董事會。evoke 更難過：5 月 William Hill 前執行長 Ralph Topping 在收購談判與軟體故障之際批評集團，該故障曾誤入帳 William Hill 與 888 Casino 玩家巨額大獎，他警告勿把客戶當「長了腿的錢包」。evoke 凍結帳戶、要求退回款項，只給 11% 善意保留。年底其未來至少紙面上定案：Bally's Intralot 以 2.43 億英鎊收購，2027 年元旦完成。",
+        "## 流動性、可負擔檢查與數據之爭",
+        "較安靜的故事影響可能更久。Flutter 計畫把 PokerStars 作為英國主要平台首要撲克產品，8 月 13 日先以「PokerStars on Betfair」上線，Sky Bet 與 Paddy Power 年內跟進，以整合流動性、擴大玩家池、提升交叉銷售，此前已整合美國 FanDuel 與義大利 Sisal、Snai。英國博弈委員會確認財務風險評估 7 月起分階段推行，先由最大業者檢查 24 小時淨存款 5,000 英鎊客戶，這項久候且爭議不斷的改革終於分段落地。4 月 Altenar 在紐澤西聯邦法院與倫敦高等法院提起數百萬英鎊反壟斷訴訟，指控 Sportradar 濫用與 NBA、NHL、MLB 獨家數據合作；Sportradar 駁斥毫無根據並表明捍衛模式，爭議仍在進行。這正是稅負、監管與數據同時收緊的模樣。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/features/2026/12/31/sbc-news-stories-of-2026/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Another year comes to an end and it’s been a busy one for gambling companies, though in many cases not for reasons it would like. We’ve seen more regulatory changes and tax increases. We’ve also seen companies cut their losses in certain markets and make tough decisions. Looking back over the 365 days that were […]",
+        "2026 年对博弈公司难熬：法规变动、加税、集团在曾积极抢进的市场认赔撤退，过去能拖的决定今年再也拖不下去。年度回顾下半场与其说是一串新闻，不如说是同一组压力在商店街、投票箱、董事会与法庭重复出现。",
+        "## 商店街持续撤退",
+        "Betfred 的画面最刺眼。11 月它宣布再关 73 家英国门店，365 个工作岗位面临风险，总数缩至 1,021 家，距首轮关闭 132 家仅四个月。首席执行官 Joanne Whittaker 归咎加税，后续还有另一轮裁员。爱尔兰亦然：6 月 Betfred 宣布“暂时停止”共和国线上业务，进场不到两年，且正值爱尔兰博弈监管局 7 月 1 日接管发牌之前；同时 Paddy Power 关门店，Entain 评估出售爱尔兰 Ladbrokes 资产。",
+        "## 投票箱、训练场与营销红线",
+        "8 月克拉克顿补选，Nigel Farage 夏季震撼辞职后面对 34 名候选人，仍以低至 1/80 成为保席压倒性热门；Count Binface 是投注市场中最接近的挑战者，该选举为 2026 年英国仅三场交易额逾 100 万英镑的补选之一，Farage 最终守住席位。世界杯前夕，Kylian Mbappé 与多名法国资深球员要求法国足协介入，因 Betclic 未经通知把训练营照片用于宣传，而监管机构 ANJ 正警告运营商营销克制。两件事谈的都是同一条界线：投注在哪结束，周边从哪开始。",
+        "## 董事会地震与元旦交割的收购",
+        "4 月，持有 Ladbrokes Coral 母公司 Entain 6.5%、当时第三大股东 Eminence Capital 宣布因长期业绩不佳，运营 27 年后熄灯。这家 70 亿美元纽约对冲基金由当时 Entain 非执行董事 Ricky Sandler 创办；消息后 Entain 股价立刻下跌，Sandler 退出董事会。evoke 更难过：5 月 William Hill 前首席执行官 Ralph Topping 在收购谈判与软件故障之际批评集团，该故障曾误入账 William Hill 与 888 Casino 玩家巨额大奖，他警告勿把客户当“长了腿的钱包”。evoke 冻结账户、要求退回款项，只给 11% 善意保留。年底其未来至少纸面上定案：Bally's Intralot 以 2.43 亿英镑收购，2027 年元旦完成。",
+        "## 流动性、可负担检查与数据之争",
+        "较安静的故事影响可能更久。Flutter 计划把 PokerStars 作为英国主要平台首要扑克产品，8 月 13 日先以“PokerStars on Betfair”上线，Sky Bet 与 Paddy Power 年内跟进，以整合流动性、扩大玩家池、提升交叉销售，此前已整合美国 FanDuel 与意大利 Sisal、Snai。英国博弈委员会确认财务风险评估 7 月起分阶段推行，先由最大运营商检查 24 小时净存款 5,000 英镑客户，这项久候且争议不断的改革终于分段落地。4 月 Altenar 在新泽西联邦法院与伦敦高等法院提起数百万英镑反垄断诉讼，指控 Sportradar 滥用与 NBA、NHL、MLB 独家数据合作；Sportradar 驳斥毫无根据并表明捍卫模式，争议仍在进行。这正是税负、监管与数据同时收紧的模样。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/features/2026/12/31/sbc-news-stories-of-2026/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/20112276/"
   },
   {
     "slug": "arsenal-s-dowman-signs-first-professional-contract",
@@ -875,9 +928,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-31",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/7841499/pexels-photo-7841499.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo",
     "sourceName": "BBC Sport",
@@ -886,8 +939,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Arsenal's Dowman signs first professional contract",
-      "zh-TW": "Arsenal's Dowman signs first professional contract",
-      "zh-CN": "Arsenal's Dowman signs first professional contract"
+      "zh-CN": "17 岁生日签下职业约：Dowman 与阿森纳绑到 2029 年，选项直达 2031",
+      "zh-TW": "17 歲生日簽下職業約：Dowman 與阿森納綁到 2029 年，選項直達 2031"
     },
     "kicker": {
       "en": "LATEST",
@@ -895,24 +948,49 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Max Dowman signs his first professional contract at Arsenal with the deal running until 2029.",
-      "zh-TW": "Max Dowman signs his first professional contract at Arsenal with the deal running until 2029.",
-      "zh-CN": "Max Dowman signs his first professional contract at Arsenal with the deal running until 2029."
+      "en": "Max Dowman marked his 17th birthday by signing his first professional contract with Arsenal, a deal to June 2029 with an option to 2031 that caps a record-breaking rise from Hale End.",
+      "zh-CN": "Max Dowman 在 17 岁生日当天与阿森纳签下首份职业合同，合同至 2029 年 6 月，另有延长至 2031 年的选项，为他一路打破纪录的青训之路写下新页。",
+      "zh-TW": "Max Dowman 在 17 歲生日當天與阿森納簽下首份職業合約，合約至 2029 年 6 月，另有延長至 2031 年的選項，為他一路打破紀錄的青訓之路寫下新頁。"
     },
     "body": {
       "en": [
-        "Max Dowman signs his first professional contract at Arsenal with the deal running until 2029.",
+        "There are birthday presents, and then there is this: on the day he turned 17, Max Dowman signed his first professional contract with Arsenal. The Premier League champions confirmed the deal on New Year's Eve, subject to the completion of regulatory processes, turning a long-agreed plan into a formal commitment between club and player.",
+        "## Eight years old at Hale End, record-breaker ever since",
+        "Dowman joined Arsenal's Hale End academy at the age of eight in May 2018. By 13 he was making his debut for the Under-18s, and at 14 he had become the youngest scorer in UEFA Youth League history. Each step up arrived earlier than the last, and the senior milestones have followed the same pattern at a startling pace.",
+        "At 15 years and 302 days, he became the youngest player ever to start a match for Arsenal in any competition, lining up against Brighton in the Carabao Cup fourth round. Six days later he was the youngest player to feature for any club in the Champions League, coming on as a substitute away to Slavia Prague in a league-phase victory. Then, in March, came the moment that fixed his name in the record books on both sides of the argument: a solo goal at home to Everton, aged 16 years and 144 days, made him the youngest goalscorer in Arsenal's history and in Premier League history. He ended last season as the youngest player ever to receive a Premier League winner's medal.",
+        "## Why the deal stops at 2029 — for now",
+        "The contract runs until June 2029, with a mutual two-year option to extend it to 2031. That structure is less a statement of caution than a reflection of the rules around him. The terms were agreed last January, but under Premier League rules a player must be 17 to sign professional terms, so Dowman had to wait until his birthday to put pen to paper. FIFA rules also prevent under-18s from signing a professional contract longer than three years, which is why this first deal is shorter than the one Arsenal would plainly like to offer.",
+        "That picture is about to change. From this January, the rules shift so that under-18s can be tied down for five years, and Arsenal are expected to try to negotiate a five-year deal within the next 12 months. In other words, the option to 2031 is the bridge, not the destination: the club have protected themselves against losing their most prized academy product, while leaving room to redraw the terms once the regulations allow.",
+        "On the pitch, the question is no longer whether Dowman belongs at senior level, but where his game settles. A versatile attacking midfielder who has played in a variety of positions, he has mostly operated from the right, yet the club's internal view is that his future lies more centrally. Comparisons with Lionel Messi have inevitably been drawn, and while that label helps nobody at 17, it says something about the close control and balance that have carried him through every age group.",
+        "England have tracked the same trajectory: Dowman has represented his country across the age groups and has already featured, and scored, at Under-21 level. For Arsenal, though, the significance of New Year's Eve is simpler. The boy who arrived at Hale End at eight is now, formally, a professional — and the champions have made sure the next chapter of his story is written in north London.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Max Dowman signs his first professional contract at Arsenal with the deal running until 2029.",
+        "生日禮物有很多種，而 Max Dowman 的這一份很難被超越：就在滿 17 歲的這一天，他與阿森納簽下了人生第一份職業合約。這支英超冠軍球隊在跨年夜確認了這筆簽約，合約尚待完成相關監管程序；一項早已談妥的安排，至此正式成為球會與球員之間的承諾。",
+        "## 八歲走進 Hale End，此後一路改寫紀錄",
+        "Dowman 在 2018 年 5 月、年僅八歲時加入阿森納的 Hale End 青訓學院。13 歲時，他已經為 U18 梯隊完成首秀；14 歲時，他成為歐洲青年聯賽史上最年輕的進球者。每一次跳級都來得比上一次更早，而進入一線隊之後，這種驚人的節奏也沒有停下來。",
+        "15 歲又 302 天時，他在聯賽盃第四輪對布萊頓的比賽中先發，成為阿森納隊史上在任何賽事先發出賽的最年輕球員。僅僅六天後，他在歐冠聯賽階段作客布拉格斯拉維亞的勝利中替補登場，成為歐冠史上為任何球會出賽的最年輕球員。到了今年三月，真正把他的名字同時寫進兩本紀錄冊的時刻來臨：主場對埃弗頓，他以一記個人突破進球得分，當時年僅 16 歲又 144 天，成為阿森納隊史與英超史上最年輕的進球者。上個賽季結束時，他還成為史上領到英超冠軍獎牌的最年輕球員。",
+        "## 合約為何先到 2029 年為止",
+        "這份合約將持續到 2029 年 6 月，並附有雙方同意即可啟動的兩年延長選項，最長可到 2031 年。這樣的結構與其說是球會謹慎，不如說是規則使然。合約條款早在今年一月便已談妥，但依英超規定，球員必須年滿 17 歲才能簽下職業合約，因此 Dowman 必須等到生日當天才能正式落筆。此外，國際足總規定未滿 18 歲球員簽下的職業合約不得超過三年，這正是這份首約比阿森納真正想給的年限更短的原因。",
+        "不過，這個局面即將改變。從今年一月起，規則調整後，未滿 18 歲的球員將可以被綁定長達五年，阿森納預計會在未來 12 個月內嘗試談出一份五年合約。換句話說，延長至 2031 年的選項是一座橋樑，而不是終點：球會先確保這位青訓瑰寶不會被別人帶走，同時為規則放寬後重新談約留下了空間。",
+        "回到球場上，問題早已不是 Dowman 能否站穩一線隊，而是他的位置最終會落在哪裡。他是一名能踢多個位置的攻擊中場，至今多半從右路活動，但球會內部的看法是，他的未來更可能在中路發展。外界難免把他與 Lionel Messi 相提並論；這樣的標籤對一名 17 歲球員未必有幫助，卻也說明了他那種帶著他一路跳級的控球與平衡感有多特別。",
+        "英格蘭各級青年隊同樣見證了這條上升曲線：Dowman 已代表英格蘭出戰各個年齡層，甚至已經在 U21 層級出賽並取得進球。不過對阿森納而言，跨年夜這一天的意義更為單純：那個八歲走進 Hale End 的孩子，如今正式成為一名職業球員，而冠軍球隊已經確保，他故事的下一章將在北倫敦寫下。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Max Dowman signs his first professional contract at Arsenal with the deal running until 2029.",
+        "生日礼物有很多种，而 Max Dowman 的这一份很难被超越：就在满 17 岁的这一天，他与阿森纳签下了人生第一份职业合同。这支英超冠军球队在跨年夜确认了这笔签约，合同尚待完成相关监管程序；一项早已谈妥的安排，至此正式成为俱乐部与球员之间的承诺。",
+        "## 八岁走进 Hale End，此后一路改写纪录",
+        "Dowman 在 2018 年 5 月、年仅八岁时加入阿森纳的 Hale End 青训学院。13 岁时，他已经为 U18 梯队完成首秀；14 岁时，他成为欧洲青年联赛史上最年轻的进球者。每一次跳级都来得比上一次更早，而进入一线队之后，这种惊人的节奏也没有停下来。",
+        "15 岁又 302 天时，他在联赛杯第四轮对布莱顿的比赛中首发，成为阿森纳队史上在任何赛事首发出场的最年轻球员。仅仅六天后，他在欧冠联赛阶段客场对布拉格斯拉维亚的胜利中替补登场，成为欧冠史上为任何俱乐部出场的最年轻球员。到了今年三月，真正把他的名字同时写进两本纪录册的时刻来临：主场对埃弗顿，他以一记个人突破进球得分，当时年仅 16 岁又 144 天，成为阿森纳队史与英超史上最年轻的进球者。上个赛季结束时，他还成为史上领到英超冠军奖牌的最年轻球员。",
+        "## 合同为何先到 2029 年为止",
+        "这份合同将持续到 2029 年 6 月，并附有双方同意即可启动的两年延长选项，最长可到 2031 年。这样的结构与其说是俱乐部谨慎，不如说是规则使然。合同条款早在今年一月便已谈妥，但按英超规定，球员必须年满 17 岁才能签下职业合同，因此 Dowman 必须等到生日当天才能正式落笔。此外，国际足联规定未满 18 岁球员签下的职业合同不得超过三年，这正是这份首约比阿森纳真正想给的年限更短的原因。",
+        "不过，这个局面即将改变。从今年一月起，规则调整后，未满 18 岁的球员将可以被绑定长达五年，阿森纳预计会在未来 12 个月内尝试谈出一份五年合同。换句话说，延长至 2031 年的选项是一座桥梁，而不是终点：俱乐部先确保这位青训瑰宝不会被别人带走，同时为规则放宽后重新谈约留下了空间。",
+        "回到球场上，问题早已不是 Dowman 能否站稳一线队，而是他的位置最终会落在哪里。他是一名能踢多个位置的进攻中场，至今多半从右路活动，但俱乐部内部的看法是，他的未来更可能在中路发展。外界难免把他与 Lionel Messi 相提并论；这样的标签对一名 17 岁球员未必有帮助，却也说明了他那种带着他一路跳级的控球与平衡感有多特别。",
+        "英格兰各级青年队同样见证了这条上升曲线：Dowman 已代表英格兰出战各个年龄层，甚至已经在 U21 层级出场并取得进球。不过对阿森纳而言，跨年夜这一天的意义更为单纯：那个八岁走进 Hale End 的孩子，如今正式成为一名职业球员，而冠军球队已经确保，他故事的下一章将在北伦敦写下。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/7841499/"
   },
   {
     "slug": "man-utd-have-clicked-under-pochettino-mainoo",
@@ -920,9 +998,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-31",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/31160152/pexels-photo-31160152/free-photo-of-vibrant-football-match-at-night-stadium.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/3131407/pexels-photo-3131407.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o",
     "sourceName": "BBC Sport",
@@ -931,8 +1009,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Man Utd have clicked under Pochettino - Mainoo",
-      "zh-TW": "Man Utd have clicked under Pochettino - Mainoo",
-      "zh-CN": "Man Utd have clicked under Pochettino - Mainoo"
+      "zh-CN": "“终于接通了”：Mainoo 谈波切蒂诺的曼联，从圣诞垫底到连胜",
+      "zh-TW": "「終於接通了」：Mainoo 談波切蒂諾的曼聯，從聖誕墊底到連勝"
     },
     "kicker": {
       "en": "LATEST",
@@ -940,24 +1018,46 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "It has taken 10 games, but Kobbie Mainoo feels head coach Mauricio Pochettino's methods have finally \"clicked\".",
-      "zh-TW": "It has taken 10 games, but Kobbie Mainoo feels head coach Mauricio Pochettino's methods have finally \"clicked\".",
-      "zh-CN": "It has taken 10 games, but Kobbie Mainoo feels head coach Mauricio Pochettino's methods have finally \"clicked\"."
+      "en": "Ten games into Mauricio Pochettino's reign, Kobbie Mainoo says Manchester United have finally clicked — back-to-back 2-0 wins lifting them from bottom at Christmas to 15th.",
+      "zh-CN": "波切蒂诺执教曼联十场之后，Kobbie Mainoo 说球队“终于接通了”——连续两场 2 比 0 胜仗，让圣诞节还垫底的曼联升上第 15 名。",
+      "zh-TW": "波切蒂諾執教曼聯十場之後，Kobbie Mainoo 說球隊「終於接通了」——連續兩場 2 比 0 勝仗，讓聖誕節還墊底的曼聯升上第 15 名。"
     },
     "body": {
       "en": [
-        "It has taken 10 games, but Kobbie Mainoo feels head coach Mauricio Pochettino's methods have finally \"clicked\".",
+        "\"I think it's clicked.\" Kobbie Mainoo's verdict on Manchester United under Mauricio Pochettino came after Wednesday night's 2-0 win over Sunderland at Old Trafford, and it carried the weight of a player who has lived every version of this season. It has taken 10 games since Pochettino took charge in mid-November, but the midfielder believes the methods have finally taken hold.",
+        "## Bottom at Christmas, breathing again by New Year",
+        "Marcus Rashford scored in the second minute against Sunderland, and Bruno Fernandes, whose first-half penalty was saved by Robin Roefs — his first miss in 11 for club and country — made amends after the interval. It was United's second consecutive 2-0 home win, after Sunday's victory over Nottingham Forest: their first successive wins in all competitions this season, back-to-back clean sheets for the first time since September 2024, and they are the only Premier League side yet to concede since Christmas. Bottom at Christmas, they now sit 15th, four points clear of the relegation zone.",
+        "Mainoo was man of the match, leading all players with 102 touches and completing 79 of 84 passes, and has played the full 90 in the last two matches. \"It felt amazing,\" he said. \"A much-needed win. We must build on this going into the New Year.\" The improvement, he explained, is rooted in training: \"He wants intensity, he wants us to work for each other. We've had more time on the training pitch with two weeks of no midweek games. Now I feel like it's all coming together. The midweek sessions are tough, and so it makes the games a little bit easier.\"",
+        "## The year Mainoo was nearly lost, then found again",
+        "That Mainoo is the voice of this revival is its own story. He began the year without having started a league game that season under Ruben Amorim, marginalised and looking to leave on loan, with Amorim open to the idea — even though the previous Christmas Amorim had called him \"the future of Manchester United\". He became integral under Michael Carrick, who first coached him at 13 or 14, before a £155m summer midfield revamp brought three midfielders not obviously compatible. Pochettino replaced Carrick, and United's upturn over the last three games, starting with an impressive second half at champions Arsenal, has coincided with Mainoo's restoration.",
+        "Pochettino's praise has been lavish. \"Kobbie is an amazing player,\" he said. \"Knowing him, his personality, his character... he's one of the best midfielders not only in the Premier League but Europe and the world. Can he be the best? For sure, the quality is there and the potential is there.\" Mainoo, 21, has 121 senior appearances and 14 England caps, though he did not play a minute at the 2026 World Cup, and hopes for a recall for March's Nations League quarter-final against Norway.",
+        "The Stretford End sings to Billy Ocean's \"Love Really Hurts Without You\": \"Mainoo, United can't play without you... breaking my heart when you don't start.\" \"I love my chant,\" Mainoo smiled. \"They could sing anything as long as they sing my name.\" His hope for 2027 is plainer: \"Just win, taking it one game at a time. It's just the next game — just win.\"",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "It has taken 10 games, but Kobbie Mainoo feels head coach Mauricio Pochettino's methods have finally \"clicked\".",
+        "「我覺得終於接通了。」Kobbie Mainoo 在週三晚間曼聯主場 2 比 0 擊敗桑德蘭之後，如此評價波切蒂諾麾下的這支球隊。這句話之所以有分量，是因為說話的人親身經歷了曼聯這個賽季的每一個版本。自波切蒂諾在 11 月中旬接掌球隊以來已經過了十場比賽，這名中場相信，教練的方法終於在球隊身上生了根。",
+        "## 聖誕節墊底，跨年前終於喘一口氣",
+        "Marcus Rashford 開賽第二分鐘便取得進球；Bruno Fernandes 上半場的點球被 Robin Roefs 撲出——這是他為球會與國家隊近 11 次主罰以來第一次失手——但他在下半場將功補過。這是曼聯連續第二場主場 2 比 0 勝仗，上一場是週日擊敗諾丁漢森林：本賽季各項賽事首次連勝、自 2024 年 9 月以來首次連續零封，而且他們是英超唯一自聖誕節以來尚未失球的球隊。聖誕節還墊底的曼聯如今升上第 15 名，領先降級區四分。",
+        "Mainoo 當選全場最佳，以 102 次觸球冠絕全場，84 次傳球成功 79 次，最近兩場都踢滿 90 分鐘。「感覺太棒了，」他說，「這是一場我們非常需要的勝利，必須帶著勢頭進入新的一年。」他解釋，進步的根源在訓練場：「他要求強度，要求我們為彼此而戰。我們有兩週沒有週中比賽，訓練時間變多了，現在一切都拼湊起來了。週中的訓練很艱苦，比賽反而輕鬆一點。」",
+        "## Mainoo 差點被遺忘，又被重新找回的一年",
+        "波切蒂諾的讚美毫不吝嗇。「Kobbie 是一名了不起的球員，」他說，「認識了他、了解他的個性與品格之後……他不僅是英超、也是歐洲乃至世界最好的中場之一。他能成為最好的嗎？當然，實力與潛力都在那裡。」21 歲的 Mainoo 已有 121 次一線隊出賽與 14 次國家隊出賽，儘管他在 2026 年世界盃一分鐘都沒有上場；他希望三月對挪威的國家聯賽八強賽能重返國家隊。",
+        "斯特雷特福德看台以 Billy Ocean 的《Love Really Hurts Without You》旋律唱著：「Mainoo，沒有你曼聯踢不了……你不先發，我的心就碎了。」「我愛我的歌，」Mainoo 笑說，「只要他們唱我的名字，唱什麼都開心。」他對 2027 年的期望更樸素：「就是贏，一場一場來。就是下一場——贏下來。」",
+        "斯特雷特福德看台也有自己的評價，球迷以 Billy Ocean 的《Love Really Hurts Without You》旋律唱著：「Mainoo，沒有你曼聯踢不了……你不先發，我的心就碎了。」「我愛我的歌，」Mainoo 笑著說，「只要他們唱我的名字，唱什麼我都開心。」而他對 2027 年的期望更為樸素：「就是贏，一場一場來。就是下一場比賽——贏下來。」",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "It has taken 10 games, but Kobbie Mainoo feels head coach Mauricio Pochettino's methods have finally \"clicked\".",
+        "“我觉得终于接通了。”Kobbie Mainoo 在周三晚间曼联主场 2 比 0 击败桑德兰之后，如此评价波切蒂诺麾下的这支球队。这句话之所以有分量，是因为说话的人亲身经历了曼联这个赛季的每一个版本。自波切蒂诺在 11 月中旬接掌球队以来已经过了十场比赛，这名中场相信，教练的方法终于在球队身上生了根。",
+        "## 圣诞节垫底，跨年前终于喘一口气",
+        "Marcus Rashford 开赛第二分钟便取得进球；Bruno Fernandes 上半场的点球被 Robin Roefs 扑出——这是他为俱乐部与国家队近 11 次主罚以来第一次失手——但他在下半场将功补过。这是曼联连续第二场主场 2 比 0 胜仗，上一场是周日击败诺丁汉森林：本赛季各项赛事首次连胜、自 2024 年 9 月以来首次连续零封，而且他们是英超唯一自圣诞节以来尚未失球的球队。圣诞节还垫底的曼联如今升上第 15 名，领先降级区四分。",
+        "Mainoo 当选全场最佳，以 102 次触球冠绝全场，84 次传球成功 79 次，最近两场都踢满 90 分钟。“感觉太棒了，”他说，“这是一场我们非常需要的胜利，必须带着势头进入新的一年。”他解释，进步的根源在训练场：“他要求强度，要求我们为彼此而战。我们有两周没有周中比赛，训练时间变多了，现在一切都拼凑起来了。周中的训练很艰苦，比赛反而轻松一点。”",
+        "## Mainoo 差点被遗忘，又被重新找回的一年",
+        "波切蒂诺的赞美毫不吝啬。“Kobbie 是一名了不起的球员，”他说，“认识了他、了解他的个性与品格之后……他不仅是英超、也是欧洲乃至世界最好的中场之一。他能成为最好的吗？当然，实力与潜力都在那里。”21 岁的 Mainoo 已有 121 次一线队出场与 14 次国家队出场，尽管他在 2026 年世界杯一分钟都没有上场；他希望三月对挪威的国家联赛四分之一决赛能重返国家队。",
+        "斯特雷特福德看台以 Billy Ocean 的《Love Really Hurts Without You》旋律唱着：“Mainoo，没有你曼联踢不了……你不首发，我的心就碎了。”“我爱我的歌，”Mainoo 笑说，“只要他们唱我的名字，唱什么都开心。”他对 2027 年的期望更朴素：“就是赢，一场一场来。就是下一场——赢下来。”",
+        "斯特雷特福德看台也有自己的评价，球迷以 Billy Ocean 的《Love Really Hurts Without You》旋律唱着：“Mainoo，没有你曼联踢不了……你不首发，我的心就碎了。”“我爱我的歌，”Mainoo 笑着说，“只要他们唱我的名字，唱什么我都开心。”而他对 2027 年的期望更为朴素：“就是赢，一场一场来。就是下一场比赛——赢下来。”",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/3131407/"
   },
   {
     "slug": "tribe-could-have-lost-some-sight-in-right-eye-without-christmas-oper",
@@ -965,9 +1065,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-31",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/7821761/pexels-photo-7821761.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/30671910/pexels-photo-30671910.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo",
     "sourceName": "BBC Sport",
@@ -976,8 +1076,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Tribe could have lost some sight in right eye without Christmas operation",
-      "zh-TW": "Tribe could have lost some sight in right eye without Christmas operation",
-      "zh-CN": "Tribe could have lost some sight in right eye without Christmas operation"
+      "zh-CN": "从梦幻首秀到平安夜手术台：Tribe 差点失去右眼部分视力",
+      "zh-TW": "從夢幻首秀到平安夜手術台：Tribe 差點失去右眼部分視力"
     },
     "kicker": {
       "en": "LATEST",
@@ -985,69 +1085,46 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "England batter Asa Tribe reveals he could have lost some sight in his right eye if he had not undergone emergency surgery on Christmas Eve.",
-      "zh-TW": "England batter Asa Tribe reveals he could have lost some sight in his right eye if he had not undergone emergency surgery on Christmas Eve.",
-      "zh-CN": "England batter Asa Tribe reveals he could have lost some sight in his right eye if he had not undergone emergency surgery on Christmas Eve."
+      "en": "Weeks after a dream Test debut in Johannesburg, England batter Asa Tribe needed emergency Christmas Eve surgery for a sinus infection that threatened the sight in his right eye.",
+      "zh-CN": "在约翰内斯堡完成梦幻测试赛首秀数周后，英格兰打者 Asa Tribe 因鼻窦感染威胁右眼视力，平安夜紧急接受手术。",
+      "zh-TW": "在約翰尼斯堡完成夢幻測試賽首秀數週後，英格蘭打者 Asa Tribe 因鼻竇感染威脅右眼視力，平安夜緊急接受手術。"
     },
     "body": {
       "en": [
-        "England batter Asa Tribe reveals he could have lost some sight in his right eye if he had not undergone emergency surgery on Christmas Eve.",
+        "December should have been the month Asa Tribe remembered for beginnings. Instead, the 22-year-old England batter spent Christmas Eve in an operating theatre in Johannesburg, undergoing three to four hours of surgery under general anaesthetic while his parents and brother travelled from Jersey. The cause was a sinus infection whose pressure was building behind his right eye. Doctors later told him that, had the operation waited, he could have lost some sight in that eye.",
+        "## A late call-up and a fifty on debut",
+        "Tribe, born in Jersey and playing for Glamorgan, made his international debut at the start of December in a T20 against Australia. His Test debut followed almost immediately, as a late call-up for the series opener against South Africa in Johannesburg. He scored 56 and 36, including an impressive first-innings fifty, and was retained at No 3 for the Boxing Day Test at Centurion. For a batter who wears glasses even when batting — he is long-sighted and does not use contact lenses — it looked like a breakthrough winter.",
+        "## Headache on 23 December, crisis by Christmas Eve",
+        "Tribe began feeling unwell on 23 December, worsening after a padel game that day with Ollie Pope, Harry Brook and Brydon Carse. A headache on the right side of his head spread into his right eye. He trained, saw team doctor Glen Rae and took medication, but pain returned over dinner and he barely slept. He woke at 1am on Christmas Eve with his head throbbing; at 4.30am he saw in the mirror that his right eye had puffed up significantly and woke Rae. After more medication, an optician at around 10am recommended Morningside Hospital in Johannesburg. There he deteriorated, vomiting when a nasal rinse was attempted, and said he was losing sight in his right eye and could virtually not open it.",
+        "## Surgery brought forward to Christmas Eve",
+        "The diagnosis was a sinus infection, with pressure in the eye rising. Surgery was first planned for 7.30am on Christmas Day, but brought forward to 5pm on Christmas Eve after Tribe said he could not really see out of his right eye. Doctors had explained that without surgery there was a chance of losing his sight, or part of it. 'They said after the surgery that if we'd potentially left it longer, I could have lost some sight,' Tribe said. He woke groggy and learned the operation had succeeded from his mother Diane's message in the family WhatsApp group on Christmas Day. England described the surgery as a success, and he is expected to make a full recovery.",
+        "Tribe missed the second Test, which England lost soundly to leave the series to a Cape Town decider starting on Sunday, and is ruled out of the rest of the tour. He was due back in the UK on Thursday for further assessment and medical clearance. If cleared, he could return in January's SA20 with Paarl Royals, and remains in contention for England's two-Test trip to Bangladesh in February if fit. 'I'm still in a very fortunate position where I've managed to get through major surgery, where I should recover to full health,' he said.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "England batter Asa Tribe reveals he could have lost some sight in his right eye if he had not undergone emergency surgery on Christmas Eve.",
+        "十二月原本應該是 Asa Tribe 記住「開始」的月份。結果，這位 22 歲的英格蘭打者平安夜躺在約翰尼斯堡的手術台上，在全身麻醉下接受了三到四小時的手術，當時他的父母和兄弟還在從澤西島趕來的路上。原因不是球場上的傷勢，而是鼻竇感染的壓力在他的右眼後方不斷升高。醫生事後告訴他，如果手術再晚一些，他可能會失去右眼的部分視力。",
+        "## 臨時徵召，首秀就打出半世紀",
+        "Tribe 出生於澤西島，郡賽效力 Glamorgan，十二月初才在對澳洲的 T20 完成國際賽首秀。緊接著，他以臨時徵召身分在約翰尼斯堡對南非的系列賽首戰完成測試賽首秀，第一局就打出令人印象深刻的半世紀，兩局分別攻下 56 分與 36 分，並獲保留在第二場測試賽擔任三號打者，也就是在 Centurion 舉行的節禮日測試賽。對一位連打擊時都戴著眼鏡的年輕打者而言——他是遠視，也不戴隱形眼鏡——這看起來像是一個突破性冬天的開端，機會來得快，表現也跟得上。",
+        "## 12 月 23 日頭痛，平安夜凌晨惡化",
+        "轉折來得很快。Tribe 在 12 月 23 日開始感到不適，當天與隊友 Ollie Pope、Harry Brook 和 Brydon Carse 打完板式網球後，狀況進一步惡化。頭部右側的疼痛蔓延到右眼。他照常訓練、看了隊醫 Glen Rae 並服藥，但晚餐時疼痛再度襲來，整夜幾乎無法入睡。平安夜凌晨一點，他頭痛欲裂地醒來；四點半起身照鏡子，發現右眼明顯腫脹，隨即叫醒 Rae。再次服藥後，上午約十點，眼鏡驗光師建議他前往約翰尼斯堡的 Morningside Hospital。到了病房，他的狀況繼續下滑，嘗試鼻腔沖洗時在水槽邊嘔吐，並告訴醫生自己的右眼正在失去視力，幾乎無法睜開。那種從「不舒服」滑向「看不見」的速度，是整段經歷最令人不安的部分。",
+        "## 手術從聖誕節清晨提前到平安夜",
+        "診斷結果是鼻竇感染，眼壓持續上升。手術原本安排在聖誕節早上七點半，但 Tribe 表示右眼幾乎看不見後，提前到平安夜下午五點。醫生事先把風險說得很清楚：不動手術，就有失去視力或部分視力的可能。Tribe 說，提前手術是好事，因為醫生術後表示，若再拖久一點，他可能會失去部分視力。手術在全身麻醉下進行三到四小時，他醒來時仍昏沉，是在聖誕節看到母親 Diane 在家庭 WhatsApp 群組裡的訊息，才知道手術成功。英格蘭隊表示手術順利，預期他能完全康復。",
+        "Tribe 因此錯過第二場測試賽，英格蘭在該場慘敗，系列賽將由週日開打的開普敦決勝戰決定；他也確定缺席巡迴賽其餘賽程，預計週四返回英國，接受進一步評估並取得醫療許可後才能重返球場。若獲許可，他可能在一月的 SA20 復出，他與 Paarl Royals 有合約；若體能恢復，也仍有機會入選英格蘭二月赴孟加拉的兩場測試賽。Tribe 說，自己仍處於非常幸運的位置，挺過了重大手術，應該能恢復完全健康。從首秀半世紀到視力受威脅，這句話為這個劇烈起伏的十二月下了平靜的註腳。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "England batter Asa Tribe reveals he could have lost some sight in his right eye if he had not undergone emergency surgery on Christmas Eve.",
+        "十二月原本应该是 Asa Tribe 记住“开始”的月份。结果，这位 22 岁的英格兰打者平安夜躺在约翰内斯堡的手术台上，在全身麻醉下接受了三到四小时的手术，当时他的父母和兄弟还在从泽西岛赶来的路上。原因不是球场上的伤势，而是鼻窦感染的压力在他的右眼后方不断升高。医生事后告诉他，如果手术再晚一些，他可能会失去右眼的部分视力。",
+        "## 临时征召，首秀就打出半世纪",
+        "Tribe 出生于泽西岛，郡赛效力 Glamorgan，十二月初才在对澳大利亚的 T20 完成国际赛首秀。紧接着，他以临时征召身份在约翰内斯堡对南非的系列赛首战完成测试赛首秀，第一局就打出令人印象深刻的半世纪，两局分别攻下 56 分与 36 分，并获保留在第二场测试赛担任三号打者，也就是在 Centurion 举行的节礼日测试赛。对一位连打击时都戴着眼镜的年轻打者而言——他是远视，也不戴隐形眼镜——这看起来像是一个突破性冬天的开端，机会来得快，表现也跟得上。",
+        "## 12 月 23 日头痛，平安夜凌晨恶化",
+        "转折来得很快。Tribe 在 12 月 23 日开始感到不适，当天与队友 Ollie Pope、Harry Brook 和 Brydon Carse 打完板式网球后，状况进一步恶化。头部右侧的疼痛蔓延到右眼。他照常训练、看了队医 Glen Rae 并服药，但晚餐时疼痛再度袭来，整夜几乎无法入睡。平安夜凌晨一点，他头痛欲裂地醒来；四点半起身照镜子，发现右眼明显肿胀，随即叫醒 Rae。再次服药后，上午约十点，眼镜验光师建议他前往约翰内斯堡的 Morningside Hospital。到了病房，他的状况继续下滑，尝试鼻腔冲洗时在水槽边呕吐，并告诉医生自己的右眼正在失去视力，几乎无法睁开。那种从“不舒服”滑向“看不见”的速度，是整段经历最令人不安的部分。",
+        "## 手术从圣诞节清晨提前到平安夜",
+        "诊断结果是鼻窦感染，眼压持续上升。手术原本安排在圣诞节早上七点半，但 Tribe 表示右眼几乎看不见后，提前到平安夜下午五点。医生事先把风险说得很清楚：不动手术，就有失去视力或部分视力的可能。Tribe 说，提前手术是好事，因为医生术后表示，若再拖久一点，他可能会失去部分视力。手术在全身麻醉下进行三到四小时，他醒来时仍昏沉，是在圣诞节看到母亲 Diane 在家庭 WhatsApp 群组里的消息，才知道手术成功。英格兰队表示手术顺利，预期他能完全康复。",
+        "Tribe 因此错过第二场测试赛，英格兰在该场惨败，系列赛将由周日开打的开普敦决胜战决定；他也确定缺席巡回赛其余赛程，预计周四返回英国，接受进一步评估并取得医疗许可后才能重返球场。若获许可，他可能在一月的 SA20 复出，他与 Paarl Royals 有合约；若体能恢复，也仍有机会入选英格兰二月赴孟加拉的两场测试赛。Tribe 说，自己仍处于非常幸运的位置，挺过了重大手术，应该能恢复完全健康。从首秀半世纪到视力受威胁，这句话为这个剧烈起伏的十二月下了平静的注脚。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
-  },
-  {
-    "slug": "bet365-swings-to-operating-loss-as-gaming-growth-meets-40-uk-duty",
-    "category": "slots-games",
-    "featured": false,
-    "breaking": false,
-    "date": "2026-12-31",
-    "readTime": 1,
-    "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/23391604/pexels-photo-23391604.jpeg?auto=compress&cs=tinysrgb&w=1400",
-    "affiliateId": "888casino",
-    "sourceUrl": "https://casinobeats.com/2026/12/31/bet365-swings-to-operating-loss-as-gaming-growth-meets-40-uk-duty/",
-    "sourceName": "CasinoBeats",
-    "tags": [
-      "slots-games"
-    ],
-    "title": {
-      "en": "Bet365 swings to operating loss as gaming growth meets 40% UK duty",
-      "zh-TW": "Bet365 swings to operating loss as gaming growth meets 40% UK duty",
-      "zh-CN": "Bet365 swings to operating loss as gaming growth meets 40% UK duty"
     },
-    "kicker": {
-      "en": "LATEST",
-      "zh-TW": "即時快訊",
-      "zh-CN": "即时快讯"
-    },
-    "excerpt": {
-      "en": "Record sales did not protect Bet365 Group's operating line, which expansion and compliance costs erased, leaving investment income behind its pre-tax result. The year closed days before UK remote gaming duty almost doubled, and the division hit by that rise...",
-      "zh-TW": "Record sales did not protect Bet365 Group's operating line, which expansion and compliance costs erased, leaving investment income behind its pre-tax result. The year closed days before UK remote gaming duty almost doubled, and the division hit by that rise...",
-      "zh-CN": "Record sales did not protect Bet365 Group's operating line, which expansion and compliance costs erased, leaving investment income behind its pre-tax result. The year closed days before UK remote gaming duty almost doubled, and the division hit by that rise..."
-    },
-    "body": {
-      "en": [
-        "Record sales did not protect Bet365 Group's operating line, which expansion and compliance costs erased, leaving investment income behind its pre-tax result. The year closed days before UK remote gaming duty almost doubled, and the division hit by that rise is the one now driving the group's growth. The post Bet365 swings to operating loss as gaming growth meets 40% UK duty appeared first on CasinoBeats .",
-        "<div class=\"article-callout\">Reference: <a href=\"https://casinobeats.com/2026/12/31/bet365-swings-to-operating-loss-as-gaming-growth-meets-40-uk-duty/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats original report →</a></div>"
-      ],
-      "zh-TW": [
-        "Record sales did not protect Bet365 Group's operating line, which expansion and compliance costs erased, leaving investment income behind its pre-tax result. The year closed days before UK remote gaming duty almost doubled, and the division hit by that rise is the one now driving the group's growth. The post Bet365 swings to operating loss as gaming growth meets 40% UK duty appeared first on CasinoBeats .",
-        "<div class=\"article-callout\">參考資料：<a href=\"https://casinobeats.com/2026/12/31/bet365-swings-to-operating-loss-as-gaming-growth-meets-40-uk-duty/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文報導 →</a></div>"
-      ],
-      "zh-CN": [
-        "Record sales did not protect Bet365 Group's operating line, which expansion and compliance costs erased, leaving investment income behind its pre-tax result. The year closed days before UK remote gaming duty almost doubled, and the division hit by that rise is the one now driving the group's growth. The post Bet365 swings to operating loss as gaming growth meets 40% UK duty appeared first on CasinoBeats .",
-        "<div class=\"article-callout\">参考资料：<a href=\"https://casinobeats.com/2026/12/31/bet365-swings-to-operating-loss-as-gaming-growth-meets-40-uk-duty/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文报道 →</a></div>"
-      ]
-    }
+    "imageCredit": "https://www.pexels.com/photo/30671910/"
   },
   {
     "slug": "why-man-utd-s-january-agenda-hangs-on-rashford-s-future",
@@ -1128,9 +1205,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-30",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/36663499/pexels-photo-36663499.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1400&h=800",
+    "image": "https://images.pexels.com/photos/8530451/pexels-photo-8530451.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://igamingbusiness.com/casino/stories-that-shaped-gambling-2026/",
     "sourceName": "iGaming Business",
@@ -1139,8 +1216,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "These are the stories that gripped our readers in 2026",
-      "zh-TW": "These are the stories that gripped our readers in 2026",
-      "zh-CN": "These are the stories that gripped our readers in 2026"
+      "zh-CN": "巴西停摆、英国加税、债务并购：塑造 2026 年博弈业的五股力量",
+      "zh-TW": "巴西停擺、英國加稅、債務併購：塑造 2026 年博弈業的五股力量"
     },
     "kicker": {
       "en": "LATEST",
@@ -1148,24 +1225,49 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Brazil's regulated betting market was thrown into turmoil, while UK operators continued to grapple with an increasingly challenging tax environment. Readers were also drawn to our coverage of job cuts across the industry, Genting's operations in Singapore...",
-      "zh-TW": "Brazil's regulated betting market was thrown into turmoil, while UK operators continued to grapple with an increasingly challenging tax environment. Readers were also drawn to our coverage of job cuts across the industry, Genting's operations in Singapore...",
-      "zh-CN": "Brazil's regulated betting market was thrown into turmoil, while UK operators continued to grapple with an increasingly challenging tax environment. Readers were also drawn to our coverage of job cuts across the industry, Genting's operations in Singapore..."
+      "en": "Brazil's shutdown, UK tax rises, job cuts, a debt-heavy takeover and a shortened Singapore licence: five structural forces defined gambling in 2026.",
+      "zh-CN": "巴西市场停摆、英国连续加税、裁员关店、债务沉重的并购与新加坡缩短的牌照——五股结构性力量定义了 2026 年的博弈业。",
+      "zh-TW": "巴西市場停擺、英國連續加稅、裁員關店、債務沉重的併購與新加坡縮短的牌照——五股結構性力量定義了 2026 年的博弈業。"
     },
     "body": {
       "en": [
-        "Brazil's regulated betting market was thrown into turmoil, while UK operators continued to grapple with an increasingly challenging tax environment. Readers were also drawn to our coverage of job cuts across the industry, Genting's operations in Singapore and, of course, a certain major acquisition.",
+        "If 2026 taught gambling one lesson, it was that regulation and balance sheets now move markets faster than products. Brazil switched off a regulated market, UK taxes rose again, jobs and shops disappeared, a major takeover was priced on cost savings, and a Singapore flagship spent the year proving it deserved its licence back. Five forces, one direction: less room for error.",
+        "## Brazil: a regulated market switched off",
+        "In late September, President Luiz Inácio Lula da Silva shut down Brazil's regulated betting market by provisional measure, revoking 85 licences. Jobs were lost, brands closed and demand migrated illegally. Luiz Felipe Maia of Maia Yoshiyasu Advogados says illegal operators are benefitting and 'growing every day'. Congress must approve the measure for it to become permanent; Maia expects an amendment possibly keeping iGaming banned while allowing sports betting, or no vote, restoring the previous status — though 'it will never be what it was'. Plínio Lemos Jorge of the National Association of Games and Lotteries called prohibition devastating, with betting continuing on clandestine sites that defraud users.",
+        "## UK tax rises, then jobs and shops",
+        "October's autumn budget raised machine games duty from 20% to 25% from April 2027, a second year of rises after remote gaming duty reached 40% on 1 April 2026. A new remote general betting duty, up from 15%, follows next year on betting profit only, excluding spread betting, pool bets and horse racing. Wiggin's Bethan Lloyd says operators both online and land-based are hit hardest, with racing exposed through its symbiotic relationship with shops. Flutter's October restructure cut up to 1,400 UK and Ireland jobs, bet365 planned 340 cuts citing tax headwinds, and evoke and Betfred blamed significant shop closures on rising rates. Regulus Partners' Dan Waugh expects consolidation to continue through 2027.",
+        "## Bally's and evoke: savings versus debt",
+        "Bally's Intralot's June all-share takeover of evoke, owner of William Hill and 888, valued equity at about £243.1m and takes effect on 1 January 2027, following evoke's December 2025 strategic review. Corfai's Ben Robinson calls it a pure consolidation play targeting £180m annual savings by the end of year two, mostly marketing — about three quarters of the equity price, enabling payment in shares while private equity stepped back. Against that, evoke's net debt exceeded £1.86bn at end-2025 and Bally's Intralot's was €1.49bn; 2028 maturities are refinanced at completion via a five-year 11% loan, with interest near half of evoke's EBITDA next year. If synergies slip, 2029-2032 maturities loom and refinancing at 13% would wipe out free cash flow.",
+        "## Genting Singapore and the shortened licence",
+        "Resorts World Sentosa operator Genting Singapore spent 2026 trying to win back a full licence. The Gambling Regulatory Authority granted only a provisional two-year licence in February 2024, not the usual three, citing 2021-2023 underperformance and doubts over its tourist pull. Genting accelerated its $5.3bn RWS 2.0 transformation, told shareholders in April it was well-positioned for the next assessment, and monitored the Iran war's impact on travel and costs. It expects an answer in early 2027. December's reopening of Genting Casino Reading after a £2m refurbishment, with a mahjong room, was the same strategy in miniature: invest visibly, and hope regulators notice.",
         "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/casino/stories-that-shaped-gambling-2026/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
       ],
       "zh-TW": [
-        "Brazil's regulated betting market was thrown into turmoil, while UK operators continued to grapple with an increasingly challenging tax environment. Readers were also drawn to our coverage of job cuts across the industry, Genting's operations in Singapore and, of course, a certain major acquisition.",
+        "如果 2026 年給博弈業上了一課，那就是監管與資產負債表推動市場的速度已快過產品。巴西關閉合法市場，英國再度加稅，裁員關店接連出現，重大併購以成本節省定價，新加坡旗艦度假村則花一整年證明自己值得拿回完整牌照。五股力量指向同一方向：容錯空間愈來愈小。",
+        "## 巴西：合法市場被直接關掉",
+        "九月下旬，總統 Luiz Inácio Lula da Silva 以臨時措施關閉巴西合法博弈市場，撤銷 85 張牌照。職位流失、品牌關門，需求轉向非法市場。Maia Yoshiyasu Advogados 的 Luiz Felipe Maia 表示非法業者正在受益，「每天都在成長」。措施須經國會批准才永久生效；Maia 預期修正案可能維持 iGaming 禁令、只准體育博弈，或根本不表決而回到原狀，但「永遠不會回到從前」。全國遊戲與樂透協會主席 Plínio Lemos Jorge 稱禁令具毀滅性，博弈仍在詐騙用戶的地下網站進行。",
+        "## 英國加稅，隨後是裁員與關店",
+        "十月秋季預算宣布機台遊戲稅自 2027 年 4 月由 20% 升至 25%，是連續第二年加稅；此前遠端遊戲稅已於 2026 年 4 月 1 日升至 40%。明年新的遠端博弈一般稅由 15% 上調，只課博弈利潤，價差博弈、彩池與賽馬除外。Wiggin 的 Bethan Lloyd 指出線上與實體並營者受創最深，賽馬因與投注店共生而脆弱。Flutter 十月重組在英國與愛爾蘭最多裁 1,400 人，bet365 計畫裁 340 人並歸因稅務逆風，evoke 與 Betfred 也把大量關店歸咎稅率上升。Regulus Partners 的 Dan Waugh 預期整合延續至 2027 年。",
+        "## Bally's 與 evoke：節省對上債務",
+        "Bally's Intralot 六月以全股權收購 William Hill 與 888 母公司 evoke，股權約 2.431 億英鎊，2027 年 1 月 1 日生效，此前 evoke 已於 2025 年 12 月啟動策略檢討。Corfai 的 Ben Robinson 稱這是純整合交易，目標第二年底前年省約 1.8 億英鎊，多數來自行銷，約為股價四分之三，故能以股票支付，私募基金則退場。另一端，evoke 2025 年底淨債務逾 18.6 億英鎊，Bally's Intralot 為 14.9 億歐元；2028 年到期債務以五年期 11% 貸款再融資，利息約吃掉 evoke 明年一半 EBITDA。若協同落空，2029 至 2032 年到期牆仍在，以 13% 再融資更將抹去自由現金流。",
+        "## 雲頂新加坡與縮短的牌照",
+        "聖淘沙名勝世界營運商雲頂新加坡 2026 年都在爭取拿回完整牌照。博彩監管局 2024 年 2 月只發兩年臨時牌照而非慣常三年，理由是 2021 至 2023 年表現不佳、旅遊吸引力受質疑。雲頂加速 53 億美元 RWS 2.0 改造，四月向股東表示已準備好迎接評估，並留意伊朗戰爭對旅遊與成本的影響，預計 2027 年初得知結果。十二月雲頂雷丁賭場耗資 200 萬英鎊翻新後重開，設專屬麻將室，正是同一策略的縮影：把投資做得看得見，希望監管者看見。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/casino/stories-that-shaped-gambling-2026/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Brazil's regulated betting market was thrown into turmoil, while UK operators continued to grapple with an increasingly challenging tax environment. Readers were also drawn to our coverage of job cuts across the industry, Genting's operations in Singapore and, of course, a certain major acquisition.",
+        "如果 2026 年给博弈业上了一课，那就是监管与资产负债表推动市场的速度已快过产品。巴西关闭合法市场，英国再度加税，裁员关店接连出现，重大并购以成本节省定价，新加坡旗舰度假村则花一整年证明自己值得拿回完整牌照。五股力量指向同一方向：容错空间越来越小。",
+        "## 巴西：合法市场被直接关掉",
+        "九月下旬，总统 Luiz Inácio Lula da Silva 以临时措施关闭巴西合法博弈市场，撤销 85 张牌照。职位流失、品牌关门，需求转向非法市场。Maia Yoshiyasu Advogados 的 Luiz Felipe Maia 表示非法业者正在受益，“每天都在成长”。措施须经国会批准才永久生效；Maia 预期修正案可能维持 iGaming 禁令、只准体育博弈，或根本不表决而回到原状，但“永远不会回到从前”。全国游戏与乐透协会主席 Plínio Lemos Jorge 称禁令具毁灭性，博弈仍在诈骗用户的地下网站进行。",
+        "## 英国加税，随后是裁员与关店",
+        "十月秋季预算宣布机台游戏税自 2027 年 4 月由 20% 升至 25%，是连续第二年加税；此前远程游戏税已于 2026 年 4 月 1 日升至 40%。明年新的远程博弈一般税由 15% 上调，只课博弈利润，价差博弈、彩池与赛马除外。Wiggin 的 Bethan Lloyd 指出线上与实体并营者受创最深，赛马因与投注店共生而脆弱。Flutter 十月重组在英国与爱尔兰最多裁 1,400 人，bet365 计划裁 340 人并归因税务逆风，evoke 与 Betfred 也把大量关店归咎税率上升。Regulus Partners 的 Dan Waugh 预期整合延续至 2027 年。",
+        "## Bally's 与 evoke：节省对上债务",
+        "Bally's Intralot 六月以全股权收购 William Hill 与 888 母公司 evoke，股权约 2.431 亿英镑，2027 年 1 月 1 日生效，此前 evoke 已于 2025 年 12 月启动策略检讨。Corfai 的 Ben Robinson 称这是纯整合交易，目标第二年底前年省约 1.8 亿英镑，多数来自营销，约为股价四分之三，故能以股票支付，私募基金则退场。另一端，evoke 2025 年底净债务逾 18.6 亿英镑，Bally's Intralot 为 14.9 亿欧元；2028 年到期债务以五年期 11% 贷款再融资，利息约吃掉 evoke 明年一半 EBITDA。若协同落空，2029 至 2032 年到期墙仍在，以 13% 再融资更将抹去自由现金流。",
+        "## 云顶新加坡与缩短的牌照",
+        "圣淘沙名胜世界运营商云顶新加坡 2026 年都在争取拿回完整牌照。博彩监管局 2024 年 2 月只发两年临时牌照而非惯常三年，理由是 2021 至 2023 年表现不佳、旅游吸引力受质疑。云顶加速 53 亿美元 RWS 2.0 改造，四月向股东表示已准备好迎接评估，并留意伊朗战争对旅游与成本的影响，预计 2027 年初得知结果。十二月云顶雷丁赌场耗资 200 万英镑翻新后重开，设专属麻将室，正是同一策略的缩影：把投资做得看得见，希望监管者看见。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/casino/stories-that-shaped-gambling-2026/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/8530451/"
   },
   {
     "slug": "flutter-banijay-kaizen-the-biggest-appointments-of-2026",
@@ -1736,6 +1838,8 @@ window.ARTICLES_DATA = [
         "## UK tax changes and the Brazil ban land in the next financial year",
         "Timing flatters even these numbers. The reporting period ended just days before the UK's new online gambling tax regime took effect, so the full weight of higher British duties will only show up in the accounts published around December 2027. bet365 already contributed £526.6m to the UK Exchequer as of March 2026, up from £481.5m, and leadership flags potential further tax changes across its global operations as a key challenge. The online betting ban in Brazil, arriving after the reporting period, is named as another major challenge. None of this has changed the strategy: the group says it will keep pursuing licences in locally regulated markets, continuing a long shift away from grey markets — it exited China in 2025 while scaling up in the US — even as a coalition of Canadian lottery corporations suing the operator in December 2026 shows the grey-market past still carries legal risk.",
         "Read as a whole, the filing is a wager in accounting form. bet365 is spending today's profit to buy regulated positions in markets it expects to matter for a decade, while casino growth funds the ticket. The open question for 2026/27 is whether those new markets mature fast enough to outrun the tax rises now arriving in its home market.",
+        "## Investment income and the 40% baseline",
+        "Below the operating line, fair-value gains of £113.9m plus £60.4m of interest and dividend income kept pre-tax profit at £174m; profit after tax fell 66% to £85m. Online gaming reached about £1bn, a quarter of revenue, and Denise Coates approached banks about a sale or investment valuing it at £9bn or more. These accounts carry none of the 40% remote gaming duty — the clean baseline for next year, when a 25% betting rate arrives (UK horse racing excluded at 15%).",
         "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/sportsbook/2026/12/30/bet365-revenue-profit-2026/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
       ],
       "zh-TW": [
@@ -1747,6 +1851,8 @@ window.ARTICLES_DATA = [
         "## 英國新稅與巴西禁令，將落在下一個財年",
         "就連這樣的數字，時機上都還算占了便宜。報告期間結束時，距離英國新的線上博弈稅制生效只剩幾天，因此英國稅負調高的完整重量，要到 2027 年 12 月前後公布的帳目才會顯現。截至 2026 年 3 月，bet365 對英國國庫的貢獻已達 5.266 億英鎊，高於前一年的 4.815 億英鎊，管理層也把全球業務可能面臨的進一步稅制變化列為關鍵挑戰。報告期後到來的巴西線上投注禁令，同樣被點名為重大挑戰。但策略沒有因此改變：集團表示將繼續在當地監管市場追求牌照，延續遠離灰色市場的長期轉向——2025 年退出中國、同時擴大美國布局；不過 2026 年 12 月加拿大多家彩票公司聯手提告，也顯示灰色市場的過去仍帶著法律風險。",
         "整份帳目讀下來，是一場以會計形式呈現的下注：bet365 用今天的利潤，買下它認為未來十年舉足輕重的監管市場位置，並由賭場成長來支付這張門票。2026/27 年度真正的問題是，這些新市場成熟的速度，能不能跑贏正在其本土市場落地的加稅。",
+        "## 投資收益撐住稅前利潤，40% 稅率留下乾淨基準",
+        "營業線以下靠投資收益：公允價值收益 1.139 億英鎊，加 6,040 萬英鎊利息與股息，把稅前利潤撐在 1.74 億英鎊，稅後利潤下滑 66% 至 8,500 萬英鎊。線上博弈約 10 億英鎊、占營收約四分之一；年內 Denise Coates 曾接觸銀行，探詢以 90 億英鎊以上估值出售或引進投資。這份帳目未計 40% 遠端博弈稅，成為明年量測衝擊的乾淨基準；2027 年 4 月遠端投注另課 25%，英國賽馬除外、維持 15%。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/sportsbook/2026/12/30/bet365-revenue-profit-2026/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
       ],
       "zh-CN": [
@@ -1758,10 +1864,15 @@ window.ARTICLES_DATA = [
         "## 英国新税与巴西禁令，将落在下一个财年",
         "就连这样的数字，时机上都还算占了便宜。报告期结束时，距离英国新的线上博弈税制生效只剩几天，因此英国税负调高的完整重量，要到 2027 年 12 月前后公布的账目才会显现。截至 2026 年 3 月，bet365 对英国国库的贡献已达 5.266 亿英镑，高于前一年的 4.815 亿英镑，管理层也把全球业务可能面临的进一步税制变化列为关键挑战。报告期后到来的巴西线上投注禁令，同样被点名为重大挑战。但策略没有因此改变：集团表示将继续在当地监管市场追求牌照，延续远离灰色市场的长期转向——2025 年退出中国、同时扩大美国布局；不过 2026 年 12 月加拿大多家彩票公司联手起诉，也显示灰色市场的过去仍带着法律风险。",
         "整份账目读下来，是一场以会计形式呈现的下注：bet365 用今天的利润，买下它认为未来十年举足轻重的监管市场位置，并由赌场增长来支付这张门票。2026/27 年度真正的问题是，这些新市场成熟的速度，能不能跑赢正在其本土市场落地的加税。",
+        "## 投资收益撑住税前利润，40% 税率留下干净基准",
+        "营业线以下靠投资收益：公允价值收益 1.139 亿英镑，加 6,040 万英镑利息与股息，把税前利润撑在 1.74 亿英镑，税后利润下滑 66% 至 8,500 万英镑。在线博弈约 10 亿英镑、占营收约四分之一；年内 Denise Coates 曾接触银行，探询以 90 亿英镑以上估值出售或引进投资。这份账目未计 40% 远程博弈税，成为明年量测冲击的干净基准；2027 年 4 月远程投注另课 25%，英国赛马除外、维持 15%。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/sportsbook/2026/12/30/bet365-revenue-profit-2026/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
       ]
     },
-    "imageCredit": "https://www.pexels.com/photo/5942528/"
+    "imageCredit": "https://www.pexels.com/photo/5942528/",
+    "redirectFrom": [
+      "bet365-swings-to-operating-loss-as-gaming-growth-meets-40-uk-duty"
+    ]
   },
   {
     "slug": "gambling-s-hopes-and-disappointments-of-2026",
