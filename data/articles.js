@@ -780,6 +780,321 @@ window.ARTICLES_DATA = [
     "imageCredit": "https://www.pexels.com/photo/person-using-a-blue-calculator-5900186/"
   },
   {
+    "slug": "why-man-utd-s-january-agenda-hangs-on-rashford-s-future",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-31",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Why Man Utd's January agenda hangs on Rashford's future",
+      "zh-TW": "Why Man Utd's January agenda hangs on Rashford's future",
+      "zh-CN": "Why Man Utd's January agenda hangs on Rashford's future"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy.",
+      "zh-TW": "Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy.",
+      "zh-CN": "Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy."
+    },
+    "body": {
+      "en": [
+        "Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "flutter-banijay-kaizen-the-biggest-appointments-of-2026",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-30",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/24643920/pexels-photo-24643920.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/features/2026/12/30/biggest-appointments-of-2026/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Flutter, Banijay, Kaizen: the biggest appointments of 2026",
+      "zh-TW": "Flutter, Banijay, Kaizen: the biggest appointments of 2026",
+      "zh-CN": "Flutter, Banijay, Kaizen: the biggest appointments of 2026"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "This year has not only seen a whole host of regulatory changes, but also plenty at the top of the industry’s biggest businesses. From Flutter Entertainment and Kaizen Gaming, to Aristocrat and Rank Group, SBC News looks at the most high-profile C-suite...",
+      "zh-TW": "This year has not only seen a whole host of regulatory changes, but also plenty at the top of the industry’s biggest businesses. From Flutter Entertainment and Kaizen Gaming, to Aristocrat and Rank Group, SBC News looks at the most high-profile C-suite...",
+      "zh-CN": "This year has not only seen a whole host of regulatory changes, but also plenty at the top of the industry’s biggest businesses. From Flutter Entertainment and Kaizen Gaming, to Aristocrat and Rank Group, SBC News looks at the most high-profile C-suite..."
+    },
+    "body": {
+      "en": [
+        "This year has not only seen a whole host of regulatory changes, but also plenty at the top of the industry’s biggest businesses. From Flutter Entertainment and Kaizen Gaming, to Aristocrat and Rank Group, SBC News looks at the most high-profile C-suite changes of 2026. Dan Taylor becomes Flutter CEO Dan Taylor’s appointment as Group […]",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/features/2026/12/30/biggest-appointments-of-2026/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "This year has not only seen a whole host of regulatory changes, but also plenty at the top of the industry’s biggest businesses. From Flutter Entertainment and Kaizen Gaming, to Aristocrat and Rank Group, SBC News looks at the most high-profile C-suite changes of 2026. Dan Taylor becomes Flutter CEO Dan Taylor’s appointment as Group […]",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/features/2026/12/30/biggest-appointments-of-2026/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "This year has not only seen a whole host of regulatory changes, but also plenty at the top of the industry’s biggest businesses. From Flutter Entertainment and Kaizen Gaming, to Aristocrat and Rank Group, SBC News looks at the most high-profile C-suite changes of 2026. Dan Taylor becomes Flutter CEO Dan Taylor’s appointment as Group […]",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/features/2026/12/30/biggest-appointments-of-2026/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "mbes-for-weston-stoecker-and-norris-in-new-year-honours",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-30",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/14317218/pexels-photo-14317218.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/articles/cre33l4leyvyo",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "MBEs for Weston, Stoecker and Norris in New Year Honours",
+      "zh-TW": "MBEs for Weston, Stoecker and Norris in New Year Honours",
+      "zh-CN": "MBEs for Weston, Stoecker and Norris in New Year Honours"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Winter Olympic gold medallists Matt Weston and Tabby Stoecker plus Formula One driver Lando Norris are awarded MBEs in the New Year Honours list.",
+      "zh-TW": "Winter Olympic gold medallists Matt Weston and Tabby Stoecker plus Formula One driver Lando Norris are awarded MBEs in the New Year Honours list.",
+      "zh-CN": "Winter Olympic gold medallists Matt Weston and Tabby Stoecker plus Formula One driver Lando Norris are awarded MBEs in the New Year Honours list."
+    },
+    "body": {
+      "en": [
+        "Winter Olympic gold medallists Matt Weston and Tabby Stoecker plus Formula One driver Lando Norris are awarded MBEs in the New Year Honours list.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/articles/cre33l4leyvyo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Winter Olympic gold medallists Matt Weston and Tabby Stoecker plus Formula One driver Lando Norris are awarded MBEs in the New Year Honours list.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/articles/cre33l4leyvyo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Winter Olympic gold medallists Matt Weston and Tabby Stoecker plus Formula One driver Lando Norris are awarded MBEs in the New Year Honours list.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/articles/cre33l4leyvyo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "he-s-a-player-i-love-arteta-rules-out-lewis-skelly-move",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-30",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/24709179/pexels-photo-24709179.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cx4gg2mj93lvo",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "'He's a player I love' - Arteta rules out Lewis-Skelly move",
+      "zh-TW": "'He's a player I love' - Arteta rules out Lewis-Skelly move",
+      "zh-CN": "'He's a player I love' - Arteta rules out Lewis-Skelly move"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Mikel Arteta says leaving Myles Lewis-Skelly out of the Arsenal matchday squad has been \"extremely painful\" - but he is still a player he \"loves\".",
+      "zh-TW": "Mikel Arteta says leaving Myles Lewis-Skelly out of the Arsenal matchday squad has been \"extremely painful\" - but he is still a player he \"loves\".",
+      "zh-CN": "Mikel Arteta says leaving Myles Lewis-Skelly out of the Arsenal matchday squad has been \"extremely painful\" - but he is still a player he \"loves\"."
+    },
+    "body": {
+      "en": [
+        "Mikel Arteta says leaving Myles Lewis-Skelly out of the Arsenal matchday squad has been \"extremely painful\" - but he is still a player he \"loves\".",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/cx4gg2mj93lvo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Mikel Arteta says leaving Myles Lewis-Skelly out of the Arsenal matchday squad has been \"extremely painful\" - but he is still a player he \"loves\".",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cx4gg2mj93lvo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Mikel Arteta says leaving Myles Lewis-Skelly out of the Arsenal matchday squad has been \"extremely painful\" - but he is still a player he \"loves\".",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cx4gg2mj93lvo\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "martha-brincat-mga-good-regulation-is-not-necessarily-more-regulatio",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-30",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/17408748/pexels-photo-17408748.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://focusgn.com/martha-brincat-mga-gaming-outlook",
+    "sourceName": "Focus Gaming News",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Martha Brincat, MGA: “Good regulation is not necessarily more regulation”",
+      "zh-TW": "Martha Brincat, MGA: “Good regulation is not necessarily more regulation”",
+      "zh-CN": "Martha Brincat, MGA: “Good regulation is not necessarily more regulation”"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "The Malta Gaming Authority’s Chief Regulatory Officer reviews a year shaped by AI and prediction markets, and explains what the EU’s new anti-money laundering framework will mean for operators in 2027. Key takeaways: Martha Brincat, chief regulatory officer...",
+      "zh-TW": "The Malta Gaming Authority’s Chief Regulatory Officer reviews a year shaped by AI and prediction markets, and explains what the EU’s new anti-money laundering framework will mean for operators in 2027. Key takeaways: Martha Brincat, chief regulatory officer...",
+      "zh-CN": "The Malta Gaming Authority’s Chief Regulatory Officer reviews a year shaped by AI and prediction markets, and explains what the EU’s new anti-money laundering framework will mean for operators in 2027. Key takeaways: Martha Brincat, chief regulatory officer..."
+    },
+    "body": {
+      "en": [
+        "The Malta Gaming Authority’s Chief Regulatory Officer reviews a year shaped by AI and prediction markets, and explains what the EU’s new anti-money laundering framework will mean for operators in 2027. Key takeaways: Martha Brincat, chief regulatory officer at the Malta Gaming Authority (MGA), said the biggest challenge in 2026 was navigating an increasingly fragmented...",
+        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/martha-brincat-mga-gaming-outlook\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "The Malta Gaming Authority’s Chief Regulatory Officer reviews a year shaped by AI and prediction markets, and explains what the EU’s new anti-money laundering framework will mean for operators in 2027. Key takeaways: Martha Brincat, chief regulatory officer at the Malta Gaming Authority (MGA), said the biggest challenge in 2026 was navigating an increasingly fragmented...",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/martha-brincat-mga-gaming-outlook\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "The Malta Gaming Authority’s Chief Regulatory Officer reviews a year shaped by AI and prediction markets, and explains what the EU’s new anti-money laundering framework will mean for operators in 2027. Key takeaways: Martha Brincat, chief regulatory officer at the Malta Gaming Authority (MGA), said the biggest challenge in 2026 was navigating an increasingly fragmented...",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/martha-brincat-mga-gaming-outlook\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "from-a-party-with-busta-rhymes-to-formula-1-how-did-melbet-partners-",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-30",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/5900186/pexels-photo-5900186.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://focusgn.com/from-a-party-with-busta-rhymes-to-formula-1-how-did-melbet-partners-affiliates-anniversary-year-go",
+    "sourceName": "Focus Gaming News",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "From a party with Busta Rhymes to Formula 1: how did MelBet Partners & Affiliates’ anniversary year go?",
+      "zh-TW": "From a party with Busta Rhymes to Formula 1: how did MelBet Partners & Affiliates’ anniversary year go?",
+      "zh-CN": "From a party with Busta Rhymes to Formula 1: how did MelBet Partners & Affiliates’ anniversary year go?"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "A year ago, MelBet Partners & Affiliates promised to celebrate MelBet’s 15th anniversary with its partners all year long. Back then, no one could have imagined how much would happen over the next 12 months. 2026 is coming to an end, so let’s take stock. Did...",
+      "zh-TW": "A year ago, MelBet Partners & Affiliates promised to celebrate MelBet’s 15th anniversary with its partners all year long. Back then, no one could have imagined how much would happen over the next 12 months. 2026 is coming to an end, so let’s take stock. Did...",
+      "zh-CN": "A year ago, MelBet Partners & Affiliates promised to celebrate MelBet’s 15th anniversary with its partners all year long. Back then, no one could have imagined how much would happen over the next 12 months. 2026 is coming to an end, so let’s take stock. Did..."
+    },
+    "body": {
+      "en": [
+        "A year ago, MelBet Partners & Affiliates promised to celebrate MelBet’s 15th anniversary with its partners all year long. Back then, no one could have imagined how much would happen over the next 12 months. 2026 is coming to an end, so let’s take stock. Did the MelBet Partners & Affiliates team live up to...",
+        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/from-a-party-with-busta-rhymes-to-formula-1-how-did-melbet-partners-affiliates-anniversary-year-go\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "A year ago, MelBet Partners & Affiliates promised to celebrate MelBet’s 15th anniversary with its partners all year long. Back then, no one could have imagined how much would happen over the next 12 months. 2026 is coming to an end, so let’s take stock. Did the MelBet Partners & Affiliates team live up to...",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/from-a-party-with-busta-rhymes-to-formula-1-how-did-melbet-partners-affiliates-anniversary-year-go\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "A year ago, MelBet Partners & Affiliates promised to celebrate MelBet’s 15th anniversary with its partners all year long. Back then, no one could have imagined how much would happen over the next 12 months. 2026 is coming to an end, so let’s take stock. Did the MelBet Partners & Affiliates team live up to...",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/from-a-party-with-busta-rhymes-to-formula-1-how-did-melbet-partners-affiliates-anniversary-year-go\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "pauline-hot-anj-worldwide-the-defining-challenge-of-the-year-for-the",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-30",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/23391604/pexels-photo-23391604.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://focusgn.com/anj-pauline-hot-prediction-markets",
+    "sourceName": "Focus Gaming News",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Pauline Hot, ANJ: “Worldwide, the defining challenge of the year for the gambling industry was undoubtedly the rapid growth of prediction markets”",
+      "zh-TW": "Pauline Hot, ANJ: “Worldwide, the defining challenge of the year for the gambling industry was undoubtedly the rapid growth of prediction markets”",
+      "zh-CN": "Pauline Hot, ANJ: “Worldwide, the defining challenge of the year for the gambling industry was undoubtedly the rapid growth of prediction markets”"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "The ANJ Director General says prediction markets expose players to the same risks as other gambling, and that its algorithm identified 600,000 excessive gamblers online. Key takeaways: Pauline Hot, director general of France’s Autorité nationale des jeux...",
+      "zh-TW": "The ANJ Director General says prediction markets expose players to the same risks as other gambling, and that its algorithm identified 600,000 excessive gamblers online. Key takeaways: Pauline Hot, director general of France’s Autorité nationale des jeux...",
+      "zh-CN": "The ANJ Director General says prediction markets expose players to the same risks as other gambling, and that its algorithm identified 600,000 excessive gamblers online. Key takeaways: Pauline Hot, director general of France’s Autorité nationale des jeux..."
+    },
+    "body": {
+      "en": [
+        "The ANJ Director General says prediction markets expose players to the same risks as other gambling, and that its algorithm identified 600,000 excessive gamblers online. Key takeaways: Pauline Hot, director general of France’s Autorité nationale des jeux (ANJ), says the defining challenge of the year for the gambling industry was the rapid growth of prediction...",
+        "<div class=\"article-callout\">Reference: <a href=\"https://focusgn.com/anj-pauline-hot-prediction-markets\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "The ANJ Director General says prediction markets expose players to the same risks as other gambling, and that its algorithm identified 600,000 excessive gamblers online. Key takeaways: Pauline Hot, director general of France’s Autorité nationale des jeux (ANJ), says the defining challenge of the year for the gambling industry was the rapid growth of prediction...",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://focusgn.com/anj-pauline-hot-prediction-markets\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "The ANJ Director General says prediction markets expose players to the same risks as other gambling, and that its algorithm identified 600,000 excessive gamblers online. Key takeaways: Pauline Hot, director general of France’s Autorité nationale des jeux (ANJ), says the defining challenge of the year for the gambling industry was the rapid growth of prediction...",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://focusgn.com/anj-pauline-hot-prediction-markets\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">Focus Gaming News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
     "slug": "view-from-the-top-pathways-to-growth-in-africa-europe-and-the-americ",
     "category": "sports-betting",
     "featured": false,
