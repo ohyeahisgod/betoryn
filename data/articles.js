@@ -780,6 +780,231 @@ window.ARTICLES_DATA = [
     "imageCredit": "https://www.pexels.com/photo/person-using-a-blue-calculator-5900186/"
   },
   {
+    "slug": "cheltenham-s-new-year-s-day-meet-abandoned-after-rain-and-snow",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2027-01-01",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/horse-racing/articles/c6e3391nzdp2o",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Cheltenham's New Year's Day meet abandoned after rain and snow",
+      "zh-TW": "Cheltenham's New Year's Day meet abandoned after rain and snow",
+      "zh-CN": "Cheltenham's New Year's Day meet abandoned after rain and snow"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Cheltenham's 46,000 sold-out meeting on New Year's Day has been abandoned because of waterlogging.",
+      "zh-TW": "Cheltenham's 46,000 sold-out meeting on New Year's Day has been abandoned because of waterlogging.",
+      "zh-CN": "Cheltenham's 46,000 sold-out meeting on New Year's Day has been abandoned because of waterlogging."
+    },
+    "body": {
+      "en": [
+        "Cheltenham's 46,000 sold-out meeting on New Year's Day has been abandoned because of waterlogging.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/horse-racing/articles/c6e3391nzdp2o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Cheltenham's 46,000 sold-out meeting on New Year's Day has been abandoned because of waterlogging.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/horse-racing/articles/c6e3391nzdp2o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Cheltenham's 46,000 sold-out meeting on New Year's Day has been abandoned because of waterlogging.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/horse-racing/articles/c6e3391nzdp2o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "will-2027-finally-see-a-new-name-on-the-rugby-world-cup",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2027-01-01",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/23391604/pexels-photo-23391604.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdeen25j8wno",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Will 2027 finally see a new name on the Rugby World Cup?",
+      "zh-TW": "Will 2027 finally see a new name on the Rugby World Cup?",
+      "zh-CN": "Will 2027 finally see a new name on the Rugby World Cup?"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Across the Rugby World Cup's 10 tournaments, there have only been four different winners and only one from the northern hemisphere. Will the 2027 edition see new champions crowned?",
+      "zh-TW": "Across the Rugby World Cup's 10 tournaments, there have only been four different winners and only one from the northern hemisphere. Will the 2027 edition see new champions crowned?",
+      "zh-CN": "Across the Rugby World Cup's 10 tournaments, there have only been four different winners and only one from the northern hemisphere. Will the 2027 edition see new champions crowned?"
+    },
+    "body": {
+      "en": [
+        "Across the Rugby World Cup's 10 tournaments, there have only been four different winners and only one from the northern hemisphere. Will the 2027 edition see new champions crowned?",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/rugby-union/articles/cmdeen25j8wno\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Across the Rugby World Cup's 10 tournaments, there have only been four different winners and only one from the northern hemisphere. Will the 2027 edition see new champions crowned?",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/rugby-union/articles/cmdeen25j8wno\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Across the Rugby World Cup's 10 tournaments, there have only been four different winners and only one from the northern hemisphere. Will the 2027 edition see new champions crowned?",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/rugby-union/articles/cmdeen25j8wno\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "austria-drafts-constitutional-change-to-move-sports-betting-from-nin",
+    "category": "slots-games",
+    "featured": false,
+    "breaking": false,
+    "date": "2027-01-01",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/12705128/pexels-photo-12705128.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://casinobeats.com/2027/01/01/austria-drafts-constitutional-change-to-move-sports-betting-from-nine-states-to-federal-level/",
+    "sourceName": "CasinoBeats",
+    "tags": [
+      "slots-games"
+    ],
+    "title": {
+      "en": "Austria drafts constitutional change to move sports betting from nine states to federal level",
+      "zh-TW": "Austria drafts constitutional change to move sports betting from nine states to federal level",
+      "zh-CN": "Austria drafts constitutional change to move sports betting from nine states to federal level"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Austria has published a draft constitutional amendment that would take sports betting away from its nine states and put it under federal control. Enforcement would pass to an independent federal gambling authority under a plan agreed by federal, provincial...",
+      "zh-TW": "Austria has published a draft constitutional amendment that would take sports betting away from its nine states and put it under federal control. Enforcement would pass to an independent federal gambling authority under a plan agreed by federal, provincial...",
+      "zh-CN": "Austria has published a draft constitutional amendment that would take sports betting away from its nine states and put it under federal control. Enforcement would pass to an independent federal gambling authority under a plan agreed by federal, provincial..."
+    },
+    "body": {
+      "en": [
+        "Austria has published a draft constitutional amendment that would take sports betting away from its nine states and put it under federal control. Enforcement would pass to an independent federal gambling authority under a plan agreed by federal, provincial and municipal governments. The post Austria drafts constitutional change to move sports betting from nine states to federal level appeared first on CasinoBeats .",
+        "<div class=\"article-callout\">Reference: <a href=\"https://casinobeats.com/2027/01/01/austria-drafts-constitutional-change-to-move-sports-betting-from-nine-states-to-federal-level/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Austria has published a draft constitutional amendment that would take sports betting away from its nine states and put it under federal control. Enforcement would pass to an independent federal gambling authority under a plan agreed by federal, provincial and municipal governments. The post Austria drafts constitutional change to move sports betting from nine states to federal level appeared first on CasinoBeats .",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://casinobeats.com/2027/01/01/austria-drafts-constitutional-change-to-move-sports-betting-from-nine-states-to-federal-level/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Austria has published a draft constitutional amendment that would take sports betting away from its nine states and put it under federal control. Enforcement would pass to an independent federal gambling authority under a plan agreed by federal, provincial and municipal governments. The post Austria drafts constitutional change to move sports betting from nine states to federal level appeared first on CasinoBeats .",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://casinobeats.com/2027/01/01/austria-drafts-constitutional-change-to-move-sports-betting-from-nine-states-to-federal-level/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "mauritius-sets-out-online-gambling-licence-rules-with-start-date-sti",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-31",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/5833747/pexels-photo-5833747.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://igamingbusiness.com/legal-compliance/mauritius-online-gambling-licences/",
+    "sourceName": "iGaming Business",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Mauritius sets out online gambling licence rules, with start date still pending",
+      "zh-TW": "Mauritius sets out online gambling licence rules, with start date still pending",
+      "zh-CN": "Mauritius sets out online gambling licence rules, with start date still pending"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "The Gambling Regulatory Authority, which licenses and supervises gambling on the Indian Ocean island of Mauritius, published an application form on 14 December. It has also issued guidelines for operators and suppliers, and a second set for support services....",
+      "zh-TW": "The Gambling Regulatory Authority, which licenses and supervises gambling on the Indian Ocean island of Mauritius, published an application form on 14 December. It has also issued guidelines for operators and suppliers, and a second set for support services....",
+      "zh-CN": "The Gambling Regulatory Authority, which licenses and supervises gambling on the Indian Ocean island of Mauritius, published an application form on 14 December. It has also issued guidelines for operators and suppliers, and a second set for support services...."
+    },
+    "body": {
+      "en": [
+        "The Gambling Regulatory Authority, which licenses and supervises gambling on the Indian Ocean island of Mauritius, published an application form on 14 December. It has also issued guidelines for operators and suppliers, and a second set for support services. The guidelines cover online casinos, sports betting, horse racing, poker, lotteries, bingo, fantasy sports and esports betting. […]",
+        "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/legal-compliance/mauritius-online-gambling-licences/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
+      ],
+      "zh-TW": [
+        "The Gambling Regulatory Authority, which licenses and supervises gambling on the Indian Ocean island of Mauritius, published an application form on 14 December. It has also issued guidelines for operators and suppliers, and a second set for support services. The guidelines cover online casinos, sports betting, horse racing, poker, lotteries, bingo, fantasy sports and esports betting. […]",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/legal-compliance/mauritius-online-gambling-licences/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "The Gambling Regulatory Authority, which licenses and supervises gambling on the Indian Ocean island of Mauritius, published an application form on 14 December. It has also issued guidelines for operators and suppliers, and a second set for support services. The guidelines cover online casinos, sports betting, horse racing, poker, lotteries, bingo, fantasy sports and esports betting. […]",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/legal-compliance/mauritius-online-gambling-licences/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "austria-moves-to-regulate-sports-betting-on-a-national-level",
+    "category": "online-casino",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-31",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/8412720/pexels-photo-8412720.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "888casino",
+    "sourceUrl": "https://igamingbusiness.com/sports-betting/austria-moves-to-regulate-sports-betting-on-a-national-level/",
+    "sourceName": "iGaming Business",
+    "tags": [
+      "online-casino"
+    ],
+    "title": {
+      "en": "Austria moves to regulate sports betting on a national level",
+      "zh-TW": "Austria moves to regulate sports betting on a national level",
+      "zh-CN": "Austria moves to regulate sports betting on a national level"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Days before its new Gambling Act entered into force, Austria’s government published legislation that would take sports betting out of the hands of the states and into the hands of the federal government.",
+      "zh-TW": "Days before its new Gambling Act entered into force, Austria’s government published legislation that would take sports betting out of the hands of the states and into the hands of the federal government.",
+      "zh-CN": "Days before its new Gambling Act entered into force, Austria’s government published legislation that would take sports betting out of the hands of the states and into the hands of the federal government."
+    },
+    "body": {
+      "en": [
+        "Days before its new Gambling Act entered into force, Austria’s government published legislation that would take sports betting out of the hands of the states and into the hands of the federal government.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/sports-betting/austria-moves-to-regulate-sports-betting-on-a-national-level/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Days before its new Gambling Act entered into force, Austria’s government published legislation that would take sports betting out of the hands of the states and into the hands of the federal government.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/sports-betting/austria-moves-to-regulate-sports-betting-on-a-national-level/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Days before its new Gambling Act entered into force, Austria’s government published legislation that would take sports betting out of the hands of the states and into the hands of the federal government.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/sports-betting/austria-moves-to-regulate-sports-betting-on-a-national-level/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
     "slug": "uk-betting-shops-in-2026-a-timeline-of-decline",
     "category": "sports-betting",
     "featured": false,
