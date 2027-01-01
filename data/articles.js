@@ -785,9 +785,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-31",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/26831420/pexels-photo-26831420.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://sbcnews.co.uk/retail/2026/12/31/uk-betting-shops-in-2026-a-timeline-of-decline/",
     "sourceName": "SBC News",
@@ -796,8 +796,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "UK betting shops in 2026: a timeline of decline?",
-      "zh-TW": "UK betting shops in 2026: a timeline of decline?",
-      "zh-CN": "UK betting shops in 2026: a timeline of decline?"
+      "zh-TW": "英國投注店2026年收縮時間線：高街門市一年少了多少",
+      "zh-CN": "英国投注店2026年收缩时间线：高街门店一年少了多少"
     },
     "kicker": {
       "en": "LATEST",
@@ -805,24 +805,49 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Love them or hate them, betting shops have been a feature of the British high street since the 1960s. The 2020s have thrown a series of challenges in the way of retail betting, however. Gradually declining customer participation over the years and a consumer...",
-      "zh-TW": "Love them or hate them, betting shops have been a feature of the British high street since the 1960s. The 2020s have thrown a series of challenges in the way of retail betting, however. Gradually declining customer participation over the years and a consumer...",
-      "zh-CN": "Love them or hate them, betting shops have been a feature of the British high street since the 1960s. The 2020s have thrown a series of challenges in the way of retail betting, however. Gradually declining customer participation over the years and a consumer..."
+      "en": "William Hill, Ladbrokes, Betfred and Paddy Power all cut shops through 2026, as online taxes, wage costs and shifting habits squeezed Britain's high street bookmakers.",
+      "zh-TW": "威廉希爾、立博、Betfred與Paddy Power在2026年接連關店，線上稅負、薪資成本與消費習慣轉移，同時擠壓英國高街投注店。",
+      "zh-CN": "威廉希尔、立博、Betfred与Paddy Power在2026年接连关店，线上税负、薪资成本与消费习惯转移，同时挤压英国高街投注店。"
     },
     "body": {
       "en": [
-        "Love them or hate them, betting shops have been a feature of the British high street since the 1960s. The 2020s have thrown a series of challenges in the way of retail betting, however. Gradually declining customer participation over the years and a consumer shift towards online gambling had already led to most of the […]",
+        "Betting shops have been part of British high streets since the 1960s, after the 1960 Betting and Gaming Act opened the door to licensed premises. For decades they were a familiar fixture between banks, pubs and newsagents. In 2026, that presence thinned at a pace that turned gradual retreat into a clear pattern, with every major retail brand announcing closures and thousands of jobs placed at risk across the year.",
+        "## March and April: William Hill and Ladbrokes move first",
+        "The year opened with a familiar name. In March, William Hill, Britain's oldest retail bookmaker with heritage dating to the 1930s, closed a further 200 shops, cutting its estate from 1,300 to just over 1,000. The company pointed to increased cost pressures on the regulated sector, ahead of a new tax regime on online gambling taking effect in April. It was not its first retrenchment: many shops had already gone in 2019. Three months later, owner evoke accepted a £243.1 million acquisition bid from Bally's Intralot, a deal that leaves the future shape of the estate in new hands. In April, Entain's Ladbrokes closed 45 Irish shops, 39 in the Republic of Ireland and six in Northern Ireland, citing sustained cost pressures, long-term changes in customer behaviour and the growing competitive threat from the unlicensed market.",
+        "## Summer to autumn: Betfred and Paddy Power join the cuts",
+        "By July the closures had spread. Betfred cut 132 shops, roughly one-tenth of an estate of more than 1,200 UK venues, with up to 600 jobs at risk. Chief executive Jo Whittaker linked the decision to gambling taxes alongside increased National Insurance contributions and wage inflation, a reminder that shop economics now turn as much on payroll as on betting margins. In September, Flutter's Paddy Power confirmed another 100 shops were under review, with up to 400 jobs at risk. That followed the closure of 57 shops across the UK and Ireland in October 2025, when 247 jobs were at risk. The sequence mattered: what began as individual cost reviews increasingly looked like a sector-wide reassessment of how many physical outlets the market can support.",
+        "## November and December: a second wave before Christmas",
+        "Betfred returned in November with another 73 closures, taking its estate down to 1,021 and putting 365 jobs at risk. In early December, more than 100 head office jobs were also cut in Northern England and Gibraltar, showing the pressure reaching beyond shop floors. Ladbrokes, meanwhile, shut its two bookmakers in Newmarket in December. Losing both outlets in a prominent horse racing town carried symbolic weight beyond the numbers, underlining how even places woven into racing culture are no longer insulated from retail decline.",
+        "## The forces behind the empty units",
+        "Several pressures converged. Customer participation in retail betting has been gradually declining, while play continues shifting online, a trend operators were already responding to in the early 2020s by reducing their high street presence. The April 2026 online tax changes gave companies a fresh reason to cut costs elsewhere. At the same time, removal of the \"Aim to Permit\" approach signalled political frustration with high street gaming, largely driven by Adult Gaming Centres, and a less permissive mood for gambling premises. Further shrinking in 2027 looks almost inevitable, partly because of a new tax rate due in April 2027, while retail participation and gross gaming yield keep falling. Bally's Intralot, taking ownership of evoke next year, will inherit a retail estate review already in motion. The question for 2027 is less whether more shops close than how quickly, and which towns lose their last bookmaker.",
         "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/retail/2026/12/31/uk-betting-shops-in-2026-a-timeline-of-decline/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
       ],
       "zh-TW": [
-        "Love them or hate them, betting shops have been a feature of the British high street since the 1960s. The 2020s have thrown a series of challenges in the way of retail betting, however. Gradually declining customer participation over the years and a consumer shift towards online gambling had already led to most of the […]",
+        "投注店自1960年代起便是英國高街的一部分，1960年《投注與博弈法》為持牌門市打開大門後，這類店面長年夾在銀行、酒吧與報攤之間，成為街景中熟悉的一角。到了2026年，這種存在感明顯變薄：幾乎每個主要零售品牌都宣布關店，全年累計數以千計職位面臨風險，原本緩慢的退場，逐漸變成一條清晰可見的收縮曲線。",
+        "## 三月與四月：威廉希爾、立博先動手",
+        "三月率先傳出消息的是老字號威廉希爾。這家英國歷史最悠久的零售博彩公司可追溯至1930年代，今年再關閉200家門市，店數由1,300家降至略高於1,000家，公司理由是受監管行業成本壓力上升，且四月線上博彩新稅制即將上路。這並非它第一次大幅縮減，早在2019年便已關閉許多門市。三個月後，母公司evoke接受Bally's Intralot提出的2.431億英鎊收購出價，未來店網規模將由新東家決定。四月，Entain旗下立博關閉45家愛爾蘭門市，其中39家位於愛爾蘭共和國、6家位於北愛爾蘭，並提到持續的成本壓力、顧客行為的長期改變，以及無牌市場競爭威脅日益增加。",
+        "## 夏秋之間：Betfred與Paddy Power跟進",
+        "進入七月，關店潮擴大。Betfred削減132家門市，約占其逾1,200家英國據點的一成，最多600個職位面臨風險。執行長Jo Whittaker把決定歸因於博彩稅負，同時點名國民保險供款增加與薪資通膨，顯示門市經營如今不只看投注毛利，人事成本同樣足以左右去留。九月，Flutter旗下Paddy Power確認再有100家門市接受檢討，最多400個職位可能受影響；在此之前，它已於2025年10月在英國與愛爾蘭關閉57家店，當時247個職位面臨風險。當各品牌輪番公布檢討名單，個別公司的成本控管看起來更像整個產業重新計算：市場究竟還養得起多少實體據點。",
+        "## 十一月至十二月：聖誕前再掀一波",
+        "Betfred在十一月再度出手，關閉另外73家門市，店數降至1,021家，365個職位面臨風險；十二月初，英格蘭北部與直布羅陀總部亦削減逾100個職位，壓力明顯由店面延伸至後勤部門。立博則在十二月關閉其位於紐馬克特的兩家投注店。紐馬克特是英國賽馬重鎮，兩家店同時消失的象徵意義大於數字本身：即使是與賽馬文化緊密相連的地方，也不再能抵擋零售投注衰退。對當地熟客而言，失去的不只是下注櫃檯，也是一個多年形成的社交空間；對業者而言，則是再一次證明，情懷無法抵銷租金、薪資與稅負的算術。",
+        "## 空置店面背後的幾股力量",
+        "幾股力量在同一年交疊。零售投注參與度逐步下滑，玩家持續轉往線上，業者早在2020年代初便開始減少高街據點；2026年四月的線上稅制改變，又給企業新的理由在其他環節削減開支。與此同時，「Aim to Permit」原則被移除，反映政界對高街博弈場所的不滿，這股情緒主要由成人遊戲中心引發，也意味博弈門市面對的政治氛圍更趨嚴格。展望2027年，進一步收縮幾乎難以避免，部分原因是四月將有新稅率上路，而零售參與度與總博弈收益仍在下降。Bally's Intralot明年接手evoke後，也將承接一場已在進行中的零售店網檢討。問題或許不是還會不會關店，而是速度有多快，以及哪些城鎮將失去最後一家投注店。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/retail/2026/12/31/uk-betting-shops-in-2026-a-timeline-of-decline/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Love them or hate them, betting shops have been a feature of the British high street since the 1960s. The 2020s have thrown a series of challenges in the way of retail betting, however. Gradually declining customer participation over the years and a consumer shift towards online gambling had already led to most of the […]",
+        "投注店自20世纪60年代起便是英国高街的一部分，1960年《投注与博彩法》为持牌门店打开大门后，这类店面长年夹在银行、酒吧与报摊之间，成为街景中熟悉的一角。到了2026年，这种存在感明显变薄：几乎每个主要零售品牌都宣布关店，全年累计数以千计岗位面临风险，原本缓慢的退场，逐渐变成一条清晰可见的收缩曲线。",
+        "## 三月与四月：威廉希尔、立博先动手",
+        "三月率先传出消息的是老字号威廉希尔。这家英国历史最悠久的零售博彩公司可追溯至20世纪30年代，今年再关闭200家门店，店数由1,300家降至略高于1,000家，公司理由是受监管行业成本压力上升，且四月线上博彩新税制即将实施。这并非它第一次大幅缩减，早在2019年便已关闭许多门店。三个月后，母公司evoke接受Bally's Intralot提出的2.431亿英镑收购报价，未来店网规模将由新东家决定。四月，Entain旗下立博关闭45家爱尔兰门店，其中39家位于爱尔兰共和国、6家位于北爱尔兰，并提到持续的成本压力、顾客行为的长期改变，以及无牌市场竞争威胁日益增加。",
+        "## 夏秋之间：Betfred与Paddy Power跟进",
+        "进入七月，关店潮扩大。Betfred削减132家门店，约占其逾1,200家英国网点的一成，最多600个岗位面临风险。首席执行官Jo Whittaker把决定归因于博彩税负，同时点名国民保险缴款增加与薪资通胀，显示门店经营如今不只看投注毛利，人力成本同样足以左右去留。九月，Flutter旗下Paddy Power确认再有100家门店接受评估，最多400个岗位可能受影响；在此之前，它已于2025年10月在英国与爱尔兰关闭57家店，当时247个岗位面临风险。当各品牌轮番公布评估名单，单个公司的成本控制看起来更像整个行业重新计算：市场究竟还养得起多少实体网点。",
+        "## 十一月至十二月：圣诞前再掀一波",
+        "Betfred在十一月再度出手，关闭另外73家门店，店数降至1,021家，365个岗位面临风险；十二月初，英格兰北部与直布罗陀总部亦削减逾100个岗位，压力明显由店面延伸至后台部门。立博则在十二月关闭其位于纽马克特的两家投注店。纽马克特是英国赛马重镇，两家店同时消失的象征意义大于数字本身：即使是与赛马文化紧密相连的地方，也不再能抵挡零售投注衰退。对当地熟客而言，失去的不只是下注柜台，也是一个多年形成的社交空间；对运营商而言，则是再一次证明，情怀无法抵销租金、薪资与税负的算术。",
+        "## 空置店面背后的几股力量",
+        "几股力量在同一年交叠。零售投注参与度逐步下滑，玩家持续转向线上，运营商早在2020年代初便开始减少高街网点；2026年四月的线上税制改变，又给企业新的理由在其他环节削减开支。与此同时，“Aim to Permit”原则被移除，反映政界对高街博彩场所的不满，这股情绪主要由成人游戏中心引发，也意味着博彩门店面对的政治氛围更趋严格。展望2027年，进一步收缩几乎难以避免，部分原因是四月将有新税率实施，而零售参与度与总博彩收益仍在下降。Bally's Intralot明年接手evoke后，也将承接一场已在进行中的零售店网评估。问题或许不是还会不会关店，而是速度有多快，以及哪些城镇将失去最后一家投注店。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/retail/2026/12/31/uk-betting-shops-in-2026-a-timeline-of-decline/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/deserted-street-with-closed-shops-in-izmir-turkey-26831420/"
   },
   {
     "slug": "gamcare-plans-2027-regional-rollout-backed-by-nhs-funds",
@@ -830,9 +855,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-31",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/10543158/pexels-photo-10543158.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/9741531/pexels-photo-9741531.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://sbcnews.co.uk/europe/uk/2026/12/31/gamcare-nhs-funds/",
     "sourceName": "SBC News",
@@ -841,8 +866,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "GamCare plans 2027 regional rollout backed by NHS funds",
-      "zh-TW": "GamCare plans 2027 regional rollout backed by NHS funds",
-      "zh-CN": "GamCare plans 2027 regional rollout backed by NHS funds"
+      "zh-TW": "GamCare獲NHS資金支持，2027年推行分區治療服務",
+      "zh-CN": "GamCare获NHS资金支持，2027年推行分区治疗服务"
     },
     "kicker": {
       "en": "LATEST",
@@ -850,24 +875,49 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "UK National Gambling Helpline operator GamCare has got 2027 off to a strong start, benefiting from an NHS England £20m support package. NHS England included the organisation on a list of 25 gambling harm treatment and support bodies set to receive the funding...",
-      "zh-TW": "UK National Gambling Helpline operator GamCare has got 2027 off to a strong start, benefiting from an NHS England £20m support package. NHS England included the organisation on a list of 25 gambling harm treatment and support bodies set to receive the funding...",
-      "zh-CN": "UK National Gambling Helpline operator GamCare has got 2027 off to a strong start, benefiting from an NHS England £20m support package. NHS England included the organisation on a list of 25 gambling harm treatment and support bodies set to receive the funding..."
+      "en": "GamCare will keep running the National Gambling Helpline and build regional treatment across four English regions, backed by NHS England funding from April 2027.",
+      "zh-TW": "GamCare將繼續營運全國博弈求助熱線，並在英格蘭四個地區建立分區治療服務，資金來自英格蘭國民保健署2027年4月起的撥款。",
+      "zh-CN": "GamCare将继续运营全国博彩求助热线，并在英格兰四个地区建立分区治疗服务，资金来自英格兰国民保健署2027年4月起的拨款。"
     },
     "body": {
       "en": [
-        "UK National Gambling Helpline operator GamCare has got 2027 off to a strong start, benefiting from an NHS England £20m support package. NHS England included the organisation on a list of 25 gambling harm treatment and support bodies set to receive the funding between 1 April 2027-31 March 2028. GamCare plans to use its allocation […]",
+        "For many people worried about gambling, the first step is a phone call rather than a clinic door. GamCare, which operates the UK National Gambling Helpline, is preparing to build on that front door in 2027, pairing the helpline with structured regional treatment after securing a place in NHS England's latest funding round for gambling harm services.",
+        "## Four regions first, helpline throughout",
+        "NHS England has set out a £20 million support package, with GamCare among 25 gambling harm treatment and support bodies receiving funding from 1 April 2027 to 31 March 2028. Under its plans, GamCare will continue running the helpline across England and Scotland while rolling out a regional approach to treatment, initially in four English regions: London, the Southeast, Yorkshire and the Humber, and the East Midlands. The design answers calls during 2025-26 for treatment to take local considerations into account, rather than assuming one national model fits every community. Chief executive Victoria Corbishley noted the helpline is often the first place someone turns when concerned about their own or someone else's gambling, and said the award helps continue compassionate specialist support while backing structured treatment across the four regions, including focused support for people on probation affected by gambling harm.",
+        "## A new funding architecture takes shape",
+        "The award sits inside a wider reshaping of who pays for help. NHS England, the executive body of the Department of Health and Social Care established in 2011, took the primary role in funding gambling harm prevention and treatment in March 2026, a role previously held by the now-defunct GambleAware. Money now flows through a statutory levy, a mandatory fee paid by operators for research, education and treatment, divided between three bodies: NHS England for treatment, the Office of Health Improvement and Disparities for prevention, and UK Research and Innovation for research. GamCare also received part of OHID's £25 million in grants in April 2026, so the NHS award extends an existing place in the new system rather than marking a first entry.",
+        "## What NHS England says the money should change",
+        "NHS England describes the £20 million tranche as part of a wider expansion of specialist gambling treatment across both the NHS and the voluntary sector. Professor Henrietta Bowden-Jones, its National Clinical Advisor on Gambling Harms, has warned that gambling-related harm can have a devastating impact, and pointed to expanding specialist treatment backed by the statutory levy alongside stronger data collection on who accesses support and what difference it makes. That data emphasis matters for a regional model: if London and the East Midlands produce different patterns of need, services can be adjusted on evidence rather than habit. For people seeking help, the practical promise is continuity from a first call into structured, locally rooted treatment.",
+        "## Goodwill is not universal",
+        "The new architecture has not settled every argument. Some historic organisations were left disgruntled after missing out on OHID funding in April 2026, amid a feeling that treatment, prevention and research are becoming politicised. In November 2026, OHID was reported to have told statutory-funded organisations not to engage with the industry's annual Safer Gambling Week, a boundary that supporters may read as independence and critics as distance from parts of the sector. GamCare's 2027 rollout will therefore be judged on two levels: whether regional treatment reaches people earlier and more effectively, and whether the levy-funded system can command confidence across a field still adjusting to new rules.",
         "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/europe/uk/2026/12/31/gamcare-nhs-funds/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
       ],
       "zh-TW": [
-        "UK National Gambling Helpline operator GamCare has got 2027 off to a strong start, benefiting from an NHS England £20m support package. NHS England included the organisation on a list of 25 gambling harm treatment and support bodies set to receive the funding between 1 April 2027-31 March 2028. GamCare plans to use its allocation […]",
+        "對許多擔心博弈問題的人而言，第一步往往不是走進診所，而是撥出一通電話。營運英國全國博弈求助熱線的GamCare，正準備在2027年把這道入口再往前推一步：在英格蘭國民保健署最新一輪博弈傷害服務撥款中取得席位後，它計劃把熱線與有系統的分區治療連接起來，讓求助者從第一次通話開始，便能走進較完整的支援路徑，而不是在不同機構之間自行摸索。",
+        "## 先行四區，熱線照常覆蓋",
+        "英格蘭國民保健署公布2,000萬英鎊支援計劃，GamCare是25家獲撥款的博弈傷害治療與支援機構之一，資助期由2027年4月1日至2028年3月31日。按其計劃，GamCare將繼續在英格蘭與蘇格蘭營運求助熱線，同時推行分區治療模式，首階段涵蓋英格蘭四個地區：倫敦、東南部、約克郡與亨伯，以及東米德蘭茲。這種設計回應了2025至26年間的呼聲，要求治療顧及地方情況，而非假設一套全國模式適用所有社區。執行長Victoria Corbishley指出，熱線往往是人們擔心自己或他人博弈行為時最先求助的地方；今次撥款有助延續具同理心的專業支援，並支持四區的有系統治療，包括為受博弈傷害影響的緩刑人士提供針對性協助。",
+        "## 新的資金架構逐漸成形",
+        "這筆撥款背後，是一套正在重塑的資助秩序。英格蘭國民保健署是衛生及社會關懷部的執行機構，成立於2011年，並於2026年3月接手博弈傷害預防與治療資助的主要角色，此前該角色由現已解散的GambleAware擔任。資金現經法定徵費流動，這是業者必須繳付的費用，用於研究、教育與治療，並由三個機構分工：英格蘭國民保健署負責治療，健康改善與差距辦公室負責預防，英國研究與創新署負責研究。GamCare早於2026年4月已獲得該辦公室2,500萬英鎊撥款的一部分，因此今次國民保健署的資助，是延續它在新制度中的位置，而非首次入場。",
+        "## 資金希望帶來什麼改變",
+        "英格蘭國民保健署形容，這2,000萬英鎊是擴大專業博弈治療的一部分，範圍涵蓋國民保健署與志願部門。其博弈傷害全國臨床顧問Henrietta Bowden-Jones教授曾警告，博弈相關傷害可以造成毀滅性影響，並提到在法定徵費支持下擴展專業治療，同時加強收集數據，了解誰在使用支援服務、服務帶來什麼改變。數據這一點對分區模式尤其關鍵：若倫敦與東米德蘭茲呈現不同的需求形態，服務便可按證據調整，而非沿用慣例。對求助者而言，最實際的承諾，是由第一次來電順暢銜接到有系統、扎根地方的治療，減少中途流失的機會。",
+        "## 並非所有人都感到安心",
+        "新架構並未平息所有爭論。一些歷史悠久的機構在2026年4月未能取得健康改善與差距辦公室撥款後感到不滿，業界亦有聲音認為治療、預防與研究正變得政治化。2026年11月更傳出，該辦公室曾指示接受法定資金的機構不要參與業界年度「更安全博弈週」；支持者或視之為保持獨立，批評者則認為這拉開了與部分業界的距離。因此，GamCare在2027年的推行將面對雙重檢驗：一是分區治療能否更早、更有效地接觸有需要的人；二是徵費資助的制度，能否在一個仍在適應新規則的領域中贏得廣泛信任。服務落地的方式，將比撥款數字本身更能說明答案。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/europe/uk/2026/12/31/gamcare-nhs-funds/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "UK National Gambling Helpline operator GamCare has got 2027 off to a strong start, benefiting from an NHS England £20m support package. NHS England included the organisation on a list of 25 gambling harm treatment and support bodies set to receive the funding between 1 April 2027-31 March 2028. GamCare plans to use its allocation […]",
+        "对许多担心博彩问题的人而言，第一步往往不是走进诊所，而是拨出一通电话。运营英国全国博彩求助热线的GamCare，正准备在2027年把这道入口再往前推一步：在英格兰国民保健署最新一轮博彩伤害服务拨款中取得席位后，它计划把热线与有系统的分区治疗连接起来，让求助者从第一次通话开始，便能走进较完整的支持路径，而不是在不同机构之间自行摸索。",
+        "## 先行四区，热线照常覆盖",
+        "英格兰国民保健署公布2,000万英镑支持计划，GamCare是25家获拨款的博彩伤害治疗与支持机构之一，资助期由2027年4月1日至2028年3月31日。按其计划，GamCare将继续在英格兰与苏格兰运营求助热线，同时推行分区治疗模式，首阶段涵盖英格兰四个地区：伦敦、东南部、约克郡与亨伯，以及东米德兰兹。这种设计回应了2025至26年间的呼声，要求治疗顾及地方情况，而非假设一套全国模式适用于所有社区。首席执行官Victoria Corbishley指出，热线往往是人们担心自己或他人博彩行为时最先求助的地方；此次拨款有助于延续富有同理心的专业支持，并支持四区的有系统治疗，包括为受博彩伤害影响的缓刑人士提供针对性协助。",
+        "## 新的资金架构逐渐成形",
+        "这笔拨款背后，是一套正在重塑的资助秩序。英格兰国民保健署是卫生与社会关怀部的执行机构，成立于2011年，并于2026年3月接手博彩伤害预防与治疗资助的主要角色，此前该角色由现已解散的GambleAware担任。资金现经法定征费流动，这是运营商必须缴纳的费用，用于研究、教育与治疗，并由三个机构分工：英格兰国民保健署负责治疗，健康改善与差距办公室负责预防，英国研究与创新署负责研究。GamCare早在2026年4月已获得该办公室2,500万英镑拨款的一部分，因此此次国民保健署的资助，是延续它在新制度中的位置，而非首次入场。",
+        "## 资金希望带来什么改变",
+        "英格兰国民保健署形容，这2,000万英镑是扩大专业博彩治疗的一部分，范围涵盖国民保健署与志愿部门。其博彩伤害全国临床顾问Henrietta Bowden-Jones教授曾警告，博彩相关伤害可以造成毁灭性影响，并提到在法定征费支持下扩展专业治疗，同时加强收集数据，了解谁在使用支持服务、服务带来什么改变。数据这一点对分区模式尤其关键：若伦敦与东米德兰兹呈现不同的需求形态，服务便可按证据调整，而非沿用惯例。对求助者而言，最实际的承诺，是由第一次来电顺畅衔接到有系统、扎根地方的治疗，减少中途流失的机会。",
+        "## 并非所有人都感到安心",
+        "新架构并未平息所有争论。一些历史悠久的机构在2026年4月未能取得健康改善与差距办公室拨款后感到不满，行业内亦有声音认为治疗、预防与研究正变得政治化。2026年11月更传出，该办公室曾指示接受法定资金的机构不要参与行业年度“更安全博彩周”；支持者或视之为保持独立，批评者则认为这拉开了与部分行业的距离。因此，GamCare在2027年的推行将面对双重检验：一是分区治疗能否更早、更有效地接触有需要的人；二是征费资助的制度，能否在一个仍在适应新规则的领域中赢得广泛信任。服务落地的方式，将比拨款数字本身更能说明答案。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/europe/uk/2026/12/31/gamcare-nhs-funds/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/hospital-entrance-9741531/"
   },
   {
     "slug": "australia-enters-labor-s-new-era-of-gambling-ad-restrictions",
@@ -875,9 +925,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-31",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/24709179/pexels-photo-24709179.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/33378301/pexels-photo-33378301.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://sbcnews.co.uk/featurednews/2026/12/31/australia-gambling-ad-restrictions/",
     "sourceName": "SBC News",
@@ -886,8 +936,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Australia enters Labor’s new era of gambling ad restrictions",
-      "zh-TW": "Australia enters Labor’s new era of gambling ad restrictions",
-      "zh-CN": "Australia enters Labor’s new era of gambling ad restrictions"
+      "zh-CN": "澳洲博彩广告新规元旦生效，电视、网络与分成模式全面收紧",
+      "zh-TW": "澳洲博弈廣告新制元旦上路，電視、網路與分潤模式全面收緊"
     },
     "kicker": {
       "en": "LATEST",
@@ -895,24 +945,52 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "As of 1 January, Australia begins the adoption of a new federal framework for gambling advertising, but political camps remain divided on the Labor government’s approach. Australia’s six Commonwealth States will adopt the Interactive Gambling Amendment Reform...",
-      "zh-TW": "As of 1 January, Australia begins the adoption of a new federal framework for gambling advertising, but political camps remain divided on the Labor government’s approach. Australia’s six Commonwealth States will adopt the Interactive Gambling Amendment Reform...",
-      "zh-CN": "As of 1 January, Australia begins the adoption of a new federal framework for gambling advertising, but political camps remain divided on the Labor government’s approach. Australia’s six Commonwealth States will adopt the Interactive Gambling Amendment Reform..."
+      "en": "Australia’s new federal gambling advertising framework begins on 1 January 2027, capping broadcast spots, locking digital ads behind age and account checks, and banning performance-based affiliate commissions.",
+      "zh-CN": "澳洲联邦博彩广告新框架自2027年1月1日起实施，电视广告设每小时上限，数字广告须通过年龄与账号验证，按注册或存款计算的联盟分成也被禁止。",
+      "zh-TW": "澳洲聯邦博弈廣告新框架自2027年1月1日起實施，電視廣告設每小時上限，數位廣告須通過年齡與帳號驗證，依註冊或存款計算的聯盟分潤也被禁止。"
     },
     "body": {
       "en": [
-        "As of 1 January, Australia begins the adoption of a new federal framework for gambling advertising, but political camps remain divided on the Labor government’s approach. Australia’s six Commonwealth States will adopt the Interactive Gambling Amendment Reform Act 2026. The Act is an election pledge of PM Anthony Albanese, which took three years to settle […]",
+        "Australia begins 2027 with a major reset of gambling advertising. From 1 January, six states adopt the Interactive Gambling Amendment Reform Act 2026, an election pledge of Prime Minister Anthony Albanese that took three years to settle and was signed into law on 26 August 2026. The aim is to drastically reduce public exposure, with new obligations for operators, broadcasters and platforms. For a country long used to wagering promotion around sport, the familiar assumption that ads belong everywhere no longer holds.",
+        "## Three spots an hour, none while play is live",
+        "Broadcast rules are the most visible change. Between 5:00am and 8:30pm, at most three gambling advertisements may run per hour. During live sport, a whistle-to-whistle ban applies at any time, enforced from 15 minutes before a fixture. Radio ads are prohibited during school hours, and bookmakers can no longer use athletes, celebrities or social media influencers, including brand ambassadors, to promote wagering, except around horse racing fixtures. The Australian Communications and Media Authority has stronger enforcement powers, with corporate penalties up to A$1.8 million.",
+        "## Online, the default answer is now no",
+        "Digital advertising follows a triple lock. The starting point is prohibition: ads may appear only if age assurance verifies the user is 18 or over, the user is logged into a registered account, and a prominent, effective opt-out is available. Platforms may run individual opt-out systems, while the regulator’s planned opt-out register still has no launch date. That shrinks the reachable audience from the open feed to people who have actively identified themselves, and operators must establish eligibility before buying reach.",
+        "## Fixed fees survive, performance pay does not",
+        "The sharpest commercial break is the ban on performance-based affiliate commissions, a late amendment added for bipartisan support. Firms cannot pay affiliates or media partners based on registrations, deposits, wagering activity or reactivations. That ends cost-per-acquisition, revenue share, hybrid deals and referral fees, leaving only fixed fees unrelated to acquisition or activity. Responsible Wagering Australia warned the channel could pass to unlicensed operators. Communications and Sport Minister Anika Wells defended action against “predatory inducements”, and the regulator says there are no exemptions.",
+        "## Stadium branding fades on a slower clock",
+        "Venue and uniform branding restrictions also start in January, but sport gets a long transition: sponsorship contracts signed before 2 July 2026 may run to expiry or 31 December 2031, whichever comes first. Wells cited clubs’ financial viability and hopes some end deals voluntarily. The argument behind the compromise remains alive. The June 2023 inquiry led by the late Labor MP Peta Murphy proposed 31 reforms, headlined by a phased three-year advertising ban. Albanese was criticised for rejecting that ban, saying it was renegotiated due to “media sensitivities”, while insisting Labor would end gambling’s normalisation.",
+        "Australia has the world’s highest gambling losses per capita: $33 billion lost in 2024/25, or $1,528 per adult. In 2027 Tanya Plibersek will lead a review of financial and societal consequences, with expanded specialist financial counselling and a national awareness campaign for vulnerable communities. There is still no commitment to a national regulator, another Murphy recommendation, and the opposition says Albanese is accountable. With election timing pressing in 2027, the test is whether this compromise cuts exposure enough to satisfy voters without simply pushing promotion elsewhere.",
         "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/featurednews/2026/12/31/australia-gambling-ad-restrictions/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
       ],
       "zh-TW": [
-        "As of 1 January, Australia begins the adoption of a new federal framework for gambling advertising, but political camps remain divided on the Labor government’s approach. Australia’s six Commonwealth States will adopt the Interactive Gambling Amendment Reform Act 2026. The Act is an election pledge of PM Anthony Albanese, which took three years to settle […]",
+        "澳洲在2027年第一天迎來博弈廣告制度的重大轉向。自1月1日起，六個州適用《2026年互動博弈修正改革法》，這是總理艾班尼斯的選舉承諾，歷經三年協商，於2026年8月26日簽署成為法律。新制旨在大幅降低大眾接觸博弈宣傳的機會，業者、廣播電視業者與數位平台都須承擔新義務。對長期習慣在體育周邊看到投注廣告的國家而言，「廣告無所不在」的舊常態已被打破。",
+        "## 每小時最多三則，比賽進行時全面禁播",
+        "廣播電視的改變最容易被感受到。上午5時至晚間8時30分，每小時最多播出三則博弈廣告；直播體育賽事實施「哨聲到哨聲」禁令，不分時段，並從比賽前15分鐘起執行。電台在上學時間不得播出相關廣告，莊家也不能再利用運動員、名人或社群網紅推廣投注，包括品牌大使，賽馬賽事則為例外。澳洲通訊與媒體管理局的執法權限已擴大，企業最高罰款達180萬澳元。",
+        "## 網路廣告的預設答案改為禁止",
+        "數位廣告採「三重鎖」：基本原則是禁止，只有在年齡驗證確認使用者已滿18歲、使用者已登入註冊帳號，且平台提供醒目有效的退出機制時，廣告才可顯示。平台可自行設置退出系統，監管機關規劃的集中式退出登記則尚無上線日期。如此一來，可觸及受眾從開放資訊流縮小為已主動表明身分的人，業者必須先確認資格，才能購買曝光。",
+        "## 固定費用保留，績效分潤走入歷史",
+        "商業衝擊最深的是績效型聯盟佣金禁令，這項條款在最後階段加入，以爭取跨黨派支持。企業不得依註冊、存款、投注活動或沉睡客回流支付聯盟與媒體夥伴費用，等於終結按獲客付費、營收分潤、混合模式與推薦費，只剩與獲客或活動無關的固定費用。業界組織Responsible Wagering Australia警告，相關渠道可能被未持牌業者接管；通訊與體育部長威爾斯則稱此舉是打擊「掠奪式誘因」，監管機關強調沒有豁免。",
+        "## 球場與球衣贊助，退場期限拉長",
+        "場館與制服品牌限制同樣在1月啟動，但體育界有較長過渡期：2026年7月2日前簽訂的贊助合約，可履行至到期或2031年12月31日，以較早者為準。威爾斯提到俱樂部財務存續，希望部分球隊自願提前結束合作。折衷背後的爭論仍在。已故工黨議員墨菲2023年6月主導的調查提出31項改革，核心是分三年逐步全面禁止博弈廣告。艾班尼斯因拒絕該建議受批評，他稱安排因「媒體敏感性」重新協商，同時堅稱工黨將終結博弈被正常化的現象。",
+        "澳洲是全球人均博弈損失最高的國家，2024/25年度損失330億澳元，相當於每名成年人1,528澳元。2027年，普利貝塞克將主導檢討財務與社會後果，政府也會擴大專業財務諮詢，並為弱勢社群推動全國宣導。設立全國監管機構這項墨菲建議仍未獲承諾，反對黨認為艾班尼斯須負責。隨著2027年選舉時程壓力升高，真正的考驗是這套折衷能否確實降低曝光，而非只是把宣傳推向別處。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/featurednews/2026/12/31/australia-gambling-ad-restrictions/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "As of 1 January, Australia begins the adoption of a new federal framework for gambling advertising, but political camps remain divided on the Labor government’s approach. Australia’s six Commonwealth States will adopt the Interactive Gambling Amendment Reform Act 2026. The Act is an election pledge of PM Anthony Albanese, which took three years to settle […]",
+        "澳洲在2027年第一天迎来博彩广告制度的重大转向。自1月1日起，六个州适用《2026年互动博彩修正改革法》，这是总理阿尔巴尼斯的竞选承诺，历经三年协商，于2026年8月26日签署成为法律。新规旨在大幅减少公众接触博彩宣传的机会，运营商、广播电视机构与数字平台都须承担新义务。对长期习惯在体育周边看到投注广告的国家而言，“广告无所不在”的旧常态已被打破。",
+        "## 每小时最多三条，比赛进行时全面禁播",
+        "广播电视的变化最容易被感受到。上午5点至晚间8点30分，每小时最多播出三条博彩广告；直播体育赛事实施“哨声到哨声”禁令，不分时段，并从比赛前15分钟起执行。电台在上学时间不得播出相关广告，庄家也不能再利用运动员、名人或社交网红推广投注，包括品牌大使，赛马赛事则为例外。澳洲通信与媒体管理局的执法权限已扩大，企业最高罚款达180万澳元。",
+        "## 网络广告的默认答案改为禁止",
+        "数字广告采用“三重锁”：基本原则是禁止，只有在年龄验证确认用户已满18岁、用户已登录注册账号，且平台提供醒目有效的退出机制时，广告才可显示。平台可自行设置退出系统，监管机构规划的集中式退出登记则尚无上线日期。如此一来，可触及受众从开放信息流缩小为已主动表明身份的人，运营商必须先确认资格，才能购买曝光。",
+        "## 固定费用保留，绩效分成走入历史",
+        "商业冲击最深的是绩效型联盟佣金禁令，这项条款在最后阶段加入，以争取跨党派支持。企业不得按注册、存款、投注活动或沉睡用户回流支付联盟与媒体伙伴费用，等于终结按获客付费、营收分成、混合模式与推荐费，只剩与获客或活动无关的固定费用。行业组织Responsible Wagering Australia警告，相关渠道可能被无牌运营商接管；通信与体育部长威尔斯则称此举是打击“掠夺式诱因”，监管机构强调没有豁免。",
+        "## 球场与球衣赞助，退场期限拉长",
+        "场馆与制服品牌限制同样在1月启动，但体育界有较长过渡期：2026年7月2日前签订的赞助合同，可履行至到期或2031年12月31日，以较早者为准。威尔斯提到俱乐部财务存续，希望部分球队自愿提前结束合作。折中背后的争论仍在。已故工党议员墨菲2023年6月主导的调查提出31项改革，核心是分三年逐步全面禁止博彩广告。阿尔巴尼斯因拒绝该建议受批评，他称安排因“媒体敏感性”重新协商，同时坚称工党将终结博彩被正常化的现象。",
+        "澳洲是全球人均博彩损失最高的国家，2024/25年度损失330亿澳元，相当于每名成年人1528澳元。2027年，普利贝塞克将主导检讨财务与社会后果，政府也会扩大专业财务咨询，并为弱势社群推动全国宣传。设立全国监管机构这项墨菲建议仍未获承诺，反对党认为阿尔巴尼斯须负责。随着2027年选举时程压力升高，真正的考验是这套折中能否确实降低曝光，而非只是把宣传推向别处。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/featurednews/2026/12/31/australia-gambling-ad-restrictions/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/sydney-opera-house-with-harbor-view-33378301/"
   },
   {
     "slug": "the-men-s-footballers-who-could-be-on-the-move-in-january",
@@ -920,9 +998,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-31",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/31514420/pexels-photo-31514420.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no",
     "sourceName": "BBC Sport",
@@ -931,8 +1009,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "The men's footballers who could be on the move in January",
-      "zh-TW": "The men's footballers who could be on the move in January",
-      "zh-CN": "The men's footballers who could be on the move in January"
+      "zh-CN": "一月转会窗开启：需要出场时间的人、破亿标签与豪门清仓名单",
+      "zh-TW": "一月轉會窗開啟：需要上場時間的人、破億標籤與豪門清倉名單"
     },
     "kicker": {
       "en": "LATEST",
@@ -940,24 +1018,49 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.",
-      "zh-TW": "BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.",
-      "zh-CN": "BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window."
+      "en": "The January window is open until 1 February for Premier League clubs, with stalled loans, two Bournemouth players valued near £100 million and several famous names shaping the market.",
+      "zh-CN": "英超球队的一月转会窗将开至2月1日晚间，几笔停滞的租借、两名接近1亿英镑身价的伯恩茅斯球员，以及多位知名球星将牵动市场。",
+      "zh-TW": "英超球隊的一月轉會窗將開至2月1日晚間，幾筆停滯的租借、兩名接近1億英鎊身價的伯恩茅斯球員，以及多位知名球星將牽動市場。"
     },
     "body": {
       "en": [
-        "BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.",
+        "January is not simply a smaller summer window. It is a market for urgent repairs, awkward loans and problems clubs must decide whether to solve now or carry until June. The window opened on 1 January, and Premier League clubs have until 23:00 GMT on Monday 1 February. More than £397 million was spent last winter, proof that December promises of restraint often fade once injuries, form and league position bite. This year’s names form three groups: players needing minutes, players priced to redraw the month, and squads clearing space.",
+        "## First, the loans that have stopped working",
+        "Alejandro Garnacho is the clearest case. The 22-year-old Argentine winger’s loan from Chelsea to Aston Villa has brought only 34 Premier League minutes, none since October, and he has one Premier League goal since leaving Manchester United 18 months ago. Unai Emery said on Boxing Day that Garnacho clearly wants to leave. The contract complicates matters: the loan becomes permanent for £43 million if criteria are met, so Villa have little incentive to play him. Harvey Elliott, on loan from Liverpool to Valencia, is yet to start a La Liga match. Southampton goalkeeper Aaron Ramsdale has not made the bench all season. Jean-Philippe Mateta has been mentioned at Crystal Palace, though Thomas Frank has said a move will not happen, so treat that link cautiously.",
+        "## Bournemouth hold the expensive questions",
+        "Alex Scott, Bournemouth’s England midfielder, is wanted by several of the Premier League’s biggest clubs, with Bournemouth seeking close to £100 million. Eli Junior Kroupi, their 20-year-old France forward, is wanted by Arsenal, Tottenham and Paris Saint-Germain for a similar amount. Such prices protect a mid-season squad while testing whether buyers need help enough to pay summer money in January. One completed deal would set the window’s benchmark and could fund movement elsewhere; no deal would show interest alone does not move Bournemouth.",
+        "## Famous names, uncertain appetite",
+        "Vinicius Jr has not shone this season and could be available for one of the biggest January moves ever, but that scale requires a buyer ready with fee, wages and a tactical plan. Arsenal also want Antonio Nusa, while Nico Paz is linked with Manchester United and Real Madrid. United’s Joshua Zirkzee is linked with Serie A clubs, Amad Diallo with Paris Saint-Germain, and Federico Chiesa could return to Italy. Some stories concern fit, some squad balance, and some merely test whether a club will answer the phone.",
+        "## Clear-outs can create late bargains",
+        "Napoli are expected to clear out, with Amir Rrahmani, Matteo Politano, Frank Anguissa and Noa Lang available, while Kevin de Bruyne could join PSV. Sales like these give buyers leverage, open loan routes and force clubs to choose which wages to remove. For Garnacho, Elliott and Ramsdale, the destination matters less than credible minutes: another half-season on the margins would hurt form and value. By 1 February, the best January business will likely be the moves that solved a specific problem quickly, not simply the loudest ones. That is the real January test for sporting directors: separating a genuine opening from noise before the deadline turns hesitation into a missed opportunity for everyone involved.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/cmrllk63201no\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.",
+        "一月轉會窗很少只是夏季市場的縮小版。它更像一個處理緊急修補、尷尬租借與「問題能不能等到六月」的市場。窗口已於1月1日開啟，英超球隊可進行交易至2月1日星期一格林威治時間23時。上季冬季轉會支出超過3.97億英鎊，十二月承諾節制很容易，傷兵與排名壓力一到便難以忍耐。今年的名字大致分成三組：急需上場時間的球員、身價可能改寫整個月份走勢的球員，以及準備清出空間的球隊。",
+        "## 先看那些已經停滯的租借",
+        "加納喬是最典型的「一次轉會之後還需要再轉一次」。這名22歲阿根廷邊鋒由切爾西租借至阿斯頓維拉，至今只在英超上場34分鐘，十月之後更完全沒有出賽；自18個月前離開曼聯以來，他也只攻入一顆英超進球。主帥埃梅里在節禮日表示，加納喬明顯想離隊。難題同時來自合約：若達成特定條件，租借將轉為4,300萬英鎊的永久轉會，維拉自然缺乏讓他上場並觸發義務的誘因。埃利奧特由利物浦租借至瓦倫西亞的進展同樣停滯，至今尚未在西甲先發。另一邊，南安普敦門將拉姆斯代爾本季甚至從未進入比賽名單，這種處境通常會迫使各方坐下來談。馬特塔在水晶宮也被提及可能離隊，但托馬斯・法蘭克已表示轉會不會發生，因此這條線索應放在謹慎觀察的一欄，而非預期成行的一欄。",
+        "## 伯恩茅斯握有兩個最昂貴的問題",
+        "市場頂端可能繞著伯恩茅斯運轉。英格蘭中場亞歷克斯・斯科特吸引多家英超豪門關注，伯恩茅斯希望得到接近1億英鎊的報價。20歲法國前鋒埃利・朱尼爾・克魯皮則受到阿森納、托特納姆熱刺與巴黎聖日耳曼青睞，金額同樣接近這個水平。如此高價既保護季中陣容，也測試買家是否願意在一月支付夏季價格。只要其中一筆成行，就會立刻成為本窗的價格參照，也可能釋出資金帶動其他補強；若兩人都留隊，伯恩茅斯既保住兩項重要資產，也清楚表明單純的興趣不足以壓低價格。",
+        "## 名氣很大，買家胃口卻未必確定",
+        "伯恩茅斯之外，傳聞也圍繞著多名可得性遠未明朗的球員。維尼修斯本季表現並不亮眼，可能成為一月史上最大轉會之一的主角，但這個級別的球員需要買家在短時間內同時備妥轉會費、薪資空間與戰術位置。阿森納還與安東尼奧・努薩連結，尼科・帕斯則同時被傳與曼聯及皇家馬德里有關。曼聯方面，齊爾克澤與多家義甲球隊傳出消息，阿馬德・迪亞洛被連結至巴黎聖日耳曼，基耶薩則可能重返義大利。這些故事的性質並不相同：有些關乎適配，有些關乎陣容平衡，有些只是試探球隊願不願意接電話。一月市場的成敗，往往就取決於能否分辨這三者。",
+        "## 清倉名單往往製造最後的便宜機會",
+        "拿坡里預料將成為本月最明確的賣方之一，拉赫馬尼、波利塔諾、安古伊薩與諾阿・朗都可出售，德布勞內則可能加盟PSV。清倉能讓買家取得議價籌碼，也為需要上場時間的球員打開租借路線。同樣的邏輯也適用於名單開頭那些停滯的租借。加納喬、埃利奧特與拉姆斯代爾需要的不是多麼光鮮的目的地，而是可信的上場時間，因為再坐半季板凳邊緣，狀態與身價都會受損。到了2月1日，真正成功的一月操作多半不是聲量最大的那一筆，而是最快解決具體問題的那一筆。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cmrllk63201no\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.",
+        "一月转会窗很少只是夏季市场的缩小版。它更像一个处理紧急修补、尴尬租借与“问题能不能等到六月”的市场。窗口已于1月1日开启，英超球队可进行交易至2月1日星期一格林尼治时间23点。上季冬季转会支出超过3.97亿英镑，十二月承诺节制很容易，伤病与排名压力一到便难以忍耐。今年的名字大致分成三组：急需出场时间的球员、身价可能改写整个月份走势的球员，以及准备清出空间的球队。",
+        "## 先看那些已经停滞的租借",
+        "加纳乔是最典型的“一次转会之后还需要再转一次”。这名22岁阿根廷边锋由切尔西租借至阿斯顿维拉，至今只在英超出场34分钟，十月之后更完全没有出赛；自18个月前离开曼联以来，他也只打入一粒英超进球。主帅埃梅里在节礼日表示，加纳乔明显想离队。难题同时来自合同：若达成特定条件，租借将转为4300万英镑的永久转会，维拉自然缺乏让他出场并触发义务的诱因。埃利奥特由利物浦租借至瓦伦西亚的进展同样停滞，至今尚未在西甲首发。另一边，南安普顿门将拉姆斯代尔本季甚至从未进入比赛名单，这种处境通常会迫使各方坐下来谈。马特塔在水晶宫也被提及可能离队，但托马斯·弗兰克已表示转会不会发生，因此这条线索应放在谨慎观察的一栏，而非预期成行的一栏。",
+        "## 伯恩茅斯握有两个最昂贵的问题",
+        "市场顶端可能绕着伯恩茅斯运转。英格兰中场亚历克斯·斯科特吸引多家英超豪门关注，伯恩茅斯希望得到接近1亿英镑的报价。20岁法国前锋埃利·朱尼尔·克鲁皮则受到阿森纳、托特纳姆热刺与巴黎圣日耳曼青睐，金额同样接近这个水平。如此高价既保护季中阵容，也测试买家是否愿意在一月支付夏季价格。只要其中一笔成行，就会立刻成为本窗的价格参照，也可能释放资金带动其他补强；若两人都留队，伯恩茅斯既保住两项重要资产，也清楚表明单纯的兴趣不足以压低价格。",
+        "## 名气很大，买家胃口却未必确定",
+        "伯恩茅斯之外，传闻也围绕着多名可得性远未明朗的球员。维尼修斯本季表现并不亮眼，可能成为一月史上最大转会之一的主角，但这个级别的球员需要买家在短时间内同时备妥转会费、薪资空间与战术位置。阿森纳还与安东尼奥·努萨联系在一起，尼科·帕斯则同时被传与曼联及皇家马德里有关。曼联方面，齐尔克泽与多家意甲球队传出消息，阿马德·迪亚洛被联系至巴黎圣日耳曼，基耶萨则可能重返意大利。这些故事的性质并不相同：有些关乎适配，有些关乎阵容平衡，有些只是试探球队愿不愿意接电话。一月市场的成败，往往就取决于能否分辨这三者。",
+        "## 清仓名单往往制造最后的便宜机会",
+        "那不勒斯预计将成为本月最明确的卖方之一，拉赫马尼、波利塔诺、安古伊萨与诺阿·朗都可出售，德布劳内则可能加盟PSV。清仓能让买家取得议价筹码，也为需要出场时间的球员打开租借路线。同样的逻辑也适用于名单开头那些停滞的租借。加纳乔、埃利奥特与拉姆斯代尔需要的不是多么光鲜的目的地，而是可信的出场时间，因为再坐半季板凳边缘，状态与身价都会受损。到了2月1日，真正成功的一月操作多半不是声量最大的那一笔，而是最快解决具体问题的那一笔。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cmrllk63201no\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/soccer-player-walking-down-hallway-in-silhouette-31514420/"
   },
   {
     "slug": "real-madrid-agree-to-sign-gabriel-16-on-three-year-deal",
@@ -965,9 +1068,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-31",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/31160152/pexels-photo-31160152/free-photo-of-vibrant-football-match-at-night-stadium.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/36826363/pexels-photo-36826363.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro",
     "sourceName": "BBC Sport",
@@ -976,8 +1079,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Real Madrid agree to sign Gabriel, 16, on three-year deal",
-      "zh-TW": "Real Madrid agree to sign Gabriel, 16, on three-year deal",
-      "zh-CN": "Real Madrid agree to sign Gabriel, 16, on three-year deal"
+      "zh-CN": "皇家马德里签下16岁加布里埃尔，三年合同转战青训营",
+      "zh-TW": "皇家馬德里簽下16歲加布里埃爾，三年合約轉戰青訓營"
     },
     "kicker": {
       "en": "LATEST",
@@ -985,24 +1088,52 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract.",
-      "zh-TW": "Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract.",
-      "zh-CN": "Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract."
+      "en": "Real Madrid have agreed a deal with Manchester United for 16-year-old forward JJ Gabriel, who will join the Spanish club's youth academy subject to international clearance and registration.",
+      "zh-CN": "皇家马德里与曼联达成协议，签下16岁前锋JJ·加布里埃尔；这名伦敦出生小将将在完成国际转会许可与注册后，加入皇马青训学院。",
+      "zh-TW": "皇家馬德里與曼聯達成協議，簽下16歲前鋒JJ・加布里埃爾；這名倫敦出生小將將在完成國際轉會許可與註冊後，加入皇馬青訓學院。"
     },
     "body": {
       "en": [
-        "Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract.",
+        "Real Madrid have agreed a deal with Manchester United to sign 16-year-old forward JJ Gabriel, with both clubs confirming the move on Thursday evening, 31 December. The transfer remains subject to international clearance and registration, but the outline is settled: Gabriel will leave United's academy and join Real Madrid's youth academy from 1 January, reportedly on a three-year contract, the maximum term permitted under FIFA rules for a player of his age.",
+        "## A fifth academy at sixteen",
+        "Gabriel's route to Madrid has already taken him through several of England's best-known academies. London-born, he spent time with Chelsea, Arsenal and West Ham before joining United in 2020 at the age of ten. Real Madrid will be his fifth academy for a player who only turned 16 in October. He did feature for United in a pre-season friendly against AC Milan, and this season he made three academy appearances, debuting in Premier League 2 and the UEFA Youth League.",
+        "His final appearance for United was also his most eye-catching. In September he scored a hat-trick against Azerbaijani side Sabah in the UEFA Youth League, a performance that underlined why elite clubs were circling. That outing carries a cost in Madrid, though: having already represented United in the competition this season, he cannot play in the UEFA Youth League for Real Madrid until next season.",
+        "## An exit that turned awkward",
+        "The departure was not smooth. Gabriel reportedly asked for his registration to be cancelled and stopped training in September, then announced his leaving in November with a farewell message on Instagram. United were initially unhappy with the manner of the exit, and for a while the situation carried the threat of a dispute over a minor's registration. The two clubs have been in contact since early December to avoid potential legal action, and the agreement reached this week is understood to suit all parties. Real Madrid framed the deal as part of the excellent institutional relations between the clubs, while United confirmed Gabriel had agreed the move subject to clearance and registration.",
+        "## Compensation instead of confrontation",
+        "United will receive a significant fee, understood to be well above the normal FIFA training-compensation guidelines for a player of this age, together with a significant sell-on clause. That structure matters. Training compensation alone rarely reflects the market value of a coveted academy prospect, and clubs that invest years in development can watch talent leave for a modest fixed sum. A negotiated fee plus a sell-on share gives United immediate value and a stake in Gabriel's future if he breaks through in Spain or moves on again.",
+        "For Gabriel, the football question is pathway rather than prestige. He is expected to begin in Real Madrid's academy set-up, with some reports suggesting involvement with the reserve side, which plays in Spain's third division. That is demanding for a 16-year-old, but offers a clearer ladder. The risk is obvious: Real Madrid's first team is one of the hardest in world football for a teenager to enter, and academy reputations do not guarantee minutes.",
+        "The wider lesson is about retention. When a prospect decides his future lies elsewhere before signing professional terms, a club's leverage shrinks quickly, and confrontation can damage relationships with the player and the buying club alike. United have turned an awkward exit into compensation and a future share, while Real Madrid have secured one of England's most discussed young forwards. Whether Gabriel becomes a first-team player in Madrid will decide who really won this negotiation.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract.",
+        "皇家馬德里已與曼聯達成協議，簽下16歲前鋒JJ・加布里埃爾，兩家球會在12月31日星期四晚間先後確認這筆交易。轉會仍須完成國際轉會許可與註冊程序，但框架已經敲定：加布里埃爾將離開曼聯青訓營，自1月1日起加入皇馬青訓學院。據了解，他簽下的是三年合約，這也是國際足總規則下16歲球員可簽的最長年期。",
+        "## 十六歲，第五家青訓學院",
+        "加布里埃爾前往馬德里的路，已經繞過英格蘭多家知名青訓營。這名在倫敦出生的攻擊手，先後待過切爾西、阿森納與西漢姆聯，2020年以10歲之齡加入曼聯。皇馬將是他的第五家青訓學院；對一名10月才滿16歲的球員來說，這樣的履歷相當罕見。本季他為曼聯青訓隊上陣3次，完成英超二級聯賽與歐洲青年聯賽的初登場，雖然還沒踢過正式一線隊賽事，卻已在季前熱身賽對AC米蘭時獲得亮相機會，顯示球會原本對他抱有相當期待。",
+        "他在曼聯的最後一場比賽，恰好也是最搶眼的一場。去年9月歐洲青年聯賽對亞塞拜然球隊薩巴赫，他上演帽子戲法，難怪多家豪門早已虎視眈眈。不過這次出場也帶來代價：由於本季已代表曼聯踢過該項賽事，他本季無法再為皇馬出戰歐洲青年聯賽，必須等到下個賽季。",
+        "## 一次不算愉快的離隊過程",
+        "這次離隊並不平順。據了解，加布里埃爾曾要求取消註冊，並在9月停止訓練，11月再透過Instagram發文告別，宣布自己將離開。曼聯起初對離隊方式感到不滿，一度讓局面帶有法律爭議的陰影，畢竟未成年球員的註冊與培養補償向來敏感。兩家球會自12月初起保持聯繫，希望避免潛在的法律行動，本週達成的協議據信能讓各方都接受。皇馬在聲明中強調，交易是在與曼聯良好機構關係的框架下完成；曼聯則確認，加布里埃爾已同意轉會，只待許可與註冊完成。",
+        "## 用補償取代對抗",
+        "曼聯將收到一筆可觀的費用，據了解金額明顯高於國際足總一般訓練補償指引，同時還附帶可觀的二次轉會分成條款。這個結構很關鍵。單靠訓練補償，往往無法反映熱門青訓新星的市場價值，投入多年培養的球會可能只能眼看人才以固定小額離開。談判得出的費用加上未來分成，讓曼聯既取得即時回報，也保留加布里埃爾日後在西班牙站穩腳步或再次轉會時的權益。對曼聯而言，這比僵持對抗更務實，也保住了與皇馬的關係。",
+        "對加布里埃爾來說，真正的問題不是名氣，而是上升通道。他預計先從皇馬青訓體系起步，部分消息指他可能參與在西班牙第三級別聯賽作賽的預備隊。對16歲少年而言，那是強度與身體對抗都更高的環境，卻也是一條比在英超豪門一線隊前鋒群後排隊更清晰的階梯。風險同樣明顯：皇馬一線隊是全世界最難讓青少年擠進去的陣容之一，青訓名氣從來不等於上場時間，過去太多天才在伯納烏的門口停下腳步。",
+        "這筆交易也提醒各家球會，青訓留人是一場與時間賽跑的談判。當新星在簽下職業合約前就決定未來不在這裡，球會的籌碼會迅速縮小，強硬對抗更可能同時傷害與球員及買方球會的關係。曼聯把一次尷尬的離隊，轉化為補償與未來分成；皇馬則搶下英格蘭最受矚目的年輕前鋒之一。至於這場談判最終誰占上風，要看加布里埃爾能否真的在馬德里踢出一線隊位置。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract.",
+        "皇家马德里已与曼联达成协议，签下16岁前锋JJ·加布里埃尔，两家俱乐部在12月31日星期四晚间先后确认这笔交易。转会仍须完成国际转会许可与注册程序，但框架已经敲定：加布里埃尔将离开曼联青训营，自1月1日起加入皇马青训学院。据了解，他签下的是三年合同，这也是国际足联规则下16岁球员可签的最长年限。",
+        "## 十六岁，第五家青训学院",
+        "加布里埃尔前往马德里的路，已经绕过英格兰多家知名青训营。这名在伦敦出生的攻击手，先后待过切尔西、阿森纳与西汉姆联，2020年以10岁年龄加入曼联。皇马将是他的第五家青训学院；对一名10月才满16岁的球员来说，这样的履历相当罕见。本赛季他为曼联青训队出场3次，完成英超二级联赛与欧洲青年联赛的首秀，虽然还没踢过正式一线队赛事，却已在季前热身赛对阵AC米兰时获得亮相机会，显示俱乐部原本对他抱有相当期待。",
+        "他在曼联的最后一场比赛，恰好也是最抢眼的一场。去年9月欧洲青年联赛对阵阿塞拜疆球队萨巴赫，他上演帽子戏法，难怪多家豪门早已虎视眈眈。不过这次出场也带来代价：由于本赛季已代表曼联踢过该项赛事，他本赛季无法再为皇马出战欧洲青年联赛，必须等到下个赛季。",
+        "## 一次不算愉快的离队过程",
+        "这次离队并不平顺。据了解，加布里埃尔曾要求取消注册，并在9月停止训练，11月再通过Instagram发文告别，宣布自己将离开。曼联起初对离队方式感到不满，一度让局面带有法律争议的阴影，毕竟未成年球员的注册与培养补偿向来敏感。两家俱乐部自12月初起保持联系，希望避免潜在的法律行动，本周达成的协议据信能让各方都接受。皇马在声明中强调，交易是在与曼联良好机构关系的框架下完成；曼联则确认，加布里埃尔已同意转会，只待许可与注册完成。",
+        "## 用补偿取代对抗",
+        "曼联将收到一笔可观的费用，据了解金额明显高于国际足联一般训练补偿指引，同时还附带可观的二次转会分成条款。这个结构很关键。单靠训练补偿，往往无法反映热门青训新星的市场价值，投入多年培养的俱乐部可能只能眼看人才以固定小额离开。谈判得出的费用加上未来分成，让曼联既取得即时回报，也保留加布里埃尔日后在西班牙站稳脚跟或再次转会时的权益。对曼联而言，这比僵持对抗更务实，也保住了与皇马的关系。",
+        "对加布里埃尔来说，真正的问题不是名气，而是上升通道。他预计先从皇马青训体系起步，部分消息称他可能参与在西班牙第三级别联赛参赛的预备队。对16岁少年而言，那是强度与身体对抗都更高的环境，却也是一条比在英超豪门一线队前锋群后排队更清晰的阶梯。风险同样明显：皇马一线队是全世界最难让青少年挤进去的阵容之一，青训名气从来不等于上场时间，过去太多天才在伯纳乌的门口停下脚步。",
+        "这笔交易也提醒各家俱乐部，青训留人是一场与时间赛跑的谈判。当新星在签下职业合同前就决定未来不在这里，俱乐部的筹码会迅速缩小，强硬对抗更可能同时伤害与球员及买方俱乐部的关系。曼联把一次尴尬的离队，转化为补偿与未来分成；皇马则抢下英格兰最受瞩目的年轻前锋之一。至于这场谈判最终谁占上风，要看加布里埃尔能否真的在马德里踢出一线队位置。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/young-soccer-player-training-on-field-36826363/"
   },
   {
     "slug": "everton-to-open-talks-with-espanyol-striker-fernandez",
@@ -1010,9 +1141,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-31",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/6507967/pexels-photo-6507967.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/38719323/pexels-photo-38719323.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o",
     "sourceName": "BBC Sport",
@@ -1021,8 +1152,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Everton to open talks with Espanyol striker Fernandez",
-      "zh-TW": "Everton to open talks with Espanyol striker Fernandez",
-      "zh-CN": "Everton to open talks with Espanyol striker Fernandez"
+      "zh-CN": "埃弗顿获准接触西班牙人前锋费尔南德斯，3500万欧元解约金成关键",
+      "zh-TW": "艾佛頓獲准接觸西班牙人前鋒費爾南德斯，3500萬歐元解約金成關鍵"
     },
     "kicker": {
       "en": "LATEST",
@@ -1030,24 +1161,52 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January.",
-      "zh-TW": "Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January.",
-      "zh-CN": "Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January."
+      "en": "Everton have been given permission to speak to Espanyol striker Roberto Fernandez after matching his €35m release clause, but the January move now rests with the player.",
+      "zh-CN": "埃弗顿已提出符合3500万欧元解约金的报价，并获西班牙人准许与前锋罗伯托·费尔南德斯谈判；这笔一月转会能否成行，现在取决于球员本人。",
+      "zh-TW": "艾佛頓已提出符合3500萬歐元解約金的報價，並獲西班牙人准許與前鋒羅伯托・費爾南德斯談判；這筆一月轉會能否成行，現在取決於球員本人。"
     },
     "body": {
       "en": [
-        "Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January.",
+        "Everton's search for a striker has narrowed to a single negotiation. Espanyol have granted the Merseyside club permission to speak with Roberto Fernandez about a January transfer after Everton submitted an offer matching the 24-year-old Spanish international's €35m release clause, around £29m. The decision now rests with Fernandez himself.",
+        "## Why the clause changes the power balance",
+        "A release clause turns a transfer into two separate contests. The buying club must first meet the fixed price, which removes the selling club's ability to auction the player or simply refuse. Then it must persuade the player, who knows exactly what he is worth on paper and can weigh wages, role and timing without his club blocking the exit. Everton have cleared the first hurdle. The second is harder, because Fernandez is not short of admirers and has a long contract in Barcelona, so there is no pressure on him to accept the first serious offer that arrives.",
+        "Timing adds urgency. The clause is understood to rise from 15 January, which is why Everton are racing to agree terms before then. Meeting the current figure now protects them from a higher price later in the window, but it does not protect them from competition. Tottenham were previously prepared to meet the clause, while Arsenal and Manchester United have been linked with the striker, although neither is reportedly planning to hijack the move. Even the possibility of richer or more glamorous suitors strengthens Fernandez's hand in talks over salary and playing time.",
+        "## Nine goals and a price that has already tripled",
+        "Fernandez's case rests on form. He has scored nine goals in 17 La Liga games this season, continuing the progress he showed on loan at Espanyol last season, when six goals in 19 league matches earned him a permanent move totalling €12.4m. The former Barcelona player is now being valued at almost three times that figure within months. That jump reflects a scarce January striker market, where clubs pay for certainty rather than potential.",
+        "Everton are certainly in need. David Moyes has been chasing goals, and approaches for Sporting CP's Luis Suárez and Bayer Leverkusen's Christian Kofane were knocked back. With Thierno Barry enduring a chequered run of form, Everton can offer Fernandez something many bigger clubs cannot: a clear argument that he would play regularly and lead the line. Reportedly, his wages could treble on Merseyside, which is a powerful incentive, but money alone rarely settles a move of this size for a player who is settled and scoring.",
+        "## A derby, a deadline and a decision",
+        "Fernandez reportedly wanted to play in Saturday's derby against Barcelona before deciding on his future, a detail that captures the emotional pull of staying. Espanyol are his home in footballing terms right now, the place where his career has taken off, and leaving mid-season for a Premier League side is not an obvious step up in every respect. Against that sits the Premier League's wages, exposure and the chance to become the focal point of Moyes's attack rather than one option among several.",
+        "Everton have done the part they control: they found the clause, matched it and secured permission to talk before the price rises. What they cannot control is the player's calculation. If Fernandez values minutes and a leading role, Everton offer both. If he prefers to wait for a club higher up the food chain, the clause will still be there for someone else. Release clauses are supposed to make transfers simple. This one has merely moved the complexity from the boardroom to the player.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January.",
+        "艾佛頓尋找前鋒的行動，已經收窄成一場單獨的談判。西班牙人已准許這家默西塞德球會與羅伯托・費爾南德斯商談一月轉會，因為艾佛頓提出的報價符合這名24歲西班牙國腳3500萬歐元的解約金，約合2900萬英鎊。換句話說，轉會費已不再是障礙，決定權現在落在費爾南德斯本人手上，而這筆交易成敗，也將在這一步分曉。",
+        "## 解約金如何改變權力平衡",
+        "解約金會把一筆轉會拆成兩場不同的競逐。買方球會先要付清固定價格，這一步能消除賣方拍賣球員或直接拒絕的空間；接著還必須說服球員本人，而球員很清楚自己紙面上的身價，可以從容衡量薪資、角色與時機，不必擔心球會擋下離隊之路。艾佛頓已經跨過第一道門檻，第二道卻更難。費爾南德斯不缺追求者，在巴塞隆納又握有長約，完全沒有壓力接受第一份認真的報價。",
+        "時間因素更添急迫。據了解，他的解約金將自1月15日起上調，這正是艾佛頓急著在那之前談妥條件的原因。現在付清現行金額，可以避免轉會窗後段價格變高，卻擋不住競爭對手。熱刺先前曾準備觸發解約金，阿森納與曼聯也被點名與這名前鋒有關，不過據了解兩隊目前都無意攔截。即使只是更富有、更有吸引力的買家可能出現，也足以加強費爾南德斯在薪資與上場時間談判中的籌碼。",
+        "## 九個進球，身價已翻近三倍",
+        "費爾南德斯的說服力來自狀態。本季他在西甲17場比賽攻入9球，延續上季租借西班牙人時的進步；當時他聯賽19場進6球，贏得總值1240萬歐元的正式轉會。這名巴塞隆納舊將，如今在短短幾個月內身價幾乎翻了三倍。這個跳升本身就說明一月前鋒市場的現實：在主流聯賽證明過進球能力的人選稀缺，平靜時期訂下的解約金到了冬天顯得便宜，急需補強的球會只能為確定性付費，而不是為潛力買單。",
+        "艾佛頓正是急需的一方。主帥大衛・莫耶斯一直在追逐進球來源，但向葡萄牙體育的路易斯・蘇亞雷斯與勒沃庫森的克里斯蒂安・科法內提出的接洽都遭到拒絕。在蒂耶爾諾・巴里狀態起伏不定的情況下，艾佛頓能提供許多豪門給不了的東西：一個清晰的承諾，讓費爾南德斯穩定出賽、擔任鋒線核心。據了解，他的薪資在默西塞德可能增至三倍，這是強大的誘因，但對一名已經站穩腳步、持續進球的球員來說，錢很少能單獨決定這種規模的轉會。",
+        "## 一場德比、一個期限、一個決定",
+        "據了解，費爾南德斯希望先踢完週六對巴塞隆納的德比，再決定自己的未來，這個細節正好反映留隊的情感拉力。西班牙人是他目前足球生涯的家，是他真正起飛的地方；季中離開，轉投一支英超中下游球隊，並非在每個層面都明顯升級。相對地，英超帶來更高薪資與曝光度，也讓他有機會成為莫耶斯進攻體系的焦點，而不是眾多選項之一。",
+        "艾佛頓已經完成自己能控制的部分：找到解約金、付清金額，並在價格上調前取得談判許可。無法控制的，是球員自己的盤算。如果費爾南德斯看重上場時間與領軍角色，艾佛頓兩樣都能給；如果他寧願等待食物鏈更高層的球會，這條解約金條款之後仍會為別人敞開。解約金原本應該讓轉會變簡單，這一次，它只是把複雜之處從董事會辦公室，搬到了球員本人身上。接下來幾天，他的選擇將決定艾佛頓的一月是補上答案，還是重新開始尋找。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January.",
+        "埃弗顿寻找前锋的行动，已经收窄成一场单独的谈判。西班牙人已准许这家默西塞德俱乐部与罗伯托·费尔南德斯商谈一月转会，因为埃弗顿提出的报价符合这名24岁西班牙国脚3500万欧元的解约金，约合2900万英镑。换句话说，转会费已不再是障碍，决定权现在落在费尔南德斯本人手上，而这笔交易成败，也将在这一步分晓。",
+        "## 解约金如何改变权力平衡",
+        "解约金会把一笔转会拆成两场不同的竞逐。买方俱乐部先要付清固定价格，这一步能消除卖方拍卖球员或直接拒绝的空间；接着还必须说服球员本人，而球员很清楚自己纸面上的身价，可以从容衡量工资、角色与时机，不必担心俱乐部挡下离队之路。埃弗顿已经跨过第一道门槛，第二道却更难。费尔南德斯不缺追求者，在巴塞罗那又握有长约，完全没有压力接受第一份认真的报价。",
+        "时间因素更添急迫。据了解，他的解约金将自1月15日起上调，这正是埃弗顿急着在那之前谈妥条件的原因。现在付清现行金额，可以避免转会窗后段价格变高，却挡不住竞争对手。热刺先前曾准备触发解约金，阿森纳与曼联也被点名与这名前锋有关，不过据了解两队目前都无意拦截。即使只是更富有、更有吸引力的买家可能出现，也足以加强费尔南德斯在工资与上场时间谈判中的筹码。",
+        "## 九个进球，身价已翻近三倍",
+        "费尔南德斯的说服力来自状态。本赛季他在西甲17场比赛攻入9球，延续上赛季租借西班牙人时的进步；当时他联赛19场进6球，赢得总值1240万欧元的正式转会。这名巴塞罗那旧将，如今在短短几个月内身价几乎翻了三倍。这个跳升本身就说明一月前锋市场的现实：在主流联赛证明过进球能力的人选稀缺，平静时期定下的解约金到了冬天显得便宜，急需补强的俱乐部只能为确定性付费，而不是为潜力买单。",
+        "埃弗顿正是急需的一方。主帅大卫·莫耶斯一直在追逐进球来源，但向葡萄牙体育的路易斯·苏亚雷斯与勒沃库森的克里斯蒂安·科法内提出的接洽都遭到拒绝。在蒂耶尔诺·巴里状态起伏不定的情况下，埃弗顿能提供许多豪门给不了的东西：一个清晰的承诺，让费尔南德斯稳定出赛、担任锋线核心。据了解，他的工资在默西塞德可能增至三倍，这是强大的诱因，但对一名已经站稳脚跟、持续进球的球员来说，钱很少能单独决定这种规模的转会。",
+        "## 一场德比、一个期限、一个决定",
+        "据了解，费尔南德斯希望先踢完周六对阵巴塞罗那的德比，再决定自己的未来，这个细节正好反映留队的情感拉力。西班牙人是他目前足球生涯的家，是他真正起飞的地方；赛季中离开，转投一支英超中下游球队，并非在每个层面都明显升级。相对地，英超带来更高工资与曝光度，也让他有机会成为莫耶斯进攻体系的焦点，而不是众多选项之一。",
+        "埃弗顿已经完成自己能控制的部分：找到解约金、付清金额，并在价格上调前取得谈判许可。无法控制的，是球员自己的盘算。如果费尔南德斯看重上场时间与领军角色，埃弗顿两样都能给；如果他宁愿等待食物链更高层的俱乐部，这条解约金条款之后仍会为别人敞开。解约金原本应该让转会变简单，这一次，它只是把复杂之处从董事会办公室，搬到了球员本人身上。接下来几天，他的选择将决定埃弗顿的一月是补上答案，还是重新开始寻找。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/football-player-celebrating-a-goal-on-field-38719323/"
   },
   {
     "slug": "view-from-the-top-talking-prediction-markets-with-major-players",
