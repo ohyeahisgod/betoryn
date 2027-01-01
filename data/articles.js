@@ -785,9 +785,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2027-01-01",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/34665171/pexels-photo-34665171.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/horse-racing/articles/c6e3391nzdp2o",
     "sourceName": "BBC Sport",
@@ -796,8 +796,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Cheltenham's New Year's Day meet abandoned after rain and snow",
-      "zh-TW": "Cheltenham's New Year's Day meet abandoned after rain and snow",
-      "zh-CN": "Cheltenham's New Year's Day meet abandoned after rain and snow"
+      "zh-CN": "雨雪交加 Cheltenham 元旦赛日被迫取消",
+      "zh-TW": "雨雪交加 Cheltenham 元旦賽日被迫取消"
     },
     "kicker": {
       "en": "LATEST",
@@ -805,24 +805,52 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Cheltenham's 46,000 sold-out meeting on New Year's Day has been abandoned because of waterlogging.",
-      "zh-TW": "Cheltenham's 46,000 sold-out meeting on New Year's Day has been abandoned because of waterlogging.",
-      "zh-CN": "Cheltenham's 46,000 sold-out meeting on New Year's Day has been abandoned because of waterlogging."
+      "en": "A sold-out Cheltenham crowd of 46,000 was turned away on New Year's Day after 25mm of rain, standing water and settling snow forced the meeting to be abandoned.",
+      "zh-CN": "Cheltenham 元旦赛日门票售罄、预计迎来四万六千名观众，却因二十五毫米降雨、积水与积雪被迫取消。",
+      "zh-TW": "Cheltenham 元旦賽日門票售罄、預計迎來四萬六千名觀眾，卻因二十五毫米降雨、積水與積雪被迫取消。"
     },
     "body": {
       "en": [
-        "Cheltenham's 46,000 sold-out meeting on New Year's Day has been abandoned because of waterlogging.",
+        "At 9:30 on New Year's Day morning, the decision at Cheltenham was no longer really a decision. Rain falling since five o'clock had turned to snow, water stood across a waterlogged course, and snow was settling on top of it. The inspection confirmed what the ground was already saying: racing could not go ahead, and conditions would not improve in time to change that verdict.",
+        "It was a particularly cruel morning to lose. The meeting had sold out, with a record crowd of 46,000 expected, the kind of number that turns a winter fixture into an occasion. Instead of turnstiles clicking and the first race building towards a roar, the day's work became telling tens of thousands of people not to travel.",
+        "## 25mm of rain, then snow on standing water",
+        "The numbers explain the speed of the collapse. Around 25mm of rain fell from 05:00 GMT, considerably more than forecast, and by the 09:30 inspection there was significant standing water on the track. Then the rain turned to snow and began to settle, layering a second problem over the first. A course can sometimes absorb a shower; it cannot absorb a deluge and then have snow settle over the evidence.",
+        "There is a bitter irony in how Cheltenham arrived here. The course had spent the season dealing with the after-effects of the summer drought, carrying dry months into winter. To move from worrying about too little water in the soil to abandoning a flagship day because there was far too much on the surface is the oldest joke in British jump racing, and it never gets funnier for those making the call.",
+        "Standing water is not merely an inconvenience for jumpers. Horses land from fences and hurdles at speed, needing the surface to hold; saturated, uneven ground that gives way unpredictably is how falls and injuries happen. Add settling snow, which can mask what lies beneath and change grip from stride to stride, and persisting would have meant gambling with horse and rider safety for a crowd figure.",
+        "## Kingland against The New Lion will have to wait",
+        "The sporting loss was real, too. The feature race, the Dornan Engineering Relkeel Hurdle, had set up an intriguing festive clash: French runner Kingland was due to make his British debut against The New Lion. A first look at a French import against an established name is the sort of test that shapes how a division is read all winter, and that examination must now find another date.",
+        "For a sold-out day, abandonment also carries a quieter cost. Catering is prepared, staff are rostered, horses have travelled and been readied, and 46,000 plans must be remade by lunchtime. None of that outweighs safety, but it is why courses inspect as late as they responsibly can: every extra hour is a chance for the weather to relent, and another hour with the crowd in limbo.",
+        "Elsewhere, New Year's Day split both ways. Musselburgh passed its inspection and raced on, while Catterick's card was abandoned because of a frozen track, a reminder that January can defeat British racing from opposite ends of the thermometer on the same afternoon. Cheltenham ticket holders were told not to travel and to await refund communication; the record crowd will have to keep its appointment another day.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/horse-racing/articles/c6e3391nzdp2o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Cheltenham's 46,000 sold-out meeting on New Year's Day has been abandoned because of waterlogging.",
+        "元旦上午九時三十分，Cheltenham 的決定其實已經沒有多少選擇。從清晨五時起下的雨，到了檢查時已轉成雪，積水漫在飽和的賽道上，雪又開始在水面上積聚，畫面本身就說明了一切。場地檢查確認了地面早已給出的答案：賽事無法進行，而天氣也不會在短時間內好轉到足以改變結論。",
+        "這偏偏是最不該失去的一個上午。元旦賽日門票早已售罄，預計有四萬六千名觀眾入場，創下紀錄的人數足以把一場冬季賽事變成節慶場合。原先應該是閘口不斷放行、首場賽事逐步炒熱氣氛的節奏，最後卻變成要通知數萬人不要出門，並把一張已經準備就緒的賽程表整張收起。",
+        "## 二十五毫米降雨之後，雪落在積水上",
+        "數字能說明場地惡化得有多快。由格林威治時間清晨五時起，約有二十五毫米雨量落下，遠多於原本預測；到九時三十分檢查時，賽道已出現明顯積水。接著雨勢轉雪並開始積聚，等於在第一個問題之上再疊加第二個問題。賽道或許能承受一陣驟雨，卻不可能在吸收一場豪雨之後，再讓雪把痕跡凍在原地。",
+        "Cheltenham 走到這一步，還帶著一層苦澀的諷刺。這座賽場整個賽季都在處理夏季乾旱的後遺症，土壤帶著乾旱月份的影響進入冬季。從擔心土裡水分太少，到因為地表水分太多而取消一場招牌賽日，是英國障礙賽馬最古老的玩笑，而對必須作出決定的人來說，這個玩笑從來不好笑。",
+        "積水對障礙賽馬而言不只是不便。馬匹以高速越過欄架與籬笆後落地，需要地面穩穩承托；飽和而不均勻的地面若不可預測地鬆陷，正是跌倒與受傷的來源。再加上積雪可能遮掩底下狀況、讓每一步的抓地力都不同，堅持開賽等於為了觀眾數字，拿馬匹與騎師的安全去賭。",
+        "## Kingland 對 The New Lion 的對決只能延期",
+        "競技層面的損失同樣真實。當日焦點賽事 Dornan Engineering Relkeel Hurdle 原本安排了節慶期間最引人好奇的對決之一：法國賽駒 Kingland 將在英國首度亮相，迎戰 The New Lion。看一匹法國進口馬首次對上成名對手，正是足以影響外界如何解讀整個冬季該組別格局的考驗，如今這場檢驗只能另覓日期與舞台。",
+        "對一場售罄的賽日而言，取消還帶來不會出現在賽果裡的隱形成本。餐飲已經備妥，工作人員已經排班，馬匹已經運抵並做好準備，而四萬六千人圍繞元旦賽馬制定的計劃，必須在中午前全部重排。這些都不能凌駕安全之上，卻也說明賽場為何總把檢查拖到負責任範圍內的最後時刻：多等一小時，天氣就多一分放晴的機會，觀眾也多一小時懸在半空。",
+        "其他賽場的元旦景象則走向兩個極端。Musselburgh 通過場地檢查並如期開賽，Catterick 的賽程卻因賽道結冰取消，提醒人們英國一月賽馬可以在同一天下午被溫度計的兩端分別擊敗。至於 Cheltenham 的持票觀眾，訊息很明確：不要前往賽場，並等待退款安排的通知；這批創紀錄的觀眾與賽場的約定，只能改期再赴。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/horse-racing/articles/c6e3391nzdp2o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Cheltenham's 46,000 sold-out meeting on New Year's Day has been abandoned because of waterlogging.",
+        "元旦上午九时三十分，Cheltenham 的决定其实已经没有多少选择。从清晨五时起下的雨，到了检查时已转成雪，积水漫在饱和的赛道上，雪又开始在水面上积聚，画面本身就说明了一切。场地检查确认了地面早已给出的答案：赛事无法进行，而天气也不会在短时间内好转到足以改变结论。",
+        "这偏偏是最不该失去的一个上午。元旦赛日门票早已售罄，预计有四万六千名观众入场，创纪录的人数足以把一场冬季赛事变成节庆场合。原先应该是闸口不断放行、首场赛事逐步炒热气氛的节奏，最后却变成要通知数万人不要出门，并把一张已经准备就绪的赛程表整张收起。",
+        "## 二十五毫米降雨之后，雪落在积水上",
+        "数字能说明场地恶化得有多快。由格林尼治时间清晨五时起，约有二十五毫米雨量落下，远多于原本预测；到九时三十分检查时，赛道已出现明显积水。接着雨势转雪并开始积聚，等于在第一个问题之上再叠加第二个问题。赛道或许能承受一阵骤雨，却不可能在吸收一场暴雨之后，再让雪把痕迹冻在原地。",
+        "Cheltenham 走到这一步，还带着一层苦涩的讽刺。这座赛场整个赛季都在处理夏季干旱的后遗症，土壤带着干旱月份的影响进入冬季。从担心土里水分太少，到因为地表水分太多而取消一场招牌赛日，是英国障碍赛马最古老的玩笑，而对必须作出决定的人来说，这个玩笑从来不好笑。",
+        "积水对障碍赛马而言不只是不便。马匹以高速越过栏架与篱笆后落地，需要地面稳稳承托；饱和而不均匀的地面若不可预测地松陷，正是跌倒与受伤的来源。再加上积雪可能遮掩底下状况、让每一步的抓地力都不同，坚持开赛等于为了观众数字，拿马匹与骑师的安全去赌。",
+        "## Kingland 对 The New Lion 的对决只能延期",
+        "竞技层面的损失同样真实。当日焦点赛事 Dornan Engineering Relkeel Hurdle 原本安排了节庆期间最引人好奇的对决之一：法国赛驹 Kingland 将在英国首度亮相，迎战 The New Lion。看一匹法国进口马首次对上成名对手，正是足以影响外界如何解读整个冬季该组别格局的考验，如今这场检验只能另觅日期与舞台。",
+        "对一场售罄的赛日而言，取消还带来不会出现在赛果里的隐形成本。餐饮已经备妥，工作人员已经排班，马匹已经运抵并做好准备，而四万六千人围绕元旦赛马制定的计划，必须在中午前全部重排。这些都不能凌驾安全之上，却也说明赛场为何总把检查拖到负责任范围内的最后时刻：多等一小时，天气就多一分放晴的机会，观众也多一小时悬在半空。",
+        "其他赛场的元旦景象则走向两个极端。Musselburgh 通过场地检查并如期开赛，Catterick 的赛程却因赛道结冰取消，提醒人们英国一月赛马可以在同一天下午被温度计的两端分别击败。至于 Cheltenham 的持票观众，讯息很明确：不要前往赛场，并等待退款安排的通知；这批创纪录的观众与赛场的约定，只能改期再赴。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/horse-racing/articles/c6e3391nzdp2o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/exciting-horse-racing-at-musselburgh-racecourse-34665171/"
   },
   {
     "slug": "will-2027-finally-see-a-new-name-on-the-rugby-world-cup",
@@ -830,9 +858,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2027-01-01",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/23391604/pexels-photo-23391604.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/8530366/pexels-photo-8530366.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdeen25j8wno",
     "sourceName": "BBC Sport",
@@ -841,8 +869,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Will 2027 finally see a new name on the Rugby World Cup?",
-      "zh-TW": "Will 2027 finally see a new name on the Rugby World Cup?",
-      "zh-CN": "Will 2027 finally see a new name on the Rugby World Cup?"
+      "zh-CN": "2027年橄榄球世界杯，会终于出现新冠军吗？",
+      "zh-TW": "2027年橄欖球世界盃，會終於出現新冠軍嗎？"
     },
     "kicker": {
       "en": "LATEST",
@@ -850,44 +878,78 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Across the Rugby World Cup's 10 tournaments, there have only been four different winners and only one from the northern hemisphere. Will the 2027 edition see new champions crowned?",
-      "zh-TW": "Across the Rugby World Cup's 10 tournaments, there have only been four different winners and only one from the northern hemisphere. Will the 2027 edition see new champions crowned?",
-      "zh-CN": "Across the Rugby World Cup's 10 tournaments, there have only been four different winners and only one from the northern hemisphere. Will the 2027 edition see new champions crowned?"
+      "en": "Ten editions, four winners and only one northern-hemisphere champion: as the tournament turns 40 in Australia, the case for a first-time winner is stronger than the history suggests.",
+      "zh-CN": "十届赛事、只有四支冠军队伍，北半球更只赢过一次。当世界杯四十岁这年在澳大利亚扩军开打，首次夺冠的故事比历史纪录看起来更有机会。",
+      "zh-TW": "十屆賽事、只有四支冠軍隊伍，北半球更只贏過一次。當世界盃四十歲這年在澳洲擴軍開打，首度封王的故事比歷史紀錄看起來更有機會。"
     },
     "body": {
       "en": [
-        "Across the Rugby World Cup's 10 tournaments, there have only been four different winners and only one from the northern hemisphere. Will the 2027 edition see new champions crowned?",
+        "Four names. That is the whole honours list. Across ten editions of the Rugby World Cup, only South Africa, New Zealand, Australia and England have lifted the trophy, and England's 2003 win in Australia remains the sole northern-hemisphere success. For a tournament turning 40 in 2027, that is a remarkably closed shop — and the question for the 11th edition is whether the door finally opens.",
+        "The setting invites change. Australia hosts from 1 October to 13 November, the field expands to 24 teams, and 52 matches across seven host cities and towns now include a round of 16 after the pools. A longer knockout path gives favourites more chances to stumble. But history is not beaten by format alone; it needs a team able to win several pressure matches in a row.",
+        "## South Africa and the three-peat barrier",
+        "Any case for a new champion must first get past the old one. South Africa arrive as two-time defending champions with a record four titles, chasing a third straight crown. That pedigree matters when matches tighten and closing them out becomes a skill in itself. Some pundits still expect a South African win, and that is no lazy prediction: no side has proved more often that it can peak with the trophy in sight.",
+        "Yet a three-peat carries a different burden. Every opponent prepares for the champions first, and an extra knockout round leaves less room to hide a bad day. Being the team to beat for six weeks is precisely how long reigns end.",
+        "## France, Ireland and the breakthrough case",
+        "The strongest breakthrough case rests with France and Ireland. Some pundits expect a France–Ireland final, or French flair finally prevailing when it matters most. Ireland's question is narrower: can they break their quarter-final hoodoo and turn consistency into a semi-final, then a final? Neither side lacks talent. They must prove their best rugby survives the match where it has so often deserted them.",
+        "That is what separates this from earlier false dawns. The challengers are not hoping for chaos; they can plausibly beat anyone once. The doubt is repetition under pressure, not ceiling. If France or Ireland holds its top level through the round of 16, quarter-final and semi-final, a final place will feel overdue rather than accidental.",
+        "## England, Wales and a familiar pool problem",
+        "England are credible, volatile and still the only northern side to have done it. Their turbulent 2026 captured the contradiction: a first defeat by Italy and fifth in the Six Nations, then home wins over Australia and New Zealand. They have the talent to contend if consistent under pressure, so expectations range from a strong run to falling short. The draw adds an old edge: England face Wales, repeating the 2015 Twickenham meeting, while Scotland and Ireland share a pool again.",
+        "Those draws shape the whole route. A bruising pool can harden a side or drain it, and familiar opponents remove the comfort of surprise. For Ireland, meeting Scotland early is a reminder that there is no gentle way into the knockouts.",
+        "So will there be a new name? This is the best opening in a generation, but the trophy must be taken from South Africa, not merely inherited. France look the likeliest first-time winners, Ireland the most compelling story, England the wildcard. If none can sustain its best for a month, the closed list stays closed.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/rugby-union/articles/cmdeen25j8wno\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Across the Rugby World Cup's 10 tournaments, there have only been four different winners and only one from the northern hemisphere. Will the 2027 edition see new champions crowned?",
+        "四個名字，就寫完整張冠軍榜。橄欖球世界盃辦了十屆，只有南非、紐西蘭、澳洲與英格蘭曾經捧盃，而英格蘭2003年在澳洲的那次勝利，至今仍是北半球唯一的冠軍。對一項將在2027年滿四十歲的賽事來說，這個圈子小得驚人——第十一屆最核心的問題，就是這扇門會不會終於被推開。",
+        "至少，舞台本身在邀請改變。澳洲將於10月1日至11月13日主辦，參賽隊伍擴大到24隊，七個主辦城市與城鎮共52場比賽，分組賽後還新增十六強淘汰賽。淘汰之路變長，意味著熱門隊伍跌倒的機會更多，挑戰者累積氣勢的空間也更大。但歷史需要一支球隊連贏數場高壓比賽才能改寫。",
+        "## 南非與三連霸這道牆",
+        "任何「新冠軍」的論述，都得先越過舊冠軍。南非是兩屆衛冕者，握有破紀錄的四座冠軍，2027年要挑戰三連霸。這種底蘊在世界盃最後幾週特別重要，當比賽愈打愈緊，能把勝利收尾本身就是一種能力。因此有些評論員仍看好南非奪冠，這也算不上偷懶的預測：沒有哪支球隊更常證明自己能在獎盃在望時打出巔峰。",
+        "但三連霸的負擔不同於單次衛冕。每個對手都會先針對冠軍做準備，擴大的賽程也讓低潮更難藏。南非或許仍是眾人要擊敗的目標，可是要在六週裡、還多打一輪淘汰賽的情況下一直背著這個身分，正是長久王朝結束的方式。",
+        "## 法國、愛爾蘭與突破的理由",
+        "新冠軍最有力的理由，落在法國與愛爾蘭身上。有些評論員預期決賽會是法國對愛爾蘭，或認為法國的華麗打法終於能在最重要時刻奏效。愛爾蘭的問題更窄、也更心理：他們能否打破八強魔咒，把穩定實力變成四強、再變成決賽？兩隊都不需要在2027年才發現天賦；他們要證明的是，當過去最常失靈的那場比賽來臨時，自己最好的橄欖球還在。",
+        "挑戰者不是寄望混亂，而是帶著足以擊敗任何對手的陣容到來。疑問不在上限，而在壓力下能否重複。若法國或愛爾蘭能把最高水準一路維持到十六強、八強與四強，決賽就不會像一場等待發生的冷門，而會像遲來的必然。",
+        "## 英格蘭、威爾斯與熟悉的分組難題",
+        "英格蘭的位置更微妙：可信、起伏大，而且仍是唯一做到過的北半球隊伍。他們動盪的2026年正好說明這種矛盾——首次敗給義大利、六國賽只排第五，隨後卻在主場擊敗澳洲與紐西蘭。這是一支有天賦爭冠的球隊，前提是能在壓力下保持穩定，因此外界期待從強勢挺進到差一步封王都有。分組抽籤又添一層舊恩怨：英格蘭將對上威爾斯，重演2015年在特威克納姆的對決；蘇格蘭與愛爾蘭也再次被抽進同一組。",
+        "這些抽籤塑造整條路線。激烈的分組可以磨練球隊，也可能耗盡它；熟悉的對手更讓人無從靠意外取勝。對愛爾蘭而言，早早遇上蘇格蘭提醒他們：通往淘汰賽沒有輕鬆的路。",
+        "所以，會有新冠軍嗎？誠實的判斷是，2027年提供了這一代最好的機會，但獎盃仍必須從南非手中奪走，而不是等著繼承。法國看來是最可能的首度封王者，愛爾蘭是最動人的故事，英格蘭則是變數。若三者都無法把最佳狀態維持一個月，這張封閉名單就會繼續封閉——而跳羚軍團將把四個名字的歷史，變成一個人的王朝。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/rugby-union/articles/cmdeen25j8wno\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Across the Rugby World Cup's 10 tournaments, there have only been four different winners and only one from the northern hemisphere. Will the 2027 edition see new champions crowned?",
+        "四个名字，就写完整张冠军榜。橄榄球世界杯办了十届，只有南非、新西兰、澳大利亚与英格兰曾经捧杯，而英格兰2003年在澳大利亚的那次胜利，至今仍是北半球唯一的冠军。对一项将在2027年满四十岁的赛事来说，这个圈子小得惊人——第十一届最核心的问题，就是这扇门会不会终于被推开。",
+        "至少，舞台本身在邀请改变。澳大利亚将于10月1日至11月13日主办，参赛队伍扩大到24队，七个主办城市与城镇共52场比赛，小组赛后还新增十六强淘汰赛。淘汰之路变长，意味着热门队伍跌倒的机会更多，挑战者积累气势的空间也更大。但历史需要一支球队连赢数场高压比赛才能改写。",
+        "## 南非与三连冠这道墙",
+        "任何“新冠军”的论述，都得先越过旧冠军。南非是两届卫冕者，握有破纪录的四座冠军，2027年要挑战三连冠。这种底蕴在世界杯最后几周特别重要，当比赛越打越紧，能把胜利收尾本身就是一种能力。因此有些评论员仍看好南非夺冠，这也算不上偷懒的预测：没有哪支球队更常证明自己能在奖杯在望时打出巅峰。",
+        "但三连冠的负担不同于单次卫冕。每个对手都会先针对冠军做准备，扩大的赛程也让低潮更难藏。南非或许仍是众人要击败的目标，可是要在六周里、还多打一轮淘汰赛的情况下一直背着这个身份，正是长久王朝结束的方式。",
+        "## 法国、爱尔兰与突破的理由",
+        "新冠军最有力的理由，落在法国与爱尔兰身上。有些评论员预期决赛会是法国对爱尔兰，或认为法国的华丽打法终于能在最重要时刻奏效。爱尔兰的问题更窄、也更心理：他们能否打破八强魔咒，把稳定实力变成四强、再变成决赛？两队都不需要在2027年才发现天赋；他们要证明的是，当过去最常失灵的那场比赛来临时，自己最好的橄榄球还在。",
+        "挑战者不是寄望混乱，而是带着足以击败任何对手的阵容到来。疑问不在上限，而在压力下能否重复。若法国或爱尔兰能把最高水平一路维持到十六强、八强与四强，决赛就不会像一场等待发生的冷门，而会像迟来的必然。",
+        "## 英格兰、威尔士与熟悉的小组难题",
+        "英格兰的位置更微妙：可信、起伏大，而且仍是唯一做到过的北半球队伍。他们动荡的2026年正好说明这种矛盾——首次败给意大利、六国赛只排第五，随后却在主场击败澳大利亚与新西兰。这是一支有天赋争冠的球队，前提是能在压力下保持稳定，因此外界期待从强势挺进到差一步封王都有。小组抽签又添一层旧恩怨：英格兰将对上威尔士，重演2015年在特威克纳姆的对决；苏格兰与爱尔兰也再次被抽进同一组。",
+        "这些抽签塑造整条路线。激烈的小组可以磨练球队，也可能耗尽它；熟悉的对手更让人无从靠意外取胜。对爱尔兰而言，早早遇上苏格兰提醒他们：通往淘汰赛没有轻松的路。",
+        "所以，会有新冠军吗？诚实的判断是，2027年提供了这一代最好的机会，但奖杯仍必须从南非手中夺走，而不是等着继承。法国看来是最可能的首次封王者，爱尔兰是最动人的故事，英格兰则是变数。若三者都无法把最佳状态维持一个月，这张封闭名单就会继续封闭——而跳羚军团将把四个名字的历史，变成一个人的王朝。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/rugby-union/articles/cmdeen25j8wno\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/8530366/"
   },
   {
     "slug": "austria-drafts-constitutional-change-to-move-sports-betting-from-nin",
-    "category": "slots-games",
+    "category": "sports-betting",
     "featured": false,
     "breaking": false,
     "date": "2027-01-01",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/12705128/pexels-photo-12705128.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/31750014/pexels-photo-31750014.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://casinobeats.com/2027/01/01/austria-drafts-constitutional-change-to-move-sports-betting-from-nine-states-to-federal-level/",
     "sourceName": "CasinoBeats",
     "tags": [
-      "slots-games"
+      "sports-betting"
     ],
     "title": {
-      "en": "Austria drafts constitutional change to move sports betting from nine states to federal level",
-      "zh-TW": "Austria drafts constitutional change to move sports betting from nine states to federal level",
-      "zh-CN": "Austria drafts constitutional change to move sports betting from nine states to federal level"
+      "en": "Austria Drafts Constitutional Change to Federalise Sports Betting",
+      "zh-CN": "奥地利拟修宪收回九州权限，体育博彩改由联邦统一监管",
+      "zh-TW": "奧地利擬修憲收回九邦權限，運動投注改由聯邦統一監管"
     },
     "kicker": {
       "en": "LATEST",
@@ -895,24 +957,55 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Austria has published a draft constitutional amendment that would take sports betting away from its nine states and put it under federal control. Enforcement would pass to an independent federal gambling authority under a plan agreed by federal, provincial...",
-      "zh-TW": "Austria has published a draft constitutional amendment that would take sports betting away from its nine states and put it under federal control. Enforcement would pass to an independent federal gambling authority under a plan agreed by federal, provincial...",
-      "zh-CN": "Austria has published a draft constitutional amendment that would take sports betting away from its nine states and put it under federal control. Enforcement would pass to an independent federal gambling authority under a plan agreed by federal, provincial..."
+      "en": "A draft constitutional amendment would end Austria's nine-state patchwork for sports betting, placing it under federal law and a new independent gambling authority.",
+      "zh-CN": "奥地利公布修宪草案，拟终结体育博彩由九个州各自监管的局面，改由联邦立法，并交由新的独立博彩监管机构执法。",
+      "zh-TW": "奧地利公布修憲草案，擬終結運動投注由九個邦各自監管的局面，改由聯邦立法，並交由新的獨立博弈監管機關執法。"
     },
     "body": {
       "en": [
-        "Austria has published a draft constitutional amendment that would take sports betting away from its nine states and put it under federal control. Enforcement would pass to an independent federal gambling authority under a plan agreed by federal, provincial and municipal governments. The post Austria drafts constitutional change to move sports betting from nine states to federal level appeared first on CasinoBeats .",
+        "Austria regulates sports betting nine times over. Each of its nine states sets its own rules, yet a single provincial licence can serve customers across the country, with no cap on numbers and a relatively accessible route into the market. That arrangement exists because betting has long sat outside the national Gambling Act: casinos and lotteries are treated as games of chance, while betting is viewed as a game of skill. It is a European anomaly, and a draft constitutional amendment published on 23 December would end it.",
+        "The proposal would move sports betting from the states to federal control under the 2026 Reform Partnership agreed between the federal government, the provinces and municipalities. Small-scale gaming machines, the non-casino machines known as kleines Glücksspiel, would move with it. Enforcement would pass to an independent federal gambling authority overseeing operators, market access, player protection, advertising, intermediaries and action against unlicensed businesses. Federal powers would also reach online betting offered from outside Austria.",
+        "## Article 10 and a two-thirds majority",
+        "Placing betting in Article 10 of the Federal Constitution would make it a matter of exclusive federal legislation and enforcement, rather than nine provincial regimes. Provinces would still decide whether small gaming machines are allowed on their territory, but not how they are regulated, and their tax powers would be unaffected. Because this is a constitutional change, it needs a two-thirds majority in both chambers, with at least half of MPs present, so support must extend beyond a simple governing majority.",
+        "## Left outside December's Gambling Act",
+        "The timing explains why a second reform follows so soon after the first. A new Gambling Act passed the Nationalrat on 9 December with the votes of the three coalition parties, was approved by the Bundesrat on 16 December despite opposition from the FPÖ and the Greens, and came into force on 28 December. It opens the online market to new licensees from October 2027, requires at least €3 million in capital, raises land-based casino concessions from 12 to 13, and imposes a nine-month cooling-off period from 1 January for offshore operators to exit.",
+        "Sports betting, however, was left outside that act, its licensing and its cooling-off period, a gap the opposition criticised. Vienna lawyer Arthur Stadler of Stadler Partner has described major change in every subsegment of Austrian gambling, with betting spared so far, and the ministry already working on a further draft on licence conditions: a salami tactic, slice by slice. The constitutional draft decides who writes those conditions.",
+        "## A field that could shrink to 10 or 20",
+        "Centralisation is unlikely to preserve today's easy entry. Stadler expects the barrier to rise and suggests only 10 or 20 operators might remain once federal licensing replaces the provincial regimes. The industry body OVWG wants a single nationwide legal and tax framework, no licence cap, an independent authority, and the distinction between gambling and sports betting preserved: uniformity, in other words, without a closed shop.",
+        "Consultation on the draft closes on 17 February. Even if it passes, the changeover will be gradual: state laws would become federal laws still applying in their respective states, so the patchwork would survive inside a federal shell until one licensing regime replaces it.",
         "<div class=\"article-callout\">Reference: <a href=\"https://casinobeats.com/2027/01/01/austria-drafts-constitutional-change-to-move-sports-betting-from-nine-states-to-federal-level/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats original report →</a></div>"
       ],
       "zh-TW": [
-        "Austria has published a draft constitutional amendment that would take sports betting away from its nine states and put it under federal control. Enforcement would pass to an independent federal gambling authority under a plan agreed by federal, provincial and municipal governments. The post Austria drafts constitutional change to move sports betting from nine states to federal level appeared first on CasinoBeats .",
+        "奧地利的運動投注，一個國家有九套監管。九個邦各自訂定規則，但只要拿到其中一個邦的執照，業者就能服務全國顧客，執照數量沒有上限，進入門檻也相對容易。這套安排源於投注長年被排除在全國性的《博弈法》之外：賭場與彩票被視為機會遊戲，投注則被看作技巧遊戲。這種分工在歐洲相當罕見，而12月23日公布的修憲草案，正是要結束它。",
+        "草案依據聯邦、邦與市鎮共同商定的「2026年改革夥伴關係」，把運動投注由各邦收歸聯邦管轄，非賭場的小型博弈機台，也就是所謂的 kleines Glücksspiel，也一併移轉。執法將交給一個獨立的聯邦博弈監管機關，負責業者管理、市場准入、玩家保護、廣告、中介業者，以及查緝未持牌經營。聯邦權限同時涵蓋從奧地利境外向境內提供的線上投注，不再留下跨境服務的灰色地帶。",
+        "## 寫入憲法第10條，門檻是三分之二",
+        "把投注寫入《聯邦憲法》第10條，意味著它將成為聯邦專屬的立法與執法事項，不再由九個邦各自為政。各邦仍可決定是否允許小型博弈機台在境內營運，但無權決定監管方式，邦的課稅權限也不受影響。由於這是憲法層級的變更，法案須在國會兩院都取得三分之二多數，且出席議員至少達半數，支持基礎必須跨出執政聯盟本身，難度明顯高於一般法案。",
+        "## 12月新《博弈法》獨漏投注這一塊",
+        "時間點說明了為何第一波改革剛完成，第二波就緊接而來。新的《博弈法》12月9日在國民議會獲三個執政聯盟政黨支持通過，12月16日再經聯邦議會批准，自由黨與綠黨投下反對票，法案已於12月28日生效。新法將自2027年10月起開放線上市場給新的持牌業者，資本額至少300萬歐元，實體賭場特許權由12張增至13張，並要求境外業者自1月1日起進入九個月的冷卻期，退出奧地利市場。",
+        "然而運動投注被排除在這部法律之外，既不在新執照制度內，也不受冷卻期約束，反對陣營在審議時便批評這是明顯缺口。維也納 Stadler Partner 律師事務所的 Arthur Stadler 指出，奧地利博弈業的每個子領域都在經歷重大變革，投注只是至今暫時倖免；主管部會已在研擬下一份有關執照條件的草案，如同切香腸般一片一片推進。這次修憲草案要先決定的，正是日後由誰來訂定那些條件。",
+        "## 業者家數可能只剩10到20家",
+        "集中監管後，今天這種容易入場的局面恐怕難以維持。Stadler 預期准入門檻將提高，聯邦執照取代各邦制度後，市場上可能只剩下10到20家業者。產業組織 OVWG 則主張建立全國一致的法律與稅務框架、不設執照上限、由獨立機關監管，同時保留博弈與運動投注之間的區別；換句話說，業界要的是規則統一，而不是把市場關起門來只留少數人。",
+        "草案的公眾諮詢將於2月17日截止。即使修憲順利通過，過渡也不會一夕完成：各邦現行法律將轉為聯邦法律，繼續在各自邦內適用。於是拼湊式的舊格局會先被包進聯邦的外殼裡，直到單一執照制度真正上路，才算完成這次收權。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://casinobeats.com/2027/01/01/austria-drafts-constitutional-change-to-move-sports-betting-from-nine-states-to-federal-level/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Austria has published a draft constitutional amendment that would take sports betting away from its nine states and put it under federal control. Enforcement would pass to an independent federal gambling authority under a plan agreed by federal, provincial and municipal governments. The post Austria drafts constitutional change to move sports betting from nine states to federal level appeared first on CasinoBeats .",
+        "奥地利的体育博彩，一个国家有九套监管。九个州各自制定规则，但只要拿到其中一个州的许可证，运营商就能服务全国客户，许可证数量没有上限，市场准入门槛也相对较低。这套安排源于博彩投注长期被排除在全国性的《博彩法》之外：赌场与彩票被视为机会游戏，体育投注则被看作技巧游戏。这种分工在欧洲相当罕见，而12月23日公布的修宪草案，正是要终结它。",
+        "草案依据联邦、州与市镇共同商定的“2026年改革伙伴关系”，把体育博彩由各州收归联邦管辖，非赌场的小型博彩机，也就是所谓的 kleines Glücksspiel，也一并移交。执法将交给一个独立的联邦博彩监管机构，负责运营商管理、市场准入、玩家保护、广告、中介机构，以及查处无证经营。联邦权限同时涵盖从奥地利境外向境内提供的在线投注，不再留下跨境服务的灰色地带。",
+        "## 写入宪法第10条，门槛是三分之二",
+        "把体育博彩写入《联邦宪法》第10条，意味着它将成为联邦专属的立法与执法事项，不再由九个州各自为政。各州仍可决定是否允许小型博彩机在境内运营，但无权决定监管方式，州的征税权限也不受影响。由于这是宪法层面的变更，法案须在议会两院都获得三分之二多数，且出席议员至少达到半数，支持基础必须超出执政联盟本身，难度明显高于普通法案。",
+        "## 12月新《博彩法》独漏体育博彩",
+        "时间点说明了为何第一波改革刚完成，第二波就紧随其后。新的《博彩法》12月9日在国民议会获得三个执政联盟政党支持通过，12月16日再经联邦议会批准，自由党与绿党投下反对票，法案已于12月28日生效。新法将自2027年10月起向新的持证运营商开放在线市场，资本额至少300万欧元，实体赌场特许经营权由12个增至13个，并要求境外运营商自1月1日起进入九个月的冷却期，退出奥地利市场。",
+        "然而体育博彩被排除在这部法律之外，既不在新的许可证制度内，也不受冷却期约束，反对派在审议时便批评这是一个明显缺口。维也纳 Stadler Partner 律师事务所的 Arthur Stadler 指出，奥地利博彩业的每个细分领域都在经历重大变革，体育博彩只是至今暂时幸免；主管部门已经在起草下一份有关许可证条件的法案，如同切香肠般一片一片推进。这次修宪草案要先决定的，正是今后由谁来制定那些条件。",
+        "## 运营商数量可能只剩10到20家",
+        "集中监管之后，今天这种容易入场的局面恐怕难以维持。Stadler 预计准入门槛将提高，联邦许可证取代各州制度后，市场上可能只剩下10到20家运营商。行业组织 OVWG 则主张建立全国统一的法律与税务框架、不设许可证上限、由独立机构监管，同时保留博彩与体育博彩之间的区别；换句话说，行业要的是规则统一，而不是把市场关起门来只留少数参与者。",
+        "草案的公众咨询将于2月17日截止。即使修宪顺利通过，过渡也不会一夜完成：各州现行法律将转为联邦法律，继续在各自州内适用。于是拼凑式的旧格局会先被包进联邦的外壳里，直到单一许可证制度真正落地，才算完成这次收权。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://casinobeats.com/2027/01/01/austria-drafts-constitutional-change-to-move-sports-betting-from-nine-states-to-federal-level/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">CasinoBeats 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/scenic-view-of-vienna-s-historic-architecture-31750014/",
+    "redirectFrom": [
+      "austria-moves-to-regulate-sports-betting-on-a-national-level"
+    ]
   },
   {
     "slug": "mauritius-sets-out-online-gambling-licence-rules-with-start-date-sti",
@@ -920,9 +1013,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2026-12-31",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/5833747/pexels-photo-5833747.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/6789839/pexels-photo-6789839.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "888casino",
     "sourceUrl": "https://igamingbusiness.com/legal-compliance/mauritius-online-gambling-licences/",
     "sourceName": "iGaming Business",
@@ -930,9 +1023,9 @@ window.ARTICLES_DATA = [
       "online-casino"
     ],
     "title": {
-      "en": "Mauritius sets out online gambling licence rules, with start date still pending",
-      "zh-TW": "Mauritius sets out online gambling licence rules, with start date still pending",
-      "zh-CN": "Mauritius sets out online gambling licence rules, with start date still pending"
+      "en": "Mauritius Publishes Online Gambling Licence Rules, but the Start Date Is Still Missing",
+      "zh-CN": "毛里求斯公布线上博弈牌照规则，生效日期却仍未定",
+      "zh-TW": "模里西斯公布線上博弈牌照規則，生效日期卻仍未定"
     },
     "kicker": {
       "en": "LATEST",
@@ -940,69 +1033,52 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "The Gambling Regulatory Authority, which licenses and supervises gambling on the Indian Ocean island of Mauritius, published an application form on 14 December. It has also issued guidelines for operators and suppliers, and a second set for support services....",
-      "zh-TW": "The Gambling Regulatory Authority, which licenses and supervises gambling on the Indian Ocean island of Mauritius, published an application form on 14 December. It has also issued guidelines for operators and suppliers, and a second set for support services....",
-      "zh-CN": "The Gambling Regulatory Authority, which licenses and supervises gambling on the Indian Ocean island of Mauritius, published an application form on 14 December. It has also issued guidelines for operators and suppliers, and a second set for support services...."
+      "en": "Application forms and fee schedules are ready for online casinos, sports betting and more, yet the part of the law creating the licences is not yet in operation.",
+      "zh-CN": "线上赌场、体育博彩等业务的申请表与收费表已备妥，但创设这些牌照的法律条文尚未生效。",
+      "zh-TW": "線上賭場、體育博彩等業務的申請表與收費表已備妥，但創設這些牌照的法律條文尚未生效。"
     },
     "body": {
       "en": [
-        "The Gambling Regulatory Authority, which licenses and supervises gambling on the Indian Ocean island of Mauritius, published an application form on 14 December. It has also issued guidelines for operators and suppliers, and a second set for support services. The guidelines cover online casinos, sports betting, horse racing, poker, lotteries, bingo, fantasy sports and esports betting. […]",
+        "Mauritius has published the paperwork for an online gambling industry before confirming when it may legally begin. The Gambling Regulatory Authority released an application form on 14 December, with guidelines for operators and suppliers and a second set for support services. They cover online casinos, sports betting, horse racing, poker, lotteries, bingo, fantasy sports and esports betting, and state that nobody may run interactive gambling — online gambling in law — from Mauritius without a licence. Yet the official act notes Part XVIII, containing the new regime, is not in operation. The regulator's website says the same, the guidelines give no start date, and questions on timing had gone unanswered.",
+        "## Three licences, three price tags",
+        "The market is split into consumer-facing operators, suppliers and ancillary support services. A consumer-facing licence costs €30,000 a year plus 3% of gross gambling yield — stakes minus winnings — payable within 15 days of each quarter's end. Suppliers pay €20,000 a year, ancillary providers €5,000, and applications carry a €5,000 non-refundable fee. Supplier licences cover software and platform providers, aggregators, odds suppliers and payment gateways, up to seven web addresses each. Ancillary licences cover marketing, affiliate work, customer support, hosting, testing and auditing.",
+        "The boundary between the lower tiers is fuzzy: payments and odds appear in both, and game development is ancillary even though a software supplier needs a supplier licence. But an ancillary-only firm may not accept bets, set or offer odds, register players, decide outcomes or hold stakes. Support firms can sell services around an operation; the gambling must sit with a licensed operator.",
+        "## What must an applicant prove before taking a bet?",
+        "Applicants must form a Mauritius company with a registered office and hire a local management company licensed by the Financial Services Commission. That firm handles paperwork and background checks, but does not replace operator compliance. Applications must name ultimate owners, explain source of funds, provide police clearance for key staff and set out five-year revenue projections. An independent laboratory report is required, and platforms must connect to the regulator for transaction monitoring.",
+        "Player protection sits in the same file: no under-18s, national self-exclusion, deposit, loss and time limits, and segregated customer funds. Management companies were invited to register if they have five-plus years' experience and at least 15 qualified managers and staff, with no deadline given.",
+        "## Who would be allowed to play — and at what risk?",
+        "Licensed operators may take foreign players where the hosting jurisdiction's law does not prohibit it, but must block restricted countries. Whether residents could use the sites is unclear; a 2022 plan would have excluded them, when the regulator had never issued an online betting licence. The licences came through the Finance Act 2026/27, introduced on 28 July by Prime Minister Navinchandra Ramgoolam, also finance minister, to modernise the framework and safeguard vulnerable people.",
+        "Georges Lesjongard called the move rushed, warned of significant money-laundering risk and urged consulting the central bank and Financial Services Commission rather than endangering a financial jurisdiction. Joanna Bérenger asked what families would pay, whether the aim was to fill coffers, and whether addiction prevention and treatment would be funded: Mauritius \"cannot privatise profits and socialise damage.\" It passed on 31 July's evening; President Dharambeer Gokhool signed the Finance Act on 12 August. Its parts begin by proclamation — much took effect on 6 December 2007, without online gambling. Until Part XVIII is proclaimed, Mauritius has a detailed map of a market not yet switched on.",
         "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/legal-compliance/mauritius-online-gambling-licences/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
       ],
       "zh-TW": [
-        "The Gambling Regulatory Authority, which licenses and supervises gambling on the Indian Ocean island of Mauritius, published an application form on 14 December. It has also issued guidelines for operators and suppliers, and a second set for support services. The guidelines cover online casinos, sports betting, horse racing, poker, lotteries, bingo, fantasy sports and esports betting. […]",
+        "模里西斯已公布線上博弈產業的申請文件，卻還沒確認它何時可以合法開張。博弈監管局於12月14日發布申請表，同時公布營運商與供應商指引，以及另一套支援服務指引。文件涵蓋線上賭場、體育博彩、賽馬、撲克、彩票、賓果、夢幻體育與電競博彩，並明定未取得牌照者，不得從模里西斯經營互動式博弈，也就是法律所指的線上博弈。然而法案官方文本仍註明，載有新制度的第XVIII部分尚未生效；監管局網站說法相同，指引也沒有開始日期。條文何時生效、能否先發牌，監管局尚未回應。",
+        "## 三種牌照，三種價格",
+        "市場分為直接面對玩家的營運商、供應商與附屬支援服務。營運商牌照每年3萬歐元，另按博彩毛收益（投注額減派彩）繳3%，須於每季結束後15天內支付。供應商每年2萬歐元，附屬服務每年5,000歐元，所有申請另收5,000歐元不可退還費用。供應商牌照涵蓋軟體與平台業者、聚合商、賠率供應商和支付閘道，一張牌照最多七個網址。附屬牌照涵蓋行銷、聯盟推廣、客戶支援、主機代管、測試與稽核。",
+        "後兩類的界線並不清晰：支付與賠率同時出現在兩邊，遊戲開發屬附屬服務，但軟體供應商卻需要供應商牌照。不過，只持附屬牌照者明顯不能接受投注、設定或提供賠率、登記玩家、決定結果或保管投注款。支援業者可販售營運周邊服務，博弈本身必須由持牌營運商負責。",
+        "## 接受第一筆投注前，申請者要證明什麼？",
+        "申請者須成立模里西斯公司並設註冊辦事處，並聘請獲金融服務委員會發牌的本地管理公司。該公司處理文件與背景查核，但不能取代營運商自身的合規。申請須列明最終受益人、說明資金來源、提供主要員工警方證明，並提出五年營收預測；還須提交獨立實驗室報告，並把平台連接至監管局以監測交易。",
+        "玩家保護也在同一套文件內：禁止未滿18歲者參與、加入全國自我排除系統、提供存款、虧損與時間限制，客戶資金須與公司資金分開。管理公司另獲邀登記，條件為至少五年經驗及15名以上合資格經理與員工，且沒有截止日期，顯示時間表仍未定。",
+        "## 誰可以玩，又要承擔什麼風險？",
+        "持牌營運商可接受外國玩家，前提是主機所在管轄區法律不禁止，但須封鎖受限制國家。模里西斯居民能否使用網站仍不清楚；2022年計畫原本會排除居民，當時監管局從未發出線上博彩牌照。新牌照透過《2026/27財政法》引入，由兼任財政部長的總理納文錢德拉・拉姆古蘭於7月28日提出，旨在現代化架構並保護弱勢人士。",
+        "喬治・萊斯容加爾認為推動倉促，警告重大洗錢風險，敦促諮詢中央銀行與金融服務委員會，勿危及金融管轄區聲譽。喬安娜・貝倫格追問家庭將付出什麼代價、是否只為充實庫房、成癮預防與治療會否獲經費，並稱模里西斯「不能把利潤私有化、把損害社會化」。措施於7月31日晚通過，總統達拉姆比爾・戈庫爾8月12日簽署《財政法》。該法各部分須經公告生效，大部分早於2007年12月6日生效，但不含線上博弈。第XVIII部分公告前，模里西斯只有一張細緻地圖，市場尚未開啟。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/legal-compliance/mauritius-online-gambling-licences/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "The Gambling Regulatory Authority, which licenses and supervises gambling on the Indian Ocean island of Mauritius, published an application form on 14 December. It has also issued guidelines for operators and suppliers, and a second set for support services. The guidelines cover online casinos, sports betting, horse racing, poker, lotteries, bingo, fantasy sports and esports betting. […]",
+        "毛里求斯已公布线上博弈产业的申请文件，却还没确认它何时可以合法开张。博弈监管局于12月14日发布申请表，同时公布运营商与供应商指引，以及另一套支持服务指引。文件涵盖线上赌场、体育博彩、赛马、扑克、彩票、宾果、梦幻体育与电竞博彩，并明定未取得牌照者，不得从毛里求斯经营互动式博弈，也就是法律所指的线上博弈。然而法案官方文本仍注明，载有新制度的第XVIII部分尚未生效；监管局网站说法相同，指引也没有开始日期。条文何时生效、能否先发牌，监管局尚未回应。",
+        "## 三种牌照，三种价格",
+        "市场分为直接面对玩家的运营商、供应商与附属支持服务。运营商牌照每年3万欧元，另按博彩毛收益（投注额减派彩）缴3%，须于每季结束后15天内支付。供应商每年2万欧元，附属服务每年5,000欧元，所有申请另收5,000欧元不可退还费用。供应商牌照涵盖软件与平台企业、聚合商、赔率供应商和支付网关，一张牌照最多七个网址。附属牌照涵盖营销、联盟推广、客户支持、主机托管、测试与审计。",
+        "后两类的界线并不清晰：支付与赔率同时出现在两边，游戏开发属附属服务，但软件供应商却需要供应商牌照。不过，只持附属牌照者明显不能接受投注、设定或提供赔率、登记玩家、决定结果或保管投注款。支持企业可销售运营周边服务，博弈本身必须由持牌运营商负责。",
+        "## 接受第一笔投注前，申请者要证明什么？",
+        "申请者须成立毛里求斯公司并设注册办事处，并聘请获金融服务委员会发牌的本地管理公司。该公司处理文件与背景核查，但不能取代运营商自身的合规。申请须列明最终受益人、说明资金来源、提供主要员工警方证明，并提出五年营收预测；还须提交独立实验室报告，并把平台连接至监管局以监测交易。",
+        "玩家保护也在同一套文件内：禁止未满18岁者参与、加入全国自我排除系统、提供存款、亏损与时间限制，客户资金须与公司资金分开。管理公司另获邀登记，条件为至少五年经验及15名以上合资格经理与员工，且没有截止日期，显示时间表仍未定。",
+        "## 谁可以玩，又要承担什么风险？",
+        "持牌运营商可接受外国玩家，前提是主机所在管辖区法律不禁止，但须封锁受限制国家。毛里求斯居民能否使用网站仍不清楚；2022年计划原本会排除居民，当时监管局从未发出线上博彩牌照。新牌照通过《2026/27财政法》引入，由兼任财政部长的总理纳文钱德拉·拉姆古兰于7月28日提出，旨在现代化架构并保护弱势人士。",
+        "乔治·莱斯容加尔认为推动仓促，警告重大洗钱风险，敦促咨询中央银行与金融服务委员会，勿危及金融管辖区声誉。乔安娜·贝伦格追问家庭将付出什么代价、是否只为充实库房、成瘾预防与治疗会否获经费，并称毛里求斯“不能把利润私有化、把损害社会化”。措施于7月31日晚通过，总统达拉姆比尔·戈库尔8月12日签署《财政法》。该法各部分须经公告生效，大部分早于2007年12月6日生效，但不含线上博弈。第XVIII部分公告前，毛里求斯只有一张细致地图，市场尚未开启。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/legal-compliance/mauritius-online-gambling-licences/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
       ]
-    }
-  },
-  {
-    "slug": "austria-moves-to-regulate-sports-betting-on-a-national-level",
-    "category": "online-casino",
-    "featured": false,
-    "breaking": false,
-    "date": "2026-12-31",
-    "readTime": 1,
-    "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/8412720/pexels-photo-8412720.jpeg?auto=compress&cs=tinysrgb&w=1400",
-    "affiliateId": "888casino",
-    "sourceUrl": "https://igamingbusiness.com/sports-betting/austria-moves-to-regulate-sports-betting-on-a-national-level/",
-    "sourceName": "iGaming Business",
-    "tags": [
-      "online-casino"
-    ],
-    "title": {
-      "en": "Austria moves to regulate sports betting on a national level",
-      "zh-TW": "Austria moves to regulate sports betting on a national level",
-      "zh-CN": "Austria moves to regulate sports betting on a national level"
     },
-    "kicker": {
-      "en": "LATEST",
-      "zh-TW": "即時快訊",
-      "zh-CN": "即时快讯"
-    },
-    "excerpt": {
-      "en": "Days before its new Gambling Act entered into force, Austria’s government published legislation that would take sports betting out of the hands of the states and into the hands of the federal government.",
-      "zh-TW": "Days before its new Gambling Act entered into force, Austria’s government published legislation that would take sports betting out of the hands of the states and into the hands of the federal government.",
-      "zh-CN": "Days before its new Gambling Act entered into force, Austria’s government published legislation that would take sports betting out of the hands of the states and into the hands of the federal government."
-    },
-    "body": {
-      "en": [
-        "Days before its new Gambling Act entered into force, Austria’s government published legislation that would take sports betting out of the hands of the states and into the hands of the federal government.",
-        "<div class=\"article-callout\">Reference: <a href=\"https://igamingbusiness.com/sports-betting/austria-moves-to-regulate-sports-betting-on-a-national-level/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business original report →</a></div>"
-      ],
-      "zh-TW": [
-        "Days before its new Gambling Act entered into force, Austria’s government published legislation that would take sports betting out of the hands of the states and into the hands of the federal government.",
-        "<div class=\"article-callout\">參考資料：<a href=\"https://igamingbusiness.com/sports-betting/austria-moves-to-regulate-sports-betting-on-a-national-level/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文報導 →</a></div>"
-      ],
-      "zh-CN": [
-        "Days before its new Gambling Act entered into force, Austria’s government published legislation that would take sports betting out of the hands of the states and into the hands of the federal government.",
-        "<div class=\"article-callout\">参考资料：<a href=\"https://igamingbusiness.com/sports-betting/austria-moves-to-regulate-sports-betting-on-a-national-level/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">iGaming Business 原文报道 →</a></div>"
-      ]
-    }
+    "imageCredit": "https://www.pexels.com/photo/6789839/"
   },
   {
     "slug": "uk-betting-shops-in-2026-a-timeline-of-decline",
