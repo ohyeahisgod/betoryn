@@ -780,6 +780,276 @@ window.ARTICLES_DATA = [
     "imageCredit": "https://www.pexels.com/photo/person-using-a-blue-calculator-5900186/"
   },
   {
+    "slug": "uk-betting-shops-in-2026-a-timeline-of-decline",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-31",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/retail/2026/12/31/uk-betting-shops-in-2026-a-timeline-of-decline/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "UK betting shops in 2026: a timeline of decline?",
+      "zh-TW": "UK betting shops in 2026: a timeline of decline?",
+      "zh-CN": "UK betting shops in 2026: a timeline of decline?"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Love them or hate them, betting shops have been a feature of the British high street since the 1960s. The 2020s have thrown a series of challenges in the way of retail betting, however. Gradually declining customer participation over the years and a consumer...",
+      "zh-TW": "Love them or hate them, betting shops have been a feature of the British high street since the 1960s. The 2020s have thrown a series of challenges in the way of retail betting, however. Gradually declining customer participation over the years and a consumer...",
+      "zh-CN": "Love them or hate them, betting shops have been a feature of the British high street since the 1960s. The 2020s have thrown a series of challenges in the way of retail betting, however. Gradually declining customer participation over the years and a consumer..."
+    },
+    "body": {
+      "en": [
+        "Love them or hate them, betting shops have been a feature of the British high street since the 1960s. The 2020s have thrown a series of challenges in the way of retail betting, however. Gradually declining customer participation over the years and a consumer shift towards online gambling had already led to most of the […]",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/retail/2026/12/31/uk-betting-shops-in-2026-a-timeline-of-decline/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Love them or hate them, betting shops have been a feature of the British high street since the 1960s. The 2020s have thrown a series of challenges in the way of retail betting, however. Gradually declining customer participation over the years and a consumer shift towards online gambling had already led to most of the […]",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/retail/2026/12/31/uk-betting-shops-in-2026-a-timeline-of-decline/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Love them or hate them, betting shops have been a feature of the British high street since the 1960s. The 2020s have thrown a series of challenges in the way of retail betting, however. Gradually declining customer participation over the years and a consumer shift towards online gambling had already led to most of the […]",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/retail/2026/12/31/uk-betting-shops-in-2026-a-timeline-of-decline/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "gamcare-plans-2027-regional-rollout-backed-by-nhs-funds",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-31",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/10543158/pexels-photo-10543158.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/europe/uk/2026/12/31/gamcare-nhs-funds/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "GamCare plans 2027 regional rollout backed by NHS funds",
+      "zh-TW": "GamCare plans 2027 regional rollout backed by NHS funds",
+      "zh-CN": "GamCare plans 2027 regional rollout backed by NHS funds"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "UK National Gambling Helpline operator GamCare has got 2027 off to a strong start, benefiting from an NHS England £20m support package. NHS England included the organisation on a list of 25 gambling harm treatment and support bodies set to receive the funding...",
+      "zh-TW": "UK National Gambling Helpline operator GamCare has got 2027 off to a strong start, benefiting from an NHS England £20m support package. NHS England included the organisation on a list of 25 gambling harm treatment and support bodies set to receive the funding...",
+      "zh-CN": "UK National Gambling Helpline operator GamCare has got 2027 off to a strong start, benefiting from an NHS England £20m support package. NHS England included the organisation on a list of 25 gambling harm treatment and support bodies set to receive the funding..."
+    },
+    "body": {
+      "en": [
+        "UK National Gambling Helpline operator GamCare has got 2027 off to a strong start, benefiting from an NHS England £20m support package. NHS England included the organisation on a list of 25 gambling harm treatment and support bodies set to receive the funding between 1 April 2027-31 March 2028. GamCare plans to use its allocation […]",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/europe/uk/2026/12/31/gamcare-nhs-funds/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "UK National Gambling Helpline operator GamCare has got 2027 off to a strong start, benefiting from an NHS England £20m support package. NHS England included the organisation on a list of 25 gambling harm treatment and support bodies set to receive the funding between 1 April 2027-31 March 2028. GamCare plans to use its allocation […]",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/europe/uk/2026/12/31/gamcare-nhs-funds/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "UK National Gambling Helpline operator GamCare has got 2027 off to a strong start, benefiting from an NHS England £20m support package. NHS England included the organisation on a list of 25 gambling harm treatment and support bodies set to receive the funding between 1 April 2027-31 March 2028. GamCare plans to use its allocation […]",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/europe/uk/2026/12/31/gamcare-nhs-funds/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "australia-enters-labor-s-new-era-of-gambling-ad-restrictions",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-31",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/24709179/pexels-photo-24709179.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://sbcnews.co.uk/featurednews/2026/12/31/australia-gambling-ad-restrictions/",
+    "sourceName": "SBC News",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Australia enters Labor’s new era of gambling ad restrictions",
+      "zh-TW": "Australia enters Labor’s new era of gambling ad restrictions",
+      "zh-CN": "Australia enters Labor’s new era of gambling ad restrictions"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "As of 1 January, Australia begins the adoption of a new federal framework for gambling advertising, but political camps remain divided on the Labor government’s approach. Australia’s six Commonwealth States will adopt the Interactive Gambling Amendment Reform...",
+      "zh-TW": "As of 1 January, Australia begins the adoption of a new federal framework for gambling advertising, but political camps remain divided on the Labor government’s approach. Australia’s six Commonwealth States will adopt the Interactive Gambling Amendment Reform...",
+      "zh-CN": "As of 1 January, Australia begins the adoption of a new federal framework for gambling advertising, but political camps remain divided on the Labor government’s approach. Australia’s six Commonwealth States will adopt the Interactive Gambling Amendment Reform..."
+    },
+    "body": {
+      "en": [
+        "As of 1 January, Australia begins the adoption of a new federal framework for gambling advertising, but political camps remain divided on the Labor government’s approach. Australia’s six Commonwealth States will adopt the Interactive Gambling Amendment Reform Act 2026. The Act is an election pledge of PM Anthony Albanese, which took three years to settle […]",
+        "<div class=\"article-callout\">Reference: <a href=\"https://sbcnews.co.uk/featurednews/2026/12/31/australia-gambling-ad-restrictions/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News original report →</a></div>"
+      ],
+      "zh-TW": [
+        "As of 1 January, Australia begins the adoption of a new federal framework for gambling advertising, but political camps remain divided on the Labor government’s approach. Australia’s six Commonwealth States will adopt the Interactive Gambling Amendment Reform Act 2026. The Act is an election pledge of PM Anthony Albanese, which took three years to settle […]",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://sbcnews.co.uk/featurednews/2026/12/31/australia-gambling-ad-restrictions/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "As of 1 January, Australia begins the adoption of a new federal framework for gambling advertising, but political camps remain divided on the Labor government’s approach. Australia’s six Commonwealth States will adopt the Interactive Gambling Amendment Reform Act 2026. The Act is an election pledge of PM Anthony Albanese, which took three years to settle […]",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://sbcnews.co.uk/featurednews/2026/12/31/australia-gambling-ad-restrictions/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">SBC News 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "the-men-s-footballers-who-could-be-on-the-move-in-january",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-31",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "The men's footballers who could be on the move in January",
+      "zh-TW": "The men's footballers who could be on the move in January",
+      "zh-CN": "The men's footballers who could be on the move in January"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.",
+      "zh-TW": "BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.",
+      "zh-CN": "BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window."
+    },
+    "body": {
+      "en": [
+        "BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/cmrllk63201no\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cmrllk63201no\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cmrllk63201no\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "real-madrid-agree-to-sign-gabriel-16-on-three-year-deal",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-31",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/31160152/pexels-photo-31160152/free-photo-of-vibrant-football-match-at-night-stadium.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Real Madrid agree to sign Gabriel, 16, on three-year deal",
+      "zh-TW": "Real Madrid agree to sign Gabriel, 16, on three-year deal",
+      "zh-CN": "Real Madrid agree to sign Gabriel, 16, on three-year deal"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract.",
+      "zh-TW": "Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract.",
+      "zh-CN": "Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract."
+    },
+    "body": {
+      "en": [
+        "Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
+    "slug": "everton-to-open-talks-with-espanyol-striker-fernandez",
+    "category": "sports-betting",
+    "featured": false,
+    "breaking": false,
+    "date": "2026-12-31",
+    "readTime": 1,
+    "author": "BETORYN 編輯部",
+    "image": "https://images.pexels.com/photos/6507967/pexels-photo-6507967.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "affiliateId": "bet365",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o",
+    "sourceName": "BBC Sport",
+    "tags": [
+      "sports-betting"
+    ],
+    "title": {
+      "en": "Everton to open talks with Espanyol striker Fernandez",
+      "zh-TW": "Everton to open talks with Espanyol striker Fernandez",
+      "zh-CN": "Everton to open talks with Espanyol striker Fernandez"
+    },
+    "kicker": {
+      "en": "LATEST",
+      "zh-TW": "即時快訊",
+      "zh-CN": "即时快讯"
+    },
+    "excerpt": {
+      "en": "Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January.",
+      "zh-TW": "Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January.",
+      "zh-CN": "Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January."
+    },
+    "body": {
+      "en": [
+        "Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January.",
+        "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
+      ],
+      "zh-TW": [
+        "Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January.",
+        "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
+      ],
+      "zh-CN": [
+        "Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January.",
+        "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
+      ]
+    }
+  },
+  {
     "slug": "view-from-the-top-talking-prediction-markets-with-major-players",
     "category": "sports-betting",
     "featured": false,
