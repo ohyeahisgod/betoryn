@@ -785,9 +785,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2027-01-02",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/14317218/pexels-photo-14317218.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/8762586/pexels-photo-8762586.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o",
     "sourceName": "BBC Sport",
@@ -796,8 +796,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Littler to face Humphries in huge semi-final clash",
-      "zh-TW": "Littler to face Humphries in huge semi-final clash",
-      "zh-CN": "Littler to face Humphries in huge semi-final clash"
+      "zh-TW": "四強重演三年前決賽：Littler 再戰 Humphries，爭 Alexandra Palace 三連霸",
+      "zh-CN": "四强重演三年前决赛：Littler 再战 Humphries，争 Alexandra Palace 三连冠"
     },
     "kicker": {
       "en": "LATEST",
@@ -805,24 +805,55 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Luke Littler beats Rob Cross to set-up huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.",
-      "zh-TW": "Luke Littler beats Rob Cross to set-up huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.",
-      "zh-CN": "Luke Littler beats Rob Cross to set-up huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie."
+      "en": "Luke Littler survived a classic against Rob Cross and Luke Humphries powered past Andrew Gilding, setting up a World Darts Championship semi-final that revives their 2024 final.",
+      "zh-TW": "Luke Littler 在元旦八強戰險勝 Rob Cross，Luke Humphries 則輕取 Andrew Gilding，兩人將在週六晚的四強重演三年前決賽對決。",
+      "zh-CN": "Luke Littler 在元旦八强战险胜 Rob Cross，Luke Humphries 则轻取 Andrew Gilding，两人将在周六晚的四强重演三年前决赛对决。"
     },
     "body": {
       "en": [
-        "Luke Littler beats Rob Cross to set-up huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.",
+        "Three years ago, on this same Alexandra Palace stage, debutant Luke Littler led Luke Humphries 4-2 in a World Darts Championship final and still went home without the trophy. Humphries turned it around to win 7-4, and remains the only player to have beaten Littler at this venue. On Saturday night they meet again in a semi-final — except Littler is now the 19-year-old world number one and two-time defending champion, and Humphries is the man trying to interrupt the reign.",
+        "That reversal gives the tie its edge. Littler is chasing a third straight title, something nobody has done since Phil Taylor, and has not lost here since that 2024 final. Humphries, back in the last four for the first time since lifting the trophy, knows Littler can be caught on this stage because he caught him. Their New Year's Day quarter-finals, though, took very different shapes.",
+        "## The 105.97 Cross dragged out of the champion",
+        "Littler's 5-3 win over 2018 champion Rob Cross was regarded as the match of the tournament so far, and the numbers show why: a 105.97 average, 13 maximums and four ton-plus finishes. Cross refused to be brushed aside. He took the opening set, averaged 103.64, hit 15 maximums of his own and pulled back to 4-3, keeping the champion under pressure deep into the match.",
+        "That made the eighth set the real hinge. One more for Cross and a classic becomes a crisis; instead Littler closed it out and reached a fourth consecutive semi-final, properly tested. The warning for Humphries is plain: even against an average near 104 and more maximums than he managed, Littler's finishing under pressure was the separating skill.",
+        "## Seventeen maximums and a quieter threat",
+        "Humphries took the calmer route, beating Andrew Gilding 5-1 behind 17 maximums and a 101.84 average. The win lifted him to third in the world rankings and into only his second semi-final in ten World Championship appearances — his first since that title run three years ago. Where Littler had to solve problems set by set, Humphries kept the treble-20 pressure on until the match bent his way.",
+        "Side by side, the matchup sharpens. Littler produced the higher average and the heavier finishes; Humphries produced more maximums and spent far less time in danger. A Saturday night of repeated 180s suits the rhythm Humphries just showed; a tight finish decided by three-figure checkouts suits the evidence of Littler against Cross. Best of 11 sets leaves room to recover from a slow start — and room to build the kind of run Humphries used to turn the 2024 final from 2-4 down.",
+        "## New faces on the other side",
+        "The other semi-final guarantees a first-time finalist. Ross Smith beat two-time champion Gary Anderson 5-2 with a 102.47 average, while Ryan Joyce saw off Alan Soutar 5-1, checking out at roughly 61 per cent. Both are in a World Championship semi-final for the first time, so Sunday's final will feature a newcomer alongside whichever former champion survives the later tie.",
+        "Saturday's running order underlines the contrast. Smith and Joyce open the evening, playing for a place in Sunday's best-of-13-sets final on 3 January. Then Littler and Humphries take the stage: one carrying an unbeaten Alexandra Palace run since 2024 and a shot at history, the other carrying the memory of the night he stopped him. By the end of the night, one will be a win from the trophy.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Luke Littler beats Rob Cross to set-up huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.",
+        "三年前，同樣在 Alexandra Palace，首次參賽的 Luke Littler 在世界飛鏢錦標賽決賽一度以 4 比 2 領先 Luke Humphries，最後卻空手而回。Humphries 連追數盤以 7 比 4 反勝，至今仍是唯一曾在這座場地擊敗 Littler 的選手。週六晚兩人將在四強再戰，Littler 已是 19 歲的世界第一、兩屆衛冕冠軍，Humphries 則成了試圖打斷王朝的人。",
+        "Littler 力爭成為繼 Phil Taylor 之後首位三連霸的選手，且自 2024 年決賽後在這裡未嘗敗績；Humphries 自三年前奪冠後首次重返四強，他清楚 Littler 在此並非不可擊敗，因為當年親手做到的人就是他。但元旦兩場八強，兩人晉級方式截然不同。",
+        "## Cross 逼出的 105.97",
+        "Littler 以 5 比 3 擊敗 2018 年冠軍 Rob Cross，被視為本屆至今最精彩一戰，數字足以說明：平均 105.97、13 次 180、四次破百結鏢。但 Cross 拒絕被輕易甩開，他先贏第一盤，平均 103.64、投出 15 次 180，一路追到 3 比 4，讓衛冕冠軍後段仍受壓。",
+        "第八盤因此成了真正的轉折：Cross 若再拿一盤，經典之戰就會變成衛冕冠軍的危機；結果 Littler 成功關門，連續第四年打入四強。對 Humphries 而言：即使對手平均接近 104、180 還比他多，Littler 壓力下的結鏢仍是拉開差距的關鍵。",
+        "## 17 次 180 的安靜威脅",
+        "Humphries 走的是平穩路線，以 5 比 1 輕取 Andrew Gilding，投出 17 次 180、平均 101.84，世界排名升至第三。這是他十次參賽第二次進四強。Littler 是逐盤拆解難題，Humphries 則持續向 20 分三倍區施壓，直到比賽倒向自己。",
+        "兩場八強並排，對位便清楚了：Littler 平均更高、結鏢更重；Humphries 的 180 更多、身處險境的時間更短。週六晚若變成 180 拉鋸，合 Humphries 剛展現的節奏；若收緊成破百結鏢定生死，則合 Littler 對 Cross 的證據。11 盤 6 勝制容許慢熱後追趕，也容許打出連勝攻勢——2024 年決賽 Humphries 正是從 2 比 4 這樣反勝。",
+        "## 另一邊的新面孔",
+        "另一場四強保證決賽有一名首次進決賽者。Ross Smith 以 5 比 2 擊敗兩屆冠軍 Gary Anderson，平均 102.47；Ryan Joyce 以 5 比 1 擊敗 Alan Soutar，結鏢成功率約 61%。兩人都是生涯首次打入世界錦標賽四強，週日決賽必有一張新面孔，與稍後勝出的前冠軍對壘。",
+        "週六晚次序亦然：Smith 對 Joyce 先打，爭奪 1 月 3 日週日 13 盤 7 勝制決賽門票；其後 Littler 與 Humphries 登場，一個帶著 2024 年以來在此不敗的紀錄與改寫歷史的機會，另一個帶著當年擋下他的記憶。夜幕落下時，其中一人將只差一勝便能捧盃。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Luke Littler beats Rob Cross to set-up huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.",
+        "三年前，同样在 Alexandra Palace，首次参赛的 Luke Littler 在飞镖世锦赛决赛一度以 4 比 2 领先 Luke Humphries，最后却空手而回。Humphries 连追数盘以 7 比 4 反胜，至今仍是唯一曾在这座场地击败 Littler 的选手。周六晚两人将在四强再战，Littler 已是 19 岁的世界第一、两届卫冕冠军，Humphries 则成了试图打断王朝的人。",
+        "Littler 力争成为继 Phil Taylor 之后首位三连冠的选手，且自 2024 年决赛后在这里未尝败绩；Humphries 自三年前夺冠后首次重返四强，他清楚 Littler 在此并非不可击败，因为当年亲手做到的人就是他。但元旦两场八强，两人晋级方式截然不同。",
+        "## Cross 逼出的 105.97",
+        "Littler 以 5 比 3 击败 2018 年冠军 Rob Cross，被视为本届至今最精彩一战，数字足以说明：平均 105.97、13 次 180、四次破百结镖。但 Cross 拒绝被轻易甩开，他先赢第一盘，平均 103.64、投出 15 次 180，一路追到 3 比 4，让卫冕冠军后段仍受压。",
+        "第八盘因此成了真正的转折：Cross 若再拿一盘，经典之战就会变成卫冕冠军的危机；结果 Littler 成功关门，连续第四年打入四强。对 Humphries 而言：即使对手平均接近 104、180 还比他多，Littler 压力下的结镖仍是拉开差距的关键。",
+        "## 17 次 180 的安静威胁",
+        "Humphries 走的是平稳路线，以 5 比 1 轻取 Andrew Gilding，投出 17 次 180、平均 101.84，世界排名升至第三。这是他十次参赛第二次进四强。Littler 是逐盘拆解难题，Humphries 则持续向 20 分三倍区施压，直到比赛倒向自己。",
+        "两场八强并排，对位便清楚了：Littler 平均更高、结镖更重；Humphries 的 180 更多、身处险境的时间更短。周六晚若变成 180 拉锯，合 Humphries 刚展现的节奏；若收紧成破百结镖定生死，则合 Littler 对 Cross 的证据。11 盘 6 胜制容许慢热后追赶，也容许打出连胜攻势——2024 年决赛 Humphries 正是从 2 比 4 这样反胜。",
+        "## 另一边的新面孔",
+        "另一场四强保证决赛有一名首次进决赛者。Ross Smith 以 5 比 2 击败两届冠军 Gary Anderson，平均 102.47；Ryan Joyce 以 5 比 1 击败 Alan Soutar，结镖成功率约 61%。两人都是生涯首次打入世锦赛四强，周日决赛必有一张新面孔，与稍后胜出的前冠军对垒。",
+        "周六晚次序亦然：Smith 对 Joyce 先打，争夺 1 月 3 日周日 13 盘 7 胜制决赛门票；其后 Littler 与 Humphries 登场，一个带着 2024 年以来在此不败的纪录与改写历史的机会，另一个带着当年挡下他的记忆。夜幕落下时，其中一人将只差一胜便能捧杯。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/8762586/"
   },
   {
     "slug": "moyes-knows-everton-dna-but-can-he-stop-their-slump",
@@ -830,9 +861,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2027-01-01",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/6967983/pexels-photo-6967983.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/41257/pexels-photo-41257.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o",
     "sourceName": "BBC Sport",
@@ -841,8 +872,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "Moyes 'knows Everton DNA' - but can he stop their slump?",
-      "zh-TW": "Moyes 'knows Everton DNA' - but can he stop their slump?",
-      "zh-CN": "Moyes 'knows Everton DNA' - but can he stop their slump?"
+      "zh-TW": "九場不勝壓頂，Moyes 的「懂 Everton DNA」還能撐多久？",
+      "zh-CN": "九场不胜压顶，Moyes 的“懂 Everton DNA”还能撑多久？"
     },
     "kicker": {
       "en": "LATEST",
@@ -850,24 +881,49 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Defeat to Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?",
-      "zh-TW": "Defeat to Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?",
-      "zh-CN": "Defeat to Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?"
+      "en": "Everton's 1-3 defeat at Leeds United extended their winless league run to nine matches, leaving David Moyes insisting he understands the club while frustration boils over in the away end.",
+      "zh-TW": "Everton 作客 Leeds United 以 1 比 3 落敗，聯賽九場不勝，Moyes 強調自己懂這支球隊，但客隊看台的怒火已經壓不住了。",
+      "zh-CN": "Everton 客场 1 比 3 负于 Leeds United，联赛九场不胜，Moyes 强调自己懂这支球队，但客队看台的怒火已经压不住了。"
     },
     "body": {
       "en": [
-        "Defeat to Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?",
+        "Earlier this week, David Moyes warned Everton supporters to be careful what they wish for. By Friday night at Leeds United, some were no longer listening. At full time, fans in the away end surged forward to vent their anger, stewards needed reinforcements, and Jordan Pickford tried to hand his shirt into the crowd to calm things down. Everton had lost 1-3, in a manner that felt painfully familiar.",
+        "## Nine without a win, and the table is tightening",
+        "This was Everton's ninth league match without a victory. Their last longer winless run reached 13 matches between December 2023 and April 2024, in a season that ended in 15th place. Moyes returned in January 2025 and initially lifted results, but recent weeks are among the worst of his tenure. Five straight away league defeats are his poorest away run since May 2005, and since the November international break only bottom club Ipswich have taken fewer points. Everton are 14th with 19 points from 19 matches, six points above the relegation zone. The cushion remains, but it no longer feels like comfort.",
+        "The match was settled long before Charly Alcaraz scored in the 80th minute. Everton were 0-3 down by half-time, to goals from Noah Okafor, Sean Longstaff and former player Dominic Calvert-Lewin, and did not manage a shot on target until the 73rd minute. Alcaraz's goal was mere consolation for a side with only 19 league goals this season; just three teams have scored fewer. Pickford, on his 350th appearance for the club, had a night to forget, his poor clearance helping create the first goal and his parry falling for Calvert-Lewin to score the third.",
+        "## Röhl on the right, and one change that changed little",
+        "Moyes made only one change, Merlin Röhl replacing Tyrique George on the right wing, and the fight from the draw with Manchester City three days earlier did not travel. All three goals were avoidable. Moyes admitted Everton had lost their resilience and become too easy to score against, while insisting he can turn things around and needs supporters behind him. That is the tension: he asks for patience based on history, while his team keeps supplying fresh evidence against it.",
+        "His history is real. “I was at Everton for nearly 15 years, I know the DNA of this club. I have no problem with the fans being angry, and I hope they know I feel the same,” he said. His warning also carried a personal edge: pushed out at West Ham in 2024, he saw that club relegated two years later. But Everton fans are judging nine matches without a win and a side that waited 73 minutes for a shot on target, not a hypothetical successor.",
+        "## Villa on Tuesday, with absentees already piling up",
+        "Next comes Aston Villa at home on Tuesday, 5 January, and a chance for Everton's first league win since early November. Problems are stacked up: Jarrad Branthwaite came off with a knee injury, Hayden Hackney missed out with an Achilles issue needing a scan, and Vitalii Mykolenko and Harrison Armstrong are suspended for accumulated yellow cards. Moyes says he knows this club's DNA. From Tuesday, that must become visible: harder to score against, braver before the game is gone, and worth standing behind rather than confronting at full time.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Defeat to Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?",
+        "本週稍早，David Moyes 才提醒 Everton 球迷「小心許願成真」。到了週五晚作客 Leeds United，客隊看台上有些球迷已不想再聽。完場後他們湧向前面宣洩怒火，保安需要增援，Jordan Pickford 試圖把球衣送給球迷緩和氣氛。Everton 以 1 比 3 落敗，輸法熟悉得令人疲倦。",
+        "## 九場不勝，數字比情緒更難看",
+        "這是 Everton 聯賽連續第九場不勝。上一次更長的不勝是 2023 年 12 月至 2024 年 4 月的 13 場，該季最終只排第 15 名。Moyes 2025 年 1 月第二次執教，初期成績回升，近幾週卻是他任內最差時期之一：作客聯賽五連敗，是他自 2005 年 5 月以來最差作客走勢；自 11 月國際賽期後，英超只有榜尾 Ipswich 拿分更少。Everton 目前第 14 位，19 場得 19 分，距降班區 6 分。距離還在，安全感卻沒了。",
+        "比賽在 Charly Alcaraz 第 80 分鐘入球前早已定局。Everton 半場落後 0 比 3，失球來自 Noah Okafor、Sean Longstaff 與舊將 Dominic Calvert-Lewin，全隊直到第 73 分鐘才第一次射正。Alcaraz 的入球只是挽回顏面；球隊本季聯賽僅入 19 球，只有三隊更少，早段落後便幾乎無力追回。第 350 次為球會上陣的 Pickford 亦失常：解圍失誤造就第一球，撲球不遠又被 Calvert-Lewin 補射第三球。",
+        "## Röhl 打右翼，一個換人換不出拚勁",
+        "Moyes 只換一人，讓 Merlin Röhl 取代 Tyrique George 打右翼，三天前對 Manchester City 和局的拚勁卻沒有跟來。三個失球都可避免。他承認球隊失去韌性、太容易被入球，同時堅持能扭轉局面、需要球迷支持。矛盾正在這裡：他憑過去要求耐心，球隊卻不斷給出反證。",
+        "他的過去是真的。賽後他說：「我在 Everton 近 15 年，我懂這支球隊的 DNA。我對球迷的憤怒沒有意見，希望他們知道我的感受一樣。」那句警告也帶著個人傷痕：他在 West Ham 於 2024 年被趕走，球會兩年後降班。但球迷現在評斷的，是九場不勝與等到第 73 分鐘才射正的表現，不是想像中的繼任者。",
+        "## 週二迎 Villa，傷停名單先排滿",
+        "週二（1 月 5 日）主場對 Aston Villa，是 Everton 力爭自 11 月初以來首場聯賽勝利的機會，問題卻已排滿：Jarrad Branthwaite 膝部受傷被換出，Hayden Hackney 阿基里斯腱有問題缺陣需掃描，Vitalii Mykolenko 與 Harrison Armstrong 累積黃牌停賽。Moyes 說他懂這支球隊的 DNA，從週二起，這必須變成場上看得見的東西：更難被攻破、未定局前更敢向前，讓球迷願意站在身後，而不是完場後湧前發火。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Defeat to Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?",
+        "本周稍早，David Moyes 才提醒 Everton 球迷“小心许愿成真”。到了周五晚客场对阵 Leeds United，客队看台上有些球迷已不想再听。终场后他们涌向前面宣泄怒火，安保需要增援，Jordan Pickford 试图把球衣送给球迷缓和气氛。Everton 以 1 比 3 落败，输法熟悉得令人疲倦。",
+        "## 九场不胜，数字比情绪更难看",
+        "这是 Everton 联赛连续第九场不胜。上一次更长的不胜是 2023 年 12 月至 2024 年 4 月的 13 场，那个赛季最终只排第 15 名。Moyes 2025 年 1 月第二次执教，初期成绩回升，近几周却是他任内最差时期之一：客场联赛五连败，是他自 2005 年 5 月以来最差客场走势；自 11 月国际比赛日后，英超只有垫底的 Ipswich 拿分更少。Everton 目前第 14 位，19 场积 19 分，距降级区 6 分。距离还在，安全感却没了。",
+        "比赛在 Charly Alcaraz 第 80 分钟进球前早已定局。Everton 半场落后 0 比 3，失球来自 Noah Okafor、Sean Longstaff 与旧将 Dominic Calvert-Lewin，全队直到第 73 分钟才第一次射正。Alcaraz 的进球只是挽回颜面；球队本赛季联赛仅打入 19 球，只有三支球队更少，早早落后便几乎无力追回。第 350 次为俱乐部出场的 Pickford 亦失常：解围失误造就第一球，扑球不远又被 Calvert-Lewin 补射第三球。",
+        "## Röhl 打右翼，一个换人换不出拼劲",
+        "Moyes 只换一人，让 Merlin Röhl 取代 Tyrique George 打右翼，三天前对 Manchester City 战平的拼劲却没有跟来。三个失球都可避免。他承认球队失去韧性、太容易被进球，同时坚持能扭转局面、需要球迷支持。矛盾正在这里：他凭过去要求耐心，球队却不断给出反证。",
+        "他的过去是真的。赛后他说：“我在 Everton 近 15 年，我懂这支球队的 DNA。我对球迷的愤怒没有意见，希望他们知道我的感受一样。”那句警告也带着个人伤痕：他在 West Ham 于 2024 年被赶走，俱乐部两年后降级。但球迷现在评判的，是九场不胜与等到第 73 分钟才射正的表现，不是想象中的继任者。",
+        "## 周二迎 Villa，伤停名单先排满",
+        "周二（1 月 5 日）主场对 Aston Villa，是 Everton 力争自 11 月初以来首场联赛胜利的机会，问题却已排满：Jarrad Branthwaite 膝部受伤被换下，Hayden Hackney 跟腱有问题缺阵需扫描，Vitalii Mykolenko 与 Harrison Armstrong 累积黄牌停赛。Moyes 说他懂这支球队的 DNA，从周二起，这必须变成场上看得见的东西：更难被攻破、未定局前更敢向前，让球迷愿意站在身后，而不是终场后涌前发火。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/41257/"
   },
   {
     "slug": "my-family-received-death-threats-calvert-lewin",
@@ -875,9 +931,9 @@ window.ARTICLES_DATA = [
     "featured": false,
     "breaking": false,
     "date": "2027-01-01",
-    "readTime": 1,
+    "readTime": 4,
     "author": "BETORYN 編輯部",
-    "image": "https://images.pexels.com/photos/23391604/pexels-photo-23391604.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "image": "https://images.pexels.com/photos/918798/pexels-photo-918798.jpeg?auto=compress&cs=tinysrgb&w=1400",
     "affiliateId": "bet365",
     "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no",
     "sourceName": "BBC Sport",
@@ -886,8 +942,8 @@ window.ARTICLES_DATA = [
     ],
     "title": {
       "en": "My family received death threats - Calvert-Lewin",
-      "zh-TW": "My family received death threats - Calvert-Lewin",
-      "zh-CN": "My family received death threats - Calvert-Lewin"
+      "zh-CN": "对旧主进球后吐心声：卡尔弗特-勒温家人离队时曾收死亡威胁",
+      "zh-TW": "對舊主入球後吐心聲：卡爾弗特-勒溫家人離隊時曾收死亡威脅"
     },
     "kicker": {
       "en": "LATEST",
@@ -895,24 +951,46 @@ window.ARTICLES_DATA = [
       "zh-CN": "即时快讯"
     },
     "excerpt": {
-      "en": "Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025.",
-      "zh-TW": "Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025.",
-      "zh-CN": "Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025."
+      "en": "Dominic Calvert-Lewin scored against former club Everton in Leeds United's 3-1 home win and dedicated the goal to his family, revealing they received death threats when he left Everton in 2025.",
+      "zh-CN": "卡尔弗特-勒温在利兹联主场3比1击败旧主埃弗顿一役进球，赛后把进球献给家人，并披露2025年离开埃弗顿时，家人曾收到死亡威胁。",
+      "zh-TW": "卡爾弗特-勒溫在里茲聯主場3比1擊敗舊主埃弗頓一役入球，賽後把入球獻給家人，並披露2025年離開埃弗頓時，家人曾收到死亡威脅。"
     },
     "body": {
       "en": [
-        "Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025.",
+        "“I fight for the badge on the front, but I also fight for the name on the back.” Dominic Calvert-Lewin said those words after scoring against Everton, the club he represented for nine years, and the goal clearly carried a weight that had little to do with the scoreline. Leeds United won 3-1 at home on Friday night, with Noah Okafor and Sean Longstaff scoring first before Calvert-Lewin added the third in first-half stoppage time, his 12th league goal of the season. It was also a fifth straight home league win for Leeds. Yet when he spoke afterwards, he dedicated the moment to his family and explained why facing his former club had meant so much more than football.",
+        "## A difficult ending after nine years",
+        "Calvert-Lewin joined Everton from Sheffield United in 2016 and stayed for nine years before leaving as a free agent when his contract expired in June 2025. He later joined Leeds. A departure after such a long spell might have been expected to bring a straightforward farewell, but he described the ending as painful. “It was a tough ending at Everton, I was there a long time,” he said. “When I left it was difficult because my wife put a post on Instagram supporting me and there was a lot of backlash. My family received death threats and stuff, so today was more than just football for me. I fight for the badge on the front, but I also fight for the name on the back, and today I was representing the Calvert-Lewin family.”",
+        "## The farewell post in May 2025",
+        "The abuse followed a farewell message posted by his wife Sandra on Instagram after his final home match at Goodison Park in May 2025. She was subjected to threatening, racist and misogynistic abuse. Everton issued a statement strongly condemning the messages, saying the club was working with Merseyside Police and the Premier League to identify those responsible and that it had zero tolerance for discrimination and abusive behaviour. Police also said they were aware of racist and threatening comments directed at his wife. On Friday night, after the match against Everton, Sandra posted again on social media, stressing that leaving had been their own decision.",
+        "## Twelve league goals and a slower start overcome",
+        "On the pitch, the goal continued a revival that did not begin immediately at Leeds. The 29-year-old admitted his start was slow, saying it took eight games before things clicked and that he is now enjoying his football again. His 12th league goal of the season, scored against the club where he spent almost a decade, gave that revival a particularly personal marker. Leeds manager Daniel Farke praised him after the match as mature and experienced, noting that he is a father and that his performances have carried a calm assurance. That composure was evident not only in the finish before half-time, but also in the way he chose to speak about what his family had endured.",
+        "For Calvert-Lewin, the badge on the front now belongs to Leeds, while the name on the back carries the family who stood behind him through the move. A player changing clubs after nine years should be able to say goodbye without his wife being targeted or his family receiving threats. His goal on Friday settled a football match; his words afterwards were a reminder that abuse aimed at those closest to a player is not an acceptable price for leaving.",
         "<div class=\"article-callout\">Reference: <a href=\"https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport original report →</a></div>"
       ],
       "zh-TW": [
-        "Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025.",
+        "「我為胸前的隊徽而戰，也為背後的名字而戰。」卡爾弗特-勒溫攻破效力九年的舊主埃弗頓大門後，說出了這句話。那一球的重量，顯然不只在比分。週五晚里茲聯主場以3比1勝出，奧卡福與朗斯塔夫先後入球，他在上半場補時攻入第三球，是本季聯賽第12球，也助球隊取得主場聯賽五連勝。只是賽後他談得最多的不是連勝，而是家人：他把入球獻給他們，並披露2025年離開埃弗頓時，家人曾收到死亡威脅。",
+        "## 九年埃弗頓生涯，結尾並不平靜",
+        "卡爾弗特-勒溫2016年由謝菲爾德聯加盟埃弗頓，一待便是九年，2025年6月合約到期後以自由身離隊，之後加盟里茲聯。效力接近十年後告別，本應是一次平常的轉會，他回憶起來卻只有艱難二字。他說：「我在埃弗頓的結尾很艱難，我在那裡很久。當我離開時很困難，因為我妻子在Instagram發文支持我，遭到很多反彈。我的家人收到死亡威脅之類的東西，所以今天對我來說不只是足球。我為胸前的隊徽而戰，也為背後的名字而戰，今天我代表的是卡爾弗特-勒溫一家。」這番話把週五晚的入球，從對舊主倒戈一擊，變成一次公開的交代。",
+        "## 2025年5月那篇告別文之後",
+        "事情要回到2025年5月。他在葛迪遜公園完成最後一場主場比賽後，妻子珊卓在Instagram發表告別文，隨即遭到威脅性、種族歧視與厭女辱罵。埃弗頓當時發聲明強烈譴責，表明正與默西賽德郡警方及英超合作追查，並強調對歧視與辱罵行為零容忍；警方亦發聲明，表示知悉針對其妻子的種族歧視與威脅言論。週五晚賽後，珊卓再次在社交媒體發文，強調離隊是他們自己的決定。從那篇告別文到這次重逢，已經相隔一段時間，但那段經歷顯然一直留在這一家人心裡。",
+        "## 在里茲聯的第12球，來得並不輕鬆",
+        "球場上的復甦同樣不是一開始就順利。29歲的卡爾弗特-勒溫坦言自己在里茲聯開局慢熱，說「用了八場，之後就火力全開，現在享受足球」。本季第12個聯賽入球，正好落在舊主身上，為這段回勇添上一層私人意味。里茲聯主帥法爾克賽後稱讚他成熟、有經驗，身為父親的他表現沉穩。這份沉穩不只見於半場補時的入球，也見於他賽後談起家人遭遇時的克制：沒有煽情，只是把一直背著的事情說出來。",
+        "如今他胸前的隊徽屬於里茲聯，背後的名字則代表陪他走過轉會風波的家人。一名效力九年的球員離隊，本不該換來妻子被針對、家人收到威脅。週五晚那一球決定了比賽勝負，他賽後的話則提醒人們：辱罵與威脅，永遠不應是告別一間球會的代價。這也是他把入球獻給家人時，最想讓外界聽見的一點。",
         "<div class=\"article-callout\">參考資料：<a href=\"https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文報導 →</a></div>"
       ],
       "zh-CN": [
-        "Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025.",
+        "“我为胸前的队徽而战，也为背后的名字而战。”卡尔弗特-勒温攻破效力九年的旧主埃弗顿大门后，说出了这句话。那一球的重量，显然不只在比分。周五晚利兹联主场以3比1胜出，奥卡福与朗斯塔夫先后进球，他在上半场补时攻入第三球，是本赛季联赛第12球，也帮助球队取得主场联赛五连胜。只是赛后他谈得最多的不是连胜，而是家人：他把进球献给他们，并披露2025年离开埃弗顿时，家人曾收到死亡威胁。",
+        "## 九年埃弗顿生涯，结尾并不平静",
+        "卡尔弗特-勒温2016年由谢菲尔德联加盟埃弗顿，一待便是九年，2025年6月合同到期后以自由身离队，之后加盟利兹联。效力接近十年后告别，本应是一次平常的转会，他回忆起来却只有艰难二字。他说：“我在埃弗顿的结尾很艰难，我在那里很久。当我离开时很困难，因为我妻子在Instagram发文支持我，遭到很多反弹。我的家人收到死亡威胁之类的东西，所以今天对我来说不只是足球。我为胸前的队徽而战，也为背后的名字而战，今天我代表的是卡尔弗特-勒温一家。”这番话把周五晚的进球，从对旧主倒戈一击，变成一次公开的交代。",
+        "## 2025年5月那篇告别文之后",
+        "事情要回到2025年5月。他在古迪逊公园完成最后一场主场比赛后，妻子桑德拉在Instagram发表告别文，随即遭到威胁性、种族歧视与厌女辱骂。埃弗顿当时发声明强烈谴责，表明正与默西赛德郡警方及英超合作追查，并强调对歧视与辱骂行为零容忍；警方亦发声明，表示知悉针对其妻子的种族歧视与威胁言论。周五晚赛后，桑德拉再次在社交媒体发文，强调离队是他们自己的决定。从那篇告别文到这次重逢，已经相隔一段时间，但那段经历显然一直留在这一家人心里。",
+        "## 在利兹联的第12球，来得并不轻松",
+        "球场上的复苏同样不是一开始就顺利。29岁的卡尔弗特-勒温坦言自己在利兹联开局慢热，说“用了八场，之后就火力全开，现在享受足球”。本赛季第12个联赛进球，正好落在旧主身上，为这段回勇添上一层私人意味。利兹联主帅法尔克赛后称赞他成熟、有经验，身为父亲的他表现沉稳。这份沉稳不只见于半场补时的进球，也见于他赛后谈起家人遭遇时的克制：没有煽情，只是把一直背着的事情说出来。",
+        "如今他胸前的队徽属于利兹联，背后的名字则代表陪他走过转会风波的家人。一名效力九年的球员离队，本不该换来妻子被针对、家人收到威胁。周五晚那一球决定了比赛胜负，他赛后的话则提醒人们：辱骂与威胁，永远不应是告别一家俱乐部的代价。这也是他把进球献给家人时，最想让外界听见的一点。",
         "<div class=\"article-callout\">参考资料：<a href=\"https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" style=\"color:var(--accent);text-decoration:underline;\">BBC Sport 原文报道 →</a></div>"
       ]
-    }
+    },
+    "imageCredit": "https://www.pexels.com/photo/918798/"
   },
   {
     "slug": "cheltenham-s-new-year-s-day-meet-abandoned-after-rain-and-snow",
